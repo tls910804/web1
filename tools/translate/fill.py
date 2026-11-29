@@ -17,12 +17,16 @@ CARDS = os.path.join(m.DATA, 'cards.json')
 GLOSS = os.path.join(m.DATA, 'gloss.json')
 BATCH = 25
 # gloss 한 칸의 순서. shorts-react/src/lib/text.ts의 GLOSS_ORDER와 같아야 해요
-ORDER = ['ko', 'en', 'id', 'ja', 'zh', 'es']
+ORDER = ['ko', 'en', 'id', 'ja', 'zh', 'es', 'fr', 'de']
 # 번역할 언어: (영어 이름, 채울 카드의 언어들)
 TARGETS = {'en': ('English', ['ja', 'zh', 'es', 'id']), 'id': ('Indonesian', ['en', 'ko', 'ja', 'zh', 'es']),
            'ja': ('Japanese', ['en', 'ko', 'zh', 'es', 'id']),
            'zh': ('Simplified Chinese', ['en', 'ko', 'ja', 'es', 'id']),
-           'es': ('Spanish', ['en', 'ko', 'ja', 'zh', 'id'])}
+           'es': ('Spanish', ['en', 'ko', 'ja', 'zh', 'id']),
+           'fr': ('French', ['en', 'ko', 'ja', 'zh', 'es', 'id']),
+           'de': ('German', ['en', 'ko', 'ja', 'zh', 'es', 'id'])}
+GAPS = '--gaps' in sys.argv  # 문장 뜻은 있는데 단어 뜻 칸만 빈 카드도 다시 해요 (있는 문장 뜻은 안 바꿔요)
+MAX_COST = float(os.environ.get('MAX_COST', '15'))  # 자리 비울 때 돈이 예상보다 많이 나가면 멈춰요 (달러, 언어 하나 기준)
 
 PROMPT = """You translate learning content for a language app into natural, simple {name} for {name}-speaking learners.
 For each card you get: the sentence (in the language being learned: "lang"), the key phrase, reference translations
@@ -62,9 +66,11 @@ def spread(items, n):
 def todo(cards, gloss, done, lang):
     out = []
     for c in cards:
-        if c['lang'] not in TARGETS[lang][1] or c.get('tr', {}).get(lang) or c['id'] in done:
-            continue
         g = [s.split('|') for s in gloss.get(c['id'], [])]
+        n = ORDER.index(lang)
+        gap = GAPS and any(p != [''] and (len(p) <= n or not p[n].strip()) for p in g)
+        if c['lang'] not in TARGETS[lang][1] or (c.get('tr', {}).get(lang) and not gap) or (c['id'] in done and not gap):
+            continue
         out.append({
             'id': c['id'], 'lang': c['lang'], 'sentence': ('' if c['lang'] in ('ja', 'zh') else ' ').join(c['words']),
             'key': c.get('expr', ''), 'tr': refs(c.get('tr')), 'mean': refs(c.get('mean')),
@@ -81,9 +87,11 @@ def good(card, x):
 
 
 def merge(card, glosses, x, lang):
-    card.setdefault('tr', {})[lang] = x['tr']
+    new = not card.get('tr', {}).get(lang)  # 이미 있는 문장 뜻은 그대로 (단어 칸만 채울 때)
+    if new:
+        card.setdefault('tr', {})[lang] = x['tr']
     k = x.get('trKey')
-    if isinstance(k, str) and k and k in x['tr']:
+    if new and isinstance(k, str) and k and k in x['tr']:
         card.setdefault('trKey', {})[lang] = k
     if isinstance(x.get('mean'), str) and x['mean'] and not card.get('mean', {}).get(lang):
         card.setdefault('mean', {})[lang] = x['mean']
@@ -177,12 +185,13 @@ def run(lang, limit=0):
         rest = spread(rest, limit)
     print(f'남은 카드 {left}개 중 {len(rest)}개를 해요. 멈추려면 Ctrl+C')
     used = {'in': 0, 'out': 0, 'think': 0, 'cards': 0}
-    key = getpass.getpass('Gemini API 키 (안 보여요): ').strip()
+    key = (os.environ.get('GEMINI_API_KEY') or getpass.getpass('Gemini API 키 (안 보여요): ')).strip()
     if not key or not key.isascii():
         sys.exit('키가 비었거나 한글이 섞였어요.')
     model = retry(lambda: m.gemini_model(key))
     print('모델:', model)
     prompt = PROMPT.format(name=TARGETS[lang][0])
+    skips = 0
     for i in range(0, len(rest), BATCH):
         batch = rest[i:i + BATCH]
 
@@ -201,7 +210,16 @@ def run(lang, limit=0):
                 raise ValueError('쓸 수 있는 답이 없어요')
             return ok
 
-        ok = retry(ask)
+        try:
+            ok = retry(ask)
+            skips = 0
+        except SystemExit as e:
+            # 키 오류·한도 초과(4xx)는 계속해도 실패만 해요 → 멈춤. 그 밖의 실패는 이 묶음만 건너뛰고 다음 실행 때 다시
+            skips += 1
+            if '요청 실패 4' in str(e) or skips >= 5:
+                raise
+            print('  이 묶음은 건너뛰어요:', str(e)[:120])
+            ok = {}
         used['cards'] += len(batch)
         done.update(ok)
         save(path, json.dumps(done, ensure_ascii=False, indent=1))
@@ -210,13 +228,15 @@ def run(lang, limit=0):
         cost = used['in'] / 1e6 * pin + (used['out'] + used['think']) / 1e6 * pout
         print(f'  {min(i + BATCH, len(rest))}/{len(rest)} (버린 답 {len(batch) - len(ok)}개) '
               f'토큰: 보냄 {used["in"]:,} 받음 {used["out"]:,} 생각 {used["think"]:,} · 약 ${cost:.2f}')
+        if cost > MAX_COST:
+            sys.exit(f'예상보다 돈이 많이 나가서 멈췄어요 (약 ${cost:.2f} > ${MAX_COST}). 여기까지는 저장했어요.')
     per = cost / used['cards']
     print(f'카드 1개당 약 ${per:.5f} → 남은 {left - len(rest)}개면 약 ${per * (left - len(rest)):.2f}')
     print('끝!' + ('' if limit else f' 이제: python3 tools/translate/fill.py {lang} --apply'))
 
 
 if __name__ == '__main__':
-    args = sys.argv[1:]
+    args = [a for a in sys.argv[1:] if a != '--gaps']
     if args == ['--test']:
         test()
     elif args and args[0] in TARGETS:

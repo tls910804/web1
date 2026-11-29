@@ -21,8 +21,8 @@ export function trOf(obj: Record<string, string> | undefined, native: string): s
 export const sentence = (card: Card) => card.words.join(NO_SPACE[card.lang] ? '' : ' ');
 export const clean = (w: string) => w.replace(/^[¡¿\s]+|[.,!?。、！？\s]+$/g, '');
 
-// gloss 한 칸 "ko|en|id|ja|zh|es"의 순서. tools/translate/fill.py의 ORDER와 같아야 해요
-const GLOSS_ORDER = ['ko', 'en', 'id', 'ja', 'zh', 'es'];
+// gloss 한 칸 "ko|en|id|ja|zh|es|fr|de"의 순서. tools/translate/fill.py의 ORDER와 같아야 해요
+const GLOSS_ORDER = ['ko', 'en', 'id', 'ja', 'zh', 'es', 'fr', 'de'];
 
 function glossOf(card: Card, wi: number, native: string) {
   const g = GLOSS[card.id]?.[wi] || '';

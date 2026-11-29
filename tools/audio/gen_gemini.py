@@ -80,11 +80,13 @@ def speak(text, style, voice):
     try:
         res = json.load(urllib.request.urlopen(req, timeout=120))
     except urllib.error.HTTPError as e:
-        raise Stop(f'{e.code} {e.read().decode()[:200]}')
+        # 한도(429)·키·요청 문제(4xx)는 계속 보내도 실패만 해요 → 전체 멈춤. 서버 일시 오류(5xx)는 그 묶음만 건너뜀
+        if e.code < 500: raise Stop(f'{e.code} {e.read().decode()[:200]}')
+        raise SplitFail(f'서버 오류 {e.code}')
     except Exception as e:
-        raise Stop(str(e))
+        raise SplitFail(f'연결 오류 {str(e)[:100]}')
     try: return base64.b64decode(res['candidates'][0]['content']['parts'][0]['inlineData']['data'])
-    except (KeyError, IndexError): raise Stop('소리 없이 돌아옴')
+    except (KeyError, IndexError): raise SplitFail('소리 없이 돌아옴')
 
 def save(pcm, dst):
     pcm = trim(pcm)  # 끝에 붙는 '치지직' 잡음 잘라내기
@@ -125,7 +127,7 @@ try:
       try: got = tts_many(group)
       except SplitFail as e:
         print('  건너뜀:', e); skipped += 1; streak += 1
-        if streak >= 2: raise Stop('자르기가 연속 2번 실패했어요. 같은 문제가 반복되는 것 같아서 호출을 아끼려고 멈춰요')
+        if streak >= 5: raise Stop('묶음이 연속 5번 실패했어요. 서버가 막힌 것 같아서 호출을 아끼려고 멈춰요')
         continue
       streak = 0
       for l, text, kind, style, f in group:
