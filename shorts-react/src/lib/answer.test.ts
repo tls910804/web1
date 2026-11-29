@@ -81,6 +81,10 @@ assert.equal(old.saved[0].wi, -1);
 assert.equal(old.saved[0].step, 0);
 assert.deepEqual(old.notify, { morning: false, evening: false });
 assert.equal(normalize({ log: 'x' } as unknown as Partial<AppState>).log.constructor, Object);
+// 내 언어는 배울 언어 6개 중 하나만: 예전 pt 사용자는 영어로, 배울 언어가 비면 하나 채움
+const pt = normalize({ native: 'pt', learn: ['en'] } as Partial<AppState>);
+assert.equal(pt.native, 'en'); assert.deepEqual(pt.learn, ['ja']);
+assert.equal(normalize({ native: 'ja', learn: ['en'] } as Partial<AppState>).native, 'ja');
 
 // 영상: 단어 수만큼 시간이 있어야 보여줘요
 const vid = (times?: number[]) => ({ words: ['a', 'b'], video: { id: 'x', start: 0, end: 1, times } }) as unknown as Parameters<typeof timed>[0];

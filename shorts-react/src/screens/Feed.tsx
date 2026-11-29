@@ -3,6 +3,8 @@ import { tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { Expr } from '../components/Rows';
+import { TipBox } from '../components/TipBox';
+import { CARDS } from '../data';
 import { WordChips } from '../components/WordChips';
 import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
 import { LEVELS } from '../constants';
@@ -91,7 +93,13 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const activeCats = useMemo(() => cats.filter((c) => catList.includes(c)), [cats, catList]);
   const tabs = useMemo(() => tabList(state), [state]);
   const activeTab = tabs.includes(tab) ? tab : '';
-  const textCards = useMemo(() => feedCards(state, activeCats, activeTab), [state, activeCats, activeTab]);
+  const textCards = useMemo(() => {
+    const l = feedCards(state, activeCats, activeTab);
+    if (!import.meta.env.DEV) return l;
+    // 로컬에서만: 단어 뜻 샘플 카드(en160)를 맨 앞에 (배포한 앱에는 안 나와요)
+    const first = CARDS.filter((c) => c.id === 'en160');
+    return [...first, ...l.filter((c) => c.id !== 'en160')];
+  }, [state, activeCats, activeTab]);
   const vidCards = useMemo(() => videoCards(state), [state]);
   const cards = onlyVideo ? vidCards : textCards;
   const cur: Card | undefined = cards[Math.min(index, Math.max(cards.length - 1, 0))];
@@ -214,7 +222,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
               {onlyVideo && <div className="sh-meta"><span>{tt(c.cat)} · {langName(c.lang)}</span><span>{i + 1} / {cards.length}</span></div>}
               <WordChips card={c} selected={selection?.cardId === c.id ? selection.set : undefined} onWord={(wi) => onWord(c, wi)} spoken={spokenOf(c)} paged={!!c.video} />
               <p className={`tr${state.hideTr ? ' hide' : ''}`}>{trOf(c.tr, state.native)}</p>
-              {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /></>}
+              {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
               {!onlyVideo && <button className="study-btn" onClick={() => startStudy(i)}><i><svg viewBox="0 0 10 10"><path d="M1 0l8.5 5L1 10z" /></svg></i><span><b>{(() => { const n = Math.min(10, cards.slice(i).filter((x) => !x.video).length); return n === 10 ? tt('10문장 공부하기') : tt('{n}문장 공부하기', { n }); })()}</b><small>{tt('듣고 · 빈칸 채우기')}</small></span><svg className="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>}
             </div>
           </article>

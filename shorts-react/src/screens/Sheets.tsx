@@ -9,6 +9,10 @@ import { langTag, sentence, trOf, wordInfo } from '../lib/text';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import type { Card } from '../types';
+import PARTS from '../data/wordParts.json';
+
+// 여러 단어 덩어리를 눌렀을 때 단어마다 뜻 (지금은 한국어 샘플 1장뿐)
+const partsOf = (card: Card, wi: number, native: string) => (native === 'ko' ? (PARTS as unknown as Record<string, Record<string, [string, string][]>>)[card.id]?.[wi] : undefined);
 
 export function WordSheet({ card, wi }: { card: Card; wi: number }) {
   const { state } = useStore();
@@ -16,6 +20,7 @@ export function WordSheet({ card, wi }: { card: Card; wi: number }) {
   const { findSaved, toggleSave } = useActions();
   const info = wordInfo(card, wi, state.native);
   const saved = !!findSaved('w', card, wi);
+  const parts = partsOf(card, wi, state.native);
   return (
     <>
       <Grab />
@@ -24,7 +29,9 @@ export function WordSheet({ card, wi }: { card: Card; wi: number }) {
         <IconButton label={tt('발음 듣기')} style={{ marginLeft: 'auto' }} onClick={() => speak(info.speak, card.lang)}><Icon name="speak" /></IconButton>
       </div>
       <div className="mean">{info.mean || tt('뜻을 아직 적지 않았어요')}</div>
-      <div className="ctx"><b>{tt('이 문장에서')}</b>{sentence(card)} ({trOf(card.tr, state.native)})</div>
+      {parts
+        ? <div className="ctx parts">{parts.map(([w, m]) => <span key={w}><b lang={langTag(card.lang)}>{w}</b>{m}</span>)}</div>
+        : <div className="ctx"><b>{tt('이 문장에서')}</b>{sentence(card)} ({trOf(card.tr, state.native)})</div>}
       <div style={{ display: 'flex', gap: 10 }}>
         <Button kind="dark" style={{ flex: 1 }}
           onClick={() => { closeLayer(); toggleSave('w', card, wi); }}>

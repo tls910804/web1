@@ -1717,3 +1717,14 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .spd-seg button.on{background:var(--blue-soft);color:var(--blue)}
 .spd-cyc{flex:none;min-width:40px;padding:6px 8px;border-radius:999px;background:var(--soft);font:700 12px var(--f-latin);color:var(--ink)}
 .spd-cyc.on{color:var(--blue)}
+/* 표현 아래 "왜 이렇게 말해?" 팁 (시안 35) */
+.tip{margin-top:12px;padding:10px 12px;border-radius:12px;background:#fdf6e3;font-size:calc(13px * var(--fs));line-height:1.55;color:#5b4a1e}
+.tip>b{display:block;font-weight:600}
+.tip p{margin-top:6px}
+.tip.warn{background:#fdecec;color:#8a2c2c}
+.tip.warn>b{font-weight:700}
+.tip.warn .alt{padding:8px 10px;border-radius:10px;background:var(--card);color:var(--ink)}
+/* 단어 시트: 덩어리 안 단어마다 뜻 */
+.ctx.parts{display:flex;flex-wrap:wrap;gap:6px;padding:0;background:none;margin-bottom:10px}
+.ctx.parts span{display:inline-flex;align-items:baseline;gap:5px;padding:6px 10px;border-radius:9px;background:var(--soft);font-size:13px;color:var(--muted)}
+.ctx.parts span b{display:inline;margin:0;font:700 14px var(--f-latin);color:var(--ink)}
