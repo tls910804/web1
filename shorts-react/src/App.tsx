@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { tt } from './i18n';
-import { DAY, FONT_SIZES } from './constants';
+import { FONT_SIZES } from './constants';
 import { Icon } from './components/Icon';
 import { Layer } from './components/Layer';
 import { TAB_SCREENS, TabBar } from './components/TabBar';
@@ -8,7 +8,6 @@ import { Toast } from './components/Toast';
 import { dueNotifications } from './lib/notify';
 import { useActions } from './lib/useActions';
 import { speechOk } from './lib/speech';
-import { dayKey, todayKey } from './lib/text';
 import { streakOf } from './lib/srs';
 import { useStore } from './store';
 import { useUi } from './ui';
@@ -108,11 +107,16 @@ export function App() {
     const t = setTimeout(() => {
       const s = stateRef.current;
       if (!s.onboarded) { go('onboarding'); return; }
-      if (s.streak > 0 && s.lastReview && s.lastReview !== todayKey() && s.lastReview !== dayKey(Date.now() - DAY) && !streakOf(s.log)) {
+      // 연속 일수는 공부 기록(streakOf) 하나로 세요. state.streak은 "지난번 열었을 때의 연속 일수"로만 써서 끊김을 알아채요
+      const now = streakOf(s.log);
+      if (s.streak > 0 && !now) {
         setStreakWas(s.streak);
         set({ best: Math.max(s.best || 0, s.streak), streak: 0 });
         go('streak');
-      } else go('feed');
+      } else {
+        if (now !== s.streak) set({ streak: now, best: Math.max(s.best || 0, now) });
+        go('feed');
+      }
       const notified = dueNotifications(stateRef.current);
       if (notified) set({ notified });
     }, 1100);

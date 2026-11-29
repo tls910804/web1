@@ -7,6 +7,7 @@ import { CARDS } from '../data';
 import { rateResult } from '../lib/srs';
 import { clean, langTag, sentence, trOf, wordInfo, langName } from '../lib/text';
 import { useStore } from '../store';
+import { SpeedCycle, SpeedSeg } from '../components/SpeedSeg';
 import { useUi } from '../ui';
 import type { Card, SavedItem } from '../types';
 
@@ -227,7 +228,7 @@ export function Exercise({ kind, item, onDone, onSkip, practice }: { kind: ExKin
           <div className="rcard ex ex-dict">
             <span className="rc-chip">{tt('듣고 받아쓰기')} · {langName(c.lang)}</span>
             <button className="ex-play" aria-label={tt('발음 듣기')} onClick={() => speak(sentence(c), c.lang)}><Icon name="speak" /></button>
-            <button className="ex-slow" onClick={() => speak(sentence(c), c.lang, { rate: 0.7 })}>{tt('느리게 듣기')}</button>
+            <SpeedSeg play={(v) => speak(sentence(c), c.lang, { speed: v })} />
           </div>
           <p className="ex-cap">{tt('들은 문장을 그대로 써 보세요')}</p>
           <textarea className="ex-input" value={text} disabled={res !== null} lang={langTag(c.lang)} rows={3}
@@ -289,6 +290,7 @@ export function Exercise({ kind, item, onDone, onSkip, practice }: { kind: ExKin
                 ? <button className="ex-pill" disabled={shown} onClick={() => { setShown(true); setText(''); input.current?.focus(); }}>{tt('정답 보기')}</button>
                 : <button className="ex-pill" onClick={() => { setHint(true); if (!norm(answer, c.lang).startsWith(norm(text, c.lang)) || text.length < nHint) setText(answer.slice(0, nHint)); input.current?.focus(); }}>{tt('힌트 보기')}</button>}
               <button className="ex-pill" aria-label={tt('발음 듣기')} onClick={() => { speak(sentence(c), c.lang); input.current?.focus(); }}><Icon name="speak" />{tt('듣기')}</button>
+              <SpeedCycle play={(v) => speak(sentence(c), c.lang, { speed: v })} />
               {!hint && !miss && !tried && <span className="ex-meta">{NO_SPACE[c.lang] ? '' : `${tt('{n}단어', { n: words })} · `}{tt('{n}글자', { n: answer.replace(/\s/g, '').length })}</span>}
               <button className="lnk ex-skip" onClick={giveUp}>{tt('건너뛰기')}</button>
             </div>

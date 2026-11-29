@@ -9,6 +9,7 @@ import { useActions } from '../lib/useActions';
 import { clean, langTag, sentence, trOf, langName } from '../lib/text';
 import { streakOf } from '../lib/srs';
 import { useStore } from '../store';
+import { SpeedSeg } from '../components/SpeedSeg';
 import { useUi } from '../ui';
 import { BlankNote, KoLine, alike, altOf, ding, findMiss, join, norm, visLen } from './Exercise';
 import READINGS from '../data/readings.json';
@@ -145,8 +146,8 @@ export function Study() {
         </div>
         {phase === 'result' && (
           <div className="st-acts">
-            <button onClick={() => speak(sentence(c), c.lang, { rate: 0.7 })}><Icon name="clock" />{tt('천천히')}</button>
-            <button onClick={() => speak(sentence(c), c.lang)}><Icon name="speak" />{tt('다시 듣기')}</button>
+                        <button onClick={() => speak(sentence(c), c.lang)}><Icon name="speak" />{tt('다시 듣기')}</button>
+            <SpeedSeg play={(v) => speak(sentence(c), c.lang, { speed: v })} />
             <button className="go" onClick={next}>
               <i key={`${c.id}-${paused}-${round}`} style={{ animationDuration: `${nextMs(c)}ms`, animationPlayState: paused ? 'paused' : 'running' }} />
               <svg viewBox="0 0 10 10"><path d="M1 0l8.5 5L1 10z" /></svg>{tt('다음')}

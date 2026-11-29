@@ -1706,3 +1706,14 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .cs-fix .cs-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
 .cs-fix .cs-acts button{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:14px;background:rgba(255,255,255,.1);font-size:12.5px;font-weight:500;color:inherit}
 .cs-fix .cs-acts .play,.cs-one .play{width:9px;height:9px;fill:currentColor}
+/* AI 전화: 통화 중 속도 버튼 (앱 전체 듣기 속도와 같은 값) */
+.cl-spd{position:relative;width:44px;display:flex;justify-content:center}
+.cl-spd>button{min-width:40px;height:28px;padding:0 8px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font:700 12px var(--f-latin)}
+.cl-spd>button.on{background:#fff;color:#1b1d21}
+.cl-spd .spd-pop{left:0;right:auto;top:40px;transform:none;z-index:20}
+/* 듣기 속도 고르기 (공부하기·받아쓰기·복습) */
+.spd-seg{display:inline-flex;gap:2px;padding:3px;border-radius:10px;background:var(--card);border:1px solid var(--line);flex:none}
+.spd-seg button{padding:5px 9px;border-radius:8px;font:700 12px var(--f-latin);color:var(--muted)}
+.spd-seg button.on{background:var(--blue-soft);color:var(--blue)}
+.spd-cyc{flex:none;min-width:40px;padding:6px 8px;border-radius:999px;background:var(--soft);font:700 12px var(--f-latin);color:var(--ink)}
+.spd-cyc.on{color:var(--blue)}

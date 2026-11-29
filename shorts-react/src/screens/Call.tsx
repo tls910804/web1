@@ -5,6 +5,9 @@ import { CARDS } from '../data';
 import { playSrc, setAudioMode, stopAudio } from '../lib/audio';
 import { speechOk } from '../lib/speech';
 import { useUi } from '../ui';
+import { useStore } from '../store';
+
+const SPEEDS = [[1, '보통'], [0.8, '조금 느리게'], [0.6, '느리게']] as const;
 import { useActions } from '../lib/useActions';
 import type { Card } from '../types';
 import { CONTENT } from '../lib/content';
@@ -17,7 +20,7 @@ type Turn = { ai: string; ko: string; replies: { en: string; ko: string }[] };
 type Scene = { id: string; title: string; who: string; role: string; group: string; sub: string; voice: string; mission: string[]; missionKo: string[]; level: string; mins: number; turns: Turn[] };
 const SCENES = (CONTENT.calls ?? CALLS) as Scene[]; // 예전에 받아 둔 내용엔 대본이 없을 수 있어요
 // 더 보기에서 바꾸는 통화 설정 (이 기기에만 저장)
-type Opts = { hideKo: boolean; slow: boolean; hint: boolean; mins: 3 | 5; ring: boolean; ringH: number; ringDays: number[] };
+type Opts = { hideKo: boolean; hint: boolean; mins: 3 | 5; ring: boolean; ringH: number; ringDays: number[] };
 const OPT_KEY = 'call-opts';
 const DAY_KEY = 'call-today';
 const today = () => new Date().toDateString();
@@ -29,7 +32,7 @@ const DONE_KEY = 'call-done';
 const doneScenes = (): string[] => { try { return JSON.parse(localStorage.getItem(DONE_KEY) || '[]'); } catch { return []; } };
 const markDone = (id: string) => { try { localStorage.setItem(DONE_KEY, JSON.stringify([...new Set([...doneScenes(), id])])); } catch { /* 표시만 못 함 */ } };
 const bumpCall = () => { try { localStorage.setItem(DAY_KEY, JSON.stringify({ d: today(), n: callsToday() + 1 })); } catch { /* 못 세도 통화는 됨 */ } };
-const DEF: Opts = { hideKo: false, slow: false, hint: false, mins: 3, ring: false, ringH: 20, ringDays: [1, 2, 3, 4, 5] };
+const DEF: Opts = { hideKo: false, hint: false, mins: 3, ring: false, ringH: 20, ringDays: [1, 2, 3, 4, 5] };
 const loadOpts = (): Opts => { try { return { ...DEF, ...JSON.parse(localStorage.getItem(OPT_KEY) || '{}') }; } catch { return DEF; } };
 // 깜짝 전화 (시안 G): 서버 없이 동작해서, 정한 요일·시각이 지난 뒤 앱을 열어 두면 하루 한 번 전화가 와요
 const RANG_KEY = 'call-rang';
@@ -110,6 +113,7 @@ type Line = { who: 'ai' | 'me'; en: string; ko?: string; audio?: string; /* AI �
 const hm = (t: number) => new Date(t).toLocaleTimeString(uiLang(), { hour: 'numeric', minute: '2-digit' });
 
 export function Call() {
+  const { state, set } = useStore();
   const [scene, setScene] = useState<Scene>(SCENES[0]);
   const [live, setLive] = useState(false);
   const [done, setDone] = useState<{ lines: Line[]; secs: number } | null>(null);
@@ -173,7 +177,7 @@ export function Call() {
               </button>
               <div className="co">
                 <span className="tx"><b>{tt('말하는 속도')}</b><small>{tt('Samantha가 말하는 빠르기')}</small></span>
-                <span className="co-seg">{([[false, '보통'], [true, '천천히']] as const).map(([v, t]) => <button key={t} className={opts.slow === v ? 'on' : ''} onClick={() => setOpts({ slow: v })}>{tt(t)}</button>)}</span>
+                <span className="co-seg">{SPEEDS.map(([v]) => <button key={v} className={state.speed === v ? 'on' : ''} onClick={() => set({ speed: v })}>{v}×</button>)}</span>
               </div>
               <div className="co">
                 <span className="tx"><b>{tt('통화 시간')}</b><small>{tt('시간이 다 되면 통화가 끝나요')}</small></span>
@@ -285,6 +289,9 @@ function Slide({ label, onGo }: { label: string; onGo: () => void }) {
 function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines: Line[], secs: number) => void }) {
   const LIMIT = opts.mins * 60;
   const { speak } = useUi();
+  const { state, set } = useStore();
+  const spd = state.speed;
+  const [spdOpen, setSpdOpen] = useState(false);
   const [k, setK] = useState(0);
   const [lines, setLines] = useState<Line[]>([]);
   const [left, setLeft] = useState(LIMIT);
@@ -324,9 +331,9 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
     const o = aiNext.current; aiNext.current = null;
     const en = o?.en ?? turn.ai;
     setLines((l) => [...l, { who: 'ai', en, ko: o?.ko ?? turn.ko, audio: o?.audio, turn: k, at: Date.now() }]);
-    if (o) playSrc(o.audio, opts.slow ? 0.7 : 1);
-    else speak(turn.ai, 'en', { quiet: true, rate: opts.slow ? 0.7 : undefined }); // 첫인사·실패 시 대본: 미리 만든 음성 파일
-    const n = en.split(' ').length, ms = talkMs(en) * (opts.slow ? 1.45 : 1);
+    if (o) playSrc(o.audio, spd);
+    else speak(turn.ai, 'en', { quiet: true }); // 첫인사·실패 시 대본: 미리 만든 음성 파일
+    const n = en.split(' ').length, ms = talkMs(en) / spd;
     setReveal(0);
     const iv = setInterval(() => setReveal((r) => Math.min(n, r + 1)), ms / n);
     const t = setTimeout(() => { clearInterval(iv); setReveal(n); setPhase('me'); setHelp(opts.hint); setSay(''); setHeard(''); heardRef.current = ''; if (asked.current && !typing && !IOS) listen(); }, ms + 300); // 아이폰은 누른 순간에만 말 인식을 허락해서 자동으로 듣지 않아요(마이크 버튼)
@@ -355,8 +362,8 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
         if (k + 1 < scene.turns.length) { aiNext.current = r; next(); return; }
         // 마지막: 작별 인사를 듣고 끊어요
         setLines((l) => [...l, { who: 'ai', en: r.en, ko: r.ko, audio: r.audio, turn: k, at: Date.now() }]);
-        playSrc(r.audio, opts.slow ? 0.7 : 1);
-        setTimeout(finish, talkMs(r.en) * (opts.slow ? 1.45 : 1) + 500);
+        playSrc(r.audio, spd);
+        setTimeout(finish, talkMs(r.en) / spd + 500);
       });
     } else setTimeout(next, 1400);
   };
@@ -402,7 +409,17 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
   return (
     <section className="screen call-live">
       <div className="cl-head">
-        <span className="sp" />
+        <div className="cl-spd">
+          <button className={spd < 1 ? 'on' : ''} aria-label={tt('듣기 속도')} aria-expanded={spdOpen} onClick={() => setSpdOpen(!spdOpen)}>{spd}×</button>
+          {spdOpen && (
+            <div className="spd-pop" role="menu">
+              <b>{tt('듣기 속도')}</b>
+              {SPEEDS.map(([v, n]) => (
+                <button key={v} role="menuitemradio" aria-checked={spd === v} className={spd === v ? 'on' : ''} onClick={() => { set({ speed: v }); setSpdOpen(false); }}><i>{v}×</i>{tt(n)}</button>
+              ))}
+            </div>
+          )}
+        </div>
         <div><small className={left <= 30 ? 'warn' : ''}>{phase === 'ring' ? tt('연결 중…') : mmss(left)}</small><b>{scene.who}</b></div>
         <button className={`ko${hideKo ? ' off' : ''}`} aria-label={hideKo ? tt('번역 보이기') : tt('번역 가리기')} onClick={() => { setHideKo(!hideKo); setPeek([]); }}><Icon name={hideKo ? 'eyeOff' : 'eye'} /></button>
       </div>

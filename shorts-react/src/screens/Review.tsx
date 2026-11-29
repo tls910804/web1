@@ -10,6 +10,7 @@ import { useActions } from '../lib/useActions';
 import { dayKey, langTag, sentence, startOfDay, trOf, wordInfo, langName } from '../lib/text';
 import { Exercise, exKind } from './Exercise';
 import { useStore } from '../store';
+import { SpeedCycle } from '../components/SpeedSeg';
 import { useUi } from '../ui';
 import type { SavedItem } from '../types';
 import { ShareSheet } from './Share';
@@ -84,7 +85,7 @@ export function Review() {
           </div>
           <div className="rc-rail" onClick={(e) => e.stopPropagation()}>
             <button aria-label={tt('발음 듣기')} onClick={() => speak(sentence(c), c.lang)}><Icon name="speak" /></button>
-            <button aria-label={tt('느리게 듣기')} onClick={() => speak(sentence(c), c.lang, { rate: 0.7 })}><Icon name="clock" /></button>
+            <SpeedCycle play={(v) => speak(sentence(c), c.lang, { speed: v })} />
           </div>
         </div>
       </div>
