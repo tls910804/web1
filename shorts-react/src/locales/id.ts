@@ -1,5 +1,10 @@
 // 화면 문구 id (en.ts와 같은 키). 없는 문구는 영어로 보여요 (i18n.ts)
 export const id: Record<string, string> = {
+  "오늘 배운 표현으로 대답해 봐요": "Jawab pakai ungkapan yang kamu pelajari hari ini",
+  "카드 설정": "Pengaturan kartu",
+  "문장을 눌러야 번역이 보여요": "Ketuk kalimat untuk melihat terjemahan",
+  "문장 묶음 공부하기": "Belajar satu set kalimat",
+  "시작": "Mulai",
   " — 철자가 {n}글자 달라요": " — beda {n} huruf",
   "'다시'를 {w}번 이상 받은 문장 · 약 {m}분": "Kalimat yang ditandai 'Lagi' {w}+ kali · sekitar {m} menit",
   "'이미 알아요' 문장 다시 보기": "Tampilkan lagi kalimat 'Sudah tahu'",
@@ -833,4 +838,15 @@ export const id: Record<string, string> = {
   "잘 통했어요!": "Lancar sekali!",
   "처음이라면": "Pertama kali?",
   "펼치기": "Buka",
+  "조심해서 쓰세요": "Hati-hati memakainya",
+  "대신": "Sebagai gantinya",
+  "써 볼 표현": "Ungkapan untuk dicoba",
+  "{who}가 천천히 한 번 더 말해 줄게요": "{who} akan mengulanginya pelan-pelan",
+  "첫 단어 힌트: {w} ___ · 키보드로 써도 돼요": "Petunjuk: {w} ___ · Boleh juga diketik",
+  "이번엔 넘어갈게요. 통화 뒤 다듬기에서 다시 볼 수 있어요": "Kita lanjut dulu. Bisa diulas setelah panggilan",
+  "오늘 통화 {n}번을 다 했어요": "Jatah {n} panggilan hari ini sudah habis",
+  "내일 0시에 다시 {n}번 열려요": "Besok jam 00.00 dibuka lagi {n} kali",
+  "배울래요 복습하기": "Ulangi kalimat tersimpan",
+  "단어장 공부하기": "Belajar kosakata",
+  "기다리지 않고 더 통화하려면 프리미엄": "Mau telepon lagi tanpa menunggu? Premium",
 };

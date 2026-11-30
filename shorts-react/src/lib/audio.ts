@@ -87,19 +87,20 @@ export function playSrc(src: string, rate = 1) {
 }
 
 export function playAudio(text: string, lang: string, rate: number, repeat = 1): boolean {
-  const slow = rate < 1;
+  // 0.6배는 Edge로 천천히 읽은 파일(.slow)이 있으면 그걸 그대로 틀어요 (늘린 소리는 끊겨 들려서). 0.8배는 보통 파일을 늘려요
   const e = manifest?.[`${lang}|${text}`];
+  const slowFile = rate <= 0.65 && !!e?.s;
   if (!e) return false;
   stopAudio();
   const my = token;
-  const url = `${base}${e.f}${slow && e.s ? '.slow' : ''}.m4a`;
+  const url = `${base}${e.f}${slowFile ? '.slow' : ''}.m4a`;
   let left = repeat;
   const play = () => {
     const a = getPlayer();
     ctx?.resume().catch(() => {}); // 앱을 다시 열었을 때 멈춰 있으면 깨워요 (안 깨우면 소리가 안 나요)
     a.src = url;
     // 느린 파일이 따로 없으면 보통 파일을 느리게(음높이는 그대로). 사파리는 src를 바꾸면 속도를 default로 되돌려요
-    a.defaultPlaybackRate = a.playbackRate = slow && !e.s ? rate : 1;
+    a.defaultPlaybackRate = a.playbackRate = slowFile ? 1 : rate;
     current = a;
     a.onended = () => { if (token === my && --left > 0) setTimeout(play, 350); };
     a.play().catch(() => { /* 자동 재생이 막힌 경우는 조용히 넘어간다 */ });

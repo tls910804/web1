@@ -1,5 +1,10 @@
 // 화면 문구 es (en.ts와 같은 키). 없는 문구는 영어로 보여요 (i18n.ts)
 export const es: Record<string, string> = {
+  "오늘 배운 표현으로 대답해 봐요": "Responde con lo que aprendiste hoy",
+  "카드 설정": "Ajustes de tarjeta",
+  "문장을 눌러야 번역이 보여요": "Toca la frase para ver la traducción",
+  "문장 묶음 공부하기": "Estudiar un grupo de frases",
+  "시작": "Empezar",
   " — 철자가 {n}글자 달라요": " — {n} letras de diferencia",
   "'다시'를 {w}번 이상 받은 문장 · 약 {m}분": "Frases marcadas 'Otra vez' {w}+ veces · unos {m} min",
   "'이미 알아요' 문장 다시 보기": "Volver a mostrar las frases 'Ya lo sé'",
@@ -833,4 +838,15 @@ export const es: Record<string, string> = {
   "잘 통했어요!": "¡Salió bien!",
   "처음이라면": "¿Primera vez?",
   "펼치기": "Mostrar",
+  "조심해서 쓰세요": "Úsalo con cuidado",
+  "대신": "Mejor di",
+  "써 볼 표현": "Frases para probar",
+  "{who}가 천천히 한 번 더 말해 줄게요": "{who} lo repetirá más despacio",
+  "첫 단어 힌트: {w} ___ · 키보드로 써도 돼요": "Pista: {w} ___ · También puedes escribir",
+  "이번엔 넘어갈게요. 통화 뒤 다듬기에서 다시 볼 수 있어요": "Seguimos. Podrás repasarlo después de la llamada",
+  "오늘 통화 {n}번을 다 했어요": "Ya usaste tus {n} llamadas de hoy",
+  "내일 0시에 다시 {n}번 열려요": "Mañana a medianoche tendrás {n} más",
+  "배울래요 복습하기": "Repasar frases guardadas",
+  "단어장 공부하기": "Estudiar vocabulario",
+  "기다리지 않고 더 통화하려면 프리미엄": "Llama más sin esperar con Premium",
 };

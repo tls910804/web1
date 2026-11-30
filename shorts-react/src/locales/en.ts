@@ -1,5 +1,10 @@
 // 영어 화면 문구. 키는 한국어 원문 (i18n.ts 참고)
 export const en: Record<string, string> = {
+  "오늘 배운 표현으로 대답해 봐요": "Answer with what you learned today",
+  "카드 설정": "Card settings",
+  "문장을 눌러야 번역이 보여요": "Tap the sentence to see the translation",
+  "문장 묶음 공부하기": "Study a sentence set",
+  "시작": "Start",
   " — 철자가 {n}글자 달라요": " — {n} letters off",
   "'다시'를 {w}번 이상 받은 문장 · 약 {m}분": "Sentences marked 'Again' {w}+ times · about {m} min",
   "'이미 알아요' 문장 다시 보기": "Show 'Already know' sentences again",
@@ -833,4 +838,15 @@ export const en: Record<string, string> = {
   "잘 통했어요!": "That went well!",
   "처음이라면": "First time?",
   "펼치기": "Show",
+  "조심해서 쓰세요": "Use with care",
+  "대신": "Instead",
+  "써 볼 표현": "Phrases to try",
+  "{who}가 천천히 한 번 더 말해 줄게요": "{who} will say it again, slowly",
+  "첫 단어 힌트: {w} ___ · 키보드로 써도 돼요": "Hint: {w} ___ · You can also type",
+  "이번엔 넘어갈게요. 통화 뒤 다듬기에서 다시 볼 수 있어요": "Let's move on. You can review it after the call",
+  "오늘 통화 {n}번을 다 했어요": "You've used all {n} calls today",
+  "내일 0시에 다시 {n}번 열려요": "{n} more open at midnight",
+  "배울래요 복습하기": "Review saved sentences",
+  "단어장 공부하기": "Study vocabulary",
+  "기다리지 않고 더 통화하려면 프리미엄": "Call more without waiting with Premium",
 };

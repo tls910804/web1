@@ -1,7 +1,8 @@
-"""카드 앞면 "왜 이렇게 말해?" 팁을 Gemini로 만들어요 (시안 35). 결과는 out_ko.json에만 저장해요.
+"""카드 앞면 "왜 이렇게 말해?" 팁을 Gemini로 만들어요 (시안 35). 결과는 out_<내 언어>.json에만 저장해요.
 
 실행:  python3 tools/tips/gen_tips.py 30         (언어별로 골고루 30개 샘플)
        python3 tools/tips/gen_tips.py en,id      (그 언어 카드 전부. 다시 실행하면 안 된 것만 이어서)
+       TIP_NATIVE=en python3 tools/tips/gen_tips.py all   (영어 사용자용 팁, 영어 카드 빼고 전부)
        python3 tools/tips/gen_tips.py --test
 팁이 필요한 표현(관용·말투·문화·자주 틀림)에만 팁을 쓰고, 나머지는 빈 팁으로 둬요.
 키 오류·한도 초과(4xx)는 바로 멈추고, 그 밖의 실패는 그 묶음만 건너뛰어요(다음 실행 때 다시).
@@ -13,30 +14,40 @@ import compare as m  # 요청·응답 해석·모델 찾기 재사용
 import fill  # retry·save 재사용
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, 'out_ko.json')
-LANGS = ['en', 'ja', 'zh', 'es', 'id']  # 한국어 사용자가 배우는 언어
+NATIVE = os.environ.get('TIP_NATIVE', 'ko')  # 팁을 읽을 사람의 언어
+NAMES = {'ko': ('Korean', 'natural, plain Korean (해요체)', 'max 20 Korean characters'),
+         'en': ('English', 'natural, plain, friendly English', 'max 6 words'),
+         'ja': ('Japanese', 'natural, plain Japanese (です・ます)', 'max 20 Japanese characters'),
+         'zh': ('Simplified Chinese', 'natural, plain Simplified Chinese', 'max 16 Chinese characters'),
+         'es': ('Spanish', 'natural, plain, friendly Spanish (tú)', 'max 6 words'),
+         'id': ('Indonesian', 'natural, plain, friendly Indonesian', 'max 6 words')}
+OUT = os.path.join(HERE, f'out_{NATIVE}.json')
+LANGS = [l for l in ['en', 'ko', 'ja', 'zh', 'es', 'id'] if l != NATIVE]  # 이 사람이 배우는 언어
 BATCH = 25  # 작게 보내야 답이 꼼꼼해요 (글 모델은 음성처럼 하루 100번 한도가 아니에요)
 MAX_COST = float(os.environ.get('MAX_COST', '5'))  # 자리 비울 때 돈이 예상보다 많이 나가면 멈춰요 (달러)
 FIELDS = ['category', 'short', 'origin', 'feel', 'warn', 'instead']
 
-PROMPT = """You decide whether a phrase needs a short tip for Korean learners, and write it in natural, plain Korean (해요체).
-For each card (a sentence in "lang", its key phrase "key", Korean meaning) pick ONE category:
+PROMPT = """You decide whether a phrase needs a short tip for NAME-speaking learners, and write it in STYLE.
+For each card (a sentence in "lang", its key phrase "key", and their NAME meanings) pick ONE category:
  "idiom"    - the meaning cannot be guessed from the words (figurative, phrasal verb with a non-literal meaning, set expression)
  "register" - politeness/casualness really matters: fine with friends but rude or odd with strangers/boss, or the reverse
- "culture"  - it carries a custom or way of thinking of that culture that Koreans would not expect
- "mistake"  - Koreans often get it wrong because a direct translation from Korean sounds unnatural or means something else
+ "culture"  - it carries a custom or way of thinking of that culture that NAME speakers would not expect
+ "mistake"  - NAME speakers often get it wrong because a direct translation from NAME sounds unnatural or means something else
+              (false friends, look-alike words or characters with a different meaning count here)
  "none"     - an ordinary phrase whose meaning is clear from its words. Most everyday phrases are "none".
 Be strict: when in doubt choose "none". Expect roughly one card in three to need a tip.
 Return ONLY a JSON array, same order, one object per card:
 {"id": card id, "category": one of the five,
- "short": "" if none; else the main point in one line, max 20 Korean characters,
+ "short": "" if none; else the main point in one line, SHORTMAX,
  "origin": "" unless category is idiom AND you are sure of the real origin; 1 short sentence. Never invent or guess.
  "feel": "" if none; else 1-2 short sentences: who uses it, in what situation, what to say instead in formal settings,
  "warn": "" unless it can truly sound rude, offensive or insulting to the listener. Casual is NOT rude. 1 short sentence,
  "instead": "" unless warn is set; then 1 safer alternative in the original language}
 
+Write every text field in NAME, except "instead" (original language). Do not mention Korea or Korean unless NAME is Korean.
+
 Cards:
-"""
+""".replace('NAME', NAMES[NATIVE][0]).replace('STYLE', NAMES[NATIVE][1]).replace('SHORTMAX', NAMES[NATIVE][2])
 _S = {'type': 'STRING'}
 SCHEMA = {'type': 'ARRAY', 'items': {'type': 'OBJECT', 'required': ['id'] + FIELDS,
           'properties': {**{k: _S for k in ['id'] + FIELDS},
@@ -54,7 +65,7 @@ def sample(cards, n):
 
 def brief(c):
     return {'id': c['id'], 'lang': c['lang'], 'sentence': ('' if c['lang'] in ('ja', 'zh') else ' ').join(c['words']),
-            'key': c['expr'], 'ko': c.get('tr', {}).get('ko', ''), 'keyKo': c.get('mean', {}).get('ko', '')}
+            'key': c['expr'], 'meaning': c.get('tr', {}).get(NATIVE, ''), 'keyMeaning': c.get('mean', {}).get(NATIVE, '')}
 
 
 def good(x, ids):
@@ -140,8 +151,8 @@ if __name__ == '__main__':
         test()
     elif a and a[0].isdigit():
         run(sample(json.load(open(os.path.join(m.DATA, 'cards.json'))), int(a[0])), '샘플')
-    elif a and all(l in LANGS for l in a[0].split(',')):
-        ls = a[0].split(',')
+    elif a and (a[0] == 'all' or all(l in LANGS for l in a[0].split(','))):
+        ls = LANGS if a[0] == 'all' else a[0].split(',')
         run([c for c in json.load(open(os.path.join(m.DATA, 'cards.json'))) if c['lang'] in ls and c.get('expr')], '+'.join(ls))
     else:
         sys.exit(__doc__)

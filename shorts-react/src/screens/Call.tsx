@@ -122,7 +122,7 @@ export function Call() {
   const [showMission, setShowMission] = useState(false); // 써 볼 표현은 강요하지 않아요: 접어 두고 원할 때만
   const [opts, setOpts0] = useState<Opts>(loadOpts);
   const setOpts = (p: Partial<Opts>) => setOpts0((o) => { const n = { ...o, ...p }; try { localStorage.setItem(OPT_KEY, JSON.stringify(n)); } catch { /* 저장 못 해도 이번엔 적용 */ } return n; });
-  const { speak } = useUi();
+  const { speak, go } = useUi();
   const { logAct } = useActions();
   const call = () => { bumpCall(); logAct('c'); setLive(true); };
   const leftCalls = Math.max(0, FREE_CALLS - callsToday());
@@ -159,7 +159,16 @@ export function Call() {
             <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8" /></svg></span>{tt('통화 설정')}
           </button>
         </div>
-        <Slide label={tt('밀어서 받기')} onGo={call} />
+        {leftCalls > 0 ? <Slide label={tt('밀어서 받기')} onGo={call} /> : (
+          // 무료 통화를 다 쓰면 그냥 막지 않고, 다시 열리는 때와 통화 없이 할 공부를 보여 줘요
+          <div className="ch-limit">
+            <b>{tt('오늘 통화 {n}번을 다 했어요', { n: FREE_CALLS })}</b>
+            <small>{tt('내일 0시에 다시 {n}번 열려요', { n: FREE_CALLS })}</small>
+            <button onClick={() => go('saved')}><span>{tt('배울래요 복습하기')}</span><i>›</i></button>
+            <button onClick={() => go('vocab')}><span>{tt('단어장 공부하기')}</span><i>›</i></button>
+            <button className="pro" onClick={() => go('settings')}>{tt('기다리지 않고 더 통화하려면 프리미엄')} ›</button>
+          </div>
+        )}
       </div>
       {more && (
         <div className="ch-sheet" onClick={() => setMore(false)}>
@@ -250,12 +259,14 @@ export function SurpriseCall() {
       <div className="sc-card">
         <div className="sc-top">
           <i className="sc-av">S</i>
-          <span><b>Samantha · {tt('문장 쇼츠')}</b><small>{tt('깜짝 전화가 왔어요 📞 오늘 배운 표현 써 볼까요?')}</small></span>
+          <span><small>{tt('깜짝 전화')} · {tt('{n}분', { n: SCENES[0].mins })}</small><b>Samantha</b></span>
+          <button className="no" aria-label={tt('나중에')} onClick={() => close(false)}><Icon name="close" /></button>
+          <button className="yes" aria-label={tt('받기')} onClick={() => close(true)}><Icon name="phone" /></button>
         </div>
-        <div className="sc-btns">
-          <button className="no" onClick={() => close(false)}>{tt('나중에')}</button>
-          <button className="yes" onClick={() => close(true)}>{tt('받기')}</button>
-        </div>
+        {SCENES[0].mission.length > 0 && <div className="sc-ex">
+          <small>{tt('오늘 배운 표현으로 대답해 봐요')}</small>
+          <div>{SCENES[0].mission.slice(0, 2).map((m) => <span key={m} lang="en">{m}</span>)}</div>
+        </div>}
       </div>
     </div>
   );
@@ -303,6 +314,8 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
   useEffect(() => () => setAudioMode('playback'), []); // 통화가 끝나면 재생 전용 모드로(카드 '딱' 소리 방지)
   const [say, setSay] = useState('');
   const [help, setHelp] = useState(false);
+  const [hit, setHit] = useState<number[]>([]); // 써 볼 표현 중 말한 것 (통화 위 칩에 ✓)
+  const misses = useRef(0); // 이번 차례에 못 알아들은 횟수 (3단계 도움)
   const [hideKo, setHideKo] = useState(opts.hideKo);
   const [peek, setPeek] = useState<number[]>([]); // 가린 상태에서 하나씩 눌러 본 뜻
   const [practice, setPractice] = useState<{ en: string; ko: string } | null>(null); // 고른 대답을 따라 말해 보는 중
@@ -336,7 +349,7 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
     const n = en.split(' ').length, ms = talkMs(en) / spd;
     setReveal(0);
     const iv = setInterval(() => setReveal((r) => Math.min(n, r + 1)), ms / n);
-    const t = setTimeout(() => { clearInterval(iv); setReveal(n); setPhase('me'); setHelp(opts.hint); setSay(''); setHeard(''); heardRef.current = ''; if (asked.current && !typing && !IOS) listen(); }, ms + 300); // 아이폰은 누른 순간에만 말 인식을 허락해서 자동으로 듣지 않아요(마이크 버튼)
+    const t = setTimeout(() => { clearInterval(iv); setReveal(n); setPhase('me'); setHelp(opts.hint); misses.current = 0; setSay(''); setHeard(''); heardRef.current = ''; if (asked.current && !typing && !IOS) listen(); }, ms + 300); // 아이폰은 누른 순간에만 말 인식을 허락해서 자동으로 듣지 않아요(마이크 버튼)
     return () => { clearInterval(iv); clearTimeout(t); };
   }, [phase, k]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -345,6 +358,8 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
     setListening(false);
     if (!said.trim()) return;
     const good = how !== 'picked' && turn.replies.some((r) => closeness(said, r.en) >= 0.5);
+    // 고른 대답이 아니라 직접 말하거나 쓴 문장에 써 볼 표현이 들어 있으면 ✓
+    if (how !== 'picked') setHit((h) => [...h, ...scene.mission.map((m, i) => (closeness(said, m) >= 0.8 && !h.includes(i) ? i : -1)).filter((i) => i >= 0)]);
     setLines((l) => [...l, { who: 'me', en: said.trim(), good, how, turn: k, at: Date.now() }]);
     setHeard(''); heardRef.current = ''; setPractice(null); setTyped('');
     setPhase('check');
@@ -389,14 +404,30 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
     r.onerror = (e) => {
       setListening(false);
       if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') { setMicErr(e.error); setTyping(true); }
-      else if (e.error === 'no-speech') setSay(tt('아무 말도 안 들렸어요. 마이크를 눌러 다시 말해 보세요'));
+      else if (e.error === 'no-speech') stuck();
       else if (e.error === 'network') setSay(tt('말 인식에 인터넷 연결이 필요해요'));
       else if (e.error !== 'aborted') setSay(tt('말을 알아듣지 못했어요 ({e})', { e: e.error }));
     };
     rec.current = r;
     try { r.start(); setListening(true); setSay(''); } catch { setListening(false); }
   };
-  const send = () => { rec.current?.stop(); setTimeout(() => answer(heardRef.current), 250); };
+  // 못 알아들었을 때 조금씩만 도와요: 1번째는 상대가 천천히 다시 말해 주고, 2번째는 첫 단어 힌트와 키보드, 3번째는 넘어가요(통화 뒤 다듬기에 남아요)
+  const stuck = () => {
+    misses.current += 1;
+    const ai = linesRef.current[linesRef.current.map((l) => l.who).lastIndexOf('ai')];
+    const first = turn.replies[0]?.en ?? '';
+    if (misses.current === 1) {
+      setSay(tt('{who}가 천천히 한 번 더 말해 줄게요', { who: scene.who }));
+      if (ai) { if (ai.audio) playSrc(ai.audio, 0.8); else speak(ai.en, 'en', { speed: 0.8 }); }
+    } else if (misses.current === 2) {
+      setSay(tt('첫 단어 힌트: {w} ___ · 키보드로 써도 돼요', { w: first.split(' ')[0] }));
+      setTyping(true);
+    } else if (first) {
+      setSay(tt('이번엔 넘어갈게요. 통화 뒤 다듬기에서 다시 볼 수 있어요'));
+      answer(first, 'picked');
+    }
+  };
+  const send = () => { rec.current?.stop(); setTimeout(() => (heardRef.current.trim() ? answer(heardRef.current) : stuck()), 250); };
   const cancel = () => { rec.current?.abort(); setHeard(''); heardRef.current = ''; setTimeout(listen, 200); };
   const retry = (i: number) => { setLines((l) => l.slice(0, i)); setPhase('me'); setHeard(''); heardRef.current = ''; listen(); };
   const retryMic = () => { setMicErr(''); setTyping(false); asked.current = false; listen(true); };
@@ -424,6 +455,11 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
         <button className={`ko${hideKo ? ' off' : ''}`} aria-label={hideKo ? tt('번역 보이기') : tt('번역 가리기')} onClick={() => { setHideKo(!hideKo); setPeek([]); }}><Icon name={hideKo ? 'eyeOff' : 'eye'} /></button>
       </div>
 
+      {scene.mission.length > 0 && phase !== 'ring' && (
+        <div className="cl-mission" aria-label={tt('써 볼 표현')}>
+          {scene.mission.map((m, i) => <span key={m} className={hit.includes(i) ? 'on' : ''} lang="en">{hit.includes(i) ? '✓ ' : ''}{m}</span>)}
+        </div>
+      )}
       <div className="cl-talk" ref={box}>
         {phase === 'ring' && <div className="cl-ring"><span className="av">{scene.who[0]}</span><small>{tt('전화 거는 중…')}</small></div>}
         {lines.map((l, i) => {

@@ -3,7 +3,7 @@ import { tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { Expr } from '../components/Rows';
-import { TipBox } from '../components/TipBox';
+import { fitCard, TipBox } from '../components/TipBox';
 import { CARDS } from '../data';
 import { WordChips } from '../components/WordChips';
 import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
@@ -84,6 +84,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const index = onlyVideo ? vIndex : ui.index, setIndex = onlyVideo ? setVIndex : ui.setIndex;
 
   const listRef = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => { listRef.current?.querySelectorAll('.card-body:not(.vcard)').forEach(fitCard); }); // 긴 문장 카드도 넘치면 줄여요
   const lastTap = useRef(0);
   const [spoken, setSpoken] = useState<{ id: string; i: number }>();
   const spokenOf = (c: Card) => (spoken?.id === c.id ? spoken.i : undefined);
@@ -188,7 +189,6 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 
   return (
     <section className={`screen glow${cur?.video?.full || overlay ? ' on-video' : ''}${onlyVideo ? ' shorts' : ''}${overlay ? ' shorts2' : ''}`}>
-      {index < cards.length - 1 && <div className="peek"><span>{tt('다음 문장')}</span></div>}
       <div className="feed" ref={listRef} onScroll={onScroll} onClick={onListClick}>
         {!cards.length ? (
           <div className="empty">
@@ -212,10 +212,10 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
           </article>
           ) : (
           <article className={`card${c.id === curId ? ' cur' : ''}`} key={c.id}>
-            <div className={`card-body${c.video ? ' has-vid' : ''}`} onClick={(e) => { if (state.hideTr && (e.target as Element).closest('.tr,.expr')) e.currentTarget.querySelector('.tr')?.classList.toggle('hide'); }}>
+            <div className={`card-body${c.video ? ' has-vid' : ''}`} onClick={(e) => { if (state.hideTr && (e.target as Element).closest('.tr,.expr,.tip')) e.currentTarget.querySelector('.tr')?.classList.toggle('hide'); }}>
               {!onlyVideo && <div className="band">
-                <span>{tt(c.cat)} · {langName(c.lang)} · {i + 1} / {cards.length}</span>
-                <button className={`auto-chip${state.auto ? ' on' : ''}`} aria-label={tt('자동재생')} onClick={() => openSheet(<AutoSheet />)}><Icon name="repeat" />{tt('자동')}</button>
+                <span className="band-l"><b className="band-lang">{LANG_ABBR[c.lang] || c.lang.toUpperCase()}</b><em>{EMOJI[c.cat] || '💬'} {tt(c.cat)}</em><small>{i + 1} / {cards.length}</small></span>
+                <button className="band-set" aria-label={tt('카드 설정')} onClick={() => openSheet(<AutoSheet />)}><Icon name="gear" /></button>
               </div>}
               {i === 0 && !state.tapped && !onlyVideo && <span className="hint">{tt('단어를 눌러 보세요')}</span>}
               {c.video && <VideoBlock video={c.video} active={c.id === curId} onSpoken={onSpoken(c)} />}
@@ -223,8 +223,8 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
               <WordChips card={c} selected={selection?.cardId === c.id ? selection.set : undefined} onWord={(wi) => onWord(c, wi)} spoken={spokenOf(c)} paged={!!c.video} />
               <p className={`tr${state.hideTr ? ' hide' : ''}`}>{trOf(c.tr, state.native)}</p>
               {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
-              {!onlyVideo && <button className="study-btn" onClick={() => startStudy(i)}><i><svg viewBox="0 0 10 10"><path d="M1 0l8.5 5L1 10z" /></svg></i><span><b>{(() => { const n = Math.min(10, cards.slice(i).filter((x) => !x.video).length); return n === 10 ? tt('10문장 공부하기') : tt('{n}문장 공부하기', { n }); })()}</b><small>{tt('듣고 · 빈칸 채우기')}</small></span><svg className="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>}
             </div>
+            {!onlyVideo && <button className="study-btn" onClick={() => startStudy(i)}><i>{Math.min(10, cards.slice(i).filter((x) => !x.video).length)}</i><span><b>{tt('문장 묶음 공부하기')}</b><small>{tt('듣고 · 빈칸 채우기')}</small></span><em>{tt('시작')}</em></button>}
           </article>
           )); })}
           <div style={{ height: `${(cards.length - hi) * 100}%` }} aria-hidden />
@@ -279,7 +279,9 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 }
 
 
-const EMOJI: Record<string, string> = { 전체: '🌐', 일상: '🏠', 슬랭: '😎', '일·업무': '💼', 여행: '✈️', 연애: '💕', '드라마·영화': '🎬', 감정: '💛', '카페·식당': '☕', 회사: '🏢', '내 문장': '✏️' };
+// 카드 헤더 언어 표시 (국기는 작게 그리면 알아보기 어려워서 글자로)
+const LANG_ABBR: Record<string, string> = { en: 'EN', ko: 'KO', ja: 'JP', zh: 'CN', es: 'ES', id: 'ID' };
+const EMOJI: Record<string, string> = { 전체: '🌐', 일상: '🏠', 슬랭: '😎', '일·업무': '💼', 여행: '✈️', 연애: '💕', '드라마·영화': '🎬', 감정: '💛', '카페·식당': '☕', 회사: '🏢', 병원: '🏥', 쇼핑: '🛍️', 약속: '📅', 연락: '📞', 집: '🛋️', 학교: '🎒', '내 문장': '✏️' };
 const LV_HINT: Record<string, string> = { 전체: '모든 난이도', 초급: '짧고 자주 쓰는 말', 중급: '관용 표현', 고급: '긴 문장과 뉘앙스' };
 
 /** 둘러보기 필터: 위 버튼 바로 아래로 펼친다. 난이도 한 개 · 상황 한 개 · 세부 주제 여러 개 */

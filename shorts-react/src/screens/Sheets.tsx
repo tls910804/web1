@@ -1,18 +1,32 @@
+import { useEffect, useState } from 'react';
 import { tt } from '../i18n';
 import { LEVELS } from '../constants';
 import { Button, Chip, IconButton } from '../components/Button';
 import { Icon } from '../components/Icon';
+import { SPEEDS } from '../components/SpeedSeg';
 import { Grab, Lbl, SheetHead } from '../components/Layer';
 import { Group, Pill } from '../components/Rows';
 import { useActions } from '../lib/useActions';
-import { langTag, sentence, trOf, wordInfo } from '../lib/text';
+import { langTag, wordInfo } from '../lib/text';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import type { Card } from '../types';
-import PARTS from '../data/wordParts.json';
 
-// 여러 단어 덩어리를 눌렀을 때 단어마다 뜻 (지금은 한국어 샘플 1장뿐)
-const partsOf = (card: Card, wi: number, native: string) => (native === 'ko' ? (PARTS as unknown as Record<string, Record<string, [string, string][]>>)[card.id]?.[wi] : undefined);
+// 여러 단어 덩어리를 눌렀을 때 단어마다 뜻. 내 언어별 파일(wordParts_ko.json 등)을 그 사람에게만 따로 받아요
+type Parts = Record<string, Record<string, [string, string][]>>;
+const LOAD = import.meta.glob<{ default: unknown }>('../data/wordParts_*.json');
+const cache: Record<string, Parts> = {};
+function usePartsOf(card: Card, wi: number, native: string) {
+  const [all, setAll] = useState<Parts | undefined>(cache[native]);
+  useEffect(() => {
+    const load = LOAD[`../data/wordParts_${native}.json`];
+    if (cache[native] || !load) { setAll(cache[native]); return; }
+    let on = true;
+    load().then((m) => { cache[native] = m.default as Parts; if (on) setAll(cache[native]); }).catch(() => {});
+    return () => { on = false; };
+  }, [native]);
+  return all?.[card.id]?.[wi];
+}
 
 export function WordSheet({ card, wi }: { card: Card; wi: number }) {
   const { state } = useStore();
@@ -20,7 +34,7 @@ export function WordSheet({ card, wi }: { card: Card; wi: number }) {
   const { findSaved, toggleSave } = useActions();
   const info = wordInfo(card, wi, state.native);
   const saved = !!findSaved('w', card, wi);
-  const parts = partsOf(card, wi, state.native);
+  const parts = usePartsOf(card, wi, state.native);
   return (
     <>
       <Grab />
@@ -29,9 +43,7 @@ export function WordSheet({ card, wi }: { card: Card; wi: number }) {
         <IconButton label={tt('발음 듣기')} style={{ marginLeft: 'auto' }} onClick={() => speak(info.speak, card.lang)}><Icon name="speak" /></IconButton>
       </div>
       <div className="mean">{info.mean || tt('뜻을 아직 적지 않았어요')}</div>
-      {parts
-        ? <div className="ctx parts">{parts.map(([w, m]) => <span key={w}><b lang={langTag(card.lang)}>{w}</b>{m}</span>)}</div>
-        : <div className="ctx"><b>{tt('이 문장에서')}</b>{sentence(card)} ({trOf(card.tr, state.native)})</div>}
+      {parts && <div className="ctx parts">{parts.map(([w, m]) => <span key={w}><b lang={langTag(card.lang)}>{w}</b>{m}</span>)}</div>}
       <div style={{ display: 'flex', gap: 10 }}>
         <Button kind="dark" style={{ flex: 1 }}
           onClick={() => { closeLayer(); toggleSave('w', card, wi); }}>
@@ -48,12 +60,17 @@ export function AutoSheet() {
   const { closeLayer } = useUi();
   return (
     <>
-      <SheetHead title={tt('자동재생')} />
+      <SheetHead title={tt('카드 설정')} />
       <Group style={{ margin: 0 }}>
         <button className="row" onClick={() => set({ auto: !state.auto })}><span className="lb">{tt('자동재생')}<small>{tt('카드를 넘기면 발음이 바로 나와요')}</small></span><span className={`switch${state.auto ? ' on' : ''}`} /></button>
       </Group>
       <Lbl>{tt('반복')}</Lbl>
       <div className="grid">{[1, 2, 3].map((n) => <Chip key={n} on={state.autoRepeat === n} onClick={() => set({ autoRepeat: n })}>{tt('{n}번', { n })}</Chip>)}</div>
+      <Lbl>{tt('듣기 속도')}</Lbl>
+      <div className="grid">{SPEEDS.map((v) => <Chip key={v} on={state.speed === v} onClick={() => set({ speed: v })}>{v}×</Chip>)}</div>
+      <Group style={{ margin: 0 }}>
+        <button className="row" onClick={() => set({ hideTr: !state.hideTr })}><span className="lb">{tt('번역 가리기')}<small>{tt('문장을 눌러야 번역이 보여요')}</small></span><span className={`switch${state.hideTr ? ' on' : ''}`} /></button>
+      </Group>
       <Button kind="dark" onClick={closeLayer}>{tt('완료')}</Button>
     </>
   );
