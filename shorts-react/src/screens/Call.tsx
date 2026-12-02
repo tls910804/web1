@@ -17,8 +17,8 @@ import { aiOn, aiReact } from '../lib/callAi';
 // 통화의 뼈대는 정해 둔 대본(data/calls.json). 대본에 없는 말을 하면 AI 서버(ai-call-worker)가 한 문장으로 반응해요(서버 주소가 있을 때만)
 // AI 대사 음성은 tools/audio/gen_call.py로 미리 만들어 public/audio에 넣는다(없으면 기기 음성)
 type Turn = { ai: string; ko: string; replies: { en: string; ko: string }[] };
-type Scene = { id: string; title: string; who: string; role: string; group: string; sub: string; voice: string; mission: string[]; missionKo: string[]; level: string; mins: number; turns: Turn[] };
-const SCENES = (CONTENT.calls ?? CALLS) as Scene[]; // 예전에 받아 둔 내용엔 대본이 없을 수 있어요
+export type Scene = { id: string; title: string; who: string; role: string; group: string; sub: string; voice: string; mission: string[]; missionKo: string[]; level: string; mins: number; turns: Turn[] };
+export const SCENES = (CONTENT.calls ?? CALLS) as Scene[]; // 예전에 받아 둔 내용엔 대본이 없을 수 있어요
 // 더 보기에서 바꾸는 통화 설정 (이 기기에만 저장)
 type Opts = { hideKo: boolean; hint: boolean; mins: 3 | 5; ring: boolean; ringH: number; ringDays: number[] };
 const OPT_KEY = 'call-opts';
@@ -51,14 +51,14 @@ const SCENE_ICON: Record<string, JSX.Element> = {
 };
 
 type Rec = { new (): SpeechRec };
-interface SpeechRec { lang: string; interimResults: boolean; continuous: boolean; onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null; onend: (() => void) | null; onerror: ((e: { error: string }) => void) | null; start(): void; stop(): void; abort(): void }
+export interface SpeechRec { lang: string; interimResults: boolean; continuous: boolean; onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null; onend: (() => void) | null; onerror: ((e: { error: string }) => void) | null; start(): void; stop(): void; abort(): void }
 const W = window as unknown as { SpeechRecognition?: Rec; webkitSpeechRecognition?: Rec };
-const Recognition = W.SpeechRecognition || W.webkitSpeechRecognition;
+export const Recognition = W.SpeechRecognition || W.webkitSpeechRecognition;
 
 // 마이크가 안 될 때 원인별 안내 (getUserMedia 오류 이름 · 말 인식 오류 코드)
-const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+export const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const MAC = !IOS && /Mac/.test(navigator.platform);
-const micMsg = (code: string): [string, string] => {
+export const micMsg = (code: string): [string, string] => {
   if (code === 'NotAllowedError' || code === 'not-allowed' || code === 'PermissionDeniedError')
     return IOS ? [tt('마이크가 막혀 있어요'), tt('아이폰 설정 → 쓰는 브라우저(Chrome·Safari) → 마이크를 켜고, 이 페이지를 새로고침한 뒤 다시 시도를 눌러 주세요')]
       : [tt('마이크가 막혀 있어요'), tt('주소창 왼쪽 자물쇠(사이트 설정) → 마이크 "허용"으로 바꾼 뒤 다시 시도를 눌러 주세요') + (MAC ? ' ' + tt('맥이라면 시스템 설정 → 개인정보 보호 및 보안 → 마이크에서 Chrome도 켜 주세요') : '')];
@@ -81,17 +81,17 @@ const askMic = () => {
 };
 
 const words = (s: string) => s.toLowerCase().replace(/[^a-z' ]/g, '').split(' ').filter(Boolean);
-const closeness = (said: string, ref: string) => {
+export const closeness = (said: string, ref: string) => {
   const a = new Set(words(said)), b = words(ref);
   return b.length ? b.filter((w) => a.has(w)).length / b.length : 0;
 };
 const mmss = (s: number) => `${String(Math.floor(Math.max(0, s) / 60)).padStart(2, '0')}:${String(Math.max(0, s) % 60).padStart(2, '0')}`;
 const talkMs = (s: string) => Math.max(1600, s.length * 62);
-const hush = () => { stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
+export const hush = () => { stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
 
 // 앱 카드에 있는 영어 표현은 대사 안에서 밑줄로 보여준다 (배운 표현을 실전에서 다시 만나게)
 const EXPRS = [...new Set(CARDS.filter((c) => c.lang === 'en' && c.expr).map((c) => c.expr.toLowerCase()))].sort((a, b) => b.length - a.length);
-function Marked({ text, upto }: { text: string; upto?: number }) {
+export function Marked({ text, upto }: { text: string; upto?: number }) {
   const lower = text.toLowerCase();
   const hit = EXPRS.map((e) => ({ e, i: lower.indexOf(e) })).find((x) => x.i >= 0);
   const ws = text.split(' ');
@@ -239,7 +239,7 @@ export function Call() {
 export function SurpriseCall() {
   const { screen, go } = useUi();
   const [show, setShow] = useState(false);
-  const busy = ['splash', 'onboarding', 'call', 'review', 'study', 'streak'].includes(screen);
+  const busy = ['splash', 'onboarding', 'call', 'chat', 'review', 'study', 'streak'].includes(screen);
   useEffect(() => {
     if (busy) return;
     const check = () => { if (!document.hidden && ringDue()) { setShow(true); navigator.vibrate?.([300, 200, 300]); } };
@@ -567,12 +567,12 @@ function Live({ scene, opts, onEnd }: { scene: Scene; opts: Opts; onEnd: (lines:
   );
 }
 
-const PlayI = () => <svg className="play" viewBox="0 0 10 10"><path d="M1.5 0.5l8 4.5-8 4.5z" /></svg>;
+export const PlayI = () => <svg className="play" viewBox="0 0 10 10"><path d="M1.5 0.5l8 4.5-8 4.5z" /></svg>;
 
 /** 다듬은 문장을 배울래요에 담을 수 있게 카드 모양으로 */
 // 통화 대본의 뜻은 아직 한국어만 있어요. 다른 화면 언어에서는 한국어 뜻을 숨겨요
-const ko = (s?: string) => (uiLang() === 'ko' ? s : '');
-const asCard = (en: string, ko: string): Card => ({ id: `call-${en}`, lang: 'en', cat: '일상', words: en.split(' '), key: [], expr: '', tr: { ko }, mean: {} });
+export const ko = (s?: string) => (uiLang() === 'ko' ? s : '');
+export const asCard = (en: string, ko: string): Card => ({ id: `call-${en}`, lang: 'en', cat: '일상', words: en.split(' '), key: [], expr: '', tr: { ko }, mean: {} });
 
 function Summary({ scene, lines, secs, onClose, onAgain }: { scene: Scene; lines: Line[]; secs: number; onClose: () => void; onAgain: () => void }) {
   const [view, setView] = useState(false);

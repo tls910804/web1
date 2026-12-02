@@ -72,6 +72,7 @@ def apply():
     done = json.load(open(OUT))
     app = {}
     for k, parts in done.items():
+        parts = [p for p in parts if PUNCT.sub('', p['w'])]  # 문장부호만 있는 칩은 빼요
         if len(parts) < 2:  # 한 단어면 칩을 보여 줄 필요가 없어요
             continue
         cid, wi = k.split('|')

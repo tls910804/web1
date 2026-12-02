@@ -22,6 +22,7 @@ import { Stats } from './screens/Stats';
 import { StreakBroken } from './screens/Streak';
 import { Study } from './screens/Study';
 import { Call, SurpriseCall } from './screens/Call';
+import { Chat } from './screens/Chat';
 import { Rest } from './screens/Rest';
 import { StoryScreen } from './screens/Story';
 import { Sub } from './screens/Sub';
@@ -143,6 +144,7 @@ export function App() {
       {screen === 'rest' && <Rest />}
       {screen === 'story' && <StoryScreen />}
       {screen === 'call' && <Call />}
+      {screen === 'chat' && <Chat />}
       {screen === 'vocab' && <Vocab />}
 
       {!online && (
