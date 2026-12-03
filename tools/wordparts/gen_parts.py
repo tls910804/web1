@@ -19,7 +19,7 @@ OUT = os.path.join(HERE, f'out_{NATIVE}.json')
 APP = os.path.join(m.DATA, f'wordParts_{NATIVE}.json')  # 내 언어별 파일 (앱은 그 언어 것만 받아요)
 LANGS = [l for l in ['en', 'ko', 'ja', 'zh', 'es', 'id'] if l != NATIVE]
 CJK = ('ja', 'zh')
-BATCH = 40
+BATCH = int(os.environ.get('BATCH', '40'))  # 답이 끊기는 묶음은 작게 다시 (BATCH=10)
 MAX_COST = float(os.environ.get('MAX_COST', '8'))
 PUNCT = re.compile(r'[\s\.,!?。、！？，…「」"\'·:;()（）~\-]')
 
