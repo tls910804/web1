@@ -1574,9 +1574,10 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .vb-sum{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 16px 4px;font-size:12px}
 .vb-sum b{font-size:13px}.vb-sum span{padding:3px 9px;border-radius:999px;font-weight:700;background:var(--soft);color:var(--muted)}
 .vb-sum .g{background:rgba(22,163,74,.12);color:#16a34a}.vb-sum .o{background:rgba(232,130,12,.14);color:#d9690b}
-.vb-try{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:7px 16px 7px 8px;border-radius:16px;background:#fff6d6;color:#3b3320;font-size:14px;font-weight:500}
-.vb-try i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:800;color:#fff;background:linear-gradient(#f59e0b,#d97706);box-shadow:inset 0 1.5px 1px rgba(255,255,255,.45)}
-.vb-try.hot{background:#fde4ec;color:#3b2229}.vb-try.hot i{background:linear-gradient(#f0457a,#c81e5b)}
+.vb-try{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:7px 15px 7px 11px;border-radius:999px;background:#fff4cc;color:#4a3d1c;font-size:14px;font-weight:500;box-shadow:inset 0 0 0 1px rgba(217,119,6,.14)}
+.vb-try i{font-style:normal;font-size:17px;line-height:1}
+.vb-try b{color:#d9690b;font-weight:800}
+.vb-try.hot{background:#ffe4ec;color:#4a2430;box-shadow:inset 0 0 0 1px rgba(224,36,94,.14)}.vb-try.hot b{color:#e0245e}
 .vb-test .vb-try{align-self:center;margin-top:24px}
 .vb-try.pop{animation:vb-round .2s cubic-bezier(.23,1,.32,1)}
 @keyframes vb-round{from{opacity:0;transform:scale(.95)}}

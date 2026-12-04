@@ -573,9 +573,12 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const sts = ids.map(st);
   const pass = sts.filter((x) => x === 'g').length, prac = sts.filter((x) => x === 'o' || x === 'r').length, rest = ids.length - pass - prac;
   // 다시 나온 단어는 매 바퀴 틀린 단어라, 바퀴 번호가 곧 그 단어의 도전 횟수예요
+  const [tryA, tryB = ''] = tt('이 단어 {n}번째 도전', { n: '\u0000' }).split('\u0000');
+  const unit = tryB.match(/^번째/)?.[0] ?? '';
   const roundChip = (
     <span className={`vb-try${round > 2 ? ' hot' : ''}${pop ? ' pop' : ''}`}>
-      <i aria-hidden>{round}</i>{tt('이 단어 {n}번째 도전', { n: round })}{round > 2 ? ` · ${tt('이번엔 꼭!')}` : '!'}
+      <i aria-hidden>{round > 2 ? '🔥' : '💪'}</i>
+      <span>{tryA}<b>{round}{unit}</b>{tryB.slice(unit.length)}{round > 2 ? ` · ${tt('이번엔 꼭!')}` : '!'}</span>
     </span>
   );
   const big = { minHeight: 49, padding: '14px 16px' };
