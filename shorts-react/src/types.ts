@@ -84,7 +84,7 @@ export interface AppState {
   vocabMute: boolean;
   /** 무료 새 단어 사용량 (lib/vocab.ts freeLeft) */
   vocabFree: { n: number };
-  vocabRun: { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[] };
+  vocabRun: { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[]; knewIt?: number[]; newly?: number[] };
 }
 
 export type Screen =

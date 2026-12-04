@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
@@ -187,7 +187,7 @@ export function Vocab() {
           {hero.sub && <p>{hero.sub}</p>}
           {locked && (
             <ul className="vb-hero-perks">
-              {['새 단어 제한 없이', 'AI 전화 무제한', '광고 없이 공부만'].map((x) => <li key={x}>✓ {tt(x)}</li>)}
+              {['새 단어 제한 없이', 'AI 전화 하루 3번 제한 없이', '광고 없이 공부만'].map((x) => <li key={x}>✓ {tt(x)}</li>)}
             </ul>
           )}
           {!live && !locked && !allDone && (
@@ -283,7 +283,7 @@ export function Vocab() {
           <small>{tt('실력이 바뀌었나요?')}</small>
           <button onClick={() => setView('pick')}>{tt('수준 테스트 다시 하기')}</button>
           <button className="vb-reset" onClick={reset}>↻ {tt('단어장 새로고침')}</button>
-          <button className="vb-reset" onClick={nextDay}>☀ {tt('다음날로 넘기기 (테스트)')}</button>
+          {import.meta.env.DEV && <button className="vb-reset" onClick={nextDay}>☀ {tt('다음날로 넘기기 (테스트)')}</button>}
         </div>
       </div>
     </section>
@@ -463,21 +463,23 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const [result, setResult] = useState<'ok' | 'wrong' | 'shown'>();
   const [hint, setHint] = useState(false);
   const [text, setText] = useState('');
-  const [opts, setOpts] = useState<number[]>([]);
   const [chosen, setChosen] = useState<number | null>(null);
-  const [knewIt, setKnewIt] = useState<number[]>([]); // 문제로 바로 맞힌 새 단어 (이미 알던 단어)
-  const [newly, setNewly] = useState<number[]>([]); // 틀리거나 몰라서 카드로 배운 새 단어
+  const [knewIt, setKnewIt] = useState<number[]>(run?.knewIt ?? []); // 문제로 바로 맞힌 새 단어 (이미 알던 단어)
+  const [newly, setNewly] = useState<number[]>(run?.newly ?? []); // 틀리거나 몰라서 카드로 배운 새 단어
   const step = steps[at] as Step | undefined;
   const w = step ? words[step.w] : undefined;
   const k = w ? keyOf(code, w) : '';
   const en = code === 'en';
+
+  // 보기는 지금 문제에서 바로 만들어요 (state로 두면 문제가 바뀌어도 빈 채로 남을 때가 있었어요)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const opts = useMemo(() => (step?.kind === 'choose' ? optionsFor(code, step.w) : []), [round, at, step?.w, step?.kind]);
 
   const gap = w ? cloze(w[2], w[4] ?? w[0], en) ?? ['', w[0], ''] : null;
   const ans = gap?.[1] ?? '';
 
   useEffect(() => {
     if (!w) return;
-    if (step!.kind === 'choose') setOpts(optionsFor(code, step!.w));
     // 단어 카드와 고르기 문제에서 단어를 한 번 읽어 줘요
     if (step!.kind !== 'cloze') say(w[0]);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -486,13 +488,13 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   // 첫 판은 단어마다 저장해서, 나갔다 와도 이어서 해요. 다 풀면 지워요
   useEffect(() => {
     if (round !== 1 || mode !== 'learn') return;
-    set({ vocabRun: done.length < list.length ? { code, ids: list, done, miss, knew } : NO_RUN });
+    set({ vocabRun: done.length < list.length ? { code, ids: list, done, miss, knew, knewIt, newly } : NO_RUN });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done.length, round]);
 
   const advance = (n: number) => {
     // 한 바퀴 다 돌면, 카드로 배운 단어만 고르기 → 쓰기로 한 번 더
-    if (mode === 'learn' && n >= steps.length && newly.length && !steps.some((x) => x.again))
+    if (mode === 'learn' && round === 1 && n >= steps.length && newly.length && !steps.some((x) => x.again))
       setSteps((st) => [...st, ...newly.map((w): Step => ({ w, kind: 'choose', again: true })), ...newly.map((w): Step => ({ w, kind: 'cloze', again: true }))]);
     setAt(n); setResult(undefined); setHint(false); setText(''); setChosen(null);
   };
@@ -579,7 +581,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   );
 
   if (!step || !w) {
-    const right = list.length - miss.length - knew.length;
+    const right = Math.max(0, list.length - new Set(miss).size - knew.length);
     const all = round === 1 ? right : list.length - knew.length;
     return (
       <div className="vb-session">
