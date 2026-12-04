@@ -567,11 +567,13 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const starred = state.vocabStar.includes(k);
   // 오늘 단어 전체를 한 줄로: g 통과, o 연습 중, r 3번째 도전부터(보라), '' 아직 안 푼 단어
   const left = new Set(list);
+  // 이번 바퀴에서 아직 안 푼 단어는 회색, 틀린 단어만 색칠해요
   const st = (x: number) => round > 1 && !left.has(x) ? 'g'
-    : miss.includes(x) || (round > 1 && !done.includes(x)) || (newly.includes(x) && steps.slice(at).some((y) => y.w === x && y.again)) ? (round > 2 ? 'r' : 'o')
+    : miss.includes(x) || (newly.includes(x) && steps.slice(at).some((y) => y.w === x && y.again)) ? (round > 2 ? 'r' : 'o')
     : done.includes(x) ? 'g' : '';
   const sts = ids.map(st);
-  const pass = sts.filter((x) => x === 'g').length, prac = sts.filter((x) => x === 'o' || x === 'r').length, rest = ids.length - pass - prac;
+  const pass = sts.filter((x) => x === 'g').length, prac = round > 1 ? [...left].filter((x) => st(x) !== 'g').length : sts.filter((x) => x === 'o').length;
+  const rest = ids.length - pass - prac;
   // 다시 나온 단어는 매 바퀴 틀린 단어라, 바퀴 번호가 곧 그 단어의 도전 횟수예요
   const [tryA, tryB = ''] = tt('이 단어 {n}번째 도전', { n: '\u0000' }).split('\u0000');
   const unit = tryB.match(/^번째/)?.[0] ?? '';
