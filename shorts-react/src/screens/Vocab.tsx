@@ -565,14 +565,26 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const check = () => { if (text.trim() && !result) end(same(text) === same(ans) ? 'ok' : 'wrong'); };
   const again = () => { setRound((r) => r + 1); setPop(true); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
   const starred = state.vocabStar.includes(k);
-  const roundChip = <span className={`rc-chip vb-round${pop ? ' pop' : ''}`}>↻ {tt('{n}번째 다시 · 남은 {m}개', { n: round, m: list.length - done.length })}</span>;
+  // 오늘 단어 전체를 한 줄로: g 통과, o 연습 중, r 3번째 도전부터, '' 아직 안 푼 단어
+  const left = new Set(list);
+  const st = (x: number) => round > 1 && !left.has(x) ? 'g'
+    : miss.includes(x) || (round > 1 && !done.includes(x)) || (newly.includes(x) && steps.slice(at).some((y) => y.w === x && y.again)) ? (round > 2 ? 'r' : 'o')
+    : done.includes(x) ? 'g' : '';
+  const sts = ids.map(st);
+  const pass = sts.filter((x) => x === 'g').length, prac = sts.filter((x) => x === 'o' || x === 'r').length, rest = ids.length - pass - prac;
+  // 다시 나온 단어는 매 바퀴 틀린 단어라, 바퀴 번호가 곧 그 단어의 도전 횟수예요
+  const roundChip = (
+    <span className={`vb-try${round > 2 ? ' hot' : ''}${pop ? ' pop' : ''}`}>
+      <i aria-hidden>{round}</i>{tt('이 단어 {n}번째 도전', { n: round })}{round > 2 ? ` · ${tt('이번엔 꼭!')}` : '!'}
+    </span>
+  );
   const big = { minHeight: 49, padding: '14px 16px' };
 
   // 인스타그램 스토리처럼 단어마다 한 칸
-  const prog = (
+  const prog = (<>
     <div className="vb-head">
-      <div className="vb-story" role="progressbar" aria-valuenow={done.length} aria-valuemax={list.length}>
-        {list.map((x) => <i key={x} className={done.includes(x) ? 'on' : step?.w === x ? 'now' : ''} />)}
+      <div className="vb-story" role="progressbar" aria-valuenow={pass} aria-valuemax={ids.length}>
+        {ids.map((x, i) => <i key={x} className={step?.w === x ? 'now' : sts[i]} />)}
       </div>
       {w && <button className={`vb-star${starred ? ' on' : ''}`} aria-label={tt('어려운 단어')} aria-pressed={starred}
         onClick={() => set((s) => ({ vocabStar: starred ? s.vocabStar.filter((x) => x !== k) : [...s.vocabStar, k] }))}>{starred ? '★' : '☆'}</button>}
@@ -580,7 +592,13 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
         aria-label={tt('소리 없이')}><Icon name="speak" />{state.vocabMute && <i aria-hidden />}</button>
       <button onClick={onList}>{tt('목록')}</button>
     </div>
-  );
+    <div className="vb-sum">
+      <b>{tt('단어 {n}개', { n: ids.length })}</b>
+      <span className="g">✓ {tt('{n} 통과', { n: pass })}</span>
+      {prac > 0 && <span className="o">↻ {tt('{n} 연습 중', { n: prac })}</span>}
+      {rest > 0 && <span>{tt('{n} 남음', { n: rest })}</span>}
+    </div>
+  </>);
 
   if (!step || !w) {
     const right = Math.max(0, list.length - new Set(miss).size - knew.length);
@@ -591,8 +609,14 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
         <div className="vb-body vb-end">
           {miss.length ? (
             <>
-              <h2>{right ? tt('{n}개 맞혔어요', { n: right }) : tt('한 번 더 해 봐요')}</h2>
-              <p>{tt('헷갈린 단어를 바로 이어서 연습해요')}</p>
+              <h2>{pass ? tt('{a}개 중 {b}개 통과!', { a: ids.length, b: pass }) : tt('한 번 더 해 봐요')}</h2>
+              <p>{tt('남은 {n}개만 이어서 연습해요', { n: new Set(miss).size })}</p>
+              <ul className="vb-next">
+                {[...new Set(miss)].map((x) => (
+                  <li key={x}><span><b lang={langTag(code)}>{words[x][0]}</b><small>{words[x][1]}</small></span>
+                    <em className={round + 1 > 2 ? 'hot' : ''}>{tt('다음이 {n}번째 도전', { n: round + 1 })}</em></li>
+                ))}
+              </ul>
               <div className="vb-foot"><Button style={big} onClick={again}>{tt('이어서 공부하기')}</Button></div>
             </>
           ) : (
