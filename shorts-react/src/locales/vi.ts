@@ -833,4 +833,5 @@ export const vi: Record<string, string> = {
   "잘 통했어요!": "Nói chuyện suôn sẻ lắm!",
   "처음이라면": "Lần đầu à?",
   "펼치기": "Mở",
+  "{n}번째 다시 · 남은 {m}개": "Ôn lại lần {n} · còn {m}",
 };

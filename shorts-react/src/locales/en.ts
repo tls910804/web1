@@ -888,4 +888,5 @@ export const en: Record<string, string> = {
   "첫 단어 힌트": "First-word hint",
   "캐릭터마다 상황과 말투가 달라요. 채팅으로 하고, 원하면 전화로 바꿀 수 있어요.": "Each character has their own scene and tone. Chat by default, switch to a call anytime.",
   "한 번 더 하기": "Try again",
+  "{n}번째 다시 · 남은 {m}개": "Retry #{n} · {m} left",
 };

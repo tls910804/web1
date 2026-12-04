@@ -833,4 +833,5 @@ export const fr: Record<string, string> = {
   "잘 통했어요!": "Ça s'est bien passé !",
   "처음이라면": "Première fois ?",
   "펼치기": "Afficher",
+  "{n}번째 다시 · 남은 {m}개": "Reprise n° {n} · encore {m}",
 };

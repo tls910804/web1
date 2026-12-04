@@ -1570,6 +1570,11 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .vb-pick .vb-body{text-align:left}.vb-pick .vb-body>*{flex-shrink:0}.vb-topics{flex-shrink:0}.vb-pick h2{margin:8px 0 0;font-size:22px}.vb-pick .vb-q{margin:0 0 4px;font-size:14px;line-height:1.5}
 .vb-pick .vb-topics{margin:0 -20px;padding:0 20px}
 .vb-test{align-items:stretch}.vb-test .rc-chip{align-self:center;margin-top:24px}
+.vb-round{background:#eef1fe;color:#2f5bea;font-weight:700}
+.vb-round.pop{animation:vb-round .2s cubic-bezier(.23,1,.32,1)}
+@keyframes vb-round{from{opacity:0;transform:scale(.95)}}
+@keyframes vb-fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.vb-round.pop{animation-name:vb-fade}}
 .vb-test .vb-word{margin:12px 0 0}.vb-test .vb-q{text-align:center}
 .vb-opts{display:flex;flex-direction:column;gap:10px;margin-top:8px}
 .vb-opts button{min-height:54px;padding:12px 16px;border-radius:14px;background:var(--card);border:1.5px solid var(--line);font-size:16px;color:var(--ink);transition:transform .12s}

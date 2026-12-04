@@ -888,4 +888,5 @@ export const id: Record<string, string> = {
   "첫 단어 힌트": "Petunjuk kata pertama",
   "캐릭터마다 상황과 말투가 달라요. 채팅으로 하고, 원하면 전화로 바꿀 수 있어요.": "Setiap karakter punya situasi dan gaya bicara sendiri. Mulai dengan chat, bisa ganti ke telepon kapan saja.",
   "한 번 더 하기": "Coba lagi",
+  "{n}번째 다시 · 남은 {m}개": "Ulang ke-{n} · sisa {m}",
 };

@@ -452,6 +452,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const say = (t: string) => { if (!state.vocabMute) speak(t, code, { quiet: true }); };
   const [t0] = useState(Date.now);
   const [round, setRound] = useState(1);
+  const [pop, setPop] = useState(false); // 바퀴가 바뀔 때만 칩이 한 번 나타나요
   const [list, setList] = useState(ids);
   const [steps, setSteps] = useState<Step[]>(() => (quick ? ids.map((w): Step => ({ w, kind: 'choose' }))
     : buildSteps(ids.filter((i) => !run?.done.includes(i)), (i) => state.vocab[keyOf(code, words[i])]?.[0] ?? 0)));
@@ -496,7 +497,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     // 한 바퀴 다 돌면, 카드로 배운 단어만 고르기 → 쓰기로 한 번 더
     if (mode === 'learn' && round === 1 && n >= steps.length && newly.length && !steps.some((x) => x.again))
       setSteps((st) => [...st, ...newly.map((w): Step => ({ w, kind: 'choose', again: true })), ...newly.map((w): Step => ({ w, kind: 'cloze', again: true }))]);
-    setAt(n); setResult(undefined); setHint(false); setText(''); setChosen(null);
+    setAt(n); setPop(false); setResult(undefined); setHint(false); setText(''); setChosen(null);
   };
   const go = () => advance(at + 1);
   const cardNext = (wi: number) => setSteps((st) => [...st.slice(0, at + 1), { w: wi, kind: 'intro' }, ...st.slice(at + 1)]);
@@ -562,8 +563,9 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
 
   const same = (a: string) => a.trim().toLowerCase().replace(/\s+/g, ' ');
   const check = () => { if (text.trim() && !result) end(same(text) === same(ans) ? 'ok' : 'wrong'); };
-  const again = () => { setRound((r) => r + 1); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
+  const again = () => { setRound((r) => r + 1); setPop(true); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
   const starred = state.vocabStar.includes(k);
+  const roundChip = <span className={`rc-chip vb-round${pop ? ' pop' : ''}`}>↻ {tt('{n}번째 다시 · 남은 {m}개', { n: round, m: list.length - done.length })}</span>;
   const big = { minHeight: 49, padding: '14px 16px' };
 
   // 인스타그램 스토리처럼 단어마다 한 칸
@@ -637,7 +639,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
       {prog}
       <div className="vb-body vb-test">
         {chosen === null
-          ? <span className="rc-chip">{quick ? tt('빠른 복습') : step.again ? tt('다시 한 번') : tt('단어')} · {langName(code)}</span>
+          ? round > 1 ? roundChip : <span className="rc-chip">{quick ? tt('빠른 복습') : step.again ? tt('다시 한 번') : tt('단어')} · {langName(code)}</span>
           : <b className={`vb-verdict${chosen === step.w ? ' ok' : ''}`}>{chosen === step.w ? (step.again || quick ? tt('정답이에요!') : `✓ ${tt('알고 있었네요!')}`) : tt('괜찮아요, 지금 배워요')}</b>}
         <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
         {!quick && gap && <p className="vb-in" lang={langTag(code)}>{gap[0]}<mark>{gap[1]}</mark>{gap[2]}</p>}
@@ -676,7 +678,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
               <span className="ic">{result === 'ok' ? <Icon name="check" /> : '!'}</span>
               <b>{result === 'ok' ? tt('정답이에요!') : tt('괜찮아요, 다음에 또 나와요')}</b>
             </div>
-          ) : <span className="rc-chip">{step.again ? tt('써 보기 · 틀렸던 단어만') : tt(TITLE[mode])} · {langName(code)}</span>}
+          ) : round > 1 ? roundChip : <span className="rc-chip">{step.again ? tt('써 보기 · 틀렸던 단어만') : tt(TITLE[mode])} · {langName(code)}</span>}
           <form onSubmit={(e) => { e.preventDefault(); check(); }}>
             <p className="rc-s" lang={langTag(code)}>
               {gap![0]}
