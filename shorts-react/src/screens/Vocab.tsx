@@ -625,7 +625,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
         <small className="vb-q">{tt('새로 배워요')}</small>
         <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
         <p className="vb-mean">{w[1]}</p>
-        <button className="vb-ex" onClick={() => speak(w[2], code)}><b lang={langTag(code)}>{w[2]}</b><small>{w[3]}</small></button>
+        <button className="vb-ex" onClick={() => speak(w[2], code)}><b lang={langTag(code)}>{w[2]}</b><small>{w[3].replace(/[[\]]/g, '')}</small></button>
         <p className="vb-later">{step.again ? tt('조금 뒤에 써 보면서 한 번 더 익혀요') : tt('이 단어는 조금 뒤에 한 번 더 나와요')}</p>
         <div className="vb-foot"><Button kind="dark" style={big} onClick={go}>{tt('외웠어요')}</Button></div>
       </div>
@@ -696,7 +696,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
               {gap![2]}
             </p>
           </form>
-          <p className="rc-tr">{w[3]}</p>
+          <p className="rc-tr">{w[3].split(/\[|\]/).map((t, i) => (i % 2 ? <mark key={i} className="vb-gap">{t}</mark> : t))}</p>
           {result === 'ok' && <p className="vb-meanline" lang={langTag(code)}>{ans} = {w[1]}{ans !== w[0] ? ` · ${tt('기본형')} ${w[0]}` : ''}</p>}
 
           {fault && (
@@ -736,7 +736,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
           {result
             ? <Button kind="dark" style={big} onClick={go}>{tt('다음')}</Button>
             : <>
-                <Button kind="dark" style={big} disabled={!text.trim()} onClick={check}>{tt('확인')}</Button>
+                <Button kind="dark" style={big} disabled={!text.trim()} onPointerDown={(e) => e.preventDefault()} onClick={check}>{tt('확인')}</Button>
                 <div className="vb-links">
                   <Button kind="link" auto onClick={() => end('skip')}>{tt('건너뛰기')}</Button>
                   <i aria-hidden>·</i>
