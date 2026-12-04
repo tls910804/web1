@@ -565,7 +565,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const check = () => { if (text.trim() && !result) end(same(text) === same(ans) ? 'ok' : 'wrong'); };
   const again = () => { setRound((r) => r + 1); setPop(true); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
   const starred = state.vocabStar.includes(k);
-  // 오늘 단어 전체를 한 줄로: g 통과, o 연습 중, r 3번째 도전부터, '' 아직 안 푼 단어
+  // 오늘 단어 전체를 한 줄로: g 통과, o 연습 중, r 3번째 도전부터(보라), '' 아직 안 푼 단어
   const left = new Set(list);
   const st = (x: number) => round > 1 && !left.has(x) ? 'g'
     : miss.includes(x) || (round > 1 && !done.includes(x)) || (newly.includes(x) && steps.slice(at).some((y) => y.w === x && y.again)) ? (round > 2 ? 'r' : 'o')
@@ -577,7 +577,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const unit = tryB.match(/^번째/)?.[0] ?? '';
   const roundChip = (
     <span className={`vb-try${round > 2 ? ' hot' : ''}${pop ? ' pop' : ''}`}>
-      <i aria-hidden>{round > 2 ? '🔥' : '💪'}</i>
+      <i aria-hidden>{round > 2 ? '✨' : '💪'}</i>
       <span>{tryA}<b>{round}{unit}</b>{tryB.slice(unit.length)}{round > 2 ? ` · ${tt('이번엔 꼭!')}` : '!'}</span>
     </span>
   );
@@ -598,7 +598,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     <div className="vb-sum">
       <b>{tt('단어 {n}개', { n: ids.length })}</b>
       <span className="g">✓ {tt('{n} 통과', { n: pass })}</span>
-      {prac > 0 && <span className="o">↻ {tt('{n} 연습 중', { n: prac })}</span>}
+      {prac > 0 && <span className={round > 2 ? 'r' : 'o'}>↻ {tt('{n} 연습 중', { n: prac })}</span>}
       {rest > 0 && <span>{tt('{n} 남음', { n: rest })}</span>}
     </div>
   </>);
