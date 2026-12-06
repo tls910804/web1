@@ -7,6 +7,8 @@ import { fitCard, TipBox } from '../components/TipBox';
 import { CARDS } from '../data';
 import { WordChips } from '../components/WordChips';
 import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
+import { answerOf, markQuiz, statusOf, withQuizzes, type Item } from '../lib/quiz';
+import { ding } from './Exercise';
 import { LEVELS } from '../constants';
 import { preloadAudio } from '../lib/audio';
 import { useActions } from '../lib/useActions';
@@ -101,10 +103,30 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     const first = CARDS.filter((c) => c.id === 'en160');
     return [...first, ...l.filter((c) => c.id !== 'en160')];
   }, [state, activeCats, activeTab]);
+  const items = useMemo(() => withQuizzes(textCards), [textCards]); // 5장마다 퀴즈 카드
   const vidCards = useMemo(() => videoCards(state), [state]);
-  const cards = onlyVideo ? vidCards : textCards;
-  const cur: Card | undefined = cards[Math.min(index, Math.max(cards.length - 1, 0))];
+  const cards: Item[] = onlyVideo ? vidCards : items;
+  const cur: Item | undefined = cards[Math.min(index, Math.max(cards.length - 1, 0))];
   const curId = cur?.id;
+
+  // 카드를 떠날 때 '본 카드'로 기록해요 (보는 동안은 '처음 보는 문장' 칩이 그대로 보이게)
+  const prevCard = useRef<Item>();
+  useEffect(() => {
+    const p = prevCard.current; prevCard.current = cur;
+    if (onlyVideo || !p || p.quiz || p.id === curId) return;
+    set((s) => (s.seen.includes(p.id) ? {} : { seen: [...s.seen, p.id] }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [curId]);
+  // 퀴즈 카드에서 고른 답 (카드 id → 고른 말)
+  const [picked, setPicked] = useState<Record<string, string>>({});
+  const pick = (it: Item, a: string) => {
+    if (!it.quiz || picked[it.id]) return;
+    const ok = a === answerOf(it.quiz);
+    setPicked((p) => ({ ...p, [it.id]: a }));
+    set((s) => ({ quiz: markQuiz(s.quiz, it.quiz!.id, ok) }));
+    if (ok) { ding(); speak(sentence(it.quiz), it.lang, { quiet: true }); }
+    navigator.vibrate?.(ok ? 8 : [10, 40, 10]);
+  };
 
   // 목록이 바뀌면 현재 위치로 다시 스크롤한다
   const listKey = useMemo(() => cards.map((c) => c.id).join(), [cards]);
@@ -117,7 +139,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 
   // 자동재생: 카드가 바뀌거나 자동재생을 켜면 발음을 들려준다
   useEffect(() => {
-    if (!state.auto || !cur || cur.video) return;
+    if (!state.auto || !cur || cur.video || cur.quiz) return; // 퀴즈 카드는 읽으면 답이 들려서 안 읽어요
     const t = setTimeout(() => speak(sentence(cur), cur.lang, { repeat: state.autoRepeat, quiet: true }), 150); // 빠르게 여러 장 넘길 때 중간 카드는 안 읽게 짧게만 기다려요
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -141,6 +163,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     if ((e.target as HTMLElement).closest('button,[data-action]')) return;
     const now = Date.now();
     if (now - lastTap.current < 320) {
+      if (cur?.quiz) return; // 퀴즈 카드는 저장하지 않아요
       if (cur && !findSaved('s', cur)) saveItem('s', cur);
       else if (cur) toast(tt('이미 저장한 문장이에요'));
       lastTap.current = 0;
@@ -182,7 +205,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 
   const hasCards = allCards(state).length > 0;
   const startStudy = (from: number) => {
-    ui.setStudy({ queue: cards.slice(from).filter((c) => !c.video), feedIds: cards.map((c) => c.id) });
+    ui.setStudy({ queue: cards.slice(from).filter((c) => !c.video && !c.quiz), feedIds: cards.map((c) => c.id) });
     ui.go('study');
   };
   const saved = !!(cur && findSaved('s', cur));
@@ -221,11 +244,16 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
               </div>
             </div>
           </article>
+          ) : c.quiz ? (
+          <article className={`card${c.id === curId ? ' cur' : ''}`} key={c.id}>
+            <QuizCard item={c} picked={picked[c.id]} native={state.native} onPick={(a) => pick(c, a)} />
+          </article>
           ) : (
           <article className={`card${c.id === curId ? ' cur' : ''}`} key={c.id}>
             <div className={`card-body${c.video ? ' has-vid' : ''}${hid(c) ? ' tr-off' : ''}${i === 0 && !state.tapped && !guide && !onlyVideo ? ' tap-me' : ''}`} onClick={(e) => { if (hid(c) && (e.target as Element).closest('.tr-cover,.expr,.tip')) reveal(c.id); }}>
               {!onlyVideo && <div className="band">
                 <span className="band-l"><b className="band-lang">{LANG_ABBR[c.lang] || c.lang.toUpperCase()}</b><em>{EMOJI[c.cat] || '💬'} {tt(c.cat)}</em></span>
+                <StatusChip st={statusOf(state.seen, state.quiz, c.id)} />
               </div>}
               {c.video && <VideoBlock video={c.video} active={c.id === curId} onSpoken={onSpoken(c)} />}
               {onlyVideo && <div className="sh-meta"><span>{tt(c.cat)} · {langName(c.lang)}</span><span>{i + 1} / {cards.length}</span></div>}
@@ -233,8 +261,9 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
               {hid(c) ? <button className="tr-cover">{tt('눌러서 해석 보기')}</button>
                 : <p className={`tr${state.hideTr ? ' open' : ''}`}>{trOf(c.tr, state.native)}</p>}
               {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
+              {!onlyVideo && <QuizRecord rec={state.quiz[c.id]} />}
             </div>
-            {!onlyVideo && <button className="study-btn" onClick={() => startStudy(i)}><i>{Math.min(10, cards.slice(i).filter((x) => !x.video).length)}</i><span><b>{tt('문장 묶음 공부하기')}</b><small>{tt('듣고 · 빈칸 채우기')}</small></span><em>{tt('시작')}</em></button>}
+            {!onlyVideo && <button className="study-btn" onClick={() => startStudy(i)}><i>{Math.min(10, cards.slice(i).filter((x) => !x.video && !x.quiz).length)}</i><span><b>{tt('문장 묶음 공부하기')}</b><small>{tt('듣고 · 빈칸 채우기')}</small></span><em>{tt('시작')}</em></button>}
           </article>
           )); })}
           <div style={{ height: `${(cards.length - hi) * 100}%` }} aria-hidden />
@@ -266,7 +295,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
         </div>
       )}
 
-      {cards.length > 0 && (
+      {cards.length > 0 && !cur?.quiz && (
         <div className="acts">
           <button key={saved ? 'on' : 'off'} className={`act${saved ? ' on pop' : ''}`} aria-label={tt('배울 문장으로 저장')} onClick={() => cur && toggleSave('s', cur)}><Icon name="mark" /></button>
           <div className="spd-wrap">
@@ -298,6 +327,51 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   );
 }
 
+
+/** 카드 띠 오른쪽 상태 칩: 처음 보는 문장 / 공부한 문장 / 다시 볼 문장 / 퀴즈 */
+function StatusChip({ st, quiz }: { st?: ReturnType<typeof statusOf>; quiz?: boolean }) {
+  if (quiz) return <span className="st-chip qz"><i>?</i>{tt('퀴즈 · 방금 본 문장')}</span>;
+  if (!st) return null;
+  if (st.kind === 'new') return <span className="st-chip new"><i>✦</i>{tt('처음 보는 문장')}</span>;
+  if (st.kind === 'done') return <span className="st-chip done"><i>✓</i>{st.n ? tt('공부한 문장 · {n}일 전', { n: st.n }) : tt('공부한 문장 · 오늘')}</span>;
+  return <span className="st-chip again"><i>↻</i>{tt('다시 볼 문장 · {n}번 틀림', { n: st.n })}</span>;
+}
+
+/** 공부한 카드 아래 퀴즈 기록, 틀린 카드에는 한 번 더 보라는 말 */
+function QuizRecord({ rec }: { rec?: { ok: number; no: number; last: 0 | 1 } }) {
+  if (!rec) return null;
+  if (!rec.last) return <p className="qz-note no">{tt('지난번 퀴즈에서 틀린 문장이에요. 한 번 더 보고 넘어가요')}</p>;
+  return <p className="qz-rec">{tt('퀴즈 기록')}<span aria-hidden>{Array.from({ length: Math.min(rec.ok, 5) }, (_, k) => <i key={k} />)}</span><b>{tt('{n}번 맞힘', { n: rec.ok })}</b></p>;
+}
+
+/** 카드 사이 퀴즈: 방금 본 문장의 핵심 표현을 빈칸으로, 보기 4개 중 고르기. 모르면 그냥 넘겨도 돼요 */
+function QuizCard({ item, picked, native, onPick }: { item: Item; picked?: string; native: string; onPick: (a: string) => void }) {
+  const q = item.quiz!, a = answerOf(q), ok = picked === a;
+  const first = q.key[0];
+  return (
+    <div className="card-body qz">
+      <div className="band qz">
+        <span className="band-l"><b className="band-lang">{LANG_ABBR[q.lang] || q.lang.toUpperCase()}</b><em>{EMOJI[q.cat] || '💬'} {tt(q.cat)}</em></span>
+        <StatusChip quiz />
+      </div>
+      <p className="qz-ask">{tt('빈칸에 들어갈 말은?')}</p>
+      <div className="words" lang={langTag(q.lang)}>
+        {q.words.map((w, i) => (q.key.includes(i)
+          ? i === first && <span key={i} className={`w${picked ? ' qz-ans' : ' qz-blank'}`}>{picked ? q.key.map((k) => q.words[k]).join(' ') : '\u00a0'}</span>
+          : <span key={i} className="w">{w}</span>))}
+      </div>
+      <p className="tr">{trOf(q.tr, native)}</p>
+      <div className="qz-opts">
+        {item.opts!.map((o) => (
+          <button key={o} lang={langTag(q.lang)} disabled={!!picked} onClick={() => onPick(o)}
+            className={picked ? (o === a ? 'ok' : o === picked ? 'no' : 'dim') : ''}>{o}</button>
+        ))}
+      </div>
+      {picked && <p className={`qz-note ${ok ? 'ok' : 'no'}`}>{ok ? tt("맞았어요! 이 문장은 '공부한 문장'이 됐어요") : tt("정답은 {a} · 이 문장은 '다시 볼 문장'으로 표시돼요", { a })}</p>}
+      <p className="qz-hint">{picked ? tt('위로 넘겨서 계속 ↑') : tt('모르겠으면 그냥 위로 넘겨도 돼요 ↑')}</p>
+    </div>
+  );
+}
 
 // 카드 헤더 언어 표시 (국기는 작게 그리면 알아보기 어려워서 글자로)
 const LANG_ABBR: Record<string, string> = { en: 'EN', ko: 'KO', ja: 'JP', zh: 'CN', es: 'ES', id: 'ID' };

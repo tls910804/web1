@@ -38,6 +38,8 @@ const defaults: AppState = {
   vocabMute: false,
   vocabFree: { n: 0 },
   vocabRun: { code: '', ids: [], done: [], miss: [], knew: [] },
+  seen: [],
+  quiz: {},
 };
 
 // 이전 버전 데이터도 그대로 읽도록 기본값 위에 덮어쓴다 (저장 키는 기존 앱과 같다)

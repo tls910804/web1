@@ -1895,3 +1895,25 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .act:active,.ft-btn:active,.ft-set:active,.feed-guide .tip>button:active,.spd-pop button:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){.tr.open,.tap-me .words .w:first-child::before{animation:none}.act,.ft-btn,.ft-set,.tr-cover,.feed-guide .tip>button,.spd-pop button{transition:none}}
 .feed-guide p.g-word{padding-top:12px;border-top:1px solid var(--line)}
+/* 카드 상태 칩 (띠 오른쪽) · 카드 사이 퀴즈 */
+.st-chip{flex:none;display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 10px 0 9px;border-radius:999px;font-size:12px;font-weight:700;color:#fff;white-space:nowrap}
+.st-chip i{font-style:normal;font-size:11px}
+.st-chip.new{background:var(--blue)}.st-chip.done{background:#1f9d63}.st-chip.again{background:#e4703a}.st-chip.qz{background:#7c5cf0}
+.band.qz{background:#2b2450}
+.qz-ask{margin:0 0 10px;font-size:13px;font-weight:700;color:#7c5cf0}
+.w.qz-blank{min-width:84px;background:var(--card);border:2px dashed #7c5cf0}
+.card-body.qz{padding-right:19px}
+.w.qz-ans{background:#e6f5ed;color:#1f9d63}
+.qz-opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.qz-opts button{min-height:44px;padding:0 16px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);font:700 16px var(--f-latin);color:var(--ink);transition:transform .12s ease-out}
+.qz-opts button:active:not(:disabled){transform:scale(.97)}
+.qz-opts button.ok{border-color:#1f9d63;background:#e6f5ed;color:#1f9d63}
+.qz-opts button.no{border-color:#e4703a;background:#fdeee6;color:#e4703a}
+.qz-opts button:disabled{opacity:1;cursor:default}.qz-opts button.dim{color:var(--muted);opacity:.6}
+.qz-note{margin:14px 0 0;padding:10px 12px;border-radius:12px;font-size:13px;font-weight:600;line-height:1.45;animation:tr-open .2s ease-out}
+.qz-note.ok{background:#e6f5ed;color:#1f9d63}.qz-note.no{background:#fdeee6;color:#c85a28}
+.qz-hint{margin:12px 0 0;font-size:12px;color:var(--muted)}
+.qz-rec{display:flex;align-items:center;gap:6px;margin:12px 0 0;font-size:12px;color:var(--muted)}
+.qz-rec span{display:flex;gap:3px}.qz-rec span i{width:7px;height:7px;border-radius:50%;background:#1f9d63}
+.qz-rec b{color:#1f9d63}
+@media (prefers-reduced-motion:reduce){.qz-note{animation:none}.qz-opts button{transition:none}}
