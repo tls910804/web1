@@ -1,14 +1,12 @@
-// 둘러보기 카드 사이 퀴즈와 카드 상태 칩 (처음 보는 문장 / 공부한 문장 / 다시 볼 문장)
+// 둘러보기 카드 사이 퀴즈와 카드별 퀴즈 기록
 import type { Card } from '../types';
 
 /** 카드별 퀴즈 기록: 맞힌 수 · 틀린 수 · 마지막 시각 · 마지막에 맞혔는지 */
 export type QuizRec = { ok: number; no: number; t: number; last: 0 | 1 };
 /** 둘러보기 목록 한 칸. quiz가 있으면 그 문장으로 만든 빈칸 퀴즈 카드 */
 export type Item = Card & { quiz?: Card; opts?: string[] };
-export type Status = { kind: 'new' | 'done' | 'again'; n: number } | null;
 
 export const QUIZ_EVERY = 5;
-const DAY = 864e5;
 
 const hash = (s: string) => { let h = 0; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) | 0; return h >>> 0; };
 const trim = (w: string) => w.replace(/^[¡¿\s]+|[.,!?。、！？\s]+$/g, '');
@@ -34,13 +32,6 @@ export function withQuizzes(cards: Card[]): Item[] {
     out.push({ ...q, id: 'q:' + q.id, quiz: q, opts });
   });
   return out;
-}
-
-/** 카드 상태 칩. 퀴즈 기록이 먼저, 없으면 처음 보는지. 본 적 있고 퀴즈 기록이 없으면 칩 없음 */
-export function statusOf(seen: string[], quiz: Record<string, QuizRec>, id: string, now = Date.now()): Status {
-  const r = quiz[id];
-  if (r) return r.last ? { kind: 'done', n: Math.max(0, Math.floor((now - r.t) / DAY)) } : { kind: 'again', n: r.no };
-  return seen.includes(id) ? null : { kind: 'new', n: 0 };
 }
 
 export function markQuiz(quiz: Record<string, QuizRec>, id: string, ok: boolean, now = Date.now()): Record<string, QuizRec> {

@@ -38,7 +38,6 @@ const defaults: AppState = {
   vocabMute: false,
   vocabFree: { n: 0 },
   vocabRun: { code: '', ids: [], done: [], miss: [], knew: [] },
-  seen: [],
   quiz: {},
 };
 

@@ -1895,11 +1895,7 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .act:active,.ft-btn:active,.ft-set:active,.feed-guide .tip>button:active,.spd-pop button:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){.tr.open,.tap-me .words .w:first-child::before{animation:none}.act,.ft-btn,.ft-set,.tr-cover,.feed-guide .tip>button,.spd-pop button{transition:none}}
 .feed-guide p.g-word{padding-top:12px;border-top:1px solid var(--line)}
-/* 카드 상태 칩 (띠 오른쪽) · 카드 사이 퀴즈 */
-.st-chip{flex:none;display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 10px 0 9px;border-radius:999px;font-size:12px;font-weight:700;color:#fff;white-space:nowrap}
-.st-chip i{font-style:normal;font-size:11px}
-.st-chip.new{background:var(--blue)}.st-chip.done{background:#1f9d63}.st-chip.again{background:#e4703a}.st-chip.qz{background:#7c5cf0}
-.band.qz{background:#2b2450}
+/* 카드 사이 퀴즈 */
 .qz-ask{margin:0 0 10px;font-size:13px;font-weight:700;color:#7c5cf0}
 .w.qz-blank{min-width:84px;background:var(--card);border:2px dashed #7c5cf0}
 .card-body.qz{padding-right:19px}
@@ -1910,10 +1906,22 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .qz-opts button.ok{border-color:#1f9d63;background:#e6f5ed;color:#1f9d63}
 .qz-opts button.no{border-color:#e4703a;background:#fdeee6;color:#e4703a}
 .qz-opts button:disabled{opacity:1;cursor:default}.qz-opts button.dim{color:var(--muted);opacity:.6}
+.qz-opts button i{display:inline-block;font-style:normal;margin-right:6px}
+.qz-opts button.no{text-decoration:line-through;text-decoration-thickness:2px}
+.qz-opts button.ok,.qz-opts button.no{border-width:2px}
+.qz-opt{display:flex;flex-direction:column;align-items:center;gap:5px}
+.qz-opt em{font-style:normal;font-size:11px;font-weight:700;color:#fff;padding:2px 8px;border-radius:999px;background:#1f9d63}
+.qz-opt em.no{background:#e4703a}
+/* 결과: 동그라미 아이콘이 있는 작은 알약 */
+.qz-res{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;margin:0 0 12px;padding:5px 14px 5px 5px;border-radius:999px;font-size:15px;font-weight:700;animation:tr-open .2s ease-out}
+.qz-res i{display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;font-style:normal;font-size:13px;color:#fff}
+.qz-res.ok{background:#e4f5ec;color:#1d8a55}.qz-res.ok i{background:#1d8a55}
+.qz-res.no{background:#fdece2;color:#c4561f}.qz-res.no i{background:#c4561f}
+.qz-done{margin:14px 0 0;font-size:13px;font-weight:500;color:var(--sub)}
 .qz-note{margin:14px 0 0;padding:10px 12px;border-radius:12px;font-size:13px;font-weight:600;line-height:1.45;animation:tr-open .2s ease-out}
-.qz-note.ok{background:#e6f5ed;color:#1f9d63}.qz-note.no{background:#fdeee6;color:#c85a28}
+.qz-note.no{background:#fdeee6;color:#c85a28}
 .qz-hint{margin:12px 0 0;font-size:12px;color:var(--muted)}
 .qz-rec{display:flex;align-items:center;gap:6px;margin:12px 0 0;font-size:12px;color:var(--muted)}
 .qz-rec span{display:flex;gap:3px}.qz-rec span i{width:7px;height:7px;border-radius:50%;background:#1f9d63}
 .qz-rec b{color:#1f9d63}
-@media (prefers-reduced-motion:reduce){.qz-note{animation:none}.qz-opts button{transition:none}}
+@media (prefers-reduced-motion:reduce){.qz-note,.qz-res{animation:none}.qz-opts button{transition:none}}
