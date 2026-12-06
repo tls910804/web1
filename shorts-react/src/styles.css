@@ -80,7 +80,13 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .words.sm .w{font-size:20px;line-height:26px;padding:3px 9px;border-radius:8px}
 .words.sm .w.key{padding:3px 12px;border-radius:12px}
 .tr{margin:12px 0 0;font-size:calc(17px * var(--fs));line-height:1.55;color:var(--sub)}
-.tr.hide,.tr.hide ~ .expr,.tr.hide ~ .tip{filter:blur(7px);cursor:pointer;user-select:none}
+.tr.hide{filter:blur(7px);cursor:pointer;user-select:none}
+/* 해석 가리기: 해석 자리에 흐린 박스, 누르면 부드럽게 펼쳐요 */
+.tr-cover{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin:12px 0 0;border-radius:12px;background:var(--soft);color:var(--muted);font-size:14px;font-weight:600;transition:transform .12s ease-out}
+.tr-cover:active{transform:scale(.97)}
+.tr-off .expr,.tr-off .tip{filter:blur(7px);cursor:pointer;user-select:none}
+.tr.open{animation:tr-open .2s ease-out}
+@keyframes tr-open{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0)}}
 .expr{display:flex;gap:12px;align-items:stretch}
 .expr i{flex:none;width:3px;border-radius:2px;background:var(--blue)}
 .expr b{display:block;font-size:calc(16px * var(--fs));font-weight:400;line-height:1.4}
@@ -312,7 +318,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .card.cur .card-body>*:nth-child(2){animation-delay:.07s}
 .card.cur .card-body>*:nth-child(n+3){animation-delay:.14s}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.act.pop svg{animation:bump .35s cubic-bezier(.3,1.6,.5,1)}
+.act.pop svg{animation:bump .2s cubic-bezier(.3,1.6,.5,1)}
 @keyframes bump{0%{transform:scale(.7)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
 .act:active svg{transform:scale(.9)}
 @media (prefers-reduced-motion:reduce){.card.cur .card-body>*,.act.pop svg,.preview{animation:none}}
@@ -1492,8 +1498,12 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 
 /* 카드 오른쪽 듣기 속도 버튼 + 고르는 창 */
 .spd-wrap{position:relative}
-.act.spd{width:32px;height:32px;border:1.5px solid var(--ink);border-radius:50%;font:700 11px var(--f-latin);color:var(--ink);letter-spacing:-.3px}
-.act.spd.on{background:var(--soft);border-color:var(--soft);color:var(--sub)}
+/* 듣기 버튼 옆 작은 속도 표시 (길게 누르기를 몰라도 누를 수 있게) */
+.spd-tag{position:absolute;right:-9px;bottom:-7px;min-width:24px;height:16px;padding:0 4px;border-radius:8px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font:700 9.5px/16px var(--f-latin);color:var(--muted);letter-spacing:-.2px}
+.spd-tag::before{content:"";position:absolute;inset:-8px}
+.spd-tag.on{background:var(--blue-soft);box-shadow:none;color:var(--blue)}
+.more-pop button .i{width:18px;height:18px;stroke:currentColor;flex:none}
+.more-pop button{gap:10px}
 .spd-pop{position:absolute;right:44px;top:50%;transform:translateY(-50%);width:176px;padding:8px;border-radius:16px;background:var(--card);box-shadow:0 10px 30px rgba(0,0,0,.18);display:flex;flex-direction:column;gap:2px;z-index:5}
 .spd-pop b{font-size:12px;font-weight:600;color:var(--muted);padding:6px 10px 4px}
 .spd-pop button{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;font-size:14px;color:var(--ink)}
@@ -1870,3 +1880,18 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .app:has(.screen.cx-live) .tabs{display:none}
 /* 빈칸이 번역의 어느 부분인지 */
 .vb-gap { background: none; color: #6f86f5; font-weight: 700; border-bottom: 2px solid #6f86f5; padding: 0 1px; }
+
+/* 둘러보기 위: 필터 옆 카드 설정 */
+.ft-set{flex:none;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:transform .12s ease-out}
+.ft-set .i{width:17px;height:17px;stroke:currentColor}
+.feed-top .ft-btn{margin-left:auto}
+/* 첫 카드: 첫 단어 위 손가락 표시 (단어를 한 번 누르면 다시 안 나와요) */
+.tap-me .words .w:first-child{position:relative}
+.tap-me .words .w:first-child::after{content:"";position:absolute;right:-6px;bottom:-6px;width:16px;height:16px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-sizing:border-box;pointer-events:none}
+.tap-me .words .w:first-child::before{content:"";position:absolute;right:-14px;bottom:-14px;width:32px;height:32px;border-radius:50%;border:2px solid color-mix(in srgb,var(--blue) 35%,transparent);animation:ob-tap 1.2s ease-out infinite;pointer-events:none}
+.feed-guide p i.w{background:var(--blue-soft);color:var(--blue)}
+/* 누름 손맛: 살짝 작아지기 */
+.act,.ft-btn,.feed-guide .tip>button,.spd-pop button{transition:transform .12s ease-out}
+.act:active,.ft-btn:active,.ft-set:active,.feed-guide .tip>button:active,.spd-pop button:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){.tr.open,.tap-me .words .w:first-child::before{animation:none}.act,.ft-btn,.ft-set,.tr-cover,.feed-guide .tip>button,.spd-pop button{transition:none}}
+.feed-guide p.g-word{padding-top:12px;border-top:1px solid var(--line)}

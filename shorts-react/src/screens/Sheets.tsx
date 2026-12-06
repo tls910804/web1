@@ -42,7 +42,7 @@ export function WordSheet({ card, wi }: { card: Card; wi: number }) {
         <h3 className="big" lang={langTag(card.lang)}>{info.text}</h3><Pill>{info.expr ? tt('표현') : tt('단어')}</Pill>
         <IconButton label={tt('발음 듣기')} style={{ marginLeft: 'auto' }} onClick={() => speak(info.speak, card.lang)}><Icon name="speak" /></IconButton>
       </div>
-      <div className="mean">{info.mean || tt('뜻을 아직 적지 않았어요')}</div>
+      {info.mean && <div className="mean">{info.mean}</div>}
       {parts && <div className="ctx parts">{parts.map(([w, m]) => <span key={w}><b lang={langTag(card.lang)}>{w}</b>{m}</span>)}</div>}
       <div style={{ display: 'flex', gap: 10 }}>
         <Button kind="dark" style={{ flex: 1 }}

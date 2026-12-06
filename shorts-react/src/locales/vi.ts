@@ -842,4 +842,8 @@ export const vi: Record<string, string> = {
   "{a}개 중 {b}개 통과!": "Qua {b}/{a} từ!",
   "남은 {n}개만 이어서 연습해요": "Luyện tiếp {n} từ còn lại",
   "다음이 {n}번째 도전": "Tiếp theo: lần {n}",
+  "눌러서 해석 보기": "Chạm để xem bản dịch",
+  "더 보기": "Thêm",
+  "뜻과 발음이 나와요": "Xem nghĩa và cách phát âm",
+  "카드 설정": "Cài đặt thẻ",
 };

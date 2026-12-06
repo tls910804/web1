@@ -897,4 +897,7 @@ export const id: Record<string, string> = {
   "{a}개 중 {b}개 통과!": "{b} dari {a} lulus!",
   "남은 {n}개만 이어서 연습해요": "Lanjut latih {n} sisanya",
   "다음이 {n}번째 도전": "Berikutnya: percobaan ke-{n}",
+  "눌러서 해석 보기": "Ketuk untuk melihat terjemahan",
+  "더 보기": "Lainnya",
+  "뜻과 발음이 나와요": "Lihat arti dan pelafalannya",
 };

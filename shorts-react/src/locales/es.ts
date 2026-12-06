@@ -897,4 +897,7 @@ export const es: Record<string, string> = {
   "{a}개 중 {b}개 통과!": "¡{b} de {a} superadas!",
   "남은 {n}개만 이어서 연습해요": "Sigamos con las {n} restantes",
   "다음이 {n}번째 도전": "Siguiente: intento {n}",
+  "눌러서 해석 보기": "Toca para ver la traducción",
+  "더 보기": "Más",
+  "뜻과 발음이 나와요": "Verás su significado y pronunciación",
 };
