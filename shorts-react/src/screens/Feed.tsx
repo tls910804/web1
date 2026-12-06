@@ -319,10 +319,9 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 }
 
 
-/** 공부한 카드 아래 퀴즈 기록, 틀린 카드에는 한 번 더 보라는 말 */
+/** 공부한 카드 아래 퀴즈 기록 */
 function QuizRecord({ rec }: { rec?: { ok: number; no: number; last: 0 | 1 } }) {
-  if (!rec) return null;
-  if (!rec.last) return <p className="qz-note no">{tt('지난번 퀴즈에서 틀린 문장이에요. 한 번 더 보고 넘어가요')}</p>;
+  if (!rec?.last) return null;
   return <p className="qz-rec">{tt('퀴즈 기록')}<span aria-hidden>{Array.from({ length: Math.min(rec.ok, 5) }, (_, k) => <i key={k} />)}</span><b>{tt('{n}번 맞힘', { n: rec.ok })}</b></p>;
 }
 

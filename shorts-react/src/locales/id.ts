@@ -900,7 +900,6 @@ export const id: Record<string, string> = {
   "눌러서 해석 보기": "Ketuk untuk melihat terjemahan",
   "더 보기": "Lainnya",
   "뜻과 발음이 나와요": "Lihat arti dan pelafalannya",
-  "지난번 퀴즈에서 틀린 문장이에요. 한 번 더 보고 넘어가요": "Kamu salah di kuis terakhir. Lihat sekali lagi.",
   "퀴즈 기록": "Riwayat kuis",
   "{n}번 맞힘": "{n} benar",
   "빈칸에 들어갈 말은?": "Apa isi bagian kosong?",

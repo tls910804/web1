@@ -846,7 +846,6 @@ export const vi: Record<string, string> = {
   "더 보기": "Thêm",
   "뜻과 발음이 나와요": "Xem nghĩa và cách phát âm",
   "카드 설정": "Cài đặt thẻ",
-  "지난번 퀴즈에서 틀린 문장이에요. 한 번 더 보고 넘어가요": "Bạn đã sai câu này ở câu đố trước. Xem lại một lần nữa nhé.",
   "퀴즈 기록": "Lịch sử câu đố",
   "{n}번 맞힘": "đúng {n} lần",
   "빈칸에 들어갈 말은?": "Từ nào điền vào chỗ trống?",

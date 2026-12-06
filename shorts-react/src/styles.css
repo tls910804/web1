@@ -1918,10 +1918,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .qz-res.ok{background:#e4f5ec;color:#1d8a55}.qz-res.ok i{background:#1d8a55}
 .qz-res.no{background:#fdece2;color:#c4561f}.qz-res.no i{background:#c4561f}
 .qz-done{margin:14px 0 0;font-size:13px;font-weight:500;color:var(--sub)}
-.qz-note{margin:14px 0 0;padding:10px 12px;border-radius:12px;font-size:13px;font-weight:600;line-height:1.45;animation:tr-open .2s ease-out}
-.qz-note.no{background:#fdeee6;color:#c85a28}
 .qz-hint{margin:12px 0 0;font-size:12px;color:var(--muted)}
 .qz-rec{display:flex;align-items:center;gap:6px;margin:12px 0 0;font-size:12px;color:var(--muted)}
 .qz-rec span{display:flex;gap:3px}.qz-rec span i{width:7px;height:7px;border-radius:50%;background:#1f9d63}
 .qz-rec b{color:#1f9d63}
-@media (prefers-reduced-motion:reduce){.qz-note,.qz-res{animation:none}.qz-opts button{transition:none}}
+@media (prefers-reduced-motion:reduce){.qz-res{animation:none}.qz-opts button{transition:none}}

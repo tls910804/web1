@@ -846,7 +846,6 @@ export const pt: Record<string, string> = {
   "더 보기": "Mais",
   "뜻과 발음이 나와요": "Veja o significado e a pronúncia",
   "카드 설정": "Ajustes do cartão",
-  "지난번 퀴즈에서 틀린 문장이에요. 한 번 더 보고 넘어가요": "Você errou num quiz. Dê mais uma olhada.",
   "퀴즈 기록": "Histórico do quiz",
   "{n}번 맞힘": "{n} acertos",
   "빈칸에 들어갈 말은?": "O que completa a lacuna?",

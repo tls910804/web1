@@ -900,7 +900,6 @@ export const en: Record<string, string> = {
   "눌러서 해석 보기": "Tap to see the translation",
   "더 보기": "More",
   "뜻과 발음이 나와요": "See its meaning and hear it",
-  "지난번 퀴즈에서 틀린 문장이에요. 한 번 더 보고 넘어가요": "You missed this in a quiz. Take one more look.",
   "퀴즈 기록": "Quiz record",
   "{n}번 맞힘": "{n} correct",
   "빈칸에 들어갈 말은?": "What fills the blank?",
