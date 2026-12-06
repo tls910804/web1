@@ -1601,6 +1601,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .vb-tag{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-style:normal;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--good);color:#fff}
 .vb-mk{flex:none;width:24px;height:24px;border-radius:50%;background:var(--good);display:grid;place-items:center;animation:vb-mk .2s cubic-bezier(.23,1,.32,1)}
 .vb-mk.no{background:var(--try)}
+.vb-opts button .vb-mk{position:absolute;left:14px;top:calc(50% - 12px)}
+.vb-opts button.ok,.vb-opts button.no{padding-left:56px;padding-right:56px}
 .vb-mk svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 @keyframes vb-mk{from{transform:scale(.8);opacity:0}}
 .vb-res2{display:flex;align-items:center;justify-content:center;gap:8px;min-height:22px;margin:0 0 4px;font-size:16px;font-weight:700;color:var(--try-ink)}
