@@ -17,14 +17,15 @@ CARDS = os.path.join(m.DATA, 'cards.json')
 GLOSS = os.path.join(m.DATA, 'gloss.json')
 BATCH = 25
 # gloss 한 칸의 순서. shorts-react/src/lib/text.ts의 GLOSS_ORDER와 같아야 해요
-ORDER = ['ko', 'en', 'id', 'ja', 'zh', 'es', 'fr', 'de']
+ORDER = ['ko', 'en', 'id', 'ja', 'zh', 'es', 'fr', 'de', 'vi']
 # 번역할 언어: (영어 이름, 채울 카드의 언어들)
 TARGETS = {'en': ('English', ['ja', 'zh', 'es', 'id']), 'id': ('Indonesian', ['en', 'ko', 'ja', 'zh', 'es']),
            'ja': ('Japanese', ['en', 'ko', 'zh', 'es', 'id']),
            'zh': ('Simplified Chinese', ['en', 'ko', 'ja', 'es', 'id']),
            'es': ('Spanish', ['en', 'ko', 'ja', 'zh', 'id']),
            'fr': ('French', ['en', 'ko', 'ja', 'zh', 'es', 'id']),
-           'de': ('German', ['en', 'ko', 'ja', 'zh', 'es', 'id'])}
+           'de': ('German', ['en', 'ko', 'ja', 'zh', 'es', 'id']),
+           'vi': ('Vietnamese', ['en', 'ko', 'ja', 'zh', 'es', 'id'])}
 GAPS = '--gaps' in sys.argv  # 문장 뜻은 있는데 단어 뜻 칸만 빈 카드도 다시 해요 (있는 문장 뜻은 안 바꿔요)
 MAX_COST = float(os.environ.get('MAX_COST', '15'))  # 자리 비울 때 돈이 예상보다 많이 나가면 멈춰요 (달러, 언어 하나 기준)
 
