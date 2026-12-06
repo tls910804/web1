@@ -9,16 +9,18 @@ export const POLICY = {
   maxTokens: 300,
   fixMaxTokens: 600, // 첨삭은 칭찬·이유·번역까지 써서 조금 더 길어요
   voice: 'en-US-Chirp3-HD-Kore', // Google Chirp 3 HD (Gemini TTS의 Kore와 같은 목소리)
+  voiceMale: 'en-US-Chirp3-HD-Puck', // AI 채팅의 남자 캐릭터
 };
 
 export type Line = { who: 'ai' | 'me'; en: string };
 export type ReactBody = {
   device: string;
-  scene: { title: string; who: string; role: string; level: string; mission: string[] };
+  scene: { title: string; who: string; role: string; level: string; mission: string[]; persona?: string; twist?: string };
   next: string; // 대본의 다음 AI 대사: AI가 이 흐름을 자기 말로 이어가요. 빈 문자열이면 마지막이라 인사하고 끊어요
   said: string;
   history: Line[];
   lang?: string; // 사용자 모국어 코드(ko, ja…): 번역을 이 말로 줘요. 없으면 ko
+  voice?: 'm' | 'f'; // AI 채팅 캐릭터의 목소리. 없으면 기본(여자)
 };
 /** 첨삭: 사용자가 [첨삭하기]를 눌렀을 때만 와요 */
 export type FixBody = Omit<ReactBody, 'next'> & { how: 'said' | 'typed' };
@@ -39,9 +41,12 @@ export function invalid(b: unknown): string | null {
   const s = x.scene;
   if (!s || !str(s.title, 80) || !str(s.who, 40) || !str(s.role, 40) || !str(s.level, 20)) return 'scene';
   if (!Array.isArray(s.mission) || s.mission.length > 6 || !s.mission.every((m) => str(m, 60))) return 'mission';
+  if (s.persona !== undefined && !str(s.persona, 600)) return 'persona';
+  if (s.twist !== undefined && !str(s.twist, 300)) return 'twist';
   if (!Array.isArray(x.history) || x.history.length > POLICY.maxHistory) return 'history';
   if (!x.history.every((l) => l && (l.who === 'ai' || l.who === 'me') && str(l.en, 300))) return 'history';
   if (x.lang !== undefined && !(typeof x.lang === 'string' && Object.hasOwn(LANG, x.lang))) return 'lang';
+  if (x.voice !== undefined && x.voice !== 'm' && x.voice !== 'f') return 'voice';
   return null;
 }
 
@@ -65,7 +70,9 @@ export function systemPrompt(b: ReactBody) {
   const s = b.scene;
   return [
     `You are ${s.who}, the learner's ${s.role}, on a short English practice phone call about: ${s.title}.`,
+    ...(s.persona ? [`Who you are (stay in character, use your own way of talking): ${s.persona}`] : []),
     `The learner is a ${langName(b.lang)} speaker at "${s.level}" level. Phrases they are practicing: ${s.mission.join(', ')}.`,
+    ...(s.twist && b.next ? [`Around your second or third reply, if it has not happened yet in the chat so far, bring in this surprise naturally, only once: ${s.twist}`] : []),
     'The learner just said something. Answer like a real person on the phone: first react to what they actually said in a few words (show you understood the details), then keep the call going.',
     b.next
       ? `Where the call goes next (a guide only: never copy it word for word, and skip anything the learner already answered): "${b.next}"`

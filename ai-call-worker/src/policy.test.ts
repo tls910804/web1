@@ -48,3 +48,11 @@ test('첨삭 요청: how가 있어야 하고 next는 필요 없음', () => {
   assert.match(fixPrompt({ ...rest, how: 'said', lang: 'vi' }), /Vietnamese/);
   assert.match(fixPrompt({ ...rest, how: 'said' }), /mishearing/);
 });
+test('캐릭터: 성격·변수·목소리는 모양만 맞으면 통과하고 지시문에 들어감', () => {
+  const p = { ...ok, scene: { ...ok.scene, persona: 'Jake, a laid-back barista', twist: 'no iced americano' }, voice: 'm' as const };
+  assert.equal(invalid(p), null);
+  assert.equal(invalid({ ...p, voice: 'x' as never }), 'voice');
+  assert.equal(invalid({ ...p, scene: { ...p.scene, persona: 'a'.repeat(601) } }), 'persona');
+  assert.match(systemPrompt(p), /laid-back barista[\s\S]*no iced americano/);
+  assert.doesNotMatch(systemPrompt({ ...p, next: '' }), /surprise/); // 마지막 인사 때는 변수 없음
+});

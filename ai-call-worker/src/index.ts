@@ -55,7 +55,7 @@ export default {
       if ('error' in out) return json(out, 502, origin);
       if (!out?.en) return json({ error: 'no_reply' }, 502, origin);
       const en = out.en.slice(0, 200);
-      const audio = await speak(en, env.GOOGLE_TTS_KEY);
+      const audio = await speak(en, env.GOOGLE_TTS_KEY, body.voice === 'm' ? POLICY.voiceMale : POLICY.voice);
       if (!audio) return json({ error: 'tts' }, 502, origin); // 목소리 없이 글만 보내지 않아요 (앱은 대본 음성으로 이어가요)
       await count();
       return json({ en, ko: (out.ko || '').slice(0, 200), audio, left }, 200, origin);
@@ -96,11 +96,11 @@ async function gemini<T>(env: Env, system: string, user: string, schema: object,
 }
 
 /** Google Chirp 3 HD로 읽은 mp3(base64). 실패하면 null */
-async function speak(text: string, key: string): Promise<string | null> {
+async function speak(text: string, key: string, name: string): Promise<string | null> {
   const r = await fetch(`https://texttospeech.googleapis.com/v1/text:synthesize?key=${encodeURIComponent(key)}`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ input: { text }, voice: { languageCode: 'en-US', name: POLICY.voice }, audioConfig: { audioEncoding: 'MP3' } }),
+    body: JSON.stringify({ input: { text }, voice: { languageCode: 'en-US', name }, audioConfig: { audioEncoding: 'MP3' } }),
   }).catch(() => null);
   if (!r?.ok) return null;
   const d = (await r.json().catch(() => null)) as { audioContent?: string } | null;

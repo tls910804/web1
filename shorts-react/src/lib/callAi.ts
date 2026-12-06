@@ -14,7 +14,7 @@ const device = () => {
   } catch { return 'anon'; }
 };
 
-type Scene = { title: string; who: string; role: string; level: string; mission: string[] };
+type Scene = { title: string; who: string; role: string; level: string; mission: string[]; persona?: string; twist?: string; sex?: 'm' | 'f' };
 type Hist = { who: 'ai' | 'me'; en: string }[];
 const post = async (path: string, body: object) => {
   if (!API) return null;
@@ -31,7 +31,8 @@ const post = async (path: string, body: object) => {
 const base = (scene: Scene, said: string, history: Hist) => ({
   device: device(),
   lang: uiLang(), // 번역·첨삭 설명을 내 모국어로
-  scene: { title: scene.title, who: scene.who, role: scene.role, level: scene.level, mission: scene.mission },
+  scene: { title: scene.title, who: scene.who, role: scene.role, level: scene.level, mission: scene.mission, persona: scene.persona, twist: scene.twist }, // 캐릭터 설정은 AI 채팅에만 있어요
+  voice: scene.sex,
   said: said.slice(0, 200),
   history: history.slice(-6).map((l) => ({ who: l.who, en: l.en.slice(0, 300) })),
 });
