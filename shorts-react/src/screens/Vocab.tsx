@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
@@ -390,11 +390,11 @@ function Placement({ code, words, keys, chips, onDone }: { code: string; words: 
       <div className="vb-body vb-test">
         <span className="rc-chip">{tt('수준 테스트')} · {langName(code)}</span>
         <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
-        <p className="vb-q">{tt('알맞은 뜻을 골라 보세요')}</p>
+        {picked === null ? <p className="vb-q">{tt('알맞은 뜻을 골라 보세요')}</p> : <Verdict ok={picked === i} text={picked === i ? tt('정답이에요!') : tt('괜찮아요, 지금 배워요')} />}
         <div className="vb-opts">
           {opts.map((k) => (
-            <button key={k} disabled={picked !== null} onClick={() => choose(k)}
-              className={picked === null ? '' : k === i ? 'ok' : k === picked ? 'no' : ''}>{words[k][1]}</button>
+            <Opt key={k} label={words[k][1]} disabled={picked !== null} onClick={() => choose(k)}
+              state={picked === null ? '' : k === i ? 'ok' : k === picked ? 'no' : 'dim'} tag={picked !== null && picked !== i && k === i} />
           ))}
         </div>
         <div className="vb-foot"><Button kind="link" onClick={() => choose(null)}>{tt('몰라요')}</Button></div>
@@ -404,6 +404,22 @@ function Placement({ code, words, keys, chips, onDone }: { code: string; words: 
 }
 
 const SPEEDS = [1, 0.8, 0.6];
+
+/** 정답은 초록 ✓, 틀린 답은 주황 ✕. 색만으로 구분하지 않게 아이콘도 같이 써요 */
+const Mark = ({ no }: { no?: boolean }) => (
+  <i className={`vb-mk${no ? ' no' : ''}`} aria-hidden><svg viewBox="0 0 24 24"><path d={no ? 'M8.3 8.3l7.4 7.4M15.7 8.3l-7.4 7.4' : 'M7 12.5l3.2 3.2L17 8.8'} /></svg></i>
+);
+const Verdict = ({ ok, text }: { ok: boolean; text: string }) => <p className={`vb-res2${ok ? ' ok' : ''}`} role="status"><Mark no={!ok} />{text}</p>;
+/** 보기 하나: 고른 뒤에는 정답(초록)·내 답(주황)·나머지(흐리게)로 보여 줘요 */
+function Opt({ label, state, tag, ...rest }: { label: string; state: '' | 'ok' | 'no' | 'dim'; tag?: boolean } & ButtonHTMLAttributes<HTMLButtonElement>) {
+  return (
+    <button {...rest} className={state}>
+      {state === 'ok' && <Mark />}{state === 'no' && <Mark no />}
+      {label}
+      {tag && <em className="vb-tag">{tt('정답')}</em>}
+    </button>
+  );
+}
 
 /** 내 답: 틀린 글자는 빨강, 빠진 자리는 ‸ */
 function Mine({ text, ops }: { text: string; ops: Op[] }) {
@@ -667,20 +683,15 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     <div className="vb-session">
       {prog}
       <div className="vb-body vb-test">
-        {chosen === null
-          ? round > 1 ? roundChip : <span className="rc-chip">{quick ? tt('빠른 복습') : step.again ? tt('다시 한 번') : tt('단어')} · {langName(code)}</span>
-          : <b className={`vb-verdict${chosen === step.w ? ' ok' : ''}`}>{chosen === step.w ? (step.again || quick ? tt('정답이에요!') : `✓ ${tt('알고 있었네요!')}`) : tt('괜찮아요, 지금 배워요')}</b>}
+        {round > 1 ? roundChip : <span className="rc-chip">{quick ? tt('빠른 복습') : step.again ? tt('다시 한 번') : tt('단어')} · {langName(code)}</span>}
         <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
         {!quick && gap && <p className="vb-in" lang={langTag(code)}>{gap[0]}<mark>{gap[1]}</mark>{gap[2]}</p>}
-        <p className="vb-q">{tt('알맞은 뜻은?')}</p>
+        {chosen === null ? <p className="vb-q">{tt('알맞은 뜻은?')}</p>
+          : <Verdict ok={chosen === step.w} text={chosen === step.w ? (step.again || quick ? tt('정답이에요!') : tt('알고 있었네요!')) : step.again || quick ? tt('괜찮아요, 다시 기억해 봐요') : tt('괜찮아요, 지금 배워요')} />}
         <div className="vb-opts">
           {opts.map((o) => (
-            <button key={o} disabled={chosen !== null} onClick={() => choose(o)}
-              className={chosen === null ? '' : o === step.w ? 'ok' : o === chosen ? 'no' : ''}>
-              {chosen !== null && o === step.w && <span aria-label={tt('정답')}>✓ </span>}
-              {chosen !== null && o === chosen && o !== step.w && <span aria-label={tt('내 답')}>✕ </span>}
-              {words[o][1]}
-            </button>
+            <Opt key={o} label={words[o][1]} disabled={chosen !== null} onClick={() => choose(o)}
+              state={chosen === null ? '' : o === step.w ? 'ok' : o === chosen ? 'no' : 'dim'} tag={chosen !== null && chosen !== step.w && o === step.w} />
           ))}
         </div>
         <div className="vb-foot">

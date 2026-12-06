@@ -817,6 +817,7 @@ export const es: Record<string, string> = {
   "프리미엄으로 제한 없이": "Sin límites con Premium",
   "{n}개 끝!": "¡{n} hechas!",
   "괜찮아요, 지금 배워요": "No pasa nada, vamos a aprenderla",
+  "괜찮아요, 다시 기억해 봐요": "No pasa nada, vuelve a recordarlo",
   "다시 한 번": "Una vez más",
   "배우기": "Aprenderla",
   "새로 배워요": "Palabra nueva",

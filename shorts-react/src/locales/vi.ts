@@ -812,6 +812,7 @@ export const vi: Record<string, string> = {
   "프리미엄으로 제한 없이": "Không giới hạn với Premium",
   "{n}개 끝!": "Xong {n}!",
   "괜찮아요, 지금 배워요": "Không sao, mình học ngay nhé",
+  "괜찮아요, 다시 기억해 봐요": "Không sao, hãy nhớ lại nhé",
   "다시 한 번": "Một lần nữa",
   "배우기": "Học ngay",
   "새로 배워요": "Từ mới",
