@@ -24,7 +24,8 @@ const trOf = (m?: Msg) => (m ? m.tr || ko(m.ko) || '' : '');
 const Changed = ({ text, words }: { text: string; words: string[] }) => {
   const ws = words.filter((w) => text.includes(w)).sort((a, b) => b.length - a.length);
   if (!ws.length) return <>{text}</>;
-  const re = new RegExp(`(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`);
+  // whole words only: "an" must not mark the "an" inside "want"
+  const re = new RegExp(`(?<![\\w'])(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w'])`);
   return <>{text.split(re).map((p, i) => (ws.includes(p) ? <u key={i}>{p}</u> : p))}</>;
 };
 const art = (s: Scene) => { const c = ART[Math.max(0, SCENES.indexOf(s)) % ART.length]; return `linear-gradient(160deg, ${c[0]}, ${c[1]})`; };
