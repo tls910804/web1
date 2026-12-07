@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
 import { FaceButton } from '../components/FaceButton';
@@ -68,7 +68,7 @@ export function Onboarding() {
   // 저장 체험 가이드: 1 단어 누르기 → 2 두 번 탭 → 3 완료
   const guide = !tapped ? 1 : !saved ? 2 : 3;
   const practiceCard = (back: boolean) => sample && (
-    <div className={`rcard ob-practice${back ? ' back' : ` g${guide}`}`} onDoubleClick={() => !back && setSaved(true)}>
+    <div className={`rcard ob-practice${back ? ' back' : ` g${guide}`}`} onDoubleClick={() => !back && setSaved(true)} style={{ '--tap-hint': JSON.stringify(tt('여기를 눌러 보세요')) } as CSSProperties}>
       {back ? (
         <span className="rc-chip">{tt(sample.cat)} · {langName(sample.lang)}</span>
       ) : (

@@ -593,6 +593,7 @@ export const vi: Record<string, string> = {
   "틀린 것 지금 다시 보기": "Xem lại lỗi sai ngay",
   "틀어 두기 · {n}분 뒤 저절로 멈춰요": "Để phát · tự dừng sau {n} phút",
   "파란 단어를 눌러 보세요": "Chạm vào từ màu xanh",
+  "여기를 눌러 보세요": "Chạm vào đây",
   "파란 표시의 뜻을 먼저 떠올려 보세요": "Hãy nghĩ trước phần màu xanh nghĩa là gì",
   "파일로 내보내기": "Xuất ra tệp",
   "파일로 내보냈어요": "Đã xuất ra tệp",
