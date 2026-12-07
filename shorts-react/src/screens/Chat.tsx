@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { playSrc, setAudioMode } from '../lib/audio';
@@ -20,10 +20,13 @@ const LAST_KEY = 'chat-last';
 // AI 채팅 대화 상대 20명: 성격·말투·상황·변수(twist)를 AI에게 같이 보내요. 대본(turns)은 AI가 안 될 때와 힌트용
 type Person = Scene & { age: number; from: string; sex: 'm' | 'f'; traits: string[]; talk: string[]; where: string; goals: string[]; persona: string; twist: string; colors: string[] };
 const PEOPLE = (PEOPLE_RAW as unknown as Omit<Person, 'voice' | 'missionKo' | 'mins'>[]).map((p): Person => ({ ...p, voice: '', missionKo: [], mins: 3 }));
-const GROUPS = [['일상', '친구·이웃과 수다'], ['여행', '공항부터 호텔까지'], ['식당·쇼핑', '주문하고 사고 바꾸기'], ['회사', '회의·면접·동료'], ['병원·생활', '아프거나 집에 문제가 생겼을 때']];
+const GROUPS = [['일상', '친구·이웃과 수다'], ['여행', '여행 가기 전에'], ['식당·쇼핑', '주문하고 사고 바꾸기'], ['회사', '회의·면접·동료'], ['병원·생활', '아프거나 집에 문제가 생겼을 때']];
+const FIRST = ['p-jake', 'p-samantha', 'p-rose', 'p-carlos', 'p-olivia'].map((id) => PEOPLE.find((p) => p.id === id)!); // 쉬운 사람부터
 const LV: Record<string, string> = { 쉬움: 'e', 보통: 'm', 어려움: 'h' };
-const loadLast = (): Saved | null => { try { const v = JSON.parse(localStorage.getItem(LAST_KEY) || 'null'); return v && PEOPLE.some((s) => s.id === v.id) ? v : null; } catch { return null; } };
-const saveLast = (v: Saved | null) => { try { if (v) localStorage.setItem(LAST_KEY, JSON.stringify(v)); else localStorage.removeItem(LAST_KEY); } catch { /* 이어 하기만 못 함 */ } };
+const MAX_SAVED = 10;
+// 사람마다 하나씩, 최근 것부터. 예전에는 마지막 대화 하나만 저장해서(배열이 아님) 그것도 읽어요
+const loadSaved = (): Saved[] => { try { const v = JSON.parse(localStorage.getItem(LAST_KEY) || '[]'); return (Array.isArray(v) ? v : [v]).filter((x) => x && Array.isArray(x.msgs) && PEOPLE.some((p) => p.id === x.id)); } catch { return []; } };
+const putSaved = (id: string, v: Saved | null) => { try { localStorage.setItem(LAST_KEY, JSON.stringify([...(v ? [v] : []), ...loadSaved().filter((x) => x.id !== id)].slice(0, MAX_SAVED))); } catch { /* 이어 하기만 못 함 */ } };
 // 번역: AI가 준 내 모국어 번역(tr)이 먼저, 없으면 대본 한국어(한국어 화면일 때만)
 const trOf = (m?: Msg) => (m ? m.tr || ko(m.ko) || '' : '');
 // 바뀐 단어만 굵게 밑줄
@@ -34,45 +37,72 @@ const Changed = ({ text, words }: { text: string; words: string[] }) => {
   const re = new RegExp(`(?<![\\w'])(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w'])`);
   return <>{text.split(re).map((p, i) => (ws.includes(p) ? <u key={i}>{p}</u> : p))}</>;
 };
-const art = (p: Person) => `linear-gradient(135deg, ${p.colors[0]}, ${p.colors[1]})`;
+// 사진 자리: 사진이 생기기 전까지 사람 색 + 사람 모양
+const Face = ({ p, className }: { p: Person; className: string }) => (
+  <span className={`cx-face ${className}`} style={{ background: `linear-gradient(${p.colors[0]}, ${p.colors[1]})` }} aria-hidden="true">
+    <svg viewBox="0 0 100 100"><circle cx="50" cy="42" r="18" /><circle cx="50" cy="105" r="40" /></svg>
+  </span>
+);
 
 export function Chat() {
   const { openSheet, closeLayer } = useUi();
   const [scene, setScene] = useState<Person | null>(null);
   const [resume, setResume] = useState<Saved | null>(null);
   const [run, setRun] = useState(0);
-  const last = loadLast();
+  const [tab, setTab] = useState<'pick' | 'all'>('pick');
+  const [group, setGroup] = useState('');
+  const [q, setQ] = useState<string | null>(null); // null = 검색 닫힘
   if (scene) return <Talk key={run} scene={scene} resume={resume} onBack={() => { setScene(null); setResume(null); }} onAgain={() => { setResume(null); setRun((r) => r + 1); }} />;
   const open = (s: Person, r: Saved | null = null) => { setResume(r); setScene(s); };
   const pick = (p: Person) => openSheet(<Profile p={p} onStart={() => { closeLayer(); open(p); }} />);
-  const lastScene = last && PEOPLE.find((s) => s.id === last.id);
-  const lastAi = last && [...last.msgs].reverse().find((m) => m.who === 'ai');
+  const show = (g: string) => { setGroup(g); setQ(null); setTab('all'); };
+  const card = (p: Person, last: string, rank = 0) => (
+    <button key={p.id} className="cx-p" onClick={() => pick(p)}>
+      <Face p={p} className="ph" />
+      {rank > 0 && <i className={`rk${rank === 1 ? ' on' : ''}`}>{rank}</i>}
+      <span className="nm"><b>{p.who}</b><i className={`lv ${LV[p.level]}`}>{tt(p.level)}</i></span>
+      <small>{tt(p.role)}</small>
+      <small className="ls">{last}</small>
+    </button>
+  );
+  const row = (title: string, list: Person[], g: string, ranked = false) => (
+    <div key={title} className="cx-sec">
+      <div className="cx-hd"><h2>{title}</h2><button onClick={() => show(g)}>{tt('전체 보기')} <span aria-hidden="true">›</span></button></div>
+      <div className="cx-row">{list.map((p, i) => card(p, p.traits.slice(0, 2).map((t) => `#${tt(t).replace(/\s/g, '')}`).join(' '), ranked ? i + 1 : 0))}</div>
+    </div>
+  );
+  const saved = loadSaved();
+  const word = (q ?? '').trim().toLowerCase();
+  const found = PEOPLE.filter((p) => (!group || p.group === group) && (!word || [p.who, p.role, p.title, p.sub, ...p.traits].some((t) => `${t} ${tt(t)}`.toLowerCase().includes(word))));
   return (
     <section className="screen cx-home">
-      <h1>{tt('누구랑 이야기할까요?')}</h1>
-      <p className="cx-desc">{tt('상황을 고르면 그 상황 속 사람이 먼저 말을 걸어요')}</p>
-      {lastScene && last && (
-        <div className="cx-resume">
-          <span className="av" style={{ background: art(lastScene) }}>{lastScene.who[0]}</span>
-          <span className="tx"><b>{tt('이어서 하기')} · {lastScene.who}</b>{lastAi && <small>{tt('"{t}" 에서 멈췄어요', { t: lastAi.en })}</small>}</span>
-          <button onClick={() => open(lastScene, last)}>{tt('이어 하기')}</button>
-        </div>
-      )}
-      {GROUPS.map(([g, d]) => { const list = PEOPLE.filter((p) => p.group === g); return (
-        <div key={g} className="cx-sec">
-          <h2>{tt(g)} <i>{list.length}</i></h2>
-          <p className="cx-gd">{tt(d)}</p>
-          <div className="cx-row">
-            {list.map((p) => (
-              <button key={p.id} className="cx-mini" onClick={() => pick(p)}>
-                <span className="top"><span className="av" style={{ background: art(p) }}>{p.who[0]}</span><span className="nm"><b>{p.who}</b><small>{tt(p.role)}</small></span></span>
-                <span className="ds">{tt(p.sub)}</span>
-                <i className={`lv ${LV[p.level]}`}>{tt(p.level)}</i>
-              </button>
-            ))}
+      <div className="cx-top">
+        {([['pick', '추천'], ['all', '탐색']] as const).map(([id, label]) => <button key={id} className={tab === id ? 'on' : ''} aria-current={tab === id} onClick={() => { setTab(id); setQ(null); }}>{tt(label)}</button>)}
+        <button className="sr" aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => { if (q !== null) setQ(null); else { setGroup(''); setTab('all'); setQ(''); } }}><Icon name="search" /></button>
+      </div>
+      {tab === 'pick' ? <>
+        {saved.length > 0 && (
+          <div className="cx-sec">
+            <h2>{tt('다시 대화할까요?')}</h2>
+            <div className="cx-row cx-again">
+              {saved.map((v) => { const p = PEOPLE.find((x) => x.id === v.id)!; const n = p.turns.length; return (
+                <button key={v.id} aria-label={`${p.who} · ${tt('이어서 하기')} ${v.k}/${n}`} onClick={() => open(p, v)}>
+                  <span className="ring" style={{ '--p': `${(v.k / n) * 100}%` } as CSSProperties}><Face p={p} className="av" /><i>{v.k}/{n}</i></span>
+                  {p.who}
+                </button>
+              ); })}
+            </div>
           </div>
+        )}
+        {row(tt('처음이면 이 사람부터'), FIRST, '', true)}
+        {[GROUPS[1], GROUPS[0], ...GROUPS.slice(2)].map(([g, title]) => row(tt(title), PEOPLE.filter((p) => p.group === g), g))}
+      </> : <>
+        {q !== null && <input className="cx-find" type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={tt('이름이나 상황으로 찾기')} aria-label={tt('검색')} />}
+        <div className="cx-row cx-chips">
+          {['', ...GROUPS.map(([g]) => g)].map((g) => <button key={g} className={`cx-chip${group === g ? ' on' : ''}`} aria-pressed={group === g} onClick={() => setGroup(g)}>{g ? tt(g) : `${tt('전체')} ${PEOPLE.length}`}</button>)}
         </div>
-      ); })}
+        {found.length ? <div className="cx-grid">{found.map((p) => card(p, tt(p.title)))}</div> : <p className="cx-none">{tt('찾는 사람이 없어요')}</p>}
+      </>}
     </section>
   );
 }
@@ -82,7 +112,7 @@ function Profile({ p, onStart }: { p: Person; onStart: () => void }) {
   return (
     <div className="cx-pf">
       <Grab />
-      <div className="who"><span className="av" style={{ background: art(p) }}>{p.who[0]}</span><span><b>{p.who} · {p.age}</b><small>{tt(p.role)} · {p.from}</small></span></div>
+      <div className="who"><Face p={p} className="av" /><span><b>{p.who} · {p.age}</b><small>{tt(p.role)} · {p.from}</small></span></div>
       <div className="tags">{p.traits.map((t) => <i key={t}>{tt(t)}</i>)}</div>
       <small className="lb">{tt('이렇게 말해요')}</small>
       <div className="tags talk" lang="en">{p.talk.map((t) => <i key={t}>{t}</i>)}</div>
@@ -127,6 +157,8 @@ function Talk({ scene, resume, onBack, onAgain }: { scene: Person; resume: Saved
 
   useEffect(() => { logAct('c'); alive.current = true; return () => { alive.current = false; rec.current?.abort(); hush(); setAudioMode('playback'); }; }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { box.current?.scrollTo({ top: box.current.scrollHeight, behavior: 'smooth' }); }, [msgs, help, open, heard, phase]);
+
+  useEffect(() => { if (phase === 'end') putSaved(scene.id, null); }, [phase, scene.id]); // 끝낸 대화는 이어 하기에서 빼요
 
   // AI 차례: 서버가 만든 대사가 있으면 그것, 없으면 대본
   useEffect(() => {
@@ -218,7 +250,7 @@ function Talk({ scene, resume, onBack, onAgain }: { scene: Person; resume: Saved
   };
   const head = (title: string) => (
     <div className="cx-head">
-      <button aria-label={tt('뒤로')} onClick={() => { rec.current?.abort(); hush(); saveLast(phase === 'me' && msgs.length ? { id: scene.id, msgs: msgs.map(({ audio: _a, ...m }) => m), k } : null); onBack(); }}>‹</button>
+      <button aria-label={tt('뒤로')} onClick={() => { rec.current?.abort(); hush(); if (phase === 'me' && msgs.some((m) => m.who === 'me')) putSaved(scene.id, { id: scene.id, msgs: msgs.map(({ audio: _a, ...m }) => m), k }); onBack(); }}>‹</button>
       <b>{title}</b>
       <button aria-label={tt('전화로 바꾸기')} onClick={() => { rec.current?.abort(); hush(); go('call'); }}><Icon name="phone" /></button>
       {phase !== 'end' && <button className="end" onClick={() => { rec.current?.abort(); hush(); setPhase('end'); }}>{tt('끝내기')}</button>}
@@ -258,7 +290,7 @@ function Talk({ scene, resume, onBack, onAgain }: { scene: Person; resume: Saved
       <div className="cx-body" ref={box}>
         {msgs.map((m, i) => m.who === 'ai' ? (
           <div key={i} className="cx-ai">
-            <i className="cx-av" style={{ background: art(scene), color: '#fff' }}>{scene.who[0]}</i>
+            <Face p={scene} className="cx-av" />
             <div className="col">
               <small className="nm">{scene.who} · {tt(scene.role)}</small>
               <div className="bub">
@@ -279,7 +311,7 @@ function Talk({ scene, resume, onBack, onAgain }: { scene: Person; resume: Saved
             {m.how !== 'picked' && open.includes(i) && fixCard(m, i)}
           </div>
         ))}
-        {phase === 'wait' && <div className="cx-ai"><i className="cx-av" style={{ background: art(scene), color: '#fff' }}>{scene.who[0]}</i><div className="col"><div className="bub dots"><i /><i /><i /></div></div></div>}
+        {phase === 'wait' && <div className="cx-ai"><Face p={scene} className="cx-av" /><div className="col"><div className="bub dots"><i /><i /><i /></div></div></div>}
         {phase === 'me' && help > 0 && first && (
           <div className="cx-card cx-help">
             <div className="hd"><small>💡 {tt('막혔어요? 하나씩 열어 봐요')}</small><button onClick={() => setHelp(0)}>{tt('닫기')}</button></div>
