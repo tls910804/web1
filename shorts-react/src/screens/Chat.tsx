@@ -93,7 +93,7 @@ function Profile({ p, onStart }: { p: Person; onStart: () => void }) {
         <ul>{p.goals.map((g) => <li key={g}>{tt(g)}</li>)}</ul>
         <p className="tw">{tt('대화 중에 예상 못 한 일이 하나 생겨요. 당황하지 말고 대답해 보세요!')}</p>
       </div>
-      <small className="lb">{tt('{who}가 먼저 말해요', { who: p.who })}</small>
+      <small className="lb">{tt('{who}의 첫마디', { who: p.who })}</small>
       <p className="first" lang="en">{p.turns[0].ai}</p>
       <button className="cx-go" onClick={onStart}>{tt('채팅으로 시작')}</button>
     </div>
