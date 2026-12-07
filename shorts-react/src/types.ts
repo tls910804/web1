@@ -85,6 +85,8 @@ export interface AppState {
   /** 무료 새 단어 사용량 (lib/vocab.ts freeLeft) */
   vocabFree: { n: number };
   vocabRun: { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[]; knewIt?: number[]; newly?: number[] };
+  /** 카드별 퀴즈·공부 결과 (lib/quiz.ts) */
+  quiz: Record<string, { ok: number; no: number; t: number; last: 0 | 1 }>;
 }
 
 export type Screen =
