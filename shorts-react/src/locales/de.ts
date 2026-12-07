@@ -593,6 +593,7 @@ export const de: Record<string, string> = {
   "틀린 것 지금 다시 보기": "Fehler jetzt ansehen",
   "틀어 두기 · {n}분 뒤 저절로 멈춰요": "Laufen lassen · stoppt nach {n} Min. von selbst",
   "파란 단어를 눌러 보세요": "Tippe auf das blaue Wort",
+  "여기를 눌러 보세요": "Tippe hier",
   "파란 표시의 뜻을 먼저 떠올려 보세요": "Überleg zuerst, was der blaue Teil bedeutet",
   "파일로 내보내기": "In Datei exportieren",
   "파일로 내보냈어요": "In Datei exportiert",

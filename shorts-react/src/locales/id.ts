@@ -598,6 +598,7 @@ export const id: Record<string, string> = {
   "틀린 것 지금 다시 보기": "Lihat kesalahan sekarang",
   "틀어 두기 · {n}분 뒤 저절로 멈춰요": "Biarkan berputar · berhenti sendiri setelah {n} menit",
   "파란 단어를 눌러 보세요": "Ketuk kata yang biru",
+  "여기를 눌러 보세요": "Ketuk di sini",
   "파란 표시의 뜻을 먼저 떠올려 보세요": "Pikirkan dulu arti bagian yang biru",
   "파일로 내보내기": "Ekspor ke file",
   "파일로 내보냈어요": "Diekspor ke file",

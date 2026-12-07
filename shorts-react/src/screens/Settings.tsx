@@ -10,7 +10,7 @@ import { useUi } from '../ui';
 import { callsToday, FREE_CALLS } from './Call';
 import { streakOf } from './Stats';
 import { mastered } from '../lib/srs';
-import { SHOWN_LANGS } from '../data';
+import { NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { useLangPick } from './LangPickers';
 import { Flag, byOrder } from '../components/Flag';
 
@@ -29,7 +29,7 @@ function LangSheet({ tab }: { tab: 'learn' | 'native' }) {
   const { closeLayer } = useUi();
   const { setNative, toggleLearn } = useLangPick();
   const dev = navigator.language.slice(0, 2);
-  const items = [...(SHOWN_LANGS)].sort(byOrder).filter((l) => tab === 'native' || l.code !== state.native);
+  const items = [...(tab === 'native' ? NATIVE_SHOWN : SHOWN_LANGS)].sort(byOrder).filter((l) => tab === 'native' || l.code !== state.native);
   return (
     <div className="lg-sheet">
       <div className="grab" />
