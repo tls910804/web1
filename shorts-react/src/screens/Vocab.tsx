@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
@@ -390,11 +390,11 @@ function Placement({ code, words, keys, chips, onDone }: { code: string; words: 
       <div className="vb-body vb-test">
         <span className="rc-chip">{tt('수준 테스트')} · {langName(code)}</span>
         <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
-        <p className="vb-q">{tt('알맞은 뜻을 골라 보세요')}</p>
+        {picked === null ? <p className="vb-q">{tt('알맞은 뜻을 골라 보세요')}</p> : <Verdict ok={picked === i} text={picked === i ? tt('정답이에요!') : tt('괜찮아요, 지금 배워요')} />}
         <div className="vb-opts">
           {opts.map((k) => (
-            <button key={k} disabled={picked !== null} onClick={() => choose(k)}
-              className={picked === null ? '' : k === i ? 'ok' : k === picked ? 'no' : ''}>{words[k][1]}</button>
+            <Opt key={k} label={words[k][1]} disabled={picked !== null} onClick={() => choose(k)}
+              state={picked === null ? '' : k === i ? 'ok' : k === picked ? 'no' : 'dim'} tag={picked !== null && picked !== i && k === i} />
           ))}
         </div>
         <div className="vb-foot"><Button kind="link" onClick={() => choose(null)}>{tt('몰라요')}</Button></div>
@@ -404,6 +404,22 @@ function Placement({ code, words, keys, chips, onDone }: { code: string; words: 
 }
 
 const SPEEDS = [1, 0.8, 0.6];
+
+/** 정답은 초록 ✓, 틀린 답은 주황 ✕. 색만으로 구분하지 않게 아이콘도 같이 써요 */
+const Mark = ({ no }: { no?: boolean }) => (
+  <i className={`vb-mk${no ? ' no' : ''}`} aria-hidden><svg viewBox="0 0 24 24"><path d={no ? 'M8.3 8.3l7.4 7.4M15.7 8.3l-7.4 7.4' : 'M7 12.5l3.2 3.2L17 8.8'} /></svg></i>
+);
+const Verdict = ({ ok, text }: { ok: boolean; text: string }) => <p className={`vb-res2${ok ? ' ok' : ''}`} role="status"><Mark no={!ok} />{text}</p>;
+/** 보기 하나: 고른 뒤에는 정답(초록)·내 답(주황)·나머지(흐리게)로 보여 줘요 */
+function Opt({ label, state, tag, ...rest }: { label: string; state: '' | 'ok' | 'no' | 'dim'; tag?: boolean } & ButtonHTMLAttributes<HTMLButtonElement>) {
+  return (
+    <button {...rest} className={state}>
+      {state === 'ok' && <Mark />}{state === 'no' && <Mark no />}
+      {label}
+      {tag && <em className="vb-tag">{tt('정답')}</em>}
+    </button>
+  );
+}
 
 /** 내 답: 틀린 글자는 빨강, 빠진 자리는 ‸ */
 function Mine({ text, ops }: { text: string; ops: Op[] }) {
@@ -452,6 +468,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const say = (t: string) => { if (!state.vocabMute) speak(t, code, { quiet: true }); };
   const [t0] = useState(Date.now);
   const [round, setRound] = useState(1);
+  const [pop, setPop] = useState(false); // 바퀴가 바뀔 때만 칩이 한 번 나타나요
   const [list, setList] = useState(ids);
   const [steps, setSteps] = useState<Step[]>(() => (quick ? ids.map((w): Step => ({ w, kind: 'choose' }))
     : buildSteps(ids.filter((i) => !run?.done.includes(i)), (i) => state.vocab[keyOf(code, words[i])]?.[0] ?? 0)));
@@ -496,7 +513,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     // 한 바퀴 다 돌면, 카드로 배운 단어만 고르기 → 쓰기로 한 번 더
     if (mode === 'learn' && round === 1 && n >= steps.length && newly.length && !steps.some((x) => x.again))
       setSteps((st) => [...st, ...newly.map((w): Step => ({ w, kind: 'choose', again: true })), ...newly.map((w): Step => ({ w, kind: 'cloze', again: true }))]);
-    setAt(n); setResult(undefined); setHint(false); setText(''); setChosen(null);
+    setAt(n); setPop(false); setResult(undefined); setHint(false); setText(''); setChosen(null);
   };
   const go = () => advance(at + 1);
   const cardNext = (wi: number) => setSteps((st) => [...st.slice(0, at + 1), { w: wi, kind: 'intro' }, ...st.slice(at + 1)]);
@@ -562,15 +579,33 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
 
   const same = (a: string) => a.trim().toLowerCase().replace(/\s+/g, ' ');
   const check = () => { if (text.trim() && !result) end(same(text) === same(ans) ? 'ok' : 'wrong'); };
-  const again = () => { setRound((r) => r + 1); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
+  const again = () => { setRound((r) => r + 1); setPop(true); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
   const starred = state.vocabStar.includes(k);
+  // 오늘 단어 전체를 한 줄로: g 통과, o 연습 중, r 3번째 도전부터(보라), '' 아직 안 푼 단어
+  const left = new Set(list);
+  // 이번 바퀴에서 아직 안 푼 단어는 회색, 틀린 단어만 색칠해요
+  const st = (x: number) => round > 1 && !left.has(x) ? 'g'
+    : miss.includes(x) || (newly.includes(x) && steps.slice(at).some((y) => y.w === x && y.again)) ? (round > 2 ? 'r' : 'o')
+    : done.includes(x) ? 'g' : '';
+  const sts = ids.map(st);
+  const pass = sts.filter((x) => x === 'g').length, prac = round > 1 ? [...left].filter((x) => st(x) !== 'g').length : sts.filter((x) => x === 'o').length;
+  const rest = ids.length - pass - prac;
+  // 다시 나온 단어는 매 바퀴 틀린 단어라, 바퀴 번호가 곧 그 단어의 도전 횟수예요
+  const [tryA, tryB = ''] = tt('이 단어 {n}번째 도전', { n: '\u0000' }).split('\u0000');
+  const unit = tryB.match(/^번째/)?.[0] ?? '';
+  const roundChip = (
+    <span className={`vb-try${round > 2 ? ' hot' : ''}${pop ? ' pop' : ''}`}>
+      <i aria-hidden>{round > 2 ? '✨' : '💪'}</i>
+      <span>{tryA}<b>{round}{unit}</b>{tryB.slice(unit.length)}{round > 2 ? ` · ${tt('이번엔 꼭!')}` : '!'}</span>
+    </span>
+  );
   const big = { minHeight: 49, padding: '14px 16px' };
 
   // 인스타그램 스토리처럼 단어마다 한 칸
-  const prog = (
+  const prog = (<>
     <div className="vb-head">
-      <div className="vb-story" role="progressbar" aria-valuenow={done.length} aria-valuemax={list.length}>
-        {list.map((x) => <i key={x} className={done.includes(x) ? 'on' : step?.w === x ? 'now' : ''} />)}
+      <div className="vb-story" role="progressbar" aria-valuenow={pass} aria-valuemax={ids.length}>
+        {ids.map((x, i) => <i key={x} className={step?.w === x ? 'now' : sts[i]} />)}
       </div>
       {w && <button className={`vb-star${starred ? ' on' : ''}`} aria-label={tt('어려운 단어')} aria-pressed={starred}
         onClick={() => set((s) => ({ vocabStar: starred ? s.vocabStar.filter((x) => x !== k) : [...s.vocabStar, k] }))}>{starred ? '★' : '☆'}</button>}
@@ -578,7 +613,13 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
         aria-label={tt('소리 없이')}><Icon name="speak" />{state.vocabMute && <i aria-hidden />}</button>
       <button onClick={onList}>{tt('목록')}</button>
     </div>
-  );
+    <div className="vb-sum">
+      <b>{tt('단어 {n}개', { n: ids.length })}</b>
+      <span className="g">✓ {tt('{n} 통과', { n: pass })}</span>
+      {prac > 0 && <span className={round > 2 ? 'r' : 'o'}>↻ {tt('{n} 연습 중', { n: prac })}</span>}
+      {rest > 0 && <span>{tt('{n} 남음', { n: rest })}</span>}
+    </div>
+  </>);
 
   if (!step || !w) {
     const right = Math.max(0, list.length - new Set(miss).size - knew.length);
@@ -589,8 +630,14 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
         <div className="vb-body vb-end">
           {miss.length ? (
             <>
-              <h2>{right ? tt('{n}개 맞혔어요', { n: right }) : tt('한 번 더 해 봐요')}</h2>
-              <p>{tt('헷갈린 단어를 바로 이어서 연습해요')}</p>
+              <h2>{pass ? tt('{a}개 중 {b}개 통과!', { a: ids.length, b: pass }) : tt('한 번 더 해 봐요')}</h2>
+              <p>{tt('남은 {n}개만 이어서 연습해요', { n: new Set(miss).size })}</p>
+              <ul className="vb-next">
+                {[...new Set(miss)].map((x) => (
+                  <li key={x}><span><b lang={langTag(code)}>{words[x][0]}</b><small>{words[x][1]}</small></span>
+                    <em className={round + 1 > 2 ? 'hot' : ''}>{tt('다음이 {n}번째 도전', { n: round + 1 })}</em></li>
+                ))}
+              </ul>
               <div className="vb-foot"><Button style={big} onClick={again}>{tt('이어서 공부하기')}</Button></div>
             </>
           ) : (
@@ -636,20 +683,15 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     <div className="vb-session">
       {prog}
       <div className="vb-body vb-test">
-        {chosen === null
-          ? <span className="rc-chip">{quick ? tt('빠른 복습') : step.again ? tt('다시 한 번') : tt('단어')} · {langName(code)}</span>
-          : <b className={`vb-verdict${chosen === step.w ? ' ok' : ''}`}>{chosen === step.w ? (step.again || quick ? tt('정답이에요!') : `✓ ${tt('알고 있었네요!')}`) : tt('괜찮아요, 지금 배워요')}</b>}
+        {round > 1 ? roundChip : <span className="rc-chip">{quick ? tt('빠른 복습') : step.again ? tt('다시 한 번') : tt('단어')} · {langName(code)}</span>}
         <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
         {!quick && gap && <p className="vb-in" lang={langTag(code)}>{gap[0]}<mark>{gap[1]}</mark>{gap[2]}</p>}
-        <p className="vb-q">{tt('알맞은 뜻은?')}</p>
+        {chosen === null ? <p className="vb-q">{tt('알맞은 뜻은?')}</p>
+          : <Verdict ok={chosen === step.w} text={chosen === step.w ? (step.again || quick ? tt('정답이에요!') : tt('알고 있었네요!')) : step.again || quick ? tt('괜찮아요, 다시 기억해 봐요') : tt('괜찮아요, 지금 배워요')} />}
         <div className="vb-opts">
           {opts.map((o) => (
-            <button key={o} disabled={chosen !== null} onClick={() => choose(o)}
-              className={chosen === null ? '' : o === step.w ? 'ok' : o === chosen ? 'no' : ''}>
-              {chosen !== null && o === step.w && <span aria-label={tt('정답')}>✓ </span>}
-              {chosen !== null && o === chosen && o !== step.w && <span aria-label={tt('내 답')}>✕ </span>}
-              {words[o][1]}
-            </button>
+            <Opt key={o} label={words[o][1]} disabled={chosen !== null} onClick={() => choose(o)}
+              state={chosen === null ? '' : o === step.w ? 'ok' : o === chosen ? 'no' : 'dim'} tag={chosen !== null && chosen !== step.w && o === step.w} />
           ))}
         </div>
         <div className="vb-foot">
@@ -676,7 +718,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
               <span className="ic">{result === 'ok' ? <Icon name="check" /> : '!'}</span>
               <b>{result === 'ok' ? tt('정답이에요!') : tt('괜찮아요, 다음에 또 나와요')}</b>
             </div>
-          ) : <span className="rc-chip">{step.again ? tt('써 보기 · 틀렸던 단어만') : tt(TITLE[mode])} · {langName(code)}</span>}
+          ) : round > 1 ? roundChip : <span className="rc-chip">{step.again ? tt('써 보기 · 틀렸던 단어만') : tt(TITLE[mode])} · {langName(code)}</span>}
           <form onSubmit={(e) => { e.preventDefault(); check(); }}>
             <p className="rc-s" lang={langTag(code)}>
               {gap![0]}
