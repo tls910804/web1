@@ -28,8 +28,8 @@ const VIDEO_CARD: Card = {
   id: 'yt-friends-on-a-break', lang: 'en', cat: '감정', tab: '드라마·영화',
   words: ['Oh,', 'I', 'am', 'so', 'mad,', 'Ross.', 'I', "don't", 'think', "I've", 'ever', 'been', 'this', 'angry.', 'But', 'about', 'the', 'time', 'I', 'said', 'we', 'were', 'on a break.'],
   key: [22], expr: 'on a break',
-  tr: { ko: '아, 나 정말 화났어, 로스. 이렇게 화난 적은 없는 것 같아. 그런데 내가 우리 잠깐 헤어진 거라고 했던 그때 말이야.', en: "Oh, I am so mad, Ross. I don't think I've ever been this angry. But about the time I said we were on a break." },
-  mean: { ko: '(연인이) 잠시 헤어진 상태인', en: 'taking time apart in a relationship' },
+  tr: { ko: '아, 나 정말 화났어, 로스. 이렇게 화난 적은 없는 것 같아. 그런데 내가 우리 잠깐 헤어진 거라고 했던 그때 말이야.', en: "Oh, I am so mad, Ross. I don't think I've ever been this angry. But about the time I said we were on a break.", vi: 'Ôi, em giận lắm, Ross. Em nghĩ chưa bao giờ giận đến thế. Còn về cái lần anh nói tụi mình đang tạm chia tay.' },
+  mean: { ko: '(연인이) 잠시 헤어진 상태인', en: 'taking time apart in a relationship', vi: 'đang tạm chia tay' },
   // 단어 시간은 이 쇼츠(Sitcom Dose)의 유튜브 자동 자막에서 읽은 값
   video: { id: 'Gf-7s8F85Vg', start: 0, end: 11, ratio: 9 / 16, times: [0.44, 0.69, 0.82, 1.19, 1.81, 2.19, 2.6, 2.69, 2.81, 3.06, 3.31, 3.44, 3.69, 3.94, 6.19, 6.31, 6.56, 6.69, 6.94, 7.06, 7.32, 7.44, 8.44] },
 };
