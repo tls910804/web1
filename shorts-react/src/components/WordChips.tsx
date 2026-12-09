@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { NO_SPACE } from '../constants';
 import { langTag } from '../lib/text';
-import { ROMAN } from '../lib/roman';
+import { romanOf } from '../lib/romanCard';
 import type { Card } from '../types';
 
 interface Props {
@@ -45,7 +45,8 @@ export function WordChips({ card, highlight, selected, onWord, small, spoken, pa
     if (spoken === undefined && last && hl.includes(j) && hl.includes(j - 1)) last.push(j); else groups.push([j]);
   });
   // 긴 문장은 글자를 줄여 한 화면에 들어오게 한다 (한·중·일 글자는 영문보다 넓어서 더 크게 센다)
-  const ro = roman ? ROMAN[card.lang] : undefined;
+  const ro = roman ? romanOf(card) : undefined;
+  const text = (g: number[]) => g.map((j) => card.words[j]).join(NO_SPACE[card.lang] ? '' : ' ');
   const long = !small && card.words.join(' ').length * (['ko', 'ja', 'zh'].includes(card.lang) ? 1.8 : 1) > 45;
   return (
     <div ref={box} {...dragProps} className={`words${small ? ' sm' : ''}${long ? ' long' : ''}${spoken !== undefined ? ' sync' : ''}${paged ? ' paged' : ''}${ro ? ' ro' : ''}`} lang={langTag(card.lang)}>
@@ -54,7 +55,7 @@ export function WordChips({ card, highlight, selected, onWord, small, spoken, pa
           key={g[0]}
           className={`w${hl.includes(g[0]) ? ' key' : ''}${g.some((j) => selected?.includes(j)) ? ' sel' : ''}${spoken === g[0] ? ' now' : spoken !== undefined && g[0] < spoken ? ' said' : ''}`}
           onClick={onWord ? () => onWord(g[0]) : undefined}
-        >{ro ? <><span>{g.map((j) => card.words[j]).join(' ')}</span><small aria-hidden>{ro(g.map((j) => card.words[j]).join(' '))}</small></> : g.map((j) => card.words[j]).join(NO_SPACE[card.lang] ? '' : ' ')}</button>
+        >{ro ? <><span>{text(g)}</span><small aria-hidden>{ro(g)}</small></> : text(g)}</button>
       ))}
     </div>
   );
