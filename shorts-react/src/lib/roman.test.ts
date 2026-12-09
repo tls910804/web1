@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { romanize } from './roman.ts';
+import { romanize, ROMAN } from './roman.ts';
 
 const cases: [string, string][] = [
   ['부탁해요.', 'bu·ta·kae·yo'], ['자리', 'ja·ri'], ['두 명', 'du myeong'], ['감사합니다', 'gam·sa·ham·ni·da'],
@@ -9,3 +9,10 @@ const cases: [string, string][] = [
 ];
 for (const [k, want] of cases) assert.equal(romanize(k), want, k);
 console.log('ok roman');
+
+const ru: [string, string][] = [
+  ['Я', 'ya'], ['уже', 'u·zhe'], ['иду.', 'i·du'], ['Счёт,', 'schyot'], ['пожалуйста.', 'po·zha·luy·sta'], ['находится', 'na·kho·di·tsa'],
+  ['Ничего', 'ni·che·vo'], ['страшного.', 'stra·shno·vo'], ['начнём', 'na·chnyom'], ['сегодня', 'se·vo·dnya'], ['сколько', 'skol·ko'], ['намного', 'nam·no·go'], ['что-то', 'shto-to'], ['нравится', 'nra·vi·tsa'], ['справишься', 'spra·vi·shsya'], ['завтра', 'za·vtra'], ['её', 'ye·yo'], ['объявление', 'o·bya·vle·ni·ye'],
+];
+for (const [k, want] of ru) assert.equal(ROMAN.ru(k), want, k);
+console.log('ok roman ru');

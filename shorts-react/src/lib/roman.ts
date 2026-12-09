@@ -76,4 +76,50 @@ function word(w: string): string {
   return out.join('·');
 }
 
-export const romanize = (text: string) => text.split(/\s+/).map(word).filter(Boolean).join(' ');
+const romanizeKo = (text: string) => text.split(/\s+/).map(word).filter(Boolean).join(' ');
+
+// 러시아어 → 라틴 글자 (읽기 쉬운 영어식 표기). 글자 마디는 · 로 끊는다.
+// shortcut: 강세·모음 약화(о → a)는 표시 안 함, 끝의 -ого/-его만 소리대로 -ovo/-yevo.
+const RU: Record<string, string> = {
+  а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'yo', ж: 'zh', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p',
+  р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'shch', ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya',
+};
+const RU_V = 'аеёиоуыэюя';
+const RU_SAY: Record<string, string> = { сегодня: 'севодня', что: 'што', чтобы: 'штобы', конечно: 'конешно', скучно: 'скушно' };
+const RU_GO = new Set(['много', 'немного', 'намного', 'ненамного', 'строго', 'дорого', 'недорого', 'убого', 'полого']);
+function ruWord(w0: string): string {
+  let w = w0.toLowerCase().replace(/[^а-яё0-9-]/g, '');
+  if (!w) return '';
+  if (w.includes('-')) return w.split('-').map(ruWord).join('-'); // что-то → shto-to
+  w = RU_SAY[w] ?? w;
+  if (!RU_GO.has(w)) w = w.replace(/([ое])го$/, '$1во'); // страшного → страшнова
+  w = w.replace(/ть?ся$/, 'ца'); // -тся/-ться → -ца
+  // 마디 나누기: 모음마다 한 마디. 모음 사이 자음은 뒤 마디로 (й는 앞에, р л м н 뒤에 자음이 더 있으면 앞에)
+  const sy: string[] = [];
+  let cur = '';
+  const ch = [...w];
+  ch.forEach((c, i) => {
+    cur += c;
+    if (!RU_V.includes(c)) return;
+    const rest = ch.slice(i + 1);
+    const nextV = rest.findIndex((x) => RU_V.includes(x));
+    if (nextV < 0) return; // 마지막 모음: 남은 자음은 이 마디에
+    let take = 0; // 앞 마디에 남길 자음 수
+    while (take < nextV && 'йьъ'.includes(rest[take])) take++;
+    if (take + 1 < nextV && 'рлмн'.includes(rest[take])) take++;
+    cur += rest.slice(0, take).join('');
+    ch.splice(i + 1, take);
+    sy.push(cur); cur = '';
+  });
+  if (cur) sy.push(cur);
+  return sy.map((x, si) => [...x].map((c, i) => {
+    const prev = i ? x[i - 1] : si ? sy[si - 1].slice(-1) : '';
+    if (c === 'е' && (!prev || RU_V.includes(prev) || 'ьъ'.includes(prev))) return 'ye'; // 단어 처음·모음 뒤 е는 ye
+    return RU[c] ?? c;
+  }).join('')).join('·');
+}
+const romanizeRu = (text: string) => text.split(/[\s—]+/).map(ruWord).filter(Boolean).join(' ');
+
+/** 로마자 발음을 보여 주는 언어 (원래 라틴 글자인 언어는 없음) */
+export const ROMAN: Record<string, (text: string) => string> = { ko: romanizeKo, ru: romanizeRu };
+export const romanize = romanizeKo;

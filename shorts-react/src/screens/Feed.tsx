@@ -6,6 +6,7 @@ import { Expr } from '../components/Rows';
 import { fitCard, TipBox } from '../components/TipBox';
 import { CARDS } from '../data';
 import { WordChips } from '../components/WordChips';
+import { ROMAN } from '../lib/roman';
 import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
 import { ding } from './Exercise';
@@ -303,7 +304,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
             )}
           </div>
           <button className={`act${state.hideTr ? ' off' : ''}`} aria-label={tt('해석 가리기')} onClick={() => set({ hideTr: !state.hideTr })}><Icon name={state.hideTr ? 'eyeOff' : 'eye'} /></button>
-          {cur?.lang === 'ko' && !cur.video && <button className={`act ro-btn${state.roman ? ' on' : ''}`} aria-label={tt('발음 보기')} aria-pressed={state.roman} onClick={() => set({ roman: !state.roman })}><i>가a</i></button>}
+          {cur && ROMAN[cur.lang] && !cur.video && <button className={`act ro-btn${state.roman ? ' on' : ''}`} aria-label={tt('발음 보기')} aria-pressed={state.roman} onClick={() => set({ roman: !state.roman })}><i>가a</i></button>}
           <div className="spd-wrap">
             <button className="act" aria-label={tt('더 보기')} aria-expanded={pop === 'more'} onClick={() => setPop(pop === 'more' ? null : 'more')}><Icon name="more" /></button>
             {pop === 'more' && (

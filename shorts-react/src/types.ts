@@ -50,7 +50,7 @@ export interface AppState {
   custom: Card[];
   known: string[];
   hideTr: boolean;
-  /** 한국어 카드 단어 칩 안에 로마자 발음 */
+  /** 단어 칩 안에 로마자 발음 (한국어·러시아어 등) */
   roman: boolean;
   tapped: boolean;
   account: string | null;
