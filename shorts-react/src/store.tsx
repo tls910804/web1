@@ -1,7 +1,7 @@
 import { setUiLang } from './i18n';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { STORE_KEY } from './constants';
-import { ON_LANGS } from './data';
+import { NATIVE_LANGS, ON_LANGS } from './data';
 import type { AppState } from './types';
 
 const defaults: AppState = {
@@ -70,7 +70,7 @@ export function normalize(raw: Partial<AppState>): AppState {
   if (!s.best || s.best < s.streak) s.best = s.streak;
   // 숨긴 언어를 배울 언어로 골라 둔 경우 빼요 (내 언어는 11개 다 돼요)
   // 내 언어도 배울 언어와 같은 6개만 (번역·팁이 있는 언어). 예전에 다른 언어를 골랐으면 영어로
-  if (!ON_LANGS.includes(s.native)) s.native = 'en';
+  if (!NATIVE_LANGS.includes(s.native)) s.native = 'en';
   s.learn = s.learn.filter((c) => ON_LANGS.includes(c) && c !== s.native);
   if (!s.learn.length) s.learn = [s.native === 'en' ? 'ja' : 'en']; // 내 언어가 바뀌어 배울 언어가 비면 (LangPickers와 같은 규칙)
   return s;

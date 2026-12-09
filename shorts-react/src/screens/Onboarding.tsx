@@ -1,9 +1,9 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
 import { FaceButton } from '../components/FaceButton';
 import { Icon } from '../components/Icon';
-import { CARDS, SHOWN_LANGS } from '../data';
+import { CARDS, NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { WordChips } from '../components/WordChips';
 import { lang, langTag, sentence, trOf, langName } from '../lib/text';
 import { useStore } from '../store';
@@ -55,7 +55,7 @@ export function Onboarding() {
   // 설명 언어는 묻지 않고 기기 언어로 맞춘다 (지원하지 않는 언어면 기본값 유지)
   useEffect(() => {
     const code = navigator.language.slice(0, 2);
-    if (code !== state.native && SHOWN_LANGS.some((l) => l.code === code)) set((s) => ({ native: code, learn: s.learn.filter((c) => c !== code) }));
+    if (code !== state.native && NATIVE_SHOWN.some((l) => l.code === code)) set((s) => ({ native: code, learn: s.learn.filter((c) => c !== code) }));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const [tapped, setTapped] = useState(false);
@@ -68,7 +68,7 @@ export function Onboarding() {
   // 저장 체험 가이드: 1 단어 누르기 → 2 두 번 탭 → 3 완료
   const guide = !tapped ? 1 : !saved ? 2 : 3;
   const practiceCard = (back: boolean) => sample && (
-    <div className={`rcard ob-practice${back ? ' back' : ` g${guide}`}`} onDoubleClick={() => !back && setSaved(true)}>
+    <div className={`rcard ob-practice${back ? ' back' : ` g${guide}`}`} onDoubleClick={() => !back && setSaved(true)} style={{ '--tap-hint': JSON.stringify(tt('여기를 눌러 보세요')) } as CSSProperties}>
       {back ? (
         <span className="rc-chip">{tt(sample.cat)} · {langName(sample.lang)}</span>
       ) : (
@@ -119,7 +119,7 @@ export function Onboarding() {
             <h2 className="title ob-q">{ask[0]}</h2>
             {state.native !== 'en' && <p className="ob-en">Which language do you speak?</p>}
             <div className="ob-nat">
-              {[...SHOWN_LANGS].sort((a, b) => (a.code === dev ? -1 : b.code === dev ? 1 : LANG_ORDER.indexOf(a.code) - LANG_ORDER.indexOf(b.code))).map((l) => {
+              {[...NATIVE_SHOWN].sort((a, b) => (a.code === dev ? -1 : b.code === dev ? 1 : LANG_ORDER.indexOf(a.code) - LANG_ORDER.indexOf(b.code))).map((l) => {
                 const on = l.code === state.native;
                 const sub = l.code === dev ? ask[2] : state.native === 'ko' && l.code !== 'ko' ? tt(l.ko) : '';
                 return (

@@ -1,7 +1,7 @@
 // 실행: node --experimental-strip-types --test src/policy.test.ts
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { POLICY, dayKey, invalid, overLimit, systemPrompt, type ReactBody } from './policy.ts';
+import { POLICY, dayKey, fixPrompt, invalid, invalidFix, overLimit, systemPrompt, type ReactBody } from './policy.ts';
 
 const ok: ReactBody = {
   device: 'abc-123',
@@ -33,4 +33,26 @@ test('프롬프트에 다음 대사와 미션이 들어감', () => {
 test('마지막 줄(다음 대사 없음)은 통과하고 작별 인사를 시켜요', () => {
   assert.equal(invalid({ ...ok, next: '' }), null);
   assert.ok(systemPrompt({ ...ok, next: '' }).includes('goodbye'));
+});
+
+test('모국어 코드: 아는 것만 통과', () => {
+  assert.equal(invalid({ ...ok, lang: 'ja' }), null);
+  assert.equal(invalid({ ...ok, lang: 'toString' }), 'lang');
+  assert.match(systemPrompt({ ...ok, lang: 'ja' }), /Japanese translation/);
+});
+test('첨삭 요청: how가 있어야 하고 next는 필요 없음', () => {
+  const { next: _n, ...rest } = ok;
+  assert.equal(invalidFix({ ...rest, how: 'said' }), null);
+  assert.equal(invalidFix({ ...rest, how: 'shout' }), 'how');
+  assert.equal(invalidFix({ ...rest, how: 'typed', said: '' }), 'said');
+  assert.match(fixPrompt({ ...rest, how: 'said', lang: 'vi' }), /Vietnamese/);
+  assert.match(fixPrompt({ ...rest, how: 'said' }), /mishearing/);
+});
+test('캐릭터: 성격·변수·목소리는 모양만 맞으면 통과하고 지시문에 들어감', () => {
+  const p = { ...ok, scene: { ...ok.scene, persona: 'Jake, a laid-back barista', twist: 'no iced americano' }, voice: 'm' as const };
+  assert.equal(invalid(p), null);
+  assert.equal(invalid({ ...p, voice: 'x' as never }), 'voice');
+  assert.equal(invalid({ ...p, scene: { ...p.scene, persona: 'a'.repeat(601) } }), 'persona');
+  assert.match(systemPrompt(p), /laid-back barista[\s\S]*no iced americano/);
+  assert.doesNotMatch(systemPrompt({ ...p, next: '' }), /surprise/); // 마지막 인사 때는 변수 없음
 });
