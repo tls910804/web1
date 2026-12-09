@@ -1,6 +1,6 @@
 """Edge TTS(Microsoft 신경망 음성, 무료·가입 없음)로 음성 파일 만들기. gen.py와 같은 파일 이름·manifest 형식이에요.
 
-사용: python3 gen_edge.py [--limit 2]
+사용: python3 gen_edge.py [--limit 2] [--lang vi]
   pip install edge-tts 가 필요해요. 비공식 서비스라 갑자기 막힐 수 있고, 앱을 공개·수익화하면 약관 위험이 있어요.
   --limit N은 테스트용이에요: 언어마다 문장 N개만 tools/audio/sample/에 만들어요(앱 파일은 건드리지 않아요).
   끊겨도 다시 실행하면 .edge_done.json 기록을 보고 이어서 만들어요.
@@ -42,6 +42,10 @@ for c in cards:
         t = clean(w)
         if t: jobs.setdefault((l, t), False)
 
+if '--lang' in sys.argv:  # 한 언어만 만들 때: --lang vi
+    _only = sys.argv[sys.argv.index('--lang') + 1]
+    jobs = {k: v for k, v in jobs.items() if k[0] == _only}
+
 async def tts(text, lang, rate, m4a):
     mp3 = m4a + '.mp3'
     await edge_tts.Communicate(text, VOICES[lang], rate=rate).save(mp3)
@@ -62,7 +66,7 @@ async def main():
         try:
             for suffix, rate in [('', '+0%')] + ([('.slow', SLOW.get(l, '-35%'))] if sentence else []):
                 m4a = f'{OUT}/{h}{suffix}.m4a'
-                if m4a not in done:
+                if m4a not in done and not os.path.exists(m4a):  # 이미 있는 파일(다른 목소리)은 덮어쓰지 않는다
                     try:
                         await tts(text, l, rate, m4a)
                     except Exception:
