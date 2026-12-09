@@ -12,6 +12,7 @@ const defaults: AppState = {
   custom: [],
   known: [],
   hideTr: false,
+  roman: true,
   tapped: false,
   account: null,
   loginAsked: false,

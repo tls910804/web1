@@ -248,7 +248,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
               </div>}
               {c.video && <VideoBlock video={c.video} active={c.id === curId} onSpoken={onSpoken(c)} />}
               {onlyVideo && <div className="sh-meta"><span>{tt(c.cat)} · {langName(c.lang)}</span><span>{i + 1} / {cards.length}</span></div>}
-              <WordChips card={c} selected={selection?.cardId === c.id ? selection.set : undefined} onWord={(wi) => onWord(c, wi)} spoken={spokenOf(c)} paged={!!c.video} />
+              <WordChips card={c} selected={selection?.cardId === c.id ? selection.set : undefined} onWord={(wi) => onWord(c, wi)} spoken={spokenOf(c)} paged={!!c.video} roman={state.roman && !c.video} />
               {hid(c) ? <button className="tr-cover">{tt('눌러서 해석 보기')}</button>
                 : <p className={`tr${state.hideTr ? ' open' : ''}`}>{trOf(c.tr, state.native)}</p>}
               {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
@@ -303,6 +303,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
             )}
           </div>
           <button className={`act${state.hideTr ? ' off' : ''}`} aria-label={tt('해석 가리기')} onClick={() => set({ hideTr: !state.hideTr })}><Icon name={state.hideTr ? 'eyeOff' : 'eye'} /></button>
+          {cur?.lang === 'ko' && !cur.video && <button className={`act ro-btn${state.roman ? ' on' : ''}`} aria-label={tt('발음 보기')} aria-pressed={state.roman} onClick={() => set({ roman: !state.roman })}><i>가a</i></button>}
           <div className="spd-wrap">
             <button className="act" aria-label={tt('더 보기')} aria-expanded={pop === 'more'} onClick={() => setPop(pop === 'more' ? null : 'more')}><Icon name="more" /></button>
             {pop === 'more' && (

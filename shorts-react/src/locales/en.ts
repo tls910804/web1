@@ -624,6 +624,7 @@ export const en: Record<string, string> = {
   "해 봄": "Tried",
   "해석": "Translation",
   "해석 가리기": "Hide translation",
+  "발음 보기": "Show pronunciation",
   "핵심 표현": "Key phrase",
   "헷갈리면 다시 짧아져요": "Mix it up and it gets shorter",
   "헷갈린 문장은 금방 다시 나와서 바로 복습할 수 있어요": "Sentences you mix up come back soon, so you can review right away",

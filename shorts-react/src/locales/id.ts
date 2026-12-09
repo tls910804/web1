@@ -624,6 +624,7 @@ export const id: Record<string, string> = {
   "해 봄": "Dicoba",
   "해석": "Terjemahan",
   "해석 가리기": "Sembunyikan terjemahan",
+  "발음 보기": "Tampilkan pelafalan",
   "핵심 표현": "Frasa kunci",
   "헷갈리면 다시 짧아져요": "Kalau bingung, jadi pendek lagi",
   "헷갈린 문장은 금방 다시 나와서 바로 복습할 수 있어요": "Kalimat yang membingungkan cepat muncul lagi, jadi bisa langsung diulang",

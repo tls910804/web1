@@ -619,6 +619,7 @@ export const fr: Record<string, string> = {
   "해 봄": "Essayé",
   "해석": "Traduction",
   "해석 가리기": "Masquer la traduction",
+  "발음 보기": "Afficher la prononciation",
   "핵심 표현": "Expression clé",
   "헷갈리면 다시 짧아져요": "Si tu confonds, ça raccourcit",
   "헷갈린 문장은 금방 다시 나와서 바로 복습할 수 있어요": "Les phrases qui te mélangent reviennent vite pour que tu les révises",

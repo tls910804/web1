@@ -619,6 +619,7 @@ export const vi: Record<string, string> = {
   "해 봄": "Đã thử",
   "해석": "Bản dịch",
   "해석 가리기": "Ẩn bản dịch",
+  "발음 보기": "Hiện phát âm",
   "핵심 표현": "Cụm từ chính",
   "헷갈리면 다시 짧아져요": "Nhầm thì lại ngắn đi",
   "헷갈린 문장은 금방 다시 나와서 바로 복습할 수 있어요": "Câu hay nhầm sẽ sớm xuất hiện lại để bạn ôn ngay",

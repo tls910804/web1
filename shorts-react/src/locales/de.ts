@@ -619,6 +619,7 @@ export const de: Record<string, string> = {
   "해 봄": "Probiert",
   "해석": "Übersetzung",
   "해석 가리기": "Übersetzung ausblenden",
+  "발음 보기": "Aussprache zeigen",
   "핵심 표현": "Schlüsselausdruck",
   "헷갈리면 다시 짧아져요": "Wenn du durcheinanderkommst, wird er kürzer",
   "헷갈린 문장은 금방 다시 나와서 바로 복습할 수 있어요": "Verwirrende Sätze kommen bald wieder, damit du sie gleich wiederholst",
