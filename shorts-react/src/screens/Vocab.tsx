@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
-import { tt } from '../i18n';
+import { tt, uiLang } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
 import WORDS from '../data/words.json';
+import WORDS_VI from '../data/words_vi.json';
 import TOPIC_DATA from '../data/word-topics.json';
 import { langName, langTag } from '../lib/text';
 import { buildSteps, cloze, dueAt, hintShape, KNOWN, knownLog, nextBox, pickSession, placementIds, todayCount, freeLeft, FREE_WORDS, SESSION, dayOf, dayStreak, weekOf, why, type Op, type Step } from '../lib/vocab';
@@ -14,6 +15,10 @@ import type { AppState } from '../types';
 // shortcut: 앱에 묶어 둠. 몇천 개가 되면 언어별 파일로 나눠 받기
 type Word = [string, string, string, string, string?];
 const BOOK = WORDS as unknown as Record<string, Word[]>;
+// words_vi.json은 words.json과 같은 순서의 [뜻, 예문 해석]
+const BOOK_VI = Object.fromEntries(Object.entries(WORDS_VI as Record<string, string[][]>).map(([c, v]) =>
+  [c, BOOK[c].map((w, i): Word => (v[i] ? [w[0], v[i][0], w[2], v[i][1], w[4]] : w))]));  // shortcut: 베트남어 뜻이 없는 단어(101~200번)는 원래 뜻으로
+const bookOf = (code: string) => (uiLang() === 'vi' ? BOOK_VI : BOOK)[code];
 const keyOf = (code: string, w: Word) => `${code}:${w[0]}`;
 // 주제 → 단어들. 주제 이름은 tt()로 번역해요
 const TOPICS = TOPIC_DATA as Record<string, Record<string, string[]>>;
@@ -33,7 +38,7 @@ export function Vocab() {
   const codes = Object.keys(BOOK).filter((c) => c !== state.native);
   const [picked, setPicked] = useState(() => state.learn.find((c) => codes.includes(c)) ?? codes[0]);
   const code = codes.includes(picked) ? picked : codes[0];
-  const words = BOOK[code];
+  const words = bookOf(code);
   const keys = words.map((w) => keyOf(code, w));
   const topics = TOPICS[code] ?? {};
   const topic = topics[state.vocabTopic] ? state.vocabTopic : '';
@@ -453,7 +458,7 @@ const TITLE: Record<Mode, string> = { learn: '단어 빈칸', review: '복습', 
 
 /** 뜻 고르기 보기 4개: 같은 주제 단어에서 골라 헷갈리게 */
 function optionsFor(code: string, i: number) {
-  const words = BOOK[code], same = Object.values(TOPICS[code] ?? {}).find((t) => t.includes(words[i][0])) ?? [];
+  const words = bookOf(code), same = Object.values(TOPICS[code] ?? {}).find((t) => t.includes(words[i][0])) ?? [];
   const near = shuffle(words.map((_, k) => k).filter((k) => k !== i && same.includes(words[k][0])));
   const rest = shuffle(words.map((_, k) => k).filter((k) => k !== i && !near.includes(k)));
   return shuffle([i, ...[...near, ...rest].slice(0, 3)]);
@@ -463,7 +468,7 @@ function optionsFor(code: string, i: number) {
 function Session({ code, ids, run, mode, onList, onMore, more }: { code: string; ids: number[]; run?: Run; mode: Mode; onList: () => void; onMore: () => void; more: boolean }) {
   const { state, set } = useStore();
   const { speak, go: goTo } = useUi();
-  const words = BOOK[code];
+  const words = bookOf(code);
   const quick = mode === 'quick';
   const say = (t: string) => { if (!state.vocabMute) speak(t, code, { quiet: true }); };
   const [t0] = useState(Date.now);

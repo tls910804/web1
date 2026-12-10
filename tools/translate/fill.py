@@ -4,7 +4,7 @@
        python3 tools/translate/fill.py ja          (키를 물어봐요. 번역해서 out_ja.json에만 저장)
        python3 tools/translate/fill.py id --apply  (키 없이, out_id.json을 앱 데이터에 반영)
        python3 tools/translate/fill.py --test      (자체 점검)
-깨진 답·네트워크 끊김·서버 오류(5xx)는 알아서 다시 해요(연속 3번 실패하면 멈춤). 키 오류·한도 초과는 바로 멈춰요.
+한 번이라도 실패하면 바로 멈춰요(다시 시도 안 함, 한도 있는 API라서). 여기까지 한 것은 저장돼요.
 다시 실행하면 안 된 것만 이어서 해요.
 """
 import getpass, http.client, json, os, sys, time
@@ -17,14 +17,15 @@ CARDS = os.path.join(m.DATA, 'cards.json')
 GLOSS = os.path.join(m.DATA, 'gloss.json')
 BATCH = 25
 # gloss 한 칸의 순서. shorts-react/src/lib/text.ts의 GLOSS_ORDER와 같아야 해요
-ORDER = ['ko', 'en', 'id', 'ja', 'zh', 'es', 'fr', 'de']
+ORDER = ['ko', 'en', 'id', 'ja', 'zh', 'es', 'fr', 'de', 'vi']
 # 번역할 언어: (영어 이름, 채울 카드의 언어들)
 TARGETS = {'en': ('English', ['ja', 'zh', 'es', 'id']), 'id': ('Indonesian', ['en', 'ko', 'ja', 'zh', 'es']),
            'ja': ('Japanese', ['en', 'ko', 'zh', 'es', 'id']),
            'zh': ('Simplified Chinese', ['en', 'ko', 'ja', 'es', 'id']),
            'es': ('Spanish', ['en', 'ko', 'ja', 'zh', 'id']),
            'fr': ('French', ['en', 'ko', 'ja', 'zh', 'es', 'id']),
-           'de': ('German', ['en', 'ko', 'ja', 'zh', 'es', 'id'])}
+           'de': ('German', ['en', 'ko', 'ja', 'zh', 'es', 'id']),
+           'vi': ('Vietnamese', ['en', 'ko', 'ja', 'zh', 'es', 'id'])}
 GAPS = '--gaps' in sys.argv  # 문장 뜻은 있는데 단어 뜻 칸만 빈 카드도 다시 해요 (있는 문장 뜻은 안 바꿔요)
 MAX_COST = float(os.environ.get('MAX_COST', '15'))  # 자리 비울 때 돈이 예상보다 많이 나가면 멈춰요 (달러, 언어 하나 기준)
 
@@ -188,10 +189,9 @@ def run(lang, limit=0):
     key = (os.environ.get('GEMINI_API_KEY') or getpass.getpass('Gemini API 키 (안 보여요): ')).strip()
     if not key or not key.isascii():
         sys.exit('키가 비었거나 한글이 섞였어요.')
-    model = retry(lambda: m.gemini_model(key))
+    model = retry(lambda: m.gemini_model(key), tries=1)
     print('모델:', model)
     prompt = PROMPT.format(name=TARGETS[lang][0])
-    skips = 0
     for i in range(0, len(rest), BATCH):
         batch = rest[i:i + BATCH]
 
@@ -210,16 +210,7 @@ def run(lang, limit=0):
                 raise ValueError('쓸 수 있는 답이 없어요')
             return ok
 
-        try:
-            ok = retry(ask)
-            skips = 0
-        except SystemExit as e:
-            # 키 오류·한도 초과(4xx)는 계속해도 실패만 해요 → 멈춤. 그 밖의 실패는 이 묶음만 건너뛰고 다음 실행 때 다시
-            skips += 1
-            if '요청 실패 4' in str(e) or skips >= 5:
-                raise
-            print('  이 묶음은 건너뛰어요:', str(e)[:120])
-            ok = {}
+        ok = retry(ask, tries=1)  # 실패하면 바로 멈춤. 다시 실행하면 안 된 것만 이어서 해요
         used['cards'] += len(batch)
         done.update(ok)
         save(path, json.dumps(done, ensure_ascii=False, indent=1))

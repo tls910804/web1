@@ -8,6 +8,7 @@ import { speechOk } from '../lib/speech';
 import { useActions } from '../lib/useActions';
 import { clean, langTag, sentence, trOf, langName } from '../lib/text';
 import { streakOf } from '../lib/srs';
+import { markQuiz } from '../lib/quiz';
 import { useStore } from '../store';
 import { SpeedSeg } from '../components/SpeedSeg';
 import { useUi } from '../ui';
@@ -30,7 +31,7 @@ type Res = { card: Card; ok: boolean; alt?: boolean };
 
 /** 자동 공부: 한 번 듣기 → 빈칸 채우기 → 결과(저절로 다음), 10문장씩 */
 export function Study() {
-  const { state } = useStore();
+  const { state, set } = useStore();
   const { study, go, setIndex, speak } = useUi();
   const { findSaved, toggleSave } = useActions();
   const [start, setStart] = useState(0);
@@ -135,7 +136,7 @@ export function Study() {
             <p><KoLine card={c} native={state.native} /></p>
           </div>
           {phase === 'blank'
-            ? <Blank key={c.id} card={c} onEnd={(ok, alt) => { if (ok) ding(); setRes((r) => [...r, { card: c, ok, alt }]); setTimeout(() => setPhase('result'), ok ? 450 : 200); }} />
+            ? <Blank key={c.id} card={c} onEnd={(ok, alt) => { if (ok) ding(); set((s) => ({ quiz: markQuiz(s.quiz, c.id, ok) })); setRes((r) => [...r, { card: c, ok, alt }]); setTimeout(() => setPhase('result'), ok ? 450 : 200); }} />
             : (
               <div className="st-en">
                 <p className="st-s" lang={langTag(c.lang)}>{c.words.map((w, k) => <span key={k} className={c.key.includes(k) ? 'key' : ''}>{w}{NO_SPACE[c.lang] ? '' : ' '}</span>)}</p>

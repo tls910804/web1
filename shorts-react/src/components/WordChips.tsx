@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { NO_SPACE } from '../constants';
 import { langTag } from '../lib/text';
+import { romanOf } from '../lib/romanCard';
 import type { Card } from '../types';
 
 interface Props {
@@ -13,9 +14,11 @@ interface Props {
   spoken?: number;
   /** 줄이 넘치면 쪽으로 나눠 좌우로 넘긴다 (마우스로 끌어도 넘어간다) */
   paged?: boolean;
+  /** 칩 안에 로마자 발음 (라틴 글자가 아닌 언어만) */
+  roman?: boolean;
 }
 
-export function WordChips({ card, highlight, selected, onWord, small, spoken, paged }: Props) {
+export function WordChips({ card, highlight, selected, onWord, small, spoken, paged, roman }: Props) {
   const hl = highlight ?? card.key;
   const box = useRef<HTMLDivElement>(null);
   // 영상 재생 중 지금 말하는 단어가 다음 쪽(가로로 넘치는 칸)에 있으면 그 쪽으로 넘긴다
@@ -42,15 +45,17 @@ export function WordChips({ card, highlight, selected, onWord, small, spoken, pa
     if (spoken === undefined && last && hl.includes(j) && hl.includes(j - 1)) last.push(j); else groups.push([j]);
   });
   // 긴 문장은 글자를 줄여 한 화면에 들어오게 한다 (한·중·일 글자는 영문보다 넓어서 더 크게 센다)
+  const ro = roman ? romanOf(card) : undefined;
+  const text = (g: number[]) => g.map((j) => card.words[j]).join(NO_SPACE[card.lang] ? '' : ' ');
   const long = !small && card.words.join(' ').length * (['ko', 'ja', 'zh'].includes(card.lang) ? 1.8 : 1) > 45;
   return (
-    <div ref={box} {...dragProps} className={`words${small ? ' sm' : ''}${long ? ' long' : ''}${spoken !== undefined ? ' sync' : ''}${paged ? ' paged' : ''}`} lang={langTag(card.lang)}>
+    <div ref={box} {...dragProps} className={`words${small ? ' sm' : ''}${long ? ' long' : ''}${spoken !== undefined ? ' sync' : ''}${paged ? ' paged' : ''}${ro ? ' ro' : ''}`} lang={langTag(card.lang)}>
       {groups.map((g) => (
         <button
           key={g[0]}
           className={`w${hl.includes(g[0]) ? ' key' : ''}${g.some((j) => selected?.includes(j)) ? ' sel' : ''}${spoken === g[0] ? ' now' : spoken !== undefined && g[0] < spoken ? ' said' : ''}`}
           onClick={onWord ? () => onWord(g[0]) : undefined}
-        >{g.map((j) => card.words[j]).join(NO_SPACE[card.lang] ? '' : ' ')}</button>
+        >{ro ? <><span>{text(g)}</span><small aria-hidden>{ro(g)}</small></> : text(g)}</button>
       ))}
     </div>
   );

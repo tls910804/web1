@@ -1,4 +1,4 @@
-import { SHOWN_LANGS } from '../data';
+import { NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { tt } from '../i18n';
 import { Chip } from '../components/Button';
 import { useStore } from '../store';
@@ -32,7 +32,7 @@ export function LangPickers({ onboarding, part }: { onboarding?: boolean; part?:
       {part !== 'learn' && <>
         <h3 className="sec">{tt('내 언어 (해석으로 보여줄 언어)')}</h3>
         <div className="grid">
-          {SHOWN_LANGS.map((l) => <Chip key={l.code} on={l.code === state.native} onClick={() => setNative(l.code)}>{l.name}{!onboarding && <small>{tt(l.ko)}</small>}</Chip>)}
+          {NATIVE_SHOWN.map((l) => <Chip key={l.code} on={l.code === state.native} onClick={() => setNative(l.code)}>{l.name}{!onboarding && <small>{tt(l.ko)}</small>}</Chip>)}
         </div>
       </>}
       {part !== 'native' && <>
