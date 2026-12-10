@@ -1816,41 +1816,45 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 /* AI 채팅 (Figma "AI 채팅 · 처음 시안 그대로 + 기능 추가") */
 .cx-home,.cx-live,.cx-pf{--cx-bg:#f6f7fb;--cx-ai:#e6ebfc;--cx-av:#c9d3f6;--cx-line:#dfe4f2;--cx-tint:#eef1fd;--cx-ink:#1a1f33;--cx-sub:#55607a;--cx-mute:#8a93a8;--cx-card:#fff;background:var(--cx-bg);color:var(--cx-ink)}
 :root[data-theme="dark"] .cx-home,:root[data-theme="dark"] .cx-live,:root[data-theme="dark"] .cx-pf{--cx-bg:#15171c;--cx-ai:#232a40;--cx-av:#2c3657;--cx-line:#2c313c;--cx-tint:#1f2740;--cx-ink:#eef0f5;--cx-sub:#a9b0c0;--cx-mute:#7d8597;--cx-card:#1d2026}
-.cx-home{padding:calc(env(safe-area-inset-top) + 14px) 16px 110px;overflow-y:auto}
-.cx-home{display:flex;flex-direction:column;gap:22px}.cx-home>*{flex:none}
-.cx-sec{display:flex;flex-direction:column;gap:12px}
-.cx-sec h2{margin:0;font-size:20px;font-weight:700}
-.cx-row{flex:none;display:flex;gap:10px;overflow-x:auto;margin:0 -16px;padding:0 16px;scroll-padding:0 16px;scrollbar-width:none}.cx-row::-webkit-scrollbar{display:none}
 /* 위쪽 추천·탐색 */
-.cx-top{display:flex;align-items:center;gap:22px;margin-bottom:-6px}
-.cx-top button{position:relative;min-height:44px;padding:0 2px;font-size:19px;font-weight:500;color:var(--cx-sub)}
-.cx-top .on{font-weight:700;color:var(--cx-ink)}.cx-top .on::after{content:"";position:absolute;left:2px;right:2px;bottom:3px;height:3px;border-radius:2px;background:var(--blue-2)}
-.cx-top .sr{margin-left:auto;width:44px;display:flex;align-items:center;justify-content:center;color:var(--cx-ink)}.cx-top .sr .i{width:24px;height:24px}
-.cx-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:-6px}.cx-hd button{flex:none;min-height:44px;font-size:13px;font-weight:500;color:var(--cx-sub)}
 /* 사진 자리 (사람 색 + 사람 모양) */
+/* AI 채팅 첫 화면과 목록: 디자인 시스템 값 (파랑 #4468d4, 글자 12·14·16·20·26·28, 간격 4~32, 모서리 12·16·20) */
+.cx-home,.cx-pf{--ds-blue:#4468d4;--ds-blue-soft:#eef1fd;--ds-on:#fff}
+.cx-home{display:flex;flex-direction:column;gap:16px;padding:calc(env(safe-area-inset-top) + 12px) 16px calc(var(--tab-b) + 58px + 16px);overflow-y:auto}
+:root[data-theme="dark"] :is(.cx-home,.cx-pf){--ds-blue:#7fa2ff;--ds-blue-soft:#232a40;--ds-on:#121417}
+.cx-home>*{flex:none}
+:is(.cx-home,.cx-pf) .cx-face{background:var(--ds-blue-soft)!important;filter:none!important}:is(.cx-home,.cx-pf) .cx-face svg{fill:var(--ds-blue);opacity:.28}
+.cx-h1{margin:0;font-size:26px;font-weight:700;line-height:1.3}
+.cx-one{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:24px 0}
+.cx-one .who{display:flex;align-items:center;gap:12px;margin-bottom:12px}.cx-one .av{width:64px;height:64px;border-radius:50%}
+.cx-one .who span{display:flex;flex-direction:column}.cx-one .who b{font-size:20px;line-height:1.3}.cx-one .who small{font-size:14px;line-height:1.5;color:var(--cx-sub)}
+.cx-one .say{margin:0;font-size:28px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.cx-one .mean{margin:0;font-size:16px;line-height:1.5;color:var(--cx-sub)}
+.cx-btns{display:flex;flex-direction:column;gap:4px}
+.cx-main,.cx-text{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;border-radius:16px;font-size:16px;font-weight:700}
+.cx-main{background:var(--ds-blue);color:var(--ds-on);transition:transform .12s ease}.cx-main:active{transform:scale(.98)}
+.cx-text{background:none;color:var(--cx-ink)}
+.cx-bar{display:flex;align-items:center;gap:4px;margin:0 -8px}.cx-bar h1{flex:1;margin:0;font-size:26px;font-weight:700}
+.cx-bar button{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--cx-ink)}.cx-bar .i{width:24px;height:24px}
+.cx-find{height:48px;padding:0 16px;border:1px solid var(--cx-line);border-radius:12px;background:var(--cx-card);color:var(--cx-ink);font:inherit;font-size:16px;outline:none}.cx-find:focus{border-color:var(--ds-blue)}
+.cx-chips{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:4px 16px;scrollbar-width:none}.cx-chips::-webkit-scrollbar{display:none}
+.cx-chips .cx-chip{flex:none;white-space:nowrap;min-height:36px;padding:0 16px;font-size:14px;color:var(--cx-ink)}.cx-chips .cx-chip.on{border-color:var(--ds-blue);background:var(--ds-blue-soft);color:var(--ds-blue);font-weight:700}
+.cx-rows{display:flex;flex-direction:column;background:var(--cx-card);border-radius:20px;overflow:hidden}
+.cx-rows button{display:flex;align-items:center;gap:12px;min-height:72px;padding:12px 16px;text-align:left;color:var(--cx-ink)}.cx-rows button+button{border-top:1px solid var(--cx-line)}
+.cx-rows .av{flex:none;width:48px;height:48px;border-radius:50%}
+.cx-rows span{flex:1;min-width:0;display:flex;flex-direction:column}.cx-rows b{font-size:16px;line-height:1.5}.cx-rows small{font-size:14px;line-height:1.5;color:var(--cx-sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cx-rows i{flex:none;font-style:normal;font-size:14px;color:var(--cx-mute)}.cx-rows i.go{font-weight:700;color:var(--ds-blue)}
+.cx-rows .i{flex:none;width:16px;height:16px;color:var(--cx-mute)}
+.cx-none{margin:40px 0;text-align:center;font-size:14px;color:var(--cx-sub)}
 .cx-face{display:block;overflow:hidden}.cx-face svg{display:block;width:100%;height:100%;fill:rgba(255,255,255,.75)}
 :root[data-theme="dark"] .cx-face{filter:brightness(.86)}
 /* 다시 대화할까요? */
-.cx-again{gap:18px}.cx-again button{flex:none;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--cx-ink)}
-.cx-again .ring{position:relative;width:68px;height:68px;margin-bottom:5px;padding:5px;border-radius:50%;background:radial-gradient(closest-side,var(--cx-bg) 90%,transparent 91%),conic-gradient(var(--blue-2) var(--p),var(--cx-line) 0)}
-.cx-again .av{width:58px;height:58px;border-radius:50%}
-.cx-again .ring i{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);padding:1px 8px;border-radius:10px;border:2px solid var(--cx-bg);background:#e8edfd;color:#2563eb;font-style:normal;font-size:11px;font-weight:700;line-height:15px}
 /* 큰 사진 카드 */
-.cx-p{position:relative;flex:none;width:144px;min-width:0;display:flex;flex-direction:column;color:var(--cx-ink);transition:transform .12s ease}.cx-p:active{transform:scale(.97)}
-.cx-p .ph{width:100%;height:180px;margin-bottom:8px;border-radius:20px}
-.cx-p .rk{position:absolute;left:10px;top:10px;width:26px;height:26px;border-radius:8px;background:#fff;color:#1a1f33;font-style:normal;font-size:14px;font-weight:700;line-height:26px;text-align:center}.cx-p .rk.on{background:#4f74e3;color:#fff}
-.cx-p .nm{display:flex;align-items:center;gap:6px;min-height:22px;color:var(--cx-ink)}.cx-p .nm b{font-size:15px}.cx-p .lv{padding:2px 7px;white-space:nowrap}
-.cx-p small{font-size:13px;line-height:1.45;color:var(--cx-sub)}.cx-p .ls{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* 탐색 */
-.cx-find{height:46px;padding:0 16px;border:1.5px solid #b9c6f3;border-radius:23px;background:var(--cx-card);color:var(--cx-ink);font:inherit;font-size:16px;outline:none}.cx-find:focus{border-color:#4f74e3}
-.cx-chips{gap:8px;margin-bottom:-6px}.cx-chips .cx-chip{flex:none;white-space:nowrap;padding:8px 14px;color:var(--cx-ink)}.cx-chips .cx-chip.on{border-color:var(--blue-2);color:#2563eb;font-weight:700}
-.cx-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px}.cx-grid .cx-p{width:auto}.cx-grid .ph{height:184px}.cx-grid .cx-p .ls{font-size:13px;color:var(--cx-ink)}
-.cx-none{margin:40px 0;text-align:center;font-size:14px;color:var(--cx-sub)}
 :root[data-theme="dark"] .lv.e{background:#17331f;color:#7fd6a0}:root[data-theme="dark"] .lv.m{background:#232a40;color:#8fb0ff}:root[data-theme="dark"] .lv.h{background:#3d1f1d;color:#ffb4ab}
-:root[data-theme="dark"] .cx-again .ring i{background:#232a40;color:#8fb0ff}:root[data-theme="dark"] .cx-chips .cx-chip.on{color:#8fb0ff}
 /* AI 채팅 첫 화면: 상황별 가로 줄의 사람 카드 */
 .cx-pf .av{flex:none;border-radius:50%}
-.cx-p .lv,.cx-pf .tags i{font-style:normal;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px}
+.cx-pf .tags i{font-style:normal;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px}
 .lv.e{background:#e8f6ee;color:#1f7a4a}.lv.m{background:#e8edfd;color:#2563eb}.lv.h{background:#fdecea;color:#b3261e}
 /* 사람 프로필 시트 */
 .cx-pf{background:none;display:flex;flex-direction:column;gap:12px}
