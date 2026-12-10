@@ -23,6 +23,7 @@ const PEOPLE = (PEOPLE_RAW as unknown as Omit<Person, 'voice' | 'missionKo' | 'm
 const GROUPS = ['일상', '여행', '식당·쇼핑', '회사', '병원·생활'];
 const FIRST = ['p-jake', 'p-samantha', 'p-rose', 'p-carlos', 'p-olivia'].map((id) => PEOPLE.find((p) => p.id === id)!); // 쉬운 사람부터
 const MAX_SAVED = 10;
+const HINT_KEY = 'chat-swipe-hint'; // 위로 밀어 본 적이 있으면 안내를 안 띄워요
 // 사람마다 하나씩, 최근 것부터. 예전에는 마지막 대화 하나만 저장해서(배열이 아님) 그것도 읽어요
 const loadSaved = (): Saved[] => { try { const v = JSON.parse(localStorage.getItem(LAST_KEY) || '[]'); return (Array.isArray(v) ? v : [v]).filter((x) => x && Array.isArray(x.msgs) && PEOPLE.some((p) => p.id === x.id)); } catch { return []; } };
 const putSaved = (id: string, v: Saved | null) => { try { localStorage.setItem(LAST_KEY, JSON.stringify([...(v ? [v] : []), ...loadSaved().filter((x) => x.id !== id)].slice(0, MAX_SAVED))); } catch { /* 이어 하기만 못 함 */ } };
@@ -46,6 +47,9 @@ const Face = ({ p, className }: { p: Person; className: string }) => (
 export function Chat() {
   const { openSheet, closeLayer, speak } = useUi();
   const [at, setAt] = useState(0); // 첫 화면에서 몇 번째 사람
+  const [dy, setDy] = useState<number | null>(null); // 끌고 있는 거리 (null = 손 뗌)
+  const [dir, setDir] = useState(1); // 새 사람이 들어오는 쪽: 1 = 아래에서, -1 = 위에서
+  const [hint, setHint] = useState(() => { try { return !localStorage.getItem(HINT_KEY); } catch { return false; } });
   const y0 = useRef(0);
   const [scene, setScene] = useState<Person | null>(null);
   const [resume, setResume] = useState<Saved | null>(null);
@@ -64,8 +68,16 @@ export function Chat() {
     const v = saved.find((x) => x.id === p.id);
     const en = p.turns[0].ai, mean = ko(p.turns[0].ko);
     return (
-      <section className="screen cx-hero" onTouchStart={(e) => { y0.current = e.touches[0].clientY; }}
-        onTouchEnd={(e) => { const dy = e.changedTouches[0].clientY - y0.current; if (Math.abs(dy) > 60) setAt((i) => i + (dy < 0 ? 1 : -1)); }}>
+      <section className="screen cx-hero" onTouchStart={(e) => { y0.current = e.touches[0].clientY; setDy(0); }}
+        onTouchMove={(e) => setDy(e.touches[0].clientY - y0.current)}
+        onTouchEnd={() => {
+          if (dy !== null && Math.abs(dy) > 70) {
+            const d = dy < 0 ? 1 : -1;
+            setDir(d); setAt((i) => i + d);
+            if (hint) { setHint(false); try { localStorage.setItem(HINT_KEY, '1'); } catch { /* 안내만 또 보여요 */ } }
+          }
+          setDy(null);
+        }}>
         <header>
           <h1>{tt('AI 채팅')}</h1>
           <button className="going" onClick={() => setList(true)}>
@@ -73,7 +85,8 @@ export function Chat() {
             {saved.length ? tt('대화 중 {n}', { n: saved.length }) : tt('다른 사람')}
           </button>
         </header>
-        <div className="body" key={p.id}>
+        <div className={`body${dy === null ? '' : ' drag'}${dir < 0 ? ' down' : ''}`} key={p.id}
+          style={dy ? { transform: `translateY(${dy * 0.6}px)`, opacity: Math.max(0.3, 1 - Math.abs(dy) / 400) } : undefined}>
           <h2><b>{p.who}</b> {p.age}</h2>
           <p className="line">{tt(p.role)} · {tt(p.title)}</p>
           <div className="chips">{p.traits.map((t) => <i key={t}>{tt(t)}</i>)}</div>
@@ -83,6 +96,7 @@ export function Chat() {
             {mean && <p className="mean">{mean}</p>}
           </div>
           <button className="cx-main" onClick={() => open(p, v ?? null)}>{v ? tt('이어서 대화하기') : tt('바로 대화하기')}</button>
+          {hint && <p className="hint"><Icon name="up" />{tt('위로 밀면 다음 사람')}</p>}
         </div>
       </section>
     );

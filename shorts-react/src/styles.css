@@ -1826,7 +1826,9 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .cx-hero .going{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px 4px 4px;border-radius:999px;color:#fff;font-size:14px;font-weight:500}
 .cx-hero .going:not(:has(.faces)){padding-left:14px}
 .cx-hero .faces{display:flex}.cx-hero .faces .av{width:32px;height:32px;border-radius:50%;box-shadow:0 0 0 2px #2a3142}.cx-hero .faces .av+.av{margin-left:-12px}
-.cx-hero .body{display:flex;flex-direction:column;gap:20px;animation:cxIn .35s ease}
+.cx-hero{touch-action:none}
+.cx-hero .body{display:flex;flex-direction:column;gap:20px;animation:cxIn .35s ease;transition:transform .25s ease,opacity .25s ease}.cx-hero .body.drag{transition:none}.cx-hero .body.down{animation-name:cxInDown}
+.cx-hero .hint{align-self:center;background:none;padding:0;border-radius:0;color:#fff;font-weight:400;display:flex;align-items:center;justify-content:center;gap:4px;margin:-8px 0 0;font-size:13px;opacity:.75;animation:cxNudge 1.6s ease-in-out infinite}.cx-hero .hint svg{width:16px;height:16px}
 .cx-hero h2{margin:0;font-size:32px;font-weight:400;line-height:1.15;letter-spacing:-.02em;opacity:.9}.cx-hero h2 b{font-size:40px;font-weight:700;opacity:1}
 .cx-hero .line{margin:-14px 0 0;font-size:14px;line-height:1.5;opacity:.9}
 .cx-hero .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -1838,8 +1840,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .cx-hero .greet p{margin:6px 0 0;font-size:19px;font-weight:600;line-height:1.35}
 .cx-hero .greet .mean{margin-top:4px;font-size:14px;font-weight:400;line-height:1.5;opacity:.72}
 .cx-hero .cx-main{box-shadow:0 8px 20px rgba(68,104,212,.35)}
-@keyframes cxIn{from{opacity:0;transform:translateY(16px)}}
-@media (prefers-reduced-motion:reduce){.cx-hero .body{animation:none}}
+@keyframes cxIn{from{opacity:0;transform:translateY(16px)}}@keyframes cxInDown{from{opacity:0;transform:translateY(-16px)}}@keyframes cxNudge{50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.cx-hero .body,.cx-hero .hint{animation:none}}
 .cx-bar{display:flex;align-items:center;gap:4px;margin:0 -8px}.cx-bar h1{flex:1;margin:0;font-size:26px;font-weight:700}
 .cx-bar button{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--cx-ink)}.cx-bar .i{width:24px;height:24px}
 .cx-find{height:48px;padding:0 16px;border:1px solid var(--cx-line);border-radius:12px;background:var(--cx-card);color:var(--cx-ink);font:inherit;font-size:16px;outline:none}.cx-find:focus{border-color:var(--ds-blue)}
