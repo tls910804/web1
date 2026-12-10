@@ -17,7 +17,7 @@ type Word = [string, string, string, string, string?];
 const BOOK = WORDS as unknown as Record<string, Word[]>;
 // words_vi.json은 words.json과 같은 순서의 [뜻, 예문 해석]
 const BOOK_VI = Object.fromEntries(Object.entries(WORDS_VI as Record<string, string[][]>).map(([c, v]) =>
-  [c, BOOK[c].map((w, i): Word => [w[0], v[i][0], w[2], v[i][1], w[4]])]));
+  [c, BOOK[c].map((w, i): Word => (v[i] ? [w[0], v[i][0], w[2], v[i][1], w[4]] : w))]));  // shortcut: 베트남어 뜻이 없는 단어(101~200번)는 원래 뜻으로
 const bookOf = (code: string) => (uiLang() === 'vi' ? BOOK_VI : BOOK)[code];
 const keyOf = (code: string, w: Word) => `${code}:${w[0]}`;
 // 주제 → 단어들. 주제 이름은 tt()로 번역해요
