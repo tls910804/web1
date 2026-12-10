@@ -1817,9 +1817,12 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .cx-main{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;border-radius:16px;font-size:16px;font-weight:700}
 .cx-main{background:var(--ds-blue);color:var(--ds-on);transition:transform .12s ease}.cx-main:active{transform:scale(.98)}
 /* AI 채팅 첫 화면: 사진 한 장 꽉 차게 + 이름·성격·첫마디·버튼. 사진이 생기기 전까지 남색 바탕 */
-.cx-hero{--ds-blue:#4468d4;--ds-on:#fff;--glass:rgba(255,255,255,.12);--glass-line:rgba(255,255,255,.16);display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:calc(env(safe-area-inset-top) + 12px) 16px calc(var(--tab-b) + 58px + 16px);overflow:hidden;color:#fff;background:radial-gradient(120% 55% at 65% 28%,rgba(157,180,255,.35),transparent 70%),linear-gradient(#7d8fb3,#4b5a7a 45%,#141821)}
-.cx-hero::after{content:"";position:absolute;inset:34% 0 0;background:linear-gradient(rgba(11,13,18,0),rgba(11,13,18,.6) 40%,rgba(11,13,18,.92));pointer-events:none}
-.cx-hero>*{position:relative;z-index:1}
+.cx-hero{--ds-blue:#4468d4;--ds-on:#fff;--glass:rgba(255,255,255,.12);--glass-line:rgba(255,255,255,.16);display:flex;flex-direction:column;gap:12px;padding:calc(env(safe-area-inset-top) + 12px) 12px calc(var(--tab-b) + 58px + 24px);overflow:hidden;color:#fff;background:#0e1117}
+.cx-hero header{position:relative;z-index:4;padding:0 4px}
+.cx-hero .deck{position:relative;flex:1;min-height:0;margin:0 -12px;padding:0 12px;overflow:hidden}
+.cx-pc{position:absolute;inset:0 12px 14px;display:flex;flex-direction:column;justify-content:flex-end;gap:20px;padding:20px 16px 16px;border-radius:28px;overflow:hidden;transform-origin:50% 100%;will-change:transform;transition:transform .32s cubic-bezier(.2,.8,.2,1);box-shadow:0 12px 32px rgba(0,0,0,.45);background:radial-gradient(120% 55% at 65% 25%,rgba(157,180,255,.35),transparent 70%),linear-gradient(#7d8fb3,#4b5a7a 45%,#141821)}
+.cx-pc::before{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(rgba(11,13,18,0),rgba(11,13,18,.6) 40%,rgba(11,13,18,.92));pointer-events:none}
+.cx-pc>*{position:relative}
 .cx-hero header{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .cx-hero h1{margin:0;font-size:22px;font-weight:700;line-height:1.3}
 .cx-hero :is(.going,.chips i,.greet){background:var(--glass);box-shadow:inset 0 0 0 1px var(--glass-line);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
@@ -1827,7 +1830,6 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .cx-hero .going:not(:has(.faces)){padding-left:14px}
 .cx-hero .faces{display:flex}.cx-hero .faces .av{width:32px;height:32px;border-radius:50%;box-shadow:0 0 0 2px #2a3142}.cx-hero .faces .av+.av{margin-left:-12px}
 .cx-hero{touch-action:none;user-select:none;-webkit-user-select:none}
-.cx-hero .body{display:flex;flex-direction:column;gap:20px;animation:cxIn .35s ease;transition:transform .25s ease,opacity .25s ease}.cx-hero .body.drag{transition:none}.cx-hero .body.down{animation-name:cxInDown}
 .cx-hero .hint{align-self:center;background:none;padding:0;border-radius:0;color:#fff;font-weight:400;display:flex;align-items:center;justify-content:center;gap:4px;margin:-8px 0 0;font-size:13px;opacity:.75;animation:cxNudge 1.6s ease-in-out infinite}.cx-hero .hint svg{width:16px;height:16px}
 .cx-hero h2{margin:0;font-size:32px;font-weight:400;line-height:1.15;letter-spacing:-.02em;opacity:.9}.cx-hero h2 b{font-size:40px;font-weight:700;opacity:1}
 .cx-hero .line{margin:-14px 0 0;font-size:14px;line-height:1.5;opacity:.9}
@@ -1840,8 +1842,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .cx-hero .greet p{margin:6px 0 0;font-size:19px;font-weight:600;line-height:1.35}
 .cx-hero .greet .mean{margin-top:4px;font-size:14px;font-weight:400;line-height:1.5;opacity:.72}
 .cx-hero .cx-main{box-shadow:0 8px 20px rgba(68,104,212,.35)}
-@keyframes cxIn{from{opacity:0;transform:translateY(16px)}}@keyframes cxInDown{from{opacity:0;transform:translateY(-16px)}}@keyframes cxNudge{50%{transform:translateY(-4px)}}
-@media (prefers-reduced-motion:reduce){.cx-hero .body,.cx-hero .hint{animation:none}}
+@keyframes cxNudge{50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.cx-hero .hint{animation:none}.cx-pc{transition-duration:.01s}}
 .cx-bar{display:flex;align-items:center;gap:4px;margin:0 -8px}.cx-bar h1{flex:1;margin:0;font-size:26px;font-weight:700}
 .cx-bar button{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--cx-ink)}.cx-bar .i{width:24px;height:24px}
 .cx-find{height:48px;padding:0 16px;border:1px solid var(--cx-line);border-radius:12px;background:var(--cx-card);color:var(--cx-ink);font:inherit;font-size:16px;outline:none}.cx-find:focus{border-color:var(--ds-blue)}

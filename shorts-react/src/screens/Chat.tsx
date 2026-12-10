@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { playSrc, setAudioMode } from '../lib/audio';
@@ -48,9 +48,10 @@ export function Chat() {
   const { openSheet, closeLayer, speak } = useUi();
   const [at, setAt] = useState(0); // 첫 화면에서 몇 번째 사람
   const [dy, setDy] = useState<number | null>(null); // 끌고 있는 거리 (null = 손 뗌)
-  const [dir, setDir] = useState(1); // 새 사람이 들어오는 쪽: 1 = 아래에서, -1 = 위에서
+  const [fly, setFly] = useState<number | null>(null); // 카드가 날아가는 중: 목표 거리
   const [hint, setHint] = useState(() => { try { return !localStorage.getItem(HINT_KEY); } catch { return false; } });
-  const y0 = useRef(0);
+  const deck = useRef<HTMLDivElement>(null);
+  const last = useRef({ y: 0, t: 0, v: 0, y0: 0 }); // 손가락 위치·속도 (빠르게 튕기면 짧게 밀어도 넘어가요)
   const moved = useRef(false); // 끌었으면 손 뗄 때 버튼이 눌리지 않게
   const wheelAt = useRef(0);
   const step = useRef<(d: number) => void>(() => {});
@@ -71,26 +72,28 @@ export function Chat() {
   const open = (s: Person, r: Saved | null = null) => { setResume(r); setScene(s); };
   const saved = loadSaved();
   if (!list) {
-    // 첫 화면: 한 사람을 사진 크게. 하던 대화가 먼저, 다음은 쉬운 5명(하루에 한 명씩 돌려 시작), 그다음 나머지. 위로 밀면 다음 사람
+    // 첫 화면: 사람 한 명 = 카드 한 장. 하던 대화가 먼저, 다음은 쉬운 5명(하루에 한 명씩 돌려 시작), 그다음 나머지.
+    // 위로 밀면 카드가 날아가고 뒤 카드가 앞으로, 아래로 내리면 이전 카드가 위에서 내려와요
     const day = Math.floor(Date.now() / 864e5) % FIRST.length;
     const order = [...new Set([...saved.map((s) => PEOPLE.find((x) => x.id === s.id)!), ...FIRST.slice(day), ...FIRST.slice(0, day), ...PEOPLE])];
-    const p = order[((at % order.length) + order.length) % order.length];
-    const v = saved.find((x) => x.id === p.id);
-    const en = p.turns[0].ai, mean = ko(p.turns[0].ko);
-    // 손가락·마우스로 끌기, 휠, 화살표 모두 여기로
+    const pick = (i: number) => order[((i % order.length) + order.length) % order.length];
+    const H = deck.current?.clientHeight || 600;
     const go = (d: number) => {
-      setDir(d); setAt((i) => i + d);
+      if (fly !== null) return;
+      setFly(d > 0 ? -(H + 40) : H + 16);
+      setTimeout(() => { setAt((i) => i + d); setFly(null); }, 320);
       if (hint) { setHint(false); try { localStorage.setItem(HINT_KEY, '1'); } catch { /* 안내만 또 보여요 */ } }
     };
     step.current = go;
+    const off = fly ?? dy ?? 0, k = Math.min(1, Math.abs(off) / H);
+    // 자리마다 모양: 지금 카드, 뒤에 깔린 다음 카드, 위에 숨은 이전 카드
+    const pose = (role: 'cur' | 'next' | 'prev') =>
+      role === 'cur' ? (off < 0 ? `translateY(${off}px)` : `translateY(${12 * k}px) scale(${1 - 0.06 * k})`)
+      : role === 'next' ? (off < 0 ? `translateY(${12 * (1 - k)}px) scale(${0.94 + 0.06 * k})` : 'translateY(12px) scale(.94)')
+      : `translateY(${off > 0 ? off - H - 16 : -H - 16}px)`;
+    const cards = ([['prev', pick(at - 1)], ['cur', pick(at)], ['next', pick(at + 1)]] as const).filter(([r, x], _, a) => r === 'cur' || x.id !== a[1][1].id);
     return (
-      <section className="screen cx-hero"
-        onPointerDown={(e) => { y0.current = e.clientY; moved.current = false; setDy(0); }}
-        onPointerMove={(e) => { if (dy === null) return; const d = e.clientY - y0.current; if (Math.abs(d) > 8) { moved.current = true; e.currentTarget.setPointerCapture(e.pointerId); } setDy(d); }}
-        onPointerUp={() => { if (dy !== null && Math.abs(dy) > 70) go(dy < 0 ? 1 : -1); setDy(null); }}
-        onPointerCancel={() => setDy(null)}
-        onClickCapture={(e) => { if (moved.current) { e.stopPropagation(); moved.current = false; } }}
-        onWheel={(e) => { if (Math.abs(e.deltaY) < 20 || Date.now() - wheelAt.current < 600) return; wheelAt.current = Date.now(); go(e.deltaY > 0 ? 1 : -1); }}>
+      <section className="screen cx-hero" onWheel={(e) => { if (Math.abs(e.deltaY) < 20 || Date.now() - wheelAt.current < 600) return; wheelAt.current = Date.now(); go(e.deltaY > 0 ? 1 : -1); }}>
         <header>
           <h1>{tt('AI 채팅')}</h1>
           <button className="going" onClick={() => setList(true)}>
@@ -98,18 +101,23 @@ export function Chat() {
             {saved.length ? tt('대화 중 {n}', { n: saved.length }) : tt('다른 사람')}
           </button>
         </header>
-        <div className={`body${dy === null ? '' : ' drag'}${dir < 0 ? ' down' : ''}`} key={p.id}
-          style={dy ? { transform: `translateY(${dy * 0.6}px)`, opacity: Math.max(0.3, 1 - Math.abs(dy) / 400) } : undefined}>
-          <h2><b>{p.who}</b> {p.age}</h2>
-          <p className="line">{tt(p.role)} · {tt(p.title)}</p>
-          <div className="chips">{p.traits.map((t) => <i key={t}>{tt(t)}</i>)}</div>
-          <div className="greet">
-            <div className="hd"><small>{tt('{who}의 첫마디', { who: p.who })}</small><button onClick={() => speak(en, 'en')}><PlayI />{tt('듣기')}</button></div>
-            <p lang="en">{en}</p>
-            {mean && <p className="mean">{mean}</p>}
-          </div>
-          <button className="cx-main" onClick={() => open(p, v ?? null)}>{v ? tt('이어서 대화하기') : tt('바로 대화하기')}</button>
-          {hint && <p className="hint"><Icon name="up" />{tt('위로 밀면 다음 사람')}</p>}
+        <div className="deck" ref={deck}
+          onPointerDown={(e) => { if (fly !== null) return; last.current = { y: e.clientY, t: e.timeStamp, v: 0, y0: e.clientY }; moved.current = false; setDy(0); }}
+          onPointerMove={(e) => {
+            if (dy === null) return;
+            const d = e.clientY - last.current.y0, L = last.current;
+            L.v = (e.clientY - L.y) / Math.max(1, e.timeStamp - L.t); L.y = e.clientY; L.t = e.timeStamp;
+            if (Math.abs(d) > 8 && !moved.current) { moved.current = true; e.currentTarget.setPointerCapture(e.pointerId); }
+            setDy(d);
+          }}
+          onPointerUp={() => { const v = last.current.v; if (dy !== null && (Math.abs(dy) > H * 0.25 || (Math.abs(v) > 0.5 && Math.abs(dy) > 30))) go(dy < 0 ? 1 : -1); setDy(null); }}
+          onPointerCancel={() => setDy(null)}
+          onClickCapture={(e) => { if (moved.current) { e.stopPropagation(); moved.current = false; } }}>
+          {[...cards].sort((a, b) => (a[1].id < b[1].id ? -1 : 1)).map(([role, x]) => (
+            <Card key={x.id} p={x} v={saved.find((s) => s.id === x.id)} hint={hint && role === 'cur'} front={role === 'cur'}
+              style={{ transform: pose(role), zIndex: role === 'prev' ? 3 : role === 'cur' ? 2 : 1, transition: dy !== null ? 'none' : undefined }}
+              onOpen={() => open(x, saved.find((s) => s.id === x.id) ?? null)} onHear={() => speak(x.turns[0].ai, 'en')} />
+          ))}
         </div>
       </section>
     );
@@ -142,6 +150,25 @@ export function Chat() {
         </div>
       ) : <p className="cx-none">{tt('찾는 사람이 없어요')}</p>}
     </section>
+  );
+}
+
+// 첫 화면 카드 한 장: 사진 자리(지금은 남색) + 이름·성격·첫마디·버튼. 앞에 있는 카드만 누를 수 있어요
+function Card({ p, v, hint, front, style, onOpen, onHear }: { p: Person; v?: Saved; hint: boolean; front: boolean; style: CSSProperties; onOpen: () => void; onHear: () => void }) {
+  const en = p.turns[0].ai, mean = ko(p.turns[0].ko);
+  return (
+    <article className="cx-pc" style={style} aria-hidden={!front} {...(front ? {} : { inert: '' })}>
+      <h2><b>{p.who}</b> {p.age}</h2>
+      <p className="line">{tt(p.role)} · {tt(p.title)}</p>
+      <div className="chips">{p.traits.map((t) => <i key={t}>{tt(t)}</i>)}</div>
+      <div className="greet">
+        <div className="hd"><small>{tt('{who}의 첫마디', { who: p.who })}</small><button onClick={onHear}><PlayI />{tt('듣기')}</button></div>
+        <p lang="en">{en}</p>
+        {mean && <p className="mean">{mean}</p>}
+      </div>
+      <button className="cx-main" onClick={onOpen}>{v ? tt('이어서 대화하기') : tt('바로 대화하기')}</button>
+      {hint && <p className="hint"><Icon name="up" />{tt('위로 밀면 다음 사람')}</p>}
+    </article>
   );
 }
 
