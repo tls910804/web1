@@ -44,7 +44,9 @@ const Face = ({ p, className }: { p: Person; className: string }) => (
 );
 
 export function Chat() {
-  const { openSheet, closeLayer } = useUi();
+  const { openSheet, closeLayer, speak } = useUi();
+  const [at, setAt] = useState(0); // 첫 화면에서 몇 번째 사람
+  const y0 = useRef(0);
   const [scene, setScene] = useState<Person | null>(null);
   const [resume, setResume] = useState<Saved | null>(null);
   const [run, setRun] = useState(0);
@@ -55,22 +57,32 @@ export function Chat() {
   const open = (s: Person, r: Saved | null = null) => { setResume(r); setScene(s); };
   const saved = loadSaved();
   if (!list) {
-    // 첫 화면: 한 사람만. 하던 대화가 있으면 가장 최근 것, 없으면 쉬운 5명을 하루에 한 명씩 돌려요
-    const v = saved[0];
-    const p = v ? PEOPLE.find((x) => x.id === v.id)! : FIRST[Math.floor(Date.now() / 864e5) % FIRST.length];
-    const said = v ? [...v.msgs].reverse().find((m) => m.who === 'ai') : undefined;
-    const en = said?.en ?? p.turns[0].ai, mean = said ? trOf(said) : ko(p.turns[0].ko);
+    // 첫 화면: 한 사람을 사진 크게. 하던 대화가 먼저, 다음은 쉬운 5명(하루에 한 명씩 돌려 시작), 그다음 나머지. 위로 밀면 다음 사람
+    const day = Math.floor(Date.now() / 864e5) % FIRST.length;
+    const order = [...new Set([...saved.map((s) => PEOPLE.find((x) => x.id === s.id)!), ...FIRST.slice(day), ...FIRST.slice(0, day), ...PEOPLE])];
+    const p = order[((at % order.length) + order.length) % order.length];
+    const v = saved.find((x) => x.id === p.id);
+    const en = p.turns[0].ai, mean = ko(p.turns[0].ko);
     return (
-      <section className="screen cx-home">
-        <h1 className="cx-h1">{tt('AI 채팅')}</h1>
-        <div className="cx-one">
-          <div className="who"><Face p={p} className="av" /><span><b>{p.who}</b><small>{v ? `${tt(p.title)} · ${tt('{n}개 중 {k}개 했어요', { n: p.turns.length, k: v.k })}` : tt(p.role)}</small></span></div>
-          <p className="say" lang="en">{en}</p>
-          {mean && <p className="mean">{mean}</p>}
-        </div>
-        <div className="cx-btns">
+      <section className="screen cx-hero" onTouchStart={(e) => { y0.current = e.touches[0].clientY; }}
+        onTouchEnd={(e) => { const dy = e.changedTouches[0].clientY - y0.current; if (Math.abs(dy) > 60) setAt((i) => i + (dy < 0 ? 1 : -1)); }}>
+        <header>
+          <h1>{tt('AI 채팅')}</h1>
+          <button className="going" onClick={() => setList(true)}>
+            {saved.length > 0 && <span className="faces">{saved.slice(0, 3).map((s) => <Face key={s.id} p={PEOPLE.find((y) => y.id === s.id)!} className="av" />)}</span>}
+            {saved.length ? tt('대화 중 {n}', { n: saved.length }) : tt('다른 사람')}
+          </button>
+        </header>
+        <div className="body" key={p.id}>
+          <h2><b>{p.who}</b> {p.age}</h2>
+          <p className="line">{tt(p.role)} · {tt(p.title)}</p>
+          <div className="chips">{p.traits.map((t) => <i key={t}>{tt(t)}</i>)}</div>
+          <div className="greet">
+            <div className="hd"><small>{tt('{who}의 첫마디', { who: p.who })}</small><button onClick={() => speak(en, 'en')}><PlayI />{tt('듣기')}</button></div>
+            <p lang="en">{en}</p>
+            {mean && <p className="mean">{mean}</p>}
+          </div>
           <button className="cx-main" onClick={() => open(p, v ?? null)}>{v ? tt('이어서 대화하기') : tt('바로 대화하기')}</button>
-          <button className="cx-text" onClick={() => setList(true)}>{tt('다른 사람 보기')}</button>
         </div>
       </section>
     );

@@ -919,5 +919,7 @@ export const en: Record<string, string> = {
   "이어서 대화하기": "Keep chatting",
   "다른 사람 보기": "See other people",
   "다른 사람": "Other people",
+  "대화 중 {n}": "Chatting {n}",
+  "{who}의 첫마디": "{who}'s first line",
   "{n}개 중 {k}개 했어요": "{k} of {n} done",
 };

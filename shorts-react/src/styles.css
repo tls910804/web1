@@ -128,7 +128,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 /* 탭 바 */
 /* 떠 있는 알약 모양. 높이 58px + 아래 8px = 66px로 예전 탭 바 자리 안에 들어가서, 화면마다 잡아 둔 아래 여백을 그대로 써요 */
 :root{--tab-b:max(8px, calc(env(safe-area-inset-bottom) - 14px));--tb:rgba(255,255,255,.8);--tb-line:rgba(31,41,55,.08);--tb-tx:#55607a;--tb-on:#2563eb;--tb-ind:rgba(79,116,227,.16)}
-:root[data-theme="dark"],.app:has(.screen:is(.call-home,.call-live,.call-sum,.shorts2)){--tb:rgba(44,48,54,.8);--tb-line:rgba(255,255,255,.12);--tb-tx:#c3c7cd;--tb-on:#a9c1ff;--tb-ind:rgba(127,162,255,.22)}
+:root[data-theme="dark"],.app:has(.screen:is(.call-home,.call-live,.call-sum,.shorts2,.cx-hero)){--tb:rgba(44,48,54,.8);--tb-line:rgba(255,255,255,.12);--tb-tx:#c3c7cd;--tb-on:#a9c1ff;--tb-ind:rgba(127,162,255,.22)}
 .tabs{position:absolute;bottom:var(--tab-b);left:12px;right:12px;height:58px;display:flex;padding:4px;border-radius:29px;background:var(--tb);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:inset 0 0 0 1px var(--tb-line),0 6px 22px rgba(26,31,51,.16);z-index:5;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 /* 고른 탭 뒤의 알약: 누르면 커지고, 손가락을 따라가고, 놓으면 살짝 튕기며 자리 잡아요 (--i = 탭 번호) */
 .tab-ind{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px) / var(--n));border-radius:25px;background:var(--tb-ind);translate:calc(var(--i) * 100%) 0;transition:translate .45s cubic-bezier(.3,1.35,.5,1),scale .3s cubic-bezier(.3,1.6,.5,1)}
@@ -1814,16 +1814,32 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 :root[data-theme="dark"] :is(.cx-home,.cx-pf){--ds-blue:#7fa2ff;--ds-blue-soft:#232a40;--ds-on:#121417}
 .cx-home>*{flex:none}
 :is(.cx-home,.cx-pf) .cx-face{background:var(--ds-blue-soft)!important;filter:none!important}:is(.cx-home,.cx-pf) .cx-face svg{fill:var(--ds-blue);opacity:.28}
-.cx-h1{margin:0;font-size:26px;font-weight:700;line-height:1.3}
-.cx-one{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:24px 0}
-.cx-one .who{display:flex;align-items:center;gap:12px;margin-bottom:12px}.cx-one .av{width:64px;height:64px;border-radius:50%}
-.cx-one .who span{display:flex;flex-direction:column}.cx-one .who b{font-size:20px;line-height:1.3}.cx-one .who small{font-size:14px;line-height:1.5;color:var(--cx-sub)}
-.cx-one .say{margin:0;font-size:28px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
-.cx-one .mean{margin:0;font-size:16px;line-height:1.5;color:var(--cx-sub)}
-.cx-btns{display:flex;flex-direction:column;gap:4px}
-.cx-main,.cx-text{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;border-radius:16px;font-size:16px;font-weight:700}
+.cx-main{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;border-radius:16px;font-size:16px;font-weight:700}
 .cx-main{background:var(--ds-blue);color:var(--ds-on);transition:transform .12s ease}.cx-main:active{transform:scale(.98)}
-.cx-text{background:none;color:var(--cx-ink)}
+/* AI 채팅 첫 화면: 사진 한 장 꽉 차게 + 이름·성격·첫마디·버튼. 사진이 생기기 전까지 남색 바탕 */
+.cx-hero{--ds-blue:#4468d4;--ds-on:#fff;--glass:rgba(255,255,255,.12);--glass-line:rgba(255,255,255,.16);display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:calc(env(safe-area-inset-top) + 12px) 16px calc(var(--tab-b) + 58px + 16px);overflow:hidden;color:#fff;background:radial-gradient(120% 55% at 65% 28%,rgba(157,180,255,.35),transparent 70%),linear-gradient(#7d8fb3,#4b5a7a 45%,#141821)}
+.cx-hero::after{content:"";position:absolute;inset:34% 0 0;background:linear-gradient(rgba(11,13,18,0),rgba(11,13,18,.6) 40%,rgba(11,13,18,.92));pointer-events:none}
+.cx-hero>*{position:relative;z-index:1}
+.cx-hero header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cx-hero h1{margin:0;font-size:22px;font-weight:700;line-height:1.3}
+.cx-hero :is(.going,.chips i,.greet){background:var(--glass);box-shadow:inset 0 0 0 1px var(--glass-line);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.cx-hero .going{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px 4px 4px;border-radius:999px;color:#fff;font-size:14px;font-weight:500}
+.cx-hero .going:not(:has(.faces)){padding-left:14px}
+.cx-hero .faces{display:flex}.cx-hero .faces .av{width:32px;height:32px;border-radius:50%;box-shadow:0 0 0 2px #2a3142}.cx-hero .faces .av+.av{margin-left:-12px}
+.cx-hero .body{display:flex;flex-direction:column;gap:20px;animation:cxIn .35s ease}
+.cx-hero h2{margin:0;font-size:32px;font-weight:400;line-height:1.15;letter-spacing:-.02em;opacity:.9}.cx-hero h2 b{font-size:40px;font-weight:700;opacity:1}
+.cx-hero .line{margin:-14px 0 0;font-size:14px;line-height:1.5;opacity:.9}
+.cx-hero .chips{display:flex;flex-wrap:wrap;gap:8px}
+.cx-hero .chips i{font-style:normal;font-size:15px;line-height:1.4;padding:8px 14px;border-radius:999px}
+.cx-hero .greet{padding:14px 16px 16px;border-radius:6px 20px 20px 20px}
+.cx-hero .greet .hd{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.cx-hero .greet small{font-size:13px;font-weight:500;opacity:.7}
+.cx-hero .greet button{display:flex;align-items:center;gap:4px;min-height:32px;padding:0 12px 0 10px;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;font-size:12px;font-weight:500}.cx-hero .greet button svg{width:12px;height:12px}
+.cx-hero .greet p{margin:6px 0 0;font-size:19px;font-weight:600;line-height:1.35}
+.cx-hero .greet .mean{margin-top:4px;font-size:14px;font-weight:400;line-height:1.5;opacity:.72}
+.cx-hero .cx-main{box-shadow:0 8px 20px rgba(68,104,212,.35)}
+@keyframes cxIn{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion:reduce){.cx-hero .body{animation:none}}
 .cx-bar{display:flex;align-items:center;gap:4px;margin:0 -8px}.cx-bar h1{flex:1;margin:0;font-size:26px;font-weight:700}
 .cx-bar button{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--cx-ink)}.cx-bar .i{width:24px;height:24px}
 .cx-find{height:48px;padding:0 16px;border:1px solid var(--cx-line);border-radius:12px;background:var(--cx-card);color:var(--cx-ink);font:inherit;font-size:16px;outline:none}.cx-find:focus{border-color:var(--ds-blue)}
