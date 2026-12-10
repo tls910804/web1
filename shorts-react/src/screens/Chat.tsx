@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { playSrc, setAudioMode } from '../lib/audio';
@@ -20,9 +20,8 @@ const LAST_KEY = 'chat-last';
 // AI 채팅 대화 상대 20명: 성격·말투·상황·변수(twist)를 AI에게 같이 보내요. 대본(turns)은 AI가 안 될 때와 힌트용
 type Person = Scene & { age: number; from: string; sex: 'm' | 'f'; traits: string[]; talk: string[]; where: string; goals: string[]; persona: string; twist: string; colors: string[] };
 const PEOPLE = (PEOPLE_RAW as unknown as Omit<Person, 'voice' | 'missionKo' | 'mins'>[]).map((p): Person => ({ ...p, voice: '', missionKo: [], mins: 3 }));
-const GROUPS = [['일상', '친구·이웃과 수다'], ['여행', '여행 가기 전에'], ['식당·쇼핑', '주문하고 사고 바꾸기'], ['회사', '회의·면접·동료'], ['병원·생활', '아프거나 집에 문제가 생겼을 때']];
+const GROUPS = ['일상', '여행', '식당·쇼핑', '회사', '병원·생활'];
 const FIRST = ['p-jake', 'p-samantha', 'p-rose', 'p-carlos', 'p-olivia'].map((id) => PEOPLE.find((p) => p.id === id)!); // 쉬운 사람부터
-const LV: Record<string, string> = { 쉬움: 'e', 보통: 'm', 어려움: 'h' };
 const MAX_SAVED = 10;
 // 사람마다 하나씩, 최근 것부터. 예전에는 마지막 대화 하나만 저장해서(배열이 아님) 그것도 읽어요
 const loadSaved = (): Saved[] => { try { const v = JSON.parse(localStorage.getItem(LAST_KEY) || '[]'); return (Array.isArray(v) ? v : [v]).filter((x) => x && Array.isArray(x.msgs) && PEOPLE.some((p) => p.id === x.id)); } catch { return []; } };
@@ -49,60 +48,60 @@ export function Chat() {
   const [scene, setScene] = useState<Person | null>(null);
   const [resume, setResume] = useState<Saved | null>(null);
   const [run, setRun] = useState(0);
-  const [tab, setTab] = useState<'pick' | 'all'>('pick');
+  const [list, setList] = useState(false); // 다른 사람 보기
   const [group, setGroup] = useState('');
   const [q, setQ] = useState<string | null>(null); // null = 검색 닫힘
   if (scene) return <Talk key={run} scene={scene} resume={resume} onBack={() => { setScene(null); setResume(null); }} onAgain={() => { setResume(null); setRun((r) => r + 1); }} />;
   const open = (s: Person, r: Saved | null = null) => { setResume(r); setScene(s); };
-  const pick = (p: Person) => openSheet(<Profile p={p} onStart={() => { closeLayer(); open(p); }} />);
-  const show = (g: string) => { setGroup(g); setQ(null); setTab('all'); };
-  const card = (p: Person, last: string, rank = 0) => (
-    <button key={p.id} className="cx-p" onClick={() => pick(p)}>
-      <Face p={p} className="ph" />
-      {rank > 0 && <i className={`rk${rank === 1 ? ' on' : ''}`}>{rank}</i>}
-      <span className="nm"><b>{p.who}</b><i className={`lv ${LV[p.level]}`}>{tt(p.level)}</i></span>
-      <small>{tt(p.role)}</small>
-      <small className="ls">{last}</small>
-    </button>
-  );
-  const row = (title: string, list: Person[], g: string, ranked = false) => (
-    <div key={title} className="cx-sec">
-      <div className="cx-hd"><h2>{title}</h2><button onClick={() => show(g)}>{tt('전체 보기')} <span aria-hidden="true">›</span></button></div>
-      <div className="cx-row">{list.map((p, i) => card(p, p.traits.slice(0, 2).map((t) => `#${tt(t).replace(/\s/g, '')}`).join(' '), ranked ? i + 1 : 0))}</div>
-    </div>
-  );
   const saved = loadSaved();
-  const word = (q ?? '').trim().toLowerCase();
-  const found = PEOPLE.filter((p) => (!group || p.group === group) && (!word || [p.who, p.role, p.title, p.sub, ...p.traits].some((t) => `${t} ${tt(t)}`.toLowerCase().includes(word))));
-  return (
-    <section className="screen cx-home">
-      <div className="cx-top">
-        {([['pick', '추천'], ['all', '탐색']] as const).map(([id, label]) => <button key={id} className={tab === id ? 'on' : ''} aria-current={tab === id} onClick={() => { setTab(id); setQ(null); }}>{tt(label)}</button>)}
-        <button className="sr" aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => { if (q !== null) setQ(null); else { setGroup(''); setTab('all'); setQ(''); } }}><Icon name="search" /></button>
-      </div>
-      {tab === 'pick' ? <>
-        {saved.length > 0 && (
-          <div className="cx-sec">
-            <h2>{tt('다시 대화할까요?')}</h2>
-            <div className="cx-row cx-again">
-              {saved.map((v) => { const p = PEOPLE.find((x) => x.id === v.id)!; const n = p.turns.length; return (
-                <button key={v.id} aria-label={`${p.who} · ${tt('이어서 하기')} ${v.k}/${n}`} onClick={() => open(p, v)}>
-                  <span className="ring" style={{ '--p': `${(v.k / n) * 100}%` } as CSSProperties}><Face p={p} className="av" /><i>{v.k}/{n}</i></span>
-                  {p.who}
-                </button>
-              ); })}
-            </div>
-          </div>
-        )}
-        {row(tt('처음이면 이 사람부터'), FIRST, '', true)}
-        {[GROUPS[1], GROUPS[0], ...GROUPS.slice(2)].map(([g, title]) => row(tt(title), PEOPLE.filter((p) => p.group === g), g))}
-      </> : <>
-        {q !== null && <input className="cx-find" type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={tt('이름이나 상황으로 찾기')} aria-label={tt('검색')} />}
-        <div className="cx-row cx-chips">
-          {['', ...GROUPS.map(([g]) => g)].map((g) => <button key={g} className={`cx-chip${group === g ? ' on' : ''}`} aria-pressed={group === g} onClick={() => setGroup(g)}>{g ? tt(g) : `${tt('전체')} ${PEOPLE.length}`}</button>)}
+  if (!list) {
+    // 첫 화면: 한 사람만. 하던 대화가 있으면 가장 최근 것, 없으면 쉬운 5명을 하루에 한 명씩 돌려요
+    const v = saved[0];
+    const p = v ? PEOPLE.find((x) => x.id === v.id)! : FIRST[Math.floor(Date.now() / 864e5) % FIRST.length];
+    const said = v ? [...v.msgs].reverse().find((m) => m.who === 'ai') : undefined;
+    const en = said?.en ?? p.turns[0].ai, mean = said ? trOf(said) : ko(p.turns[0].ko);
+    return (
+      <section className="screen cx-home">
+        <h1 className="cx-h1">{tt('AI 채팅')}</h1>
+        <div className="cx-one">
+          <div className="who"><Face p={p} className="av" /><span><b>{p.who}</b><small>{v ? `${tt(p.title)} · ${tt('{n}개 중 {k}개 했어요', { n: p.turns.length, k: v.k })}` : tt(p.role)}</small></span></div>
+          <p className="say" lang="en">{en}</p>
+          {mean && <p className="mean">{mean}</p>}
         </div>
-        {found.length ? <div className="cx-grid">{found.map((p) => card(p, tt(p.title)))}</div> : <p className="cx-none">{tt('찾는 사람이 없어요')}</p>}
-      </>}
+        <div className="cx-btns">
+          <button className="cx-main" onClick={() => open(p, v ?? null)}>{v ? tt('이어서 대화하기') : tt('바로 대화하기')}</button>
+          <button className="cx-text" onClick={() => setList(true)}>{tt('다른 사람 보기')}</button>
+        </div>
+      </section>
+    );
+  }
+  const word = (q ?? '').trim().toLowerCase();
+  const going = (p: Person) => saved.find((x) => x.id === p.id);
+  const found = PEOPLE.filter((p) => (!group || p.group === group) && (!word || [p.who, p.role, p.title, p.sub, ...p.traits].some((t) => `${t} ${tt(t)}`.toLowerCase().includes(word))))
+    .sort((a, b) => Number(!!going(b)) - Number(!!going(a))); // 하던 대화가 맨 위
+  return (
+    <section className="screen cx-home cx-list">
+      <div className="cx-bar">
+        <button aria-label={tt('뒤로')} onClick={() => { setList(false); setQ(null); }}><Icon name="back" /></button>
+        <h1>{tt('다른 사람')}</h1>
+        <button aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => setQ(q === null ? '' : null)}><Icon name="search" /></button>
+      </div>
+      {q !== null && <input className="cx-find" type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={tt('이름이나 상황으로 찾기')} aria-label={tt('검색')} />}
+      <div className="cx-chips">
+        {['', ...GROUPS].map((g) => <button key={g} className={`cx-chip${group === g ? ' on' : ''}`} aria-pressed={group === g} onClick={() => setGroup(g)}>{g ? tt(g) : tt('전체')}</button>)}
+      </div>
+      {found.length ? (
+        <div className="cx-rows">
+          {found.map((p) => { const v = going(p); return (
+            <button key={p.id} onClick={() => (v ? open(p, v) : openSheet(<Profile p={p} onStart={() => { closeLayer(); open(p); }} />))}>
+              <Face p={p} className="av" />
+              <span><b>{p.who}</b><small>{tt(p.title)}</small></span>
+              <i className={v ? 'go' : ''}>{v ? tt('이어 하기') : tt(p.level)}</i>
+              <Icon name="chev" />
+            </button>
+          ); })}
+        </div>
+      ) : <p className="cx-none">{tt('찾는 사람이 없어요')}</p>}
     </section>
   );
 }
