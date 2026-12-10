@@ -51,6 +51,16 @@ export function Chat() {
   const [dir, setDir] = useState(1); // 새 사람이 들어오는 쪽: 1 = 아래에서, -1 = 위에서
   const [hint, setHint] = useState(() => { try { return !localStorage.getItem(HINT_KEY); } catch { return false; } });
   const y0 = useRef(0);
+  const moved = useRef(false); // 끌었으면 손 뗄 때 버튼이 눌리지 않게
+  const wheelAt = useRef(0);
+  const step = useRef<(d: number) => void>(() => {});
+  step.current = () => {}; // 첫 화면일 때만 아래에서 채워요
+  useEffect(() => {
+    // 컴퓨터: 키보드 위아래 화살표
+    const k = (e: KeyboardEvent) => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') step.current(e.key === 'ArrowDown' ? 1 : -1); };
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, []);
   const [scene, setScene] = useState<Person | null>(null);
   const [resume, setResume] = useState<Saved | null>(null);
   const [run, setRun] = useState(0);
@@ -67,17 +77,20 @@ export function Chat() {
     const p = order[((at % order.length) + order.length) % order.length];
     const v = saved.find((x) => x.id === p.id);
     const en = p.turns[0].ai, mean = ko(p.turns[0].ko);
+    // 손가락·마우스로 끌기, 휠, 화살표 모두 여기로
+    const go = (d: number) => {
+      setDir(d); setAt((i) => i + d);
+      if (hint) { setHint(false); try { localStorage.setItem(HINT_KEY, '1'); } catch { /* 안내만 또 보여요 */ } }
+    };
+    step.current = go;
     return (
-      <section className="screen cx-hero" onTouchStart={(e) => { y0.current = e.touches[0].clientY; setDy(0); }}
-        onTouchMove={(e) => setDy(e.touches[0].clientY - y0.current)}
-        onTouchEnd={() => {
-          if (dy !== null && Math.abs(dy) > 70) {
-            const d = dy < 0 ? 1 : -1;
-            setDir(d); setAt((i) => i + d);
-            if (hint) { setHint(false); try { localStorage.setItem(HINT_KEY, '1'); } catch { /* 안내만 또 보여요 */ } }
-          }
-          setDy(null);
-        }}>
+      <section className="screen cx-hero"
+        onPointerDown={(e) => { y0.current = e.clientY; moved.current = false; setDy(0); }}
+        onPointerMove={(e) => { if (dy === null) return; const d = e.clientY - y0.current; if (Math.abs(d) > 8) { moved.current = true; e.currentTarget.setPointerCapture(e.pointerId); } setDy(d); }}
+        onPointerUp={() => { if (dy !== null && Math.abs(dy) > 70) go(dy < 0 ? 1 : -1); setDy(null); }}
+        onPointerCancel={() => setDy(null)}
+        onClickCapture={(e) => { if (moved.current) { e.stopPropagation(); moved.current = false; } }}
+        onWheel={(e) => { if (Math.abs(e.deltaY) < 20 || Date.now() - wheelAt.current < 600) return; wheelAt.current = Date.now(); go(e.deltaY > 0 ? 1 : -1); }}>
         <header>
           <h1>{tt('AI 채팅')}</h1>
           <button className="going" onClick={() => setList(true)}>
