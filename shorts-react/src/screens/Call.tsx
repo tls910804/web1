@@ -571,8 +571,9 @@ export const PlayI = () => <svg className="play" viewBox="0 0 10 10"><path d="M1
 
 /** 다듬은 문장을 배울래요에 담을 수 있게 카드 모양으로 */
 // 통화 대본의 뜻은 아직 한국어만 있어요. 다른 화면 언어에서는 한국어 뜻을 숨겨요
-export const ko = (s?: string) => (uiLang() === 'ko' ? s : '');
-export const asCard = (en: string, ko: string): Card => ({ id: `call-${en}`, lang: 'en', cat: '일상', words: en.split(' '), key: [], expr: '', tr: { ko }, mean: {} });
+// 대본의 뜻은 한국어 원문이 열쇠라 베트남어는 locales/vi.ts에서 찾아요. 없는 말(AI 즉석 대사)은 안 보여 줘요
+export const ko = (s?: string) => (uiLang() === 'ko' ? s : uiLang() === 'vi' && s && tt(s) !== s ? tt(s) : '');
+export const asCard = (en: string, k: string): Card => ({ id: `call-${en}`, lang: 'en', cat: '일상', words: en.split(' '), key: [], expr: '', tr: { ko: k, [uiLang()]: ko(k) || '' }, mean: {} });
 
 function Summary({ scene, lines, secs, onClose, onAgain }: { scene: Scene; lines: Line[]; secs: number; onClose: () => void; onAgain: () => void }) {
   const [view, setView] = useState(false);
