@@ -941,6 +941,7 @@ export const es: Record<string, string> = {
   "다른 사람 보기": "Ver a otras personas",
   "다른 사람": "Otras personas",
   "대화 중 {n}": "Chateando {n}",
+  "누구랑 얘기할까요?": "¿Con quién quieres hablar?",
   "위로 밀면 다음 사람": "Desliza hacia arriba para ver a otra persona",
   "{who}의 첫마디": "Primera frase de {who}",
   "{n}개 중 {k}개 했어요": "{k} de {n} hechas",

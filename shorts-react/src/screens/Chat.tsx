@@ -37,6 +37,19 @@ const Changed = ({ text, words }: { text: string; words: string[] }) => {
   const re = new RegExp(`(?<![\\w'])(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w'])`);
   return <>{text.split(re).map((p, i) => (ws.includes(p) ? <u key={i}>{p}</u> : p))}</>;
 };
+// 사람 색 (사진 자리 바탕)
+const tint = (p: Person) => ({ '--c0': p.colors[0], '--c1': p.colors[1], '--deep': deep(p.colors[1]) }) as CSSProperties;
+// 카드 아래 글씨 바탕: 같은 색을 진하고 선명하게. 노랑은 검게 섞으면 국방색이 돼서 주황 쪽으로 살짝 옮겨요
+function deep(hex: string) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+  const mx = Math.max(r, g, b), d = mx - Math.min(r, g, b);
+  let h = !d ? 220 : mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  h = d ? (h * 60 + 360) % 360 : h;
+  if (h > 15 && h < 75) h = h < 40 ? 22 : 34; // 주황·노랑은 어둡게 하면 갈색이 돼서 붉은 쪽으로
+  return `hsl(${Math.round(h)} 68% 46%)`;
+}
+// 사진이 생기기 전까지: 사람 색 동그라미 + 이름 첫 글자
+const Mono = ({ p }: { p: Person }) => <span className="cx-mono" style={tint(p)} aria-hidden="true">{p.who[0]}</span>;
 // 사진 자리: 사진이 생기기 전까지 사람 색 + 사람 모양
 const Face = ({ p, className }: { p: Person; className: string }) => (
   <span className={`cx-face ${className}`} style={{ background: `linear-gradient(${p.colors[0]}, ${p.colors[1]})` }} aria-hidden="true">
@@ -134,22 +147,30 @@ export function Chat() {
   return (
     <section className="screen cx-home cx-list">
       <div className="cx-bar">
-        <button aria-label={tt('뒤로')} onClick={() => { setList(false); setQ(null); }}><Icon name="back" /></button>
+        <button className="rd" aria-label={tt('뒤로')} onClick={() => { setList(false); setQ(null); }}><Icon name="back" /></button>
         <h1>{tt('다른 사람')}</h1>
-        <button aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => setQ(q === null ? '' : null)}><Icon name="search" /></button>
+        <button className="rd" aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => setQ(q === null ? '' : null)}><Icon name="search" /></button>
       </div>
       {q !== null && <input className="cx-find" type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={tt('이름이나 상황으로 찾기')} aria-label={tt('검색')} />}
+      {saved.length > 0 && (
+        // 대화 중인 친구: 누르면 하던 대화로
+        <nav className="cx-going" aria-label={tt('대화 중 {n}', { n: saved.length })}>
+          {saved.map((s) => { const f = PEOPLE.find((y) => y.id === s.id)!; return (
+            <button key={s.id} onClick={() => open(f, s)}><Mono p={f} /><span>{f.who}</span></button>
+          ); })}
+        </nav>
+      )}
+      <h2 className="cx-ask">{tt('누구랑 얘기할까요?')}</h2>
       <div className="cx-chips">
         {['', ...GROUPS].map((g) => <button key={g} className={`cx-chip${group === g ? ' on' : ''}`} aria-pressed={group === g} onClick={() => setGroup(g)}>{g ? tt(g) : tt('전체')}</button>)}
       </div>
       {found.length ? (
-        <div className="cx-rows">
+        <div className="cx-grid">
           {found.map((p) => { const v = going(p); return (
-            <button key={p.id} onClick={() => (v ? open(p, v) : openSheet(<Profile p={p} onStart={() => { closeLayer(); open(p); }} />))}>
-              <Face p={p} className="av" />
-              <span><b>{p.who}</b><small>{tt(p.title)}</small></span>
-              <i className={v ? 'go' : ''}>{v ? tt('이어 하기') : tt(p.level)}</i>
-              <Icon name="chev" />
+            <button key={p.id} className="cx-tile" style={tint(p)} onClick={() => (v ? open(p, v) : openSheet(<Profile p={p} onStart={() => { closeLayer(); open(p); }} />))}>
+              <i className={v ? 'go' : ''} data-l={p.level}>{v ? tt('이어 하기') : tt(p.level)}</i>
+              <b>{p.who} <small>{p.age}</small></b>
+              <span>{tt(p.role)} · {tt(p.title)}</span>
             </button>
           ); })}
         </div>
