@@ -96,11 +96,16 @@ export function Chat() {
       <section className="screen cx-hero" onWheel={(e) => { if (Math.abs(e.deltaY) < 20 || Date.now() - wheelAt.current < 600) return; wheelAt.current = Date.now(); go(e.deltaY > 0 ? 1 : -1); }}>
         <header>
           <h1>{tt('AI 채팅')}</h1>
-          <button className="going" onClick={() => setList(true)}>
-            {saved.length > 0 && <span className="faces">{saved.slice(0, 3).map((s) => <Face key={s.id} p={PEOPLE.find((y) => y.id === s.id)!} className="av" />)}</span>}
-            {saved.length ? tt('대화 중 {n}', { n: saved.length }) : tt('다른 사람')}
-          </button>
+          <button className="going" onClick={() => setList(true)}>{tt('다른 사람')}</button>
         </header>
+        {saved.length > 0 && (
+          // 대화 중인 친구: 얼굴과 이름, 누르면 하던 대화로
+          <nav className="friends" aria-label={tt('대화 중 {n}', { n: saved.length })}>
+            {saved.map((s) => { const f = PEOPLE.find((y) => y.id === s.id)!; return (
+              <button key={s.id} onClick={() => open(f, s)}><Face p={f} className="av" /><span>{f.who}</span></button>
+            ); })}
+          </nav>
+        )}
         <div className="deck" ref={deck}
           onPointerDown={(e) => { if (fly !== null) return; last.current = { y: e.clientY, t: e.timeStamp, v: 0, y0: e.clientY }; moved.current = false; setDy(0); }}
           onPointerMove={(e) => {
