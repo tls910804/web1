@@ -1947,14 +1947,15 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .ft-set .i{width:17px;height:17px;stroke:currentColor}
 .feed-top .ft-btn{margin-left:auto}
 /* 첫 카드: 첫 단어 위 손가락 표시 (단어를 한 번 누르면 다시 안 나와요) */
-.tap-me .words .w:first-child{position:relative}
-.tap-me .words .w:first-child::after{content:"";position:absolute;right:-6px;bottom:-6px;width:16px;height:16px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-sizing:border-box;pointer-events:none}
-.tap-me .words .w:first-child::before{content:"";position:absolute;right:-14px;bottom:-14px;width:32px;height:32px;border-radius:50%;border:2px solid color-mix(in srgb,var(--blue) 35%,transparent);animation:ob-tap 1.2s ease-out infinite;pointer-events:none}
+/* 첫 카드 첫 단어 위 말풍선 (온보딩 연습 카드와 같은 모양). 첫 줄 위 빈자리에 떠서 글자를 가리지 않고, 말풍선을 눌러도 단어가 눌려요 */
+.tap-me .words .w:first-child{position:relative;overflow:visible}
+.tap-me .words .w:first-child::after{content:var(--tap-hint);position:absolute;left:0;bottom:calc(100% + 11px);padding:6px 12px;border-radius:10px;background:var(--blue);color:#fff;font:700 13px/1.3 var(--f-ui);letter-spacing:0;white-space:nowrap;box-shadow:0 6px 14px color-mix(in srgb,var(--blue) 35%,transparent);z-index:2;animation:ob-bob 1.6s ease-in-out infinite}
+.tap-me .words .w:first-child::before{content:"";position:absolute;left:18px;bottom:calc(100% + 6px);width:10px;height:10px;background:var(--blue);transform:rotate(45deg);z-index:2;animation:ob-bob 1.6s ease-in-out infinite}
 .feed-guide p i.w{background:var(--blue-soft);color:var(--blue)}
 /* 누름 손맛: 살짝 작아지기 */
 .act,.ft-btn,.feed-guide .tip>button,.spd-pop button{transition:transform .12s ease-out}
 .act:active,.ft-btn:active,.ft-set:active,.feed-guide .tip>button:active,.spd-pop button:active{transform:scale(.97)}
-@media (prefers-reduced-motion:reduce){.tr.open,.tap-me .words .w:first-child::before{animation:none}.act,.ft-btn,.ft-set,.tr-cover,.feed-guide .tip>button,.spd-pop button{transition:none}}
+@media (prefers-reduced-motion:reduce){.tr.open,.tap-me .words .w:first-child::before,.tap-me .words .w:first-child::after{animation:none}.act,.ft-btn,.ft-set,.tr-cover,.feed-guide .tip>button,.spd-pop button{transition:none}}
 .feed-guide p.g-word{padding-top:12px;border-top:1px solid var(--line)}
 /* 카드 사이 퀴즈 */
 .qz-ask{margin:0 0 10px;font-size:13px;font-weight:700;color:#7c5cf0}
