@@ -1312,10 +1312,10 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .ob-steps span{display:flex;align-items:center;gap:6px;padding:5px 12px 5px 5px;border-radius:999px;background:var(--soft);font-size:13px;line-height:20px;font-weight:500;color:var(--muted)}
 .ob-steps i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:11px;font-style:normal;font-weight:700;background:var(--track)}
 .ob-steps b{font-weight:500;color:var(--muted)}
-.ob-steps .now{background:var(--btn);color:var(--btn-ink);font-weight:700}
-.ob-steps .now i{background:var(--btn-ink);color:var(--btn)}
+.ob-steps .now{background:color-mix(in srgb,var(--blue) 12%,var(--card));color:color-mix(in srgb,var(--blue) 85%,var(--ink));font-weight:700}
+.ob-steps .now i{background:var(--blue);color:#fff}
 .ob-steps .fin{color:var(--ink)}
-.ob-steps .fin i{background:var(--blue);color:#fff}
+.ob-steps .fin i{background:color-mix(in srgb,var(--blue) 16%,var(--card));color:var(--blue)}
 .ob-practice:not(.back) .ob-head{margin-right:0}
 .ob-practice:not(.back) .w:not(.key){background:none;padding-left:2px;padding-right:2px}
 .ob-practice:not(.back) .w.key{background:color-mix(in srgb,var(--blue) 10%,transparent);box-shadow:none}
