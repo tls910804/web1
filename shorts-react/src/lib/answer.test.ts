@@ -2,13 +2,18 @@
 import assert from 'node:assert/strict';
 import { diff, findMiss, norm, blankOf, exKind, alike, altOf } from '../screens/Exercise';
 import { countFeed, tabOf, TABS, timed, videoCards } from './feed';
-import { keepable } from './content';
 import { GRAD_AT, interval, rateResult, streakInfo, wrongNote } from './srs';
 import { normalize } from '../store';
 import { dayKey } from './text';
 import { DAY } from '../constants';
-import { CARDS } from '../data';
+import { CARDS, GLOSS } from '../data';
+import allCards from '../data/cards.json';
+import allGloss from '../data/gloss.json';
 import type { AppState, SavedItem } from '../types';
+
+// 앱은 언어별로 나눠 받지만 여기서는 전부 채워 놓고 점검해요
+CARDS.push(...(allCards as unknown as typeof CARDS));
+Object.assign(GLOSS, allGloss);
 
 // norm: 대소문자·문장부호·공백 무시, 띄어 쓰지 않는 언어는 공백도 무시
 assert.equal(norm("  I'm Running   LATE! ", 'en'), 'im running late');
@@ -90,9 +95,6 @@ assert.equal(normalize({ native: 'ja', learn: ['en'] } as Partial<AppState>).nat
 const vid = (times?: number[]) => ({ words: ['a', 'b'], video: { id: 'x', start: 0, end: 1, times } }) as unknown as Parameters<typeof timed>[0];
 assert.ok(timed(vid([0, 0.5])) && !timed(vid()) && !timed(vid([0])));
 assert.equal(videoCards({ learn: ['en'], known: [] } as unknown as AppState).length, 11);
-
-// 큰 내용은 기록 저장 공간에 담지 않아요
-assert.ok(keepable('a') && !keepable('a'.repeat(2_000_001)));
 
 console.log('ok answer/filter');
 

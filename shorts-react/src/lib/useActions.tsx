@@ -3,10 +3,8 @@ import { useCallback } from 'react';
 import { DAY } from '../constants';
 import { useStore } from '../store';
 import { useUi } from '../ui';
-import { Button } from '../components/Button';
 import { notifPerm } from './notify';
 import { NotifyPrompt } from '../screens/Sheets';
-import { Grab } from '../components/Layer';
 import { dueItems, rateResult, RETRY, streakOf, weakItems, wrongNote } from './srs';
 import { startOfDay, todayKey, wordInfo } from './text';
 import type { AppState, Card, Rate, SavedItem } from '../types';
@@ -26,41 +24,23 @@ export function newItem(kind: 's' | 'w', card: Card, wi: number, native: string)
 export function useActions() {
   const { state, set } = useStore();
   const ui = useUi();
-  const { toast, openSheet, closeLayer } = ui;
+  const { toast, openSheet } = ui;
 
   const findSaved = useCallback((kind: 's' | 'w', card: Card, wi = -1) => {
     const id = itemId(kind, card, wi, state.native);
     return state.saved.find((x) => x.id === id) ?? null;
   }, [state.saved, state.native]);
 
-  const openLogin = useCallback(() => {
-    set({ loginAsked: true });
-    const by = (name: string) => { set({ account: name }); closeLayer(); toast(tt('{name}(으)로 로그인했어요 · 데모', { name })); };
-    openSheet(
-      <>
-        <Grab />
-        <h3>{tt('저장한 단어를 잃지 않으려면')}</h3>
-        <p style={{ margin: '-6px 0 2px', fontSize: 14, color: 'var(--muted)' }}>{tt('지금은 이 기기에만 저장돼요. 기기를 바꿀 땐 설정 › 데이터에서 파일로 내보내 주세요.')}</p>
-        <Button kind="dark" onClick={() => by('Apple')}><span className="bdg" style={{ background: 'var(--btn-ink)', color: 'var(--btn)' }}>A</span>{tt('{p}로 계속하기', { p: 'Apple' })}</Button>
-        <Button kind="line" onClick={() => by('Google')}><span className="bdg" style={{ background: '#3b4047', color: '#fff' }}>G</span>{tt('{p}로 계속하기', { p: 'Google' })}</Button>
-        <Button kind="light" onClick={() => by('이메일')}>{tt('이메일로 계속하기')}</Button>
-        <Button kind="link" onClick={closeLayer}>{tt('나중에')}</Button>
-      </>,
-    );
-  }, [set, openSheet, closeLayer, toast]);
-
   const saveItem = useCallback((kind: 's' | 'w', card: Card, wi = -1) => {
     set((s) => ({ saved: [newItem(kind, card, wi, s.native), ...s.saved] }));
     navigator.vibrate?.(12);
-    const login = () => { if (!state.account && !state.loginAsked) openLogin(); };
-    // 첫 저장 직후에 알림을 한 번 물어보고, 로그인은 그 다음에 한 번만 권한다
+    toast(tt('배울래요에 저장했어요'));
+    // 첫 저장 직후에 알림을 한 번만 물어본다
     if (!state.notifyAsked && notifPerm() === 'default') {
       set({ notifyAsked: true });
-      toast(tt('배울래요에 저장했어요'));
-      setTimeout(() => openSheet(<NotifyPrompt then={login} />), 700);
-    } else if (!state.account && !state.loginAsked) login();
-    else toast(tt('배울래요에 저장했어요'));
-  }, [set, state.account, state.loginAsked, state.notifyAsked, openLogin, openSheet, toast]);
+      setTimeout(() => openSheet(<NotifyPrompt />), 700);
+    }
+  }, [set, state.notifyAsked, openSheet, toast]);
 
   const removeItem = useCallback((id: string) => set((s) => ({ saved: s.saved.filter((x) => x.id !== id) })), [set]);
 
@@ -136,5 +116,5 @@ export function useActions() {
     }
   }, [state, set, toast]);
 
-  return { findSaved, saveItem, removeItem, toggleSave, openLogin, startReview, startToday, answer, finishStreak, exportData, logAct };
+  return { findSaved, saveItem, removeItem, toggleSave, startReview, startToday, answer, finishStreak, exportData, logAct };
 }

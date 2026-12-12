@@ -14,8 +14,6 @@ const defaults: AppState = {
   hideTr: false,
   roman: true,
   tapped: false,
-  account: null,
-  loginAsked: false,
   streak: 0,
   best: 0,
   lastReview: null,

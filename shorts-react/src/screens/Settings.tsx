@@ -1,10 +1,9 @@
-import { FONT_SIZES, MODES, THEMES } from '../constants';
+import { CONTACT, FONT_SIZES, MODES, THEMES } from '../constants';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { Note } from '../components/Rows';
 import { notifySummary } from '../lib/notify';
 import { lang } from '../lib/text';
-import { useActions } from '../lib/useActions';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import { callsToday, FREE_CALLS } from './Call';
@@ -13,8 +12,6 @@ import { mastered } from '../lib/srs';
 import { NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { useLangPick } from './LangPickers';
 import { Flag, byOrder } from '../components/Flag';
-
-export const accountName = (account: string | null) => (account ? tt('{a} 계정', { a: account }) : tt('로그인하지 않음'));
 
 type IconName = Parameters<typeof Icon>[0]['name'];
 
@@ -68,7 +65,6 @@ function Item({ icon, color, label, value, onClick }: { icon: IconName; color: s
 export function Settings() {
   const { state, set } = useStore();
   const { openSub, go, toast, openSheet } = useUi();
-  const { openLogin } = useActions();
   const dark = state.theme === 'system' ? !!window.matchMedia?.('(prefers-color-scheme: dark)').matches : state.theme === 'dark';
   const used = Math.min(callsToday(), FREE_CALLS);
   const soon = () => toast(tt('프리미엄은 준비 중이에요'));
@@ -80,18 +76,6 @@ export function Settings() {
         <span className="tx"><b>{tt('내 기록')}</b><small>{tt('{s}일 연속 · 외운 표현 {n}개', { s: streakOf(state.log), n: state.saved.filter(mastered).length })}</small></span>
         <span className="my-chev"><Icon name="chev" /></span>
       </button>
-      {state.account ? (
-        <button className="profile" onClick={() => openSub('account')}>
-          <span className="avatar">{state.account[0]}</span>
-          <span style={{ flex: 1, minWidth: 0 }}><b>{accountName(state.account)}</b><span>{tt('데모 로그인 · 이 기기에 저장')}</span></span><span className="my-chev"><Icon name="chev" /></span>
-        </button>
-      ) : (
-        <button className="profile" onClick={openLogin}>
-          <span className="avatar"><Icon name="user" style={{ width: 22, height: 22, stroke: 'var(--blue)' }} /></span>
-          <span style={{ flex: 1, minWidth: 0 }}><b>{tt('로그인하기')}</b><span>{tt('기록은 이 기기에만 저장돼요')}</span></span><span className="my-chev"><Icon name="chev" /></span>
-        </button>
-      )}
-
       {/* 언어: 내 언어 / 배울 언어를 따로 눌러 각자 시트를 열어요 */}
       <div className="my-card list my-lang">
         <button className="my-item" onClick={() => openSheet(<LangSheet tab="native" />)}>
@@ -156,6 +140,7 @@ export function Settings() {
       <div className="my-card list">
         {/* 임시: 온보딩 확인용, 나중에 지운다 */}
         <Item icon="undo" color="var(--sub)" label={tt('처음 화면 다시 보기')} value={tt('언어 고르기부터 다시 시작')} onClick={() => go('onboarding')} />
+        <Item icon="info" color="var(--sub)" label={tt('개인정보 안내')} value={CONTACT ? tt('무엇을 저장하고 보내는지 · 문의처') : tt('무엇을 저장하고 보내는지')} onClick={() => openSub('privacy')} />
         <Item icon="repeat" color="var(--sub)" label={tt('새로 고침')} value={tt('새로 배포한 내용 받기')} onClick={() => location.reload()} />
       </div>
       <Note>{tt('문장 쇼츠 · 외국어 문장과 뜻은 아직 원어민 검수 전이에요.')}</Note>

@@ -1,6 +1,6 @@
 import { useRef, type ChangeEvent } from 'react';
 import { tt, uiLang } from '../i18n';
-import { FONT_SIZES, MODES, THEMES } from '../constants';
+import { CONTACT, FONT_SIZES, MODES, THEMES } from '../constants';
 import { IconButton } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { Group, Note, Row, ToggleRow } from '../components/Rows';
@@ -12,8 +12,17 @@ import { normalize, useStore } from '../store';
 import { useUi } from '../ui';
 import type { AppState, FontKey, ModeKey, ThemeKey } from '../types';
 import { LangPickers } from './LangPickers';
-import { accountName } from './Settings';
 import { LevelSheet } from './Sheets';
+
+// 실제로 하는 일만 적어요. 보내는 정보가 바뀌면 (callAi.ts, ai-call-worker) 여기도 같이 고쳐요
+const PRIVACY = [
+  ['이 기기에 저장하는 것', '저장한 문장, 복습 기록, 설정, AI와 나눈 대화는 이 브라우저에만 저장돼요. 저희 서버에는 보관하지 않아요. 브라우저 기록을 지우면 함께 사라져요.'],
+  ['AI 전화와 AI 채팅', '내가 한 말과 바로 앞 대화 몇 줄을 서버(Cloudflare)를 거쳐 Google AI로 보내 답과 목소리를 만들어요. 이름, 연락처, 비밀번호 같은 정보는 말하지 마세요.'],
+  ['사용 횟수', '하루 사용량을 세려고 임의로 만든 기기 번호와 인터넷 주소(IP)별 횟수를 하루 남짓 보관한 뒤 지워요.'],
+  ['마이크', '말한 소리는 브라우저의 음성 인식 기능이 글자로 바꿔요. 브라우저에 따라 Google이나 Apple이 소리를 처리할 수 있어요. 저희는 소리를 녹음하거나 저장하지 않아요.'],
+  ['영상과 접속 기록', '쇼츠 영상은 유튜브가 직접 보여 주고 유튜브의 개인정보 정책을 따라요. 앱과 음성 파일을 보내 주는 GitHub와 Cloudflare에는 인터넷 주소 같은 접속 기록이 남을 수 있어요.'],
+  ['지우는 방법', '마이 › 데이터 › 기록 모두 지우기를 누르면 이 기기의 기록이 모두 지워져요.'],
+];
 
 function Header({ title }: { title: string }) {
   const { goBack } = useUi();
@@ -58,14 +67,10 @@ export function Sub() {
     r.readAsText(f);
   };
 
-  const deleteAccount = () => openDialog(tt('계정을 삭제할까요?'), tt('저장한 문장, 복습 기록, 설정이 이 기기에서 모두 지워져요. 되돌릴 수 없어요.'), [
+  // 저장한 문장뿐 아니라 AI와 나눈 대화, 기기 번호까지 이 앱이 남긴 것을 모두 지워요
+  const wipe = () => openDialog(tt('기록을 모두 지울까요?'), tt('저장한 문장, 복습 기록, 설정이 이 기기에서 모두 지워져요. 되돌릴 수 없어요.'), [
     { label: tt('취소'), kind: 'light' },
-    { label: tt('삭제'), kind: 'danger', fn: () => { try { localStorage.removeItem('sentence-shorts-v1'); } catch { /* 무시 */ } location.reload(); } },
-  ]);
-
-  const logout = () => openDialog(tt('로그아웃할까요?'), tt('저장한 문장은 이 기기에 그대로 남아요.'), [
-    { label: tt('취소'), kind: 'light' },
-    { label: tt('로그아웃'), kind: 'dark', fn: () => { set({ account: null }); go('settings'); toast(tt('로그아웃했어요')); } },
+    { label: tt('삭제'), kind: 'danger', fn: () => { try { localStorage.clear(); } catch { /* 무시 */ } location.reload(); } },
   ]);
 
   const unhide = () => { const n = state.known.length; set({ known: [] }); toast(tt('숨긴 문장 {n}개를 다시 보여줘요', { n })); };
@@ -139,16 +144,17 @@ export function Sub() {
           <Row label={tt('파일에서 가져오기')} value="JSON" onClick={() => fileRef.current?.click()} />
           <Row label={tt('\'이미 알아요\' 문장 다시 보기')} value={tt('{n}개', { n: state.known.length })} onClick={unhide} disabled={!state.known.length} />
         </Group>
+        <Group><Row label={tt('기록 모두 지우기')} red onClick={wipe} /></Group>
         <Note>{tt('마지막 백업')}: {state.lastBackup ? new Date(state.lastBackup).toLocaleString(uiLang()) : tt('없음')}</Note></>
     );
   }
-  if (sub === 'account') {
+  if (sub === 'privacy') {
     body = (
-      <><Header title={tt('계정')} />
-        <div className="acc-head"><span className="avatar lg">{(state.account || '?')[0]}</span><b>{accountName(state.account)}</b><span>{tt('데모 로그인이라 실제 계정과 연결되지 않아요')}</span></div>
-        <Group><Row label={tt('로그인 방식')} value={state.account || '—'} noChev /></Group>
-        <Group><Row label={tt('데이터 내보내기')} value="JSON" onClick={exportData} /><Row label={tt('데이터 가져오기')} onClick={() => fileRef.current?.click()} /></Group>
-        <Group><Row label={tt('로그아웃')} onClick={logout} /><Row label={tt('계정 삭제')} red onClick={deleteAccount} /></Group></>
+      <><Header title={tt('개인정보 안내')} />
+        <p className="desc">{tt('회원가입이 없어요. 기록은 이 기기에만 남아요.')}</p>
+        <div className="pv">{PRIVACY.map(([t, d]) => <section key={t}><h3>{tt(t)}</h3><p>{tt(d)}</p></section>)}</div>
+        {CONTACT && <Group><Row label={tt('문의하기')} value={CONTACT} onClick={() => { location.href = `mailto:${CONTACT}`; }} /></Group>}
+        <Note>{tt('마지막으로 고친 날')}: {new Date(2026, 11, 12).toLocaleDateString(uiLang())}</Note></>
     );
   }
 

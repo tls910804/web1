@@ -53,8 +53,6 @@ export interface AppState {
   /** 단어 칩 안에 로마자 발음 (한국어·러시아어 등) */
   roman: boolean;
   tapped: boolean;
-  account: string | null;
-  loginAsked: boolean;
   streak: number;
   best: number;
   lastReview: string | null;
@@ -95,7 +93,7 @@ export type Screen =
   | 'splash' | 'onboarding' | 'feed' | 'shorts' | 'saved' | 'stats' | 'settings'
   | 'sub' | 'review' | 'review-done' | 'add' | 'streak' | 'study' | 'call' | 'rest' | 'shorts2' | 'story' | 'vocab' | 'chat';
 
-export type SubName = 'langs' | 'learn' | 'review-mode' | 'notify' | 'display' | 'data' | 'account';
+export type SubName = 'langs' | 'learn' | 'review-mode' | 'notify' | 'display' | 'data' | 'privacy';
 
 export type Rate = 'again' | 'hard' | 'good' | 'easy';
 

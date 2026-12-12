@@ -1,3 +1,6 @@
 /// <reference types="vite/client" />
-/** 빌드할 때 정해지는 내용 버전(시각). 서버의 content.json이 이보다 크면 새 내용 */
-declare const __CONTENT_V__: number;
+/** 언어별 문장 파일 (vite.config.ts가 만들어요) */
+declare module 'virtual:cards/*' {
+  const pack: import('./lib/cards').Pack;
+  export default pack;
+}

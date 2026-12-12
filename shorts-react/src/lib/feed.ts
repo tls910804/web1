@@ -1,5 +1,5 @@
 import { CARDS } from '../data';
-import { CONTENT } from './content';
+import videos from '../data/videos.json';
 import type { AppState, Card } from '../types';
 import { levelOf } from './text';
 
@@ -36,7 +36,7 @@ const VIDEO_CARD: Card = {
 
 // 단어마다 정확한 시간이 있는 영상만 보여줘요. 없거나 단어 수와 안 맞으면 아예 빼요
 export const timed = (c: Card) => c.video?.times?.length === c.words.length;
-const VIDEO_CARDS: Card[] = [VIDEO_CARD, ...(CONTENT.videos as Card[])].filter(timed);
+const VIDEO_CARDS: Card[] = [VIDEO_CARD, ...(videos as Card[])].filter(timed);
 
 export const feedCards = (s: AppState, cats: string[], tab = '') => allCards(s).filter((c) => matches(s, c, s.level, cats, tab));
 /** 쇼츠 탭: 영상 카드만. 둘러보기에는 섞지 않는다 */

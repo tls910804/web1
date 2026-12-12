@@ -7,6 +7,7 @@ import { fitCard, TipBox } from '../components/TipBox';
 import { CARDS } from '../data';
 import { WordChips } from '../components/WordChips';
 import { romanOf } from '../lib/romanCard';
+import { cardsStatus } from '../lib/cards';
 import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
 import { ding } from './Exercise';
@@ -217,7 +218,15 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   return (
     <section className={`screen glow${cur?.video?.full || overlay ? ' on-video' : ''}${onlyVideo ? ' shorts' : ''}${overlay ? ' shorts2' : ''}`}>
       <div className="feed" ref={listRef} onScroll={onScroll} onClick={onListClick}>
-        {!cards.length ? (
+        {!cards.length && !onlyVideo && cardsStatus(state.learn) !== 'ok' ? (
+          <div className="empty" role="status">
+            {cardsStatus(state.learn) === 'load' ? tt('문장을 불러오고 있어요') : <>
+              <b style={{ color: 'var(--ink)', fontSize: 16 }}>{tt('문장을 불러오지 못했어요')}</b>
+              {tt('인터넷 연결을 확인하고 다시 열어 주세요.')}
+              <Button kind="line" auto style={{ marginTop: 12, minHeight: 44, fontSize: 14 }} onClick={() => location.reload()}>{tt('다시 열기')}</Button>
+            </>}
+          </div>
+        ) : !cards.length ? (
           <div className="empty">
             <b style={{ color: 'var(--ink)', fontSize: 16 }}>{hasCards ? tt('조건에 맞는 문장이 없어요') : tt('아직 이 언어의 문장이 없어요')}</b>
             {hasCards ? tt("필터를 바꾸거나, '이미 알아요'로 숨긴 문장을 다시 볼 수 있어요.") : tt('다른 언어를 고르거나 배울래요 탭에서 직접 문장을 추가해 보세요.')}

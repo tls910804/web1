@@ -10,7 +10,6 @@ import { useStore } from '../store';
 const SPEEDS = [[1, '보통'], [0.8, '조금 느리게'], [0.6, '느리게']] as const;
 import { useActions } from '../lib/useActions';
 import type { Card } from '../types';
-import { CONTENT } from '../lib/content';
 import CALLS from '../data/calls.json';
 import { aiOn, aiReact } from '../lib/callAi';
 
@@ -18,7 +17,7 @@ import { aiOn, aiReact } from '../lib/callAi';
 // AI 대사 음성은 tools/audio/gen_call.py로 미리 만들어 public/audio에 넣는다(없으면 기기 음성)
 type Turn = { ai: string; ko: string; replies: { en: string; ko: string }[] };
 export type Scene = { id: string; title: string; who: string; role: string; group: string; sub: string; voice: string; mission: string[]; missionKo: string[]; level: string; mins: number; turns: Turn[] };
-export const SCENES = (CONTENT.calls ?? CALLS) as Scene[]; // 예전에 받아 둔 내용엔 대본이 없을 수 있어요
+export const SCENES = CALLS as Scene[];
 // 더 보기에서 바꾸는 통화 설정 (이 기기에만 저장)
 type Opts = { hideKo: boolean; hint: boolean; mins: 3 | 5; ring: boolean; ringH: number; ringDays: number[] };
 const OPT_KEY = 'call-opts';
@@ -90,10 +89,14 @@ const talkMs = (s: string) => Math.max(1600, s.length * 62);
 export const hush = () => { stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
 
 // 앱 카드에 있는 영어 표현은 대사 안에서 밑줄로 보여준다 (배운 표현을 실전에서 다시 만나게)
-const EXPRS = [...new Set(CARDS.filter((c) => c.lang === 'en' && c.expr).map((c) => c.expr.toLowerCase()))].sort((a, b) => b.length - a.length);
+let exprs: string[] = [], exprsOf = -1;
+const enExprs = () => { // 문장은 나중에 받으므로, 받은 양이 달라졌을 때만 다시 모아요
+  if (exprsOf !== CARDS.length) { exprsOf = CARDS.length; exprs = [...new Set(CARDS.filter((c) => c.lang === 'en' && c.expr).map((c) => c.expr.toLowerCase()))].sort((a, b) => b.length - a.length); }
+  return exprs;
+};
 export function Marked({ text, upto }: { text: string; upto?: number }) {
   const lower = text.toLowerCase();
-  const hit = EXPRS.map((e) => ({ e, i: lower.indexOf(e) })).find((x) => x.i >= 0);
+  const hit = enExprs().map((e) => ({ e, i: lower.indexOf(e) })).find((x) => x.i >= 0);
   const ws = text.split(' ');
   let pos = 0;
   return (
