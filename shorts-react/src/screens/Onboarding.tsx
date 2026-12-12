@@ -1,7 +1,6 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
-import { FaceButton } from '../components/FaceButton';
 import { Hello } from '../components/Hello';
 import { Icon } from '../components/Icon';
 import { CARDS, NATIVE_SHOWN, SHOWN_LANGS } from '../data';
@@ -12,14 +11,6 @@ import { useUi } from '../ui';
 import { useLangPick } from './LangPickers';
 import { Code } from './Settings';
 import { Flag, LANG_ORDER } from '../components/Flag';
-import { Exercise } from './Exercise';
-
-const TIMELINE = [
-  [tt('오늘'), tt('문장을 저장해요'), tt('배울래요 탭에 차곡차곡 쌓여요')],
-  [tt('1일 뒤'), tt('처음 복습해요'), tt('기억나는지 가볍게 확인해요')],
-  [tt('3일 뒤'), tt('기억나면 간격이 늘어요'), tt('헷갈리면 다시 짧아져요')],
-  [tt('7일 뒤'), tt('더 오래 기억해요'), tt('점점 간격이 길어져요')],
-];
 
 // 맨 처음 화면은 누가 볼지 몰라서 고른 언어로 바로 보여 준다 (앱 번역 파일과 따로)
 const ASK: Record<string, [string, string, string, string]> = {
@@ -35,19 +26,13 @@ const ASK: Record<string, [string, string, string, string]> = {
   vi: ['Bạn nói ngôn ngữ nào?', 'Nghĩa và giải thích sẽ hiển thị bằng ngôn ngữ này.', 'Thiết bị', 'Tiếp tục bằng tiếng Việt'],
   id: ['Bahasa apa yang kamu gunakan?', 'Arti dan penjelasan akan tampil dalam bahasa ini.', 'Perangkat', 'Lanjut dengan bahasa Indonesia'],
 };
-/** 진행 점: 내 언어 → 배울 언어 → 저장 체험 → 복습 */
-const Dots = ({ at }: { at: number }) => <div className="ob-dots">{[0, 1, 2, 3].map((i) => <i key={i} className={i <= at ? 'on' : ''} />)}</div>;
+/** 진행 점: 내 언어 → 배울 언어 → 저장 체험 */
+const Dots = ({ at }: { at: number }) => <div className="ob-dots">{[0, 1, 2].map((i) => <i key={i} className={i <= at ? 'on' : ''} />)}</div>;
 
-const RECAP = [
-  ['mark', tt('두 번 탭해서 저장'), tt('마음에 드는 문장은 배울래요에 쌓여요')],
-  ['repeat', tt('잊을 때쯤 복습'), tt('배울래요 탭에서 복습을 시작해요')],
-  ['chart', tt('기록으로 확인'), tt('연속 일수와 진행률이 기록 탭에 쌓여요')],
-] as const;
-
-/** 첫 실행: 내 언어(기기 언어가 미리 골라짐) → 배울 언어 → 저장 체험 → 복습 이해 → 복습 체험 → 준비 완료 (3~5단계는 건너뛸 수 있다) */
+/** 첫 실행: 내 언어(기기 언어가 미리 골라짐) → 배울 언어 → 저장 체험 → 바로 앱 (저장 체험은 건너뛸 수 있다) */
 export function Onboarding() {
   const { state, set } = useStore();
-  const { go, setIndex, speak } = useUi();
+  const { go, setIndex } = useUi();
   const [step, setStep] = useState(1);
   const { setNative, toggleLearn } = useLangPick(true);
   const dev = navigator.language.slice(0, 2);
@@ -67,51 +52,22 @@ export function Onboarding() {
 
   // 저장 체험 가이드: 1 단어 누르기 → 2 두 번 탭 → 3 완료
   const guide = !tapped ? 1 : !saved ? 2 : 3;
-  const practiceCard = (back: boolean) => sample && (
-    <div className={`rcard ob-practice${back ? ' back' : ` g${guide}`}`} onDoubleClick={() => !back && setSaved(true)} style={{ '--tap-hint': JSON.stringify(tt('여기를 눌러 보세요')) } as CSSProperties}>
-      {back ? (
-        <span className="rc-chip">{tt(sample.cat)} · {langName(sample.lang)}</span>
-      ) : (
-        <div className="ob-head"><span className="ob-tag">{tt('연습')}</span><span className="rc-chip">{langName(sample.lang)}</span></div>
-      )}
+  const practiceCard = sample && (
+    <div className={`rcard ob-practice g${guide}`} onDoubleClick={() => setSaved(true)} style={{ '--tap-hint': JSON.stringify(tt('여기를 눌러 보세요')) } as CSSProperties}>
+      <div className="ob-head"><span className="ob-tag">{tt('연습')}</span><span className="rc-chip">{langName(sample.lang)}</span></div>
+      {/* 연습 카드는 아이콘 줄을 숨겨 눈이 단어에만 가게 */}
       <div className="rc-main">
-        {back
-          ? <p className="rc-s" lang={langTag(sample.lang)}>{sentence(sample)}</p>
-          : <WordChips card={sample} onWord={() => setTapped(true)} />}
-        {back && <div className="rc-line" />}
+        <WordChips card={sample} onWord={() => setTapped(true)} />
         <p className="rc-tr">{tr}</p>
         <div className="rc-expr"><b lang={langTag(sample.lang)}>{sample.expr}</b><span>{trOf(sample.mean, state.native)}</span></div>
       </div>
-      {/* 연습 카드는 아이콘 줄을 숨겨 눈이 단어에만 가게 */}
-      {back && (
-        <div className="rc-rail" onClick={(e) => e.stopPropagation()}>
-          <button aria-label={tt('발음 듣기')} onClick={() => speak(sentence(sample), sample.lang)}><Icon name="speak" /></button>
-          <button aria-label={tt('느리게 듣기')} onClick={() => speak(sentence(sample), sample.lang, { rate: 0.7 })}><Icon name="clock" /></button>
-        </div>
-      )}
-      {!back && guide === 2 && <i className="ob-tap" aria-hidden />}
+      {guide === 2 && <i className="ob-tap" aria-hidden />}
     </div>
   );
-
-  // 4/4 복습 체험: 3단계에서 저장한 표현을 실제 복습처럼 직접 써 본다
-  if (step === 5 && sample?.key.length) {
-    const item = { id: 'ob', kind: 's' as const, card: sample, wi: -1, learned: false, due: 0, at: 0, step: 0 };
-    return (
-      <section className="screen rv-card ob-rv">
-        <div className="ob-rv-head">
-          <Dots at={3} />
-          <h2 className="title">{tt('저장한 표현, 기억나나요?')}</h2>
-          <p className="desc">{tt('복습은 빈칸을 직접 써 보는 방식이에요.')}</p>
-        </div>
-        <Exercise kind="type" item={item} practice onDone={() => setStep(6)} onSkip={() => setStep(6)} />
-      </section>
-    );
-  }
 
   return (
     <section className={`screen${step === 1 ? ' ob-s1' : ''}`}>
       <div className="page" style={{ paddingTop: 16, paddingBottom: step === 2 ? 300 : 190 }}>
-        {step >= 3 && step <= 5 && <Dots at={Math.min(step - 1, 3)} />}
         {step === 1 && (
           <>
             <Dots at={0} />
@@ -152,6 +108,7 @@ export function Onboarding() {
         )}
         {step === 3 && (
           <>
+            <Dots at={2} />
             <h2 className="title">{[tt('파란 단어를 눌러 보세요'), tt('카드를 두 번 톡톡 눌러 저장해요'), tt('잘했어요! 문장을 저장했어요')][guide - 1]}</h2>
             <p className="desc">{[tt('모르는 단어는 눌러서 뜻을 바로 확인해요.'), tt('마음에 드는 문장은 배울래요에 모아 두고 복습해요.'), tt('저장한 문장은 배울래요 탭에서 다시 볼 수 있어요.')][guide - 1]}</p>
             <div className="ob-steps">
@@ -159,34 +116,10 @@ export function Onboarding() {
               <b aria-hidden="true">›</b>
               <span className={saved ? 'fin' : tapped ? 'now' : ''}><i>{saved ? '✓' : '2'}</i>{tt('두 번 톡톡 저장')}</span>
             </div>
-            {practiceCard(false)}
+            {practiceCard}
             {guide === 2 && <div className="ob-coach"><b>{tt('카드 아무 곳이나 톡톡 두 번')}</b><small>{tt('배울래요에 저장돼요')}</small></div>}
             {guide === 3 && <div className="ob-saved"><Icon name="check" />{tt('배울래요에 저장했어요')}</div>}
           </>
-        )}
-        {step === 4 && (
-          <>
-            <h2 className="title">{tt('잊을 때쯤 다시')}<br />{tt('보여 드려요')}</h2>
-            <p className="desc">{tt('기억이 날수록 간격이 길어지고, 헷갈리면 다시 짧아져요.')}</p>
-            <div className="ob-card ob-line">
-              <p className="ob-cap">{tt('저장한 문장은 이렇게 돌아와요')}</p>
-              {TIMELINE.map(([d, t, s]) => (
-                <div key={d}><em>{d}</em><u /><span><b>{t}</b><small>{s}</small></span></div>
-              ))}
-            </div>
-            <div className="ob-info"><Icon name="info" /><span><b>{tt('복습은 배울래요 탭에서 시작해요')}</b><small>{tt('하루 몇 문장만 가볍게 해도 충분해요')}</small></span></div>
-          </>
-        )}
-        {step === 5 && <div className="rv-card" style={{ position: 'relative' }}>{practiceCard(true)}</div>}
-        {step === 6 && (
-          <div className="ob-done">
-            <div className="ok"><Icon name="check" style={{ width: 44, height: 44, stroke: '#fff', strokeWidth: 2.5 }} /></div>
-            <h2 className="title">{tt('준비 끝! 이제 시작해요')}</h2>
-            <p className="desc">{tt('앞으로는 이렇게 쓰면 돼요.')}</p>
-            {RECAP.map(([ic, t, s]) => (
-              <div className="ob-row" key={t}><span><Icon name={ic} /></span><div><b>{t}</b><small>{s}</small></div></div>
-            ))}
-          </div>
         )}
       </div>
       <div className="bottom rv-card" style={{ textAlign: 'center' }}>
@@ -205,20 +138,9 @@ export function Onboarding() {
           </>
         )}
         {step === 3 && (
-          <Button disabled={!(tapped && saved)} onClick={() => setStep(4)}>{tt(['단어를 누르면 다음으로', '저장하면 다음으로', '다음'][guide - 1])}</Button>
+          <Button disabled={!(tapped && saved)} onClick={finish}>{tt(['단어를 누르면 다음으로', '저장하면 다음으로', '시작하기'][guide - 1])}</Button>
         )}
-        {step === 4 && <Button onClick={() => setStep(5)}>{tt('복습 해 보기')}</Button>}
-        {step === 5 && (
-          <>
-            <span className="ob-bubble tip">{tt('하나를 골라 보세요')}</span>
-            <div className="ans-row">
-              <FaceButton kind="again" label={tt('다시 볼래요')} sub={tt('내일')} onClick={() => setStep(6)} />
-              <FaceButton kind="good" label={tt('기억나요')} sub={tt('3일 뒤')} onClick={() => setStep(6)} />
-            </div>
-          </>
-        )}
-        {step === 6 && <Button onClick={finish}>{tt('첫 카드 보러 가기')}</Button>}
-        {(step === 3 || step === 4 || step === 5) && <Button kind="link" style={{ marginTop: -4 }} onClick={finish}>{tt('건너뛰기')}</Button>}
+        {step === 3 && !saved && <Button kind="link" style={{ marginTop: -4 }} onClick={finish}>{tt('건너뛰기')}</Button>}
       </div>
     </section>
   );

@@ -183,8 +183,7 @@ export function BlankNote({ code, text, answer, mean, shown, tried, miss }: { co
 }
 
 
-/** practice: 온보딩 체험용. 모르면 평가 대신 정답과 '5분 뒤' 안내를 바로 보여준다 */
-export function Exercise({ kind, item, onDone, onSkip, practice }: { kind: ExKind; item: SavedItem; onDone: (ok: boolean, hinted?: boolean) => void; onSkip: () => void; practice?: boolean }) {
+export function Exercise({ kind, item, onDone, onSkip }: { kind: ExKind; item: SavedItem; onDone: (ok: boolean, hinted?: boolean) => void; onSkip: () => void }) {
   const { state } = useStore();
   const { speak } = useUi();
   const c = item.card;
@@ -217,7 +216,7 @@ export function Exercise({ kind, item, onDone, onSkip, practice }: { kind: ExKin
     else { ding(); setPhase('ok'); }
   };
   const submit = () => { if (text.trim()) setSent(true); };
-  const giveUp = () => (practice ? setPhase('no') : onSkip());
+  const giveUp = () => onSkip();
   // 복습 정책: 틀리면 5분 뒤 다시, 맞히면 간격을 늘리되 힌트를 봤으면 한 단계 덜 늘린다
   const days = rateResult(state.mode, item, hint ? 'hard' : 'good').days;
 
@@ -296,16 +295,16 @@ export function Exercise({ kind, item, onDone, onSkip, practice }: { kind: ExKin
             </div>
           )}
         </div>
-        {!end && <p className="ex-cap">{shown ? tt('정답을 보고 그대로 따라 써 보세요') : hint ? tt(nHint === 2 ? '앞 두 글자를 보여 드렸어요' : '앞 한 글자를 보여 드렸어요') : practice ? tt('방금 저장한 표현이에요. 빈칸에 직접 써 보세요') : (keyBlank && c.trKey?.[state.native] ? tt('색이 다른 부분에 맞는 표현을 빈칸에 써 보세요') : tt('빈칸에 알맞은 표현을 직접 써 보세요'))}</p>}
+        {!end && <p className="ex-cap">{shown ? tt('정답을 보고 그대로 따라 써 보세요') : hint ? tt(nHint === 2 ? '앞 두 글자를 보여 드렸어요' : '앞 한 글자를 보여 드렸어요') : (keyBlank && c.trKey?.[state.native] ? tt('색이 다른 부분에 맞는 표현을 빈칸에 써 보세요') : tt('빈칸에 알맞은 표현을 직접 써 보세요'))}</p>}
       </div>
       {end && (
         <div className="foot">
           <div className={`ex-fb ${ok ? 'ok' : 'no'}`}>
             <div className="ex-note">
-<b>{ok ? tt('정답이에요! {when} 다시 보여 드려요', { when: practice ? tt('3일 뒤에') : when(days) }) : tt('괜찮아요! 5분 뒤에 다시 보여 드려요')}</b>
-            <small lang={langTag(c.lang)}>{practice ? (ok ? tt('잘 기억할수록 다시 나오는 간격이 길어져요') : tt('헷갈린 문장은 금방 다시 나와서 바로 복습할 수 있어요')) : `${answer} = ${ansMean}`}</small>
+<b>{ok ? tt('정답이에요! {when} 다시 보여 드려요', { when: when(days) }) : tt('괜찮아요! 5분 뒤에 다시 보여 드려요')}</b>
+            <small lang={langTag(c.lang)}>{`${answer} = ${ansMean}`}</small>
 </div>
-            <Button kind="dark" style={{ minHeight: 49, padding: '14px 16px' }} onClick={() => onDone(ok || !!practice, hint)}>{tt('다음')}</Button>
+            <Button kind="dark" style={{ minHeight: 49, padding: '14px 16px' }} onClick={() => onDone(ok, hint)}>{tt('다음')}</Button>
           </div>
         </div>
       )}
