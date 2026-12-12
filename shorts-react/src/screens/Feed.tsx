@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Dim } from '../components/Dim';
 import { tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
@@ -253,13 +253,13 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
           </article>
           ) : (
           <article className={`card${c.id === curId ? ' cur' : ''}`} key={c.id}>
-            <div className={`card-body${c.video ? ' has-vid' : ''}${hid(c) ? ' tr-off' : ''}${i === 0 && !state.tapped && !guide && !onlyVideo ? ' tap-me' : ''}`} style={{ '--tap-hint': JSON.stringify(tt('여기를 눌러 보세요')) } as CSSProperties} onClick={(e) => { if (hid(c) && (e.target as Element).closest('.tr-cover,.expr,.tip')) reveal(c.id); }}>
+            <div className={`card-body${c.video ? ' has-vid' : ''}${hid(c) ? ' tr-off' : ''}`} onClick={(e) => { if (hid(c) && (e.target as Element).closest('.tr-cover,.expr,.tip')) reveal(c.id); }}>
               {!onlyVideo && <div className="band">
                 <span className="band-l"><b className="band-lang">{LANG_ABBR[c.lang] || c.lang.toUpperCase()}</b><em>{EMOJI[c.cat] || '💬'} {tt(c.cat)}</em></span>
               </div>}
               {c.video && <VideoBlock video={c.video} active={c.id === curId} onSpoken={onSpoken(c)} />}
               {onlyVideo && <div className="sh-meta"><span>{tt(c.cat)} · {langName(c.lang)}</span><span>{i + 1} / {cards.length}</span></div>}
-              <WordChips card={c} selected={selection?.cardId === c.id ? selection.set : undefined} onWord={(wi) => onWord(c, wi)} spoken={spokenOf(c)} paged={!!c.video} roman={state.roman && !c.video} />
+              <WordChips card={c} selected={selection?.cardId === c.id ? selection.set : undefined} onWord={(wi) => onWord(c, wi)} spoken={spokenOf(c)} paged={!!c.video} roman={state.roman && !c.video} tip={i === 0 && !state.tapped && !guide && !onlyVideo && !c.video ? tt('여기를 눌러 보세요') : undefined} />
               {hid(c) ? <button className="tr-cover">{tt('눌러서 해석 보기')}</button>
                 : <p className={`tr${state.hideTr ? ' open' : ''}`}>{trOf(c.tr, state.native)}</p>}
               {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
