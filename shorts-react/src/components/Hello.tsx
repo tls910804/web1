@@ -76,20 +76,35 @@ const LINES = WORDS.map(({ w, g }) => {
   return { w, strokes, end: t };
 });
 
-/** 첫 화면 위쪽 장식: 인사말이 써졌다가 사라지고 다음 언어로 넘어가요. 움직임 줄이기 설정이면 다 쓴 글씨로만 바뀌어요 */
-export function Hello() {
-  const [i, setI] = useState(0);
+// 자리(가운데, %)·크기(칸 높이의 %)·기울기·시작(초)·색. WORDS와 같은 순서예요
+const SPOTS: [x: number, y: number, size: number, tilt: number, wait: number, color: string][] = [
+  [19, 19, 37, -8, 0, 'ink'],
+  [31, 53, 32, 4, 0.9, 'blue'],
+  [70, 14, 27, 5, 0.4, 'sub'],
+  [81, 48, 34, -7, 1.5, 'ink'],
+  [24, 87, 26, -4, 2.1, 'sub'],
+  [59, 83, 28, 7, 1.2, 'ink'],
+  [88, 84, 32, -6, 0.6, 'blue'],
+];
+
+function Word({ i }: { i: number }) {
   const { w, strokes, end } = LINES[i];
-  const total = end + 1.6; // 다 쓴 뒤 1.6초 보여 줘요 (끝 0.35초는 사라지는 시간)
+  const [x, y, size, tilt, wait, color] = SPOTS[i];
+  const [round, setRound] = useState(0);
+  const late = round ? 0 : wait; // 처음에만 시간차를 둬요. 그다음은 글자마다 걸리는 시간이 달라 저절로 어긋나요
+  const total = late + end + 2.6; // 다 쓴 뒤 2.6초 보여 줘요 (끝 0.35초는 사라지는 시간)
   useEffect(() => {
-    const t = setTimeout(() => setI((n) => (n + 1) % LINES.length), total * 1000);
+    const t = setTimeout(() => setRound((n) => n + 1), total * 1000);
     return () => clearTimeout(t);
-  }, [i, total]);
+  }, [round, total]);
   return (
-    <div className="ob-hello" aria-hidden="true">
-      <svg key={i} viewBox={`-8 4 ${w + 16} 124`} style={{ '--end': `${total - 0.35}s` } as CSSProperties}>
-        {strokes.map((s, k) => <path key={k} d={s.d} pathLength={1} style={{ animationDuration: `${s.dur}s`, animationDelay: `${s.at}s` }} />)}
-      </svg>
-    </div>
+    <svg key={round} viewBox={`-8 4 ${w + 16} 124`} style={{ left: `${x}%`, top: `${y}%`, height: `${size}%`, color: `var(--${color})`, transform: `translate(-50%,-50%) rotate(${tilt}deg)`, '--end': `${total - 0.35}s` } as CSSProperties}>
+      {strokes.map((s, k) => <path key={k} d={s.d} pathLength={1} style={{ animationDuration: `${s.dur}s`, animationDelay: `${late + s.at}s` }} />)}
+    </svg>
   );
+}
+
+/** 첫 화면 위쪽 장식: 여러 언어 인사말이 여기저기서 함께 써졌다 사라져요. 움직임 줄이기 설정이면 다 쓴 채로 가만히 있어요 */
+export function Hello() {
+  return <div className="ob-hello" aria-hidden="true">{WORDS.map((_, i) => <Word key={i} i={i} />)}</div>;
 }
