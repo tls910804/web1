@@ -1,21 +1,22 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 
+// 글꼴(src/assets/hello-*.woff2)에는 여기 있는 글자만 들어 있어요. 인사말을 바꾸면 글꼴도 다시 받아야 해요
 // 손으로 쓰는 버전은 git c1f6c165에 있어요
-const WORDS: [text: string, lang: string, color: string][] = [
-  ['Hello', 'en', '#e5484d'],
-  ['안녕하세요', 'ko', '#3b62e3'],
-  ['こんにちは', 'ja', '#1f8f52'],
-  ['¡Hola!', 'es', '#d45a08'],
-  ['Xin chào', 'vi', '#8a4fd8'],
-  ['Halo', 'id', '#0a8596'],
-  ['你好', 'zh', '#d6409f'],
+const WORDS: [text: string, lang: string, color: string, emoji: string][] = [
+  ['Hello', 'en', '#e5484d', '👋'],
+  ['안녕하세요', 'ko', '#3b62e3', '😊'],
+  ['こんにちは', 'ja', '#1f8f52', '🙇'],
+  ['¡Hola!', 'es', '#d45a08', '💃'],
+  ['Xin chào', 'vi', '#8a4fd8', '🌼'],
+  ['Halo', 'id', '#0a8596', '🌴'],
+  ['你好', 'zh', '#d6409f', '🐼'],
 ];
 
-/** 첫 화면 위쪽 장식: 인사말이 한 글자씩 쳐졌다 지워지고 다음 언어로 넘어가요. 움직임 줄이기 설정이면 Hello로 가만히 있어요 */
+/** 첫 화면 위쪽 장식: 인사말이 한 글자씩 쳐지고 이모지가 톡 나온 뒤 지워지고 다음 언어로 넘어가요. 움직임 줄이기 설정이면 Hello로 가만히 있어요 */
 export function Hello() {
   const [still] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches);
   const [{ i, n, del }, set] = useState({ i: 0, n: still ? WORDS[0][0].length : 0, del: false });
-  const [text, lang, color] = WORDS[i];
+  const [text, lang, color, emoji] = WORDS[i];
   const full = n === text.length;
   useEffect(() => {
     if (still) return;
@@ -29,7 +30,7 @@ export function Hello() {
   }, [still, i, n, del, full]);
   return (
     <div className="ob-hello" aria-hidden="true" lang={lang} style={{ '--c': color } as CSSProperties}>
-      {text.slice(0, n)}<i className={full || !n ? 'idle' : ''} />
+      {text.slice(0, n)}{full && <span>{emoji}</span>}<i className={full || !n ? 'idle' : ''} />
     </div>
   );
 }
