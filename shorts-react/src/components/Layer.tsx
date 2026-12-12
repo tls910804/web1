@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { Dim } from './Dim';
 import { tt } from '../i18n';
 import { useUi } from '../ui';
 import { Button, IconButton } from './Button';
@@ -11,14 +12,14 @@ export function Layer() {
   if (layer.kind === 'sheet') {
     return (
       <div id="layer">
-        <div className="scrim" onClick={closeLayer} />
+        <Dim className="scrim" onClick={closeLayer} />
         <section className="sheet" role="dialog" aria-modal="true">{layer.node}</section>
       </div>
     );
   }
   return (
     <div id="layer">
-      <div className="scrim" />
+      <Dim className="scrim" />
       <section className="dialog" role="alertdialog" aria-modal="true">
         <h3>{layer.title}</h3>
         <p>{layer.body}</p>

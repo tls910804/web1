@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Dim } from '../components/Dim';
 import { tt, uiLang } from '../i18n';
 import { Icon } from '../components/Icon';
 import { CARDS } from '../data';
@@ -174,7 +175,7 @@ export function Call() {
         )}
       </div>
       {more && (
-        <div className="ch-sheet" onClick={() => setMore(false)}>
+        <Dim className="ch-sheet" onClick={() => setMore(false)}>
           <div className="in pick" onClick={(e) => e.stopPropagation()}>
             <i className="grab" />
             <div className="ttl"><b>{tt('통화 설정')}</b><small>{tt('다음 통화부터 적용돼요')}</small></div>
@@ -211,10 +212,10 @@ export function Call() {
               )}
             </div>
           </div>
-        </div>
+        </Dim>
       )}
       {pick && (
-        <div className="ch-sheet" onClick={() => setPick(false)}>
+        <Dim className="ch-sheet" onClick={() => setPick(false)}>
           <div className="in pick" onClick={(e) => e.stopPropagation()}>
             <i className="grab" />
             <div className="ttl"><b>{tt('통화 상황 고르기')}</b><small>{tt('Samantha가 상황에 맞는 역할로 전화해요')}</small></div>
@@ -232,7 +233,7 @@ export function Call() {
             ))}
             <div className="soon">{tt('곧 추가 · 길 묻기, 호텔 체크인, 병원 예약')}</div>
           </div>
-        </div>
+        </Dim>
       )}
     </section>
   );
@@ -258,7 +259,7 @@ export function SurpriseCall() {
     if (take) { answered.now = true; go('call'); }
   };
   return (
-    <div className="sc-wrap" role="alertdialog" aria-label={tt('깜짝 전화')}>
+    <Dim className="sc-wrap" role="alertdialog" aria-label={tt('깜짝 전화')}>
       <div className="sc-card">
         <div className="sc-top">
           <i className="sc-av">S</i>
@@ -271,7 +272,7 @@ export function SurpriseCall() {
           <div>{SCENES[0].mission.slice(0, 2).map((m) => <span key={m} lang="en">{m}</span>)}</div>
         </div>}
       </div>
-    </div>
+    </Dim>
   );
 }
 

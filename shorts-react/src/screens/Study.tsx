@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { Dim } from '../components/Dim';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
 import { Icon } from '../components/Icon';
@@ -161,14 +162,14 @@ export function Study() {
       </div>
 
       {paused && (
-        <div className="st-pause" onClick={() => { setPaused(false); setRound((r) => r + 1); }}>
+        <Dim className="st-pause" onClick={() => { setPaused(false); setRound((r) => r + 1); }}>
           <div className="sheet-in" onClick={(e) => e.stopPropagation()}>
             <b>{tt('멈췄어요')}</b>
             <small>{tt('{a} / {b} · 지금까지 {n}개 맞혔어요', { a: i + 1, b: chunk.length, n: res.filter((r) => r.ok).length })}</small>
             <Button kind="dark" style={{ minHeight: 52, background: 'var(--blue)', color: '#fff' }} onClick={() => { setPaused(false); setRound((r) => r + 1); }}>{tt('이어서 하기')}</Button>
             <Button kind="link" onClick={exit}>{tt('그만하기')}</Button>
           </div>
-        </div>
+        </Dim>
       )}
     </section>
   );

@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Dim } from '../components/Dim';
 import { tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
@@ -285,7 +286,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
         onApply={(level, t, picked) => { set({ level }); setTab(t); setCats(picked); setIndex(0); setMenu(false); }} />}
 
       {guide && (
-        <div className="feed-guide" onClick={closeGuide}>
+        <Dim className="feed-guide" onClick={closeGuide}>
           <div className="tip" onClick={(e) => e.stopPropagation()}>
             <b>{tt('둘러보기는 두 가지예요')}</b>
             <p><i className="t"><Icon name="copy" /></i><span><b>{tt('문장')}</b><small>{tt('한 문장씩 카드로 · 모든 언어')}</small></span></p>
@@ -293,7 +294,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
             <p className="g-word"><i className="w"><Icon name="info" /></i><span><b>{tt('단어를 눌러 보세요')}</b><small>{tt('뜻과 발음이 나와요')}</small></span></p>
             <button onClick={closeGuide}>{tt('알겠어요')}</button>
           </div>
-        </div>
+        </Dim>
       )}
 
       {cards.length > 0 && !cur?.quiz && (
@@ -397,7 +398,7 @@ function FilterMenu({ tabs, tab, cats, onApply, onClose }: { tabs: string[]; tab
   const toggle = (c: string) => setPicked((p) => (p.includes(c) ? p.filter((x) => x !== c) : [...p, c]));
   return (
     <>
-      <div className="fmenu-bg" onClick={onClose} />
+      <Dim className="fmenu-bg" onClick={onClose} />
       <div className="fmenu" role="dialog" aria-label={tt('필터')}>
         <p className="fm-lb">{tt('난이도')}</p>
         <div className="fm-seg">
