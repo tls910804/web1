@@ -2,6 +2,7 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
 import { FaceButton } from '../components/FaceButton';
+import { Hello } from '../components/Hello';
 import { Icon } from '../components/Icon';
 import { CARDS, NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { WordChips } from '../components/WordChips';
@@ -34,7 +35,6 @@ const ASK: Record<string, [string, string, string, string]> = {
   vi: ['Bạn nói ngôn ngữ nào?', 'Nghĩa và giải thích sẽ hiển thị bằng ngôn ngữ này.', 'Thiết bị', 'Tiếp tục bằng tiếng Việt'],
   id: ['Bahasa apa yang kamu gunakan?', 'Arti dan penjelasan akan tampil dalam bahasa ini.', 'Perangkat', 'Lanjut dengan bahasa Indonesia'],
 };
-const HELLO = [['en', 'Hello'], ['ko', '안녕하세요'], ['ja', 'こんにちは'], ['es', '¡Hola!']];
 /** 진행 점: 내 언어 → 배울 언어 → 저장 체험 → 복습 */
 const Dots = ({ at }: { at: number }) => <div className="ob-dots">{[0, 1, 2, 3].map((i) => <i key={i} className={i <= at ? 'on' : ''} />)}</div>;
 
@@ -115,7 +115,7 @@ export function Onboarding() {
         {step === 1 && (
           <>
             <Dots at={0} />
-            <div className="ob-hi">{HELLO.map(([c, h]) => <span key={h}><Flag code={c} size={18} />{h}</span>)}</div>
+            <Hello />
             <h2 className="title ob-q">{ask[0]}</h2>
             {state.native !== 'en' && <p className="ob-en">Which language do you speak?</p>}
             <div className="ob-nat">

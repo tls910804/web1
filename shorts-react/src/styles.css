@@ -1033,13 +1033,12 @@ h2.title.ob-q{font-size:26px;line-height:34px;font-weight:700;letter-spacing:-.4
 /* 온보딩 1단계 · 국기 2열 */
 .screen.ob-s1{background:radial-gradient(130% 34% at 50% -6%,color-mix(in srgb,var(--blue) 22%,transparent),transparent 70%),var(--bg)}
 .flag{border-radius:50%;flex:none;display:block}
-.ob-hi{display:flex;gap:6px;margin-bottom:16px;overflow:hidden}
-.ob-hi span{display:flex;align-items:center;gap:5px;flex:none;font-size:12px;font-weight:500;color:var(--ink);padding:4px 10px 4px 4px;border-radius:14px 14px 14px 4px}
-.ob-hi span:nth-child(1){background:var(--card);box-shadow:0 2px 6px rgba(26,40,80,.08)}
-.ob-hi span:nth-child(2){background:#ffeef0}
-.ob-hi span:nth-child(3){background:#f6f6f6}
-.ob-hi span:nth-child(4){background:#eafaf0}
-:root[data-theme="dark"] .ob-hi span:not(:first-child){background:var(--soft)}
+.ob-hello{display:flex;align-items:center;justify-content:center;height:clamp(110px,20vh,170px);margin-bottom:14px;color:var(--ink)}
+.ob-hello svg{height:108px;max-width:92%;overflow:visible;animation:hello-out .35s var(--end) ease-in both}
+.ob-hello path{fill:none;stroke:currentColor;stroke-width:8.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;animation:hello-write linear both}
+@keyframes hello-write{0%{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0;opacity:1}}
+@keyframes hello-out{to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.ob-hello svg,.ob-hello path{animation:none}}
 .ob-q + .ob-en{margin-bottom:18px}
 .ob-nat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
 .ob-en + .ob-nat{margin-top:0}
