@@ -42,7 +42,7 @@ function cursive(text: string, x = 0): { strokes: P[][]; end: number } {
 const STEP = 3, REST = 26; // 선을 잘게 나누는 길이, 획 사이에 펜을 옮기는 시간(길이로 침)
 type Seg = { a: P; b: P; at: number; over?: P[] };
 /** 점들을 지나는 부드러운 선(Catmull-Rom)을 짧은 선분으로 나눠요. at = 펜이 그 선분 끝에 닿는 때 */
-function ink(strokes: P[][], pen = 11) {
+function ink(strokes: P[][], pen = 7.5) {
   const segs: Seg[] = [];
   let at = 0;
   for (const p of strokes) {
@@ -71,7 +71,7 @@ function ink(strokes: P[][], pen = 11) {
   const xs = segs.flatMap((s) => [s.a[0], s.b[0]]), x0 = Math.min(...xs);
   return { segs, pen, x0, w: Math.max(...xs) - x0, len: at - REST };
 }
-const word = (g: [string[], number][]) => ink(g.flatMap(([gl, x]) => gl.map((s) => pts(s, x))), 9); // 획이 많은 글자는 펜을 얇게
+const word = (g: [string[], number][]) => ink(g.flatMap(([gl, x]) => gl.map((s) => pts(s, x))), 6.5); // 획이 많은 글자는 펜을 얇게
 
 const hola = cursive('hOLa', 26), xin = cursive('xin'), chao = cursive('chào', xin.end + 30);
 const WORDS = [
@@ -111,7 +111,7 @@ function draw(cv: HTMLCanvasElement, { segs, pen, x0, w, len }: (typeof WORDS)[0
   const dpr = devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight, g = cv.getContext('2d');
   if (!g || !W) return;
   if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
-  const k = Math.min(H / TALL, (W * 0.74) / w);
+  const k = Math.min(H / TALL, (W * 0.52) / w);
   g.setTransform(1, 0, 0, 1, 0, 0);
   g.clearRect(0, 0, cv.width, cv.height);
   g.setTransform(k * dpr, 0, 0, k * dpr, ((W - w * k) / 2 - x0 * k) * dpr, ((H - TALL * k) / 2 - TOP * k) * dpr);

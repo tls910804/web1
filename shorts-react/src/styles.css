@@ -1033,7 +1033,7 @@ h2.title.ob-q{font-size:26px;line-height:34px;font-weight:700;letter-spacing:-.4
 /* 온보딩 1단계 · 국기 2열 */
 .screen.ob-s1{background:radial-gradient(90% 42% at 0 8%,color-mix(in srgb,#5fd0e0 24%,transparent),transparent 75%),radial-gradient(90% 44% at 100% 12%,color-mix(in srgb,#8f86f0 24%,transparent),transparent 75%),var(--bg)}
 .flag{border-radius:50%;flex:none;display:block}
-.ob-hello{display:block;width:100%;height:clamp(92px,17vh,132px);margin:8px 0 22px}
+.ob-hello{display:block;width:100%;height:clamp(64px,12vh,92px);margin:clamp(20px,5vh,42px) 0 clamp(28px,6.5vh,52px)}
 .ob-q + .ob-en{margin-bottom:18px}
 .ob-nat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
 .ob-en + .ob-nat{margin-top:0}
