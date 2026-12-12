@@ -36,7 +36,7 @@ const ASK: Record<string, [string, string, string, string]> = {
 };
 const HELLO = [['en', 'Hello'], ['ko', '안녕하세요'], ['ja', 'こんにちは'], ['es', '¡Hola!']];
 /** 진행 점: 내 언어 → 배울 언어 → 저장 체험 → 복습 */
-const Dots = ({ at }: { at: number }) => <div className="ob-dots">{[0, 1, 2, 3].map((i) => <i key={i} className={i === at ? 'on' : ''} />)}</div>;
+const Dots = ({ at }: { at: number }) => <div className="ob-dots">{[0, 1, 2, 3].map((i) => <i key={i} className={i <= at ? 'on' : ''} />)}</div>;
 
 const RECAP = [
   ['mark', tt('두 번 탭해서 저장'), tt('마음에 드는 문장은 배울래요에 쌓여요')],
