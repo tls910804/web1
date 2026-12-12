@@ -50,9 +50,20 @@ const WORDS: { w: number; g: [Glyph, number][] }[] = [
   ] },
 ];
 
+// 글자마다 [폭 배율, 높이 배율, 앞 글자와의 간격, 위아래로 밀기]. WORDS와 같은 순서예요. 이어 쓰는 글자(e·l, a·l)는 간격·밀기를 0으로 둬야 안 끊겨요
+const WOBBLE: [sx: number, sy: number, gap: number, dy: number][][] = [
+  [[1.15, 1.2, 0, 0], [0.85, 0.8, -4, 0], [1.1, 1.15, 0, 0], [0.8, 0.85, 0, 0], [1.3, 1.2, 4, 4]],
+  [[1.2, 1.15, 0, 4], [0.8, 0.85, 4, -6], [1.1, 1.2, 12, 6], [0.8, 0.75, 0, -8], [1.25, 1.1, 10, 4]],
+  [[0.85, 0.8, 0, 0], [1.15, 1.2, 0, 6], [0.8, 0.85, 10, -8], [1.25, 1.15, 4, 2], [0.9, 0.85, 12, -4]],
+  [[1, 1.1, 0, 0], [0.95, 0.9, 6, 0], [1.3, 1.25, 2, 4], [0.85, 1.15, 2, 0], [1.1, 0.9, 0, 0], [1.1, 1.25, 10, 0]],
+  [[1.2, 1.15, 0, 0], [0.9, 0.85, 0, 0], [1.2, 0.95, 0, 0], [1.2, 1.2, 14, 2], [0.85, 1.1, 0, 0], [1.1, 1, 4, 0], [0.85, 0.85, 2, -2]],
+  [[0.9, 1.2, 0, 0], [1.25, 1.1, 4, 0], [0.8, 0.85, 0, 0], [1.2, 1.25, 4, 4]],
+  [[0.85, 0.9, 0, 6], [1.2, 1.15, 8, -2]],
+];
+
 /** 점들을 지나는 부드러운 선(Catmull-Rom)과 대략의 길이 */
-function trace(s: string, dx: number) {
-  const p = s.split(' ').map((t) => t.split(',').map(Number)).map(([x, y]) => [x + dx, y]);
+function trace(s: string, x0: number, [sx, sy, , dy]: (typeof WOBBLE)[0][0]) {
+  const p = s.split(' ').map((t) => t.split(',').map(Number)).map(([x, y]) => [x0 + x * sx, 88 + (y - 88) * sy + dy]);
   const f = (n: number) => n.toFixed(1);
   const closed = Math.hypot(p[0][0] - p[p.length - 1][0], p[0][1] - p[p.length - 1][1]) < 0.01; // 동그라미는 이은 자리도 둥글게
   let d = `M${f(p[0][0])} ${f(p[0][1])}`, len = 0;
@@ -66,9 +77,13 @@ function trace(s: string, dx: number) {
 }
 
 const SPEED = 520, GAP = 0.05; // 1초에 쓰는 길이, 획 사이 쉬는 시간(초)
-const LINES = WORDS.map(({ w, g }) => {
-  let t = 0.2;
-  const strokes = g.flatMap(([gl, x]) => gl.map((s) => trace(s, x))).map(({ d, len }) => {
+const LINES = WORDS.map(({ w: end0, g }, n) => {
+  let t = 0.2, w = 0;
+  const strokes = g.flatMap(([gl, x], k) => {
+    const v = WOBBLE[n][k], x0 = w + v[2];
+    w = x0 + ((g[k + 1]?.[1] ?? end0) - x) * v[0];
+    return gl.map((s) => trace(s, x0, v));
+  }).map(({ d, len }) => {
     const dur = Math.max(0.08, len / SPEED), at = t;
     t += dur + GAP;
     return { d, dur, at };
@@ -78,13 +93,13 @@ const LINES = WORDS.map(({ w, g }) => {
 
 // 자리(가운데, %)·크기(칸 높이의 %)·기울기·시작(초)·색. WORDS와 같은 순서예요
 const SPOTS: [x: number, y: number, size: number, tilt: number, wait: number, color: string][] = [
-  [19, 19, 37, -8, 0, '#e5484d'],
-  [31, 53, 32, 4, 0.9, '#3b62e3'],
-  [70, 14, 27, 5, 0.4, '#1f8f52'],
-  [81, 48, 34, -7, 1.5, '#d45a08'],
-  [24, 87, 26, -4, 2.1, '#8a4fd8'],
-  [59, 83, 28, 7, 1.2, '#0a8596'],
-  [88, 84, 32, -6, 0.6, '#d6409f'],
+  [25, 21, 44, -9, 0, '#e5484d'],
+  [26, 56, 26, 4, 0.9, '#3b62e3'],
+  [76, 11, 21, 6, 0.4, '#1f8f52'],
+  [76, 45, 36, -7, 1.5, '#d45a08'],
+  [20, 89, 21, -5, 2.1, '#8a4fd8'],
+  [57, 87, 24, 9, 1.2, '#0a8596'],
+  [86, 83, 34, -6, 0.6, '#d6409f'],
 ];
 
 function Word({ i }: { i: number }) {
