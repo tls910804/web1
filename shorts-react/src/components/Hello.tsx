@@ -78,13 +78,13 @@ const LINES = WORDS.map(({ w, g }) => {
 
 // 자리(가운데, %)·크기(칸 높이의 %)·기울기·시작(초)·색. WORDS와 같은 순서예요
 const SPOTS: [x: number, y: number, size: number, tilt: number, wait: number, color: string][] = [
-  [19, 19, 37, -8, 0, 'ink'],
-  [31, 53, 32, 4, 0.9, 'blue'],
-  [70, 14, 27, 5, 0.4, 'sub'],
-  [81, 48, 34, -7, 1.5, 'ink'],
-  [24, 87, 26, -4, 2.1, 'sub'],
-  [59, 83, 28, 7, 1.2, 'ink'],
-  [88, 84, 32, -6, 0.6, 'blue'],
+  [19, 19, 37, -8, 0, '#e5484d'],
+  [31, 53, 32, 4, 0.9, '#3b62e3'],
+  [70, 14, 27, 5, 0.4, '#1f8f52'],
+  [81, 48, 34, -7, 1.5, '#d45a08'],
+  [24, 87, 26, -4, 2.1, '#8a4fd8'],
+  [59, 83, 28, 7, 1.2, '#0a8596'],
+  [88, 84, 32, -6, 0.6, '#d6409f'],
 ];
 
 function Word({ i }: { i: number }) {
@@ -98,7 +98,7 @@ function Word({ i }: { i: number }) {
     return () => clearTimeout(t);
   }, [round, total]);
   return (
-    <svg key={round} viewBox={`-8 4 ${w + 16} 124`} style={{ left: `${x}%`, top: `${y}%`, height: `${size}%`, color: `var(--${color})`, transform: `translate(-50%,-50%) rotate(${tilt}deg)`, '--end': `${total - 0.35}s` } as CSSProperties}>
+    <svg key={round} viewBox={`-8 4 ${w + 16} 124`} style={{ left: `${x}%`, top: `${y}%`, height: `${size}%`, '--c': color, transform: `translate(-50%,-50%) rotate(${tilt}deg)`, '--end': `${total - 0.35}s` } as CSSProperties}>
       {strokes.map((s, k) => <path key={k} d={s.d} pathLength={1} style={{ animationDuration: `${s.dur}s`, animationDelay: `${late + s.at}s` }} />)}
     </svg>
   );
