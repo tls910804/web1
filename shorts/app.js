@@ -1,4 +1,4 @@
-// 문장 쇼츠 — 한 문장씩 넘기며 배우는 외국어
+// Langshorts — 한 문장씩 넘기며 배우는 외국어
 var STORE_KEY = 'sentence-shorts-v1';
 var DAY = 24 * 60 * 60 * 1000;
 var NO_SPACE = {ja:true, zh:true};
@@ -853,7 +853,7 @@ function renderSettings(){
       row('화면', FONT_SIZES[state.fontSize].name + ' · ' + THEMES[state.theme], 'sub', {data: ' data-v="display"'}) +
       row('데이터', state.lastBackup ? '백업함' : '백업', 'sub', {data: ' data-v="data"'}) +
     '</div>' +
-    '<p class="note">문장 쇼츠 · 외국어 문장과 뜻은 아직 원어민 검수 전이에요.</p>';
+    '<p class="note">Langshorts · 외국어 문장과 뜻은 아직 원어민 검수 전이에요.</p>';
 }
 
 function subHeader(title){
@@ -1017,7 +1017,7 @@ $('import-file').addEventListener('change', function(){
     var data;
     try { data = JSON.parse(r.result); } catch(e) { data = null; }
     if (!data || !Array.isArray(data.saved) || !Array.isArray(data.learn)) {
-      openDialog('가져오지 못했어요', '문장 쇼츠에서 내보낸 파일이 아니거나 파일이 손상됐어요.', [{label: '확인', kind: 'dark'}]);
+      openDialog('가져오지 못했어요', 'Langshorts에서 내보낸 파일이 아니거나 파일이 손상됐어요.', [{label: '확인', kind: 'dark'}]);
       return;
     }
     openDialog('데이터를 가져올까요?', '저장한 항목 ' + data.saved.length + '개를 가져와요. 지금 이 기기의 데이터는 파일 내용으로 바뀌어요.', [

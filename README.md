@@ -1,5 +1,5 @@
 # web1
-## 문장 쇼츠 (`shorts/`)
+## Langshorts (`shorts/`)
 
 한 문장씩 넘기며 배우는 외국어 앱. `shorts/index.html`을 브라우저에서 열면 됩니다.
 

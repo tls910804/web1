@@ -54,7 +54,7 @@ export function Sub() {
       let data: Partial<AppState> | null;
       try { data = JSON.parse(String(r.result)); } catch { data = null; }
       if (!data || !Array.isArray(data.saved) || !Array.isArray(data.learn)) {
-        openDialog(tt('가져오지 못했어요'), tt('문장 쇼츠에서 내보낸 파일이 아니거나 파일이 손상됐어요.'), [{ label: tt('확인'), kind: 'dark' }]);
+        openDialog(tt('가져오지 못했어요'), tt('Langshorts에서 내보낸 파일이 아니거나 파일이 손상됐어요.'), [{ label: tt('확인'), kind: 'dark' }]);
         return;
       }
       // 모양이 틀린 항목은 빼고 가져온다 (normalize)

@@ -25,7 +25,7 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, max: number) {
 }
 
 /** 오늘의 문장을 인스타 스토리 크기(1080×1920) 이미지로 그려요 */
-export function drawShare(canvas: HTMLCanvasElement, s: string, tr: string, day: number, bg: number) {
+export function drawShare(canvas: HTMLCanvasElement, s: string, tr: string, day: number, bg: number, logo: HTMLImageElement | null) {
   const ctx = canvas.getContext('2d')!;
   canvas.width = W; canvas.height = H;
   const [a, b] = BGS[bg];
@@ -51,8 +51,13 @@ export function drawShare(canvas: HTMLCanvasElement, s: string, tr: string, day:
   ctx.globalAlpha = 0.9; ctx.font = `500 54px ${font}`;
   for (const l of trLines) { ctx.fillText(l, X, y); y += 72; }
   ctx.globalAlpha = 0.75; ctx.font = `500 40px ${font}`;
-  ctx.fillText(tt('문장 쇼츠 · 매일 한 문장'), X, H - 220);
+  ctx.fillText(tt('Langshorts · 매일 한 문장'), logo ? X + 112 : X, H - 220);
   ctx.globalAlpha = 1;
+  if (logo) {
+    ctx.save(); ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(X, H - 244, 88, 88, 20); else ctx.rect(X, H - 244, 88, 88); // 예전 사파리(16 미만)는 네모로
+    ctx.clip(); ctx.drawImage(logo, X, H - 244, 88, 88); ctx.restore();
+  }
 }
 
 const toBlob = (c: HTMLCanvasElement) => new Promise<Blob | null>((r) => c.toBlob(r, 'image/png'));
@@ -63,13 +68,19 @@ export function ShareSheet({ card }: { card: Card }) {
   const { toast } = useUi();
   const [bg, setBg] = useState(0);
   const [url, setUrl] = useState('');
+  const [logo, setLogo] = useState<HTMLImageElement | null>(null); // 못 받으면 글씨만 나와요
+  useEffect(() => {
+    const i = new Image();
+    i.onload = () => setLogo(i);
+    i.src = `${import.meta.env.BASE_URL}icon-512.png`;
+  }, []);
   const canvas = useRef<HTMLCanvasElement | null>(null);
   const cv = () => (canvas.current ??= document.createElement('canvas')); // 처음 쓸 때 한 번만 만든다
   const s = sentence(card), tr = trOf(card.tr, state.native);
   useEffect(() => {
-    drawShare(cv(), s, tr, streakOf(state.log), bg);
+    drawShare(cv(), s, tr, streakOf(state.log), bg, logo);
     setUrl(cv().toDataURL('image/png'));
-  }, [s, tr, bg, state.log]);
+  }, [s, tr, bg, state.log, logo]);
 
   const save = async () => {
     const blob = await toBlob(cv());
