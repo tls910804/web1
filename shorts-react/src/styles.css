@@ -1778,7 +1778,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .study-btn i{background:var(--blue-2)}
 .study-btn em{color:var(--blue-2)}
 /* 내용이 카드보다 길면 위에서부터 놓고 카드 안에서 스크롤 (가운데 맞춤이면 위가 잘려요) */
-.card-body:not(.vcard){justify-content:safe center;overflow-y:auto;scrollbar-width:none}
+/* overflow-x를 안 쓰면 auto가 돼서 아이폰에서 카드가 옆으로 끌려요 */
+.card-body:not(.vcard){justify-content:safe center;overflow-x:hidden;overflow-y:auto;scrollbar-width:none}
 .card-body.tight .w{font-size:calc(20px * var(--fs));min-height:36px}
 .card-body.tight .words{gap:5px}
 .card-body.tight .tr{margin-top:8px;font-size:calc(15px * var(--fs))}
