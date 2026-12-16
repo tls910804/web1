@@ -1,23 +1,157 @@
 <!doctype html>
-<html>
+<html lang="ko">
 <head>
-  <title>WEB1 - Welcome</title>
-  <meta charset="utf-8">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-  <script src="colors.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Langshorts | 한 문장씩 넘기며 배우는 외국어</title>
+<meta name="description" content="식당, 여행, 회사에서 바로 쓰는 문장을 한 장씩 넘기며 듣고 외우세요. 영어, 일본어, 중국어, 스페인어, 인도네시아어, 베트남어.">
+<link rel="canonical" href="https://langshorts.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://langshorts.com/">
+<meta property="og:title" content="Langshorts | 한 문장씩 넘기며 배우는 외국어">
+<meta property="og:description" content="단어는 아는데 말이 안 나오나요? 바로 쓰는 문장을 한 장씩 넘기며 외우세요.">
+<meta property="og:image" content="https://langshorts.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* 시안: Figma 디자인 시안 · 소개 페이지 v4. --k = 시안의 1px (화면이 좁아지면 그림도 같이 줄어요) */
+:root{--ink:#191b1e;--sub:#55595f;--soft:#f2f3f5;--blue:#4468d4;--blue-soft:#eef1fd;--k:1px;
+--ui:"Noto Sans KR",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;--en:"Bricolage Grotesque","Noto Sans KR",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.6 var(--ui);word-break:keep-all;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,p,ol{margin:0;padding:0}
+h1,h2{font-weight:700;letter-spacing:-.02em}
+h1{font-size:38px;line-height:1.24}
+h2{font-size:30px;line-height:1.4}
+em{font-style:normal;color:var(--blue)}
+p{color:var(--sub)}
+img{display:block;max-width:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.logo{position:absolute;z-index:1;top:20px;left:24px;display:flex;align-items:center;gap:10px;font:700 19px/1.2 var(--en)}
+.logo img{width:32px;height:32px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 32px;border-radius:99px;background:var(--blue);color:#fff;font-weight:700;font-size:17px;text-decoration:none;transition:background-color .15s,transform .15s}
+.btn:active{transform:scale(.97)}
+@media(hover:hover){.btn:hover{background:#3657bd}}
+.phone{position:absolute;width:var(--w);padding:calc(var(--w)*.029);border-radius:calc(var(--w)*.15);background:var(--ink);box-shadow:0 30px 60px rgba(26,43,102,.22)}
+.phone img{width:100%;height:auto;border-radius:calc(var(--w)*.12)}
+.card{position:absolute;padding:16px 20px;border-radius:20px;background:#fff;box-shadow:0 16px 40px rgba(26,43,102,.18);white-space:nowrap}
+.card span{display:block;color:var(--blue);font-weight:500;font-size:13px}
+.card b{display:block;font:700 20px/1.25 var(--en);margin:3px 0 4px}
+.card b:lang(ja){font-family:"Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif}
+.card p{font-size:14px}
+.mean b{color:var(--blue);font-size:24px;margin:0}
+.mean strong{font-size:16px}
+
+.hero{position:relative;overflow:hidden;padding-top:96px;text-align:center;background:linear-gradient(#fff 42%,#c9d6ff 66%,#a9dbff 84%,#c5f3e6)}
+.icon{width:76px;height:76px;margin:0 auto 18px;border-radius:19px;box-shadow:0 10px 28px rgba(26,43,102,.2)}
+.hero>p{margin:18px 0}
+.langs{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:20px;font-weight:500;font-size:15px}
+.langs svg{width:28px;height:28px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.langs span{margin-left:8px}
+/* 인형이 폰을 잡은 그림. 모든 크기는 폰 너비(--w) 기준 */
+.hold{--w:236px;position:relative;width:var(--w);height:calc(var(--w)*2.53);margin:calc(var(--w)*.02) auto 0}
+.hold .doll{position:absolute;left:50%;top:0;width:calc(var(--w)*1.65);height:auto;transform:translateX(-50%)}
+.hold .phone{left:0;top:calc(var(--w)*1.43)}
+.hold .paw{position:absolute;top:calc(var(--w)*1.311);width:calc(var(--w)*.34);height:auto;left:calc(var(--w)*-.075)}
+.hold .paw.r{left:auto;right:calc(var(--w)*-.075)}
+.h-en{left:-60px;top:calc(var(--w)*1.826);text-align:left}
+.h-ja{display:none}
+
+.sec{position:relative;overflow:hidden}
+.in{position:relative;max-width:1440px;margin:0 auto}
+.txt{padding:64px 24px 0}
+.txt>*+*{margin-top:18px}
+.vis{position:relative;width:390px;margin:0 auto;left:calc(min(0px,(100vw - 390px)/2))}
+.gray{background:var(--soft)}
+.stats{display:flex;flex-wrap:wrap;gap:14px 24px}
+.stats div{display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.4;color:var(--sub)}
+.stats i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--ink)}
+.stats strong{display:block;font-size:20px;line-height:1.3;color:var(--ink)}
+ol{list-style:none;counter-reset:n;color:var(--sub)}
+li{counter-increment:n;padding:5px 0}
+li::before{content:counter(n);margin-right:12px;font-weight:700;color:var(--blue)}
+.chips{display:flex;gap:6px;margin:6px 0}
+.chips>span{padding:2px 14px;border-radius:99px;background:var(--blue-soft);color:var(--blue);font-size:24px}
+.v1{height:450px}.v1 .phone{--w:250px;left:75px;top:40px;transform:rotate(6deg)}.v1 .card{left:24px;top:270px}
+.v2{height:500px}.v2 .phone{--w:180px;top:90px}.v2 .a{left:4px}.v2 .b{left:204px}.v2 .c{--w:206px;left:92px;top:40px}
+.v3{height:560px}.v3 .a{--w:220px;left:160px;top:24px;opacity:.28}.v3 .b{--w:250px;left:50px;top:54px}.v3 .card{left:76px;top:112px;width:290px;white-space:normal}
+.end{background:linear-gradient(#fff,#dce4ff 55%,#c9d6ff)}
+.v4{height:560px}.v4 .card{left:24px;top:142px}.v4 .old{top:30px;opacity:.5;box-shadow:none}.v4 .doll{position:absolute;left:70px;top:210px;width:250px;height:auto}
+footer{padding:20px 24px 28px;font-size:13px;color:var(--sub);background:#c9d6ff}
+
+@media(max-width:359px){.vis,.hold{zoom:.82}.vis{left:0}}
+@media(min-width:960px){
+:root{--k:min(1px,100vw/1440)}
+h1{font-size:calc(72*var(--k))}h2{font-size:calc(46*var(--k))}p,li{font-size:max(16px,calc(20*var(--k)))}
+.logo{top:32px;left:calc(80*var(--k));font-size:24px}.logo img{width:40px;height:40px}
+.hero{padding-top:104px}.icon{width:108px;height:108px;border-radius:27px;margin-bottom:28px}.hero>p{margin:26px 0}
+.langs{gap:8px;margin-top:26px;font-size:18px}.langs svg{width:36px;height:36px}
+.hold{--w:calc(360*var(--k));height:calc(var(--w)*2.61);margin-top:calc(var(--w)*-.02)}
+.card{padding:22px 28px;border-radius:26px}.card span{font-size:15px}.card b{font-size:calc(30*var(--k))}.card p{font-size:max(15px,calc(18*var(--k)))}
+.mean b{font-size:calc(34*var(--k))}.mean strong{font-size:20px}
+.h-en{left:calc(290*var(--k));top:calc(var(--w)*1.656)}
+.h-ja{display:block;left:auto;right:calc(324*var(--k));top:calc(var(--w)*1.906);text-align:left}
+.in{display:grid;grid-template-columns:1fr 1fr;align-items:center;height:calc(832*var(--k));min-height:560px}
+.txt{padding:0 0 0 calc(120*var(--k))}.txt>*+*{margin-top:calc(28*var(--k))}
+.flip .txt{order:2;padding-left:calc(100*var(--k))}
+.vis{left:0;width:100%;height:100%!important}
+.stats{gap:16px calc(44*var(--k))}.stats div{font-size:16px}.stats i{width:54px;height:54px}.stats strong{font-size:calc(26*var(--k))}
+.chips{gap:12px;margin:10px 0}.chips>span{padding:4px calc(21*var(--k));font-size:calc(38*var(--k))}
+.v1 .phone{--w:calc(400*var(--k));left:calc(90*var(--k));top:calc(80*var(--k));transform:rotate(8deg)}.v1 .card{left:calc(-30*var(--k));top:calc(490*var(--k))}
+.v2 .phone{--w:calc(300*var(--k));top:calc(220*var(--k))}.v2 .a{left:calc(60*var(--k))}.v2 .b{left:calc(460*var(--k))}.v2 .c{--w:calc(330*var(--k));left:calc(245*var(--k));top:calc(150*var(--k))}
+.v3 .a{--w:calc(330*var(--k));left:calc(260*var(--k));top:calc(110*var(--k))}.v3 .b{--w:calc(390*var(--k));left:calc(40*var(--k));top:calc(150*var(--k))}.v3 .card{left:calc(180*var(--k));top:calc(256*var(--k));width:calc(436*var(--k))}.v3 .card b{font-size:calc(26*var(--k))}
+.v4 .card{left:calc(120*var(--k));top:calc(250*var(--k))}.v4 .old{top:calc(100*var(--k));transform:scale(.8);transform-origin:0 0}.v4 .doll{left:calc(200*var(--k));top:calc(385*var(--k));width:calc(440*var(--k))}
+footer{padding:20px calc(80*var(--k)) 28px}
+}
+</style>
 </head>
 <body>
-  <h1><a href="index.html">WEB</a></h1>
-  <input id="night_day" type="button" value="night" onclick="
-    nightDayHandler(this);
-  ">
-  <ol>
-    <li><a href="1.html">HTML</a></li>
-    <li><a href="2.html">CSS</a></li>
-    <li><a href="3.html">JavaScript</a></li>
-  </ol>
-  <h2>WEB</h2>
-  <p>The World Wide Web (abbreviated WWW or the Web) is an information space where documents and other web resources are identified by Uniform Resource Locators (URLs), interlinked by hypertext links, and can be accessed via the Internet.[1] English scientist Tim Berners-Lee invented the World Wide Web in 1989. He wrote the first web browser computer program in 1990 while employed at CERN in Switzerland.[2][3] The Web browser was released outside of CERN in 1991, first to other research institutions starting in January 1991 and to the general public on the Internet in August 1991.
-  </p>
+<header class="logo"><img src="/apple-touch-icon.png" width="40" height="40" alt="">Langshorts</header>
+<main>
+<section class="hero">
+  <img class="icon" src="/apple-touch-icon.png" width="108" height="108" alt="">
+  <h1>단어는 아는데<br><em>말이 안 나오나요?</em></h1>
+  <p>식당, 여행, 회사에서 바로 쓰는 문장을<br>한 장씩 넘기며 듣고 외우세요.</p>
+  <a class="btn" href="/app/">무료로 시작하기</a>
+  <div class="langs"><svg viewBox="0 0 36 36" role="img" aria-label="영어"><rect x="0" y="0" width="36" height="36" fill="#fff"/><rect x="0" y="0.0" width="36" height="2.9" fill="#b22234"/><rect x="0" y="5.54" width="36" height="2.9" fill="#b22234"/><rect x="0" y="11.08" width="36" height="2.9" fill="#b22234"/><rect x="0" y="16.62" width="36" height="2.9" fill="#b22234"/><rect x="0" y="22.15" width="36" height="2.9" fill="#b22234"/><rect x="0" y="27.69" width="36" height="2.9" fill="#b22234"/><rect x="0" y="33.23" width="36" height="2.9" fill="#b22234"/><rect x="0" y="0" width="20" height="19.4" fill="#3c3b6e"/><polygon points="5.0,2.9 5.4,4.0 6.5,4.0 5.6,4.7 5.9,5.8 5.0,5.1 4.1,5.8 4.4,4.7 3.5,4.0 4.6,4.0" fill="#fff"/><polygon points="5.0,8.1 5.4,9.2 6.5,9.2 5.6,9.9 5.9,11.0 5.0,10.3 4.1,11.0 4.4,9.9 3.5,9.2 4.6,9.2" fill="#fff"/><polygon points="5.0,13.4 5.4,14.5 6.5,14.5 5.6,15.2 5.9,16.3 5.0,15.6 4.1,16.3 4.4,15.2 3.5,14.5 4.6,14.5" fill="#fff"/><polygon points="10.0,2.9 10.4,4.0 11.5,4.0 10.6,4.7 10.9,5.8 10.0,5.1 9.1,5.8 9.4,4.7 8.5,4.0 9.6,4.0" fill="#fff"/><polygon points="10.0,8.1 10.4,9.2 11.5,9.2 10.6,9.9 10.9,11.0 10.0,10.3 9.1,11.0 9.4,9.9 8.5,9.2 9.6,9.2" fill="#fff"/><polygon points="10.0,13.4 10.4,14.5 11.5,14.5 10.6,15.2 10.9,16.3 10.0,15.6 9.1,16.3 9.4,15.2 8.5,14.5 9.6,14.5" fill="#fff"/><polygon points="15.0,2.9 15.4,4.0 16.5,4.0 15.6,4.7 15.9,5.8 15.0,5.1 14.1,5.8 14.4,4.7 13.5,4.0 14.6,4.0" fill="#fff"/><polygon points="15.0,8.1 15.4,9.2 16.5,9.2 15.6,9.9 15.9,11.0 15.0,10.3 14.1,11.0 14.4,9.9 13.5,9.2 14.6,9.2" fill="#fff"/><polygon points="15.0,13.4 15.4,14.5 16.5,14.5 15.6,15.2 15.9,16.3 15.0,15.6 14.1,16.3 14.4,15.2 13.5,14.5 14.6,14.5" fill="#fff"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="일본어"><rect x="0" y="0" width="36" height="36" fill="#fff"/><circle cx="18" cy="18" r="7.6" fill="#bc002d"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="중국어"><rect x="0" y="0" width="36" height="36" fill="#de2910"/><polygon points="11.5,6.6 12.8,10.3 16.6,10.3 13.6,12.7 14.7,16.4 11.5,14.2 8.3,16.4 9.4,12.7 6.4,10.3 10.2,10.3" fill="#ffde00"/><polygon points="20.0,4.0 20.4,5.2 21.7,5.2 20.7,6.0 21.1,7.3 20.0,6.5 18.9,7.3 19.3,6.0 18.3,5.2 19.6,5.2" fill="#ffde00"/><polygon points="23.8,8.6 24.2,9.8 25.5,9.8 24.5,10.6 24.9,11.9 23.8,11.1 22.7,11.9 23.1,10.6 22.1,9.8 23.4,9.8" fill="#ffde00"/><polygon points="23.8,14.7 24.2,15.9 25.5,15.9 24.5,16.7 24.9,18.0 23.8,17.2 22.7,18.0 23.1,16.7 22.1,15.9 23.4,15.9" fill="#ffde00"/><polygon points="20.0,19.4 20.4,20.6 21.7,20.6 20.7,21.4 21.1,22.7 20.0,21.9 18.9,22.7 19.3,21.4 18.3,20.6 19.6,20.6" fill="#ffde00"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="스페인어"><rect x="0" y="0" width="36" height="36" fill="#aa151b"/><rect x="0" y="9.7" width="36" height="16.6" fill="#f1bf00"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="인도네시아어"><rect x="0" y="0" width="36" height="36" fill="#fff"/><rect x="0" y="0" width="36" height="18" fill="#ce1126"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="베트남어"><rect x="0" y="0" width="36" height="36" fill="#da251d"/><polygon points="18.0,9.6 20.1,15.7 26.6,15.8 21.4,19.7 23.3,25.9 18.0,22.2 12.7,25.9 14.6,19.7 9.4,15.8 15.9,15.7" fill="#ffcd00"/></svg><span>6개 언어</span></div>
+  <div class="hold">
+    <img class="doll" src="/home/doll.webp" width="1024" height="1536" alt="폰을 들고 있는 파란 털인형">
+    <div class="phone "><img src="/home/feed.webp" width="780" height="1688" alt="문장 카드를 넘겨 보는 앱 화면"></div>
+    <img class="paw" src="/home/paw0.webp" width="283" height="155" alt=""><img class="paw r" src="/home/paw1.webp" width="284" height="155" alt="">
+    <div class="card h-ja"><span>일본어</span><b lang="ja">二人です。</b><p>두 명이에요.</p></div>
+    <div class="card h-en"><span>카페·식당</span><b lang="en">I'd like a table for two.</b><p>두 명 자리 부탁해요.</p></div>
+  </div>
+</section>
+<section class="sec"><div class="in">
+  <div class="txt"><h2>모르는 단어는<br><em>누르면 바로</em> 풀려요</h2>
+    <div class="stats"><div><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9h8M8 13h5"/></svg></i><span>언어마다<strong>1,000문장</strong></span></div>
+    <div><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></i><span>듣는 속도<strong>보통·느리게</strong></span></div></div>
+    <p>뜻은 물론이고, 왜 이렇게 말하는지도<br>그 자리에서 알려 줘요.</p></div>
+  <div class="vis v1"><div class="phone "><img src="/home/feed.webp" width="780" height="1688" alt="단어를 눌러 뜻을 보는 화면" loading=lazy></div>
+    <div class="card mean"><b lang="en">like</b><strong>~을 원하다</strong><p>I want보다 부드러워요.<br>식당 예약에 써요.</p></div></div>
+</div></section>
+<section class="sec gray"><div class="in flip">
+  <div class="txt"><h2>한 번에 <em>열 문장</em>만<br>끝내요</h2>
+    <ol><li>먼저 듣고 따라 말해요</li><li>빈칸을 직접 채워 봐요</li><li>틀린 것은 다시 나와요</li></ol></div>
+  <div class="vis v2"><div class="phone a"><img src="/home/feed.webp" width="780" height="1688" alt="문장 카드 화면" loading=lazy></div><div class="phone b"><img src="/home/quiz.webp" width="780" height="1688" alt="단어 뜻 고르기 화면" loading=lazy></div><div class="phone c"><img src="/home/blank.webp" width="780" height="1688" alt="빈칸 채우기 화면" loading=lazy></div></div>
+</div></section>
+<section class="sec"><div class="in">
+  <div class="txt"><h2>AI 친구와<span class="chips"><span>주문하기</span><span>길 묻기</span></span>미리 연습해요</h2>
+    <p>상대가 먼저 말을 걸어요.<br>말이 막히면 글로 써도 괜찮아요.</p></div>
+  <div class="vis v3"><div class="phone a"><img src="/home/feed.webp" width="780" height="1688" alt="" loading=lazy></div><div class="phone b"><img src="/home/people.webp" width="780" height="1688" alt="AI 채팅 상대를 고르는 화면" loading=lazy></div>
+    <div class="card "><span>Carlos · 식당 직원</span><b lang="en">Welcome to Abuela's! Table for two tonight?</b><p>어서 오세요! 두 분이세요?</p></div></div>
+</div></section>
+<section class="sec end"><div class="in flip">
+  <div class="txt"><h2>오늘 저녁에 쓸<br><em>한 문장</em>부터 시작해요</h2><p>설치 없이 바로 열려요.</p><a class="btn" href="/app/">무료로 시작하기</a></div>
+  <div class="vis v4"><div class="card old"><span>카페·식당</span><b lang="en">Can I get this to go?</b><p>이거 포장해 주실 수 있나요?</p></div>
+    <img class="doll" src="/home/doll.webp" width="1024" height="1536" alt="" loading="lazy">
+    <div class="card "><span>카페·식당</span><b lang="en">Could I have the check, please?</b><p>계산서 좀 주시겠어요?</p></div></div>
+</div></section>
+</main>
+<footer>© 2026 Langshorts</footer>
 </body>
 </html>
