@@ -655,7 +655,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
                 <div className="vb-more">
                   <small>{tt('원하면 이어서')}</small>
                   <button onClick={() => goTo('feed')}>{tt('문장 카드에서 써 보기')}<Icon name="chev" /></button>
-                  <button onClick={() => goTo('call')}>{tt('AI 전화에서 써 보기')}<Icon name="chev" /></button>
+                  {/* AI 전화 숨김 중: <button onClick={() => goTo('call')}>{tt('AI 전화에서 써 보기')}<Icon name="chev" /></button> */}
                 </div>
               )}
               <div className="vb-foot">

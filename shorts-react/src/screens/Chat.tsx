@@ -103,7 +103,7 @@ export function Chat() {
     const pose = (role: 'cur' | 'next' | 'prev') =>
       role === 'cur' ? (off < 0 ? `translateY(${off}px)` : `translateY(${12 * k}px) scale(${1 - 0.06 * k})`)
       : role === 'next' ? (off < 0 ? `translateY(${12 * (1 - k)}px) scale(${0.94 + 0.06 * k})` : 'translateY(12px) scale(.94)')
-      : `translateY(${off > 0 ? off - H - 16 : -H - 16}px)`;
+      : `translateY(calc(${off > 0 ? off : 0}px - 100% - 16px))`; // 카드 높이 기준이라 화면 크기가 바뀌어도 위로 완전히 숨어요
     const cards = ([['prev', pick(at - 1)], ['cur', pick(at)], ['next', pick(at + 1)]] as const).filter(([r, x], _, a) => r === 'cur' || x.id !== a[1][1].id);
     return (
       <section className="screen cx-hero" onWheel={(e) => { if (Math.abs(e.deltaY) < 20 || Date.now() - wheelAt.current < 600) return; wheelAt.current = Date.now(); go(e.deltaY > 0 ? 1 : -1); }}>
@@ -222,7 +222,7 @@ function Profile({ p, onStart }: { p: Person; onStart: () => void }) {
 }
 
 function Talk({ scene, resume, onBack, onAgain }: { scene: Person; resume: Saved | null; onBack: () => void; onAgain: () => void }) {
-  const { speak, go } = useUi();
+  const { speak } = useUi(); // AI 전화 숨김 중: go 다시 꺼내기
   const { logAct, findSaved, toggleSave } = useActions();
   const [msgs, setMsgs] = useState<Msg[]>(resume?.msgs ?? []);
   const [k, setK] = useState(resume?.k ?? 0);
@@ -343,7 +343,7 @@ function Talk({ scene, resume, onBack, onAgain }: { scene: Person; resume: Saved
     <div className="cx-head">
       <button aria-label={tt('뒤로')} onClick={() => { rec.current?.abort(); hush(); if (phase === 'me' && msgs.some((m) => m.who === 'me')) putSaved(scene.id, { id: scene.id, msgs: msgs.map(({ audio: _a, ...m }) => m), k }); onBack(); }}>‹</button>
       <b>{title}</b>
-      <button aria-label={tt('전화로 바꾸기')} onClick={() => { rec.current?.abort(); hush(); go('call'); }}><Icon name="phone" /></button>
+      {/* AI 전화 숨김 중: <button aria-label={tt('전화로 바꾸기')} onClick={() => { rec.current?.abort(); hush(); go('call'); }}><Icon name="phone" /></button> */}
       {phase !== 'end' && <button className="end" onClick={() => { rec.current?.abort(); hush(); setPhase('end'); }}>{tt('끝내기')}</button>}
     </div>
   );

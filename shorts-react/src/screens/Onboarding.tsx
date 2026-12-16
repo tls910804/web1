@@ -2,6 +2,7 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
 import { Hello } from '../components/Hello';
+import { Mascot } from '../components/Mascot';
 import { Icon } from '../components/Icon';
 import { CARDS, NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { WordChips } from '../components/WordChips';
@@ -71,6 +72,7 @@ export function Onboarding() {
         {step === 1 && (
           <>
             <Dots at={0} />
+            <Mascot />
             <Hello />
             <h2 className="title ob-q">{ask[0]}</h2>
             {state.native !== 'en' && <p className="ob-en">Which language do you speak?</p>}

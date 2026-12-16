@@ -1,5 +1,5 @@
 // 언어마다 대표 국기 하나 (영어=미국, 스페인어=스페인, 포르투갈어=포르투갈). 국기 이모지는 윈도우에서 글자로 보여서 직접 그린다.
-// shortcut: 태극기 괘·성조기 별은 단순화, 실제 국기 그림이 필요하면 svg 파일로 바꾼다.
+// shortcut: 태극기 괘는 단순화, 실제 국기 그림이 필요하면 svg 파일로 바꾼다.
 const star = (cx: number, cy: number, r: number) =>
   Array.from({ length: 10 }, (_, i) => {
     const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.4 : r;
@@ -8,7 +8,11 @@ const star = (cx: number, cy: number, r: number) =>
 
 const FLAGS: Record<string, string> = {
   ko: '<rect width="36" height="36" fill="#fff"/><path d="M9.7 18a8.3 8.3 0 0 1 16.6 0z" fill="#cd2e3a"/><path d="M9.7 18a8.3 8.3 0 0 0 16.6 0z" fill="#0047a0"/><g fill="#000"><rect x="4" y="7.5" width="6" height="2.6" transform="rotate(-35 7 8.8)"/><rect x="26" y="7.5" width="6" height="2.6" transform="rotate(35 29 8.8)"/><rect x="4" y="26" width="6" height="2.6" transform="rotate(35 7 27.3)"/><rect x="26" y="26" width="6" height="2.6" transform="rotate(-35 29 27.3)"/></g>',
-  en: '<rect width="36" height="36" fill="#fff"/>' + [0, 2, 4, 6].map((i) => `<rect y="${(i * 36) / 7}" width="36" height="${36 / 7 + 0.2}" fill="#b22234"/>`).join('') + '<rect width="18" height="20.6" fill="#3c3b6e"/><g fill="#fff"><circle cx="5" cy="5" r="1.2"/><circle cx="11.5" cy="5" r="1.2"/><circle cx="8.2" cy="10.3" r="1.2"/><circle cx="5" cy="15.6" r="1.2"/><circle cx="11.5" cy="15.6" r="1.2"/></g>',
+  // 성조기: 줄 13개, 별 50개(6개 줄 5번 + 5개 줄 4번)
+  en: '<rect width="36" height="36" fill="#fff"/>' + [0, 2, 4, 6, 8, 10, 12].map((i) => `<rect y="${((i * 36) / 13).toFixed(2)}" width="36" height="${(36 / 13 + 0.1).toFixed(2)}" fill="#b22234"/>`).join('')
+    + `<rect width="20" height="${((7 * 36) / 13).toFixed(2)}" fill="#3c3b6e"/><g fill="#fff">`
+    + Array.from({ length: 9 * 11 }, (_, k) => [k % 11, Math.floor(k / 11)]).filter(([c, r]) => (c + r) % 2 === 0)
+      .map(([c, r]) => `<polygon points="${star(((c + 1) * 20) / 12, ((r + 1) * (7 * 36) / 13) / 10, 0.78)}"/>`).join('') + '</g>',
   ja: '<rect width="36" height="36" fill="#fff"/><circle cx="18" cy="18" r="7.6" fill="#bc002d"/>',
   zh: `<rect width="36" height="36" fill="#de2910"/><g fill="#ffde00"><polygon points="${star(11.5, 12, 5.4)}"/><polygon points="${star(20, 5.8, 1.8)}"/><polygon points="${star(23.8, 10.4, 1.8)}"/><polygon points="${star(23.8, 16.5, 1.8)}"/><polygon points="${star(20, 21.2, 1.8)}"/></g>`,
   es: '<rect width="36" height="36" fill="#aa151b"/><rect y="9.7" width="36" height="16.6" fill="#f1bf00"/>',

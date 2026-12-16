@@ -100,7 +100,7 @@ const WORDS = [
 ];
 
 // 선을 따라 이어지는 색
-const COLORS = [[38, 150, 160], [98, 186, 110], [240, 196, 52], [242, 142, 56], [226, 84, 74], [206, 104, 178], [118, 88, 210], [62, 112, 226], [88, 172, 236]];
+const COLORS = [[24, 26, 32], [24, 26, 32]]; // 검정
 const colorAt = (t: number) => {
   const k = Math.min(t, 0.9999) * (COLORS.length - 1), i = Math.floor(k);
   return `rgb(${COLORS[i].map((c, n) => Math.round(c + (COLORS[i + 1][n] - c) * (k - i))).join()})`;

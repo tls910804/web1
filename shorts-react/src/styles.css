@@ -98,7 +98,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 
 /* 스플래시 */
 .splash{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
-.logo{width:72px;height:72px;border-radius:20px;background:#3b4047;color:#fff;font-size:34px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:4px}
+.logo{width:96px;height:96px;border-radius:22px;box-shadow:0 2px 10px rgba(0,0,0,.08);margin-bottom:4px}
 .splash h1{margin:0;font-size:32px}
 .splash p{margin:0;font-size:14px;color:var(--muted)}
 
@@ -1012,20 +1012,31 @@ h2.title.ob-q{font-size:26px;line-height:34px;font-weight:700;letter-spacing:-.4
 .ob-pv small{font-size:13px;color:var(--muted)}
 
 /* 온보딩 1단계 · 국기 2열 */
-.screen.ob-s1{background:radial-gradient(90% 42% at 0 8%,color-mix(in srgb,#5fd0e0 24%,transparent),transparent 75%),radial-gradient(90% 44% at 100% 12%,color-mix(in srgb,#8f86f0 24%,transparent),transparent 75%),var(--bg)}
+.screen.ob-s1{background:radial-gradient(90% 42% at 0 8%,color-mix(in srgb,#fff1a8 40%,transparent),transparent 75%),radial-gradient(90% 44% at 100% 12%,color-mix(in srgb,#9fe6c4 30%,transparent),transparent 75%),var(--bg)}
 .flag{border-radius:50%;flex:none;display:block}
 .ob-hello{display:block;width:100%;height:clamp(64px,12vh,92px);margin:clamp(20px,5vh,42px) 0 clamp(28px,6.5vh,52px)}
+.mascot{display:block;margin:clamp(14px,3vh,28px) auto 0;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mascot + .ob-hello{margin-top:4px;height:clamp(35px,6.4vh,50px)}
+.mascot-float{display:block;animation:m-float 3.2s ease-in-out infinite}
+.mascot img{display:block;width:clamp(140px,23vh,190px);height:auto;transform-origin:50% 100%;transition:transform 160ms cubic-bezier(.23,1,.32,1)}
+.mascot:active img{transform:scale(.94,.9)}
+.mascot img.pop{animation:m-pop .5s cubic-bezier(.23,1,.32,1)}
+@keyframes m-float{50%{transform:translateY(-6px)}}
+@keyframes m-breath{50%{transform:scale(1.03,.97)}}
+@keyframes m-pop{0%{transform:scale(.9,1.08)}40%{transform:scale(1.08,.92)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.mascot-float,.mascot img,.mascot img.pop{animation:none}}
 .ob-q + .ob-en{margin-bottom:18px}
-.ob-nat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.ob-nat{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.ob-nat svg:first-child{width:26px;height:26px}
 .ob-en + .ob-nat{margin-top:0}
-.ob-nat button{display:flex;align-items:center;gap:9px;min-width:0;padding:13px 10px;border-radius:16px;border:1.5px solid transparent;background:var(--card);color:var(--ink);text-align:left;box-shadow:0 4px 14px rgba(38,51,89,.07)}
+.ob-nat button{display:flex;align-items:center;gap:8px;min-width:0;padding:8px 10px;border-radius:14px;border:1.5px solid transparent;background:var(--card);color:var(--ink);text-align:left;box-shadow:0 4px 14px rgba(38,51,89,.07)}
 .ob-nat button.on{background:color-mix(in srgb,var(--blue) 9%,var(--card));border-color:color-mix(in srgb,var(--blue) 45%,transparent);box-shadow:none}
 .ob-nat .nm{flex:1;min-width:0}
-.ob-nat b{display:block;font-size:14.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ob-nat b{display:block;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ob-nat .on b{font-weight:700;color:color-mix(in srgb,var(--blue) 70%,var(--ink))}
-.ob-nat small{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+.ob-nat small{display:block;font-size:10.5px;color:var(--muted);margin-top:1px}
 .ob-nat small.dev{color:var(--sub);font-weight:700}
-.ob-nat .ck{width:20px;height:20px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;flex:none}
+.ob-nat .ck{width:18px;height:18px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;flex:none}
 .ob-nat .ck .i{width:12px;height:12px;stroke:#fff;stroke-width:3}
 .ob-go{width:100%;height:54px;border-radius:18px;border:0;background:var(--blue);color:#fff;font-size:16px;font-weight:700;box-shadow:0 6px 16px color-mix(in srgb,var(--blue) 30%,transparent)}
 .bottom .ob-foot:last-child{margin-bottom:0}

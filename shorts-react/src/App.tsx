@@ -22,7 +22,7 @@ import { Splash } from './screens/Splash';
 import { Stats } from './screens/Stats';
 import { StreakBroken } from './screens/Streak';
 import { Study } from './screens/Study';
-import { Call, SurpriseCall } from './screens/Call';
+import { Call } from './screens/Call'; // AI 전화 숨김 중: SurpriseCall 다시 import
 import { Chat } from './screens/Chat';
 import { Rest } from './screens/Rest';
 import { StoryScreen } from './screens/Story';
@@ -161,7 +161,7 @@ export function App() {
         <div className="net"><Icon name="offline" /><span><b>{tt('오프라인이에요')}</b>{tt('저장한 문장과 복습은 그대로 쓸 수 있어요')}</span></div>
       )}
       {TAB_SCREENS.includes(screen) && <TabBar />}
-      <SurpriseCall />
+      {/* AI 전화 숨김 중: <SurpriseCall /> */}
       <Toast />
       <Layer />
     </div>
