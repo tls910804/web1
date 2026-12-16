@@ -103,7 +103,8 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .splash p{margin:0;font-size:14px;color:var(--muted)}
 
 /* 둘러보기 */
-.feed{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;scroll-snap-type:y mandatory;scrollbar-width:none}
+/* 좌우로는 안 움직이게: 손가락을 비스듬히 밀어도 위아래 넘기기만 돼요 */
+.feed{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;touch-action:pan-y pinch-zoom;overscroll-behavior:contain;scroll-snap-type:y mandatory;scrollbar-width:none}
 .feed::-webkit-scrollbar{display:none}
 .card{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always}
 .card-body{position:absolute;left:16px;right:16px;top:62px;bottom:152px;padding:73px 51px 24px 19px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-card);display:flex;flex-direction:column;justify-content:center}
