@@ -29,6 +29,7 @@ test('키 모양은 YYYY-MM-DD', () => assert.equal(dayKey('d', 'x', new Date('2
 test('프롬프트에 다음 대사와 미션이 들어감', () => {
   const p = systemPrompt(ok);
   assert.ok(p.includes(ok.next) && p.includes('running late'));
+  assert.match(p, /own words always come first/); // 대본이 사용자 말과 안 맞으면 대본을 버려요
 });
 test('마지막 줄(다음 대사 없음)은 통과하고 작별 인사를 시켜요', () => {
   assert.equal(invalid({ ...ok, next: '' }), null);

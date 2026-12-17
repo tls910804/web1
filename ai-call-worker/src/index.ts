@@ -85,7 +85,13 @@ export default {
   },
 };
 
-const REACT_SCHEMA = { type: 'OBJECT', properties: { en: { type: 'STRING' }, ko: { type: 'STRING' } }, required: ['en', 'ko'] };
+// want·fits는 앱에 안 보내요: 답하기 전에 사용자가 진짜 한 말과 대본이 맞는지 먼저 따져 보게 하는 칸
+const REACT_SCHEMA = {
+  type: 'OBJECT',
+  properties: { want: { type: 'STRING' }, fits: { type: 'BOOLEAN' }, en: { type: 'STRING' }, ko: { type: 'STRING' } },
+  required: ['want', 'fits', 'en', 'ko'],
+  propertyOrdering: ['want', 'fits', 'en', 'ko'],
+};
 const WORDS = { type: 'ARRAY', items: { type: 'OBJECT', properties: { w: { type: 'STRING' }, m: { type: 'STRING' } }, required: ['w', 'm'] } };
 const TRANS_SCHEMA = { type: 'OBJECT', properties: { from: { type: 'STRING', enum: ['native', 'learn'] }, text: { type: 'STRING' }, words: WORDS }, required: ['from', 'text', 'words'] };
 const SUGGEST_SCHEMA = { type: 'OBJECT', properties: { items: { type: 'ARRAY', items: { type: 'OBJECT', properties: { en: { type: 'STRING' }, tr: { type: 'STRING' } }, required: ['en', 'tr'] } } }, required: ['items'] };
