@@ -1,104 +1,130 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>송도 8공구 3D 시뮬레이션</title>
-<meta name="claude:search" content="송도 8공구를 입체 모형으로 보여 주는 지도예요. 지하철 1호선 연장 예상 노선을 보고, 비어 있는 R2·B1·B2 땅에 네 가지 개발안을 바꿔 넣어 방문객, 차량, 일자리, 빈 땅 비율을 비교해요. 도시 개발 시뮬레이터, 3D 지도, 조감도.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap">
+<meta name="claude:search" content="송도 8공구를 하얀 건축 모형처럼 보여 주는 3D 지도예요. 지하철 1호선 연장 예상 노선을 보고, 비어 있는 R2·B1·B2 땅에 네 가지 개발안을 바꿔 넣어 방문객, 차량, 일자리, 빈 땅 비율을 비교해요. 도시 개발 시뮬레이터, 조감도, 디오라마.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2226);--ink:light-dark(#12282b,#e9f3f2);--dim:light-dark(#4d6568,#a3bcbd);--line:light-dark(#d5dedd,#27454a);--soft:light-dark(#eef4f3,#12343a);--sea:light-dark(#2f8f92,#0c3a42);--acc:light-dark(#b8431a,#ff9a62);--on:light-dark(#fff,#1d0d05)}
+:root{color-scheme:light dark;--bg:light-dark(#e4e8e8,#15191b);--ink:light-dark(#16201f,#eef2f1);--dim:light-dark(#4f5c5b,#a5b0af);--line:light-dark(#c3cbca,#333b3d);--track:light-dark(#b6c0bf,#465052);--up:light-dark(#f8faf9,#20272a);--metro:light-dark(#2360c8,#7fabff);--acc:#d9502e;--on:light-dark(#fff,#15191b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Gothic A1','Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
-main{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:100%}
-#view{position:relative;overflow:hidden;background:var(--sea);height:100%}
-#view canvas{position:absolute;inset:0;display:block;touch-action:none}
+::selection{background:var(--acc);color:var(--on)}
+html{scroll-behavior:smooth;scrollbar-color:var(--track) var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+p{margin:0}h1,h2,h3{margin:0;text-wrap:balance;letter-spacing:-.025em}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:var(--track)}a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--metro);outline-offset:3px;border-radius:4px}
+#stage{display:grid;grid-template-columns:400px minmax(0,1fr);height:100vh;height:100svh;min-height:600px}
+#panel{grid-area:1/1;padding:32px 12px 20px 40px;overflow-y:auto;scrollbar-width:thin;display:flex;flex-direction:column;gap:22px}
+h1{font-size:34px;line-height:1.18;font-weight:750}
+#plans{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.pl{border-bottom:1px solid var(--line)}
+.pl button{display:flex;align-items:center;gap:12px;width:100%;min-height:46px;font-size:17px;font-weight:600;color:var(--dim);transition:color .2s}
+.pl button:hover{color:var(--ink)}
+.pl i{width:12px;height:12px;border-radius:50%;border:2px solid var(--track);flex:none;transition:background .2s,border-color .2s}
+.pl button:hover i{border-color:var(--c)}
+.pl.on button{color:var(--ink);font-size:21px;font-weight:750;letter-spacing:-.02em;padding-top:6px}
+.pl.on i{background:var(--c);border-color:var(--c)}
+.pl div{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.16,1,.3,1)}
+.pl.on div{grid-template-rows:1fr}.pl p{overflow:hidden;visibility:hidden;font-size:15px;color:var(--dim);padding-left:24px}.pl.on p{visibility:visible;padding-bottom:16px}
+#nums{display:grid;gap:12px}
+#nums>div{display:grid;grid-template-columns:minmax(0,1fr) auto 132px;align-items:end;gap:2px 16px}#nums>div>span{padding-bottom:2px}
+.who{font-size:13px;color:var(--dim)}.who div{grid-column:3;display:flex;gap:5px}.who s{flex:1;text-align:center;text-decoration:none;white-space:nowrap}.who .on{color:var(--acc);font-weight:700}
+#nums span{font-size:14px;color:var(--dim)}#nums b{display:block;font-size:22px;line-height:1.2;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#nums em{font-style:normal;font-size:13px;color:var(--dim);text-align:right}
+.bars{display:flex;align-items:flex-end;gap:5px;height:34px}.bars u{flex:1;min-height:2px;background:var(--track);border-radius:2px 2px 0 0;transition:height .5s cubic-bezier(.16,1,.3,1),background .3s}.bars u.on{background:var(--acc)}
+.set{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;font-weight:600;font-size:15px}
+.set span+span{color:var(--dim);font-weight:500;font-variant-numeric:tabular-nums}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:32px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--acc) var(--f,50%),var(--track) var(--f,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:var(--up);border:2px solid var(--acc);box-shadow:0 2px 6px #0003}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--track)}input[type=range]::-moz-range-progress{height:4px;border-radius:2px;background:var(--acc)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--up);border:2px solid var(--acc)}
+#rail{appearance:none;-webkit-appearance:none;width:46px;height:26px;border-radius:13px;background:var(--track);margin:0;position:relative;flex:none;cursor:pointer;transition:background .2s}
+#rail::after{content:'';position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0004;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+#rail:checked{background:var(--metro)}#rail:checked::after{transform:translateX(20px)}
+#more{font-size:15px;font-weight:600;min-height:44px;display:flex;align-items:center}
+#view{grid-area:1/2;position:relative;overflow:hidden}
+#view canvas{position:absolute;inset:0;display:block;touch-action:none;cursor:grab}#view canvas:active{cursor:grabbing}
 #tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-#tags span{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;line-height:1.3;font-weight:600;padding:3px 8px;border-radius:6px;background:light-dark(#ffffffe0,#0b2226d9);color:var(--ink)}
-#tags .site{background:var(--acc);color:var(--on);font-weight:800;font-size:15px}
-#tags .st{background:#1d5c9e;color:#fff}
-#cams{position:absolute;left:16px;bottom:16px;right:16px;display:flex;flex-wrap:wrap;gap:8px}
-button{font:inherit;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
-button:hover{border-color:var(--ink)}
-:focus-visible{outline:3px solid #4f9be0;outline-offset:2px}
-button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
-#osm{position:absolute;right:8px;top:8px;font-size:13px;background:light-dark(#ffffffd0,#0b2226d0);padding:2px 8px;border-radius:6px}
-aside{overflow-y:auto;padding:24px 24px 40px;height:100%}
-h1{font-size:32px;line-height:1.1;font-weight:800;margin:0 0 8px;letter-spacing:-.02em}
-h2{font-size:20px;line-height:1.3;font-weight:800;margin:32px 0 10px}
-h3{font-size:20px;line-height:1.3;margin:18px 0 4px;font-weight:800}
-p{margin:0 0 10px}small,.dim{font-size:14px;color:var(--dim)}
-#plans{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:16px}
-#plans button{grid-column:span 2;padding:6px 4px}#plans button:nth-child(n+4){grid-column:span 3}
-#key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin:8px 0}
-#key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-#nums{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;margin:16px 0;padding:16px;background:var(--soft);border-radius:12px}
-#nums b{display:block;font-size:26px;line-height:1.15;font-weight:800;font-variant-numeric:tabular-nums}
-#nums div{font-size:14px;color:var(--dim)}#nums b{color:var(--ink)}
-label.row{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;font-weight:600}
-input[type=range]{width:100%;height:32px;accent-color:var(--acc);margin:0}
-input[type=checkbox]{width:24px;height:24px;accent-color:var(--acc);flex:none}
-.cmp{display:grid;grid-template-columns:76px minmax(0,1fr) 84px;gap:6px 10px;align-items:center;font-size:14px;margin-bottom:18px}
-.cmp strong{grid-column:1/-1;font-size:15px}
-.cmp u{display:block;height:14px;border-radius:3px;background:light-dark(#9db8b8,#47696d);text-decoration:none}.cmp u.on{background:var(--acc)}
-.cmp em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
-table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:8px 2px;text-align:center;font-weight:600}th:first-child{text-align:left}thead th{color:var(--dim);line-height:1.3}
-td.y{color:var(--acc);font-weight:800}
-ul{padding-left:18px;margin:0 0 10px}li{margin-bottom:6px}a{color:inherit;text-underline-offset:3px}
-summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer}summary::before{content:'＋';margin-right:8px}details[open] summary::before{content:'－'}
-#fail{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;color:#fff;font-weight:600}
-@media(max-width:860px){html,body{height:auto}main{display:block}#view{height:56vh;height:56svh;position:sticky;top:0;z-index:2}aside{height:auto;padding:20px 16px 40px;overflow:visible}#cams{left:8px;right:8px;bottom:8px;gap:6px}#cams button{padding:4px 10px;font-size:14px}#tags .apt{display:none}h1{font-size:28px}}
+#tags span{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;line-height:20px;font-weight:600;transition:opacity .25s;display:flex;flex-direction:column;align-items:center}
+#tags span::after{content:'';width:1px;height:14px;background:currentColor;opacity:.55}
+#tags .pn{color:var(--dim);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 6px var(--bg);font-weight:500}
+#tags .bk b{background:var(--acc);color:var(--on);padding:2px 8px;border-radius:4px;font-weight:650}#tags .bk::after{background:var(--acc);opacity:1}
+#tags .st b{background:var(--metro);color:var(--on);padding:2px 8px;border-radius:4px;font-weight:650}#tags .st::after{background:var(--metro);opacity:1}
+#tags .site b{font-size:19px;line-height:26px;font-weight:750;background:var(--ink);color:var(--bg);padding:0 8px;border-radius:4px}
+#cams{position:absolute;right:28px;bottom:26px;display:flex;background:var(--up);border-radius:10px;padding:4px;box-shadow:0 6px 24px -8px #0004}
+#cams button{min-height:40px;padding:0 14px;font-size:14px;font-weight:600;border-radius:7px;color:var(--dim);transition:background .2s,color .2s}#cams button:hover{color:var(--ink)}#cams button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#osm{position:absolute;right:28px;top:22px;font-size:13px;color:var(--dim)}
+#fail{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;color:var(--dim)}
+#notes{background:var(--up);padding:clamp(48px,7vw,96px) max(40px,calc(50vw - 600px))}
+#notes h2{font-size:28px;line-height:1.25;font-weight:750;margin-bottom:14px}
+#notes p+p{margin-top:12px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px 72px;padding-bottom:clamp(44px,5vw,72px)}
+.two+.two{border-top:1px solid var(--line);padding-top:clamp(44px,5vw,72px)}
+.dim{color:var(--dim);font-size:15px}
+.ln{display:grid;grid-template-columns:repeat(3,1fr);margin:8px 0 34px;position:relative;font-size:14px;font-weight:600;text-align:center;line-height:1.35}
+.ln::before{content:'';position:absolute;left:16.6%;right:16.6%;top:9px;height:4px;background:repeating-linear-gradient(90deg,var(--metro) 0 14px,transparent 14px 22px)}
+.ln i{display:block;width:22px;height:22px;border-radius:50%;margin:0 auto 10px;background:var(--up);border:5px solid var(--metro);position:relative}.ln div:first-child i{background:var(--metro)}
+.ln small{display:block;font-size:13px;font-weight:500;color:var(--dim)}
+.bc{display:grid;grid-template-columns:118px minmax(0,1fr) 84px;gap:10px 14px;align-items:center;font-size:15px;margin-bottom:26px}
+.bc u{display:block;height:16px;border-radius:2px;background:var(--track)}.bc u.m{background:var(--metro)}.bc b{text-align:right;font-variant-numeric:tabular-nums}
+.bc strong{grid-column:1/-1;font-weight:650}
+.lot{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 20px;padding:16px 0;border-top:1px solid var(--line)}.lot:first-child{border:0;padding-top:0}
+.lot h3{font-size:24px;line-height:1.3;font-weight:750}.lot b{font-weight:650}
+ul{padding-left:18px;margin:10px 0}li{margin-bottom:5px}
+summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;font-weight:650;cursor:pointer;list-style:none;border-top:1px solid var(--line)}summary::-webkit-details-marker{display:none}
+summary::after{content:'';width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s}details[open] summary::after{transform:rotate(225deg)}details>*:last-child{padding-bottom:18px}
+@media(min-width:901px){#view canvas{-webkit-mask-image:linear-gradient(90deg,#0000 8px,#000 88px);mask-image:linear-gradient(90deg,#0000 8px,#000 88px)}}
+@media(min-width:901px) and (max-height:800px){h1{font-size:28px}#panel{padding-top:22px;gap:16px}.pl button{min-height:44px}#nums{gap:6px}.pl.on p{padding-bottom:10px}}
+@media(max-width:900px){
+ #stage{display:block;height:auto;min-height:0;position:relative}#view{height:54vh;height:54svh;position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+ #panel{padding:22px 20px 36px;overflow:visible;gap:22px}h1{font-size:27px}
+ #cams{left:50%;right:auto;transform:translateX(-50%);bottom:10px}#cams button{padding:0 12px;min-height:44px;white-space:nowrap}#osm{right:12px;top:8px}#tags .pn{display:none}
+ .pl button{min-height:48px}.two{grid-template-columns:minmax(0,1fr)}#notes{padding:48px 20px}#notes h2{font-size:24px}
+ .bc{grid-template-columns:96px minmax(0,1fr) 78px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <main>
-<div id="view" role="img" aria-label="송도 8공구 입체 지도. 끌어서 돌리고, 휠이나 두 손가락으로 확대해요."><div id="fail">3D 지도를 준비하고 있어요…</div><div id="tags"></div><div id="osm">지도 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></div><div id="cams"></div></div>
-<aside>
-<h1>송도 8공구, 빈 땅에 뭐가 오면 좋을까</h1>
-<p class="dim">버튼을 누르면 지도 위 건물이 바뀌어요. 지도는 끌어서 돌리고, 휠이나 두 손가락으로 확대해요.</p>
-<div id="plans"></div>
-<div aria-live="polite"><h3 id="pt"></h3><p id="ps"></p></div>
-<div id="key"></div>
-<div id="nums"></div>
-<label class="row" for="dens"><span>건물 층수</span><span id="dv"></span></label>
+<section id="stage">
+<div id="view" role="img" aria-label="송도 8공구 입체 모형. 끌어서 돌리고, 휠이나 두 손가락으로 확대해요."><div id="fail">모형을 세우고 있어요</div><div id="tags"></div><div id="osm">지도 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></div><div id="cams" role="group" aria-label="보는 위치"></div></div>
+<div id="panel">
+<h1>송도 8공구 빈 땅에<br>뭐가 오면 좋을까</h1>
+<div id="plans" role="group" aria-label="개발안 고르기"></div>
+<div id="nums" aria-live="polite"></div>
+<div><label class="set" for="dens"><span>건물 층수</span><span id="dv"></span></label>
 <input type="range" id="dens" min="50" max="150" step="10" value="100">
-<label class="row" for="rail"><span>지하철 연장선이 생겼다고 치기</span><input type="checkbox" id="rail" checked></label>
-
-<h2>네 가지 안 비교</h2>
-<div id="cmp"></div>
-<table><thead><tr><th>생기는 것</th><th>생활</th><th>문화</th><th>공원</th><th>일자리</th></tr></thead><tbody id="has"></tbody></table>
-
-<h2>제 추천은 생활 중심이에요</h2>
-<p>2020년 기사부터 주민들은 큰 마트 같은 생활시설이 없어 불편하다고 했고, B1·B2 계획에서도 학원과 의원을 허용했어요. 다만 네 안 중 차가 많이 몰리는 편이라 주차와 도로 대책이 함께 필요해요.</p>
-
-<h2>지하철은 아직 확정이 아니에요</h2>
-<ul>
-<li>인천 1호선을 송도달빛축제공원역에서 미송중 근처까지 1.74km 늘리고 역 2곳을 새로 만드는 계획이에요. 목표는 2034년 개통이에요.</li>
-<li>2026년 6월 1차 점검에서 경제성이 약 0.3으로 나왔어요. 인천시가 앞서 계산한 값은 0.9였어요. 사업비도 4,193억 원에서 4,726억 원으로 늘었어요.</li>
-<li>2026년 12월에 찾아봤지만 최종 결과 기사는 못 찾았어요.</li>
-</ul>
-<p class="dim">새 역 위치와 지나는 길은 발표된 자료가 없어요. 지도의 노선은 길이와 도로 모양에 맞춰 그린 예상이에요.</p>
-
-<h2>세 땅의 지금 상황</h2>
-<ul>
-<li><b>R2</b> 약 15만 8,906㎡, 인천도시공사 땅이에요. 2025년 9월 개발안이 부결됐고, 2026년 1월에는 공모를 다시 준비한다고 나왔어요.</li>
-<li><b>B1</b> 약 3만 2,270㎡. 작은 오피스텔은 1천 실까지만 지을 수 있어요.</li>
-<li><b>B2</b> 약 1만 9,194㎡. 오피스텔은 지을 수 없어요.</li>
-<li>B1·B2는 2025년 7월 세 번째 매각도 사겠다는 곳이 없었어요.</li>
-</ul>
-
-<details><summary>숫자는 이렇게 계산했어요</summary>
-<p>화면에 놓인 건물의 바닥 면적에 아래 값을 곱했어요. 제가 정한 가정이라 안끼리 비교할 때만 쓰세요. 전문 교통 조사나 사업성 분석이 아니에요.</p>
-<ul id="rates"></ul>
-<p>차로 오는 사람은 지하철이 없으면 60%, 있으면 45%로 봤어요. 차 한 대에 1.5명이 타고, 지하철이 있으면 25%가 지하철로 온다고 봤어요. 건물이 없는 땅은 100㎡마다 하루 3명이 찾는다고 봤어요.</p>
-<p>말발굽 안쪽 경계와 B2 경계는 위성사진과 면적을 보고 그렸어요. 높이 자료가 없는 건물은 종류에 맞춰 짐작했어요. 최근 지은 건물은 빠졌을 수 있어요.</p></details>
+<label class="set" for="rail"><span>지하철 연장선이 생긴다면</span><input type="checkbox" role="switch" id="rail" checked></label></div>
+<a id="more" href="#notes">추천과 지하철 소식, 땅 정보 보기</a>
+</div>
+</section>
+<section id="notes">
+<div class="two"><div><h2>추천은 생활 중심이에요</h2></div><div><p>2020년 기사부터 주민들은 큰 마트 같은 생활시설이 없어 불편하다고 했어요. B1·B2 계획에서도 학원과 의원을 허용했어요.</p><p>다만 네 안 중 차가 많이 몰리는 편이라 주차와 도로 대책이 함께 필요해요.</p></div></div>
+<div class="two"><div><h2>지하철은 아직 확정이 아니에요</h2><p>인천 1호선을 1.74km 늘리고 역 2곳을 새로 만드는 계획이에요. 목표는 2034년 개통이에요.</p><p class="dim">새 역 위치와 지나는 길은 발표된 자료가 없어요. 모형의 노선은 길이와 도로 모양에 맞춰 그린 예상이에요.</p></div>
+<div><div class="ln"><div><i></i>송도달빛축제공원역<small>지금 종점</small></div><div><i></i>새 역 1<small>위치는 예상</small></div><div><i></i>새 역 2<small>미송중 근처</small></div></div>
+<div class="bc"><strong>경제성 (1보다 커야 이득이 비용보다 커요)</strong><span>인천시 계산</span><div><u style="width:90%"></u></div><b>0.9</b><span>1차 점검</span><div><u class="m" style="width:30%"></u></div><b>약 0.3</b></div>
+<div class="bc"><strong>사업비</strong><span>인천시 계산</span><div><u style="width:84%"></u></div><b>4,193억</b><span>1차 점검</span><div><u class="m" style="width:94.5%"></u></div><b>4,726억</b></div>
+<p class="dim">2026년 6월 보도 기준이에요. 2026년 12월에 찾아봤지만 최종 결과 기사는 못 찾았어요.</p></div></div>
+<div class="two"><div><h2>세 땅은 아직 쓸 곳이 안 정해졌어요</h2><p>합치면 약 21만㎡, 축구장 29개쯤 되는 크기예요.</p></div><div>
+<div class="lot"><h3>R2</h3><p><b>약 15만 8,906㎡, 인천도시공사 땅</b><br>2025년 9월 개발안이 부결됐고, 2026년 1월에는 공모를 다시 준비한다고 나왔어요.</p></div>
+<div class="lot"><h3>B1</h3><p><b>약 3만 2,270㎡</b><br>작은 오피스텔은 1천 실까지만 지을 수 있어요.</p></div>
+<div class="lot"><h3>B2</h3><p><b>약 1만 9,194㎡</b><br>오피스텔은 지을 수 없어요. 임시 주민센터 건물이 있어요.</p></div>
+<p class="dim">B1·B2는 2025년 7월 세 번째 매각도 사겠다는 곳이 없었어요.</p></div></div>
+<div class="two"><div><h2>숫자는 참고용이에요</h2><p>제가 정한 가정으로 계산했어요. 안끼리 비교할 때만 쓰세요. 전문 교통 조사나 사업성 분석이 아니에요.</p></div><div>
+<details><summary>계산 방법</summary><div><p>모형에 놓인 건물의 바닥 면적에 아래 값을 곱했어요.</p><ul id="rates"></ul><p>차로 오는 사람은 지하철이 없으면 60%, 있으면 45%로 봤어요. 차 한 대에 1.5명이 타고, 지하철이 있으면 25%가 지하철로 온다고 봤어요. 건물이 없는 땅은 100㎡마다 하루 3명이 찾는다고 봤어요.</p></div></details>
+<details><summary>모형에서 짐작한 부분</summary><p>말발굽 안쪽 경계와 B2 경계는 위성사진과 면적을 보고 그렸어요. 높이 자료가 없는 건물은 종류에 맞춰 짐작했어요. 공원의 나무와 건물 창문은 장식이고, 최근 지은 건물은 빠졌을 수 있어요.</p></details>
 <details><summary>출처</summary><ul>
 <li><a href="https://www.kmib.co.kr/article/view.asp?arcid=0030032823">국민일보, 지하철 경제성 (2026.6)</a></li>
 <li><a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000012325069">인천시, 연장 사업 개요 (2025.4)</a></li>
 <li><a href="https://www.kyeonggi.com/article/20260112580462">경기일보, R2 공모 준비 (2026.1)</a></li>
 <li><a href="https://v.daum.net/v/20250930030524365">동아일보, R2 개발안 부결 (2025.9)</a></li>
 <li><a href="https://v.daum.net/v/QUcJCKo9vR">기호일보, B1·B2 매각 (2025.7)</a></li>
-<li><a href="https://www.kihoilbo.co.kr/news/articleView.html?idxno=846296">기호일보, 주민 요구 (2020.1)</a></li>
-</ul></details>
-</aside></main>
+<li><a href="https://www.kihoilbo.co.kr/news/articleView.html?idxno=1085695">기호일보, B2 주민센터 (2024.4)</a></li>
+<li><a href="https://www.kihoilbo.co.kr/news/articleView.html?idxno=846296">기호일보, 주민 요구 (2020.1)</a></li></ul></details></div></div>
+</section>
+</main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
-<script src="data.js"></script><script src="model.js"></script><script src="app.js"></script>
+<script src="data.js?3"></script><script src="model.js?3"></script><script src="app.js?3"></script>
 </body></html>
