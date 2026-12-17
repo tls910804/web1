@@ -1,7 +1,7 @@
 // 실행: node --experimental-strip-types --test src/policy.test.ts
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { POLICY, dayKey, fixPrompt, invalid, invalidFix, overLimit, systemPrompt, type ReactBody } from './policy.ts';
+import { POLICY, cleanWords, dayKey, fixPrompt, invalid, invalidFix, invalidSuggest, invalidTrans, overLimit, suggestPrompt, systemPrompt, transPrompt, type ReactBody } from './policy.ts';
 
 const ok: ReactBody = {
   device: 'abc-123',
@@ -55,4 +55,27 @@ test('캐릭터: 성격·변수·목소리는 모양만 맞으면 통과하고 �
   assert.equal(invalid({ ...p, scene: { ...p.scene, persona: 'a'.repeat(601) } }), 'persona');
   assert.match(systemPrompt(p), /laid-back barista[\s\S]*no iced americano/);
   assert.doesNotMatch(systemPrompt({ ...p, next: '' }), /surprise/); // 마지막 인사 때는 변수 없음
+});
+test('번역 요청: 글·두 언어가 맞아야 통과, 한도는 따로', () => {
+  const t = { device: 'abc-123', lang: 'ko', learn: 'en', text: '얼음 많이 넣어 주세요' };
+  assert.equal(invalidTrans(t), null);
+  assert.equal(invalidTrans({ ...t, text: '가'.repeat(POLICY.maxTextChars + 1) }), 'text');
+  assert.equal(invalidTrans({ ...t, learn: 'ko' }), 'lang');
+  assert.equal(invalidTrans({ ...t, lang: undefined }), 'lang');
+  assert.equal(invalidTrans({ ...t, last: 5 }), 'last');
+  assert.match(transPrompt(t), /Never answer/);
+  assert.doesNotMatch(transPrompt(t), /reply in a chat/); // 번역 모드는 앞 대화와 상관없이
+  assert.match(transPrompt({ ...t, last: 'Anything else?' }), /Anything else\?/);
+  const n = { device: POLICY.perDevicePerDay, ip: 0, all: 0 };
+  assert.equal(overLimit(n, true), false);
+  assert.equal(overLimit({ ...n, device: POLICY.helpPerDevicePerDay }, true), true);
+  assert.equal(overLimit({ ...n, all: POLICY.globalPerDay }, true), true);
+});
+test('할 말 추천 요청과 단어 정리', () => {
+  const { next: _n, said: _s, ...rest } = ok;
+  assert.equal(invalidSuggest(rest), null);
+  assert.equal(invalidSuggest(null), 'body');
+  assert.match(suggestPrompt({ ...rest, lang: 'ja' }), /Japanese translation/);
+  assert.deepEqual(cleanWords([{ w: ' extra ', m: '더' }, { w: 1 }, null, { w: 'a', m: '' }]), [{ w: 'extra', m: '더' }]);
+  assert.deepEqual(cleanWords('x'), []);
 });

@@ -1,4 +1,6 @@
-import { POLICY, dayKey, fixPrompt, invalid, invalidFix, overLimit, systemPrompt, type Fix, type FixBody, type ReactBody } from './policy';
+import { POLICY, cleanWords, dayKey, fixPrompt, invalid, invalidFix, invalidSuggest, invalidTrans, overLimit, suggestPrompt, systemPrompt, transPrompt, type Fix, type FixBody, type ReactBody, type TransBody } from './policy';
+
+const CHECK: Record<string, (b: unknown) => string | null> = { '/react': invalid, '/fix': invalidFix, '/translate': invalidTrans, '/suggest': invalidSuggest };
 
 export interface Env {
   GOOGLE_TTS_KEY: string; // wrangler secret put GOOGLE_TTS_KEY (Text-to-Speech API만 쓰게 제한한 키)
@@ -22,34 +24,50 @@ export default {
       return new Response(null, { headers: { 'access-control-allow-origin': origin, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'origin' } });
     }
     const path = new URL(req.url).pathname;
-    if (req.method !== 'POST' || (path !== '/react' && path !== '/fix')) return json({ error: 'not_found' }, 404, origin);
+    if (req.method !== 'POST' || !Object.hasOwn(CHECK, path)) return json({ error: 'not_found' }, 404, origin);
 
-    const body = (await req.json().catch(() => null)) as (ReactBody & FixBody) | null;
-    const bad = path === '/fix' ? invalidFix(body) : invalid(body);
+    const body = (await req.json().catch(() => null)) as (ReactBody & FixBody & TransBody) | null;
+    const bad = CHECK[path](body);
     if (bad || !body) return json({ error: 'bad_request', field: bad }, 400, origin);
 
     // shortcut: KV 횟수 세기는 동시에 몰리면 몇 번 더 통과할 수 있어요. 사용자가 많아지면 Durable Object나 DB로 바꿔요
-    // 첨삭도 AI 대답 1번으로 같은 한도에서 세요
+    // 첨삭도 AI 대답 1번으로 같은 한도에서 세요. 번역·추천(help)은 따로 세지만 전체 한도는 같이 써요
+    const help = path === '/translate' || path === '/suggest';
     const ip = req.headers.get('cf-connecting-ip') || 'none';
-    const keys = { device: dayKey('d', body.device), ip: dayKey('ip', ip), all: dayKey('all', 'all') };
+    const keys = { device: dayKey(help ? 'hd' : 'd', body.device), ip: dayKey(help ? 'hip' : 'ip', ip), all: dayKey('all', 'all') };
     const [d, i, a] = await Promise.all([keys.device, keys.ip, keys.all].map((k) => env.LIMITS.get(k)));
     const n = { device: Number(d) || 0, ip: Number(i) || 0, all: Number(a) || 0 };
-    if (overLimit(n)) return json({ error: 'limit' }, 429, origin);
+    if (overLimit(n, help)) return json({ error: 'limit' }, 429, origin);
     // 횟수는 AI 대답이 성공했을 때만 센다 (AI 장애로 하루 한도가 헛되이 줄지 않게)
     const ttl = { expirationTtl: 60 * 60 * 26 };
     const count = () => Promise.all([env.LIMITS.put(keys.device, String(n.device + 1), ttl), env.LIMITS.put(keys.ip, String(n.ip + 1), ttl), env.LIMITS.put(keys.all, String(n.all + 1), ttl)]);
-    const left = POLICY.perDevicePerDay - n.device - 1;
-    const talk = `${body.history.map((l) => `${l.who === 'ai' ? (path === '/fix' ? body.scene.who : 'You') : 'Learner'}: ${l.en}`).join('\n')}`;
+    const left = (help ? POLICY.helpPerDevicePerDay : POLICY.perDevicePerDay) - n.device - 1;
+    const cut = (v: unknown, m: number) => (typeof v === 'string' ? v.slice(0, m) : '');
+    const talk = `${(body.history ?? []).map((l) => `${l.who === 'ai' ? (path === '/react' ? 'You' : body.scene.who) : 'Learner'}: ${l.en}`).join('\n')}`;
 
     try {
+      if (path === '/translate') {
+        const out = await gemini<{ from?: string; text?: string; words?: unknown }>(env, transPrompt(body), `Text to translate: ${JSON.stringify(body.text)}`, TRANS_SCHEMA, POLICY.transMaxTokens);
+        if ('error' in out) return json(out, 502, origin);
+        if (!out.text) return json({ error: 'no_reply' }, 502, origin);
+        await count();
+        return json({ from: out.from === 'learn' ? 'learn' : 'native', text: cut(out.text, 1500), words: cleanWords(out.words), left }, 200, origin);
+      }
+      if (path === '/suggest') {
+        const out = await gemini<{ items?: { en?: string; tr?: string }[] }>(env, suggestPrompt(body), `Chat so far:\n${talk}`, SUGGEST_SCHEMA, POLICY.maxTokens);
+        if ('error' in out) return json(out, 502, origin);
+        const items = (Array.isArray(out.items) ? out.items : []).filter((x) => x?.en).slice(0, 2).map((x) => ({ en: cut(x.en, 160), tr: cut(x.tr, 160) }));
+        if (!items.length) return json({ error: 'no_reply' }, 502, origin);
+        await count();
+        return json({ items, left }, 200, origin);
+      }
       if (path === '/fix') {
         const out = await gemini<Fix>(env, fixPrompt(body), `Chat so far:\n${talk}\n\nLearner's message to give feedback on: ${JSON.stringify(body.said)}`, FIX_SCHEMA, POLICY.fixMaxTokens);
         if ('error' in out) return json(out, 502, origin);
         if (!out.better) return json({ error: 'no_reply' }, 502, origin);
         await count();
-        const cut = (v: unknown, m: number) => (typeof v === 'string' ? v.slice(0, m) : '');
         const changed = Array.isArray(out.changed) ? out.changed.filter((w) => typeof w === 'string' && w).slice(0, 6).map((w) => w.slice(0, 40)) : [];
-        return json({ good: cut(out.good, 200), better: cut(out.better, 200), changed, why: cut(out.why, 300), tr: cut(out.tr, 200), heard: cut(out.heard, 40), meant: cut(out.meant, 40), left }, 200, origin);
+        return json({ good: cut(out.good, 200), better: cut(out.better, 200), changed, why: cut(out.why, 300), tr: cut(out.tr, 200), heard: cut(out.heard, 40), meant: cut(out.meant, 40), words: cleanWords(out.words), left }, 200, origin);
       }
       const out = await gemini<{ en?: string; ko?: string }>(env, systemPrompt(body), `Call so far:\n${talk}\n\nLearner just said: ${JSON.stringify(body.said)}`, REACT_SCHEMA, POLICY.maxTokens);
       if ('error' in out) return json(out, 502, origin);
@@ -68,10 +86,13 @@ export default {
 };
 
 const REACT_SCHEMA = { type: 'OBJECT', properties: { en: { type: 'STRING' }, ko: { type: 'STRING' } }, required: ['en', 'ko'] };
+const WORDS = { type: 'ARRAY', items: { type: 'OBJECT', properties: { w: { type: 'STRING' }, m: { type: 'STRING' } }, required: ['w', 'm'] } };
+const TRANS_SCHEMA = { type: 'OBJECT', properties: { from: { type: 'STRING', enum: ['native', 'learn'] }, text: { type: 'STRING' }, words: WORDS }, required: ['from', 'text', 'words'] };
+const SUGGEST_SCHEMA = { type: 'OBJECT', properties: { items: { type: 'ARRAY', items: { type: 'OBJECT', properties: { en: { type: 'STRING' }, tr: { type: 'STRING' } }, required: ['en', 'tr'] } } }, required: ['items'] };
 const FIX_SCHEMA = {
   type: 'OBJECT',
-  properties: { good: { type: 'STRING' }, better: { type: 'STRING' }, changed: { type: 'ARRAY', items: { type: 'STRING' } }, why: { type: 'STRING' }, tr: { type: 'STRING' }, heard: { type: 'STRING' }, meant: { type: 'STRING' } },
-  required: ['good', 'better', 'changed', 'why', 'tr', 'heard', 'meant'],
+  properties: { good: { type: 'STRING' }, better: { type: 'STRING' }, changed: { type: 'ARRAY', items: { type: 'STRING' } }, why: { type: 'STRING' }, tr: { type: 'STRING' }, heard: { type: 'STRING' }, meant: { type: 'STRING' }, words: WORDS },
+  required: ['good', 'better', 'changed', 'why', 'tr', 'heard', 'meant', 'words'],
 };
 
 /** Gemini에 JSON으로 물어봐요. 실패하면 { error } */
