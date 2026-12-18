@@ -20,7 +20,6 @@ import READINGS from '../data/readings.json';
 const READ = READINGS as Record<string, string>;
 import type { Card } from '../types';
 
-const SIZE = 10;
 // shortcut: 음성이 끝나는 시점을 알 수 없어 글자 수로 어림잡는다. 오디오 종료 이벤트를 받게 되면 바꾼다
 const talkMs = (c: Card) => Math.max(1600, sentence(c).length * 75);
 const nextMs = (c: Card) => talkMs(c) + 2200;
@@ -30,23 +29,24 @@ const hush = () => { stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
 /** alt: 정답은 아니지만 같은 뜻의 다른 표현을 써서 맞은 걸로 친 경우 */
 type Res = { card: Card; ok: boolean; alt?: boolean };
 
-/** 자동 공부: 한 번 듣기 → 빈칸 채우기 → 결과(저절로 다음), 10문장씩 */
+/** 자동 공부: 한 번 듣기 → 빈칸 채우기 → 결과(저절로 다음). 그만할 때까지 끝없이 이어져요 */
 export function Study() {
   const { state, set } = useStore();
   const { study, go, setIndex, speak } = useUi();
   const { findSaved, toggleSave } = useActions();
-  const [start, setStart] = useState(0);
   const [i, setI] = useState(0);
   const [phase, setPhase] = useState<'blank' | 'result' | 'done'>('blank');
   const [paused, setPaused] = useState(false);
   const [round, setRound] = useState(0); // 이어서 하기를 누르면 그 단계를 처음부터
   const [res, setRes] = useState<Res[]>([]);
-  const chunk = useMemo(() => study?.queue.slice(start, start + SIZE) ?? [], [study, start]);
-  const c = chunk[i];
+  const queue = study?.queue ?? [];
+  const c = queue[i];
+  const endless = !study?.back; // 둘러보기에서 온 공부. 이야기에서 온 공부는 그 이야기 문장까지만
+  const answered = !!c && res.some((r) => r.card.id === c.id);
 
   const next = () => {
     hush();
-    if (i + 1 < chunk.length) { setI(i + 1); setPhase('blank'); } else setPhase('done');
+    if (i + 1 < queue.length) { setI(i + 1); setPhase('blank'); } else setPhase('done');
   };
 
   // 빈칸을 만들 수 없는 카드는 바로 결과로
@@ -60,29 +60,30 @@ export function Study() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [c?.id, phase, paused, round]);
 
-  if (!study || (!c && phase !== 'done')) return <section className="screen glow" />;
+  if (!study || !c) return <section className="screen glow" />;
 
   const exit = () => {
     hush();
-    const seen = phase === 'done' ? chunk[chunk.length - 1] : c;
-    const at = seen ? study.feedIds.indexOf(seen.id) : -1;
-    if (at >= 0) setIndex(Math.min(at + 1, study.feedIds.length - 1));
+    const at = study.feedIds.indexOf(c.id);
+    if (at >= 0) setIndex(Math.min(answered ? at + 1 : at, study.feedIds.length - 1));
     go(study.back ?? 'feed');
   };
+  // 그만할 때: 한 문장이라도 했으면 한 문장들을 보여 주고, 아니면 바로 나가요
+  const stop = () => { if (!res.length) return exit(); hush(); setPaused(false); setPhase('done'); };
 
   if (phase === 'done') {
     const okN = res.filter((r) => r.ok).length, all = okN === res.length && res.length > 0;
-    const more = study.queue.length > start + SIZE;
+    const more = !answered || i + 1 < queue.length;
     return (
       <section className="screen st-done">
         <Confetti gold={all} />
         <div className="st-done-body">
           <div className={`st-big${all ? ' gold' : ''}`}><Icon name="check" /></div>
-          <h2>{all ? tt('전부 맞혔어요!') : tt('{n}문장 끝!', { n: chunk.length })}</h2>
+          <h2>{all ? tt('전부 맞혔어요!') : tt('{n}문장 끝!', { n: res.length })}</h2>
           <p className="st-sum">{tt('빈칸 맞힘 {a} / {b}', { a: okN, b: res.length })}{streakOf(state.log) > 0 ? ` · ${tt('연속 {n}일', { n: streakOf(state.log) })}` : ''}</p>
           <b className="st-lbl">{tt('담고 싶은 문장만 눌러요')}</b>
           <div className="st-list">
-            {chunk.map((x) => {
+            {res.map(({ card: x }) => {
               const on = !!findSaved('s', x);
               return (
                 <div className="st-row" key={x.id}>
@@ -94,7 +95,7 @@ export function Study() {
           </div>
         </div>
         <div className="foot">
-          {more && <Button kind="dark" style={{ minHeight: 52, background: 'var(--blue)', color: '#fff' }} onClick={() => { setStart(start + SIZE); setI(0); setRes([]); setPhase('blank'); }}>{tt('다음 {n}문장', { n: SIZE })}</Button>}
+          {more && <Button kind="dark" style={{ minHeight: 52, background: 'var(--blue)', color: '#fff' }} onClick={() => { if (answered) setI(i + 1); setPhase('blank'); }}>{tt('이어서 공부하기')}</Button>}
           <Button kind="link" onClick={exit}>{tt('그만하기')}</Button>
         </div>
       </section>
@@ -110,15 +111,15 @@ export function Study() {
   return (
     <section className={`screen study${result ? ' ' + result : ''}`}>
       <div className="st-top">
-        <button className="ib" aria-label={tt('자동 공부 그만두기')} onClick={exit}><Icon name="close" /></button>
-        {/* 문장마다 한 칸: 맞힘 초록, 놓침 노랑, 지금 파랑 */}
-        <div className="st-dots" role="progressbar" aria-valuenow={i + 1} aria-valuemax={chunk.length}>
-          {chunk.map((x, k) => {
+        <button className="ib" aria-label={tt('자동 공부 그만두기')} onClick={stop}><Icon name="close" /></button>
+        {/* 끝이 없는 공부는 몇 문장째인지만, 끝이 있으면 문장마다 한 칸 */}
+        {endless ? <b className="st-nth">{tt('{n}문장째', { n: i + 1 })}</b> : <><div className="st-dots" role="progressbar" aria-valuenow={i + 1} aria-valuemax={queue.length}>
+          {queue.map((x, k) => {
             const r = res.find((y) => y.card.id === x.id);
             return <i key={x.id} className={r ? (r.ok ? 'ok' : 'no') : k === i ? 'now' : ''} />;
           })}
         </div>
-        <span className="st-cnt"><b>{i + 1}</b> / {chunk.length}</span>
+        <span className="st-cnt"><b>{i + 1}</b> / {queue.length}</span></>}
         <button className="ib" aria-label={tt('멈추기')} onClick={() => { hush(); setPaused(true); }}><Icon name="pause" /></button>
       </div>
 
@@ -137,7 +138,7 @@ export function Study() {
             <p><KoLine card={c} native={state.native} /></p>
           </div>
           {phase === 'blank'
-            ? <Blank key={c.id} card={c} onEnd={(ok, alt) => { if (ok) ding(); set((s) => ({ quiz: markQuiz(s.quiz, c.id, ok) })); setRes((r) => [...r, { card: c, ok, alt }]); setTimeout(() => setPhase('result'), ok ? 450 : 200); }} />
+            ? <Blank key={c.id} card={c} onEnd={(ok, alt) => { if (ok) ding(); set((s) => ({ quiz: markQuiz(s.quiz, c.id, ok), ...(endless && { studyAt: { id: queue.slice(i + 1).find((x) => x.key.length)?.id ?? '', n: s.studyAt.id === c.id ? s.studyAt.n + 1 : 1 } }) })); setRes((r) => [...r, { card: c, ok, alt }]); setTimeout(() => setPhase((p) => (p === 'blank' ? 'result' : p)), ok ? 450 : 200); }} />
             : (
               <div className="st-en">
                 <p className="st-s" lang={langTag(c.lang)}>{c.words.map((w, k) => <span key={k} className={c.key.includes(k) ? 'key' : ''}>{w}{NO_SPACE[c.lang] ? '' : ' '}</span>)}</p>
@@ -165,9 +166,9 @@ export function Study() {
         <Dim className="st-pause" onClick={() => { setPaused(false); setRound((r) => r + 1); }}>
           <div className="sheet-in" onClick={(e) => e.stopPropagation()}>
             <b>{tt('멈췄어요')}</b>
-            <small>{tt('{a} / {b} · 지금까지 {n}개 맞혔어요', { a: i + 1, b: chunk.length, n: res.filter((r) => r.ok).length })}</small>
+            {res.length > 0 && <small>{tt('{a}문장 중 {n}개 맞혔어요', { a: res.length, n: res.filter((r) => r.ok).length })}</small>}
             <Button kind="dark" style={{ minHeight: 52, background: 'var(--blue)', color: '#fff' }} onClick={() => { setPaused(false); setRound((r) => r + 1); }}>{tt('이어서 하기')}</Button>
-            <Button kind="link" onClick={exit}>{tt('그만하기')}</Button>
+            <Button kind="link" onClick={stop}>{tt('그만하기')}</Button>
           </div>
         </Dim>
       )}
@@ -245,7 +246,7 @@ function Blank({ card: c, onEnd }: { card: Card; onEnd: (ok: boolean, alt?: bool
 }
 
 function Confetti({ gold }: { gold: boolean }) {
-  const cols = gold ? ['#2563eb', '#93b4ff', '#22262b'] : ['#2563eb', '#93b4ff', '#22262b', '#c9ccd1']; // 흑백 + 파랑 하나
+  const cols = gold ? ['#0084fe', '#8cc8ff', '#22262b'] : ['#0084fe', '#8cc8ff', '#22262b', '#c9ccd1']; // 흑백 + 파랑 하나
   const bits = useMemo(() => Array.from({ length: gold ? 90 : 60 }, (_, k) => ({
     left: Math.random() * 100, delay: Math.random() * 0.35, dur: 1 + Math.random() * 0.8, rot: Math.random() * 360, c: cols[k % cols.length], round: k % 3 === 0,
   })), [gold]); // eslint-disable-line react-hooks/exhaustive-deps

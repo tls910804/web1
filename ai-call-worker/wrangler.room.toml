@@ -1,0 +1,18 @@
+# 그룹방 서버 (AI 서버와 따로). 시험: npm run room / 배포: npx wrangler deploy -c wrangler.room.toml
+name = "langshort-room"
+main = "src/room.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://langshorts.com,https://www.langshorts.com"
+
+[[durable_objects.bindings]]
+name = "LOBBY"
+class_name = "Lobby"
+[[durable_objects.bindings]]
+name = "ROOM"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Lobby", "Room"]

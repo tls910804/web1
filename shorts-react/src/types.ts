@@ -85,6 +85,8 @@ export interface AppState {
   /** 무료 새 단어 사용량 (lib/vocab.ts freeLeft) */
   vocabFree: { n: number };
   vocabRun: { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[]; knewIt?: number[]; newly?: number[] };
+  /** 문장 묶음 공부를 멈춘 곳: 다음에 할 카드와 지금까지 한 문장 수. id가 ''이면 없음 */
+  studyAt: { id: string; n: number };
   /** 카드별 퀴즈·공부 결과 (lib/quiz.ts) */
   quiz: Record<string, { ok: number; no: number; t: number; last: 0 | 1 }>;
 }

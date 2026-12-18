@@ -6,7 +6,9 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "test": "node --experimental-strip-types --test src/policy.test.ts",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "room": "wrangler dev -c wrangler.room.toml --port 8789 --var ALLOWED_ORIGINS:http://localhost:5181,http://localhost:5175,http://localhost:5176",
+    "test:room": "node test/room.mjs"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261114.1",

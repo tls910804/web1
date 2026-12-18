@@ -24,7 +24,7 @@ export function Seg({ mode, onMode }: { mode: Mode; onMode: (m: Mode) => void })
 
 export const Send = () => <svg className="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 export const Dots = () => <span className="ct-dots" aria-hidden="true"><i /><i /><i /></span>;
-/** 펼쳐지며 나타나는 자리 (예시 움직임에서 켜고 꺼요) */
+/** 펼쳐지며 나타나는 자리 */
 export const Rise = ({ on, className = '', children }: { on: boolean; className?: string; children: ReactNode }) => <div className={`ct-r ${className}${on ? ' on' : ''}`}><div>{children}</div></div>;
 
 export function Hear({ text, lang }: { text: string; lang: string }) {
@@ -98,9 +98,9 @@ type Mic = ReturnType<typeof useMic>;
 export const MicWarn = ({ err }: { err: string }) => (err ? <div className="ct-card ct-xwarn" role="alert"><b>{micMsg(err)[0]}</b><p>{micMsg(err)[1]}</p></div> : null);
 
 /** 아래 입력칸. 글을 쓰면 마이크 자리가 보내기로 바뀌어요 */
-export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, busy, extra, inputRef, onFocus, onBlur, pressed }: {
+export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, busy, extra, inputRef, onFocus, onBlur }: {
   value: string; onChange: (v: string) => void; onSend: () => void; placeholder: string; mic: Mic; max: number; lang?: string; busy: boolean;
-  extra?: ReactNode; inputRef?: Ref<HTMLInputElement>; onFocus?: () => void; onBlur?: () => void; pressed?: boolean;
+  extra?: ReactNode; inputRef?: Ref<HTMLInputElement>; onFocus?: () => void; onBlur?: () => void;
 }) {
   const has = !!value.trim();
   return (
@@ -111,7 +111,7 @@ export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, bus
           : <input ref={inputRef} value={value} maxLength={max} onChange={(e) => { mic.setNote(''); onChange(e.target.value); }} onFocus={onFocus} onBlur={onBlur} placeholder={placeholder} aria-label={placeholder} lang={lang} autoComplete="off" enterKeyHint="send" />}
         {mic.listening ? <button type="button" className="txt" onClick={mic.cancel}>{tt('취소')}</button> : extra}
         {has && !mic.listening
-          ? <button type="submit" className={`ct-xsend${pressed ? ' ct-tap' : ''}`} aria-label={tt('보내기')} disabled={busy}><Send /></button>
+          ? <button type="submit" className="ct-xsend" aria-label={tt('보내기')} disabled={busy}><Send /></button>
           : <button type="button" className={`mic${mic.listening ? ' on' : ''}`} aria-label={mic.listening ? tt('보내기') : tt('말하기')} disabled={busy || !Recognition}
               onPointerDown={mic.down} onPointerUp={mic.up} onPointerCancel={mic.cancel} onContextMenu={(e) => e.preventDefault()}><Icon name="mic" /></button>}
       </div>

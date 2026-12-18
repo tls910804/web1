@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { tt, uiLang } from '../i18n';
+import { Avatar } from '../components/Avatar';
 import { Icon } from '../components/Icon';
 import { playSrc } from '../lib/audio';
 import { aiFix, aiLimited, aiOn, aiReact, aiSuggest, aiTranslate, type Word } from '../lib/callAi';
@@ -8,7 +9,7 @@ import { needsEnglish } from '../lib/native';
 import { useActions } from '../lib/useActions';
 import { useUi } from '../ui';
 import { closeness, hush, ko, Marked } from './Call';
-import { DemoCap, DemoTalk, DEMO_SUG, useDemo } from './ChatDemo';
+import { Demo } from './ChatDemo';
 import { Dots, Foot, Hear, MicWarn, Rise, SaveSentence, Seg, Send, useMic, Words, type Mode } from './ChatParts';
 
 // 대본이 끝나도 대화는 이어져요. 그때 AI에게 주는 안내
@@ -26,7 +27,7 @@ const Changed = ({ text, words }: { text: string; words: string[] }) => {
 const plain = (s: string) => s.trim().toLowerCase().replace(/[.!?]$/, '');
 type Draft = { src: string; r: { text: string; words: Word[] } | 'wait' | null };
 
-/** AI와 대화. 말할 때마다 이 기기에 저장해서 다음에 그대로 이어져요. example: 처음 온 사람이면 움직이는 예시를 먼저 보여 줘요 */
+/** AI와 대화. 말할 때마다 이 기기에 저장해서 다음에 그대로 이어져요. example: 처음 온 사람이면 짧은 예시를 가운데에 보여 줘요 */
 export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; example: boolean; greet: boolean; onBack: () => void; onMode: (m: Mode) => void }) {
   const { speak } = useUi();
   const { logAct } = useActions();
@@ -47,7 +48,6 @@ export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; exa
   const input = useRef<HTMLInputElement>(null);
   const native = uiLang();
   const demo = example && !old && msgs.length === 1 && !focus && !used && !text && !draft && native !== 'en';
-  const d = useDemo(demo);
   const mic = useMic('en', (t) => write(t, 'said'));
   const last = [...msgs].reverse().find((m) => m.who === 'ai')!;
   const history = (n = msgs.length) => msgs.slice(0, n).map((l) => ({ who: l.who, en: l.en }));
@@ -58,7 +58,7 @@ export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; exa
     return () => { alive.current = false; };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (msgs.some((m) => m.who === 'me')) putSaved({ id: p.id, msgs, k }); }, [msgs, k, p.id]);
-  // 새 말이 오면 맨 아래로. 예시는 높이가 서서히 자라서 매 화면마다 따라가요
+  // 새 말이 오면 맨 아래로
   useEffect(() => {
     const down = () => box.current?.scrollTo({ top: box.current.scrollHeight, behavior: 'smooth' });
     down();
@@ -66,13 +66,6 @@ export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; exa
     return () => clearTimeout(t);
   }, [msgs.length, draft, sug, wait]);
   useEffect(() => { if (open !== null) box.current?.querySelector('.me:not(.ct-r)>.ct-card.fix')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, [open, fixing]);
-  useEffect(() => {
-    if (!demo) return;
-    let id = 0, t0 = performance.now();
-    const f = (t: number) => { const el = box.current; if (el) { const g = el.scrollHeight - el.clientHeight - el.scrollTop; if (g > 0.5) el.scrollTop += Math.max(1, g * (1 - Math.exp((t0 - t) / 110))); } t0 = t; id = requestAnimationFrame(f); };
-    id = requestAnimationFrame(f);
-    return () => { cancelAnimationFrame(id); box.current?.scrollTo({ top: 0 }); };
-  }, [demo]);
   // 한동안 안 쓰면 할 말을 추천
   useEffect(() => {
     if (demo || wait || text || draft || sug || mic.listening || idled.current === msgs.length) return;
@@ -153,16 +146,15 @@ export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; exa
     );
   };
 
-  const face = <span className="ct-face" style={{ background: `linear-gradient(${p.colors[0]}, ${p.colors[1]})` }} aria-hidden="true">{p.who[0]}</span>;
-  const list = demo ? (d.sg ? DEMO_SUG() : null) : sug;
+  const face = <Avatar id={p.id} className="ct-face" />;
   return (
     <section className="screen ct ct-talk">
       <header className="ct-head">
         <button aria-label={tt('뒤로')} onClick={() => { hush(); onBack(); }}><Icon name="back" /></button>
         <Seg mode="talk" onMode={(m) => { hush(); onMode(m); }} /><span />
       </header>
-      {demo ? <DemoCap at={d.cap} /> : <p className="ct-who">{p.who} · {tt(p.title)}</p>}
-      <div className={`ct-body${demo && d.fade ? ' fade' : ''}`} ref={box} aria-live={demo ? 'off' : 'polite'}>
+      <p className="ct-who">{p.who} · {tt(p.title)}</p>
+      <div className="ct-body" ref={box} aria-live="polite">
         {msgs.map((m, i) => m.who === 'ai' ? (
           <div key={i} className="ai">
             {face}
@@ -174,7 +166,7 @@ export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; exa
             {m.how !== 'picked' && (open === i ? fixCard(m, i) : <button className={`ct-chip${i === msgs.length - 2 || m.fix ? '' : ' quiet'}`} onClick={() => askFix(i)}><Icon name="pencil" />{m.fix ? tt('첨삭 보기') : tt('첨삭하기')}</button>)}
           </div>
         ))}
-        {demo && <DemoTalk d={d} face={face} />}
+        {demo && <Demo />}
         {wait && <div className="ai">{face}<div className="bub" role="status" aria-label={tt('답을 쓰는 중')}><Dots /></div></div>}
         {draft && <>
           <div className="me"><div className="bub native" lang={native}>{draft.src}</div></div>
@@ -189,20 +181,20 @@ export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; exa
         </>}
         <MicWarn err={mic.err} />
       </div>
-      <Rise on={!!list} className="ct-xsg">
+      <Rise on={!!sug} className="ct-xsg">
         <div className="ct-card">
           <small className="ct-xhd">{tt('이렇게 말해 보는 건 어때요?')}<button aria-label={tt('닫기')} onClick={() => setSug(null)}><Icon name="close" /></button></small>
-          {list === 'wait' ? <Dots /> : list?.map((s, i) => (
-            <div key={s.en} className={`ct-xop${demo && d.hit && i === 1 ? ' hit' : ''}`}>
+          {sug === 'wait' ? <Dots /> : sug?.map((s) => (
+            <div key={s.en} className="ct-xop">
               <button onClick={() => { setUsed(true); setSug(null); setText(s.en); input.current?.focus(); }}><b lang="en">{s.en}</b>{s.tr && <span>{s.tr}</span>}</button>
               <button aria-label={`${s.en} ${tt('듣기')}`} onClick={() => speak(s.en, 'en')}><Icon name="speak" /></button>
             </div>
           ))}
         </div>
       </Rise>
-      <Foot value={demo ? d.typed : text} onChange={setText} onSend={() => write(text, 'typed')} placeholder={tt('영어로 써 보세요')} lang="en" mic={mic} max={200} busy={wait} inputRef={input} pressed={demo && d.tap === 'send'}
+      <Foot value={text} onChange={setText} onSend={() => write(text, 'typed')} placeholder={tt('영어로 써 보세요')} lang="en" mic={mic} max={200} busy={wait} inputRef={input}
         onFocus={() => setFocus(true)} onBlur={() => setFocus(false)}
-        extra={<button type="button" className={`ct-xhelp${(demo ? d.bulb : sug) ? ' on' : ''}${demo && d.tap === 'bulb' ? ' ct-tap' : ''}`} aria-label={tt('할 말 추천')} aria-expanded={!!sug} disabled={wait} onClick={() => (sug ? setSug(null) : suggest())}><Icon name="bulb" /></button>} />
+        extra={<button type="button" className={`ct-xhelp${sug ? ' on' : ''}`} aria-label={tt('할 말 추천')} aria-expanded={!!sug} disabled={wait} onClick={() => (sug ? setSug(null) : suggest())}><Icon name="bulb" /></button>} />
     </section>
   );
 }

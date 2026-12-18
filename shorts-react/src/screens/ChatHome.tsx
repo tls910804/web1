@@ -1,0 +1,121 @@
+import { useEffect, useState, type ReactNode } from 'react';
+import { ICON } from '../constants';
+import { tt, uiLang } from '../i18n';
+import { Icon } from '../components/Icon';
+import { loadSaved } from '../lib/chat';
+import { lang, langTag } from '../lib/text';
+import { roomOn } from '../lib/room';
+import { useStore } from '../store';
+import { Words } from './ChatParts';
+
+export type Place = 'talk' | 'tr' | 'room';
+type Page = { id: Place; name: string; scenes?: ReactNode[][]; points: [keyof typeof ICON, string][]; go: string }; // scenes가 없으면 번역 예시(Typing), points: 아이콘, 설명(*별표* 안은 파란 포인트 단어)
+const BEAT = 850, REST = 3; // 하나씩 나오는 간격(ms), 다 나온 뒤 쉬는 박자 수
+// 번역 예시: [내 언어로 쓰는 말, 배우는 말로 쓰는 말]. 둘 다 질문이에요(대답하지 않고 번역만 하는 걸 보여 주려고)
+const ASK: Record<string, [string, string]> = {
+  ko: ['몇 시에 문 닫아요?', '여기 앉아도 돼요?'], en: ['What time do you close?', 'Can I sit here?'], ja: ['何時に閉まりますか？', 'ここに座ってもいいですか？'],
+  zh: ['你们几点关门？', '我可以坐这里吗？'], es: ['¿A qué hora cierran?', '¿Puedo sentarme aquí?'], id: ['Tutup jam berapa?', 'Boleh duduk di sini?'], vi: ['Mấy giờ đóng cửa ạ?', 'Tôi ngồi đây được không?'],
+};
+// 위 두 말의 주요 단어: [몇 시, 닫다, 앉다, 여기]. 배우는 말 줄이 단어, 내 언어 줄이 뜻이에요
+const KEY: Record<string, [string, string, string, string]> = {
+  ko: ['몇 시', '문을 닫다', '앉다', '여기'], en: ['what time', 'close', 'sit', 'here'], ja: ['何時', '閉まる', '座る', 'ここ'], zh: ['几点', '关门', '坐', '这里'],
+  es: ['qué hora', 'cerrar', 'sentarse', 'aquí'], id: ['jam berapa', 'tutup', 'duduk', 'di sini'], vi: ['mấy giờ', 'đóng cửa', 'ngồi', 'đây'],
+};
+const TICK = 80, START = 5, THINK = 5, WORDS = 8, HOLD = 46, CLEAR = 4; // 글자 하나 치는 시간(ms)과, 치기 전·번역 전·번역 뒤 단어 전·번역을 보여 주는·지우는 동안 쉬는 칸 수
+
+/** 하나씩 차례로 나타나는 예시. 장면이 다 나오면 잠깐 쉬고 다음 장면으로. 움직임 줄이기면 장면만 바뀌어요 */
+function Motion({ scenes }: { scenes: ReactNode[][] }) {
+  const [still] = useState(() => matchMedia('(prefers-reduced-motion:reduce)').matches);
+  const [[at, n], set] = useState([0, 1]); // 몇 번째 장면의 몇 개까지 나왔는지. 첫 항목(제목)은 처음부터 떠 있어요
+  const lens = scenes.map((x) => x.length).join();
+  useEffect(() => {
+    const len = lens.split(',').map(Number);
+    const t = setInterval(() => set(([s, x]) => (x >= len[s] + REST ? [(s + 1) % len.length, 1] : [s, x + 1])), BEAT);
+    return () => clearInterval(t);
+  }, [lens]);
+  return <>{scenes.map((items, s) => (
+    <div key={s} className={`sc${s === at ? ' on' : ''}`}>{items.map((x, i) => <div key={i} className={`it${!i || (s === at && (still || i < n)) ? ' on' : ''}`}>{x}</div>)}</div>
+  ))}</>;
+}
+
+/** 번역 예시: 같은 카드에 내 언어로 쓰면 배우는 말로, 배우는 말로 쓰면 내 언어로. 카드는 그대로 있고 글과 언어 이름만 바뀌어요 */
+function Typing({ native, learn }: { native: string; learn: string }) {
+  const a = ASK[native] ? native : 'en', b = ASK[learn] && learn !== a ? learn : a === 'en' ? 'ko' : 'en';
+  const [still] = useState(() => matchMedia('(prefers-reduced-motion:reduce)').matches);
+  const [[k, n], set] = useState([0, 0]); // 몇 번째 차례의 몇 칸째인지
+  const at = k % 2, src = [ASK[a][0], ASK[b][1]], out = [ASK[b][0], ASK[a][1]];
+  const len = src[at].length, done = START + len + THINK, end = done + HOLD;
+  useEffect(() => {
+    const t = setInterval(() => set(([x, y]) => (y >= end + CLEAR ? [x + 1, 0] : [x, y + 1])), TICK);
+    return () => clearInterval(t);
+  }, [end]);
+  const typed = still ? len : Math.min(len, Math.max(0, n - START));
+  const from = k === 0 || typed > 1 ? at : 1 - at; // 두 글자쯤 치면 언어를 알아채요
+  const on = (yes: boolean) => (yes ? 'on' : undefined);
+  const names = (top: number) => <div className="nm">{[a, b].map((x, i) => <span key={x} className={on(i === top)}>{tt(lang(x).ko)}</span>)}</div>;
+  return (
+    <div className="sc on">
+      <div className="it on"><p className="cap">{tt('어떤 말로 써도')}<small>{tt('알아서 바꿔 드려요')}</small></p></div>
+      <div className="tx">
+        {names(from)}
+        <div className="src">{src.map((t, i) => {
+          const c = i === at ? typed : t.length;
+          return <span key={i} lang={langTag(i ? b : a)} className={on(i === at && n < end)}>{t.slice(0, c)}<i /><u>{t.slice(c)}</u></span>;
+        })}</div>
+        <hr />
+        {names(1 - from)}
+        <div className="out">{out.map((t, i) => <span key={i} lang={langTag(i ? a : b)} className={on(i === at && n < end && (still || n >= done))}>{t}</span>)}</div>
+        <div className="wd">{[0, 2].map((w, i) => (
+          <div key={w} className={on(i === at && n < end && (still || n >= done + WORDS))}><Words lang={b} words={[w, w + 1].map((x) => ({ w: KEY[b][x], m: KEY[a][x] }))} /></div>
+        ))}</div>
+      </div>
+    </div>
+  );
+}
+
+/** AI 채팅 탭의 첫 화면: 위 탭으로 기능을 고르면 움직이는 예시, 특징, 시작 버튼이 나와요 */
+export function ChatHome({ tab, onTab, onOpen }: { tab: Place; onTab: (p: Place) => void; onOpen: (p: Place) => void }) {
+  const { state } = useStore();
+  const learn = state.learn[0];
+  const pages: Page[] = [
+    { id: 'talk', name: tt('AI 채팅'), go: loadSaved().length ? tt('이어서 대화하기') : tt('바로 대화하기'),
+      scenes: [
+        [
+          <p className="cap">{tt('마음껏 틀려도 괜찮아요')}<small>{tt('첨삭해드려요')}</small></p>,
+          <div className="l"><img className="face" src={`${import.meta.env.BASE_URL}apple-touch-icon.png`} alt="" /><p>What can I get started for you?</p></div>,
+          <div className="r"><p>I want ice americano.</p></div>,
+          <div className="tip"><small><Icon name="pencil" />{tt('첨삭')}</small><b><u>Can I get an iced</u> americano, <u>please</u>?</b></div>,
+        ],
+        ...(uiLang() === 'en' ? [] : [[ // 영어가 모국어면 바꿔 줄 말이 없어요
+          <p className="cap">{tt('{l}로 써도 돼요', { l: tt(lang(uiLang()).ko) })}<small>{tt('영어로 직접 써드려요')}</small></p>,
+          <div className="r mine"><p>{tt('얼음 많이 넣어 주세요')}</p></div>,
+          <div className="tip"><small>{tt('이렇게 말해 보세요')}</small><b>Can I get extra ice, please?</b><span>{tt('이대로 보내기')}</span></div>,
+          <div className="r"><p>Can I get extra ice, please?</p></div>,
+        ]]),
+      ],
+      points: [['lang', tt('내 언어로 써도 *영어로 바꿔* 줘요')], ['star', tt('더 *자연스러운 문장*을 알려 줘요')], ['bulb', tt('할 말이 안 떠오르면 *추천*해 줘요')]] },
+    { id: 'tr', name: tt('번역'), go: tt('번역하기'),
+      points: [['swap', tt('언어를 안 골라도 *자동으로* 바꿔 줘요')], ['lang', tt('질문을 써도 대답 없이 *그대로 번역*해요')], ['book', tt('*주요 단어의 뜻*도 같이 알려 줘요')]] },
+    ...(roomOn ? [{ id: 'room', name: tt('그룹방'), go: tt('그룹방 들어가기'), // 서버 주소(VITE_ROOM_API)가 있을 때만
+      scenes: [[
+        <p className="cap">{tt('여럿이 함께 영어로')}<small>{tt('최대 6명까지 들어와요')}</small></p>,
+        <div className="ask"><small>{tt('오늘의 질문')}</small><b>What did you eat today?</b></div>,
+        <div className="l"><i className="rm-face" data-c="0">M</i><p>Ramen. Again.</p></div>,
+        <div className="l"><i className="rm-face" data-c="1">L</i><p>Same here!</p></div>,
+        <div className="r"><p>I had pizza!</p></div>,
+      ]],
+      points: [['users', tt('*최대 6명*이 함께 영어로 얘기해요')], ['chat', tt('*오늘의 질문*으로 쉽게 시작해요')], ['clock', tt('하루가 지나면 대화가 *사라져요*')]] }] satisfies Page[] : []),
+  ];
+  const at = Math.max(0, pages.findIndex((p) => p.id === tab)), p = pages[at];
+  return (
+    <section className="screen ct ch-home">
+      <nav className="ch-tabs" role="tablist">
+        {pages.map((x, i) => <button key={x.id} role="tab" aria-selected={i === at} onClick={() => onTab(x.id)}>{x.name}</button>)}
+        <i aria-hidden="true" style={{ width: `${100 / pages.length}%`, translate: `${at * 100}% 0` }} />
+      </nav>
+      <div className="ch-stage" data-c={p.id} aria-hidden="true" {...{ inert: '' }}>{p.scenes ? <Motion key={p.id} scenes={p.scenes} /> : <Typing native={uiLang()} learn={learn} />}</div>
+      <ul role="tabpanel" aria-label={p.name}>{p.points.map(([icon, t]) => <li key={t}><i><Icon name={icon} /></i><span>{t.split('*').map((x, i) => (i % 2 ? <b key={i}>{x}</b> : x))}</span></li>)}</ul>
+      <button className="rm-go" onClick={() => onOpen(p.id)}>{p.go}</button>
+    </section>
+  );
+}

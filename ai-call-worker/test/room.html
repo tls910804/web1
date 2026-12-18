@@ -1,0 +1,41 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>그룹방 시험</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:16px;background:#e6e7ea;color:#191b1e;font:14px/1.45 -apple-system,"Apple SD Gothic Neo",sans-serif}
+h1{font-size:20px;margin:0 0 4px}.top p{margin:0 0 12px;color:#55595f}.top button{margin-right:6px}
+#all{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:12px}
+.p{display:flex;flex-direction:column;height:430px;background:#f4f5f7;border-radius:22px;overflow:hidden}
+.p header{padding:12px 14px;background:#fff}.p header b{font-size:15px}.p header small{display:block;color:#6b6f76}
+.log{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:82%;align-self:flex-start}.m small{color:#6b6f76}.m div{background:#fff;border-radius:16px;padding:8px 12px;overflow-wrap:anywhere}
+.m.me{align-self:flex-end}.m.me div{background:#4468d4;color:#fff}.sys{align-self:center;font-size:12px;color:#6b6f76;text-align:center}
+form{display:flex;gap:6px;padding:10px}input{flex:1;min-width:0;height:44px;border:0;border-radius:22px;padding:0 16px;font:inherit;font-size:16px;background:#fff}
+button{min-height:40px;border:0;border-radius:20px;padding:0 14px;font:inherit;font-weight:600;background:#fff;cursor:pointer}button.go{background:#4468d4;color:#fff}
+</style>
+<div class="top"><h1>그룹방 시험</h1><p>칸 하나가 사람 한 명이에요. 한 칸에서 영어로 쓰면 같은 방 사람들에게 바로 보여요.</p>
+<button class="go" id="add">사람 한 명 더</button></div><div id="all"></div>
+<script>
+const API='http://localhost:8789', NAMES=['Mina','Leo','Yuki','Ana','Sam','Budi','Linh','Noah'], rooms=[];
+const SAY={not_english:'방에는 영어만 올릴 수 있어요',length:'300자까지 쓸 수 있어요',slow:'너무 빨라요. 잠시 뒤에 보내 주세요',full:'이 방은 가득 찼어요'};
+const el=(t,c,x='')=>{const e=document.createElement(t);e.className=c;e.textContent=x;return e};
+let count=0;
+async function person(){
+  const name=NAMES[count%NAMES.length]+(count>=NAMES.length?count:''),device='test-person-'+count;count++;
+  const p=el('section','p'),h=el('header',''),log=el('div','log'),f=el('form',''),i=el('input',''),s=el('button','go','보내기'),title=el('b','',name),sub=el('small','','들어가는 중…');
+  i.placeholder='영어로 써 보세요';i.setAttribute('aria-label',name+' 입력');h.append(title,sub);f.append(i,s);p.append(h,log,f);all.append(p);
+  const add=(n)=>{log.append(n);log.scrollTop=1e9};
+  const r=await fetch(API+'/join',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({device,name})}).then(r=>r.json()).catch(()=>({error:'off'}));
+  if(!r.room){sub.textContent=r.error==='limit'?'오늘 들어올 수 있는 횟수를 넘었어요':'서버에 못 이었어요';return}
+  if(!rooms.includes(r.room))rooms.push(r.room);title.textContent=`${name} · ${rooms.indexOf(r.room)+1}번 방`;
+  const ws=new WebSocket(API.replace('http','ws')+'/ws?room='+r.room);let me,people={};
+  ws.onopen=()=>ws.send(JSON.stringify({t:'hi',pass:r.pass}));ws.onclose=()=>sub.textContent='방에서 나왔어요';
+  const show=m=>{const d=el('div','m'+(m.who===me?' me':''));if(m.who!==me)d.append(el('small','',people[m.who]||'?'));d.append(el('div','',m.text));add(d)};
+  let wait=[];
+  ws.onmessage=e=>{const m=JSON.parse(e.data);
+    if(m.t==='hi'){me=m.me;add(el('div','sys','오늘의 질문: '+m.question));wait=m.msgs}
+    if(m.t==='people'){people=Object.fromEntries(m.people.map(x=>[x.id,x.name]));sub.textContent=m.people.filter(x=>!x.gone).length+'명 · '+m.people.filter(x=>x.on).length+'명 접속 중';wait.forEach(show);wait=[]}
+    if(m.t==='msg')show(m.msg);if(m.t==='no')add(el('div','sys',SAY[m.error]||'다시 해 주세요'))};
+  f.onsubmit=e=>{e.preventDefault();if(i.value.trim())ws.send(JSON.stringify({t:'say',text:i.value}));i.value=''};
+  const out=el('button','','나가기');out.type='button';out.onclick=()=>fetch(API+'/leave',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({device})});f.append(out);
+}
+add.onclick=person;(async()=>{for(let n=0;n<3;n++)await person()})();
+</script></html>

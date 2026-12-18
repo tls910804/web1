@@ -8,7 +8,7 @@ export const aiOn = !!API;
 export let aiLimited = false;
 
 const DEV_KEY = 'call-device';
-const device = () => {
+export const device = () => {
   try {
     let id = localStorage.getItem(DEV_KEY);
     if (!id) { id = crypto.randomUUID(); localStorage.setItem(DEV_KEY, id); }

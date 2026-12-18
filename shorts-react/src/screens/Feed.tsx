@@ -13,7 +13,7 @@ import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '..
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
 import { ding } from './Exercise';
 import { LEVELS } from '../constants';
-import { preloadAudio } from '../lib/audio';
+import { flick, preloadAudio } from '../lib/audio';
 import { useActions } from '../lib/useActions';
 import { langTag, sentence, trOf, langName, wordInfo } from '../lib/text';
 import { useStore } from '../store';
@@ -145,11 +145,25 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     if (next) preloadAudio(sentence(next), next.lang);
   }, [cards, index]);
 
+  const actsRef = useRef<HTMLDivElement>(null);
   const onScroll = () => {
     const el = listRef.current;
     if (!el || !el.clientHeight) return;
     const i = Math.round(el.scrollTop / el.clientHeight);
-    if (i !== index) { setIndex(i); navigator.vibrate?.(6); }
+    if (!onlyVideo) {
+      // 손가락을 따라: 나가는 카드는 위로 작아지며 흐려지고, 다음 카드는 작았다가 커지며 나타나요
+      const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+      el.querySelectorAll<HTMLElement>('.card').forEach((card) => {
+        const p = Math.max(-1, Math.min(1, (card.offsetTop - el.scrollTop) / el.clientHeight)), d = Math.abs(p); // -1 위로 나감 · 0 제자리 · 1 아래 대기
+        const body = card.firstElementChild as HTMLElement;
+        body.style.opacity = d && !calm ? `${Math.max(0, 1 - d * 1.3)}` : '';
+        // 실제 스크롤보다 조금 덜 움직여서 두 카드 사이가 비어 보이지 않게
+        body.style.transform = d && !calm ? `translateY(${-p * el.clientHeight * 0.4}px) scale(${1 - d * 0.3})` : '';
+      });
+      const off = Math.abs(el.scrollTop / el.clientHeight - i); // 0(멈춤) ~ 0.5(딱 중간)
+      if (actsRef.current) actsRef.current.style.opacity = off && !calm ? `${1 - off * 2}` : '';
+    }
+    if (i !== index) { setIndex(i); navigator.vibrate?.(6); if (!onlyVideo) flick(); }
   };
 
   // 카드 빈 곳을 두 번 탭하면 문장 저장
@@ -203,6 +217,9 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     ui.setStudy({ queue: cards.slice(from).filter((c) => !c.video && !c.quiz), feedIds: cards.map((c) => c.id) });
     ui.go('study');
   };
+  // 하던 공부가 있으면 멈춘 문장부터, 없으면 지금 보는 문장부터
+  const resumeAt = useMemo(() => (onlyVideo || !state.studyAt.id ? -1 : cards.findIndex((c) => c.id === state.studyAt.id)), [cards, state.studyAt.id, onlyVideo]);
+  const canStudy = !onlyVideo && (resumeAt >= 0 || cards.slice(index).some((c) => !c.video && !c.quiz));
   const saved = !!(cur && findSaved('s', cur));
 
   // 위 탭: 문장 / 쇼츠 (개수를 같이 보여 줘서 무엇이 들어 있는지 알게)
@@ -265,12 +282,18 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
               {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
               {!onlyVideo && <QuizRecord rec={state.quiz[c.id]} />}
             </div>
-            {!onlyVideo && <button className="study-btn" onClick={() => startStudy(i)}><i>{Math.min(10, cards.slice(i).filter((x) => !x.video && !x.quiz).length)}</i><span><b>{tt('문장 묶음 공부하기')}</b><small>{tt('듣고 · 빈칸 채우기')}</small></span><em>{tt('시작')}</em></button>}
           </article>
           )); })}
           <div style={{ height: `${(cards.length - hi) * 100}%` }} aria-hidden />
         </>}
       </div>
+
+      {/* 카드와 같이 움직이지 않게 목록 밖에 둬요 */}
+      {canStudy && <button className="study-btn" onClick={() => startStudy(resumeAt >= 0 ? resumeAt : index)}>
+        <i><svg viewBox="0 0 10 10"><path d="M1 0l8.5 5L1 10z" /></svg></i>
+        <span><b>{resumeAt >= 0 ? tt('이어서 공부하기') : tt('문장 묶음 공부하기')}</b><small>{resumeAt >= 0 ? tt('지금까지 {n}문장 했어요', { n: state.studyAt.n }) : tt('듣고 · 빈칸 채우기')}</small></span>
+        <em>{resumeAt >= 0 ? tt('계속하기') : tt('시작')}</em>
+      </button>}
 
       {onlyVideo && <div className="feed-top sh">{modeSw}</div>}
       {!onlyVideo && <div className="feed-top">
@@ -298,7 +321,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
       )}
 
       {cards.length > 0 && !cur?.quiz && (
-        <div className="acts">
+        <div className="acts" ref={actsRef}>
           <button key={saved ? 'on' : 'off'} className={`act${saved ? ' on pop' : ''}`} aria-label={tt('배울 문장으로 저장')} onClick={() => cur && toggleSave('s', cur)}><Icon name="mark" /></button>
           <div className="spd-wrap">
             <button className="act" aria-label={tt('발음 듣기')} onPointerDown={holdStart} onPointerUp={holdEnd} onPointerLeave={holdEnd} onPointerCancel={holdEnd} onContextMenu={(e) => e.preventDefault()}

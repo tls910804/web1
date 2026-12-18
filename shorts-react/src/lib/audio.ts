@@ -37,10 +37,10 @@ const unlock = () => {
   try {
     const AC = window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
     const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession;
-    if (AC && session && !ctx) {
-      session.type = 'playback';
+    if (AC && !ctx) {
+      if (session) session.type = 'playback';
       ctx = new AC();
-      ctx.createMediaElementSource(p).connect(ctx.destination);
+      if (session) ctx.createMediaElementSource(p).connect(ctx.destination); // 다른 기기는 효과음(flick)에만 써요
     }
     ctx?.resume().catch(() => {});
   } catch { /* 안 되면 예전처럼 그냥 재생 */ }
@@ -52,6 +52,21 @@ if (typeof document !== 'undefined') ['touchend', 'click'].forEach((t) => docume
 export function setAudioMode(mode: 'playback' | 'play-and-record') {
   const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession;
   if (session && ctx) session.type = mode; // ctx가 없으면 원래 모드 그대로라 바꿀 필요 없어요
+}
+
+/** 카드 넘길 때 '톡' 하는 짧은 소리. 앱을 켜고 한 번도 안 눌렀으면 브라우저가 막아서 조용히 넘어가요 */
+export function flick() {
+  if (!ctx) return;
+  if (ctx.state !== 'running') { ctx.resume().catch(() => {}); return; }
+  const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain();
+  o.frequency.setValueAtTime(560, t);
+  o.frequency.exponentialRampToValueAtTime(240, t + 0.07);
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(0.12, t + 0.008);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + 0.09);
+  o.connect(g).connect(ctx.destination);
+  o.start(t);
+  o.stop(t + 0.1);
 }
 
 let current: HTMLAudioElement | null = null;
