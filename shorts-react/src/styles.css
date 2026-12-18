@@ -1747,9 +1747,10 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .spd-cyc{flex:none;min-width:40px;padding:6px 8px;border-radius:999px;background:var(--soft);font:700 12px var(--f-latin);color:var(--ink)}
 .spd-cyc.on{color:var(--blue)}
 /* 표현 아래 "왜 이렇게 말해?" 팁 (시안 35) */
-.tip{margin-top:12px;padding:10px 12px;border-radius:12px;background:#fdf6e3;font-size:calc(13px * var(--fs));line-height:1.55;color:#5b4a1e}
+.tip{margin-top:12px;padding:14px 16px;border-radius:12px;background:#f3f9ff;font-size:calc(13px * var(--fs));line-height:1.55;color:var(--ink)}
+:where(:root[data-theme="dark"]) .tip{background:#12263d} /* :where: .tip.warn과 안내 말풍선 색을 덮지 않게 */
 .tip>b{display:block;font-weight:600}
-.tip p{margin-top:6px}
+.tip p{margin-top:6px}.tip>p:last-child{margin-bottom:0}
 .tip.warn{background:#fdecec;color:#8a2c2c}
 .tip.warn>b{font-weight:700}
 .tip.warn .alt{padding:8px 10px;border-radius:10px;background:var(--card);color:var(--ink)}
@@ -1786,7 +1787,7 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .card-body.tight .words{gap:5px}
 .card-body.tight .tr{margin-top:8px;font-size:calc(15px * var(--fs))}
 .card-body.tight .divider{margin:14px 0}
-.card-body.tight .tip{margin-top:8px;font-size:calc(12.5px * var(--fs));line-height:1.5}
+.card-body.tight .tip{margin-top:8px;padding:10px 14px;font-size:calc(12.5px * var(--fs));line-height:1.5}
 .card-body.tight .tip p{margin-top:4px}
 /* 카드 헤더: 국기 + 상황 칩 + 몇 번째 */
 .band-l{display:flex;align-items:center;gap:8px;min-width:0}
