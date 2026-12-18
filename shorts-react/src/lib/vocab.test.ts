@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildSteps, cloze, hintShape, knownLog, placementIds, why, dueAt, nextBox, pickSession, todayCount, dayStreak, weekOf, dayOf, freeLeft } from './vocab.ts';
+import { buildSteps, cloze, hintShape, knownLog, placementIds, why, dueAt, nextBox, pickSession, todayCount, dayStreak, weekOf, dayOf, freeLeft, vocabCounts, KNOWN, type VocabLog } from './vocab.ts';
 
 const now = new Date(2026, 0, 10, 15).getTime();
 assert.equal(nextBox(0, false), 1);
@@ -63,4 +63,12 @@ console.log('ok vocab');
   const q = pickSession(keys, log, 1, 20);
   assert.equal(q.length, 20);
   assert.equal(q.filter((i) => i >= 25).length, 5);
+}
+
+// 첫 화면 숫자: 배운 + 몰랐던 = 본 카드, 안다고 뺀 단어와 기록 없는 단어는 세지 않아요
+{
+  const ks = ['a', 'b', 'c', 'd', 'e', 'f'];
+  const log: VocabLog = { a: [1, 0], b: [2, 0], c: [5, 0], d: [KNOWN, 0], e: [1, 0] };
+  assert.deepEqual(vocabCounts(ks, log), { seen: 4, missed: 2, learned: 2 });
+  assert.deepEqual(vocabCounts(ks, {}), { seen: 0, missed: 0, learned: 0 });
 }

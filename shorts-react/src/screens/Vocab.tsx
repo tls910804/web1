@@ -6,7 +6,7 @@ import WORDS from '../data/words.json';
 import WORDS_VI from '../data/words_vi.json';
 import TOPIC_DATA from '../data/word-topics.json';
 import { langName, langTag } from '../lib/text';
-import { buildSteps, cloze, dueAt, hintShape, KNOWN, knownLog, nextBox, pickSession, placementIds, todayCount, freeLeft, FREE_WORDS, SESSION, dayOf, dayStreak, weekOf, why, type Op, type Step } from '../lib/vocab';
+import { buildSteps, cloze, dueAt, hintShape, KNOWN, knownLog, nextBox, pickSession, placementIds, todayCount, freeLeft, FREE_WORDS, SESSION, dayOf, dayStreak, weekOf, why, vocabCounts, type Op, type Step } from '../lib/vocab';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import type { AppState } from '../types';
@@ -57,7 +57,7 @@ export function Vocab() {
   const run = state.vocabRun;
   const live = run.code === code && run.done.length < run.ids.length && run.ids.every((i) => i < words.length);
   // 처음엔 수준 테스트, 그다음부터는 '지금 할 일' 카드가 있는 첫 화면
-  const [view, setView] = useState<'pick' | 'study' | 'list'>(() => (!state.vocab[startKey(code)] ? 'pick' : 'list'));
+  const [view, setView] = useState<'pick' | 'study' | 'home' | 'list'>(() => (!state.vocab[startKey(code)] ? 'pick' : 'home'));
   const [mode, setMode] = useState<Mode>('learn');
   const [queue, setQueue] = useState<number[]>(() => (live ? run.ids : pick()));
   // 첫 화면: 펼친 설정, 내 단어 필터, 전체 보기
@@ -123,7 +123,7 @@ export function Vocab() {
           set({ vocab });
           // 고른 뒤 바로 학습으로
           const q = pickFrom(vocab);
-          setMode('learn'); setQueue(q); setView(q.length ? 'study' : 'list');
+          setMode('learn'); setQueue(q); setView(q.length ? 'study' : 'home');
         }} />
     </section>
   );
@@ -131,7 +131,7 @@ export function Vocab() {
   if (view === 'study' && queue.length) return (
     <section className="screen">
       <Session key={mode + queue.join()} code={code} ids={queue} mode={mode} run={mode === 'learn' && live && run.ids.join() === queue.join() ? run : undefined}
-        onList={() => setView('list')} onMore={more} more={next.length > 0 || left === 0} />
+        onList={() => setView('home')} onMore={more} more={next.length > 0 || left === 0} />
     </section>
   );
 
@@ -171,20 +171,55 @@ export function Vocab() {
     return d <= 0 ? tt('오늘 복습') : d === 1 ? tt('내일 복습') : tt('{n}일 뒤 복습', { n: d });
   };
   const doneToday = state.vocabDays.includes(dayOf(now));
+  const langPick = codes.length > 1 && (
+    <label className="vb-lang">
+      <select value={code} onChange={(e) => setPicked(e.target.value)} aria-label={tt('배울 언어')}>
+        {codes.map((c) => <option key={c} value={c}>{langName(c)}</option>)}
+      </select>
+      <span aria-hidden>{langName(code)} ▾</span>
+    </label>
+  );
+
+  // 첫 화면: 숫자 3개와 큰 버튼만. 나머지 기능은 숫자 카드나 '주제·수준 테스트'로 가는 단어 목록 화면에 그대로 있어요
+  if (view === 'home') {
+    const c = vocabCounts(keys, state.vocab), noRec = c.seen === 0;
+    const cta = allDone ? null : { label: locked ? hero.btn : live || !noRec ? tt('이어서 단어 공부하기') : tt('단어 바로 배우기'), go: hero.go };
+    const ex = (next.length ? next : ids).slice(0, 3);
+    const sample = ex; // 가운데 카드가 가장 커요
+    const unitC = tt('{n}장', { n: '' }).trim(), unitW = tt('{n}개', { n: '' }).trim();
+    const num = (n: number, u: string) => <span className="n"><b>{n}</b><small>{u}</small></span>;
+    return (
+      <section className="screen">
+        <div className="vb-home">
+          <div className="vb-top-row"><h1>{tt('단어장')}</h1>{langPick}</div>
+          <div className="vb-fan">
+            {noRec ? sample.map((i, k) => (
+              <div key={i} className={`vb-n ex${k === 1 ? ' big' : ''}`} aria-hidden>
+                <span><b lang={langTag(code)}>{words[i][0]}</b><small>{words[i][1]}</small></span>
+                <em className="vb-pill">{tt('예시')}</em>
+              </div>
+            )) : (<>
+              <button className="vb-n a" onClick={() => setView('list')}><span><b>{tt('본 카드')}</b><small>{tt('배운 + 몰랐던 단어')}</small></span>{num(c.seen, unitC)}</button>
+              <button className="vb-n b" onClick={() => setView('list')}><span><b>{tt('배운 단어')}</b><small>{tt('이만큼 내 것이 됐어요')}</small></span>{num(c.learned, unitW)}</button>
+              <button className="vb-n c" onClick={() => setView('list')}><span><b>{tt('몰랐던 단어')}</b><small>{tt('다시 만나게 돼요')}</small></span>{num(c.missed, unitW)}</button>
+            </>)}
+          </div>
+          <h2>{noRec ? tt('카드를 넘기며 단어를 배워요') : tt('지금까지 이만큼 배웠어요')}</h2>
+          <p>{noRec ? tt('배운 단어와 몰랐던 단어가 여기에 쌓여요') : tt('배운 {a} + 몰랐던 {b} = 본 카드 {c}', { a: c.learned, b: c.missed, c: c.seen })}</p>
+          <button className="vb-home-link" onClick={() => setView('list')}>{tt('주제·수준 테스트')} ›</button>
+          {cta ? <button className="vb-home-cta" onClick={cta.go}>{locked && <Sparkle />}{cta.label}</button> : <p className="vb-home-done">{tt('오늘 할 단어를 다 했어요')}{dueSoon ? ` · ${tt('내일 복습 {n}개도 기다려요', { n: dueSoon })}` : ''}</p>}
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section className="screen">
       <div className="page vb">
         <div className="vb-top-row">
+          <button className="vb-back" onClick={() => setView('home')} aria-label={tt('뒤로')}><Icon name="back" /></button>
           <h1>{tt('단어장')}</h1>
-          {codes.length > 1 && (
-            <label className="vb-lang">
-              <select value={code} onChange={(e) => setPicked(e.target.value)} aria-label={tt('배울 언어')}>
-                {codes.map((c) => <option key={c} value={c}>{langName(c)}</option>)}
-              </select>
-              <span aria-hidden>{langName(code)} ▾</span>
-            </label>
-          )}
+          {langPick}
         </div>
         <div className="vb-hero">
           <small>{hero.label}</small>
