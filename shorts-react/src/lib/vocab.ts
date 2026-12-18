@@ -114,3 +114,10 @@ export function weekOf(days: string[], now: number) {
 /** 무료 새 단어는 모두 30개 (하루 제한 없음). 그다음 새 단어는 프리미엄. 복습은 언제나 무료 */
 export const FREE_WORDS = 30;
 export const freeLeft = (learned: number) => Math.max(0, FREE_WORDS - learned);
+
+/** 첫 화면 숫자: 본 카드 = 기록 있는 단어(수준 테스트에서 안다고 뺀 단어 제외), 몰랐던 단어 = 그중 1칸(틀렸거나 몰라요), 배운 단어 = 나머지 */
+export function vocabCounts(keys: string[], log: VocabLog) {
+  const seen = keys.filter((k) => log[k] && log[k][0] !== KNOWN);
+  const missed = seen.filter((k) => log[k][0] === 1).length;
+  return { seen: seen.length, missed, learned: seen.length - missed };
+}
