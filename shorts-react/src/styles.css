@@ -1349,7 +1349,7 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .sy-play svg{width:18px;height:18px;stroke:var(--bg)}
 @media (prefers-reduced-motion: reduce){.sy-line{transition:none}}
 .sy-quiz{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;padding:14px 16px;border-radius:16px;border:1px dashed var(--blue);background:var(--blue-tint);color:var(--ink);font:inherit;text-align:left}
-.sy-quiz>svg:first-child{width:22px;height:22px;stroke:var(--blue);flex:none}
+.sy-quiz>svg:first-child{width:22px;height:22px;color:var(--blue);flex:none}
 .sy-quiz>svg:last-child{width:18px;height:18px;stroke:var(--icon);margin-left:auto;flex:none}
 .sy-quiz b{display:block;font-size:15px;font-weight:600}.sy-quiz small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
 
@@ -1886,11 +1886,7 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .ct p{margin:0}.ct .i{width:18px;height:18px;flex:none}
 .ct-head{flex:none;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:calc(env(safe-area-inset-top) + 12px) 8px 8px}
 .ct-head>button{width:44px;height:44px;display:grid;place-items:center}.ct-head>button .i{width:24px;height:24px}
-.ct-seg{justify-self:center;display:flex;padding:4px;border-radius:999px;background:var(--ds-track,#e3e6ec)}
-.ct-seg button{display:flex;align-items:center;gap:6px;min-height:40px;padding:0 18px 0 14px;border-radius:999px;color:var(--sub);font-size:14px;white-space:nowrap;transition:background .2s,color .2s}
-.ct-seg button .i{width:18px;height:18px}
-.ct-seg .on{background:var(--ds-blue);color:var(--ds-on);font-weight:700}
-.ct-who{flex:none;padding:0 16px 10px;text-align:center;font-size:12px;color:var(--sub)}
+.ct-head h1{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center;font-size:16px;font-weight:700}
 .ct-body{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;gap:14px;padding:0 16px 14px}
 .ct-body>*{flex:none}
 .ct-body .ai:not(.ct-r),.ct-r.ai>div{display:flex;gap:10px}
@@ -1929,7 +1925,7 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .ct-empty>button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:0 16px;border-radius:14px;background:var(--card);text-align:left;font-size:16px}.ct-empty>button .i{color:var(--sub)}
 .ct .ct-xsg{flex:none;padding:0 16px}.ct .ct-xsg .ct-card{padding-bottom:8px}.ct .ct-xsg .ct-xhd{color:var(--ds-blue);padding-bottom:4px}
 .ct .ct-xop{display:flex;align-items:center;margin:0 -8px;border-radius:12px;transition:background .2s}
-.ct .ct-xop>:first-child{flex:1;min-width:0;padding:10px 8px;text-align:left}.ct .ct-xop b{display:block;font-size:16px;font-weight:600;line-height:1.35}.ct .ct-xop span{font-size:14px;color:var(--sub)}
+.ct .ct-xop>:first-child{flex:1;min-width:0;padding:10px 8px;text-align:left}.ct .ct-xop b{display:block;font-size:16px;font-weight:600;line-height:1.35}.ct .ct-xop span{font-size:14px;color:var(--sub);word-break:keep-all}
 .ct .ct-xop>:last-child{width:44px;height:44px;display:grid;place-items:center;color:var(--sub)}
 .ct-foot{flex:none;display:flex;flex-direction:column;gap:6px;padding:8px 16px var(--cta-b)}.ct-hint{padding:0 8px;font-size:12px;color:var(--sub)}
 .ct-pill{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 18px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}.ct-pill:focus-within,.ct-pill.rec{box-shadow:inset 0 0 0 1.5px var(--ds-blue)}
@@ -1941,12 +1937,6 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .app:has(.ct-talk) .tabs,.app:has(.ct-tr .ct-foot:focus-within) .tabs{display:none}
 /* 처음 보여 주는 움직이는 예시 */
 .ct-r{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility .45s}.ct-r.on{grid-template-rows:1fr;opacity:1;visibility:visible}.ct-r>div{min-height:0;min-width:0;overflow:hidden}
-.ct-demo{margin:auto 0;padding:12px 0;pointer-events:none;text-align:center}
-.ct-demo>div{min-height:190px;display:flex;flex-direction:column;align-items:center;gap:10px;animation:ctCap .35s cubic-bezier(.2,.8,.2,1)}
-.ct-demo b{margin-bottom:8px;font-size:14px;font-weight:600;color:var(--sub)}.ct-demo span{font-size:17px;color:var(--sub)}.ct-demo span .i{display:block;width:28px;height:28px;color:var(--ds-blue)}.ct-demo div>.i{width:20px;height:20px;color:var(--icon)}
-.ct-demo strong{max-width:300px;font-size:24px;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--ds-blue);text-wrap:balance}
-.ct-demo>p{display:flex;justify-content:center;gap:6px}.ct-demo>p i{width:6px;height:6px;border-radius:50%;background:var(--ds-track)}.ct-demo>p .on{background:var(--ds-blue)}
-@keyframes ctCap{from{opacity:0;transform:translateY(6px)}}
 @media (prefers-reduced-motion:reduce){.ct *,.ct *::after{animation:none!important;transition:none!important}}
 /* 빈칸이 번역의 어느 부분인지 */
 .vb-gap { background: none; color: #0084fe; font-weight: 700; border-bottom: 2px solid #0084fe; padding: 0 1px; }

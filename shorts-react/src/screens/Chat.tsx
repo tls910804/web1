@@ -4,7 +4,6 @@ import { Icon } from '../components/Icon';
 import { loadSaved, PEOPLE, type Person } from '../lib/chat';
 import { useUi } from '../ui';
 import { ko, PlayI } from './Call';
-import { Seg, type Mode } from './ChatParts';
 import { ChatHome, type Place } from './ChatHome';
 import { ChatTalk } from './ChatTalk';
 import { ChatTrans } from './ChatTrans';
@@ -32,18 +31,18 @@ function deep(hex: string) {
 export function Chat() {
   const [at, setAt] = useState<Place | 'home'>('home');
   const [tab, setTab] = useState<Place>('talk'); // 첫 화면에서 보던 탭
-  // 대화를 열면 하던 대화로 바로. 처음이면 Jake와 짧은 예시. null = 사람 고르기
+  // 대화를 열면 하던 대화로 바로. 처음이면 Jake. null = 사람 고르기
   const last = () => ({ p: PEOPLE.find((x) => x.id === loadSaved()[0]?.id) ?? FIRST[0], picked: false });
   const [who, setWho] = useState<{ p: Person; picked: boolean } | null>(last);
   const home = () => setAt('home');
   if (at === 'home') return <ChatHome tab={tab} onTab={setTab} onOpen={setAt} />;
   if (at === 'room') return <Room onHome={home} />;
-  if (at === 'tr') return <ChatTrans onHome={home} onMode={setAt} />;
-  if (who) return <ChatTalk key={who.p.id} p={who.p} example={!who.picked && !loadSaved().length} greet={who.picked} onBack={() => setWho(null)} onMode={setAt} />;
-  return <People onHome={() => { setWho(last()); home(); }} onOpen={(p) => setWho({ p, picked: true })} onMode={setAt} />;
+  if (at === 'tr') return <ChatTrans onHome={home} />;
+  if (who) return <ChatTalk key={who.p.id} p={who.p} greet={who.picked} onBack={() => setWho(null)} />;
+  return <People onHome={() => { setWho(last()); home(); }} onOpen={(p) => setWho({ p, picked: true })} />;
 }
 
-function People({ onHome, onOpen: open, onMode }: { onHome: () => void; onOpen: (p: Person) => void; onMode: (m: Mode) => void }) {
+function People({ onHome, onOpen: open }: { onHome: () => void; onOpen: (p: Person) => void }) {
   const { openSheet, closeLayer, speak } = useUi();
   const [at, setAt] = useState(0); // 첫 화면에서 몇 번째 사람
   const from = useRef<[number, number] | null>(null); // 손가락을 댄 곳 (옆이나 위아래로 밀면 다음 사람)
@@ -68,7 +67,7 @@ function People({ onHome, onOpen: open, onMode }: { onHome: () => void; onOpen: 
           from.current = null;
           if (Math.abs(d) > 40) setAt(at + (d < 0 ? 1 : -1));
         }}>
-        <header><button aria-label={tt('뒤로')} onClick={onHome}><Icon name="back" /></button><Seg mode="talk" onMode={onMode} /></header>
+        <header><button aria-label={tt('뒤로')} onClick={onHome}><Icon name="back" /></button></header>
         <div className="stage">
           <div className="phone" aria-hidden="true"><i /><b>9:41</b></div>
           <article className="note" key={p.id}>
