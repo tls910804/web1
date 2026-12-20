@@ -947,11 +947,6 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .my-pro .bot button{height:46px;padding:0 22px;border-radius:23px;background:var(--blue);color:#fff;font-size:14.5px;font-weight:700;border:0}
 .my-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}
 .my-card small{display:block;font-size:12px;color:var(--muted)}
-.my-use{display:flex;justify-content:space-between;align-items:center}
-.my-use b{font-size:15px}
-.my-use span{font-size:14px;font-weight:600;color:var(--sub)}
-.my-bar{height:8px;border-radius:4px;background:var(--track);margin:10px 0}
-.my-bar i{display:block;height:100%;border-radius:4px;background:var(--sub);transition:width .3s}
 .my-quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .my-quick button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;color:var(--ink)}
 .my-quick .top{display:flex;justify-content:space-between;align-items:center;width:100%;margin-bottom:10px}
@@ -1231,7 +1226,7 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .rest-dim{position:absolute;inset:0;background:rgba(10,8,20,.92);display:flex;align-items:flex-end;justify-content:center;padding-bottom:60px;color:rgba(255,255,255,.25);font-size:12px;animation:dim-in 1.2s ease both}
 @media (prefers-reduced-motion:reduce){.rest-mid,.rest-dim{animation:none}}
 
-/* 탭 5개: 둘러보기 카드/영상 전환 (위 큰 탭) · 마이 내 기록 */
+/* 탭 5개: 둘러보기 카드/영상 전환 (위 큰 탭) */
 .feed-top{flex-direction:column;align-items:stretch;gap:10px;top:10px}
 .ft-row{display:flex;align-items:center;justify-content:space-between}
 .mode-sw{flex:none;display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--soft)}
@@ -1244,11 +1239,6 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .shorts .mode-sw button{color:rgba(255,255,255,.75)}
 .shorts .mode-sw .on{background:#fff;color:#111}
 .shorts .card-body{top:60px}
-.my-rec{display:flex;align-items:center;gap:12px;width:100%;text-align:left;color:var(--ink);margin-bottom:12px;padding:14px 16px}
-.my-rec .fl{width:40px;height:40px;border-radius:13px;background:rgba(255,90,31,.12);display:flex;align-items:center;justify-content:center;flex:none}
-.my-rec .fl .i{width:20px;height:20px;stroke:#ff5a1f;fill:#ff5a1f}
-.my-rec .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
-.my-rec b{font-size:15px}.my-rec small{font-size:12.5px;color:var(--muted)}
 .st2-hd{display:flex;align-items:center;justify-content:flex-start;gap:4px}
 .st2-hd .back{width:36px;height:36px;margin-left:-8px;border:0;background:none;display:flex;align-items:center;justify-content:center}
 .st2-hd .back .i{width:22px;height:22px;stroke:var(--ink)}

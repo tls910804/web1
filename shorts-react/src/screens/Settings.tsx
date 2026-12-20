@@ -6,9 +6,6 @@ import { notifySummary } from '../lib/notify';
 import { lang } from '../lib/text';
 import { useStore } from '../store';
 import { useUi } from '../ui';
-import { callsToday, FREE_CALLS } from './Call';
-import { streakOf } from './Stats';
-import { mastered } from '../lib/srs';
 import { NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { useLangPick } from './LangPickers';
 import { Flag, byOrder } from '../components/Flag';
@@ -66,16 +63,10 @@ export function Settings() {
   const { state, set } = useStore();
   const { openSub, go, toast, openSheet } = useUi();
   const dark = state.theme === 'system' ? !!window.matchMedia?.('(prefers-color-scheme: dark)').matches : state.theme === 'dark';
-  const used = Math.min(callsToday(), FREE_CALLS);
   const soon = () => toast(tt('프리미엄은 준비 중이에요'));
   return (
     <section className="screen"><div className="page my">
       <h2 className="title" style={{ marginBottom: 14 }}>{tt('마이')}</h2>
-      <button className="my-card my-rec" onClick={() => go('stats')}>
-        <span className="fl"><Icon name="flame" /></span>
-        <span className="tx"><b>{tt('내 기록')}</b><small>{tt('{s}일 연속 · 외운 표현 {n}개', { s: streakOf(state.log), n: state.saved.filter(mastered).length })}</small></span>
-        <span className="my-chev"><Icon name="chev" /></span>
-      </button>
       {/* 언어: 내 언어 / 배울 언어를 따로 눌러 각자 시트를 열어요 */}
       <div className="my-card list my-lang">
         <button className="my-item" onClick={() => openSheet(<LangSheet tab="native" />)}>
@@ -105,13 +96,6 @@ export function Settings() {
           <div className="price"><s>9,900{tt('원')}</s><b>4,950</b><small>{tt('원 / 첫 달')}</small></div>
           <button onClick={soon}>{tt('시작하기')}</button>
         </div>
-      </div>
-
-      {/* shortcut: 횟수만 세고 막지는 않음, 프리미엄 붙일 때 제한 추가 */}
-      <div className="my-card">
-        <div className="my-use"><b>{tt('오늘 남은 AI 전화')}</b><span>{FREE_CALLS - used} / {FREE_CALLS}{tt('회')}</span></div>
-        <div className="my-bar"><i style={{ width: `${((FREE_CALLS - used) / FREE_CALLS) * 100}%` }} /></div>
-        <small>{tt('무료는 하루 3번까지 · 프리미엄은 무제한')}</small>
       </div>
 
       <div className="group-t">{tt('바로 바꾸기')}</div>
