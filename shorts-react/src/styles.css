@@ -82,6 +82,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .words.sm .w{font-size:20px;line-height:26px;padding:3px 9px;border-radius:8px}
 .words.sm .w.key{padding:3px 12px;border-radius:12px}
 .tr{margin:12px 0 0;font-size:calc(17px * var(--fs));line-height:1.55;color:var(--sub)}
+.tr em{font-style:normal;font-weight:700;color:var(--blue-2)}
 .tr.hide{filter:blur(7px);cursor:pointer;user-select:none}
 /* 해석 가리기: 해석 자리에 흐린 박스, 누르면 부드럽게 펼쳐요 */
 .tr-cover{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin:12px 0 0;border-radius:12px;background:var(--soft);color:var(--muted);font-size:14px;font-weight:600;transition:transform .12s ease-out}
