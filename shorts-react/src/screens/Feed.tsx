@@ -11,7 +11,7 @@ import { romanOf } from '../lib/romanCard';
 import { cardsStatus } from '../lib/cards';
 import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
-import { ding } from './Exercise';
+import { ding, KoLine } from './Exercise';
 import { LEVELS } from '../constants';
 import { flick, preloadAudio } from '../lib/audio';
 import { useActions } from '../lib/useActions';
@@ -278,7 +278,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
               {onlyVideo && <div className="sh-meta"><span>{tt(c.cat)} · {langName(c.lang)}</span><span>{i + 1} / {cards.length}</span></div>}
               <WordChips card={c} selected={selection?.cardId === c.id ? selection.set : undefined} onWord={(wi) => onWord(c, wi)} spoken={spokenOf(c)} paged={!!c.video} roman={state.roman && !c.video} tip={i === 0 && !state.tapped && !guide && !onlyVideo && !c.video ? tt('여기를 눌러 보세요') : undefined} />
               {hid(c) ? <button className="tr-cover">{tt('눌러서 해석 보기')}</button>
-                : <p className={`tr${state.hideTr ? ' open' : ''}`}>{trOf(c.tr, state.native)}</p>}
+                : <p className={`tr${state.hideTr ? ' open' : ''}`}><KoLine card={c} native={state.native} /></p>}
               {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
               {!onlyVideo && <QuizRecord rec={state.quiz[c.id]} />}
             </div>
