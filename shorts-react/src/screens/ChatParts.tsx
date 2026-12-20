@@ -10,18 +10,6 @@ import { useUi } from '../ui';
 import { hush, micMsg, Recognition, type SpeechRec } from './Call';
 
 // AI 채팅의 대화·번역 화면이 같이 쓰는 부품
-export type Mode = 'talk' | 'tr';
-
-/** 맨 위 버튼: 대화 ↔ 번역 */
-export function Seg({ mode, onMode }: { mode: Mode; onMode: (m: Mode) => void }) {
-  return (
-    <div className="ct-seg" role="group" aria-label={tt('대화와 번역 바꾸기')}>
-      <button className={mode === 'talk' ? 'on' : ''} aria-pressed={mode === 'talk'} onClick={() => mode !== 'talk' && onMode('talk')}><Icon name="chat" />{tt('대화')}</button>
-      <button className={mode === 'tr' ? 'on' : ''} aria-pressed={mode === 'tr'} onClick={() => mode !== 'tr' && onMode('tr')}><Icon name="globe" />{tt('번역')}</button>
-    </div>
-  );
-}
-
 export const Send = () => <svg className="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 export const Dots = () => <span className="ct-dots" aria-hidden="true"><i /><i /><i /></span>;
 /** 펼쳐지며 나타나는 자리 */
@@ -98,9 +86,9 @@ type Mic = ReturnType<typeof useMic>;
 export const MicWarn = ({ err }: { err: string }) => (err ? <div className="ct-card ct-xwarn" role="alert"><b>{micMsg(err)[0]}</b><p>{micMsg(err)[1]}</p></div> : null);
 
 /** 아래 입력칸. 글을 쓰면 마이크 자리가 보내기로 바뀌어요 */
-export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, busy, extra, inputRef, onFocus, onBlur }: {
+export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, busy, extra, inputRef }: {
   value: string; onChange: (v: string) => void; onSend: () => void; placeholder: string; mic: Mic; max: number; lang?: string; busy: boolean;
-  extra?: ReactNode; inputRef?: Ref<HTMLInputElement>; onFocus?: () => void; onBlur?: () => void;
+  extra?: ReactNode; inputRef?: Ref<HTMLInputElement>;
 }) {
   const has = !!value.trim();
   return (
@@ -108,7 +96,7 @@ export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, bus
       {(mic.listening || mic.note) && <small className="ct-hint" role="status">{mic.listening ? tt('듣고 있어요 · 손을 떼면 보내져요') : mic.note}</small>}
       <div className={`ct-pill${mic.listening ? ' rec' : ''}`}>
         {mic.listening ? <p className="ct-xlive" lang={lang}>{mic.heard || tt('듣고 있어요…')}</p>
-          : <input ref={inputRef} value={value} maxLength={max} onChange={(e) => { mic.setNote(''); onChange(e.target.value); }} onFocus={onFocus} onBlur={onBlur} placeholder={placeholder} aria-label={placeholder} lang={lang} autoComplete="off" enterKeyHint="send" />}
+          : <input ref={inputRef} value={value} maxLength={max} onChange={(e) => { mic.setNote(''); onChange(e.target.value); }} placeholder={placeholder} aria-label={placeholder} lang={lang} autoComplete="off" enterKeyHint="send" />}
         {mic.listening ? <button type="button" className="txt" onClick={mic.cancel}>{tt('취소')}</button> : extra}
         {has && !mic.listening
           ? <button type="submit" className="ct-xsend" aria-label={tt('보내기')} disabled={busy}><Send /></button>

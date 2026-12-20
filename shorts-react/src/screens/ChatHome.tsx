@@ -93,7 +93,7 @@ export function ChatHome({ tab, onTab, onOpen }: { tab: Place; onTab: (p: Place)
           <div className="r"><p>Can I get extra ice, please?</p></div>,
         ]]),
       ],
-      points: [['lang', tt('내 언어로 써도 *영어로 바꿔* 줘요')], ['star', tt('더 *자연스러운 문장*을 알려 줘요')], ['bulb', tt('할 말이 안 떠오르면 *추천*해 줘요')]] },
+      points: [['lang', tt('내 언어로 써도 *영어로 바꿔* 줘요')], ['pencil', tt('더 *자연스러운 문장*을 알려 줘요')], ['spark', tt('할 말이 안 떠오르면 *추천*해 줘요')]] },
     { id: 'tr', name: tt('번역'), go: tt('번역하기'),
       points: [['swap', tt('언어를 안 골라도 *자동으로* 바꿔 줘요')], ['lang', tt('질문을 써도 대답 없이 *그대로 번역*해요')], ['book', tt('*주요 단어의 뜻*도 같이 알려 줘요')]] },
     ...(roomOn ? [{ id: 'room', name: tt('그룹방'), go: tt('그룹방 들어가기'), // 서버 주소(VITE_ROOM_API)가 있을 때만
