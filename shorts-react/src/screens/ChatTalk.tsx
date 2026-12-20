@@ -10,7 +10,7 @@ import { useActions } from '../lib/useActions';
 import { useUi } from '../ui';
 import { closeness, hush, ko, Marked } from './Call';
 import { Demo } from './ChatDemo';
-import { Dots, Foot, Hear, MicWarn, Rise, SaveSentence, Seg, Send, useMic, Words, type Mode } from './ChatParts';
+import { Dots, Foot, Hear, MicWarn, Rise, SaveSentence, Send, useMic, Words } from './ChatParts';
 
 // 대본이 끝나도 대화는 이어져요. 그때 AI에게 주는 안내
 const FREE = 'React to what they said, then ask one new easy question that fits this chat. Do not say goodbye.';
@@ -28,7 +28,7 @@ const plain = (s: string) => s.trim().toLowerCase().replace(/[.!?]$/, '');
 type Draft = { src: string; r: { text: string; words: Word[] } | 'wait' | null };
 
 /** AI와 대화. 말할 때마다 이 기기에 저장해서 다음에 그대로 이어져요. example: 처음 온 사람이면 짧은 예시를 가운데에 보여 줘요 */
-export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; example: boolean; greet: boolean; onBack: () => void; onMode: (m: Mode) => void }) {
+export function ChatTalk({ p, example, greet, onBack }: { p: Person; example: boolean; greet: boolean; onBack: () => void }) {
   const { speak } = useUi();
   const { logAct } = useActions();
   const [old] = useState(() => loadSaved().find((s) => s.id === p.id));
@@ -151,9 +151,8 @@ export function ChatTalk({ p, example, greet, onBack, onMode }: { p: Person; exa
     <section className="screen ct ct-talk">
       <header className="ct-head">
         <button aria-label={tt('뒤로')} onClick={() => { hush(); onBack(); }}><Icon name="back" /></button>
-        <Seg mode="talk" onMode={(m) => { hush(); onMode(m); }} /><span />
+        <h1>{p.who}<small>{tt(p.title)}</small></h1><span />
       </header>
-      <p className="ct-who">{p.who} · {tt(p.title)}</p>
       <div className="ct-body" ref={box} aria-live="polite">
         {msgs.map((m, i) => m.who === 'ai' ? (
           <div key={i} className="ai">

@@ -10,18 +10,6 @@ import { useUi } from '../ui';
 import { hush, micMsg, Recognition, type SpeechRec } from './Call';
 
 // AI 채팅의 대화·번역 화면이 같이 쓰는 부품
-export type Mode = 'talk' | 'tr';
-
-/** 맨 위 버튼: 대화 ↔ 번역 */
-export function Seg({ mode, onMode }: { mode: Mode; onMode: (m: Mode) => void }) {
-  return (
-    <div className="ct-seg" role="group" aria-label={tt('대화와 번역 바꾸기')}>
-      <button className={mode === 'talk' ? 'on' : ''} aria-pressed={mode === 'talk'} onClick={() => mode !== 'talk' && onMode('talk')}><Icon name="chat" />{tt('대화')}</button>
-      <button className={mode === 'tr' ? 'on' : ''} aria-pressed={mode === 'tr'} onClick={() => mode !== 'tr' && onMode('tr')}><Icon name="globe" />{tt('번역')}</button>
-    </div>
-  );
-}
-
 export const Send = () => <svg className="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 export const Dots = () => <span className="ct-dots" aria-hidden="true"><i /><i /><i /></span>;
 /** 펼쳐지며 나타나는 자리 */
