@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>글로벌 시가총액 순위</title>
+<style>
+body{font:15px system-ui,sans-serif;margin:0;background:#faf9f6;color:#222}
+main{max-width:860px;margin:0 auto;padding:24px 16px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:#777;font-size:13px;margin-bottom:12px}
+input{width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:10px;font:inherit;box-sizing:border-box;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid #f0efea;white-space:nowrap}
+th{font-size:12px;color:#777;background:#f6f5f1}
+td:nth-child(2),th:nth-child(2){text-align:left;white-space:normal}
+td:first-child,th:first-child{text-align:center;color:#999;width:40px}
+.sym{color:#999;font-size:12px}.up{color:#16a34a}.dn{color:#dc2626}
+</style></head><body><main>
+<h1>글로벌 시가총액 순위</h1><div class="sub" id="sub">불러오는 중…</div>
+<input id="q" placeholder="회사 이름이나 티커 검색">
+<table><thead><tr><th>#</th><th>회사</th><th>시가총액</th><th>주가</th><th>오늘</th></tr></thead><tbody id="b"></tbody></table>
+</main><script>
+let rows=[];
+const fmt=v=>v>=1e12?'$'+(v/1e12).toFixed(2)+' T':'$'+(v/1e9).toFixed(1)+' B';
+function draw(){
+  const q=document.getElementById('q').value.toLowerCase();
+  b.innerHTML=rows.map((r,i)=>({r,i})).filter(({r})=>(r.name+r.symbol).toLowerCase().includes(q)).map(({r,i})=>{
+    const c=r.change_pct,cls=c>=0?'up':'dn';
+    return `<tr><td>${i+1}</td><td>${r.name}<br><span class="sym">${r.symbol}</span></td><td>${fmt(r.cap_usd)}</td><td>${r.price?.toLocaleString()} ${r.currency}</td><td class="${cls}">${c==null?'-':(c>=0?'+':'')+c.toFixed(2)+'%'}</td></tr>`}).join('');
+}
+// 배포 후 Worker 주소로 바꾸세요. 로컬 시험은 localhost:8787
+const API='https://marketcap-proto.ai-call-worker.workers.dev/';
+function load(){
+  fetch(API).then(r=>r.json()).then(d=>{if(!d.rows.length)throw 0;return d}).catch(()=>fetch('data.json').then(r=>r.json())) // 서버가 없으면 data.json
+  .then(d=>{rows=d.rows;sub.textContent=`${rows.length}개 회사 · 업데이트 ${d.updated} · 지연 시세 · 1분마다 새로고침`;draw()});
+}
+load();setInterval(load,60000);
+q.oninput=draw;
+</script></body></html>

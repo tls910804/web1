@@ -42,7 +42,7 @@ jobs:
         run: |
           mkdir _site
           rsync -a --exclude='.git' --exclude='.github' --exclude='_site' --exclude='node_modules' --exclude='shorts-react' --exclude='.claude' \
-            --exclude='참고자료' --exclude='docs' --exclude='tools' --exclude='ai-call-worker' --exclude='HANDOFF.md' --exclude='CLAUDE.md' --exclude='README.md' --exclude='.DS_Store' ./ _site/
+            --exclude='참고자료' --exclude='docs' --exclude='tools' --exclude='marketcap-proto' --exclude='ai-call-worker' --exclude='HANDOFF.md' --exclude='CLAUDE.md' --exclude='README.md' --exclude='.DS_Store' ./ _site/
           mkdir _site/app
           cp -R shorts-react/dist/. _site/app/
           # 음성 파일은 R2(audio.langshorts.com)에서 받아요. 목록(manifest.json)만 사이트에 남겨요 (tools/audio/upload_r2.sh로 먼저 올리기)
