@@ -155,7 +155,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   // 자동재생: 카드가 바뀌거나 자동재생을 켜면 발음을 들려준다
   useEffect(() => {
     if (!state.auto || !cur || cur.video || cur.quiz) return; // 퀴즈 카드는 읽으면 답이 들려서 안 읽어요
-    const t = setTimeout(() => speak(sentence(cur), cur.lang, { repeat: state.autoRepeat, quiet: true }), 150); // 빠르게 여러 장 넘길 때 중간 카드는 안 읽게 짧게만 기다려요
+    const t = setTimeout(() => speak(sentence(cur), cur.lang, { repeat: state.autoRepeat, quiet: true }), 50); // 빠르게 여러 장 넘길 때 중간 카드는 안 읽게 짧게만 기다려요
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [curId, state.auto, state.autoRepeat]);
