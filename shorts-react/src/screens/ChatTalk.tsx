@@ -8,7 +8,7 @@ import { needsEnglish } from '../lib/native';
 import { useActions } from '../lib/useActions';
 import { useUi } from '../ui';
 import { closeness, hush, ko } from './Call';
-import { Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, useMic, Words } from './ChatParts';
+import { Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, Tappable, useMic, WordPeek, Words } from './ChatParts';
 
 // 대본이 끝나도 대화는 이어져요. 그때 AI에게 주는 안내
 const FREE = 'React to what they said, then ask one new easy question that fits this chat. Do not say goodbye.';
@@ -120,7 +120,8 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
   };
 
   // 목소리는 첫인사(turn 0)만 있어요. 이어지는 답은 글만
-  const says = (m: Msg) => <><span lang="en">{m.en}</span>{(m.tr || ko(m.ko)) && <small>{m.tr || ko(m.ko)}</small>}</>;
+  const [peek, setPeek] = useState<{ i: number; w: string } | null>(null);
+  const says = (m: Msg, i: number) => <><span lang="en"><Tappable text={m.en} on={peek?.i === i ? peek.w : undefined} onWord={(w) => setPeek((x) => (x?.i === i && x.w === w ? null : { i, w }))} /></span>{(m.tr || ko(m.ko)) && <small>{m.tr || ko(m.ko)}</small>}</>;
   const face = <Avatar id={p.id} className="ct-face" />;
   return (
     <section className="screen ct ct-talk">
@@ -132,7 +133,11 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
         {msgs.map((m, i) => m.who === 'ai' ? (
           <div key={i} className="ai">
             {face}
-            {m.turn === 0 ? <button className="bub" aria-label={`${m.en} ${tt('다시 듣기')}`} onClick={() => speak(m.en, 'en')}>{says(m)}</button> : <div className="bub">{says(m)}</div>}
+            <div>
+              {/* 첫인사는 말풍선을 누르면 다시 들어요. 단어 버튼은 뜻만 보여 줘요 */}
+              {m.turn === 0 ? <div className="bub hear" onClick={() => speak(m.en, 'en')}>{says(m, i)}</div> : <div className="bub">{says(m, i)}</div>}
+              {peek?.i === i && <WordPeek w={peek.w} ctx={m.en} />}
+            </div>
           </div>
         ) : (
           <div key={i} className="me">

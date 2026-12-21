@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode, type Ref } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { setAudioMode } from '../lib/audio';
-import type { Fix, Word } from '../lib/callAi';
+import { aiTranslate, type Fix, type Word } from '../lib/callAi';
 import { sentCard, wordCard } from '../lib/chat';
 import { lang as langOf } from '../lib/text';
 import { useActions } from '../lib/useActions';
@@ -25,13 +25,13 @@ export function SaveSentence({ text, mean, lang }: { text: string; mean: string;
   return <button className={`ct-chip${on ? ' on' : ''}`} aria-pressed={on} onClick={() => toggleSave('s', card)}><Icon name="mark" />{on ? tt('담았어요') : tt('문장 저장')}</button>;
 }
 /** 핵심 단어: 뜻 · 듣기 · 저장. sent면 단어 대신 문장 목록(다른 표현) */
-export function Words({ words, lang, sent = false }: { words?: Word[]; lang: string; sent?: boolean }) {
+export function Words({ words, lang, sent = false, title = true }: { words?: Word[]; lang: string; sent?: boolean; title?: boolean }) {
   const { speak } = useUi();
   const { findSaved, toggleSave } = useActions();
   if (!words?.length) return null;
   return (
     <div className={`ct-words${sent ? ' sent' : ''}`}>
-      <small>{sent ? tt('이렇게도 말할 수 있어요') : tt('핵심 단어')}</small>
+      {title && <small>{sent ? tt('이렇게도 말할 수 있어요') : tt('핵심 단어')}</small>}
       {words.map((w) => { const kind = sent ? 's' : 'w', card = sent ? sentCard(w.w, w.m, lang) : wordCard(w, lang), on = !!findSaved(kind, card); return (
         <div key={w.w} className="ct-xw">
           <p><b lang={lang}>{w.w}</b> {w.m}</p>
@@ -39,6 +39,28 @@ export function Words({ words, lang, sent = false }: { words?: Word[]; lang: str
           <button className={on ? 'on' : ''} aria-pressed={on} aria-label={`${w.w} ${tt('저장')}`} onClick={() => toggleSave(kind, card)}><Icon name="mark" /></button>
         </div>
       ); })}
+    </div>
+  );
+}
+
+// AI 말의 단어를 하나씩 누를 수 있게 나눠요 (영어 낱말만 버튼, 띄어쓰기·문장부호는 그대로)
+export function Tappable({ text, on, onWord }: { text: string; on?: string; onWord: (w: string) => void }) {
+  return <>{text.split(/([A-Za-z][A-Za-z'’-]*)/).map((p, j) => (j % 2 ? <button key={j} className={`tw${p === on ? ' on' : ''}`} onClick={(e) => { e.stopPropagation(); onWord(p); }}>{p}</button> : p))}</>;
+}
+
+// 누른 단어의 문장 속 뜻: 번역 기능에 문장과 같이 한 번만 묻고 기억해요
+const meant = new Map<string, Promise<Word | null>>();
+const meanOf = (w: string, ctx: string) => {
+  const k = w.toLowerCase().replace(/[’']s$/, ''), key = `${k}\n${ctx}`;
+  if (!meant.has(key)) meant.set(key, aiTranslate(k, 'en', undefined, ctx).then((r) => (r ? r.words.find((x) => x.w.toLowerCase() === k) ?? { w: k, m: r.text } : (meant.delete(key), null))));
+  return meant.get(key)!;
+};
+export function WordPeek({ w, ctx }: { w: string; ctx: string }) {
+  const [r, setR] = useState<Word | null | 'wait'>('wait');
+  useEffect(() => { let on = true; setR('wait'); meanOf(w, ctx).then((x) => on && setR(x)); return () => { on = false; }; }, [w, ctx]);
+  return (
+    <div className="ct-peek" role="status">
+      {r === 'wait' ? <Dots /> : r ? <Words words={[r]} lang="en" title={false} /> : <p>{tt('지금은 번역을 못 불러왔어요. 잠시 뒤에 다시 해 주세요')}</p>}
     </div>
   );
 }
