@@ -12,6 +12,7 @@ th{font-size:12px;color:#777;background:#f6f5f1}
 td:nth-child(2),th:nth-child(2){text-align:left;white-space:normal}
 td:first-child,th:first-child{text-align:center;color:#999;width:40px}
 #pg{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:14px}#pg button{padding:10px 18px;border:1px solid #ddd;border-radius:10px;background:#fff;font:inherit;cursor:pointer}#pg button:disabled{opacity:.4;cursor:default}#info{color:#555}
+.co{display:flex;align-items:center;gap:10px}.logo{width:28px;height:28px;flex:none;border-radius:6px;background:#eceae4;color:#777;display:grid;place-items:center;font-size:13px;font-weight:600;position:relative;overflow:hidden}.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
 .sym{color:#999;font-size:12px}.up{color:#16a34a}.dn{color:#dc2626}
 </style></head><body><main>
 <h1>글로벌 시가총액 순위</h1><div class="sub" id="sub">불러오는 중…</div>
@@ -28,7 +29,7 @@ function draw(){
   info.textContent=`${page+1} / ${pages} 페이지 (${hit.length.toLocaleString()}개)`;prev.disabled=page==0;next.disabled=page>=pages-1;
   b.innerHTML=hit.slice(page*SIZE,(page+1)*SIZE).map(({r,i})=>{
     const c=r.change_pct,cls=c>=0?'up':'dn';
-    return `<tr><td>${i+1}</td><td>${r.name}<br><span class="sym">${r.symbol}</span></td><td>${fmt(r.cap_usd)}</td><td>${r.price?.toLocaleString()} ${r.currency}</td><td class="${cls}">${c==null?'-':(c>=0?'+':'')+c.toFixed(2)+'%'}</td></tr>`}).join('');
+    return `<tr><td>${i+1}</td><td><div class="co"><span class="logo" aria-hidden="true">${r.name[0]}<img src="https://financialmodelingprep.com/image-stock/${encodeURIComponent(r.symbol)}.png" alt="" loading="lazy" onerror="this.remove()"></span><div>${r.name}<br><span class="sym">${r.symbol}</span></div></div></td><td>${fmt(r.cap_usd)}</td><td>${r.price?.toLocaleString()} ${r.currency}</td><td class="${cls}">${c==null?'-':(c>=0?'+':'')+c.toFixed(2)+'%'}</td></tr>`}).join('');
 }
 // 데이터 주소: 자동 갱신이 올리는 GitHub 파일 → 예전 Worker(110개) → 같은 폴더 파일
 const SRC=['https://raw.githubusercontent.com/tls910804/web1/marketcap-data/data.json','https://marketcap-proto.ai-call-worker.workers.dev/','data_all.json'];
