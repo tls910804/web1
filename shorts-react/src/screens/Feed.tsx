@@ -6,6 +6,7 @@ import { Icon } from '../components/Icon';
 import { Expr } from '../components/Rows';
 import { fitCard, TipBox } from '../components/TipBox';
 import { CARDS } from '../data';
+import { SpeedSeg } from '../components/SpeedSeg';
 import { WordChips } from '../components/WordChips';
 import { romanOf } from '../lib/romanCard';
 import { cardsStatus } from '../lib/cards';
@@ -77,6 +78,12 @@ export function VideoBlock({ video, active, onSpoken }: { video: NonNullable<Car
   return <div className={video.full ? 'vfull' : 'vid'} style={video.ratio ? { '--ar': video.ratio } as React.CSSProperties : undefined}><div ref={ref} /></div>;
 }
 
+// 지난번에 보던 문장 (앱을 새로 열었을 때 한 번만 써요)
+const FEED_AT = 'feed-at';
+let resumeId = (() => { try { return localStorage.getItem(FEED_AT) || ''; } catch { return ''; } })();
+// 이번에 틀린 퀴즈의 문장 id. 다른 탭에 다녀와도 카드 순서가 그대로이게 화면 밖에 둬요
+let missedIds: string[] = [];
+
 /** onlyVideo: 쇼츠 탭 — 같은 카드 화면에서 영상 카드만 보여준다 */
 // overlay: 임시 시안 — 영상을 화면 가득, 자막을 영상 아래쪽에 겹쳐 보여 준다
 export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: boolean } = {}) {
@@ -106,7 +113,8 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     const first = CARDS.filter((c) => c.id === 'en160');
     return [...first, ...l.filter((c) => c.id !== 'en160')];
   }, [state, activeCats, activeTab]);
-  const items = useMemo(() => withQuizzes(textCards), [textCards]); // 5장마다 퀴즈 카드
+  const [missed, setMissed] = useState(missedIds);
+  const items = useMemo(() => withQuizzes(textCards, missed), [textCards, missed]); // 5장마다 퀴즈 카드, 틀리면 3장 뒤에 한 번 더
   const vidCards = useMemo(() => videoCards(state), [state]);
   const cards: Item[] = onlyVideo ? vidCards : items;
   const cur: Item | undefined = cards[Math.min(index, Math.max(cards.length - 1, 0))];
@@ -119,6 +127,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     const ok = a === answerOf(it.quiz);
     setPicked((p) => ({ ...p, [it.id]: a }));
     set((s) => ({ quiz: markQuiz(s.quiz, it.quiz!.id, ok) }));
+    if (!ok && !missed.includes(it.quiz.id)) setMissed(missedIds = [...missed, it.quiz.id]);
     if (ok) { ding(); speak(sentence(it.quiz), it.lang, { quiet: true }); }
     navigator.vibrate?.(ok ? 8 : [10, 40, 10]);
   };
@@ -128,9 +137,20 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const lo = Math.max(0, index - 3), hi = Math.min(cards.length, index + 4);
   useLayoutEffect(() => {
     const el = listRef.current;
-    if (el) el.scrollTop = Math.min(index, Math.max(cards.length - 1, 0)) * el.clientHeight;
+    let at = Math.min(index, Math.max(cards.length - 1, 0));
+    const back = onlyVideo || !resumeId ? -1 : cards.findIndex((c) => c.id === resumeId);
+    if (back > 0 && back < cards.length - 1) setIndex(at = back); // 끝까지 다 봤으면 처음부터
+    if (el) el.scrollTop = at * el.clientHeight;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [listKey]);
+
+  // 보던 문장을 기억해요 (퀴즈 카드는 빼고)
+  useEffect(() => {
+    if (onlyVideo || !cur || cur.quiz) return;
+    if (cur.id === resumeId) resumeId = '';
+    try { localStorage.setItem(FEED_AT, cur.id); } catch { /* 못 적으면 다음에 처음부터 */ }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [curId]);
 
   // 자동재생: 카드가 바뀌거나 자동재생을 켜면 발음을 들려준다
   useEffect(() => {
@@ -163,7 +183,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
       const off = Math.abs(el.scrollTop / el.clientHeight - i); // 0(멈춤) ~ 0.5(딱 중간)
       if (actsRef.current) actsRef.current.style.opacity = off && !calm ? `${1 - off * 2}` : '';
     }
-    if (i !== index) { setIndex(i); navigator.vibrate?.(6); if (!onlyVideo) flick(); }
+    if (i !== index) { if (!onlyVideo) resumeId = ''; setIndex(i); navigator.vibrate?.(6); if (!onlyVideo) flick(); }
   };
 
   // 카드 빈 곳을 두 번 탭하면 문장 저장
@@ -196,7 +216,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const [menu, setMenu] = useState(false);
   const [pop, setPop] = useState<'spd' | 'more' | null>(null); // 오른쪽 버튼의 작은 메뉴 (속도 / ⋯)
   useEffect(() => setPop(null), [curId]);
-  // 듣기 버튼을 길게 누르면 속도 메뉴
+  // 쇼츠: 듣기 버튼을 길게 누르면 속도 메뉴 (문장 카드는 오른쪽 위 SpeedSeg로)
   const hold = useRef(0), held = useRef(false);
   const holdStart = () => { held.current = false; hold.current = window.setTimeout(() => { held.current = true; setPop('spd'); navigator.vibrate?.(10); }, 450); };
   const holdEnd = () => clearTimeout(hold.current);
@@ -306,7 +326,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
         </div>
       </div>}
       {menu && <FilterMenu tabs={tabs} tab={activeTab} cats={activeCats} onClose={() => setMenu(false)}
-        onApply={(level, t, picked) => { set({ level }); setTab(t); setCats(picked); setIndex(0); setMenu(false); }} />}
+        onApply={(level, t, picked) => { resumeId = ''; set({ level }); setTab(t); setCats(picked); setIndex(0); setMenu(false); }} />}
 
       {guide && (
         <Dim className="feed-guide" onClick={closeGuide}>
@@ -320,22 +340,32 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
         </Dim>
       )}
 
+      {/* 듣기와 속도: 카드를 넘겨도 오른쪽 위 같은 자리에 */}
+      {!onlyVideo && cur && !cur.quiz && (
+        <div className="listen">
+          <SpeedSeg play={(v) => speak(sentence(cur), cur.lang, { speed: v })} />
+          <button className="say" aria-label={tt('발음 듣기')} onClick={() => speak(sentence(cur), cur.lang)}><Icon name="speak" /></button>
+        </div>
+      )}
+
       {cards.length > 0 && !cur?.quiz && (
         <div className="acts" ref={actsRef}>
           <button key={saved ? 'on' : 'off'} className={`act${saved ? ' on pop' : ''}`} aria-label={tt('배울 문장으로 저장')} onClick={() => cur && toggleSave('s', cur)}><Icon name="mark" /></button>
-          <div className="spd-wrap">
-            <button className="act" aria-label={tt('발음 듣기')} onPointerDown={holdStart} onPointerUp={holdEnd} onPointerLeave={holdEnd} onPointerCancel={holdEnd} onContextMenu={(e) => e.preventDefault()}
-              onClick={() => { if (held.current) { held.current = false; return; } if (cur) speak(sentence(cur), cur.lang); }}><Icon name="speak" /></button>
-            <button className={`spd-tag${state.speed < 1 ? ' on' : ''}`} aria-label={tt('듣기 속도')} aria-expanded={pop === 'spd'} onClick={() => setPop(pop === 'spd' ? null : 'spd')}>{state.speed}×</button>
-            {pop === 'spd' && (
-              <div className="spd-pop" role="menu">
-                <b>{tt('듣기 속도')}</b>
-                {([[1, '보통'], [0.8, '조금 느리게'], [0.6, '느리게']] as const).map(([v, n]) => (
-                  <button key={v} role="menuitemradio" aria-checked={state.speed === v} className={state.speed === v ? 'on' : ''} onClick={() => pickSpeed(v, tt(n))}><i>{v}×</i>{tt(n)}</button>
-                ))}
-              </div>
-            )}
-          </div>
+          {onlyVideo && (
+            <div className="spd-wrap">
+              <button className="act" aria-label={tt('발음 듣기')} onPointerDown={holdStart} onPointerUp={holdEnd} onPointerLeave={holdEnd} onPointerCancel={holdEnd} onContextMenu={(e) => e.preventDefault()}
+                onClick={() => { if (held.current) { held.current = false; return; } if (cur) speak(sentence(cur), cur.lang); }}><Icon name="speak" /></button>
+              <button className={`spd-tag${state.speed < 1 ? ' on' : ''}`} aria-label={tt('듣기 속도')} aria-expanded={pop === 'spd'} onClick={() => setPop(pop === 'spd' ? null : 'spd')}>{state.speed}×</button>
+              {pop === 'spd' && (
+                <div className="spd-pop" role="menu">
+                  <b>{tt('듣기 속도')}</b>
+                  {([[1, '보통'], [0.8, '조금 느리게'], [0.6, '느리게']] as const).map(([v, n]) => (
+                    <button key={v} role="menuitemradio" aria-checked={state.speed === v} className={state.speed === v ? 'on' : ''} onClick={() => pickSpeed(v, tt(n))}><i>{v}×</i>{tt(n)}</button>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
           <button className={`act${state.hideTr ? ' off' : ''}`} aria-label={tt('해석 가리기')} onClick={() => set({ hideTr: !state.hideTr })}><Icon name={state.hideTr ? 'eyeOff' : 'eye'} /></button>
           {cur && !cur.video && romanOf(cur) && <button className={`act ro-btn${state.roman ? ' on' : ''}`} aria-label={tt('발음 보기')} aria-pressed={state.roman} onClick={() => set({ roman: !state.roman })}><i>가a</i></button>}
           <div className="spd-wrap">
@@ -371,7 +401,7 @@ function QuizCard({ item, picked, native, onPick }: { item: Item; picked?: strin
       </div>
       {picked
         ? <p className={`qz-res ${ok ? 'ok' : 'no'}`}><i aria-hidden>{ok ? '✓' : '✕'}</i>{ok ? tt('정답이에요') : tt('아깝게 틀렸어요')}</p>
-        : <p className="qz-ask">{tt('빈칸에 들어갈 말은?')}</p>}
+        : <p className="qz-ask">{item.id.startsWith('r:') ? tt('한 번 더 해 봐요') : tt('빈칸에 들어갈 말은?')}</p>}
       <div className="words" lang={langTag(q.lang)}>
         {q.words.map((w, i) => (q.key.includes(i)
           ? i === first && <span key={i} className={`w${picked ? ' qz-ans' : ' qz-blank'}`}>{picked ? q.key.map((k) => q.words[k]).join(' ') : '\u00a0'}</span>
