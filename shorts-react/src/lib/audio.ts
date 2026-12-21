@@ -18,6 +18,10 @@ fetch(`${CONTENT_BASE}audio/manifest.json`)
 let player: HTMLAudioElement | null = null; // 테스트(브라우저 아님)에서도 불러올 수 있게 처음 쓸 때 만들어요
 // crossOrigin: R2(다른 주소) 음성을 Web Audio에 연결하면 CORS 허가 없이는 소리가 0이 돼요 (버킷에 CORS 설정함)
 const getPlayer = () => (player ??= Object.assign(new Audio(), { crossOrigin: 'anonymous' }));
+// 아이폰은 Web Audio에 연결한 재생기로 속도를 바꾸면 소리가 뚝뚝 끊겨요 → 1배속이 아닐 땐 연결 안 한 재생기로 틀어요
+let plainPlayer: HTMLAudioElement | null = null;
+const getPlain = () => (plainPlayer ??= Object.assign(new Audio(), { crossOrigin: 'anonymous' }));
+let routed = false;
 function silentWav() {
   const n = 240, b = new DataView(new ArrayBuffer(44 + n * 2)); // 24kHz 10ms 무음
   const s = (o: number, t: string) => [...t].forEach((c, i) => b.setUint8(o + i, c.charCodeAt(0)));
@@ -40,11 +44,12 @@ const unlock = () => {
     if (AC && !ctx) {
       if (session) session.type = 'playback';
       ctx = new AC();
-      if (session) ctx.createMediaElementSource(p).connect(ctx.destination); // 다른 기기는 효과음(flick)에만 써요
+      if (session) { ctx.createMediaElementSource(p).connect(ctx.destination); routed = true; } // 다른 기기는 효과음(flick)에만 써요
     }
     ctx?.resume().catch(() => {});
   } catch { /* 안 되면 예전처럼 그냥 재생 */ }
   if (p.paused) { p.src = silentWav(); p.play().catch(() => { unlocked = false; }); } // 첫 터치 전에 막힌 자동재생이 있어도 무음으로 잠금만 풀어요
+  if (routed) { const q = getPlain(); q.src = silentWav(); q.play().catch(() => {}); } // 속도 바꿀 때 쓰는 재생기도 잠금을 풀어 둬요
 };
 if (typeof document !== 'undefined') ['touchend', 'click'].forEach((t) => document.addEventListener(t, unlock, { capture: true }));
 
@@ -111,7 +116,7 @@ export function playAudio(text: string, lang: string, rate: number, repeat = 1):
   const url = `${base}${e.f}${slowFile ? '.slow' : ''}.m4a`;
   let left = repeat;
   const play = () => {
-    const a = getPlayer();
+    const a = routed && !slowFile && rate !== 1 ? getPlain() : getPlayer();
     ctx?.resume().catch(() => {}); // 앱을 다시 열었을 때 멈춰 있으면 깨워요 (안 깨우면 소리가 안 나요)
     a.src = url;
     // 느린 파일이 따로 없으면 보통 파일을 느리게(음높이는 그대로). 사파리는 src를 바꾸면 속도를 default로 되돌려요
