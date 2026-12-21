@@ -25,17 +25,36 @@ const BOOK = { ...WORDS, ...WORDS_TOEIC, ...WORDS_TOEFL } as unknown as Record<s
 const BOOK_VI = Object.fromEntries(Object.entries(WORDS_VI as Record<string, string[][]>).map(([c, v]) =>
   [c, BOOK[c].map((w, i): Word => (v[i] ? [w[0], v[i][0], w[2], v[i][1], w[4]] : w))]));  // shortcut: 베트남어 뜻이 없는 단어(101~200번)는 원래 뜻으로
 // shortcut: 토익 단어 뜻은 한국어만 있어서 베트남어 화면에서도 한국어로 보여요
-const bookOf = (code: string) => (uiLang() === 'vi' && BOOK_VI[code]) || BOOK[code];
+const plainOf = (code: string) => (uiLang() === 'vi' && BOOK_VI[code]) || BOOK[code];
 /** 단어장 id의 언어 (듣기·글자 모양용) */
 const langOf = (book: string) => book.split('-')[0];
+const MIX = 'mix';
+/** 한 언어의 '모두 섞기'를 뺀 진짜 단어장 id들 */
+const realBooks = (lang: string) => Object.keys(BOOK).filter((k) => langOf(k) === lang);
+// 모두 섞기: 단어장들을 한 단어씩 번갈아 이어 붙여요. 기록은 원래 단어장 것을 그대로 써요
+const mixCache = new Map<string, Word[]>();
+const mixOf = (lang: string) => {
+  const ck = `${uiLang()}:${lang}`;
+  if (!mixCache.has(ck)) {
+    const lists = realBooks(lang).map(plainOf), out: Word[] = [];
+    for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) out.push(l[i]);
+    mixCache.set(ck, out);
+  }
+  return mixCache.get(ck)!;
+};
+const isMix = (code: string) => code.endsWith(`-${MIX}`);
+const bookOf = (code: string) => (isMix(code) ? mixOf(langOf(code)) : plainOf(code));
+// 단어 → 원래 단어장 ('en:invoice' → 'en-toeic'). 단어장끼리 겹치는 단어는 없어요
+const ORIGIN = new Map(Object.entries(BOOK).flatMap(([k, ws]) => ws.map((w) => [`${langOf(k)}:${w[0]}`, k] as const)));
 /** 언어마다 고를 수 있는 단어장. 단어가 있는 것만 보여요 */
 const SHELF = [
   { id: '', emoji: '💬', bg: '#e8f3ff', title: '일상 회화', desc: '친구·가게·여행에서 매일 쓰는 말' },
   { id: 'toeic', emoji: '💼', bg: '#fff3e0', title: '토익', desc: '회사·이메일·회의에 나오는 말' },
   { id: 'toefl', emoji: '🎓', bg: '#e8f8ef', title: '토플', desc: '강의·캠퍼스·과학 글에 나오는 말' },
+  { id: MIX, emoji: '🔀', bg: '#fdeef4', title: '모든 단어', desc: '일상·토익·토플 단어를 섞어서 배워요' },
 ];
 const bookId = (code: string, id: string) => (id ? `${code}-${id}` : code);
-const keyOf = (code: string, w: Word) => `${code}:${w[0]}`;
+const keyOf = (code: string, w: Word) => `${isMix(code) ? ORIGIN.get(`${langOf(code)}:${w[0]}`) ?? code : code}:${w[0]}`;
 // 주제 → 단어들. 주제 이름은 tt()로 번역해요
 const TOPICS = TOPIC_DATA as Record<string, Record<string, string[]>>;
 // 아는 단어 고르기를 한 번 지나갔다는 표시 (단어 키와 겹치지 않게 '#')
@@ -56,7 +75,7 @@ export function Vocab() {
   const codes = Object.keys(BOOK).filter((c) => !c.includes('-') && c !== state.native);
   const [picked, setPicked] = useState(() => state.learn.find((c) => codes.includes(c)) ?? codes[0]);
   const code = codes.includes(picked) ? picked : codes[0];
-  const shelf = SHELF.filter((b) => BOOK[bookId(code, b.id)]);
+  const shelf = SHELF.filter((b) => (b.id === MIX ? realBooks(code).length > 1 : BOOK[bookId(code, b.id)]));
   const shelfId = shelf.some((b) => b.id === state.vocabBook[code]) ? state.vocabBook[code] : '';
   const book = bookId(code, shelfId);
   const words = bookOf(book);
@@ -181,37 +200,26 @@ export function Vocab() {
   // 첫 화면 (Figma 1204:431): 단어장 카드 목록. 고른 카드가 펼쳐져 숫자 3개가 보이고, 숫자를 누르면 내 단어가 열려요
   if (view === 'home') {
     const c = vocabCounts(keys, state.vocab), noRec = c.seen === 0;
-    const started = !!state.vocab[startKey(book)];
+    // 모두 섞기는 다른 단어장을 하나라도 시작했으면 수준 테스트 없이 바로
+    const started = !!state.vocab[startKey(book)] || (isMix(book) && realBooks(code).some((k) => state.vocab[startKey(k)]));
     const done = dayDone && !noRec;
     const unitC = tt('{n}장', { n: '' }).trim(), unitW = tt('{n}개', { n: '' }).trim();
     const num = (n: number, u: string) => <span className="n"><b>{n}</b><small>{u}</small></span>;
     const choose = (id: string) => { set({ vocabBook: { ...state.vocabBook, [code]: id } }); setAll(false); };
     const title = (b: (typeof SHELF)[number]) => tt(b.title);
     const cur = shelf.find((b) => b.id === shelfId) ?? shelf[0];
-    // 일상 회화·토익·토플을 모두 더한 숫자
-    const all = vocabCounts(shelf.flatMap((b) => { const id = bookId(code, b.id); return bookOf(id).map((w) => keyOf(id, w)); }), state.vocab);
     return (
       <section className="screen">
         <div className="vb-home">
           <div className="vb-top-row"><h1>{tt('단어장')}</h1>{langPick}</div>
-          {all.seen > 0 && (
-            <div className="vb-total">
-              <small>{tt('전체')}</small>
-              <span className="vb-stats">
-                <span className="b"><small>{tt('배운 단어')}</small>{num(all.learned, unitW)}</span>
-                <span className="c"><small>{tt('몰랐던 단어')}</small>{num(all.missed, unitW)}</span>
-                <span><small>{tt('본 카드')}</small>{num(all.seen, unitC)}</span>
-              </span>
-            </div>
-          )}
           <p className="vb-ask">{tt('어떤 단어를 배울까요?')}</p>
           <div className="vb-books">
             {shelf.map((b) => {
-              const on = b.id === shelfId, id = bookId(code, b.id), list = bookOf(id);
+              const on = b.id === shelfId;
               const head = (
                 <span className="vb-bk-top">
                   <i className="vb-bk-ico" style={{ background: b.bg }} aria-hidden>{b.emoji}</i>
-                  <span><b>{title(b)}</b><small>{on ? tt(b.desc) : (() => { const n = vocabCounts(list.map((w) => keyOf(id, w)), state.vocab).seen; return n ? tt("{a}개 중 {b}개 봤어요", { a: list.length, b: n }) : tt("{n}개 · 아직 시작 전", { n: list.length }); })()}</small></span>
+                  <span><b>{title(b)}</b><small>{tt(b.desc)}</small></span>
                   <i className={`vb-radio${on ? ' on' : ''}`} aria-hidden>{on && <Icon name="check" />}</i>
                 </span>
               );

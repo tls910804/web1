@@ -662,6 +662,8 @@ export const vi: Record<string, string> = {
   "회사·이메일·회의에 나오는 말": "Từ về công việc, email, họp",
   "토플": "TOEFL",
   "강의·캠퍼스·과학 글에 나오는 말": "Từ về bài giảng, trường học, khoa học",
+  "모든 단어": "Tất cả từ",
+  "일상·토익·토플 단어를 섞어서 배워요": "Học lẫn từ đời thường, TOEIC và TOEFL",
   "{a}개 중 {b}개 봤어요": "Đã xem {b}/{a}",
   "{n}개 · 아직 시작 전": "{n} từ · chưa bắt đầu",
   "{b} 시작하기": "Bắt đầu {b}",
