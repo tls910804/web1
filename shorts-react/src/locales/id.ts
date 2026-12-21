@@ -544,6 +544,7 @@ export const id: Record<string, string> = {
   "지금 바로 다시 보기": "Lihat lagi sekarang",
   "지금 연속": "Beruntun saat ini",
   "지금까지 푼 {a}개는 저장돼요. 남은 {b}개는 다음에 다시 보여드릴게요.": "{a} yang sudah kamu kerjakan tersimpan. Sisa {b} kami tampilkan lain kali.",
+  "앱을 닫아 두어도 정해진 시각에 알림이 와요. 아이폰은 홈 화면에 추가해야 받을 수 있어요.": "Pengingat tetap datang pada waktunya meski aplikasi ditutup. Di iPhone, tambahkan aplikasi ke Layar Utama dulu.",
   "지금은 서버 없이 브라우저만으로 동작해서, 알림 시각이 지난 뒤 앱을 열었을 때 알림을 띄워요.": "Untuk sekarang aplikasi berjalan hanya di browser tanpa server, jadi pengingat muncul saat kamu membuka aplikasi setelah waktunya.",
   "지금은 이 기기에만 저장돼요. 기기를 바꿀 땐 설정 › 데이터에서 파일로 내보내 주세요.": "Untuk sekarang hanya disimpan di perangkat ini. Saat ganti perangkat, ekspor file di Pengaturan › Data.",
   "지우고 다시": "Hapus dan ulangi",

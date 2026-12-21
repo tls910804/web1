@@ -5,7 +5,7 @@ import { IconButton } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { Group, Note, Row, ToggleRow } from '../components/Rows';
 import { Lbl } from '../components/Layer';
-import { notifPerm } from '../lib/notify';
+import { notifPerm, pushReady } from '../lib/notify';
 import { roomOn } from '../lib/room';
 import { useActions } from '../lib/useActions';
 import { allCards } from '../lib/feed';
@@ -121,7 +121,7 @@ export function Sub() {
           <ToggleRow label={tt('아침 한 문장')} sub={tt('오전 8시에 오늘의 문장 1개를 보내 드려요')} on={!blocked && state.notify.morning} onClick={() => setNotify('morning')} disabled={blocked} />
           <ToggleRow label={tt('저녁 복습 알림')} sub={tt('복습할 문장이 있는 날만 오후 8시에 알려요')} on={!blocked && state.notify.evening} onClick={() => setNotify('evening')} disabled={blocked} />
         </Group>
-        <Note>{tt('지금은 서버 없이 브라우저만으로 동작해서, 알림 시각이 지난 뒤 앱을 열었을 때 알림을 띄워요.')}</Note></>
+        <Note>{pushReady() ? tt('앱을 닫아 두어도 정해진 시각에 알림이 와요. 아이폰은 홈 화면에 추가해야 받을 수 있어요.') : tt('지금은 서버 없이 브라우저만으로 동작해서, 알림 시각이 지난 뒤 앱을 열었을 때 알림을 띄워요.')}</Note></>
     );
   }
   if (sub === 'display') {

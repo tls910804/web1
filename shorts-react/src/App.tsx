@@ -6,7 +6,7 @@ import { Layer } from './components/Layer';
 import { TAB_SCREENS, TabBar } from './components/TabBar';
 import { Toast } from './components/Toast';
 import { loadCards } from './lib/cards';
-import { dueNotifications } from './lib/notify';
+import { dueNotifications, syncPush } from './lib/notify';
 import { useActions } from './lib/useActions';
 import { speechOk } from './lib/speech';
 import { streakOf } from './lib/srs';
@@ -95,10 +95,12 @@ export function App() {
       const notified = dueNotifications(stateRef.current);
       if (notified) set({ notified });
     };
-    const onVis = () => { if (!document.hidden) check(); };
+    // 앱을 닫을 때 알림 서버에 복습 시각 등을 맞춰 둬요
+    const onVis = () => { if (!document.hidden) check(); else syncPush(stateRef.current); };
     document.addEventListener('visibilitychange', onVis);
     return () => document.removeEventListener('visibilitychange', onVis);
   }, [set]);
+  useEffect(() => { syncPush(stateRef.current); }, [state.notify.morning, state.notify.evening]);
 
   // 저장 공간이 꽉 차면 알려 준다
   useEffect(() => {
@@ -130,6 +132,7 @@ export function App() {
       }
       const notified = dueNotifications(stateRef.current);
       if (notified) set({ notified });
+      syncPush(stateRef.current);
     });
     return () => { off = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
