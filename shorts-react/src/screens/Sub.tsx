@@ -140,7 +140,7 @@ export function Sub() {
   }
   if (sub === 'data') {
     body = (
-      <><Header title={tt('데이터')} />
+      <><Header title={tt('내 기록 백업')} />
         <div className="banner info"><Icon name="info" /><div className="tx"><b>{tt('이 브라우저에만 저장돼 있어요')}</b><span>{tt('백업해 두면 폰을 바꿔도 이어서 쓸 수 있어요')}</span></div></div>
         <Group>
           <Row label={tt('파일로 내보내기')} value="JSON" onClick={exportData} />

@@ -1,5 +1,5 @@
-import { CONTACT, FONT_SIZES, MODES, THEMES } from '../constants';
-import { tt } from '../i18n';
+import { CONTACT, MODES } from '../constants';
+import { tt, uiLang } from '../i18n';
 import { Icon } from '../components/Icon';
 import { Note } from '../components/Rows';
 import { notifySummary } from '../lib/notify';
@@ -115,13 +115,9 @@ export function Settings() {
         <Item icon="book" color="var(--sub)" label={tt('학습 방식')} value={`${state.auto ? tt('자동재생') : tt('수동')} · ${tt(MODES[state.mode].name)}`} onClick={() => openSub('learn')} />
         <Item icon="bell" color="var(--sub)" label={tt('알림')} value={notifySummary(state)} onClick={() => openSub('notify')} />
       </div>
-      <div className="group-t">{tt('화면 · 데이터')}</div>
-      <div className="my-card list">
-        <Item icon="screen" color="var(--sub)" label={tt('화면')} value={`${tt(FONT_SIZES[state.fontSize].name)} · ${tt(THEMES[state.theme])}`} onClick={() => openSub('display')} />
-        <Item icon="download" color="var(--sub)" label={tt('데이터')} value={state.lastBackup ? tt('백업함') : tt('마지막 백업 없음 · 백업하기')} onClick={() => openSub('data')} />
-      </div>
       <div className="group-t">{tt('기타')}</div>
       <div className="my-card list">
+        <Item icon="download" color="var(--sub)" label={tt('내 기록 백업')} value={state.lastBackup ? `${tt('마지막 백업')} ${new Date(state.lastBackup).toLocaleDateString(uiLang(), { month: 'long', day: 'numeric' })}` : tt('저장한 문장·복습 기록을 파일로 보관해요')} onClick={() => openSub('data')} />
         {/* 임시: 온보딩 확인용, 나중에 지운다 */}
         <Item icon="undo" color="var(--sub)" label={tt('처음 화면 다시 보기')} value={tt('언어 고르기부터 다시 시작')} onClick={() => go('onboarding')} />
         <Item icon="info" color="var(--sub)" label={tt('개인정보 안내')} value={CONTACT ? tt('무엇을 저장하고 보내는지 · 문의처') : tt('무엇을 저장하고 보내는지')} onClick={() => openSub('privacy')} />
