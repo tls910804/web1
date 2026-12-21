@@ -59,8 +59,8 @@ export async function aiFix(scene: Scene, said: string, how: 'said' | 'typed', h
 }
 
 /** 번역: 모국어 ↔ 배우는 말. last를 주면 대화에서 그 말에 할 답으로 번역해요 (번역 모드에서는 안 줘요). 실패하면 null */
-export async function aiTranslate(text: string, learn: string, last?: string): Promise<{ from: 'native' | 'learn'; text: string; words: Word[] } | null> {
-  const d = await post('/translate', { device: device(), lang: uiLang(), learn, text, last: last?.slice(0, 300) });
+export async function aiTranslate(text: string, learn: string, last?: string, ctx?: string): Promise<{ from: 'native' | 'learn'; text: string; words: Word[] } | null> {
+  const d = await post('/translate', { device: device(), lang: uiLang(), learn, text, last: last?.slice(0, 300), ctx: ctx?.slice(0, 300) });
   return typeof d?.text === 'string' && d.text ? { from: d.from === 'learn' ? 'learn' : 'native', text: d.text, words: wordsOf(d.words) } : null;
 }
 

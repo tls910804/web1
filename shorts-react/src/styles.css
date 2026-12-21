@@ -1825,6 +1825,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .ct-chip.on{color:var(--ds-blue);font-weight:700}.ct-chip.on .i{fill:currentColor}
 .ct-chip.pri{background:var(--ds-blue);box-shadow:none;color:var(--ds-on);font-weight:700}
 .ct-chip.quiet{background:none;box-shadow:none;padding-right:4px}
+.ct .bub .tw{all:unset;cursor:pointer;border-radius:4px;-webkit-tap-highlight-color:transparent}.ct .bub .tw.on{background:var(--ds-tint);color:var(--ds-blue)}.ct .bub.hear{cursor:pointer}
+.ct-peek{margin-top:6px;padding:2px 14px 12px;border-radius:16px;background:var(--card)}.ct-peek>p{margin:10px 0 0;font-size:14px;color:var(--sub)}.ct-peek .ct-words{padding-top:0;margin-bottom:0}
 .ct-words{padding-top:14px;margin-bottom:-8px}.ct-words small{font-size:12px;font-weight:700;color:var(--sub)}
 .ct-words>.why{margin:4px 0 8px}.ct-words.sent .ct-xw{padding:4px 0}.ct-words.sent .ct-xw b{display:block;line-height:1.35}
 .ct-words .ct-xw{display:flex;align-items:center;min-height:44px;color:var(--sub)}.ct-words .ct-xw p{flex:1;min-width:0}.ct-words .ct-xw b{margin-right:4px;font-size:16px;font-weight:600;color:var(--ink)}

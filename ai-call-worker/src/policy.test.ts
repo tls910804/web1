@@ -69,6 +69,8 @@ test('번역 요청: 글·두 언어가 맞아야 통과, 한도는 따로', () 
   assert.match(transPrompt(t), /Never answer/);
   assert.doesNotMatch(transPrompt(t), /reply in a chat/); // 번역 모드는 앞 대화와 상관없이
   assert.match(transPrompt({ ...t, last: 'Anything else?' }), /Anything else\?/);
+  assert.equal(invalidTrans({ ...t, ctx: 'x'.repeat(301) }), 'ctx');
+  assert.match(transPrompt({ ...t, ctx: 'The line is long.' }), /one word from this sentence: "The line is long\."/);
   const n = { device: POLICY.perDevicePerDay, ip: 0, all: 0 };
   assert.equal(overLimit(n, true), false);
   assert.equal(overLimit({ ...n, device: POLICY.helpPerDevicePerDay }, true), true);
