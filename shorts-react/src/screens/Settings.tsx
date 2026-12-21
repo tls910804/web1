@@ -114,6 +114,11 @@ export function Settings() {
       <div className="my-card list">
         <Item icon="book" color="var(--sub)" label={tt('학습 방식')} value={`${state.auto ? tt('자동재생') : tt('수동')} · ${tt(MODES[state.mode].name)}`} onClick={() => openSub('learn')} />
         <Item icon="bell" color="var(--sub)" label={tt('알림')} value={notifySummary(state)} onClick={() => openSub('notify')} />
+        <button className="my-item" role="switch" aria-checked={state.sfx} onClick={() => set({ sfx: !state.sfx })}>
+          <span className="my-ic" style={{ color: 'var(--sub)', background: 'color-mix(in srgb, var(--sub) 13%, transparent)' }}><Icon name="speak" /></span>
+          <span className="my-tx"><b>{tt('효과음')}</b><small>{state.sfx ? tt('켜짐 · 누를 때 작은 소리') : tt('꺼짐 · 소리 없이')}</small></span>
+          <span className={`switch${state.sfx ? ' on' : ''}`} />
+        </button>
       </div>
       <div className="group-t">{tt('화면 · 데이터')}</div>
       <div className="my-card list">

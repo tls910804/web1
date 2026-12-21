@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
 import { tt, uiLang } from '../i18n';
 import { useStore } from '../store';
+import { sfx } from '../lib/sfx';
 import { todayCount } from '../lib/srs';
 import { useUi } from '../ui';
 import type { Screen } from '../types';
@@ -48,7 +49,7 @@ export function TabBar() {
     if (dragged.current && from.current !== null) {
       const to = open && over !== null ? over : at;
       put(Math.max(0, to));
-      if (to !== at && to >= 0) go(TABS[to].id);
+      if (to !== at && to >= 0) { sfx('tap'); go(TABS[to].id); }
     }
     from.current = null; setPress(false); setOver(null);
     setTimeout(() => { dragged.current = false; }); // 끈 뒤에 따라오는 click 한 번만 막아요
@@ -59,7 +60,7 @@ export function TabBar() {
       onClickCapture={(e) => { if (dragged.current) e.stopPropagation(); }}>
       {(at >= 0 || over !== null) && <span className="tab-ind" aria-hidden="true" />}
       {TABS.map((t, i) => (
-        <button key={t.id} className={`tab${(over ?? at) === i ? ' on' : ''}`} aria-current={at === i ? 'page' : undefined} onClick={() => go(t.id)}>
+        <button key={t.id} className={`tab${(over ?? at) === i ? ' on' : ''}`} aria-current={at === i ? 'page' : undefined} onClick={() => { if (at !== i) sfx('tap'); go(t.id); }}>
           <span className="ico">
             <Icon name={t.icon} />
             {t.id === 'saved' && n > 0 && <span className="badge" key={n}>{n}</span>}

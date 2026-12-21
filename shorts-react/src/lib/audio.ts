@@ -61,7 +61,7 @@ export function setAudioMode(mode: 'playback' | 'play-and-record') {
 
 /** 카드 넘길 때 '톡' 하는 짧은 소리. 앱을 켜고 한 번도 안 눌렀으면 브라우저가 막아서 조용히 넘어가요 */
 export function flick() {
-  if (!ctx) return;
+  if (!ctx || !sfxOn) return;
   if (ctx.state !== 'running') { ctx.resume().catch(() => {}); return; }
   const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain();
   o.frequency.setValueAtTime(560, t);
@@ -75,6 +75,17 @@ export function flick() {
 }
 
 let current: HTMLAudioElement | null = null;
+
+let sfxOn = true;
+/** 마이 > 효과음 켜기/끄기 (store.tsx가 맞춰 줘요) */
+export const setSfx = (on: boolean) => { sfxOn = on; };
+/** 효과음(lib/sfx.ts)이 쓸 Web Audio. 꺼져 있거나 문장 음성이 나오는 중이면 null */
+export function sfxCtx() {
+  if (!ctx || !sfxOn) return null;
+  if ((current && !current.paused) || (typeof speechSynthesis !== 'undefined' && speechSynthesis.speaking)) return null;
+  if (ctx.state !== 'running') ctx.resume().catch(() => {}); // 첫 터치엔 막 켜지는 중이라, 예약해 두면 켜지자마자 나요
+  return ctx;
+}
 let token = 0;
 
 const warm = new Set<string>();

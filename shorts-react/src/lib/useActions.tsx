@@ -1,5 +1,6 @@
 import { tt } from '../i18n';
 import { useCallback } from 'react';
+import { sfx } from './sfx';
 import { DAY } from '../constants';
 import { useStore } from '../store';
 import { useUi } from '../ui';
@@ -46,7 +47,7 @@ export function useActions() {
 
   const toggleSave = useCallback((kind: 's' | 'w', card: Card, wi = -1) => {
     const it = findSaved(kind, card, wi);
-    if (it) { removeItem(it.id); toast(tt('저장을 취소했어요')); } else saveItem(kind, card, wi);
+    if (it) { removeItem(it.id); toast(tt('저장을 취소했어요')); } else { saveItem(kind, card, wi); sfx('save'); }
   }, [findSaved, removeItem, saveItem, toast]);
 
   // ----- 복습 -----

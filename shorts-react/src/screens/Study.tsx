@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { sfx } from '../lib/sfx';
 import { Dim } from '../components/Dim';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
@@ -246,6 +247,7 @@ function Blank({ card: c, onEnd }: { card: Card; onEnd: (ok: boolean, alt?: bool
 }
 
 function Confetti({ gold }: { gold: boolean }) {
+  useEffect(() => sfx('done'), []);
   const cols = gold ? ['#0084fe', '#8cc8ff', '#22262b'] : ['#0084fe', '#8cc8ff', '#22262b', '#c9ccd1']; // 흑백 + 파랑 하나
   const bits = useMemo(() => Array.from({ length: gold ? 90 : 60 }, (_, k) => ({
     left: Math.random() * 100, delay: Math.random() * 0.35, dur: 1 + Math.random() * 0.8, rot: Math.random() * 360, c: cols[k % cols.length], round: k % 3 === 0,

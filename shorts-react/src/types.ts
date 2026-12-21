@@ -82,6 +82,8 @@ export interface AppState {
   vocabDays: string[];
   /** 소리 없이: 저절로 읽어 주지 않아요 */
   vocabMute: boolean;
+  /** 주요 클릭 효과음 (lib/sfx.ts) */
+  sfx: boolean;
   /** 무료 새 단어 사용량 (lib/vocab.ts freeLeft) */
   vocabFree: { n: number };
   vocabRun: { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[]; knewIt?: number[]; newly?: number[] };

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode, type Ref } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { setAudioMode } from '../lib/audio';
+import { sfx } from '../lib/sfx';
 import type { Fix, Word } from '../lib/callAi';
 import { sentCard, wordCard } from '../lib/chat';
 import { lang as langOf } from '../lib/text';
@@ -122,7 +123,7 @@ export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, bus
 }) {
   const has = !!value.trim();
   return (
-    <form className="ct-foot" onSubmit={(e) => { e.preventDefault(); if (has && !busy) onSend(); }}>
+    <form className="ct-foot" onSubmit={(e) => { e.preventDefault(); if (has && !busy) { sfx('send'); onSend(); } }}>
       {(mic.listening || mic.note) && <small className="ct-hint" role="status">{mic.listening ? tt('듣고 있어요 · 손을 떼면 보내져요') : mic.note}</small>}
       <div className={`ct-pill${mic.listening ? ' rec' : ''}`}>
         {mic.listening ? <p className="ct-xlive" lang={lang}>{mic.heard || tt('듣고 있어요…')}</p>
