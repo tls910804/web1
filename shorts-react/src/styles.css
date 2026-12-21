@@ -575,7 +575,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 
 /* 둘러보기 카드: 위 색 띠(상황·언어·순서 + 자동), 아래 공부하기 버튼 */
 :root{--band:#17181b}
-.band{position:absolute;left:-1px;right:-1px;top:-1px;height:54px;padding:0 16px 0 22px;border-radius:20px 20px 0 0;background:var(--band);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;font-weight:500;font-variant-numeric:tabular-nums}
+.band{position:absolute;left:-1px;right:-1px;top:-1px;height:54px;padding:0 16px 0 22px;border-radius:20px 20px 0 0;color:var(--muted);display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;font-weight:500;font-variant-numeric:tabular-nums}
 .band>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .band .auto-chip{position:relative;flex:none;height:28px;gap:5px;padding:0 11px;font-size:12px;background:none;color:rgba(255,255,255,.85);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
 .band .auto-chip::before{content:"";position:absolute;inset:-8px 0}
@@ -1278,8 +1278,10 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .study-btn small{font-size:12px;font-weight:400;color:var(--muted)}
 .study-btn svg.arr{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media (max-height:700px){.study-btn{height:54px;bottom:78px}}
-.glow:not(.shorts) .acts{bottom:228px}
-@media (max-height:700px){.glow:not(.shorts) .acts{bottom:196px}}
+/* 카드 아래 끝(.card-body bottom)에서 12px 위 */
+.glow:not(.shorts) .acts{bottom:164px}
+@media (max-height:700px){.glow:not(.shorts) .acts{bottom:154px}}
+@media (max-height:620px){.glow:not(.shorts) .acts{bottom:148px}}
 
 /* 임시 시안쇼츠: 영상 화면 가득 + 아래 자막 겹치기 (유튜브 정책 확인 전, 배포 금지) */
 .shorts2 .card-body{top:0;left:0;right:0;bottom:calc(var(--tab-b) + 58px);border-radius:0} /* 영상은 떠 있는 탭 위에서 끝나요 */
@@ -1484,8 +1486,16 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .spd-tag{position:absolute;right:-9px;bottom:-7px;min-width:24px;height:16px;padding:0 4px;border-radius:8px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font:700 9.5px/16px var(--f-latin);color:var(--muted);letter-spacing:-.2px}
 .spd-tag::before{content:"";position:absolute;inset:-8px}
 .spd-tag.on{background:var(--blue-soft);box-shadow:none;color:var(--blue)}
+/* 문장 카드: 듣기와 속도는 카드 오른쪽 위에 고정 */
+.listen{position:absolute;top:73px;right:22px;z-index:2;display:flex;align-items:center;gap:2px}
+.listen .spd-seg button{position:relative}.listen .spd-seg button::before{content:"";position:absolute;inset:-7px 0} /* 누르는 자리는 넉넉하게 */
+.say{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:var(--ink);transition:transform .12s ease-out}
+.say svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.7}
+.say:active{transform:scale(.9)}
+.band:not(.qz){padding-right:190px}
 .more-pop button .i{width:18px;height:18px;stroke:currentColor;flex:none}
 .more-pop button{gap:10px}
+.glow:not(.shorts) .more-pop{top:auto;bottom:0;transform:none} /* 아래 공부하기 버튼을 가리지 않게 위로 펼쳐요 */
 .spd-pop{position:absolute;right:44px;top:50%;transform:translateY(-50%);width:176px;padding:8px;border-radius:16px;background:var(--card);box-shadow:0 10px 30px rgba(0,0,0,.18);display:flex;flex-direction:column;gap:2px;z-index:5}
 .spd-pop b{font-size:12px;font-weight:600;color:var(--muted);padding:6px 10px 4px}
 .spd-pop button{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;font-size:14px;color:var(--ink)}
@@ -1721,8 +1731,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .card-body.tight .tip p{margin-top:4px}
 /* 카드 헤더: 국기 + 상황 칩 + 몇 번째 */
 .band-l{display:flex;align-items:center;gap:8px;min-width:0}
-.band-lang{font:800 13px var(--f-latin);letter-spacing:.5px;color:#fff}
-.band-l em{font-style:normal;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);white-space:nowrap}
+.band-lang{font:800 13px var(--f-latin);letter-spacing:.5px;color:var(--ink)}
+.band-l em{font-style:normal;font-size:13px;font-weight:600;white-space:nowrap}
 .band-l small{font-size:12px;color:rgba(255,255,255,.6)}
 /* 카드 헤더: 검정보다 살짝 밝은 스페이스 그레이 */
 :root{--band:#2b2d31}
