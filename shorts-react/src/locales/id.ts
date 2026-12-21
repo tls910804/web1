@@ -484,7 +484,7 @@ export const id: Record<string, string> = {
   "일상": "Sehari-hari",
   "잊을 때쯤 다시": "Tepat saat hampir lupa,",
   "잊을 때쯤 복습": "Ulangi saat hampir lupa",
-  "자꾸 틀리는 문장 · {g}번 연속 맞히면 졸업": "Kalimat yang sering salah · lulus setelah {g} kali benar berturut-turut",
+  "{g}번 연속 맞히면 졸업": "Lulus setelah {g} kali benar berturut-turut",
   "자꾸 헷갈리는 문장": "Kalimat yang sering membingungkan",
   "자꾸 헷갈리는 문장 → 바로 복습": "Kalimat membingungkan → ulang sekarang",
   "자동": "Otomatis",

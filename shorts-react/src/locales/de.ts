@@ -481,7 +481,7 @@ export const de: Record<string, string> = {
   "일상": "Alltag",
   "잊을 때쯤 다시": "Genau wenn du es vergisst,",
   "잊을 때쯤 복습": "Wiederholen, kurz bevor du es vergisst",
-  "자꾸 틀리는 문장 · {g}번 연속 맞히면 졸업": "Sätze, die du oft falsch hast · Abschluss nach {g}× richtig in Folge",
+  "{g}번 연속 맞히면 졸업": "Abschluss nach {g}× richtig in Folge",
   "자꾸 헷갈리는 문장": "Sätze, die dich verwirren",
   "자꾸 헷갈리는 문장 → 바로 복습": "Verwirrende Sätze → jetzt wiederholen",
   "자동": "Auto",
