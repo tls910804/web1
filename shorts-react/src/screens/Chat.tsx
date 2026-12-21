@@ -8,9 +8,11 @@ import { ChatTalk } from './ChatTalk';
 import { ChatTrans } from './ChatTrans';
 import { Room } from './Room';
 import { Grab } from '../components/Layer';
-import { Avatar } from '../components/Avatar';
+import { Avatar, personPic } from '../components/Avatar';
 
 // AI 채팅 탭: 첫 화면에서 대화(말할 때마다 저장돼 계속 이어져요)·번역·그룹방으로 가요. 여기는 그 사이를 오가는 곳과 대화 상대를 고르는 화면
+// 고르기 화면에 보이는 8명(남 4, 여 4). 다른 12명은 대본만 남겨 둬서 하던 대화는 그대로 이어져요
+const SHOWN = ['p-samantha', 'p-jake', 'p-olivia', 'p-ethan', 'p-mia', 'p-liam', 'p-priya', 'p-noah'];
 const GROUPS = ['일상', '여행', '식당·쇼핑', '회사', '병원·생활'];
 // 사람 색 (사진 자리 바탕)
 const tint = (p: Person) => ({ '--c0': p.colors[0], '--c1': p.colors[1], '--deep': deep(p.colors[1]) }) as CSSProperties;
@@ -46,8 +48,8 @@ function People({ onHome, onOpen: open }: { onHome: () => void; onOpen: (p: Pers
   const saved = loadSaved();
   const word = (q ?? '').trim().toLowerCase();
   const going = (p: Person) => saved.find((x) => x.id === p.id);
-  const found = PEOPLE.filter((p) => (!group || p.group === group) && (!word || [p.who, p.role, p.title, p.sub, ...p.traits].some((t) => `${t} ${tt(t)}`.toLowerCase().includes(word))))
-    .sort((a, b) => Number(!!going(b)) - Number(!!going(a))); // 하던 대화가 맨 위
+  const found = PEOPLE.filter((p) => (SHOWN.includes(p.id) || going(p)) && (!group || p.group === group) && (!word || [p.who, p.role, p.title, p.sub, ...p.traits].some((t) => `${t} ${tt(t)}`.toLowerCase().includes(word))))
+    .sort((a, b) => Number(!!going(b)) - Number(!!going(a)) || SHOWN.indexOf(a.id) - SHOWN.indexOf(b.id)); // 하던 대화가 맨 위, 나머지는 SHOWN 순서
   return (
     <section className="screen cx-home cx-list">
       <div className="cx-bar">
@@ -70,9 +72,10 @@ function People({ onHome, onOpen: open }: { onHome: () => void; onOpen: (p: Pers
       </div>
       {found.length ? (
         <div className="cx-grid">
-          {found.map((p) => { const v = going(p); return (
+          {found.map((p) => { const v = going(p), pic = personPic(p.id); return (
             <button key={p.id} className="cx-tile" style={tint(p)} onClick={() => (v ? open(p) : openSheet(<Profile p={p} onStart={() => { closeLayer(); open(p); }} />))}>
-              <i className={v ? 'go' : ''} data-l={p.level}>{v ? tt('이어 하기') : tt(p.level)}</i>
+              {pic && <img src={pic} alt="" loading="lazy" />}
+              {v && <i>{tt('이어 하기')}</i>}
               <b>{p.who} <small>{p.age}</small></b>
               <span>{tt(p.role)} · {tt(p.title)}</span>
             </button>
@@ -83,24 +86,17 @@ function People({ onHome, onOpen: open }: { onHome: () => void; onOpen: (p: Pers
   );
 }
 
-// 사람을 누르면 올라오는 창: 성격·말투·오늘의 상황·내 목표·첫마디. 변수(twist)는 미리 말하지 않아요
+// 사람을 누르면 올라오는 창: 누구인지 → 오늘의 상황 → 내 목표 → 시작. 첫마디는 채팅을 열면 바로 나와서 여기선 안 보여 줘요
 function Profile({ p, onStart }: { p: Person; onStart: () => void }) {
   return (
     <div className="cx-pf">
       <Grab />
-      <div className="who"><Avatar id={p.id} className="av" /><span><b>{p.who} · {p.age}</b><small>{tt(p.role)} · {p.from}</small></span></div>
-      <div className="tags">{p.traits.map((t) => <i key={t}>{tt(t)}</i>)}</div>
-      <small className="lb">{tt('이렇게 말해요')}</small>
-      <div className="tags talk" lang="en">{p.talk.map((t) => <i key={t}>{t}</i>)}</div>
-      <div className="sit">
-        <small className="lb">{tt('오늘의 상황')}</small>
-        <p>{tt(p.where)}</p>
-        <small className="lb goal">{tt('내 목표')}</small>
+      <div className="who"><Avatar id={p.id} className="av" /><span><b>{p.who} <small>{p.age}</small></b><span>{[p.role, ...p.traits].map((t) => tt(t)).join(' · ')}</span></span></div>
+      <p>{tt(p.where)}</p>
+      <div className="goal">
+        <b>{tt('내 목표')}</b>
         <ul>{p.goals.map((g) => <li key={g}>{tt(g)}</li>)}</ul>
-        <p className="tw">{tt('대화 중에 예상 못 한 일이 하나 생겨요. 당황하지 말고 대답해 보세요!')}</p>
       </div>
-      <small className="lb">{tt('{who}의 첫마디', { who: p.who })}</small>
-      <p className="first" lang="en">{p.turns[0].ai}</p>
       <button className="cx-go" onClick={onStart}>{tt('채팅으로 시작')}</button>
     </div>
   );

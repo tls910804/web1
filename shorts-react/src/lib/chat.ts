@@ -10,7 +10,7 @@ export const load = <T>(key: string, def: T): T => { try { return (JSON.parse(lo
 export const put = (key: string, v: unknown) => { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* 저장만 못 해요 */ } };
 
 /** tr: 내 모국어 번역, ko: 대본 한국어, src: 모국어로 썼다가 영어로 바꿔 보낸 원래 글 */
-export type Msg = { who: 'ai' | 'me'; en: string; ko?: string; tr?: string; audio?: string; how?: 'said' | 'typed' | 'picked'; good?: boolean; turn: number; src?: string; fix?: Fix };
+export type Msg = { who: 'ai' | 'me'; en: string; ko?: string; tr?: string; how?: 'said' | 'typed' | 'picked'; good?: boolean; turn: number; src?: string; fix?: Fix };
 export type Saved = { id: string; msgs: Msg[]; k: number };
 // AI 채팅 대화 상대 20명: 성격·말투·상황·변수(twist)를 AI에게 같이 보내요. 대본(turns)은 AI가 안 될 때와 힌트용
 export type Person = Scene & { age: number; from: string; sex: 'm' | 'f'; traits: string[]; talk: string[]; where: string; goals: string[]; persona: string; twist: string; colors: string[] };
@@ -24,7 +24,7 @@ export const loadSaved = (): Saved[] => {
   return (Array.isArray(v) ? v : [v]).filter((x) => x && Array.isArray(x.msgs) && PEOPLE.some((p) => p.id === x.id));
 };
 export const putSaved = (s: Saved) =>
-  put(LAST_KEY, [{ ...s, msgs: s.msgs.slice(-MAX_MSGS).map(({ audio: _a, ...m }) => m) }, ...loadSaved().filter((x) => x.id !== s.id)]);
+  put(LAST_KEY, [{ ...s, msgs: s.msgs.slice(-MAX_MSGS) }, ...loadSaved().filter((x) => x.id !== s.id)]);
 
 export type Trans = { src: string; text: string; from: 'native' | 'learn'; words: Word[] };
 const TR_KEY = 'chat-tr';

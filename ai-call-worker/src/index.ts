@@ -67,14 +67,14 @@ export default {
         if (!out.better) return json({ error: 'no_reply' }, 502, origin);
         await count();
         const changed = Array.isArray(out.changed) ? out.changed.filter((w) => typeof w === 'string' && w).slice(0, 6).map((w) => w.slice(0, 40)) : [];
-        return json({ good: cut(out.good, 200), better: cut(out.better, 200), changed, why: cut(out.why, 300), tr: cut(out.tr, 200), heard: cut(out.heard, 40), meant: cut(out.meant, 40), words: cleanWords(out.words), left }, 200, origin);
+        return json({ good: cut(out.good, 200), better: cut(out.better, 200), changed, why: cut(out.why, 300), tr: cut(out.tr, 200), heard: cut(out.heard, 40), meant: cut(out.meant, 40), words: cleanWords(out.words), alts: cleanWords(out.alts, 2, 160), grammar: cut(out.grammar, 300), left }, 200, origin);
       }
       const out = await gemini<{ en?: string; ko?: string }>(env, systemPrompt(body), `Call so far:\n${talk}\n\nLearner just said: ${JSON.stringify(body.said)}`, REACT_SCHEMA, POLICY.maxTokens);
       if ('error' in out) return json(out, 502, origin);
       if (!out?.en) return json({ error: 'no_reply' }, 502, origin);
       const en = out.en.slice(0, 200);
-      const audio = await speak(en, env.GOOGLE_TTS_KEY, body.voice === 'm' ? POLICY.voiceMale : POLICY.voice);
-      if (!audio) return json({ error: 'tts' }, 502, origin); // 목소리 없이 글만 보내지 않아요 (앱은 대본 음성으로 이어가요)
+      const audio = body.mute ? '' : await speak(en, env.GOOGLE_TTS_KEY, body.voice === 'm' ? POLICY.voiceMale : POLICY.voice);
+      if (!audio && !body.mute) return json({ error: 'tts' }, 502, origin); // 목소리 없이 글만 보내지 않아요 (앱은 대본 음성으로 이어가요)
       await count();
       return json({ en, ko: (out.ko || '').slice(0, 200), audio, left }, 200, origin);
     } catch (e) {
@@ -97,8 +97,8 @@ const TRANS_SCHEMA = { type: 'OBJECT', properties: { from: { type: 'STRING', enu
 const SUGGEST_SCHEMA = { type: 'OBJECT', properties: { items: { type: 'ARRAY', items: { type: 'OBJECT', properties: { en: { type: 'STRING' }, tr: { type: 'STRING' } }, required: ['en', 'tr'] } } }, required: ['items'] };
 const FIX_SCHEMA = {
   type: 'OBJECT',
-  properties: { good: { type: 'STRING' }, better: { type: 'STRING' }, changed: { type: 'ARRAY', items: { type: 'STRING' } }, why: { type: 'STRING' }, tr: { type: 'STRING' }, heard: { type: 'STRING' }, meant: { type: 'STRING' }, words: WORDS },
-  required: ['good', 'better', 'changed', 'why', 'tr', 'heard', 'meant', 'words'],
+  properties: { good: { type: 'STRING' }, better: { type: 'STRING' }, changed: { type: 'ARRAY', items: { type: 'STRING' } }, why: { type: 'STRING' }, tr: { type: 'STRING' }, heard: { type: 'STRING' }, meant: { type: 'STRING' }, words: WORDS, grammar: { type: 'STRING' }, alts: WORDS },
+  required: ['good', 'better', 'changed', 'why', 'tr', 'heard', 'meant', 'words', 'grammar', 'alts'],
 };
 
 /** Gemini에 JSON으로 물어봐요. 실패하면 { error } */

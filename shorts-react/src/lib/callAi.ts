@@ -41,21 +41,21 @@ const base = (scene: Scene, said: string, history: Hist) => ({
   history: history.slice(-6).map((l) => ({ who: l.who, en: l.en.slice(0, 300) })),
 });
 
-/** ko: 내 모국어 번역 (이름은 예전 그대로) */
-export async function aiReact(scene: Scene, next: string, said: string, history: Hist): Promise<{ en: string; ko: string; audio: string } | null> {
-  const d = await post('/react', { ...base(scene, said, history), next });
-  return typeof d?.en === 'string' && d.en && typeof d.audio === 'string' && d.audio ? { en: d.en, ko: typeof d.ko === 'string' ? d.ko : '', audio: `data:audio/mpeg;base64,${d.audio}` } : null;
+/** ko: 내 모국어 번역 (이름은 예전 그대로). mute: 글만 받아요(AI 채팅). 아니면 목소리까지 와야 성공 */
+export async function aiReact(scene: Scene, next: string, said: string, history: Hist, mute = false): Promise<{ en: string; ko: string; audio: string } | null> {
+  const d = await post('/react', { ...base(scene, said, history), next, mute });
+  return typeof d?.en === 'string' && d.en && (mute || (typeof d.audio === 'string' && d.audio)) ? { en: d.en, ko: typeof d.ko === 'string' ? d.ko : '', audio: `data:audio/mpeg;base64,${d.audio}` } : null;
 }
 
 export type Word = { w: string; m: string };
-export type Fix = { good: string; better: string; changed: string[]; why: string; tr: string; heard: string; meant: string; words: Word[] };
+export type Fix = { good: string; better: string; changed: string[]; why: string; tr: string; heard: string; meant: string; words: Word[]; alts?: Word[]; grammar?: string }; // alts·grammar는 예전에 저장한 첨삭에는 없어요
 const wordsOf = (v: unknown): Word[] => (Array.isArray(v) ? v.filter((x) => x && typeof x.w === 'string' && x.w && typeof x.m === 'string') : []);
 /** 첨삭: [첨삭하기]를 눌렀을 때만 불러요. 실패하면 null */
 export async function aiFix(scene: Scene, said: string, how: 'said' | 'typed', history: Hist): Promise<Fix | null> {
   const d = await post('/fix', { ...base(scene, said, history), how });
   if (typeof d?.better !== 'string' || !d.better) return null;
   const s = (v: unknown) => (typeof v === 'string' ? v : '');
-  return { good: s(d.good), better: d.better, changed: Array.isArray(d.changed) ? d.changed.filter((w: unknown) => typeof w === 'string' && w) : [], why: s(d.why), tr: s(d.tr), heard: s(d.heard), meant: s(d.meant), words: wordsOf(d.words) };
+  return { good: s(d.good), better: d.better, changed: Array.isArray(d.changed) ? d.changed.filter((w: unknown) => typeof w === 'string' && w) : [], why: s(d.why), tr: s(d.tr), heard: s(d.heard), meant: s(d.meant), words: wordsOf(d.words), alts: wordsOf(d.alts), grammar: s(d.grammar) };
 }
 
 /** 번역: 모국어 ↔ 배우는 말. last를 주면 대화에서 그 말에 할 답으로 번역해요 (번역 모드에서는 안 줘요). 실패하면 null */

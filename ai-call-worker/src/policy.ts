@@ -7,7 +7,7 @@ export const POLICY = {
   maxSaidChars: 200, // 사용자가 한 말 최대 길이
   maxHistory: 6, // 같이 보내는 앞 대화 줄 수
   maxTokens: 300,
-  fixMaxTokens: 700, // 첨삭은 칭찬·이유·번역·핵심 단어까지 써서 조금 더 길어요
+  fixMaxTokens: 1000, // 첨삭은 칭찬·이유·문법·다른 표현·핵심 단어까지 써서 더 길어요
   helpPerDevicePerDay: 50, // 번역·할 말 추천은 목소리가 없어 훨씬 싸서 따로 세요
   helpPerIpPerDay: 150,
   maxTextChars: 500, // 번역할 글 최대 길이
@@ -25,11 +25,12 @@ export type ReactBody = {
   history: Line[];
   lang?: string; // 사용자 모국어 코드(ko, ja…): 번역을 이 말로 줘요. 없으면 ko
   voice?: 'm' | 'f'; // AI 채팅 캐릭터의 목소리. 없으면 기본(여자)
+  mute?: boolean; // true면 목소리를 안 만들고 글만 줘요 (AI 채팅: 첫인사만 목소리)
 };
 /** 첨삭: 사용자가 [첨삭하기]를 눌렀을 때만 와요 */
 export type FixBody = Omit<ReactBody, 'next'> & { how: 'said' | 'typed' };
 export type Word = { w: string; m: string }; // 배우는 말 단어와 모국어 뜻
-export type Fix = { good: string; better: string; changed: string[]; why: string; tr: string; heard: string; meant: string; words: Word[] };
+export type Fix = { good: string; better: string; changed: string[]; why: string; tr: string; heard: string; meant: string; words: Word[]; alts: Word[]; grammar: string };
 /** 번역: 모국어로 쓰면 배우는 말로, 배우는 말로 쓰면 모국어로. last가 있으면 채팅에서 그 말에 할 답이라는 뜻 */
 export type TransBody = { device: string; lang: string; learn: string; text: string; last?: string };
 /** 할 말 추천: 지금 대화에서 할 수 있는 답 두 개 */
@@ -56,6 +57,7 @@ export function invalid(b: unknown): string | null {
   if (!x.history.every((l) => l && (l.who === 'ai' || l.who === 'me') && str(l.en, 300))) return 'history';
   if (x.lang !== undefined && !(typeof x.lang === 'string' && Object.hasOwn(LANG, x.lang))) return 'lang';
   if (x.voice !== undefined && x.voice !== 'm' && x.voice !== 'f') return 'voice';
+  if (x.mute !== undefined && typeof x.mute !== 'boolean') return 'mute';
   return null;
 }
 
@@ -80,8 +82,8 @@ export function invalidTrans(b: unknown): string | null {
 export const invalidSuggest = (b: unknown) => (b && typeof b === 'object' ? invalid({ ...b, next: '', said: '-' }) : 'body');
 
 /** AI가 준 단어 목록을 믿지 않고 모양·길이·개수를 맞춰요 */
-export const cleanWords = (v: unknown, max = 3): Word[] =>
-  (Array.isArray(v) ? v : []).filter((x) => x && str(x.w, 60) && str(x.m, 80)).slice(0, max).map((x) => ({ w: x.w.trim(), m: x.m.trim() }));
+export const cleanWords = (v: unknown, max = 3, len = 60): Word[] =>
+  (Array.isArray(v) ? v : []).filter((x) => x && str(x.w, len) && str(x.m, len + 20)).slice(0, max).map((x) => ({ w: x.w.trim(), m: x.m.trim() }));
 
 /** 오늘(한국 시간) 날짜가 붙은 횟수 키. 한국 자정에 새 키라 저절로 0부터 (en-CA는 YYYY-MM-DD 모양) */
 const seoulDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' });
@@ -115,12 +117,14 @@ export function fixPrompt(b: FixBody) {
   const L = langName(b.lang);
   return [
     `You are a kind English tutor. A ${L}-speaking learner ("${b.scene.level}" level) is chatting with ${b.scene.who} (their ${b.scene.role}) about: ${b.scene.title}.`,
-    `Give feedback on the learner's last message. Write "good", "why" and "tr" in ${L}, short and friendly, plain words a child understands.`,
+    `Give feedback on the learner's last message. Write "good", "why", "grammar" and "tr" in ${L}, short and friendly, plain words a child understands, in the same polite spoken tone everywhere (Korean: always end sentences in 해요 style, never 한다).`,
     '"good": one sentence praising something specific they did well (always find something).',
-    '"better": the most natural way a native speaker would say the same thing in this chat. If it is already natural, repeat it unchanged.',
+    '"better": the most natural way a native speaker would say the same thing in this chat. If it is already natural, repeat it unchanged. A missing space, punctuation mark or capital is not a change.',
     '"changed": the exact words or short phrases in "better" that differ from what they wrote (empty if unchanged).',
-    '"why": one or two sentences. If there was a grammar mistake, name the rule simply (e.g. "late needs am before it: I am late"). If it was only less natural, say why "better" sounds more natural. If unchanged, say it is already natural.',
+    '"why": one sentence on why "better" is right or sounds more natural than what they wrote. If unchanged, say it is already natural.',
+    '"grammar": one or two sentences teaching the one grammar point in "better" that helps this learner most. If they made a grammar mistake, explain that rule (e.g. "late" needs "am" before it: I am late). Otherwise explain how a pattern they used works. Show the pattern in English and add one short new English example. Do not repeat "good" or "why", and never invent a rule.',
     '"tr": a natural translation of "better".',
+    `"alts": if "changed" is empty, exactly 2 other natural everyday ways to say the same thing as an answer in this chat, keeping every detail (times, numbers, things), each clearly different in wording from "better" and from each other, at most 12 words. "w" is the sentence in English, "m" its natural ${L} translation. If "changed" is not empty, return an empty list.`,
     `"words": the 1-3 most useful words or phrases in "better" for this learner. "w" is the word or phrase in English, "m" its short ${L} meaning.`,
     b.how === 'said'
       ? 'The message came from speech recognition. If one word looks like a mishearing of a similar-sounding word (e.g. "ruining" for "running"), put the heard word in "heard" and the intended word in "meant"; otherwise leave both empty. Ignore missing punctuation and capitals.'
