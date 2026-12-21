@@ -187,23 +187,25 @@ export function Saved() {
       ) : head}
       {q !== null && !sel && <input className="det-memo" autoFocus placeholder={tt('문장 · 뜻 검색')} value={q} onChange={(e) => setQ(e.target.value)} />}
       {!sel && (
-        <div className="review-banner">
-          <span className="rb-n">{due}</span>
-          <div style={{ flex: 1, minWidth: 0 }}>
-            <b>{due ? tt('오늘 복습할 문장') : tt('오늘 복습은 끝났어요')}</b>
-            <span>{due ? (weakToday ? tt('약점 {w}개 포함 · 약 {m}분', { w: weakToday, m: minutesFor(due) }) : waiting > 0 ? tt('하루 {d}개씩 · {w}개는 다음에', { d: state.daily, w: waiting }) : tt('약 {m}분', { m: minutesFor(due) })) : (nextDueText(state) || tt('새로 저장하면 복습할 수 있어요'))}</span>
+        <div className="today-card">
+          <div className="today-top">
+            <div className="tx">
+              <b>{due ? tt('오늘 복습할 문장') : tt('오늘 복습은 끝났어요')}</b>
+              <span>{due ? (weakToday ? tt('약점 {w}개 포함 · 약 {m}분', { w: weakToday, m: minutesFor(due) }) : waiting > 0 ? tt('하루 {d}개씩 · {w}개는 다음에', { d: state.daily, w: waiting }) : tt('약 {m}분', { m: minutesFor(due) })) : (nextDueText(state) || tt('새로 저장하면 복습할 수 있어요'))}</span>
+            </div>
+            <span className="n">{due}<em>{tt('개')}</em></span>
           </div>
-          <Button auto disabled={!due} style={{ minHeight: 41, padding: '12px 16px', fontSize: 14, borderRadius: 8, background: 'var(--blue)', color: '#fff' }} onClick={openStart}>{tt('복습 시작')}</Button>
+          <Button disabled={!due} style={{ minHeight: 49, background: 'var(--blue)', color: '#fff' }} onClick={openStart}>{tt('복습 시작')}</Button>
+          {wrong.length > 0 && (
+            <button className="today-wrong" onClick={openWrong}>
+              <b>{tt('오답 노트')} {wrong.length}</b>
+              <small>{tt('{g}번 연속 맞히면 졸업', { g: GRAD_AT })}</small>
+              <Icon name="chev" />
+            </button>
+          )}
         </div>
       )}
       {!sel && <RetryBar label={tt('5분 뒤 다시 볼 문장 {n}개', { n: retry.length })} items={retry} now={now} />}
-      {!sel && wrong.length > 0 && (
-        <button className="wn-entry" onClick={openWrong}>
-          <span className="n">{wrong.length}</span>
-          <span className="tx"><b>{tt('오답 노트')}</b><small>{tt('자꾸 틀리는 문장 · {g}번 연속 맞히면 졸업', { g: GRAD_AT })}</small></span>
-          <Icon name="chev" />
-        </button>
-      )}
       <div className="seg">
         <button className={savedTab === 's' ? 'on' : ''} onClick={() => setSavedTab('s')}>{tt('문장')}<small>{countS}</small></button>
         <button className={savedTab === 'w' ? 'on' : ''} onClick={() => setSavedTab('w')}>{tt('단어·표현')}<small>{countW}</small></button>

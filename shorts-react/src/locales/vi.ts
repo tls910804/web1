@@ -479,7 +479,7 @@ export const vi: Record<string, string> = {
   "일상": "Đời thường",
   "잊을 때쯤 다시": "Đúng lúc sắp quên,",
   "잊을 때쯤 복습": "Ôn đúng lúc sắp quên",
-  "자꾸 틀리는 문장 · {g}번 연속 맞히면 졸업": "Câu hay sai · tốt nghiệp sau {g} lần đúng liên tiếp",
+  "{g}번 연속 맞히면 졸업": "Tốt nghiệp sau {g} lần đúng liên tiếp",
   "자꾸 헷갈리는 문장": "Câu hay nhầm",
   "자꾸 헷갈리는 문장 → 바로 복습": "Câu hay nhầm → ôn ngay",
   "자동": "Tự động",
