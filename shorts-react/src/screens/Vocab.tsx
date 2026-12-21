@@ -4,6 +4,8 @@ import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
 import WORDS from '../data/words.json';
 import WORDS_VI from '../data/words_vi.json';
+import WORDS_TOEIC from '../data/words_toeic.json';
+import WORDS_TOEFL from '../data/words_toefl.json';
 import TOPIC_DATA from '../data/word-topics.json';
 import { langName, langTag } from '../lib/text';
 import { ding, thud } from './Exercise';
@@ -17,11 +19,22 @@ import type { AppState, Card } from '../types';
 // [단어, 뜻, 예문, 예문 뜻, 예문 속 모양(활용형일 때만)]. 영어 단어의 뜻은 한국어, 한국어 단어의 뜻은 영어
 // shortcut: 앱에 묶어 둠. 몇천 개가 되면 언어별 파일로 나눠 받기
 type Word = [string, string, string, string, string?];
-const BOOK = WORDS as unknown as Record<string, Word[]>;
+// 단어장 id: 일상 회화는 언어 코드('en'), 다른 단어장은 '언어-종류'('en-toeic')
+const BOOK = { ...WORDS, ...WORDS_TOEIC, ...WORDS_TOEFL } as unknown as Record<string, Word[]>;
 // words_vi.json은 words.json과 같은 순서의 [뜻, 예문 해석]
 const BOOK_VI = Object.fromEntries(Object.entries(WORDS_VI as Record<string, string[][]>).map(([c, v]) =>
   [c, BOOK[c].map((w, i): Word => (v[i] ? [w[0], v[i][0], w[2], v[i][1], w[4]] : w))]));  // shortcut: 베트남어 뜻이 없는 단어(101~200번)는 원래 뜻으로
-const bookOf = (code: string) => (uiLang() === 'vi' ? BOOK_VI : BOOK)[code];
+// shortcut: 토익 단어 뜻은 한국어만 있어서 베트남어 화면에서도 한국어로 보여요
+const bookOf = (code: string) => (uiLang() === 'vi' && BOOK_VI[code]) || BOOK[code];
+/** 단어장 id의 언어 (듣기·글자 모양용) */
+const langOf = (book: string) => book.split('-')[0];
+/** 언어마다 고를 수 있는 단어장. 단어가 있는 것만 보여요 */
+const SHELF = [
+  { id: '', emoji: '💬', bg: '#e8f3ff', title: '일상 회화', desc: '친구·가게·여행에서 매일 쓰는 말' },
+  { id: 'toeic', emoji: '💼', bg: '#fff3e0', title: '토익', desc: '회사·이메일·회의에 나오는 말' },
+  { id: 'toefl', emoji: '🎓', bg: '#e8f8ef', title: '토플', desc: '강의·캠퍼스·과학 글에 나오는 말' },
+];
+const bookId = (code: string, id: string) => (id ? `${code}-${id}` : code);
 const keyOf = (code: string, w: Word) => `${code}:${w[0]}`;
 // 주제 → 단어들. 주제 이름은 tt()로 번역해요
 const TOPICS = TOPIC_DATA as Record<string, Record<string, string[]>>;
@@ -40,12 +53,15 @@ const NO_RUN = { code: '', ids: [], done: [], miss: [], knew: [] };
 export function Vocab() {
   const { state, set } = useStore();
   const { speak, toast, openDialog, openSheet } = useUi();
-  const codes = Object.keys(BOOK).filter((c) => c !== state.native);
+  const codes = Object.keys(BOOK).filter((c) => !c.includes('-') && c !== state.native);
   const [picked, setPicked] = useState(() => state.learn.find((c) => codes.includes(c)) ?? codes[0]);
   const code = codes.includes(picked) ? picked : codes[0];
-  const words = bookOf(code);
-  const keys = words.map((w) => keyOf(code, w));
-  const topics = TOPICS[code] ?? {};
+  const shelf = SHELF.filter((b) => BOOK[bookId(code, b.id)]);
+  const shelfId = shelf.some((b) => b.id === state.vocabBook[code]) ? state.vocabBook[code] : '';
+  const book = bookId(code, shelfId);
+  const words = bookOf(book);
+  const keys = words.map((w) => keyOf(book, w));
+  const topics = TOPICS[book] ?? {};
   const topic = topics[state.vocabTopic] ? state.vocabTopic : '';
   const inTopic = (i: number) => !topic || topics[topic].includes(words[i][0]);
   // 한 번에 10개씩. 새 단어는 무료 30개까지, 그다음은 프리미엄. 복습은 언제나 무료
@@ -60,9 +76,9 @@ export function Vocab() {
   const pick = () => pickFrom(state.vocab);
   // 하다 만 판이 있으면 거기서 이어서 (단어 목록이 바뀌었으면 버려요)
   const run = state.vocabRun;
-  const live = run.code === code && run.done.length < run.ids.length && run.ids.every((i) => i < words.length);
+  const live = run.code === book && run.done.length < run.ids.length && run.ids.every((i) => i < words.length);
   // 처음엔 수준 테스트, 그다음부터는 숫자 3개가 있는 첫 화면
-  const [view, setView] = useState<'pick' | 'study' | 'home' | 'list'>(() => (!state.vocab[startKey(code)] ? 'pick' : 'home'));
+  const [view, setView] = useState<'pick' | 'study' | 'home' | 'list'>(() => (!state.vocab[startKey(book)] ? 'pick' : 'home'));
   const [mode, setMode] = useState<Mode>('learn');
   const [queue, setQueue] = useState<number[]>(() => (live ? run.ids : pick()));
   // 내 단어: 고른 탭, 전체 보기
@@ -118,9 +134,9 @@ export function Vocab() {
 
   if (view === 'pick') return (
     <section className="screen">
-      <Placement code={code} words={words} keys={keys} chips={topicChips}
+      <Placement code={book} words={words} keys={keys} chips={topicChips}
         onDone={(sel) => {
-          const vocab = { ...state.vocab, [startKey(code)]: [0, Date.now()] as [number, number] };
+          const vocab = { ...state.vocab, [startKey(book)]: [0, Date.now()] as [number, number] };
           for (const k of sel) vocab[k] = knownLog();
           set({ vocab });
           // 고른 뒤 바로 학습으로
@@ -132,7 +148,7 @@ export function Vocab() {
 
   if (view === 'study' && queue.length) return (
     <section className="screen">
-      <Session key={mode + queue.join()} code={code} ids={queue} mode={mode} run={mode === 'learn' && live && run.ids.join() === queue.join() ? run : undefined}
+      <Session key={mode + queue.join()} code={book} ids={queue} mode={mode} run={mode === 'learn' && live && run.ids.join() === queue.join() ? run : undefined}
         onList={() => setView('home')} onMore={more} more={next.length > 0 || left === 0} />
     </section>
   );
@@ -162,37 +178,68 @@ export function Vocab() {
     </label>
   );
 
-  // 첫 화면: 숫자 3개와 큰 버튼만. 숫자를 누르면 내 단어가 열려요
+  // 첫 화면 (Figma 1204:431): 단어장 카드 목록. 고른 카드가 펼쳐져 숫자 3개가 보이고, 숫자를 누르면 내 단어가 열려요
   if (view === 'home') {
     const c = vocabCounts(keys, state.vocab), noRec = c.seen === 0;
+    const started = !!state.vocab[startKey(book)];
     const done = dayDone && !noRec;
-    const sample = (next.length ? next : ids).slice(0, 3); // 가운데 카드가 가장 커요
     const unitC = tt('{n}장', { n: '' }).trim(), unitW = tt('{n}개', { n: '' }).trim();
     const num = (n: number, u: string) => <span className="n"><b>{n}</b><small>{u}</small></span>;
+    const choose = (id: string) => { set({ vocabBook: { ...state.vocabBook, [code]: id } }); setAll(false); };
+    const title = (b: (typeof SHELF)[number]) => tt(b.title);
+    const cur = shelf.find((b) => b.id === shelfId) ?? shelf[0];
+    // 일상 회화·토익·토플을 모두 더한 숫자
+    const all = vocabCounts(shelf.flatMap((b) => { const id = bookId(code, b.id); return bookOf(id).map((w) => keyOf(id, w)); }), state.vocab);
     return (
       <section className="screen">
         <div className="vb-home">
           <div className="vb-top-row"><h1>{tt('단어장')}</h1>{langPick}</div>
-          <div className="vb-fan">
-            {noRec ? sample.map((i, k) => (
-              <div key={i} className={`vb-n ex${k === 1 ? ' big' : ''}`} aria-hidden>
-                <span><b lang={langTag(code)}>{words[i][0]}</b><small>{words[i][1]}</small></span>
-                <em className="vb-pill">{tt('예시')}</em>
-              </div>
-            )) : (<>
-              <button className="vb-n a" onClick={() => openList('learned')}><span><b>{tt('본 카드')}</b><small>{tt('배운 + 몰랐던 단어')}</small></span>{num(c.seen, unitC)}</button>
-              <button className="vb-n b" onClick={() => openList('learned')}><span><b>{tt('배운 단어')}</b><small>{tt('이만큼 내 것이 됐어요')}</small></span>{num(c.learned, unitW)}</button>
-              <button className="vb-n c" onClick={() => openList('missed')}><span><b>{tt('몰랐던 단어')}</b><small>{tt('다시 만나게 돼요')}</small></span>{num(c.missed, unitW)}</button>
-            </>)}
+          {all.seen > 0 && (
+            <div className="vb-total">
+              <small>{tt('전체')}</small>
+              <span className="vb-stats">
+                <span className="b"><small>{tt('배운 단어')}</small>{num(all.learned, unitW)}</span>
+                <span className="c"><small>{tt('몰랐던 단어')}</small>{num(all.missed, unitW)}</span>
+                <span><small>{tt('본 카드')}</small>{num(all.seen, unitC)}</span>
+              </span>
+            </div>
+          )}
+          <p className="vb-ask">{tt('어떤 단어를 배울까요?')}</p>
+          <div className="vb-books">
+            {shelf.map((b) => {
+              const on = b.id === shelfId, id = bookId(code, b.id), list = bookOf(id);
+              const head = (
+                <span className="vb-bk-top">
+                  <i className="vb-bk-ico" style={{ background: b.bg }} aria-hidden>{b.emoji}</i>
+                  <span><b>{title(b)}</b><small>{on ? tt(b.desc) : (() => { const n = vocabCounts(list.map((w) => keyOf(id, w)), state.vocab).seen; return n ? tt("{a}개 중 {b}개 봤어요", { a: list.length, b: n }) : tt("{n}개 · 아직 시작 전", { n: list.length }); })()}</small></span>
+                  <i className={`vb-radio${on ? ' on' : ''}`} aria-hidden>{on && <Icon name="check" />}</i>
+                </span>
+              );
+              if (!on) return <button key={b.id} className="vb-book" onClick={() => choose(b.id)} aria-pressed={false}>{head}</button>;
+              return (
+                <div key={b.id} className="vb-book on" aria-current="true">
+                  {head}
+                  {!noRec && (<>
+                    <span className="vb-stats">
+                      <button className="b" onClick={() => openList('learned')}><small>{tt('배운 단어')}</small>{num(c.learned, unitW)}</button>
+                      <button className="c" onClick={() => openList('missed')}><small>{tt('몰랐던 단어')}</small>{num(c.missed, unitW)}</button>
+                      <button onClick={() => openList('learned')}><small>{tt('본 카드')}</small>{num(c.seen, unitC)}</button>
+                    </span>
+                    <span className="vb-prog"><i style={{ width: `${Math.max(2, (c.seen / words.length) * 100)}%` }} /></span>
+                    <small className="vb-prog-t">{tt('{a}개 중 {b}개 봤어요', { a: words.length, b: c.seen })}</small>
+                  </>)}
+                </div>
+              );
+            })}
           </div>
-          <h2>{noRec ? tt('카드를 넘기며 단어를 배워요') : done ? tt('오늘 할 단어를 다 했어요') : tt('지금까지 이만큼 배웠어요')}</h2>
-          <p>{noRec ? tt('배운 단어와 몰랐던 단어가 여기에 쌓여요') : done && dueSoon ? tt('내일 복습 {n}개가 기다려요', { n: dueSoon }) : tt('배운 {a} + 몰랐던 {b} = 본 카드 {c}', { a: c.learned, b: c.missed, c: c.seen })}</p>
-          {done ? (<>
+          {done && <p className="vb-done">{tt('오늘 할 단어를 다 했어요')}{dueSoon > 0 && ` · ${tt('내일 복습 {n}개가 기다려요', { n: dueSoon })}`}</p>}
+          {!started ? (
+            <button className="vb-home-cta" onClick={() => setView('pick')}>{tt('{b} 시작하기', { b: title(cur) })}</button>
+          ) : done ? (<>
             <button className="vb-home-cta" onClick={() => open('quick', shuffle(seenIds).slice(0, SESSION))}>{tt('빠른 복습 하기 · 1분')}</button>
             {(next.length > 0 || locked) && <button className="vb-home-link" onClick={more}>{tt('새 단어 {n}개 더 배우기', { n: next.length || SESSION })}</button>}
           </>) : (<>
-            {(live || next.length > 0) && <button className="vb-home-cta" onClick={() => (live ? open('learn', run.ids) : start())}>{noRec && !live ? tt('단어 바로 배우기') : tt('이어서 단어 공부하기')}</button>}
-            {/* 아직 숫자가 없을 때만: 내 단어로 가는 길 */}
+            {(live || next.length > 0) && <button className="vb-home-cta" onClick={() => (live ? open('learn', run.ids) : start())}>{tt('{b} 이어서 공부하기', { b: title(cur) })}</button>}
             {noRec && <button className="vb-home-link" onClick={() => openList('new')}>{tt('내 단어')} ›</button>}
           </>)}
         </div>
@@ -266,13 +313,14 @@ function Report({ right }: { right: number }) {
 
 /** 끝 화면의 몰랐던 단어: 하나씩 배울래요에 담을 수 있어요 */
 function Missed({ code, list }: { code: string; list: Word[] }) {
+  const L = langOf(code);
   const { state } = useStore();
   const { findSaved, toggleSave } = useActions();
   // 예문이 있는 문장 카드로 만들어서 배울래요의 복습·듣기를 그대로 써요
   const cardOf = (w: Word): Card => {
     const n = state.native, bare = w[3].replace(/[[\]]/g, '');
     return {
-      id: `vocab-${code}-${w[0]}`, lang: code, cat: '일상', expr: w[0], ...exampleWords(cloze(w[2], w[4] ?? w[0], code === 'en') ?? ['', w[0], ''], !NO_SPACE[code]),
+      id: `vocab-${code}-${w[0]}`, lang: L, cat: '일상', expr: w[0], ...exampleWords(cloze(w[2], w[4] ?? w[0], L === 'en') ?? ['', w[0], ''], !NO_SPACE[L]),
       tr: { [n]: bare }, mean: { [n]: w[1] }, trKey: { [n]: w[3].match(/\[(.+?)\]/)?.[1] ?? '' },
     };
   };
@@ -284,7 +332,7 @@ function Missed({ code, list }: { code: string; list: Word[] }) {
           const card = cardOf(w), on = !!findSaved('w', card);
           return (
             <li key={w[0]}>
-              <span><b lang={langTag(code)}>{w[0]}</b><small>{w[1]}</small></span>
+              <span><b lang={langTag(L)}>{w[0]}</b><small>{w[1]}</small></span>
               <button className={on ? 'on' : ''} aria-pressed={on} aria-label={`${w[0]} ${tt('배울래요에 저장')}`} onClick={() => toggleSave('w', card)}><Icon name="mark" /></button>
             </li>
           );
@@ -324,6 +372,7 @@ const shuffle = <T,>(a: T[]) => a.map((x) => [Math.random(), x] as const).sort((
 
 /** 수준 테스트 (말해보카처럼): 단어 20개의 뜻을 빠르게 고르고, 맞힌 단어는 아는 단어로 빼요 */
 function Placement({ code, words, keys, chips, onDone }: { code: string; words: Word[]; keys: string[]; chips: ReactNode; onDone: (sel: string[]) => void }) {
+  const L = langOf(code);
   const { state } = useStore();
   const { speak } = useUi();
   const [ids] = useState(() => placementIds(keys, state.vocab));
@@ -337,7 +386,7 @@ function Placement({ code, words, keys, chips, onDone }: { code: string; words: 
   useEffect(() => {
     if (i === undefined) return;
     setOpts(shuffle([i, ...shuffle(words.map((_, k) => k).filter((k) => k !== i)).slice(0, 3)]));
-    speak(words[i][0], code, { quiet: true });
+    speak(words[i][0], L, { quiet: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [at]);
 
@@ -375,8 +424,8 @@ function Placement({ code, words, keys, chips, onDone }: { code: string; words: 
       {story}
       <div className="vb-body vb-test">
         <div className="vb-paper">
-        <span className="rc-chip">{tt('수준 테스트')} · {langName(code)}</span>
-        <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
+        <span className="rc-chip">{tt('수준 테스트')} · {langName(L)}</span>
+        <button className="vb-word" onClick={() => speak(w[0], L)}><b lang={langTag(L)}>{w[0]}</b><Icon name="speak" /></button>
         {picked === null ? <p className="vb-q">{tt('알맞은 뜻을 골라 보세요')}</p> : <Verdict ok={picked === i} text={picked === i ? tt('정답이에요!') : tt('괜찮아요, 지금 배워요')} />}
         <div className="vb-opts">
           {opts.map((k) => (
@@ -448,13 +497,14 @@ function optionsFor(code: string, i: number) {
 
 // 한 판에 하루 양만큼, 단어마다 빈칸 한 번. 틀린 단어는 다 맞힐 때까지 다음 판으로 이어서
 function Session({ code, ids, run, mode, onList, onMore, more }: { code: string; ids: number[]; run?: Run; mode: Mode; onList: () => void; onMore: () => void; more: boolean }) {
+  const L = langOf(code);
   const { state, set } = useStore();
   const { speak } = useUi();
   const words = bookOf(code);
   const quick = mode === 'quick';
   // 정답·오답 효과음 ('소리 없이'면 안 나요)
   const fx = (ok: boolean) => { if (!state.vocabMute) (ok ? ding : thud)(); };
-  const say = (t: string) => { if (!state.vocabMute) speak(t, code, { quiet: true }); };
+  const say = (t: string) => { if (!state.vocabMute) speak(t, L, { quiet: true }); };
   const [round, setRound] = useState(1);
   const [pop, setPop] = useState(false); // 바퀴가 바뀔 때만 칩이 한 번 나타나요
   const [list, setList] = useState(ids);
@@ -474,7 +524,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const step = steps[at] as Step | undefined;
   const w = step ? words[step.w] : undefined;
   const k = w ? keyOf(code, w) : '';
-  const en = code === 'en';
+  const en = L === 'en';
 
   // 보기는 지금 문제에서 바로 만들어요 (state로 두면 문제가 바뀌어도 빈 채로 남을 때가 있었어요)
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -625,7 +675,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
               <p>{tt('남은 {n}개만 이어서 연습해요', { n: new Set(miss).size })}</p>
               <ul className="vb-next">
                 {[...new Set(miss)].map((x) => (
-                  <li key={x}><button onClick={() => speak(words[x][0], code)} aria-label={`${words[x][0]} ${tt('듣기')}`}><b lang={langTag(code)}>{words[x][0]}<Icon name="speak" /></b><small>{words[x][1]}</small></button>
+                  <li key={x}><button onClick={() => speak(words[x][0], L)} aria-label={`${words[x][0]} ${tt('듣기')}`}><b lang={langTag(L)}>{words[x][0]}<Icon name="speak" /></b><small>{words[x][1]}</small></button>
                     <em className={round + 1 > 2 ? 'hot' : ''}>{tt('다음이 {n}번째 도전', { n: round + 1 })}</em></li>
                 ))}
               </ul>
@@ -657,9 +707,9 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
       <div className="vb-body">
         <div className="vb-paper">
           <small className="vb-q">{tt('새로 배워요')}</small>
-          <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
+          <button className="vb-word" onClick={() => speak(w[0], L)}><b lang={langTag(L)}>{w[0]}</b><Icon name="speak" /></button>
           <p className="vb-mean">{w[1]}</p>
-          <button className="vb-ex" onClick={() => speak(w[2], code)}><span><b lang={langTag(code)}>{gap![0]}<mark>{gap![1]}</mark>{gap![2]}</b><small>{w[3].split(/\[|\]/).map((t, i) => (i % 2 ? <mark key={i}>{t}</mark> : t))}</small></span><Icon name="speak" /></button>
+          <button className="vb-ex" onClick={() => speak(w[2], L)}><span><b lang={langTag(L)}>{gap![0]}<mark>{gap![1]}</mark>{gap![2]}</b><small>{w[3].split(/\[|\]/).map((t, i) => (i % 2 ? <mark key={i}>{t}</mark> : t))}</small></span><Icon name="speak" /></button>
           <p className="vb-later">{step.again ? tt('조금 뒤에 써 보면서 한 번 더 익혀요') : tt('이 단어는 조금 뒤에 한 번 더 나와요')}</p>
         </div>
         <div className="vb-foot"><Button kind="dark" style={big} onClick={go}>{tt('외웠어요')}</Button></div>
@@ -672,9 +722,9 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
       {prog}
       <div className="vb-body vb-test">
         <div className="vb-paper">
-        {round > 1 ? roundChip : <span className="rc-chip">{quick ? tt('빠른 복습') : step.again ? tt('다시 한 번') : tt('단어')} · {langName(code)}</span>}
-        <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
-        {!quick && gap && <p className="vb-in" lang={langTag(code)}>{gap[0]}<mark>{gap[1]}</mark>{gap[2]}</p>}
+        {round > 1 ? roundChip : <span className="rc-chip">{quick ? tt('빠른 복습') : step.again ? tt('다시 한 번') : tt('단어')} · {langName(L)}</span>}
+        <button className="vb-word" onClick={() => speak(w[0], L)}><b lang={langTag(L)}>{w[0]}</b><Icon name="speak" /></button>
+        {!quick && gap && <p className="vb-in" lang={langTag(L)}>{gap[0]}<mark>{gap[1]}</mark>{gap[2]}</p>}
         {chosen === null ? <p className="vb-q">{tt('알맞은 뜻은?')}</p>
           : <Verdict ok={chosen === step.w} text={chosen === step.w ? (step.again || quick ? tt('정답이에요!') : tt('알고 있었네요!')) : step.again || quick ? tt('괜찮아요, 다시 기억해 봐요') : tt('괜찮아요, 지금 배워요')} />}
         <div className="vb-opts">
@@ -708,9 +758,9 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
               <span className="ic">{result === 'ok' ? <Icon name="check" /> : '!'}</span>
               <b>{result === 'ok' ? tt('정답이에요!') : tt('괜찮아요, 다음에 또 나와요')}</b>
             </div>
-          ) : round > 1 ? roundChip : <span className="rc-chip">{step.again ? tt('써 보기 · 틀렸던 단어만') : `${tt(TITLE[mode])} · ${langName(code)}`}</span>}
+          ) : round > 1 ? roundChip : <span className="rc-chip">{step.again ? tt('써 보기 · 틀렸던 단어만') : `${tt(TITLE[mode])} · ${langName(L)}`}</span>}
           <form onSubmit={(e) => { e.preventDefault(); check(); }}>
-            <p className="rc-s" lang={langTag(code)}>
+            <p className="rc-s" lang={langTag(L)}>
               {gap![0]}
               <span className="vb-slot">
                 <span className={`ex-blank${result === 'ok' ? ' ok' : result === 'wrong' ? ' no shake' : result === 'shown' ? ' show' : hint ? ' hinted' : ''}`}>
@@ -729,31 +779,31 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
             </p>
           </form>
           <p className="rc-tr">{w[3].split(/\[|\]/).map((t, i) => (i % 2 ? <mark key={i} className="vb-gap">{t}</mark> : t))}</p>
-          {result === 'ok' && <p className="vb-meanline" lang={langTag(code)}>{ans} = {w[1]}{ans !== w[0] ? ` · ${tt('기본형')} ${w[0]}` : ''}</p>}
+          {result === 'ok' && <p className="vb-meanline" lang={langTag(L)}>{ans} = {w[1]}{ans !== w[0] ? ` · ${tt('기본형')} ${w[0]}` : ''}</p>}
 
           {fault && (
             <div className="vb-why" role="alert">
               <b>{title}</b>
-              <div className="vb-row"><small>✕ {tt('내 답')}</small><span lang={langTag(code)}><Mine text={typed} ops={marks} /></span></div>
-              <div className="vb-row right"><small>✓ {tt('정답')}</small><span lang={langTag(code)}><Right text={ans} ops={marks} /></span></div>
+              <div className="vb-row"><small>✕ {tt('내 답')}</small><span lang={langTag(L)}><Mine text={typed} ops={marks} /></span></div>
+              <div className="vb-row right"><small>✓ {tt('정답')}</small><span lang={langTag(L)}><Right text={ans} ops={marks} /></span></div>
               {detail && <p>{detail}</p>}
               <p className="mean">{ans} = {w[1]}{ans !== w[0] && fault.kind !== 'form' ? ` · ${tt('기본형')} ${w[0]}` : ''}</p>
             </div>
           )}
           {result === 'shown' && (
             <div className="vb-ans">
-              <b>{tt('정답은')} <span lang={langTag(code)}>{ans}</span></b>
+              <b>{tt('정답은')} <span lang={langTag(L)}>{ans}</span></b>
               <small>{w[1]}{ans !== w[0] ? ` · ${tt('기본형')} ${w[0]}` : ''}</small>
             </div>
           )}
 
           <div className="vb-audio">
-            <button className="play" aria-label={tt('예문 듣기')} onClick={() => speak(w[2], code)}><Icon name="speak" /></button>
+            <button className="play" aria-label={tt('예문 듣기')} onClick={() => speak(w[2], L)}><Icon name="speak" /></button>
             <span>{tt('예문 듣기')}</span>
             <div className="spd" role="radiogroup" aria-label={tt('듣기 속도')}>
               {SPEEDS.map((v) => (
                 <button key={v} role="radio" aria-checked={state.speed === v} className={state.speed === v ? 'on' : ''}
-                  onClick={() => { set({ speed: v }); speak(w[2], code, { speed: v }); }}>{v}×</button>
+                  onClick={() => { set({ speed: v }); speak(w[2], L, { speed: v }); }}>{v}×</button>
               ))}
             </div>
           </div>

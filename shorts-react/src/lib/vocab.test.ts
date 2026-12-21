@@ -13,8 +13,8 @@ const steps = buildSteps([0, 1, 2], (i) => (i === 0 ? 3 : 0));
 assert.deepEqual(steps.map((s) => s.kind), ['cloze', 'choose', 'choose']);
 assert.deepEqual(cloze('He never complains about work.', 'complains', true), ['He never ', 'complains', ' about work.']);
 // 모든 단어는 예문에 빈칸을 만들 수 있어야 해요
-const book = JSON.parse(readFileSync(new URL('../data/words.json', import.meta.url), 'utf8')) as Record<string, string[][]>;
-for (const [code, list] of Object.entries(book)) for (const w of list) assert.ok(cloze(w[2], w[4] ?? w[0], code === 'en'), `${code} ${w[0]}`);
+const book = { ...JSON.parse(readFileSync(new URL('../data/words.json', import.meta.url), 'utf8')), ...JSON.parse(readFileSync(new URL('../data/words_toeic.json', import.meta.url), 'utf8')), ...JSON.parse(readFileSync(new URL('../data/words_toefl.json', import.meta.url), 'utf8')) } as Record<string, string[][]>;
+for (const [code, list] of Object.entries(book)) for (const w of list) assert.ok(cloze(w[2], w[4] ?? w[0], code.startsWith('en')), `${code} ${w[0]}`);
 assert.equal(why('complain', 'complains', 'complain').kind, 'form');
 assert.equal(why('appoint', 'appointment', 'appointment').kind, 'short');
 assert.deepEqual(why('apointment', 'appointment', 'appointment'), { kind: 'close', ops: [{ k: 'miss', t: 1, a: 1 }] });
