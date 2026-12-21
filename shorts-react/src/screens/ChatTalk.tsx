@@ -2,13 +2,12 @@ import { useEffect, useRef, useState } from 'react';
 import { tt, uiLang } from '../i18n';
 import { Avatar } from '../components/Avatar';
 import { Icon } from '../components/Icon';
-import { playSrc } from '../lib/audio';
 import { aiFix, aiLimited, aiOn, aiReact, aiSuggest, aiTranslate, type Word } from '../lib/callAi';
 import { loadSaved, putSaved, type Msg, type Person } from '../lib/chat';
 import { needsEnglish } from '../lib/native';
 import { useActions } from '../lib/useActions';
 import { useUi } from '../ui';
-import { closeness, hush, ko, Marked } from './Call';
+import { closeness, hush, ko } from './Call';
 import { Dots, Foot, Hear, MicWarn, Rise, SaveSentence, Send, useMic, Words } from './ChatParts';
 
 // 대본이 끝나도 대화는 이어져요. 그때 AI에게 주는 안내
@@ -23,7 +22,7 @@ const Changed = ({ text, words }: { text: string; words: string[] }) => {
   const re = new RegExp(`(?<![\\w'])(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w'])`);
   return <>{text.split(re).map((p, i) => (ws.includes(p) ? <u key={i}>{p}</u> : p))}</>;
 };
-const plain = (s: string) => s.trim().toLowerCase().replace(/[.!?]$/, '');
+const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, ''); // 띄어쓰기·문장 부호만 다르면 같은 말로 봐요
 type Draft = { src: string; r: { text: string; words: Word[] } | 'wait' | null };
 
 /** AI와 대화. 말할 때마다 이 기기에 저장해서 다음에 그대로 이어져요. 처음이면 입력칸 위에 추천 답을 띄워 둬요 */
@@ -95,7 +94,7 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
     const first = !msgs.some((m) => m.who === 'me');
     const before = msgs, next = p.turns[k + 1];
     setDraft(null); setSug(null); setOpen(null); setWait(true); setMsgs([...before, me]);
-    const r = aiOn ? await aiReact(p, next?.ai ?? FREE, en, [...history(), { who: 'me', en }]) : await new Promise<null>((ok) => setTimeout(() => ok(null), 900));
+    const r = aiOn ? await aiReact(p, next?.ai ?? FREE, en, [...history(), { who: 'me', en }], true) : await new Promise<null>((ok) => setTimeout(() => ok(null), 900));
     if (!alive.current) { // 답을 기다리다 나갔으면 저장만
       if (r || next) putSaved({ id: p.id, msgs: [...before, me, r ? { who: 'ai', en: r.en, tr: r.ko, turn: k + 1 } : { who: 'ai', en: next.ai, ko: next.ko, turn: k + 1 }], k: k + 1 });
       return;
@@ -107,16 +106,15 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
       return;
     }
     if (first) logAct('c');
-    setMsgs((m) => [...m, r ? { who: 'ai', en: r.en, tr: r.ko, audio: r.audio, turn: k + 1 } : { who: 'ai', en: next.ai, ko: next.ko, turn: k + 1 }]);
+    setMsgs((m) => [...m, r ? { who: 'ai', en: r.en, tr: r.ko, turn: k + 1 } : { who: 'ai', en: next.ai, ko: next.ko, turn: k + 1 }]);
     setK(k + 1);
-    if (r) playSrc(r.audio); else speak(next.ai, 'en', { quiet: true });
   };
   // [첨삭하기]: 처음 누를 때만 AI에 물어보고 대화와 같이 저장해요
   const askFix = async (i: number) => {
     if (open === i) { setOpen(null); return; }
     setOpen(i);
     const m = msgs[i];
-    if (m.fix || !aiOn || fixing !== null) return;
+    if (m.fix?.grammar !== undefined || !aiOn || fixing !== null) return; // 문법 설명이 없던 때 받은 첨삭은 한 번 새로 받아요
     setFixing(i);
     const r = await aiFix(p, m.en, m.how === 'said' ? 'said' : 'typed', history(i));
     if (!alive.current) return;
@@ -137,11 +135,15 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
           : (f || m.good) ? <div className="ct-xtip"><small>{tt('좋았어요')}</small><p className="why">{f?.good || f?.why || tt('뜻이 잘 통했어요!')}</p></div> : null}
         {!f && <p className="why">{tt('지금은 첨삭을 못 불러왔어요. 잠시 뒤에 다시 눌러 주세요')}</p>}
         {b && <div className="ct-acts"><Hear text={b.en} lang="en" /><SaveSentence text={b.en} mean={b.tr} lang="en" /></div>}
+        {same && <Words words={f?.alts} lang="en" sent />}
+        {f?.grammar && <div className="ct-words"><small>{tt('문법')}</small><p className="why">{f.grammar}</p></div>}
         <Words words={f?.words} lang="en" />
       </div>
     );
   };
 
+  // 목소리는 첫인사(turn 0)만 있어요. 이어지는 답은 글만
+  const says = (m: Msg) => <><span lang="en">{m.en}</span>{(m.tr || ko(m.ko)) && <small>{m.tr || ko(m.ko)}</small>}</>;
   const face = <Avatar id={p.id} className="ct-face" />;
   return (
     <section className="screen ct ct-talk">
@@ -153,7 +155,7 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
         {msgs.map((m, i) => m.who === 'ai' ? (
           <div key={i} className="ai">
             {face}
-            <button className="bub" aria-label={`${m.en} ${tt('다시 듣기')}`} onClick={() => (m.audio ? playSrc(m.audio) : speak(m.en, 'en'))}><span lang="en"><Marked text={m.en} /></span>{(m.tr || ko(m.ko)) && <small>{m.tr || ko(m.ko)}</small>}</button>
+            {m.turn === 0 ? <button className="bub" aria-label={`${m.en} ${tt('다시 듣기')}`} onClick={() => speak(m.en, 'en')}>{says(m)}</button> : <div className="bub">{says(m)}</div>}
           </div>
         ) : (
           <div key={i} className="me">

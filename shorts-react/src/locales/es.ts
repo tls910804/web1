@@ -832,6 +832,8 @@ export const es: Record<string, string> = {
   "\"{a}\"가 \"{b}\"처럼 들렸어요. 또렷하게 한 번 더 말해 봐요.": "\"{a}\" sonó como \"{b}\". Dilo otra vez con claridad.",
   "좋았어요": "¡Bien hecho!",
   "뜻이 잘 통했어요!": "¡Se entendió lo que querías decir!",
+  "이렇게도 말할 수 있어요": "También puedes decir",
+  "문법": "Gramática",
   "이렇게 쓰면 더 자연스러워요": "Así suena más natural",
   "지금은 AI 첨삭을 못 불러와서 예시 답을 보여 드려요": "Ahora no se puede cargar la corrección con IA, así que mostramos una respuesta de ejemplo",
   "표현 저장": "Guardar frase",

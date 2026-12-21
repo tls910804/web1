@@ -24,19 +24,19 @@ export function SaveSentence({ text, mean, lang }: { text: string; mean: string;
   const card = sentCard(text, mean, lang), on = !!findSaved('s', card);
   return <button className={`ct-chip${on ? ' on' : ''}`} aria-pressed={on} onClick={() => toggleSave('s', card)}><Icon name="mark" />{on ? tt('담았어요') : tt('문장 저장')}</button>;
 }
-/** 핵심 단어: 뜻 · 듣기 · 저장 */
-export function Words({ words, lang }: { words?: Word[]; lang: string }) {
+/** 핵심 단어: 뜻 · 듣기 · 저장. sent면 단어 대신 문장 목록(다른 표현) */
+export function Words({ words, lang, sent = false }: { words?: Word[]; lang: string; sent?: boolean }) {
   const { speak } = useUi();
   const { findSaved, toggleSave } = useActions();
   if (!words?.length) return null;
   return (
-    <div className="ct-words">
-      <small>{tt('핵심 단어')}</small>
-      {words.map((w) => { const card = wordCard(w, lang), on = !!findSaved('w', card); return (
+    <div className={`ct-words${sent ? ' sent' : ''}`}>
+      <small>{sent ? tt('이렇게도 말할 수 있어요') : tt('핵심 단어')}</small>
+      {words.map((w) => { const kind = sent ? 's' : 'w', card = sent ? sentCard(w.w, w.m, lang) : wordCard(w, lang), on = !!findSaved(kind, card); return (
         <div key={w.w} className="ct-xw">
           <p><b lang={lang}>{w.w}</b> {w.m}</p>
           <button aria-label={`${w.w} ${tt('듣기')}`} onClick={() => speak(w.w, lang)}><Icon name="speak" /></button>
-          <button className={on ? 'on' : ''} aria-pressed={on} aria-label={`${w.w} ${tt('저장')}`} onClick={() => toggleSave('w', card)}><Icon name="mark" /></button>
+          <button className={on ? 'on' : ''} aria-pressed={on} aria-label={`${w.w} ${tt('저장')}`} onClick={() => toggleSave(kind, card)}><Icon name="mark" /></button>
         </div>
       ); })}
     </div>

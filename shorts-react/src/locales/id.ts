@@ -832,6 +832,8 @@ export const id: Record<string, string> = {
   "\"{a}\"가 \"{b}\"처럼 들렸어요. 또렷하게 한 번 더 말해 봐요.": "\"{a}\" terdengar seperti \"{b}\". Coba ucapkan sekali lagi dengan jelas.",
   "좋았어요": "Bagus!",
   "뜻이 잘 통했어요!": "Maksudmu tersampaikan!",
+  "이렇게도 말할 수 있어요": "Bisa juga bilang begini",
+  "문법": "Tata bahasa",
   "이렇게 쓰면 더 자연스러워요": "Begini lebih alami",
   "지금은 AI 첨삭을 못 불러와서 예시 답을 보여 드려요": "Koreksi AI sedang tidak tersedia, jadi kami tampilkan contoh jawaban",
   "표현 저장": "Simpan ungkapan",

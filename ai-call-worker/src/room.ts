@@ -1,12 +1,14 @@
 import { DurableObject } from 'cloudflare:workers';
 
-// 그룹방: 들어온 순서대로 한 방에 최대 6명, 하루 뒤 닫히고 대화는 지워져요.
+// 그룹방: 빈자리가 있는 방에 무작위로 들어가요. 한 방에 최대 6명, 하루 뒤 닫히고 대화는 지워져요.
 // Lobby = 자리 배정(하나), Room = 방 하나하나(메시지 보관·전달)
 export const ROOM = {
   seats: 6,
   hours: 24,
-  idleMs: 3 * 36e5, // 이만큼 안 들어온 사람의 자리는 새 사람이 쓸 수 있어요 (돌아오면 그대로 다시 들어와요)
-  perIpPerDay: 30, // 같은 인터넷 주소에서 하루에 새로 들어올 수 있는 횟수
+  idleMs: 30 * 6e4, // 이만큼 소식이 없는 사람의 자리는 방이 찼을 때 새 사람이 써요 (앱은 방을 보는 동안 10분마다 알려요)
+  perIpPerDay: 100, // 같은 인터넷 주소에서 하루에 새 방에 들어가거나 방을 바꿀 수 있는 횟수
+  maxBio: 40, // 자기소개 글자 수
+  maxPic: 30000, // 프로필 사진(data: 주소) 글자 수. 앱이 192px로 줄여서 보내요
   maxChars: 300,
   perMinute: 20, // 한 사람이 1분에 보낼 수 있는 메시지
   maxMsgs: 2000, // 방 하나의 메시지 최대
@@ -22,12 +24,15 @@ export interface RoomEnv {
 }
 type Seat = { room: string; pass: string; until: number; question: string };
 type Open = { id: string; until: number; question: string; n: number };
+export type Me = { name: string; bio: string; pic: string };
 export type Msg = { id: number; who: number; text: string; at: number };
 
 const json = (data: unknown, status: number, origin: string) =>
   Response.json(data, { status, headers: { 'access-control-allow-origin': origin, vary: 'origin' } });
 const clean = (v: unknown, max: number) => (typeof v === 'string' ? v.replace(/[\p{C}\s]+/gu, ' ').trim() : '').slice(0, max);
 const today = () => QUESTIONS[Math.floor(Date.now() / 864e5) % QUESTIONS.length];
+/** 사진은 앱이 줄여 만든 JPEG만 받아요. 아니면 사진 없이 */
+const picture = (v: unknown) => (typeof v === 'string' && v.length <= ROOM.maxPic && /^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]+={0,2}$/.test(v) ? v : '');
 /** 방에는 영어만: 한글·가나·한자가 있으면 앱이 영어로 바꿔서 다시 보내요 */
 const notEnglish = (t: string) => /[\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(t);
 
@@ -45,16 +50,19 @@ export default {
       try { stub = env.ROOM.get(env.ROOM.idFromString(id)); } catch { return new Response('bad room', { status: 400 }); }
       return stub.fetch(req);
     }
-    if (req.method !== 'POST' || !['/now', '/join', '/leave'].includes(url.pathname)) return json({ error: 'not_found' }, 404, origin);
-    const b = (await req.json().catch(() => null)) as { device?: unknown; name?: unknown } | null;
-    const device = b?.device, name = clean(b?.name, 12);
+    if (req.method !== 'POST' || !['/join', '/move', '/leave'].includes(url.pathname)) return json({ error: 'not_found' }, 404, origin);
+    const raw = await req.text();
+    if (raw.length > ROOM.maxPic + 2000) return json({ error: 'bad_request', field: 'size' }, 413, origin);
+    let b: { device?: unknown; name?: unknown; bio?: unknown; pic?: unknown } | null = null;
+    try { b = JSON.parse(raw); } catch { /* 아래에서 거절 */ }
+    const device = b?.device, me: Me = { name: clean(b?.name, 12), bio: clean(b?.bio, ROOM.maxBio), pic: picture(b?.pic) };
     if (typeof device !== 'string' || !/^[\w-]{8,64}$/.test(device)) return json({ error: 'bad_request', field: 'device' }, 400, origin);
     const lobby = env.LOBBY.get(env.LOBBY.idFromName('en'));
-    if (url.pathname === '/now') return json(await lobby.now(device), 200, origin);
     if (url.pathname === '/leave') { await lobby.leave(device); return json({ ok: true }, 200, origin); }
-    if (!name) return json({ error: 'bad_request', field: 'name' }, 400, origin);
-    const seat = await lobby.join(device, name, req.headers.get('cf-connecting-ip') || 'none');
-    return seat ? json(seat, 200, origin) : json({ error: 'limit' }, 429, origin);
+    if (!me.name) return json({ error: 'bad_request', field: 'name' }, 400, origin);
+    const ip = req.headers.get('cf-connecting-ip') || 'none';
+    const seat = url.pathname === '/move' ? await lobby.move(device, me, ip) : await lobby.join(device, me, ip);
+    return typeof seat === 'string' ? json({ error: seat }, seat === 'limit' ? 429 : 409, origin) : json(seat, 200, origin);
   },
 };
 
@@ -70,49 +78,66 @@ export class Lobby extends DurableObject<RoomEnv> {
 
   private life = () => Number(this.env.ROOM_MS) || ROOM.hours * 36e5;
   private mine = (device: string) => this.sql.exec<Seat>('SELECT s.room, s.pass, r.until, r.question FROM seats s JOIN rooms r ON r.id=s.room WHERE s.device=? AND r.until>?', device, Date.now()).toArray()[0];
-  /** 최근에 들어온 사람 수로 자리를 세요 */
-  private count = (room: string) => this.sql.exec<{ n: number }>('SELECT COUNT(*) n FROM seats WHERE room=? AND at>?', room, Date.now() - (Number(this.env.IDLE_MS) || ROOM.idleMs)).one().n;
-  /** 새 사람이 들어갈 방: 먼저 열린 방부터. 곧 닫힐 방(남은 시간 1/4 아래)에는 새로 넣지 않아요 */
-  private next(): Open | undefined {
+  private idle = () => Date.now() - (Number(this.env.IDLE_MS) || ROOM.idleMs);
+  /** 들어갈 방을 무작위로 골라요. 지금 사람이 있는 방 먼저, 곧 닫힐 방(남은 시간 1/4 아래)은 빼요. but: 이 방 말고, 사람이 있는 방만 */
+  private pick = (but = '') => this.sql.exec<Open>('SELECT * FROM (SELECT r.*, (SELECT COUNT(*) FROM seats WHERE room=r.id AND at>?) n FROM rooms r WHERE until>? AND id<>?) WHERE n<? AND n>=? ORDER BY n>0 DESC, RANDOM() LIMIT 1',
+    this.idle(), Date.now() + this.life() / 4, but, ROOM.seats, but ? 1 : 0).toArray()[0] as Open | undefined;
+  /** 같은 주소에서 하루에 몇 번 자리를 새로 잡았는지 세요. 넘었으면 false */
+  private allow(ip: string) {
+    const n = this.sql.exec<{ n: number }>('SELECT n FROM ips WHERE ip=?', ip).toArray()[0]?.n ?? 0;
+    if (n >= ROOM.perIpPerDay) return false;
+    this.sql.exec('INSERT INTO ips VALUES(?,?,1) ON CONFLICT(ip) DO UPDATE SET n=n+1', ip, Math.floor(Date.now() / 864e5));
+    return true;
+  }
+  private room = (id: string) => this.env.ROOM.get(this.env.ROOM.idFromString(id));
+  /** 자리를 잡아요. 여섯 자리가 찼으면 가장 오래 소식이 없는 사람 자리를 비워서 늘 6명까지만 있어요. 돌려주는 건 비운 자리표 */
+  private sit(device: string, r: Omit<Open, 'n'>): { seat: Seat; out: string[] } {
+    const out = this.sql.exec<{ pass: string }>('DELETE FROM seats WHERE device IN (SELECT device FROM seats WHERE room=? AND at<=? ORDER BY at LIMIT MAX(0,(SELECT COUNT(*) FROM seats WHERE room=?)-?)) RETURNING pass', r.id, this.idle(), r.id, ROOM.seats - 1).toArray().map((x) => x.pass);
+    const seat = { room: r.id, pass: crypto.randomUUID(), until: r.until, question: r.question };
+    this.sql.exec('INSERT INTO seats VALUES(?,?,?,?)', device, seat.room, seat.pass, Date.now());
+    return { seat, out };
+  }
+
+  /** 내 자리가 있으면 그 방, 없으면 무작위 방. 갈 방이 없으면 새 방을 열어요 */
+  async join(device: string, me: Me, ip: string): Promise<Seat | 'limit'> {
     const now = Date.now();
-    return this.sql.exec<Open>('SELECT * FROM (SELECT r.*, (SELECT COUNT(*) FROM seats WHERE room=r.id AND at>?) n FROM rooms r WHERE until>?) WHERE n<? ORDER BY until LIMIT 1',
-      now - (Number(this.env.IDLE_MS) || ROOM.idleMs), now + this.life() / 4, ROOM.seats).toArray()[0];
-  }
-
-  /** 들어가기 전 화면: 오늘의 질문과 그 방에 있는 사람 수 */
-  now(device: string) {
-    const me = this.mine(device), room = me ? undefined : this.next();
-    return { mine: !!me, question: (me ?? room)?.question ?? today(), n: me ? this.count(me.room) : room?.n ?? 0, until: me?.until ?? 0 };
-  }
-
-  async join(device: string, name: string, ip: string): Promise<Seat | null> {
-    const now = Date.now(), day = Math.floor(now / 864e5);
     // 닫힌 방과 어제 기록 치우기
     this.sql.exec('DELETE FROM seats WHERE room IN (SELECT id FROM rooms WHERE until<=?)', now);
     this.sql.exec('DELETE FROM rooms WHERE until<=?', now);
-    this.sql.exec('DELETE FROM ips WHERE day<?', day);
-    let seat = this.mine(device);
+    this.sql.exec('DELETE FROM ips WHERE day<?', Math.floor(now / 864e5));
+    let seat = this.mine(device), out: string[] = [];
     if (seat) this.sql.exec('UPDATE seats SET at=? WHERE device=?', now, device);
     else {
-      const n = this.sql.exec<{ n: number }>('SELECT n FROM ips WHERE ip=?', ip).toArray()[0]?.n ?? 0;
-      if (n >= ROOM.perIpPerDay) return null;
-      this.sql.exec('INSERT INTO ips VALUES(?,?,1) ON CONFLICT(ip) DO UPDATE SET n=n+1', ip, day);
-      let room: Omit<Open, 'n'> | undefined = this.next();
+      if (!this.allow(ip)) return 'limit';
+      let room: Omit<Open, 'n'> | undefined = this.pick();
       if (!room) {
         room = { id: this.env.ROOM.newUniqueId().toString(), until: now + this.life(), question: today() };
         this.sql.exec('INSERT INTO rooms VALUES(?,?,?)', room.id, room.until, room.question);
       }
-      seat = { room: room.id, pass: crypto.randomUUID(), until: room.until, question: room.question };
-      this.sql.exec('INSERT INTO seats VALUES(?,?,?,?)', device, seat.room, seat.pass, now);
+      ({ seat, out } = this.sit(device, room));
     }
-    // 이미 있던 자리도 다시 알려요: 전에 이 단계가 실패했어도 여기서 이어져요
-    await this.env.ROOM.get(this.env.ROOM.idFromString(seat.room)).add(seat.pass, name, seat.until, seat.question);
+    // 이미 있던 자리도 다시 알려요: 전에 이 단계가 실패했어도 여기서 이어지고, 바뀐 프로필도 전해져요
+    await this.room(seat.room).add(seat.pass, me, seat.until, seat.question, out);
+    return seat;
+  }
+
+  /** 다른 방으로. 사람이 있는 다른 방이 없으면 지금 방에 그대로 있어요 */
+  async move(device: string, me: Me, ip: string): Promise<Seat | 'limit' | 'none'> {
+    const old = this.mine(device);
+    if (!old) return this.join(device, me, ip);
+    const room = this.pick(old.room);
+    if (!room) return 'none';
+    if (!this.allow(ip)) return 'limit';
+    this.sql.exec('DELETE FROM seats WHERE device=?', device);
+    const { seat, out } = this.sit(device, room);
+    await this.room(seat.room).add(seat.pass, me, seat.until, seat.question, out);
+    await this.room(old.room).remove(old.pass);
     return seat;
   }
 
   async leave(device: string) {
     const seat = this.sql.exec<{ room: string; pass: string }>('DELETE FROM seats WHERE device=? RETURNING room, pass', device).toArray()[0];
-    if (seat) await this.env.ROOM.get(this.env.ROOM.idFromString(seat.room)).remove(seat.pass);
+    if (seat) await this.room(seat.room).remove(seat.pass);
   }
 }
 
@@ -126,22 +151,27 @@ export class Room extends DurableObject<RoomEnv> {
   }
   private open = () => this.sql.exec("SELECT 1 FROM sqlite_master WHERE name='people'").toArray().length > 0;
 
-  /** 자리 추가 (Lobby만 불러요). 같은 표로 다시 부르면 아무 일도 없어요 */
-  async add(pass: string, name: string, until: number, question: string) {
+  /** 자리 추가 (Lobby만 불러요). 같은 표로 다시 부르면 바뀐 프로필만 고쳐요. out: 자리를 비울 사람들 */
+  async add(pass: string, me: Me, until: number, question: string, out: string[]) {
     if (!this.open()) {
       if (until <= Date.now()) return;
-      this.sql.exec(`CREATE TABLE people(id INTEGER PRIMARY KEY, pass TEXT UNIQUE, name TEXT, gone INTEGER DEFAULT 0);
+      this.sql.exec(`CREATE TABLE people(id INTEGER PRIMARY KEY, pass TEXT UNIQUE, name TEXT, gone INTEGER DEFAULT 0, bio TEXT, pic TEXT);
         CREATE TABLE msgs(id INTEGER PRIMARY KEY, who INTEGER, text TEXT, at INTEGER);
         CREATE TABLE info(question TEXT, until INTEGER);`);
       this.sql.exec('INSERT INTO info VALUES(?,?)', question, until);
       await this.ctx.storage.setAlarm(until);
     }
-    if (this.sql.exec('INSERT OR IGNORE INTO people(pass,name) VALUES(?,?)', pass, name).rowsWritten) this.people();
+    for (const p of out) await this.remove(p);
+    const was = this.sql.exec<Me & { id: number }>('SELECT id,name,bio,pic FROM people WHERE pass=?', pass).toArray()[0];
+    if (was && was.name === me.name && was.bio === me.bio && was.pic === me.pic) return;
+    const { id } = this.sql.exec<{ id: number }>('INSERT INTO people(pass,name,bio,pic) VALUES(?,?,?,?) ON CONFLICT(pass) DO UPDATE SET name=excluded.name,bio=excluded.bio,pic=excluded.pic RETURNING id', pass, me.name, me.bio, me.pic).one();
+    if (me.pic !== (was?.pic ?? '')) this.all({ t: 'pics', pics: { [id]: me.pic } }); // 사진은 무거워서 바뀔 때만 따로 보내요
+    this.people();
   }
 
   async remove(pass: string) {
     if (!this.open()) return;
-    const p = this.sql.exec<{ id: number }>('UPDATE people SET gone=1 WHERE pass=? RETURNING id', pass).toArray()[0];
+    const p = this.sql.exec<{ id: number }>('UPDATE people SET gone=1,bio=NULL,pic=NULL WHERE pass=? RETURNING id', pass).toArray()[0];
     if (!p) return;
     for (const w of this.ctx.getWebSockets()) if (w.deserializeAttachment() === p.id) { w.serializeAttachment(null); w.close(4001, 'left'); }
     this.people();
@@ -166,6 +196,7 @@ export class Room extends DurableObject<RoomEnv> {
       const info = this.sql.exec<{ question: string; until: number }>('SELECT * FROM info').one();
       const after = Number.isSafeInteger(m.after) ? (m.after as number) : 0; // 다시 이어졌을 때는 못 받은 것만
       ws.send(JSON.stringify({ t: 'hi', me: me.id, ...info, msgs: this.sql.exec('SELECT * FROM (SELECT * FROM msgs WHERE id>? ORDER BY id DESC LIMIT 200) ORDER BY id', after).toArray() }));
+      ws.send(JSON.stringify({ t: 'pics', pics: Object.fromEntries(this.sql.exec<{ id: number; pic: string }>("SELECT id,pic FROM people WHERE pic<>''").toArray().map((p) => [p.id, p.pic])) }));
       return this.people();
     }
     const who = ws.deserializeAttachment() as number | null;
@@ -196,6 +227,6 @@ export class Room extends DurableObject<RoomEnv> {
   }
   private people() {
     const on = new Set(this.ctx.getWebSockets().map((w) => w.deserializeAttachment()));
-    this.all({ t: 'people', people: this.sql.exec<{ id: number; name: string; gone: number }>('SELECT id,name,gone FROM people').toArray().map((p) => ({ id: p.id, name: p.name, gone: !!p.gone, on: on.has(p.id) })) });
+    this.all({ t: 'people', people: this.sql.exec<{ id: number; name: string; bio: string; gone: number }>('SELECT id,name,bio,gone FROM people').toArray().map((p) => ({ id: p.id, name: p.name, bio: p.bio, gone: !!p.gone, on: on.has(p.id) })) });
   }
 }

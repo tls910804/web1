@@ -6,11 +6,13 @@ import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join as path } from 'node:path';
 
-const O = 'http://test.local', LIFE = 24000, IDLE = 4000, wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const O = 'http://test.local', LIFE = 40000, IDLE = 8000, wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const w = await unstable_startWorker({ config: 'wrangler.room.toml', bindings: { ALLOWED_ORIGINS: { type: 'plain_text', value: O }, IDLE_MS: { type: 'plain_text', value: String(IDLE) }, ROOM_MS: { type: 'plain_text', value: String(LIFE) } }, dev: { server: { port: 0 }, inspector: false, logLevel: 'error', persist: mkdtempSync(path(tmpdir(), 'room-')) } });
 const base = String(await w.url);
 const post = async (p, body, origin = O) => { const r = await fetch(new URL(p, base), { method: 'POST', headers: { origin, 'content-type': 'application/json' }, body: JSON.stringify(body) }); return { s: r.status, b: await r.json().catch(() => null) }; };
-const enter = (i, name = `P${i}`) => post('/join', { device: `device-${i}`, name }).then((r) => r.b);
+const PIC = `data:image/jpeg;base64,/9j/${'A'.repeat(400)}`;
+const enter = (i, more) => post('/join', { device: `device-${i}`, name: `P${i}`, ...more }).then((r) => r.b);
+const move = (i) => post('/move', { device: `device-${i}`, name: `P${i}` });
 const connect = async (seat, pass = seat.pass, after) => {
   const c = new WebSocket(`${base.replace('http', 'ws')}ws?room=${seat.room}`, { headers: { origin: O } }), got = [];
   c.addEventListener('message', (e) => got.push(JSON.parse(e.data)));
@@ -22,22 +24,25 @@ const connect = async (seat, pass = seat.pass, after) => {
 };
 const ok = (t) => console.log('ok', t);
 try {
-  const t0 = Date.now(), now = (i) => post('/now', { device: `device-${i}` }).then((r) => r.b);
-  const empty = await now(1); assert.ok(empty.question && !empty.mine && empty.n === 0); ok('아무도 없을 때 첫 화면');
-  const seats = await Promise.all([1, 2, 3, 4, 5, 6, 7].map((i) => enter(i)));
+  await enter(0); await post('/leave', { device: 'device-0' }); // 서버를 먼저 깨워요
+  const t0 = Date.now(), seats = await Promise.all([1, 2, 3, 4, 5, 6, 7].map((i) => enter(i)));
   const rooms = Map.groupBy(seats, (s) => s.room);
   assert.deepEqual([...rooms.values()].map((r) => r.length).sort(), [1, 6]); ok('7명이 동시에 와도 6명 + 1명으로 나뉘어요');
   assert.deepEqual(await enter(1), seats[0]); ok('다시 들어와도 같은 방');
-  const mine = await now(1), next1 = await now(99); assert.ok(mine.mine && mine.until); assert.ok(!next1.mine && next1.n === 1); ok('들어가기 전에 사람 수가 보여요');
 
   const six = [...rooms.values()].find((r) => r.length === 6), one = [...rooms.values()].find((r) => r.length === 1)[0];
   const [a, b] = await Promise.all([connect(six[0]), connect(six[1])]), other = await connect(one);
   const hi = await a.until((m) => m.t === 'hi'); await b.until((m) => m.t === 'hi');
-  assert.ok(hi.question && hi.me); await a.until((m) => m.t === 'people' && m.people.length === 6 && m.people.filter((p) => p.on).length === 2); ok('오늘의 질문, 사람 6명, 접속 표시');
+  assert.ok(hi.question && hi.me); await a.until((m) => m.t === 'people' && m.people.filter((p) => !p.gone).length === 6 && m.people.filter((p) => p.on).length === 2); ok('오늘의 질문, 사람 6명, 접속 표시');
   a.say('Hello everyone!');
   assert.equal((await b.until((m) => m.t === 'msg')).msg.who, hi.me); await other.until((m) => m.t === 'hi'); await wait(200);
   assert.ok(!other.got.some((m) => m.t === 'msg')); ok('같은 방에만 전해져요');
   a.say('안녕하세요'); await a.until((m) => m.error === 'not_english'); a.say('x'.repeat(301)); await a.until((m) => m.error === 'length'); a.say('   '); ok('한국어·너무 긴 말은 안 보내져요');
+  await enter(seats.indexOf(six[0]) + 1, { name: 'Mango', bio: '  I like \n dogs  ', pic: PIC });
+  await b.until((m) => m.t === 'pics' && m.pics[hi.me] === PIC); await b.until((m) => m.t === 'people' && m.people.some((p) => p.name === 'Mango' && p.bio === 'I like dogs'));
+  const late = await connect(six[2]); await late.until((m) => m.t === 'pics' && m.pics[hi.me] === PIC); ok('프로필을 바꾸면 모두에게 보이고, 늦게 온 사람도 받아요');
+  for (const pic of ['https://evil.com/a.jpg', 'data:image/svg+xml;base64,PHN2Zz4=', 'data:image/jpeg;base64,/9j/"onerror=1']) await enter(seats.indexOf(six[2]) + 1, { pic, bio: 'x'.repeat(99) });
+  await b.until((m) => m.t === 'people' && m.people.some((p) => p.bio === 'x'.repeat(40))); assert.equal(b.got.filter((m) => m.t === 'pics').length, 2); assert.equal((await post('/join', { device: 'device-9', name: 'x', pic: 'x'.repeat(40000) })).s, 413); late.close(); ok('이상한 사진과 너무 긴 소개는 막아요');
   assert.ok(!JSON.stringify([a.got, b.got]).includes('device-') && !JSON.stringify(a.got).includes(six[1].pass)); ok('기기 번호와 자리표는 다른 사람에게 안 보여요');
 
   assert.equal(await (await connect(six[0], 'wrong')).closed, 4003); const anon = await connect(six[0], ''); anon.say('hi'); assert.equal(await anon.closed, 4003); ok('자리표 없이는 못 들어가요');
@@ -46,14 +51,16 @@ try {
   b.close(); await wait(150); a.say('While you were away'); await wait(150);
   const again = await connect(six[1], six[1].pass, 1); assert.deepEqual((await again.until((m) => m.t === 'hi')).msgs.map((m) => m.text), ['While you were away']); ok('끊겼다 오면 못 본 말만 받아요');
   await post('/leave', { device: seats.indexOf(six[1]) >= 0 ? `device-${seats.indexOf(six[1]) + 1}` : '' }); assert.equal(await again.closed, 4001);
-  await a.until((m) => m.t === 'people' && m.people.filter((p) => p.gone).length === 1);
-  if (Date.now() - t0 < LIFE * 0.7) { assert.equal((await enter(8)).room, six[0].room); ok('나가면 그 자리에 새 사람이 들어와요'); } else console.log('-- 느려서 빈자리 채우기는 건너뜀');
+  await a.until((m) => m.t === 'people' && m.people.filter((p) => !p.gone).length === 5);
+  if (Date.now() - t0 < LIFE * 0.7) { const solo = seats.indexOf(one) + 1, moved = await move(solo);
+    assert.equal(moved.b.room, six[0].room); assert.equal(await other.closed, 4001); ok('다른 방으로 옮기면 전에 있던 방에서는 나가요');
+    assert.equal((await move(solo)).s, 409); assert.equal((await enter(solo)).room, six[0].room); ok('사람 있는 다른 방이 없으면 그대로 있어요'); } else console.log('-- 느려서 빈자리 채우기는 건너뜀');
 
-  await wait(Math.max(0, t0 + IDLE + 300 - Date.now()) + 1500);
-  assert.equal((await enter(9)).room, six[0].room); ok('오래 안 온 사람 자리에 새 사람이 들어와요');
-  assert.equal((await enter(2)).room, seats[1].room); ok('자리를 비웠던 사람도 돌아오면 같은 방');
+  await wait(Math.max(0, t0 + IDLE + 300 - Date.now()) + 1500); const early = seats.indexOf(six[0]) + 1; await enter(early);
+  for (let i = 10; i < 14; i++) await enter(i); const c = await connect(await enter(early)); const p = await c.until((m) => m.t === 'people');
+  assert.ok(p.people.filter((x) => !x.gone).length <= 6); assert.equal((await enter(early)).room, six[0].room); ok('오래 안 온 자리부터 비워서 6명을 넘지 않아요');
 
   for (let i = 0; i < 25; i++) a.say(`msg ${i}`); await a.until((m) => m.error === 'slow'); ok('도배 막기');
   assert.equal(await a.closed, 4000); const next = await enter(1); assert.notEqual(next.room, seats[0].room); assert.equal(await (await connect(seats[0])).closed, 4000); ok('시간이 지나면 닫히고 새 방으로 가요');
-  for (let i = 20; i < 60; i++) if (!(await enter(i))?.room) { ok('같은 주소에서 너무 많이 못 들어와요'); break; } else assert.ok(i < 59);
+  for (let i = 20; i < 140; i++) if (!(await enter(i))?.room) { ok('같은 주소에서 너무 많이 못 들어와요'); break; } else assert.ok(i < 139);
 } catch (e) { console.error(e); process.exitCode = 1; } finally { await w.dispose(); setTimeout(() => process.exit(), 300); }

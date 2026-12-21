@@ -28,11 +28,15 @@ const FRONT: Partial<Record<Hair, JSX.Element>> = {
   cap: <><path d="M30 36c0-14 9-20 20-20s20 6 20 20z" /><path d="M28 34h48q3 5-2 5H30z" opacity=".8" /></>,
 };
 
+// 사진이 있는 사람 (public/people/아이디.webp, 카드 비율 · AI로 만든 가상 인물). 없으면 위의 코드 얼굴
+const PICS = ['p-samantha', 'p-jake', 'p-olivia', 'p-ethan', 'p-mia', 'p-liam', 'p-priya', 'p-noah'];
+export const personPic = (id: string) => (PICS.includes(id) ? `${import.meta.env.BASE_URL}people/${id}.webp` : '');
+
 export function Avatar({ id, className = '' }: { id: string; className?: string }) {
-  const p = PEOPLE.find((x) => x.id === id)!, [skin, hair, style, top, extra = ''] = LOOK[id];
+  const p = PEOPLE.find((x) => x.id === id)!, [skin, hair, style, top, extra = ''] = LOOK[id], pic = personPic(id);
   return (
     <span className={`cx-face ${className}`} style={{ background: `linear-gradient(${p.colors[0]}, ${p.colors[1]})` }} aria-hidden="true">
-      <svg viewBox="0 0 100 100">
+      {pic ? <img src={pic} alt="" /> : <svg viewBox="0 0 100 100">
         <g fill={hair}>{BACK[style]}</g>
         <path d="M42 58h16v18H42z" fill={skin} /><path d="M42 64q8 8 16 0v4q-8 8-16 0z" opacity=".12" />
         <path d="M12 108c0-24 14-34 30-36q8 7 16 0c16 2 30 12 30 36z" fill={top} />
@@ -42,7 +46,7 @@ export function Avatar({ id, className = '' }: { id: string; className?: string 
         <g fill="#2a2326"><circle cx="43" cy="47" r="2.1" /><circle cx="57" cy="47" r="2.1" /></g>
         <path d="M44 57q6 6 12 0z" fill="#fff" stroke="#9c4a44" strokeWidth="1.2" strokeLinejoin="round" />
         {extra === 'g' && <g fill="rgba(255,255,255,.25)" stroke="#3a3a44" strokeWidth="1.6"><circle cx="42.5" cy="47" r="6.2" /><circle cx="57.5" cy="47" r="6.2" /><path d="M48.7 47h2.6" /></g>}
-      </svg>
+      </svg>}
     </span>
   );
 }
