@@ -123,7 +123,10 @@ export function playAudio(text: string, lang: string, rate: number, repeat = 1):
     a.defaultPlaybackRate = a.playbackRate = slowFile ? 1 : rate;
     current = a;
     a.onended = () => { if (token === my && --left > 0) setTimeout(play, 350); };
-    a.play().catch(() => { /* 자동 재생이 막힌 경우는 조용히 넘어간다 */ });
+    const go = () => { if (token === my) a.play().catch(() => { /* 자동 재생이 막힌 경우는 조용히 넘어간다 */ }); };
+    // 아이폰: 쉬다 오면 소리 통로가 꺼져 있어서 바로 틀면 첫 소리가 잘려요 → 켜진 뒤에 틀어요
+    if (a === player && routed && ctx && ctx.state !== 'running') { let once = false; const g = () => { if (!once) { once = true; go(); } }; ctx.resume().then(g, g); setTimeout(g, 400); } // 안 켜져도 0.4초 뒤엔 그냥 틀어요
+    else go();
   };
   play();
   return true;
