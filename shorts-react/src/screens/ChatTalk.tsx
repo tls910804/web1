@@ -8,21 +8,12 @@ import { needsEnglish } from '../lib/native';
 import { useActions } from '../lib/useActions';
 import { useUi } from '../ui';
 import { closeness, hush, ko } from './Call';
-import { Dots, Foot, Hear, MicWarn, Rise, SaveSentence, Send, useMic, Words } from './ChatParts';
+import { Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, useMic, Words } from './ChatParts';
 
 // 대본이 끝나도 대화는 이어져요. 그때 AI에게 주는 안내
 const FREE = 'React to what they said, then ask one new easy question that fits this chat. Do not say goodbye.';
 const IDLE = 20000; // 이만큼 안 쓰면 할 말을 추천해요 (상대 말 한 번에 한 번만)
 
-// 바뀐 단어만 굵게
-const Changed = ({ text, words }: { text: string; words: string[] }) => {
-  const ws = words.filter((w) => text.includes(w)).sort((a, b) => b.length - a.length);
-  if (!ws.length) return <>{text}</>;
-  // whole words only: "an" must not mark the "an" inside "want"
-  const re = new RegExp(`(?<![\\w'])(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w'])`);
-  return <>{text.split(re).map((p, i) => (ws.includes(p) ? <u key={i}>{p}</u> : p))}</>;
-};
-const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, ''); // 띄어쓰기·문장 부호만 다르면 같은 말로 봐요
 type Draft = { src: string; r: { text: string; words: Word[] } | 'wait' | null };
 
 /** AI와 대화. 말할 때마다 이 기기에 저장해서 다음에 그대로 이어져요. 처음이면 입력칸 위에 추천 답을 띄워 둬요 */
@@ -122,24 +113,10 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
     if (r) setMsgs((l) => l.map((x, j) => (j === i ? { ...x, fix: r } : x)));
   };
   const fixCard = (m: Msg, i: number) => {
-    if (fixing === i) return <div className="ct-card fix"><b className="ct-xhd"><Icon name="pencil" />{tt('첨삭하는 중…')}</b><Dots /></div>;
+    if (fixing === i) return <FixWait />;
     const f = m.fix, r0 = p.turns[m.turn]?.replies[0];
     const b = f ? { en: f.better, tr: f.tr } : m.good || !r0 ? null : { en: r0.en, tr: ko(r0.ko) || '' }; // AI가 안 되면 대본의 예시 답
-    const same = !!b && plain(b.en) === plain(m.en);
-    return (
-      <div className="ct-card fix hi">
-        <b className="ct-xhd"><Icon name="pencil" />{tt('첨삭')}<button aria-label={tt('첨삭 닫기')} onClick={() => setOpen(null)}><Icon name="up" /></button></b>
-        {f?.heard && f.meant && <p className="heard"><Icon name="ear" />{tt('"{a}"가 "{b}"처럼 들렸어요. 또렷하게 한 번 더 말해 봐요.', { a: f.meant, b: f.heard })}</p>}
-        {b && !same
-          ? <div className="ct-xtip"><small>{f ? tt('이렇게 쓰면 더 자연스러워요') : tt('답 예시')}</small><p lang="en"><Changed text={b.en} words={f?.changed ?? []} /></p><p className="why">{f?.why || b.tr}</p></div>
-          : (f || m.good) ? <div className="ct-xtip"><small>{tt('좋았어요')}</small><p className="why">{f?.good || f?.why || tt('뜻이 잘 통했어요!')}</p></div> : null}
-        {!f && <p className="why">{tt('지금은 첨삭을 못 불러왔어요. 잠시 뒤에 다시 눌러 주세요')}</p>}
-        {b && <div className="ct-acts"><Hear text={b.en} lang="en" /><SaveSentence text={b.en} mean={b.tr} lang="en" /></div>}
-        {same && <Words words={f?.alts} lang="en" sent />}
-        {f?.grammar && <div className="ct-words"><small>{tt('문법')}</small><p className="why">{f.grammar}</p></div>}
-        <Words words={f?.words} lang="en" />
-      </div>
-    );
+    return <FixCard said={m.en} f={m.fix} b={b} good={m.good} onClose={() => setOpen(null)} />;
   };
 
   // 목소리는 첫인사(turn 0)만 있어요. 이어지는 답은 글만

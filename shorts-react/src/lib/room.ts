@@ -7,11 +7,13 @@ const API = import.meta.env.VITE_ROOM_API as string | undefined;
 export const roomOn = !!API;
 
 export type RoomMsg = { id: number; who: number; text: string; at: number };
-export type Now = { mine: boolean; question: string; n: number; until: number };
-type Person = { id: number; name: string; gone: boolean; on: boolean };
-type Room = { at: 'wait' | 'on' | 'closed' | 'limit'; me: number; question: string; until: number; msgs: RoomMsg[]; people: Person[] };
+/** 내 프로필: 별명, 자기소개(40자), 사진(작게 줄인 JPEG data: 주소) */
+export type Me = { name: string; bio: string; pic: string };
+export type Person = { id: number; name: string; bio: string | null; gone: boolean; on: boolean };
+type Room = { at: 'wait' | 'on' | 'closed' | 'limit'; id: string; me: number; question: string; until: number; msgs: RoomMsg[]; people: Person[]; pics: Record<number, string> };
 /** lost: 보내는 사이 연결이 끊긴 말 */
 export type NoWhy = 'not_english' | 'length' | 'slow' | 'full' | 'lost';
+const BEAT = 10 * 6e4; // 방을 보는 동안 이만큼마다 아직 있다고 알려요 (서버는 30분 소식이 없으면 자리를 내줄 수 있어요)
 
 async function post<T>(path: string, body: object = {}): Promise<{ status: number; d: T | null }> {
   try {
@@ -19,35 +21,59 @@ async function post<T>(path: string, body: object = {}): Promise<{ status: numbe
     return { status: r.status, d: r.ok ? ((await r.json()) as T) : null };
   } catch { return { status: 0, d: null }; }
 }
-export const roomNow = async () => (await post<Now>('/now')).d;
 export const leaveRoom = async () => !!(await post('/leave')).d;
+/** 사람이 있는 다른 방으로. 'none': 갈 방이 없어요 */
+export const moveRoom = async (me: Me) => {
+  const { status, d } = await post('/move', me);
+  return d ? 'ok' : status === 409 ? 'none' : status === 429 ? 'limit' : 'fail';
+};
 
-/** 방에 들어가서 계속 이어 둬요. 끊기면 스스로 다시 잇고, 못 받은 말만 받아요 */
-export function useRoom(name: string, onNo: (why: NoWhy, text: string) => void) {
-  const [room, setRoom] = useState<Room>({ at: 'wait', me: 0, question: '', until: 0, msgs: [], people: [] });
+/** 고른 사진을 가운데만 192px 정사각형 JPEG로 줄여요. 위치 같은 사진 정보는 다시 그리면서 빠져요 */
+export async function shrink(file: File): Promise<string> {
+  const url = URL.createObjectURL(file);
+  try {
+    const img = new Image();
+    img.src = url;
+    await img.decode();
+    const s = Math.min(img.naturalWidth, img.naturalHeight), c = document.createElement('canvas');
+    c.width = c.height = 192;
+    c.getContext('2d')!.drawImage(img, (img.naturalWidth - s) / 2, (img.naturalHeight - s) / 2, s, s, 0, 0, 192, 192);
+    for (const q of [0.85, 0.7, 0.55, 0.4]) { const d = c.toDataURL('image/jpeg', q); if (d.length <= 29000) return d; }
+    return '';
+  } finally { URL.revokeObjectURL(url); }
+}
+
+/** 방에 들어가서 계속 이어 둬요. 끊기면 스스로 다시 잇고, 못 받은 말만 받아요. me가 바뀌면 방에도 알려요 */
+export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void) {
+  const [room, setRoom] = useState<Room>({ at: 'wait', id: '', me: 0, question: '', until: 0, msgs: [], people: [], pics: {} });
   const ws = useRef<WebSocket | null>(null);
   const sending = useRef(''); // 보냈지만 아직 방에 안 뜬 말
   const no = useRef(onNo); no.current = onNo;
+  const prof = useRef(me); prof.current = me;
   useEffect(() => {
     let dead = false, timer = 0, beat = 0, tries = 0, id = '', last = 0;
     const back = (why: NoWhy) => { const t = sending.current; sending.current = ''; if (t) no.current(why, t); };
     const again = () => { setRoom((r) => ({ ...r, at: 'wait' })); timer = window.setTimeout(open, Math.min(15000, 1000 * 2 ** tries++)); };
     const open = async () => {
-      const { status, d } = await post<{ room: string; pass: string }>('/join', { name });
+      const { status, d } = await post<{ room: string; pass: string }>('/join', prof.current);
       if (dead) return;
       if (status === 429) { setRoom((r) => ({ ...r, at: 'limit' })); return; }
       if (!d) { again(); return; }
-      if (id !== d.room) { id = d.room; last = 0; setRoom((r) => ({ ...r, msgs: [], people: [] })); } // 쉬는 사이 방이 바뀌었으면 처음부터
+      if (id !== d.room) { id = d.room; last = 0; setRoom((r) => ({ ...r, id: d.room, msgs: [], people: [], pics: {} })); } // 쉬는 사이 방이 바뀌었으면 처음부터
       const w = new WebSocket(`${API!.replace(/^http/, 'ws')}/ws?room=${d.room}`);
-      let heard = Date.now();
+      let heard = Date.now(), told = Date.now();
       ws.current = w;
       w.onopen = () => w.send(JSON.stringify({ t: 'hi', pass: d.pass, after: last }));
-      beat = window.setInterval(() => { if (Date.now() - heard > 60000) w.close(); else if (w.readyState === 1) w.send('ping'); }, 25000);
+      beat = window.setInterval(() => {
+        if (Date.now() - heard > 60000) w.close(); else if (w.readyState === 1) w.send('ping');
+        if (Date.now() - told > BEAT) { told = Date.now(); post('/join', prof.current); }
+      }, 25000);
       w.onmessage = (e) => {
         heard = Date.now();
         if (e.data === 'pong') return;
         const m = JSON.parse(e.data);
         if (m.t === 'people') setRoom((r) => ({ ...r, people: m.people }));
+        else if (m.t === 'pics') setRoom((r) => ({ ...r, pics: { ...r.pics, ...m.pics } }));
         else if (m.t === 'no') back(m.error);
         else if (m.t === 'hi' || m.t === 'msg') {
           const got: RoomMsg[] = m.t === 'hi' ? m.msgs : [m.msg];
@@ -66,7 +92,10 @@ export function useRoom(name: string, onNo: (why: NoWhy, text: string) => void) 
     };
     open();
     return () => { dead = true; clearTimeout(timer); clearInterval(beat); ws.current?.close(); };
-  }, [name]);
+  }, []);
+  // 프로필을 바꾸면 방에 다시 알려요 (처음 들어갈 때 이미 보냈으면 그대로)
+  const sent = useRef(me);
+  useEffect(() => { if (sent.current !== me && room.at === 'on') { sent.current = me; post('/join', me); } }, [me, room.at]);
   /** 못 보냈으면 false */
   const say = (text: string) => {
     if (ws.current?.readyState !== 1 || room.at !== 'on') return false;
