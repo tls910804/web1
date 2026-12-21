@@ -278,11 +278,11 @@ function PremiumSheet() {
   const { toast, closeLayer } = useUi();
   return (
     <div className="pm">
-      <div className="pm-head"><Sparkle /><h2>{tt('프리미엄으로 제한 없이')}</h2><p>{tt('새 단어도, AI 전화도 마음껏')}</p></div>
+      <div className="pm-head"><Sparkle /><h2>{tt('AI 채팅은 더 많이,')}<br />{tt('새 단어는 끝까지')}</h2></div>
       <div className="pm-card">
-        <div className="pm-top"><b>{tt('월간 프리미엄')}</b><em className="vb-pill">{tt('첫 달 50% 할인')}</em></div>
-        <ul>{['새 단어 제한 없이', 'AI 전화 하루 3번 제한 없이', '쇼츠 영상 전체 열기 · 광고 없음'].map((x) => <li key={x}>✓ {tt(x)}</li>)}</ul>
-        <div className="pm-price"><span><s>9,900원</s><b>4,950</b><small>{tt('원 / 첫 달')}</small></span><small>{tt('다음 달부터 9,900원')}</small></div>
+        <div className="pm-top"><b>{tt('프리미엄')}</b><em className="vb-pill">{tt('연 이용권 7일 무료')}</em></div>
+        <ul>{['새 단어 제한 없이', 'AI 채팅 답 하루 40번', '번역·할 말 추천 하루 150번'].map((x) => <li key={x}>✓ {tt(x)}</li>)}</ul>
+        <div className="pm-price"><span><b>9,900</b><small>{tt('원 / 월')}</small></span><small>{tt('1년 59,000원 · 한 달 약 4,900원')}</small></div>
       </div>
       {/* shortcut: 결제가 아직 없어서 안내만. 결제 붙일 때 여기서 시작 */}
       <button className="vb-hero-btn" onClick={() => { closeLayer(); toast(tt('프리미엄은 준비 중이에요')); }}>{tt('프리미엄 시작하기')}</button>

@@ -941,7 +941,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .my-pro .ck{width:18px;height:18px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;flex:none}
 .my-pro .ck .i{width:11px;height:11px;stroke:var(--sub);stroke-width:3}
 .my-pro .bot{position:relative;display:flex;align-items:center;justify-content:space-between;padding-top:16px;border-top:1px solid var(--line)}
-.my-pro .price s{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+.my-pro .price span{display:block;font-size:12px;color:var(--muted);margin-top:5px}
 .my-pro .price b{font:700 22px/1 var(--f-latin);letter-spacing:-.4px}
 .my-pro .price small{font-size:12.5px;color:var(--muted);margin-left:3px}
 .my-pro .bot button{height:46px;padding:0 22px;border-radius:23px;background:var(--blue);color:#fff;font-size:14.5px;font-weight:700;border:0}
@@ -1254,8 +1254,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .shorts .mode-tabs{border-color:rgba(255,255,255,.1)}
 .shorts .mode-tabs button{color:#6b7078}.shorts .mode-tabs small{color:#6b7078}
 .shorts .mode-tabs .on{color:#fff}
-.feed-guide{position:absolute;left:0;right:0;top:52px;bottom:0;z-index:6;background:rgba(10,12,20,.45);padding:12px 16px}
-.feed-guide .tip{animation:up .22s ease-out;max-width:300px;display:flex;flex-direction:column;gap:12px;padding:16px 18px;border-radius:18px 18px 18px 18px;border-top-left-radius:6px;background:var(--card);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.feed-guide{position:absolute;left:0;right:0;top:52px;bottom:0;z-index:6;background:rgba(10,12,20,.45);padding:12px 16px;animation:none} /* 앱을 열자마자 뜨는 안내라 서서히 켜지지 않고 바로 보여요 */
+.feed-guide .tip{max-width:300px;display:flex;flex-direction:column;gap:12px;padding:16px 18px;border-radius:18px 18px 18px 18px;border-top-left-radius:6px;background:var(--card);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .feed-guide .tip>b{font-size:16px}
 .feed-guide p{margin:0;display:flex;align-items:center;gap:10px}
 .feed-guide p i{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
@@ -1633,12 +1633,12 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .vb-pill{flex:none;font-style:normal;font-size:11.5px;font-weight:700;color:#fff;background:var(--blue);padding:5px 10px;border-radius:10px}
 .pm{display:flex;flex-direction:column;padding:8px 4px 4px}
 .pm-head{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}.pm-head .vb-sparkle{width:28px;height:28px}
-.pm-head h2{margin:4px 0 0;font-size:22px}.pm-head p{margin:0;font-size:14px;color:var(--sub)}
+.pm-head h2{margin:4px 0 0;font-size:22px}
 .pm-card{margin-top:20px;padding:18px;border-radius:18px;border:1.5px solid var(--blue);display:flex;flex-direction:column;gap:10px}
 .pm-top{display:flex;align-items:center;justify-content:space-between}.pm-top b{font-size:16px}.pm-top .vb-pill{background:var(--blue-soft);color:var(--blue)}
 .pm-card ul{list-style:none;margin:0;padding:0 0 12px;display:grid;gap:8px;font-size:13.5px;color:var(--sub);border-bottom:1px solid var(--line)}
 .pm-price{display:flex;align-items:flex-end;justify-content:space-between}.pm-price span{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap}
-.pm-price s{width:100%;font-size:12px;color:var(--muted)}.pm-price b{font:700 22px var(--f-latin)}.pm-price small{font-size:12px;color:var(--muted)}
+.pm-price b{font:700 22px var(--f-latin)}.pm-price small{font-size:12px;color:var(--muted)}
 .pm .vb-hero-btn{margin-top:20px}
 .pm-later{margin-top:10px;font-size:12px;color:var(--muted);text-align:center;padding:4px}
 

@@ -85,15 +85,15 @@ export function Settings() {
 
       {/* shortcut: 결제가 아직 없어서 버튼은 안내만 띄움, 결제 붙일 때 연결 */}
       <div className="my-pro">
-        <div className="top"><span className="lb">PREMIUM</span><span className="pill">{tt('첫 달 50% 할인')}</span></div>
-        <h3>{tt('AI 전화는 무제한,')}<br />{tt('문장은 끝까지')}</h3>
+        <div className="top"><span className="lb">PREMIUM</span><span className="pill">{tt('연 이용권 7일 무료')}</span></div>
+        <h3>{tt('AI 채팅은 더 많이,')}<br />{tt('새 단어는 끝까지')}</h3>
         <ul>
-          {[tt('AI 전화 하루 3번 제한 없이'), tt('쇼츠 영상 전체 열기'), tt('광고 없이 공부만')].map((s) => (
+          {[tt('AI 채팅 답 하루 40번'), tt('번역·할 말 추천 하루 150번'), tt('새 단어 제한 없이')].map((s) => (
             <li key={s}><span className="ck"><Icon name="check" /></span>{s}</li>
           ))}
         </ul>
         <div className="bot">
-          <div className="price"><s>9,900{tt('원')}</s><b>4,950</b><small>{tt('원 / 첫 달')}</small></div>
+          <div className="price"><b>9,900</b><small>{tt('원 / 월')}</small><span>{tt('1년 59,000원 · 한 달 약 4,900원')}</span></div>
           <button onClick={soon}>{tt('시작하기')}</button>
         </div>
       </div>
