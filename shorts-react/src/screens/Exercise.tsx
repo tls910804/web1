@@ -109,19 +109,22 @@ const when = (days: number) => (days === 1 ? tt('내일') : tt('{n}일 뒤에', 
 type Miss = { w: string; mean: string };
 
 /** 정답 효과음: 파일 없이 짧은 '띵' */
-export function ding() {
+export const ding = () => tone(880, 1320, 0.18, 0.35);
+/** 오답 효과음: 낮고 부드럽게 내려가는 '두둥' */
+export const thud = () => tone(330, 247, 0.16, 0.4);
+function tone(from: number, to: number, vol: number, len: number) {
   try {
     const A = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
     const ctx = new A(), o = ctx.createOscillator(), g = ctx.createGain();
     o.type = 'sine';
-    o.frequency.setValueAtTime(880, ctx.currentTime);
-    o.frequency.setValueAtTime(1320, ctx.currentTime + 0.08);
+    o.frequency.setValueAtTime(from, ctx.currentTime);
+    o.frequency.setValueAtTime(to, ctx.currentTime + 0.08);
     g.gain.setValueAtTime(0.0001, ctx.currentTime);
-    g.gain.exponentialRampToValueAtTime(0.18, ctx.currentTime + 0.02);
-    g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.35);
+    g.gain.exponentialRampToValueAtTime(vol, ctx.currentTime + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + len);
     o.connect(g).connect(ctx.destination);
     o.start();
-    o.stop(ctx.currentTime + 0.36);
+    o.stop(ctx.currentTime + len + 0.01);
     o.onended = () => ctx.close();
   } catch { /* 소리를 못 내도 공부는 계속 */ }
 }

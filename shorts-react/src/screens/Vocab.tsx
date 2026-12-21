@@ -6,10 +6,13 @@ import WORDS from '../data/words.json';
 import WORDS_VI from '../data/words_vi.json';
 import TOPIC_DATA from '../data/word-topics.json';
 import { langName, langTag } from '../lib/text';
-import { buildSteps, cloze, dueAt, hintShape, KNOWN, knownLog, nextBox, pickSession, placementIds, todayCount, freeLeft, SESSION, dayOf, weekOf, why, vocabCounts, type Op, type Step } from '../lib/vocab';
+import { ding, thud } from './Exercise';
+import { buildSteps, cloze, exampleWords, dueAt, hintShape, KNOWN, knownLog, nextBox, pickSession, placementIds, todayCount, freeLeft, SESSION, dayOf, weekOf, why, vocabCounts, type Op, type Step } from '../lib/vocab';
 import { useStore } from '../store';
 import { useUi } from '../ui';
-import type { AppState } from '../types';
+import { useActions } from '../lib/useActions';
+import { NO_SPACE } from '../constants';
+import type { AppState, Card } from '../types';
 
 // [단어, 뜻, 예문, 예문 뜻, 예문 속 모양(활용형일 때만)]. 영어 단어의 뜻은 한국어, 한국어 단어의 뜻은 영어
 // shortcut: 앱에 묶어 둠. 몇천 개가 되면 언어별 파일로 나눠 받기
@@ -85,7 +88,7 @@ export function Vocab() {
       set((s) => {
         const vocab = { ...s.vocab };
         for (const k of keys) delete vocab[k];
-        return { vocab, vocabStar: s.vocabStar.filter((k) => !keys.includes(k)), vocabRun: NO_RUN, vocabFree: { n: 0 } };
+        return { vocab, vocabRun: NO_RUN, vocabFree: { n: 0 } };
       });
       toast(tt('단어장을 새로 시작했어요'));
     } },
@@ -142,9 +145,8 @@ export function Vocab() {
   const group = (i: number): Group => { const b = boxOf(i); return b === KNOWN ? 'off' : !b ? 'new' : b === 1 ? 'missed' : 'learned'; };
   const shownIds = ids.filter((i) => group(i) === tab);
   const visible = all ? shownIds : shownIds.slice(0, ROWS);
-  // 다시 쓰기: 몰랐던 단어. 하나도 없으면 별표한 단어
-  const missedIds = ids.filter((i) => group(i) === 'missed');
-  const redo = (missedIds.length ? missedIds : ids.filter((i) => group(i) === 'learned' && state.vocabStar.includes(keys[i]))).slice(0, SESSION);
+  // 다시 쓰기: 몰랐던 단어
+  const redo = ids.filter((i) => group(i) === 'missed').slice(0, SESSION);
   const startToday = new Date(now).setHours(0, 0, 0, 0);
   const when = (i: number) => {
     const d = Math.round((state.vocab[keys[i]][1] - startToday) / 86400000);
@@ -228,7 +230,7 @@ export function Vocab() {
             return (
               <li key={w[0]}>
                 <button onClick={() => speak(w[0], code)} aria-label={`${w[0]} ${tt('듣기')}`}>
-                  <span><b lang={langTag(code)}>{w[0]}{tab === 'learned' && state.vocabStar.includes(keys[i]) && <Star />}</b><small>{w[1]}</small></span>
+                  <span><b lang={langTag(code)}>{w[0]}</b><small>{w[1]}</small></span>
                   {(tab === 'learned' || tab === 'missed') && <em>{when(i)}</em>}
                 </button>
                 {tab === 'new' && <button className="vb-x" onClick={() => toggle(keys[i])}>{tt('알아요')}</button>}
@@ -239,7 +241,7 @@ export function Vocab() {
           {!visible.length && <li className="vb-empty">{tt('여기에 맞는 단어가 없어요')}</li>}
         </ul>
         {shownIds.length > ROWS && <button className="vb-all" onClick={() => setAll(!all)}>{all ? tt('접기') : tt('단어 {n}개 더 보기', { n: shownIds.length - ROWS })} {all ? '▴' : '▾'}</button>}
-        {(tab === 'learned' || tab === 'missed') && redo.length > 0 && <button className="vb-home-cta" onClick={() => open('hard', redo)}>{!missedIds.length && <Star />}{tt('{n}개 다시 쓰기', { n: redo.length })}</button>}
+        {(tab === 'learned' || tab === 'missed') && redo.length > 0 && <button className="vb-home-cta" onClick={() => open('hard', redo)}>{tt('{n}개 다시 쓰기', { n: redo.length })}</button>}
         <div className="vb-retest">
           <button onClick={() => setView('pick')}>{tt('수준 테스트 다시 하기')}</button>
           <button className="vb-reset" onClick={reset}>{tt('단어장 새로고침')}</button>
@@ -262,8 +264,35 @@ function Report({ right }: { right: number }) {
   </>);
 }
 
-/** 어려운 단어 별 */
-const Star = () => <svg className="i vb-st" viewBox="0 0 24 24" aria-hidden><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" /></svg>;
+/** 끝 화면의 몰랐던 단어: 하나씩 배울래요에 담을 수 있어요 */
+function Missed({ code, list }: { code: string; list: Word[] }) {
+  const { state } = useStore();
+  const { findSaved, toggleSave } = useActions();
+  // 예문이 있는 문장 카드로 만들어서 배울래요의 복습·듣기를 그대로 써요
+  const cardOf = (w: Word): Card => {
+    const n = state.native, bare = w[3].replace(/[[\]]/g, '');
+    return {
+      id: `vocab-${code}-${w[0]}`, lang: code, cat: '일상', expr: w[0], ...exampleWords(cloze(w[2], w[4] ?? w[0], code === 'en') ?? ['', w[0], ''], !NO_SPACE[code]),
+      tr: { [n]: bare }, mean: { [n]: w[1] }, trKey: { [n]: w[3].match(/\[(.+?)\]/)?.[1] ?? '' },
+    };
+  };
+  return (
+    <div className="vb-again">
+      <p><b>{tt('몰랐던 단어 {n}개', { n: list.length })}</b><span>{tt('내일 또 나와요')}</span></p>
+      <ul>
+        {list.map((w) => {
+          const card = cardOf(w), on = !!findSaved('w', card);
+          return (
+            <li key={w[0]}>
+              <span><b lang={langTag(code)}>{w[0]}</b><small>{w[1]}</small></span>
+              <button className={on ? 'on' : ''} aria-pressed={on} aria-label={`${w[0]} ${tt('배울래요에 저장')}`} onClick={() => toggleSave('w', card)}><Icon name="mark" /></button>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
 
 /** 프리미엄 표시: 알록달록한 네 갈래 반짝이 */
 const Sparkle = () => (
@@ -315,6 +344,7 @@ function Placement({ code, words, keys, chips, onDone }: { code: string; words: 
   const choose = (k: number | null) => {
     if (picked !== null || i === undefined) return;
     setPicked(k ?? -1);
+    if (k !== null && !state.vocabMute) (k === i ? ding : thud)();
     if (k === i) setRight((r) => [...r, keys[i]]);
     // 누르면 잠깐 정답만 보여 주고 저절로 다음
     setTimeout(() => { setPicked(null); setAt((a) => a + 1); }, k === i ? 450 : 900);
@@ -406,7 +436,7 @@ function reason(kind: string, ops: Op[], typed: string, ans: string, w: Word) {
 }
 
 type Run = AppState['vocabRun'];
-const TITLE: Record<Mode, string> = { learn: '단어 빈칸', review: '복습', hard: '어려운 단어', quick: '빠른 복습' };
+const TITLE: Record<Mode, string> = { learn: '단어 빈칸', review: '복습', hard: '몰랐던 단어', quick: '빠른 복습' };
 
 /** 뜻 고르기 보기 4개: 같은 주제 단어에서 골라 헷갈리게 */
 function optionsFor(code: string, i: number) {
@@ -419,9 +449,11 @@ function optionsFor(code: string, i: number) {
 // 한 판에 하루 양만큼, 단어마다 빈칸 한 번. 틀린 단어는 다 맞힐 때까지 다음 판으로 이어서
 function Session({ code, ids, run, mode, onList, onMore, more }: { code: string; ids: number[]; run?: Run; mode: Mode; onList: () => void; onMore: () => void; more: boolean }) {
   const { state, set } = useStore();
-  const { speak, go: goTo } = useUi();
+  const { speak } = useUi();
   const words = bookOf(code);
   const quick = mode === 'quick';
+  // 정답·오답 효과음 ('소리 없이'면 안 나요)
+  const fx = (ok: boolean) => { if (!state.vocabMute) (ok ? ding : thud)(); };
   const say = (t: string) => { if (!state.vocabMute) speak(t, code, { quiet: true }); };
   const [round, setRound] = useState(1);
   const [pop, setPop] = useState(false); // 바퀴가 바뀔 때만 칩이 한 번 나타나요
@@ -472,6 +504,14 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     setAt(n); setPop(false); setResult(undefined); setHint(false); setText(''); setChosen(null);
   };
   const go = () => advance(at + 1);
+  // 맞히면 버튼 없이 저절로 다음으로. 빈칸은 예문을 읽어 주니 조금 더 기다려요
+  const passed = result === 'ok' || (!!step && chosen === step.w);
+  useEffect(() => {
+    if (!passed) return;
+    const t = setTimeout(go, result ? 1800 : 900);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [passed, at, round]);
   const cardNext = (wi: number) => setSteps((st) => [...st.slice(0, at + 1), { w: wi, kind: 'intro' }, ...st.slice(at + 1)]);
   const markDay = () => set((s) => (s.vocabDays.includes(dayOf(Date.now())) ? {} : { vocabDays: [...s.vocabDays.slice(-400), dayOf(Date.now())] }));
 
@@ -497,13 +537,11 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
       // 처음 배우는 단어면 무료 한도에서 하나 써요
       const vocabFree = s.vocab[k] ? s.vocabFree : { n: s.vocabFree.n + 1 };
       const vocab = (round === 1 && !step.again) || missed ? { ...s.vocab, [k]: [box, dueAt(box, Date.now())] as [number, number] } : s.vocab;
-      // 틀리면 어려운 단어에 담고, 어려운 단어 복습에서 맞히면 빼요
-      const has = s.vocabStar.includes(k);
-      const vocabStar = r === 'wrong' && !has ? [...s.vocabStar, k] : mode === 'hard' && !missed ? s.vocabStar.filter((x) => x !== k) : s.vocabStar;
-      return { vocab, vocabStar, vocabFree };
+      return { vocab, vocabFree };
     });
     if (r === 'skip') return go();
     setResult(r);
+    if (r !== 'shown') fx(r === 'ok');
     say(w[2]);
   };
 
@@ -511,7 +549,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     if (!step || chosen !== null) return;
     setChosen(c);
     const right = c === step.w;
-    if (right) say(w![0]);
+    if (c >= 0) fx(right); // '몰라요'(-1)는 틀린 게 아니라 조용히
     if (!quick && step.again && !right) cardNext(step.w);
     // 새 단어 첫 문제: 맞히면 '이미 알던 단어'(2칸), 틀리거나 몰라요면 카드로 배우고(1칸) 뒤에서 다시
     if (!quick && !step.again) {
@@ -519,11 +557,9 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
       markDay();
       set((s) => {
         const box = right ? 2 : 1;
-        const has = s.vocabStar.includes(k);
         return {
           vocab: { ...s.vocab, [k]: [box, dueAt(box, Date.now())] as [number, number] },
           vocabFree: s.vocab[k] ? s.vocabFree : { n: s.vocabFree.n + 1 },
-          vocabStar: !right && !has ? [...s.vocabStar, k] : s.vocabStar,
         };
       });
       if (right) setKnewIt((x) => [...x, step.w]);
@@ -536,7 +572,6 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   const same = (a: string) => a.trim().toLowerCase().replace(/\s+/g, ' ');
   const check = () => { if (text.trim() && !result) end(same(text) === same(ans) ? 'ok' : 'wrong'); };
   const again = () => { setRound((r) => r + 1); setPop(true); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
-  const starred = state.vocabStar.includes(k);
   // 오늘 단어 전체를 한 줄로: g 통과, o 연습 중, r 3번째 도전부터(보라), '' 아직 안 푼 단어
   const left = new Set(list);
   // 이번 바퀴에서 아직 안 푼 단어는 회색, 틀린 단어만 색칠해요
@@ -563,8 +598,6 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
       <div className="vb-story" role="progressbar" aria-valuenow={pass} aria-valuemax={ids.length}>
         {ids.map((x, i) => <i key={x} className={step?.w === x ? 'now' : sts[i]} />)}
       </div>
-      {w && <button className={`vb-star${starred ? ' on' : ''}`} aria-label={tt('어려운 단어')} aria-pressed={starred}
-        onClick={() => set((s) => ({ vocabStar: starred ? s.vocabStar.filter((x) => x !== k) : [...s.vocabStar, k] }))}><Star /></button>}
       <button className={`vb-mute${state.vocabMute ? ' on' : ''}`} aria-pressed={state.vocabMute} onClick={() => set({ vocabMute: !state.vocabMute })}
         aria-label={tt('소리 없이')}><Icon name="speak" />{state.vocabMute && <i aria-hidden />}</button>
       <button onClick={onList}>{tt('목록')}</button>
@@ -604,14 +637,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
                 <h2>{mode === 'learn' && (knewIt.length || newly.length) ? tt('{n}개 끝!', { n: ids.length }) : all > 0 ? tt('{n}개 모두 맞혔어요!', { n: all }) : tt('다 끝났어요!')}</h2>
                 {mode === 'learn' && (knewIt.length > 0 || newly.length > 0) && <p>{tt('이미 알던 단어 {a}개 · 새로 배운 단어 {b}개', { a: knewIt.length, b: newly.length })}</p>}
                 <Report right={mode === 'learn' && newly.length ? knewIt.length : all} />
-                {again1.length > 0 && (
-                  <div className="vb-again">
-                    <p><b>{tt('몰랐던 단어 {n}개', { n: again1.length })}</b><b>{tt('내일 또 나와요')}</b></p>
-                    {again1.map((x) => <div key={x}><b lang={langTag(code)}>{words[x][0]}</b><small>{words[x][1]}</small></div>)}
-                  </div>
-                )}
-                {/* AI 전화 숨김 중: <button onClick={() => goTo('call')}>{tt('AI 전화에서 써 보기')}<Icon name="chev" /></button> */}
-                {mode === 'learn' && <button className="vb-go" onClick={() => goTo('feed')}>{tt('문장 카드에서 써 보기')}<Icon name="chev" /></button>}
+                {again1.length > 0 && <Missed code={code} list={again1.map((x) => words[x])} />}
               </div>
               <div className="vb-foot">
                 {mode === 'learn' && more && <Button style={big} onClick={onMore}>{tt('이어서 {n}개 더 배우기', { n: SESSION })}</Button>}
@@ -633,7 +659,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
           <small className="vb-q">{tt('새로 배워요')}</small>
           <button className="vb-word" onClick={() => speak(w[0], code)}><b lang={langTag(code)}>{w[0]}</b><Icon name="speak" /></button>
           <p className="vb-mean">{w[1]}</p>
-          <button className="vb-ex" onClick={() => speak(w[2], code)}><span><b lang={langTag(code)}>{gap![0]}<mark>{gap![1]}</mark>{gap![2]}</b><small>{w[3].replace(/[[\]]/g, '')}</small></span><Icon name="speak" /></button>
+          <button className="vb-ex" onClick={() => speak(w[2], code)}><span><b lang={langTag(code)}>{gap![0]}<mark>{gap![1]}</mark>{gap![2]}</b><small>{w[3].split(/\[|\]/).map((t, i) => (i % 2 ? <mark key={i}>{t}</mark> : t))}</small></span><Icon name="speak" /></button>
           <p className="vb-later">{step.again ? tt('조금 뒤에 써 보면서 한 번 더 익혀요') : tt('이 단어는 조금 뒤에 한 번 더 나와요')}</p>
         </div>
         <div className="vb-foot"><Button kind="dark" style={big} onClick={go}>{tt('외웠어요')}</Button></div>
@@ -658,9 +684,9 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
           ))}
         </div>
         </div>
-        <div className="vb-foot">
-          {chosen !== null
-            ? <Button kind="dark" style={big} onClick={go}>{chosen === step.w || quick ? tt('다음') : tt('배우기')}</Button>
+        <div className="vb-foot" style={passed ? { visibility: 'hidden' } : undefined}>
+          {chosen !== null && !passed
+            ? <Button kind="dark" style={big} onClick={go}>{quick ? tt('다음') : tt('배우기')}</Button>
             : <Button kind="link" onClick={() => choose(-1)}>{tt('몰라요')}</Button>}
         </div>
       </div>
@@ -712,7 +738,6 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
               <div className="vb-row right"><small>✓ {tt('정답')}</small><span lang={langTag(code)}><Right text={ans} ops={marks} /></span></div>
               {detail && <p>{detail}</p>}
               <p className="mean">{ans} = {w[1]}{ans !== w[0] && fault.kind !== 'form' ? ` · ${tt('기본형')} ${w[0]}` : ''}</p>
-              <p className="saved">★ {tt('어려운 단어에 담았어요')}</p>
             </div>
           )}
           {result === 'shown' && (
@@ -738,8 +763,8 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
             : <button className="vb-act vb-hint-btn" onClick={() => setHint(true)}><Icon name="bulb" />{tt('힌트 보기')}</button>)}
         </div>
 
-        <div className="vb-foot">
-          {result
+        <div className="vb-foot" style={passed ? { visibility: 'hidden' } : undefined}>
+          {result && !passed
             ? <Button kind="dark" style={big} onClick={go}>{tt('다음')}</Button>
             : <>
                 <Button kind="dark" style={big} disabled={!text.trim()} onPointerDown={(e) => e.preventDefault()} onClick={check}>{tt('확인')}</Button>

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildSteps, cloze, hintShape, knownLog, placementIds, why, dueAt, nextBox, pickSession, todayCount, dayStreak, weekOf, dayOf, freeLeft, vocabCounts, KNOWN, type VocabLog } from './vocab.ts';
+import { buildSteps, cloze, exampleWords, hintShape, knownLog, placementIds, why, dueAt, nextBox, pickSession, todayCount, dayStreak, weekOf, dayOf, freeLeft, vocabCounts, KNOWN, type VocabLog } from './vocab.ts';
 
 const now = new Date(2026, 0, 10, 15).getTime();
 assert.equal(nextBox(0, false), 1);
@@ -72,3 +72,9 @@ console.log('ok vocab');
   assert.deepEqual(vocabCounts(ks, log), { seen: 4, missed: 2, learned: 2 });
   assert.deepEqual(vocabCounts(ks, {}), { seen: 0, missed: 0, learned: 0 });
 }
+
+// 저장할 카드 조각: 문장부호·조사는 단어에 붙은 채로, 띄어 쓰지 않는 언어는 앞·단어·뒤
+assert.deepEqual(exampleWords(['Are you ', 'available', '?'], true), { words: ['Are', 'you', 'available?'], key: [2] });
+assert.deepEqual(exampleWords(['', 'take off', ' now'], true), { words: ['take', 'off', 'now'], key: [0, 1] });
+assert.deepEqual(exampleWords(['', '학교', '까지 걸어가요.'], true), { words: ['학교까지', '걸어가요.'], key: [0] });
+assert.deepEqual(exampleWords(['', '約束', 'があります。'], false), { words: ['約束', 'があります。'], key: [0] });
