@@ -667,6 +667,8 @@ export const es: Record<string, string> = {
   "회사·이메일·회의에 나오는 말": "Para trabajo, correos y reuniones",
   "토플": "TOEFL",
   "강의·캠퍼스·과학 글에 나오는 말": "Para clases, campus y textos científicos",
+  "모든 단어": "Todas las palabras",
+  "일상·토익·토플 단어를 섞어서 배워요": "Aprende palabras cotidianas, TOEIC y TOEFL mezcladas",
   "{a}개 중 {b}개 봤어요": "Has visto {b} de {a}",
   "{n}개 · 아직 시작 전": "{n} palabras · sin empezar",
   "{b} 시작하기": "Empezar {b}",

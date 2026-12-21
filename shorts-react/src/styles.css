@@ -1987,12 +1987,11 @@ button.vb-book{padding:12px 16px}button.vb-book:active{scale:.98}
 .vb-stats{display:flex;gap:6px;padding-top:14px;border-top:1px solid var(--line)}
 .vb-stats>button,.vb-stats>span{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:2px 0;color:var(--ink);text-align:left}.vb-stats small{font-size:12px;font-weight:600;color:var(--sub)}
 .vb-stats .n{display:flex;align-items:baseline;gap:2px}.vb-stats .n b{font-size:26px;font-weight:800;line-height:1.15}.vb-stats .n small{font-size:12px;font-weight:700;color:inherit}
-.vb-stats .b{color:var(--blue)}.vb-stats .b .n b{font-size:34px}.vb-stats .c{color:var(--try-ink)}
+.vb-stats .b{color:var(--blue)}.vb-stats .c{color:#f25c05}
 .vb-prog{display:block;height:6px;margin-top:-4px;border-radius:3px;background:var(--line);overflow:hidden}.vb-prog i{display:block;height:100%;border-radius:3px;background:var(--blue)}
 .vb-prog-t{margin-top:-10px;font-size:12px;color:var(--muted)}
-.vb-total{flex:none;text-align:left;display:flex;flex-direction:column;gap:6px;margin-top:10px;padding:14px 16px;border-radius:18px;background:var(--card,#fff)}.vb-total>small{font-size:13px;font-weight:700;color:var(--sub)}.vb-total .vb-stats{padding-top:0;border-top:0}.vb-total .vb-stats .b .n b{font-size:26px}
 .vb-done{flex:none;margin:10px 0 0!important;font-size:14px!important;font-weight:600;color:var(--sub)!important}
-@media (max-height:720px){.vb-book.on{gap:12px;padding-top:14px}.vb-stats .b .n b{font-size:28px}.vb-ask{margin:4px 0 8px!important}}
+@media (max-height:720px){.vb-book.on{gap:12px;padding-top:14px}.vb-ask{margin:4px 0 8px!important}}
 @media (prefers-reduced-motion:reduce){.vb-book,.vb-home-cta{transition:none}}
 /* 단어장 새 흐름 (Figma 1164:343): 카드 더미, 내 단어, 끝 화면 */
 .vb-session:not(.vb-pick) .btn.dark{background:var(--blue);color:#fff}.vb-session .btn.dark:disabled{opacity:.45}

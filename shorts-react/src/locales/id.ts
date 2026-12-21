@@ -667,6 +667,8 @@ export const id: Record<string, string> = {
   "회사·이메일·회의에 나오는 말": "Untuk kerja, email, dan rapat",
   "토플": "TOEFL",
   "강의·캠퍼스·과학 글에 나오는 말": "Untuk kuliah, kampus, dan bacaan sains",
+  "모든 단어": "Semua kata",
+  "일상·토익·토플 단어를 섞어서 배워요": "Belajar kata sehari-hari, TOEIC, dan TOEFL secara acak",
   "{a}개 중 {b}개 봤어요": "Sudah lihat {b} dari {a}",
   "{n}개 · 아직 시작 전": "{n} kata · belum mulai",
   "{b} 시작하기": "Mulai {b}",
