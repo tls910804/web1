@@ -3,14 +3,20 @@ import json, re, time
 N = 11000
 raw = json.load(open("raw_all.json"))
 BAD = re.compile(r"(\.(IL|F|BE|DU|HM|HA|MU|SG|NE|XC|SW?X?)$)|(^0[A-Z0-9]{3}\.L$)|(\d{2}\.SA$)|(\.(BA|MX)$)")  # 보조 거래소·BDR·CEDEAR
+BLOCK = {"PAMPA.SN", "SPCX.WA", "GE.NE", "GCP.DE"}  # 눈으로 확인한 가짜·중복 (값이 틀린 상장)
+def words(n): return re.sub(r"[^a-z0-9 ]", " ", re.sub(r"\b(class [a-z]|common stock)\b.*$", "", n.lower())).split()
 def key(n): return re.sub(r"[^a-z0-9]", "", re.sub(r"\b(inc|corp|corporation|ltd|limited|co|company|plc|sa|nv|ag|se|holdings?|group|class [a-z])\b", "", n.lower()))
 # 같은 회사 여러 상장 중 거래대금이 가장 큰 것을 진짜로 봐요
 raw.sort(key=lambda r: -r.get("vol_usd", 0))
-seen, res = set(), []
+seen, res, near = set(), [], {}
 for r in raw:
     if "CDR" in r["name"] or r.get("vol_usd", 0) <= 0: continue  # 캐나다 CDR·거래 없는 종목 제외
     k = key(r["name"])
-    if k in seen: continue
+    if k in seen or r["symbol"] in BLOCK: continue
+    # 이름 앞 두 단어("the" 빼고)가 같고 시가총액이 3% 안이면 같은 회사의 다른 상장
+    w = " ".join([x for x in words(r["name"]) if x != "the"][:2]) or k
+    if any(abs(c / r["cap_usd"] - 1) < .03 for c in near.get(w, [])): continue
+    near.setdefault(w, []).append(r["cap_usd"])
     seen.add(k); res.append(r)
 res.sort(key=lambda r: -r["cap_usd"])
 res = res[:N]
