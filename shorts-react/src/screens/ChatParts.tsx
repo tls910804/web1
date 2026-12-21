@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode, type Ref } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { setAudioMode } from '../lib/audio';
-import type { Word } from '../lib/callAi';
+import type { Fix, Word } from '../lib/callAi';
 import { sentCard, wordCard } from '../lib/chat';
 import { lang as langOf } from '../lib/text';
 import { useActions } from '../lib/useActions';
@@ -40,6 +40,36 @@ export function Words({ words, lang, sent = false }: { words?: Word[]; lang: str
         </div>
       ); })}
     </div>
+  );
+}
+
+// 바뀐 단어만 굵게
+const Changed = ({ text, words }: { text: string; words: string[] }) => {
+  const ws = words.filter((w) => text.includes(w)).sort((a, b) => b.length - a.length);
+  if (!ws.length) return <>{text}</>;
+  // whole words only: "an" must not mark the "an" inside "want"
+  const re = new RegExp(`(?<![\\w'])(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w'])`);
+  return <>{text.split(re).map((p, i) => (ws.includes(p) ? <u key={i}>{p}</u> : p))}</>;
+};
+const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, ''); // 띄어쓰기·문장 부호만 다르면 같은 말로 봐요
+export const FixWait = () => <div className="ct-card fix"><b className="ct-xhd"><Icon name="pencil" />{tt('첨삭하는 중…')}</b><Dots /></div>;
+/** 첨삭 카드. f: AI 첨삭(없으면 못 불러온 것), b: 보여 줄 문장(첨삭 또는 예시 답), good: 대본 답과 비슷했는지 */
+export function FixCard({ said, f, b, good, onClose }: { said: string; f?: Fix; b: { en: string; tr: string } | null; good?: boolean; onClose: () => void }) {
+  const same = !!b && plain(b.en) === plain(said);
+  return (
+
+      <div className="ct-card fix hi">
+        <b className="ct-xhd"><Icon name="pencil" />{tt('첨삭')}<button aria-label={tt('첨삭 닫기')} onClick={onClose}><Icon name="up" /></button></b>
+        {f?.heard && f.meant && <p className="heard"><Icon name="ear" />{tt('"{a}"가 "{b}"처럼 들렸어요. 또렷하게 한 번 더 말해 봐요.', { a: f.meant, b: f.heard })}</p>}
+        {b && !same
+          ? <div className="ct-xtip"><small>{f ? tt('이렇게 쓰면 더 자연스러워요') : tt('답 예시')}</small><p lang="en"><Changed text={b.en} words={f?.changed ?? []} /></p><p className="why">{f?.why || b.tr}</p></div>
+          : (f || good) ? <div className="ct-xtip"><small>{tt('좋았어요')}</small><p className="why">{f?.good || f?.why || tt('뜻이 잘 통했어요!')}</p></div> : null}
+        {!f && <p className="why">{tt('지금은 첨삭을 못 불러왔어요. 잠시 뒤에 다시 눌러 주세요')}</p>}
+        {b && <div className="ct-acts"><Hear text={b.en} lang="en" /><SaveSentence text={b.en} mean={b.tr} lang="en" /></div>}
+        {same && <Words words={f?.alts} lang="en" sent />}
+        {f?.grammar && <div className="ct-words"><small>{tt('문법')}</small><p className="why">{f.grammar}</p></div>}
+        <Words words={f?.words} lang="en" />
+      </div>
   );
 }
 
