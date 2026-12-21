@@ -539,6 +539,7 @@ export const vi: Record<string, string> = {
   "지금 바로 다시 보기": "Xem lại ngay",
   "지금 연속": "Chuỗi hiện tại",
   "지금까지 푼 {a}개는 저장돼요. 남은 {b}개는 다음에 다시 보여드릴게요.": "{a} câu đã làm được lưu lại. {b} câu còn lại sẽ cho bạn xem lần sau.",
+  "앱을 닫아 두어도 정해진 시각에 알림이 와요. 아이폰은 홈 화면에 추가해야 받을 수 있어요.": "Thông báo vẫn đến đúng giờ dù đã đóng ứng dụng. Trên iPhone, hãy thêm ứng dụng vào Màn hình chính trước.",
   "지금은 서버 없이 브라우저만으로 동작해서, 알림 시각이 지난 뒤 앱을 열었을 때 알림을 띄워요.": "Hiện ứng dụng chỉ chạy trên trình duyệt, không có máy chủ, nên thông báo hiện khi bạn mở ứng dụng sau giờ đã hẹn.",
   "지금은 이 기기에만 저장돼요. 기기를 바꿀 땐 설정 › 데이터에서 파일로 내보내 주세요.": "Hiện chỉ lưu trên thiết bị này. Khi đổi thiết bị, hãy xuất tệp ở Cài đặt › Dữ liệu.",
   "지우고 다시": "Xóa và làm lại",

@@ -9,5 +9,5 @@
     "allowImportingTsExtensions": true,
     "types": ["@cloudflare/workers-types"]
   },
-  "include": ["src/index.ts", "src/policy.ts", "src/room.ts"]
+  "include": ["src/index.ts", "src/policy.ts", "src/room.ts", "src/push.ts"]
 }

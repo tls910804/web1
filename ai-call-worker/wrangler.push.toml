@@ -1,0 +1,16 @@
+# 알림 서버 (앱을 닫아도 오는 알림). 시험: npm run push / 배포: npx wrangler deploy -c wrangler.push.toml
+# 처음 한 번: npx wrangler kv namespace create SUBS → 아래 id 바꾸기, npx wrangler secret put VAPID_PRIVATE -c wrangler.push.toml
+name = "langshort-push"
+main = "src/push.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://tls910804.github.io,https://langshorts.com,https://www.langshorts.com"
+VAPID_PUBLIC = "BM_VPvTuExd1Ntpb-or1axK2cv9al8f47lXZQuWa3dS6OzOSe9iug4RAjgC3vMJ-qAZXR_V3wnuWVAYsP8BydD8"
+
+[[kv_namespaces]]
+binding = "SUBS"
+id = "f2f9acfd068548139a9b45e419368baa"
+
+[triggers]
+crons = ["0 * * * *"]

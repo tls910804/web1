@@ -544,6 +544,7 @@ export const es: Record<string, string> = {
   "지금 바로 다시 보기": "Ver otra vez ahora",
   "지금 연속": "Racha actual",
   "지금까지 푼 {a}개는 저장돼요. 남은 {b}개는 다음에 다시 보여드릴게요.": "Las {a} que hiciste quedan guardadas. Las otras {b} te las mostramos la próxima vez.",
+  "앱을 닫아 두어도 정해진 시각에 알림이 와요. 아이폰은 홈 화면에 추가해야 받을 수 있어요.": "Los avisos llegan a la hora fijada aunque la app esté cerrada. En iPhone, primero añade la app a la pantalla de inicio.",
   "지금은 서버 없이 브라우저만으로 동작해서, 알림 시각이 지난 뒤 앱을 열었을 때 알림을 띄워요.": "Por ahora la app funciona solo en el navegador, sin servidor, así que el aviso sale cuando abres la app pasada la hora.",
   "지금은 이 기기에만 저장돼요. 기기를 바꿀 땐 설정 › 데이터에서 파일로 내보내 주세요.": "Por ahora se guarda solo en este dispositivo. Al cambiar de dispositivo, exporta un archivo en Ajustes › Datos.",
   "지우고 다시": "Borrar y reintentar",
