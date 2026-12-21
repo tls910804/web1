@@ -75,6 +75,8 @@ export interface AppState {
   vocab: Record<string, [number, number]>;
   /** 단어장에서 고른 주제. ''은 전체 */
   vocabTopic: string;
+  /** 언어별로 고른 단어장 ('' 일상 회화, 'toeic') */
+  vocabBook: Record<string, string>;
   /** 하다 만 단어장 한 판 (이어서 하기). code가 ''이면 없음 */
   /** 단어장 공부한 날 (dayKey) */
   vocabDays: string[];

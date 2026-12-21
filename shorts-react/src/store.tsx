@@ -32,6 +32,7 @@ const defaults: AppState = {
   lastBackup: null,
   vocab: {},
   vocabTopic: '',
+  vocabBook: {},
   vocabDays: [],
   vocabMute: false,
   vocabFree: { n: 0 },
