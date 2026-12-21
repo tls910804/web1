@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { sfx } from '../lib/sfx';
 import { tt } from '../i18n';
 import { Button, IconButton } from '../components/Button';
 import { FaceButton } from '../components/FaceButton';
@@ -133,6 +134,7 @@ export function ReviewDone() {
   const { rv, go, openSheet } = useUi();
   const { startReview } = useActions();
   const [tab, setTab] = useState<'ok' | 'no' | null>(null);
+  useEffect(() => sfx('done'), []);
   const again = rv ? state.saved.filter((x) => rv.again.includes(x.id)) : [];
   const waiting = again.filter((x) => x.due > Date.now());
   const now = useNow(waiting.length > 0);

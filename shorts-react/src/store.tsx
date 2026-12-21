@@ -1,4 +1,5 @@
 import { setUiLang } from './i18n';
+import { setSfx } from './lib/audio';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { STORE_KEY } from './constants';
 import { NATIVE_LANGS, ON_LANGS } from './data';
@@ -35,6 +36,7 @@ const defaults: AppState = {
   vocabBook: {},
   vocabDays: [],
   vocabMute: false,
+  sfx: true,
   vocabFree: { n: 0 },
   vocabRun: { code: '', ids: [], done: [], miss: [], knew: [] },
   studyAt: { id: '', n: 0 },
@@ -105,6 +107,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const stateRef = useRef(state);
   stateRef.current = state;
   setUiLang(state.native); // 화면 문구는 내 언어를 따른다 (i18n.ts)
+  setSfx(state.sfx);
 
   const write = useCallback((s: AppState) => {
     try {

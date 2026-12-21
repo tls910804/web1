@@ -2047,3 +2047,6 @@ button.vb-book{padding:12px 16px}button.vb-book:active{scale:.98}
 .vb-my h1{font-size:26px}.vb-my .vb-home-cta{margin-top:20px}.vb-my .vb-lang{max-width:60%}.vb-my .vb-lang span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media (max-height:720px){.vb-session .vb-body{padding-top:6px}.vb-paper{gap:8px;padding:16px 16px}.vb-paper .vb-word{margin:0}.vb-paper .vb-opts{gap:7px}.vb-paper .vb-opts button{min-height:44px;padding:8px 16px}.vb-test .vb-foot{padding-top:8px}.vb-paper .vb-ex{padding:16px}}
 .vb-retest{gap:8px}.vb-retest button,.vb-retest .vb-reset{margin:0;font-size:15px;font-weight:500;color:var(--sub);padding:6px}.vb-retest .vb-reset{font-size:14px;color:var(--muted)}
+/* 저장 아이콘이 켜질 때 살짝 튀어요 (피드 .act.pop과 같은 bump) */
+.st-save.on svg,.ct-chip.on .i,.ct-words .ct-xw .on .i{animation:bump .2s cubic-bezier(.3,1.6,.5,1)}
+@media (prefers-reduced-motion:reduce){.st-save.on svg,.ct-chip.on .i,.ct-words .ct-xw .on .i{animation:none}}
