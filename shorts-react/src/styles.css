@@ -994,7 +994,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 /* 온보딩 · 내 언어 / 배울 언어 */
 .ob-dots{display:flex;gap:4px;align-items:center;margin-bottom:22px;width:100%}
 .ob-dots i{flex:1;height:3px;border-radius:2px;background:var(--track);transition:background .2s}
-.ob-dots i.on{background:var(--ink)}
+.ob-dots i.on{background:var(--icon)}
 .ob-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
 .ob-top{gap:12px}.ob-top .ob-dots{margin:0;flex:1}
 .ob-natpill{display:flex;align-items:center;gap:3px;padding:6px 8px 6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12.5px;color:var(--muted)}
@@ -1601,19 +1601,15 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .vb-trophy{width:56px;height:56px;margin:0 auto 6px;border-radius:50%;background:var(--ok);display:grid;place-items:center;animation:bump .45s cubic-bezier(.3,1.6,.5,1)}
 .vb-trophy svg{width:28px;height:28px;stroke:#fff;stroke-width:3}
 .vb-foot{margin-top:auto;padding-top:16px;display:flex;flex-direction:column;gap:8px}
-.vb-end{justify-content:center}.vb-end>:first-child{margin-top:auto}.vb-end h2{margin:0}.vb-end p{margin:0;color:var(--muted)}
+.vb-end>:first-child{margin-top:auto}.vb-end h2{margin:0}.vb-end p{margin:0;color:var(--muted)}
 /* 키보드가 열리면 탭 막대를 숨기고 확인 버튼을 키보드 바로 위에 */
 .app:has(.vb-card input:focus) .tabs{display:none}
 .vb-session:has(.vb-card input:focus){padding-bottom:0}
 .vb-session:has(.vb-card input:focus) .vb-body{padding-bottom:8px}
-.vb-session .vb-foot{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 16px);z-index:1}
+.vb-session .vb-foot{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 16px);box-shadow:0 var(--cta-b) 0 var(--bg);z-index:1}
 /* 단어장: 강도·복습·결과 (시안 7차 전체) */
-.vb-star{flex:none;width:36px;font-size:18px;color:var(--muted);padding:6px 0}.vb-star.on{color:var(--ink)}
-.vb-list .vb-star{width:32px}
-.vb-head .vb-star{width:auto;padding:4px}
 .vb-mute{position:relative;display:grid;place-items:center;padding:4px!important}.vb-mute svg{width:18px;height:18px;stroke:var(--muted)}
 .vb-mute i{position:absolute;left:3px;right:3px;top:50%;height:2px;background:var(--danger);transform:rotate(-40deg)}
-.vb-why p.saved{color:#7e7e7e;font-size:12.5px}
 .vb-end>.vb-trophy:first-child{margin-top:auto}
 /* 단어장 첫 화면: '지금 할 일' 카드 하나가 주인공 (Figma 674:1141) */
 .vb-top-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.vb-top-row h1{margin:0}
@@ -1987,7 +1983,7 @@ button.vb-n:active{scale:.98}
 @media (prefers-reduced-motion:reduce){.vb-n,.vb-home-cta{transition:none}}
 /* 단어장 새 흐름 (Figma 1164:343): 카드 더미, 내 단어, 끝 화면 */
 .vb-session:not(.vb-pick) .btn.dark{background:var(--blue);color:#fff}.vb-session .btn.dark:disabled{opacity:.45}
-.vb-story i{height:5px;border-radius:3px}.vb-story i.g{background:var(--good-ink)}.vb-story i.o{background:var(--try-ink)}.vb-story[role=progressbar] i.now{background:var(--blue);margin-top:0}
+.vb-story i{height:5px;border-radius:3px}.vb-story i.g{background:#00c261}.vb-story i.o{background:#ff8a00}.vb-story[role=progressbar] i.now{background:var(--blue);margin-top:0}
 .vb-sum{font-size:13px}.vb-sum b{margin-right:6px;font-size:14px}.vb-sum span{padding:3px 11px;font-weight:500;color:var(--sub)}
 .vb-sum .g{background:var(--good-soft);color:var(--good-ink)}.vb-sum .o{background:var(--try-soft);color:var(--try-ink)}.vb-sum .r{color:#6a3fd1}
 .vb-session .vb-body{isolation:isolate}
@@ -2002,15 +1998,13 @@ button.vb-n:active{scale:.98}
 .vb-paper .vb-word{margin:10px 0 0}.vb-paper .vb-word b{font-size:32px;overflow-wrap:anywhere}
 .vb-paper .vb-q{font-size:15px;margin:0}.vb-paper .vb-mean{color:var(--ink)}
 .vb-paper .vb-in{font-size:17px;font-weight:400}.vb-paper mark{background:none;color:var(--blue);padding:0}
-.vb-paper .vb-ex{display:flex;align-items:flex-end;gap:10px;margin:auto 0;padding:24px 20px;border-radius:18px;background:var(--blue-soft)}
+.vb-paper .vb-ex{display:flex;align-items:flex-end;gap:10px;margin:auto 0;padding:24px 20px;border-radius:18px;background:rgba(0,132,254,.07)}
 .vb-paper .vb-ex span{flex:1;min-width:0}.vb-paper .vb-ex b{font-size:18px}.vb-paper .vb-ex small{font-size:15px;color:var(--sub)}.vb-paper .vb-ex svg{width:20px;height:20px;flex:none;color:var(--blue)}
 .vb-paper .vb-opts{margin-top:auto}
 .vb-paper .vb-opts button{min-height:50px;border:2px solid transparent;border-radius:16px;background:var(--soft)}
 .vb-paper .vb-opts button.ok{border-color:var(--good);background:var(--good-soft)}.vb-paper .vb-opts button.no{border-color:var(--try);background:var(--try-soft)}
 .vb-card .vb-audio{padding:8px;gap:10px}.vb-card .vb-audio .play{width:44px;height:44px}.vb-card .vb-audio>span{font-size:14px;color:var(--ink)}.vb-card .vb-audio .spd{border:0}
 .vb-act{min-height:52px;border-radius:14px;font-size:16px}.vb-hint-btn{background:var(--blue-soft);color:var(--blue)}.vb-hint-btn svg{stroke:var(--blue)}
-.vb-st{width:22px;height:22px;stroke:currentColor;fill:none}.vb-star.on{color:var(--blue)}.vb-star.on .vb-st{fill:currentColor}
-.vb-home-cta .vb-st{width:18px;height:18px;fill:currentColor}
 .vb-next{background:none;padding:0;margin:20px 0 0;border-radius:28px;background:var(--card);box-shadow:var(--shadow-card)}
 .vb-next li{padding:14px 20px}.vb-next li button{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;text-align:left}
 .vb-next b{display:flex;align-items:center;gap:8px}.vb-next b svg{width:18px;height:18px;color:var(--blue);flex:none}
@@ -2023,15 +2017,18 @@ button.vb-n:active{scale:.98}
 .vb-week i{width:28px;height:28px;border-radius:50%;background:var(--track);display:grid;place-items:center}
 .vb-week .on i{background:var(--ink)}.vb-week svg{width:15px;height:15px;stroke:var(--bg);stroke-width:3.2}
 .vb-week small{font-size:12px;color:var(--muted)}.vb-week .now small{color:var(--ink);font-weight:700}
-.vb-again{display:flex;flex-direction:column;gap:10px;padding:12px 16px;border-radius:16px;background:var(--blue-soft);text-align:left}
-.vb-end .vb-again p{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--ink)}
-.vb-again div b{display:block;font-size:19px}.vb-again div small{font-size:14px;color:var(--sub)}
-.vb-go{display:flex;align-items:center;justify-content:space-between;margin-bottom:-12px;padding:16px 2px 4px;border-top:1px solid var(--line);font-size:16px}.vb-go svg{width:18px;height:18px;stroke:var(--sub)}
+.vb-again{margin-top:6px;text-align:left}
+.vb-end .vb-again p{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:0 4px 4px;font-size:13px}.vb-again p b{font-size:15px;color:var(--ink)}
+.vb-again ul{list-style:none;margin:0;padding:0}
+.vb-again li{display:flex;align-items:center;gap:8px;min-height:60px;padding-left:4px}.vb-again li+li{border-top:1px solid var(--line)}
+.vb-again li span{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;overflow-wrap:anywhere}.vb-again li b{font-size:17px}.vb-again li small{font-size:14px;color:var(--muted)}
+.vb-again button{flex:none;width:44px;height:44px;margin-right:-8px;display:grid;place-items:center;border-radius:50%;color:var(--icon);transition:transform .12s}.vb-again button:active{transform:scale(.9)}
+.vb-again button svg{width:22px;height:22px}.vb-again button.on{color:var(--blue)}.vb-again button.on svg{fill:currentColor}
 .vb-tabs{display:flex;gap:6px;margin:0 -16px 20px;padding:0 16px;overflow-x:auto;scrollbar-width:none}.vb-tabs::-webkit-scrollbar{display:none}
 .vb-tabs button{flex:none;padding:8px 11px;border-radius:99px;background:var(--card);font-size:13px;line-height:15px;color:var(--sub)}
 .vb-tabs button[aria-selected=true]{background:var(--blue);color:#fff;font-weight:700}
 .vb-my .vb-list{margin:0;padding:0 20px;border-radius:24px;background:var(--card);box-shadow:var(--shadow-card)}.vb-my .vb-list li:last-child{border-bottom:0}
-.vb-my .vb-list b{font-size:17px}.vb-my .vb-list b .vb-st{display:inline-block;width:15px;height:15px;margin-left:5px;vertical-align:-1px;color:var(--blue);fill:currentColor}
+.vb-my .vb-list b{font-size:17px}
 .vb-my .vb-list em{flex:none;font-style:normal;font-size:13px;color:var(--muted)}
 .vb-my h1{font-size:26px}.vb-my .vb-home-cta{margin-top:20px}.vb-my .vb-lang{max-width:60%}.vb-my .vb-lang span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media (max-height:720px){.vb-session .vb-body{padding-top:6px}.vb-paper{gap:8px;padding:16px 16px}.vb-paper .vb-word{margin:0}.vb-paper .vb-opts{gap:7px}.vb-paper .vb-opts button{min-height:44px;padding:8px 16px}.vb-test .vb-foot{padding-top:8px}.vb-paper .vb-ex{padding:16px}}

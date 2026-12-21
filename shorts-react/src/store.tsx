@@ -33,7 +33,6 @@ const defaults: AppState = {
   vocab: {},
   vocabTopic: '',
   vocabDays: [],
-  vocabStar: [],
   vocabMute: false,
   vocabFree: { n: 0 },
   vocabRun: { code: '', ids: [], done: [], miss: [], knew: [] },

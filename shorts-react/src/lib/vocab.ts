@@ -121,3 +121,14 @@ export function vocabCounts(keys: string[], log: VocabLog) {
   const missed = seen.filter((k) => log[k][0] === 1).length;
   return { seen: seen.length, missed, learned: seen.length - missed };
 }
+
+/** 예문을 문장 카드 조각으로: key는 배우는 단어가 걸친 조각. spaced: 띄어 쓰는 언어인지 */
+export function exampleWords([a, b, c]: [string, string, string], spaced: boolean): { words: string[]; key: number[] } {
+  if (!spaced) return { words: [a, b, c].filter(Boolean), key: [a ? 1 : 0] };
+  const key: number[] = [];
+  const words = [...(a + b + c).matchAll(/\S+/g)].map((m, i) => {
+    if (m.index! < a.length + b.length && m.index! + m[0].length > a.length) key.push(i);
+    return m[0];
+  });
+  return { words, key };
+}
