@@ -334,6 +334,8 @@ export const es: Record<string, string> = {
   "상황": "Situación",
   "상황 바꾸기": "Cambiar situación",
   "새 문장으로 공부해 볼까요?": "¿Estudiamos frases nuevas?",
+  "Langshorts 소개": "Sobre Langshorts",
+  "소개 페이지로 가기": "Ir a la página de presentación",
   "새로 고침": "Actualizar",
   "새로 담음 {n}": "Nuevas {n}",
   "새로 배포한 내용 받기": "Obtener la última versión",

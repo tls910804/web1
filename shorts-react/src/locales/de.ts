@@ -331,6 +331,8 @@ export const de: Record<string, string> = {
   "상황": "Situation",
   "상황 바꾸기": "Situation wechseln",
   "새 문장으로 공부해 볼까요?": "Neue Sätze lernen?",
+  "Langshorts 소개": "Über Langshorts",
+  "소개 페이지로 가기": "Zur Vorstellungsseite",
   "새로 고침": "Aktualisieren",
   "새로 담음 {n}": "Neu {n}",
   "새로 배포한 내용 받기": "Neuestes Update holen",

@@ -329,6 +329,8 @@ export const vi: Record<string, string> = {
   "상황": "Tình huống",
   "상황 바꾸기": "Đổi tình huống",
   "새 문장으로 공부해 볼까요?": "Học câu mới nhé?",
+  "Langshorts 소개": "Giới thiệu Langshorts",
+  "소개 페이지로 가기": "Đến trang giới thiệu",
   "새로 고침": "Làm mới",
   "새로 담음 {n}": "Mới thêm {n}",
   "새로 배포한 내용 받기": "Nhận bản cập nhật mới nhất",
