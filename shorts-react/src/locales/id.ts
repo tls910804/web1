@@ -334,6 +334,8 @@ export const id: Record<string, string> = {
   "상황": "Situasi",
   "상황 바꾸기": "Ganti situasi",
   "새 문장으로 공부해 볼까요?": "Belajar kalimat baru?",
+  "Langshorts 소개": "Tentang Langshorts",
+  "소개 페이지로 가기": "Buka halaman pengenalan",
   "새로 고침": "Muat ulang",
   "새로 담음 {n}": "Baru {n}",
   "새로 배포한 내용 받기": "Ambil pembaruan terbaru",

@@ -6,6 +6,7 @@ import { Layer } from './components/Layer';
 import { TAB_SCREENS, TabBar } from './components/TabBar';
 import { Toast } from './components/Toast';
 import { loadCards } from './lib/cards';
+import { NATIVE_LANGS, ON_LANGS } from './data';
 import { dueNotifications, syncPush } from './lib/notify';
 import { useActions } from './lib/useActions';
 import { speechOk } from './lib/speech';
@@ -116,8 +117,21 @@ export function App() {
   // 시작: 스플래시 뒤에 온보딩 또는 둘러보기. 연속 기록이 끊겼으면 안내 화면을 먼저 보여 준다.
   useEffect(() => {
     let off = false;
+    // 상세페이지 '시작하기'(?start&native=&learn=)로 처음 온 사람은 온보딩 없이 바로 둘러보기로
+    const q = new URLSearchParams(location.search);
+    let ready = state.onboarded, learn = state.learn;
+    if (q.has('start')) {
+      if (!ready) {
+        const native = NATIVE_LANGS.includes(q.get('native') || '') ? q.get('native')! : state.native;
+        learn = (q.get('learn') || '').split(',').filter((c) => ON_LANGS.includes(c) && c !== native);
+        if (!learn.length) learn = [native === 'en' ? 'ko' : 'en'];
+        set({ onboarded: true, native, learn });
+        ready = true;
+      }
+      history.replaceState(null, '', location.pathname + location.hash);
+    }
     // 쓰던 사람은 문장을 다 받을 때까지 시작 화면을 보여 준다 (못 받으면 둘러보기에서 안내해요)
-    Promise.all([new Promise((r) => setTimeout(r, 1100)), state.onboarded && loadCards(state.learn)]).then(() => {
+    Promise.all([new Promise((r) => setTimeout(r, 1100)), ready && loadCards(learn)]).then(() => {
       if (off) return;
       const s = stateRef.current;
       if (!s.onboarded) { go('onboarding'); return; }
