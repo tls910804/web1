@@ -62,7 +62,7 @@ const CSS = `:root{--blue:#0084fe;--ground:#f4f5f7;--card:#fff;--ink:#191b1e;--s
 *{box-sizing:border-box}body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.6 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 main{max-width:760px;margin:0 auto;padding:20px 16px 48px}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 header.top{display:flex;align-items:center;gap:12px;margin:4px 0 18px}header.top span{font-weight:800;font-size:18px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.home{flex:none;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px 0 12px;border-radius:999px;background:var(--card);box-shadow:var(--shadow);color:var(--ink);font-weight:700;font-size:14px}.home svg{width:18px;height:18px;color:var(--blue)}.home:hover{text-decoration:none;color:var(--blue)}
+.home{flex:none;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px 0 12px;border-radius:999px;background:var(--card);box-shadow:var(--shadow);color:var(--ink);font-weight:700;font-size:14px}.home svg,.home .bm{width:22px;height:22px;color:var(--blue);border-radius:6px}.home:hover{text-decoration:none;color:var(--blue)}
 nav.bc{font-size:13px;color:var(--sub);margin-bottom:14px}nav.bc a{color:var(--sub)}
 .card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:20px;margin-bottom:16px}
 .hd{display:flex;align-items:center;gap:14px}.hd h1{margin:0;font-size:24px;line-height:1.3;letter-spacing:-.01em}.hd p{margin:2px 0 0;color:var(--sub);font-size:13.5px}
@@ -90,7 +90,7 @@ function page({ L, title, desc, url, alt, body, ld, home }) {
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
-</head><body><main><header class="top"><a class="home" href="${home}?lang=${L}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z" fill="currentColor"/></svg>${esc(PAGE[L].home)}</a><span>${esc(I18N[L].title)}</span></header>
+</head><body><main><header class="top"><a class="home" href="${home}?lang=${L}"><img class="bm" src="/marketcap/logo-96.png" srcset="/marketcap/logo-192.png 2x" width="28" height="28" alt="">${esc(PAGE[L].home)}</a><span>${esc(I18N[L].title)}</span></header>
 ${body}
 <footer><nav class="langs" aria-label="Language">${LANGS.map(l => `<a href="${alt(l)}" hreflang="${l}" lang="${l}">${LN[l]}</a>`).join('')}</nav></footer>
 </main></body></html>

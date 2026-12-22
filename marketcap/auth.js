@@ -23,7 +23,7 @@ if (cfg.apiKey) {
     // 구글 공식 로그인 버튼을 el 안에 그려요. GIS가 없으면 false
     button: async (el, locale, wide) => {
       const g = await gisReady; if (!g || !el) return false;
-      g.renderButton(el, { theme: 'outline', shape: 'pill', size: 'large', text: wide ? 'continue_with' : 'signin', locale });
+      g.renderButton(el, { theme: 'outline', shape: 'rectangular', size: wide ? 'large' : 'medium', text: wide ? 'continue_with' : 'signin', locale });
       return true;
     },
     save: (stars) => me && F.setDoc(F.doc(db, 'users', me.uid), { stars: [...stars].slice(0, 1000), updated: F.serverTimestamp() }).catch((e) => console.warn(e)),
