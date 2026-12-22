@@ -99,7 +99,7 @@ function drawMine(){
 const MKT={KS:'KR',KQ:'KR',T:'JP',TW:'TW',TWO:'TW',SS:'CN',SZ:'CN',HK:'HK',L:'GB',PA:'FR',DE:'DE',F:'DE',NS:'IN',BO:'IN',SR:'SA',TO:'CA',V:'CA',AX:'AU',SW:'CH',AS:'NL',MI:'IT',MC:'ES',ST:'SE',CO:'DK',OL:'NO',HE:'FI',BR:'BE',SA:'BR',MX:'MX',JK:'ID',BK:'TH',KL:'MY',SI:'SG',TA:'IL',JO:'ZA',IS:'TR',QA:'QA',AE:'AE',SN:'CL',WA:'PL',VI:'AT',LS:'PT',IR:'IE',NZ:'NZ'};
 const mkt=s=>{const m=s.match(/\.([A-Z]+)$/);return m?MKT[m[1]]||null:'US'};
 const isHome=r=>C.home.includes(mkt(r.symbol));
-let hSeg='all',hMore=false;
+let hSeg='all',hN=10;  // 우리나라 회사 목록: 10개부터 50개씩 끝까지
 function drawKr(){
   if(!rows.length)return;
   const fav=C.fav.filter(s=>by[s]).map(s=>by[s]).sort((a,b)=>(b.change_pct||0)-(a.change_pct||0));
@@ -126,14 +126,14 @@ function drawKr(){
     <ul class="kl">${fav.map(item).join('')}</ul></section>
   <section class="card"><h2>${t('h.list')} <small>${t('h.list.s',top100)}</small></h2>
     ${C.seg?`<div class="seg" role="group" aria-label="${t('h.list')}">${['all',...C.seg].map(k=>`<button data-ks="${k}" aria-pressed="${k===hSeg}">${t('seg.'+k)}</button>`).join('')}</div>`:''}
-    <ul class="kl kk">${list.slice(0,hMore?50:10).map(kitem).join('')}</ul>
-    <button class="more" id="krm">${t(hMore?'fold':'more50')}</button></section>
+    <ul class="kl kk">${list.slice(0,hN).map(kitem).join('')}</ul>
+    ${list.length>10?`<button class="more" id="krm">${hN<list.length?`${t('more+50')} (${num(hN)}/${num(list.length)})`:t('fold')}</button>`:''}</section>
   <section class="card"><h2>${t('h.rival')}</h2><ul>${rivals.join('')}</ul></section>
   <section class="card"><h2>${t('h.ctry')} <small>${t('h.ctry.s',DN.of(C.home[0]),hr)}</small></h2>
     <ul class="cb">${show.map(([c,v])=>`<li class="${C.home.includes(c)?'me':''}"><span class="n">${ctry.findIndex(x=>x[0]===c)+1}</span><span>${flag(c)} ${DN.of(c)}</span><span class="v">${capTxt(v)}</span><span class="bar" style="width:${Math.max(1,v/max*100)}%"></span></li>`).join('')}</ul></section>
   </div>`;
-  krm.onclick=()=>{hMore=!hMore;drawKr()};pack();
-  kr_.querySelectorAll('[data-ks]').forEach(b=>b.onclick=()=>{hSeg=b.dataset.ks;drawKr()});
+  if(window.krm)krm.onclick=()=>{hN=hN<list.length?hN+50:10;drawKr()};pack();
+  kr_.querySelectorAll('[data-ks]').forEach(b=>b.onclick=()=>{hSeg=b.dataset.ks;hN=10;drawKr()});
 }
 const kr_=document.getElementById('kr');
 // 카드 판(.kg): 넓은 화면에선 카드를 높이에 맞춰 왼쪽·오른쪽 줄에 나눠 담고, 짧은 줄 마지막 카드를 늘려 빈 공간을 없애요
@@ -438,8 +438,10 @@ function drawLab(){
     <ul class="kl">${dv.map(r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${t('dv.ex',money(C.div),money(C.div*r.div/100))}</span></div><b class="dy">${r.div.toFixed(2)}%</b></li>`).join('')||`<li class="muted">${t('dv.wait')}</li>`}</ul>
     <p class="muted fn">${t('dv.fn')}</p></section>
   </div>`;
-  const setC=(i,el)=>{const s=pick(el.value);if(s&&s!==cmp[i]){cmp[i]=s;drawCmp()}};
+  const setC=(i,el)=>{const s=pick(el.value);if(!s){el.value=el.dataset.v||val(cmp[i]);return}if(s!==cmp[i]){cmp[i]=s;drawCmp()}};
   ca.onchange=()=>setC(0,ca);cb.onchange=()=>setC(1,cb);
+  // 칸을 누르면 비우고 회사 목록을 바로 띄워요. 아무것도 안 고르면 원래 회사로 돌려놔요
+  [ca,cb].forEach(el=>{el.onfocus=()=>{el.dataset.v=el.value;el.placeholder=el.value;el.value='';try{el.showPicker()}catch(e){}};el.onblur=()=>{if(!el.value)el.value=el.dataset.v}});
   lab.querySelectorAll('[data-cr]').forEach(b=>b.onclick=()=>{cmpR=b.dataset.cr;lab.querySelectorAll('[data-cr]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawCmp()});
   lab.querySelectorAll('[data-pa]').forEach(b=>b.onclick=()=>{past=b.dataset.pa;drawLab()});
   drawCmp();pack();
