@@ -1,6 +1,7 @@
 // 그룹방 서버(ai-call-worker/src/room.ts)와 이어 주는 곳. 대화는 이 기기에 저장하지 않아요
 import { useEffect, useRef, useState } from 'react';
 import { device } from './callAi';
+import { load, put } from './chat';
 
 const API = import.meta.env.VITE_ROOM_API as string | undefined;
 /** 서버 주소가 없으면 그룹방을 안 보여 줘요 */
@@ -12,7 +13,15 @@ export type Me = { name: string; bio: string; pic: string };
 export type Person = { id: number; name: string; bio: string | null; gone: boolean; on: boolean };
 type Room = { at: 'wait' | 'on' | 'closed' | 'limit'; id: string; me: number; question: string; until: number; msgs: RoomMsg[]; people: Person[]; pics: Record<number, string> };
 /** lost: 보내는 사이 연결이 끊긴 말 */
-export type NoWhy = 'not_english' | 'length' | 'slow' | 'full' | 'lost';
+export type NoWhy = 'not_english' | 'length' | 'slow' | 'full' | 'lost' | 'away' | 'expired';
+/** 1대1 방 자리표. 이 기기에만 저장해요 */
+export type Dm = { room: string; pass: string; until: number; name: string; pic: string };
+/** 방에서 오는 1대1 소식: ask 요청이 왔어요, nope 거절했어요, dm 방이 생겼어요(asked: 내가 요청한 쪽) */
+export type RoomEvent = { t: 'ask' | 'nope'; from: number } | { t: 'dm'; room: string; pass: string; until: number; with: { name: string; pic: string }; asked: boolean };
+const DM_KEY = 'room-dms';
+export const loadDms = () => load<Dm[]>(DM_KEY, []).filter((d) => d.until > Date.now());
+export const saveDm = (d: Dm) => put(DM_KEY, [d, ...loadDms().filter((x) => x.room !== d.room)]);
+export const dropDm = (room: string) => put(DM_KEY, loadDms().filter((x) => x.room !== room));
 const BEAT = 10 * 6e4; // 방을 보는 동안 이만큼마다 아직 있다고 알려요 (서버는 30분 소식이 없으면 자리를 내줄 수 있어요)
 
 async function post<T>(path: string, body: object = {}): Promise<{ status: number; d: T | null }> {
@@ -43,19 +52,20 @@ export async function shrink(file: File): Promise<string> {
   } finally { URL.revokeObjectURL(url); }
 }
 
-/** 방에 들어가서 계속 이어 둬요. 끊기면 스스로 다시 잇고, 못 받은 말만 받아요. me가 바뀌면 방에도 알려요 */
-export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void) {
+/** 방에 들어가서 계속 이어 둬요. 끊기면 스스로 다시 잇고, 못 받은 말만 받아요. me가 바뀌면 방에도 알려요. dm: 1대1 방 자리표가 있으면 그 방으로 */
+export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void, dm?: Dm, onEvent?: (e: RoomEvent) => void) {
   const [room, setRoom] = useState<Room>({ at: 'wait', id: '', me: 0, question: '', until: 0, msgs: [], people: [], pics: {} });
   const ws = useRef<WebSocket | null>(null);
   const sending = useRef(''); // 보냈지만 아직 방에 안 뜬 말
   const no = useRef(onNo); no.current = onNo;
+  const ev = useRef(onEvent); ev.current = onEvent;
   const prof = useRef(me); prof.current = me;
   useEffect(() => {
     let dead = false, timer = 0, beat = 0, tries = 0, id = '', last = 0;
     const back = (why: NoWhy) => { const t = sending.current; sending.current = ''; if (t) no.current(why, t); };
     const again = () => { setRoom((r) => ({ ...r, at: 'wait' })); timer = window.setTimeout(open, Math.min(15000, 1000 * 2 ** tries++)); };
     const open = async () => {
-      const { status, d } = await post<{ room: string; pass: string }>('/join', prof.current);
+      const { status, d } = dm ? { status: 200, d: dm } : await post<{ room: string; pass: string }>('/join', prof.current);
       if (dead) return;
       if (status === 429) { setRoom((r) => ({ ...r, at: 'limit' })); return; }
       if (!d) { again(); return; }
@@ -66,7 +76,7 @@ export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void) {
       w.onopen = () => w.send(JSON.stringify({ t: 'hi', pass: d.pass, after: last }));
       beat = window.setInterval(() => {
         if (Date.now() - heard > 60000) w.close(); else if (w.readyState === 1) w.send('ping');
-        if (Date.now() - told > BEAT) { told = Date.now(); post('/join', prof.current); }
+        if (!dm && Date.now() - told > BEAT) { told = Date.now(); post('/join', prof.current); }
       }, 25000);
       w.onmessage = (e) => {
         heard = Date.now();
@@ -74,7 +84,8 @@ export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void) {
         const m = JSON.parse(e.data);
         if (m.t === 'people') setRoom((r) => ({ ...r, people: m.people }));
         else if (m.t === 'pics') setRoom((r) => ({ ...r, pics: { ...r.pics, ...m.pics } }));
-        else if (m.t === 'no') back(m.error);
+        else if (m.t === 'no') { if (m.error === 'away' || m.error === 'expired') no.current(m.error, ''); else back(m.error); }
+        else if (m.t === 'ask' || m.t === 'nope' || m.t === 'dm') ev.current?.(m);
         else if (m.t === 'hi' || m.t === 'msg') {
           const got: RoomMsg[] = m.t === 'hi' ? m.msgs : [m.msg];
           if (got.length) last = got[got.length - 1].id;
@@ -87,7 +98,7 @@ export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void) {
       w.onclose = (e) => {
         clearInterval(beat);
         if (dead) return;
-        if (e.code === 4000) { back('lost'); setRoom((r) => ({ ...r, at: 'closed' })); } else again();
+        if (e.code === 4000 || (dm && (e.code === 4001 || e.code === 4003))) { back('lost'); setRoom((r) => ({ ...r, at: 'closed' })); } else again();
       };
     };
     open();
@@ -95,7 +106,7 @@ export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void) {
   }, []);
   // 프로필을 바꾸면 방에 다시 알려요 (처음 들어갈 때 이미 보냈으면 그대로)
   const sent = useRef(me);
-  useEffect(() => { if (sent.current !== me && room.at === 'on') { sent.current = me; post('/join', me); } }, [me, room.at]);
+  useEffect(() => { if (!dm && sent.current !== me && room.at === 'on') { sent.current = me; post('/join', me); } }, [me, room.at]);
   /** 못 보냈으면 false */
   const say = (text: string) => {
     if (ws.current?.readyState !== 1 || room.at !== 'on') return false;
@@ -103,5 +114,10 @@ export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void) {
     ws.current.send(JSON.stringify({ t: 'say', text }));
     return true;
   };
-  return { ...room, say };
+  const tell = (o: object) => { if (ws.current?.readyState !== 1) return false; ws.current.send(JSON.stringify(o)); return true; };
+  /** 1대1 요청, 받은 요청에 답하기, 1대1 방에서 나가기 */
+  const ask = (to: number) => tell({ t: 'ask', to });
+  const answer = (to: number, yes: boolean) => tell({ t: yes ? 'yes' : 'nope', to });
+  const bye = () => tell({ t: 'bye' });
+  return { ...room, say, ask, answer, bye };
 }

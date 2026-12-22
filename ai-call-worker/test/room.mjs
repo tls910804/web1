@@ -20,7 +20,7 @@ const connect = async (seat, pass = seat.pass, after) => {
   await new Promise((r, j) => { c.addEventListener('open', r); c.addEventListener('error', j); });
   if (pass) c.send(JSON.stringify({ t: 'hi', pass, after }));
   const until = async (f) => { for (let i = 0; i < 100; i++) { const x = got.find(f); if (x) return x; await wait(30); } throw new Error('안 왔어요: ' + JSON.stringify(got)); };
-  return { got, closed, until, say: (text) => c.send(JSON.stringify({ t: 'say', text })), close: () => c.close() };
+  return { got, closed, until, say: (text) => c.send(JSON.stringify({ t: 'say', text })), send: (o) => c.send(JSON.stringify(o)), close: () => c.close() };
 };
 const ok = (t) => console.log('ok', t);
 try {
@@ -44,6 +44,16 @@ try {
   for (const pic of ['https://evil.com/a.jpg', 'data:image/svg+xml;base64,PHN2Zz4=', 'data:image/jpeg;base64,/9j/"onerror=1']) await enter(seats.indexOf(six[2]) + 1, { pic, bio: 'x'.repeat(99) });
   await b.until((m) => m.t === 'people' && m.people.some((p) => p.bio === 'x'.repeat(40))); assert.equal(b.got.filter((m) => m.t === 'pics').length, 2); assert.equal((await post('/join', { device: 'device-9', name: 'x', pic: 'x'.repeat(40000) })).s, 413); late.close(); ok('이상한 사진과 너무 긴 소개는 막아요');
   assert.ok(!JSON.stringify([a.got, b.got]).includes('device-') && !JSON.stringify(a.got).includes(six[1].pass)); ok('기기 번호와 자리표는 다른 사람에게 안 보여요');
+
+  const bMe = (await b.until((m) => m.t === 'hi')).me;
+  b.send({ t: 'yes', to: hi.me }); await b.until((m) => m.error === 'expired'); ok('요청이 없으면 수락할 수 없어요');
+  a.send({ t: 'ask', to: bMe }); assert.equal((await b.until((m) => m.t === 'ask')).from, hi.me);
+  b.send({ t: 'yes', to: hi.me }); const da = await a.until((m) => m.t === 'dm'), db = await b.until((m) => m.t === 'dm');
+  assert.equal(da.room, db.room); assert.notEqual(da.pass, db.pass); assert.ok(da.asked && !db.asked && da.with.name === b.got.findLast((m) => m.t === 'people').people.find((x) => x.id === bMe).name); ok('1대1 요청을 수락하면 둘만의 방이 생겨요');
+  const [x, y] = await Promise.all([connect(da), connect(db)]); const xh = await x.until((m) => m.t === 'hi'); assert.equal(xh.question, ''); assert.ok(xh.until > Date.now() + 6 * 864e5);
+  x.say('Just us now'); assert.equal((await y.until((m) => m.t === 'msg')).msg.text, 'Just us now'); assert.ok(!b.got.some((m) => m.t === 'msg' && m.msg.text === 'Just us now')); ok('1대1 방 말은 둘에게만 가요');
+  x.send({ t: 'ask', to: (await y.until((m) => m.t === 'hi')).me }); await x.until((m) => m.error === 'bad'); ok('1대1 방 안에서는 또 요청 못 해요');
+  a.send({ t: 'bye' }); await a.until((m) => m.error === 'bad'); y.send({ t: 'bye' }); assert.equal(await y.closed, 4001); await x.until((m) => m.t === 'people' && m.people.some((p) => p.gone)); x.close(); ok('1대1 방에서 나가면 상대에게 보여요 (그룹방에서는 못 해요)');
 
   assert.equal(await (await connect(six[0], 'wrong')).closed, 4003); const anon = await connect(six[0], ''); anon.say('hi'); assert.equal(await anon.closed, 4003); ok('자리표 없이는 못 들어가요');
   assert.equal((await post('/join', { device: 'device-9', name: 'x' }, 'https://evil.com')).s, 403); assert.equal((await post('/join', { device: 'device-9', name: ' ' })).s, 400); assert.equal((await post('/join', { device: '../x', name: 'x' })).s, 400); ok('다른 사이트·이상한 요청 막기');

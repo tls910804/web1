@@ -6,7 +6,8 @@ import { useUi } from '../ui';
 import { ChatHome, type Place } from './ChatHome';
 import { ChatTalk } from './ChatTalk';
 import { ChatTrans } from './ChatTrans';
-import { Room } from './Room';
+import { Room, RoomList } from './Room';
+import type { Dm } from '../lib/room';
 import { Grab } from '../components/Layer';
 import { Avatar, personPic } from '../components/Avatar';
 
@@ -27,14 +28,18 @@ function deep(hex: string) {
 }
 
 export function Chat() {
-  const [at, setAt] = useState<Place | 'home'>('home');
+  const [at, setAt] = useState<Place | 'home' | 'list'>('home');
+  const [dm, setDm] = useState<Dm | undefined>(); // 열어 둔 1대1 방
   const [tab, setTab] = useState<Place>('talk'); // 첫 화면에서 보던 탭
   // 대화를 열면 하던 대화로 바로. 처음이면 사람 고르기(null)부터
   const last = () => { const p = PEOPLE.find((x) => x.id === loadSaved()[0]?.id); return p ? { p, picked: false } : null; };
   const [who, setWho] = useState<{ p: Person; picked: boolean } | null>(last);
   const home = () => setAt('home');
-  if (at === 'home') return <ChatHome tab={tab} onTab={setTab} onOpen={setAt} />;
-  if (at === 'room') return <Room onHome={home} />;
+  const openDm = (d: Dm) => { setDm(d); setAt('room'); };
+  const list = () => { setDm(undefined); setAt('list'); };
+  if (at === 'home') return <ChatHome tab={tab} onTab={setTab} onOpen={(p) => { setDm(undefined); setAt(p); }} onList={list} />;
+  if (at === 'list') return <RoomList onBack={home} onRoom={() => { setDm(undefined); setAt('room'); }} onDm={openDm} />;
+  if (at === 'room') return <Room key={dm?.room ?? 'group'} dm={dm} onHome={home} onList={list} onDm={openDm} />;
   if (at === 'tr') return <ChatTrans onHome={home} />;
   if (who) return <ChatTalk key={who.p.id} p={who.p} greet={who.picked} onBack={() => setWho(null)} />;
   return <People onHome={() => { setWho(last()); home(); }} onOpen={(p) => setWho({ p, picked: true })} />;

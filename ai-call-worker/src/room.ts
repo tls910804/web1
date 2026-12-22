@@ -12,6 +12,7 @@ export const ROOM = {
   maxChars: 300,
   perMinute: 20, // 한 사람이 1분에 보낼 수 있는 메시지
   maxMsgs: 2000, // 방 하나의 메시지 최대
+  dmDays: 7, // 1대1 방이 열려 있는 날
 };
 const QUESTIONS = ['What did you eat today?', "What's your weekend plan?", 'What made you smile today?', 'Coffee or tea? Why?', 'What are you watching these days?', 'Where do you want to travel next?', 'What song do you play on repeat?'];
 
@@ -143,6 +144,7 @@ export class Lobby extends DurableObject<RoomEnv> {
 
 export class Room extends DurableObject<RoomEnv> {
   private sql = this.ctx.storage.sql;
+  private asks = new Set<string>(); // '요청한 사람>받은 사람'. shortcut: 방이 잠들면 잊어요. 그러면 수락이 'expired'로 돌아가서 다시 요청하면 돼요
   private sent = new Map<number, number[]>(); // shortcut: 방이 잠들면 잊어요. 잠들 만큼 조용하면 도배가 아니라서 괜찮아요
 
   constructor(ctx: DurableObjectState, env: RoomEnv) {
@@ -171,10 +173,40 @@ export class Room extends DurableObject<RoomEnv> {
 
   async remove(pass: string) {
     if (!this.open()) return;
-    const p = this.sql.exec<{ id: number }>('UPDATE people SET gone=1,bio=NULL,pic=NULL WHERE pass=? RETURNING id', pass).toArray()[0];
-    if (!p) return;
-    for (const w of this.ctx.getWebSockets()) if (w.deserializeAttachment() === p.id) { w.serializeAttachment(null); w.close(4001, 'left'); }
+    const p = this.sql.exec<{ id: number }>('SELECT id FROM people WHERE pass=?', pass).toArray()[0];
+    if (p) this.gone(p.id);
+  }
+  /** 자리를 비워요 (Lobby가 내보내거나, 1대1 방에서 스스로 나가거나) */
+  private gone(id: number) {
+    this.sql.exec('UPDATE people SET gone=1,bio=NULL,pic=NULL WHERE id=?', id);
+    for (const w of this.ctx.getWebSockets()) if (w.deserializeAttachment() === id) { w.serializeAttachment(null); w.close(4001, 'left'); }
     this.people();
+  }
+
+  /** 1대1 대화: 그룹방에서 지금 접속한 사람에게 요청(ask) → 상대가 수락(yes)하면 두 사람만의 방을 새로 열어 둘에게 자리표를 줘요. 거절은 nope */
+  private async dm(ws: WebSocket, who: number, t: 'ask' | 'yes' | 'nope', to: unknown) {
+    const no = (error: string) => ws.send(JSON.stringify({ t: 'no', error }));
+    const info = this.sql.exec<{ question: string }>('SELECT question FROM info').one();
+    const them = typeof to === 'number' && to !== who ? this.sql.exec<Me & { id: number }>('SELECT id,name,bio,pic FROM people WHERE id=? AND gone=0', to).toArray()[0] : undefined;
+    if (!info.question || !them) return no('bad'); // 1대1 방 안에서는 또 요청할 수 없어요
+    const to1 = (id: number, data: unknown) => { const s = JSON.stringify(data); for (const w of this.ctx.getWebSockets()) if (w.deserializeAttachment() === id) try { w.send(s); } catch { /* 막 끊긴 연결 */ } };
+    if (t === 'ask') {
+      const now = Date.now(), last = (this.sent.get(who) ?? []).filter((x) => x > now - 6e4);
+      if (last.length >= ROOM.perMinute) return no('slow');
+      if (!this.ctx.getWebSockets().some((w) => w.deserializeAttachment() === them.id)) return no('away');
+      this.sent.set(who, [...last, now]);
+      this.asks.add(`${who}>${them.id}`);
+      return to1(them.id, { t: 'ask', from: who });
+    }
+    if (!this.asks.delete(`${them.id}>${who}`)) return no('expired');
+    if (t === 'nope') return to1(them.id, { t: 'nope', from: who });
+    const me = this.sql.exec<Me>('SELECT name,bio,pic FROM people WHERE id=?', who).one();
+    const id = this.env.ROOM.newUniqueId(), room = this.env.ROOM.get(id), until = Date.now() + ROOM.dmDays * 864e5;
+    const [pa, pb] = [crypto.randomUUID(), crypto.randomUUID()];
+    await room.add(pa, { name: them.name, bio: them.bio ?? '', pic: them.pic ?? '' }, until, '', []);
+    await room.add(pb, { name: me.name, bio: me.bio ?? '', pic: me.pic ?? '' }, until, '', []);
+    to1(them.id, { t: 'dm', room: id.toString(), pass: pa, until, with: { name: me.name, pic: me.pic ?? '' }, asked: true });
+    to1(who, { t: 'dm', room: id.toString(), pass: pb, until, with: { name: them.name, pic: them.pic ?? '' }, asked: false });
   }
 
   async fetch(): Promise<Response> {
@@ -186,7 +218,7 @@ export class Room extends DurableObject<RoomEnv> {
   async webSocketMessage(ws: WebSocket, raw: string | ArrayBuffer) {
     const no = (error: string) => ws.send(JSON.stringify({ t: 'no', error }));
     if (!this.open()) return ws.close(4000, 'closed');
-    let m: { t?: string; pass?: unknown; text?: unknown; after?: unknown } | null = null;
+    let m: { t?: string; pass?: unknown; text?: unknown; after?: unknown; to?: unknown } | null = null;
     try { if (typeof raw === 'string' && raw.length < 4000) m = JSON.parse(raw); } catch { /* 아래에서 거절 */ }
     if (!m || typeof m !== 'object') return no('bad');
     if (m.t === 'hi') {
@@ -201,6 +233,8 @@ export class Room extends DurableObject<RoomEnv> {
     }
     const who = ws.deserializeAttachment() as number | null;
     if (!who) return ws.close(4003, 'no seat'); // 자리표를 안 보인 사람은 아무것도 못 해요
+    if (m.t === 'bye') return this.sql.exec<{ question: string }>('SELECT question FROM info').one().question ? no('bad') : this.gone(who); // 1대1 방에서만. 그룹방 자리는 Lobby가 정리해요
+    if (m.t === 'ask' || m.t === 'yes' || m.t === 'nope') return this.dm(ws, who, m.t, m.to);
     if (m.t !== 'say') return no('bad');
     const text = typeof m.text === 'string' && m.text.length <= ROOM.maxChars ? clean(m.text, ROOM.maxChars) : '';
     if (!text) return no('length');
