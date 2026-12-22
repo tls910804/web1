@@ -185,7 +185,7 @@ const seen = new Map();
 for (const r of rows) { const k = slug(r); if (seen.has(k)) throw new Error(`slug clash ${k}: ${seen.get(k)} / ${r.symbol}`); seen.set(k, r.symbol); }
 
 let files = 0;
-const urls = [];
+const urls = [`<url><loc>${SITE}</loc></url>`]; // 앱 첫 화면도 검색에 알리기
 for (const L of LANGS) {
   const x = ctx(L);
   const write = (rel, html) => { const p = path.join(OUT, L, rel, 'index.html'); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, html); files++; };
