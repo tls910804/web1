@@ -1086,4 +1086,6 @@ export const vi: Record<string, string> = {
   "반가워요!": "Chào mừng!",
   "사진과 자기소개를 걸 수 있어요": "Thêm ảnh và lời giới thiệu ngắn",
   "이렇게 말해 보면 어때요?": "Thử nói thế này nhé?",
+  "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "Đúng {n} câu liên tiếp! Thử cả câu {lv} nhé?",
+  "{lv} 보기": "Xem {lv}",
 };

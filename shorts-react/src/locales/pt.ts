@@ -822,4 +822,6 @@ export const pt: Record<string, string> = {
   "내일 또 나와요": "Voltam amanhã",
   "예시": "Exemplo",
   "{n}장": "{n} cartões",
+  "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "{n} seguidas! Quer ver frases de nível {lv} também?",
+  "{lv} 보기": "Ver {lv}",
 };

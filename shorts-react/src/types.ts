@@ -59,6 +59,10 @@ export interface AppState {
   /** 날짜별 기록: n 복습 수 · ok 맞춘 수 · s 자동 공부 문장 · c AI 전화 */
   log: Record<string, { n: number; ok: number; s?: number; c?: number }>;
   level: string;
+  /** 사용자가 필터에서 난이도를 직접 고른 적 있음 (그러면 자동으로 바꾸지 않아요) */
+  levelPicked?: boolean;
+  /** 퀴즈 연속 정답 때 '더 어려운 문장' 권하기를 이미 했음 (한 번만) */
+  levelAsked?: boolean;
   auto: boolean;
   autoRepeat: number;
   /** 듣기 속도: 1 보통 · 0.8 조금 느리게 · 0.6 느리게 */

@@ -1077,4 +1077,6 @@ export const es: Record<string, string> = {
   "반가워요!": "¡Bienvenido!",
   "사진과 자기소개를 걸 수 있어요": "Añade una foto y una breve presentación",
   "이렇게 말해 보면 어때요?": "¿No sabes qué decir?",
+  "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "¡{n} seguidas! ¿Probamos también frases de nivel {lv}?",
+  "{lv} 보기": "Ver {lv}",
 };

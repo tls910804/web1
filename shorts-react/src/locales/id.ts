@@ -1077,4 +1077,6 @@ export const id: Record<string, string> = {
   "반가워요!": "Selamat datang!",
   "사진과 자기소개를 걸 수 있어요": "Tambahkan foto dan perkenalan singkat",
   "이렇게 말해 보면 어때요?": "Bingung mau bilang apa?",
+  "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "{n} benar berturut-turut! Mau coba kalimat {lv} juga?",
+  "{lv} 보기": "Lihat {lv}",
 };

@@ -1880,8 +1880,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 @media (prefers-reduced-motion:reduce){.tr.open,.tap-tip,.w.has-tip::before{animation:none}.act,.ft-btn,.ft-set,.tr-cover,.feed-guide .tip>button,.spd-pop button{transition:none}}
 .feed-guide p.g-word{padding-top:12px;border-top:1px solid var(--line)}
 /* 카드 사이 퀴즈 */
-.qz-ask{margin:0 0 10px;font-size:13px;font-weight:700;color:#7c5cf0}
-.w.qz-blank{min-width:84px;background:var(--card);border:2px dashed #7c5cf0}
+.qz-ask{margin:0 0 10px;font-size:13px;font-weight:700;color:var(--blue-2)}
+.w.qz-blank{min-width:84px;border-color:transparent;background:var(--blue-soft)} /* 점선 대신 파란 바탕만 */
 .card-body.qz{padding-right:19px}
 .w.qz-ans{background:#e6f5ed;color:#1f9d63}
 .qz-opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
@@ -2205,3 +2205,10 @@ button.vb-book{padding:12px 16px}button.vb-book:active{scale:.98}
 .study-btn .sb-dots span{flex:none;display:block;width:8px;height:4px;border-radius:2px;background:var(--track)}
 .study-btn .sb-dots span.on{background:var(--blue-2)}
 .st-row.no{background:var(--try-soft);border-color:transparent} /* 틀린 문장은 옅은 주황 바탕 */
+/* 스피커 버튼: 더 크게, 동그란 바탕으로 누를 곳이 보이게 */
+.listen .say{width:48px;height:48px;margin-left:6px;background:var(--soft)}
+.listen .say svg{width:26px;height:26px}
+.listen .say::before{inset:-6px -8px -6px -4px}
+.listen .say:active{background:var(--track)}
+/* 카드 위 난이도: 컬러칩 없이 회색 작은 글씨 (필터가 '전체'일 때만) */
+.band-lv{margin-left:4px;font-size:12px;font-weight:500;color:var(--muted)}
