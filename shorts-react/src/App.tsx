@@ -14,6 +14,7 @@ import { useStore } from './store';
 import { useUi } from './ui';
 import { Add } from './screens/Add';
 import { Feed } from './screens/Feed';
+import { Paragraph } from './screens/Paragraph';
 import { Onboarding } from './screens/Onboarding';
 import { Review, ReviewDone } from './screens/Review';
 import { Saved } from './screens/Saved';
@@ -145,6 +146,7 @@ export function App() {
       {screen === 'feed' && <Feed />}
       {screen === 'shorts' && <Feed onlyVideo overlay />}
       {screen === 'shorts2' && <Feed onlyVideo overlay />}
+      {screen === 'para' && <Paragraph />}
       {screen === 'saved' && <Saved />}
       {screen === 'stats' && <Stats />}
       {screen === 'settings' && <Settings />}

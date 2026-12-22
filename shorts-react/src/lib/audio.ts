@@ -6,7 +6,8 @@ interface Entry { f: string; s?: number }
 
 let manifest: Record<string, Entry> | null = null;
 // 목록(manifest)은 사이트와 같이 배포하고, 음성 파일은 R2(VITE_AUDIO_BASE)에서 받아요. 없으면(개발) 사이트의 public/audio
-const base = `${import.meta.env.VITE_AUDIO_BASE || CONTENT_BASE}audio/`;
+export const AUDIO_BASE = `${import.meta.env.VITE_AUDIO_BASE || CONTENT_BASE}audio/`;
+const base = AUDIO_BASE;
 
 fetch(`${CONTENT_BASE}audio/manifest.json`)
   .then((r) => (r.ok ? r.json() : null))
@@ -106,11 +107,12 @@ export function stopAudio() {
 }
 
 /** 서버가 보낸 음성(AI 전화 즉석 대사)을 같은 재생기로 틀어요 (아이폰 잠금 풀린 재생기라야 소리가 나요) */
-export function playSrc(src: string, rate = 1) {
+export function playSrc(src: string, rate = 1, onEnd?: () => void) {
   stopAudio();
   const a = getPlayer();
   ctx?.resume().catch(() => {});
-  a.onended = null;
+  const my = token;
+  a.onended = onEnd ? () => { if (token === my) onEnd(); } : null; // 다른 소리로 바뀌었으면 안 불러요
   a.src = src;
   a.defaultPlaybackRate = a.playbackRate = rate;
   current = a;

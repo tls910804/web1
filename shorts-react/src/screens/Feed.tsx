@@ -22,6 +22,7 @@ import { useUi } from '../ui';
 import type { Card } from '../types';
 import { AutoSheet, WordSheet } from './Sheets';
 import { ShareSheet } from './Share';
+import { BUNDLE } from './Study';
 
 let ytApi: Promise<void> | null = null;
 const loadYT = () => (ytApi ||= new Promise<void>((res) => {
@@ -239,6 +240,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   };
   // 하던 공부가 있으면 멈춘 문장부터, 없으면 지금 보는 문장부터
   const resumeAt = useMemo(() => (onlyVideo || !state.studyAt.id ? -1 : cards.findIndex((c) => c.id === state.studyAt.id)), [cards, state.studyAt.id, onlyVideo]);
+  const pre = resumeAt >= 0 ? state.studyAt.n % BUNDLE : 0; // 하던 묶음에서 이미 한 문장 수
   const canStudy = !onlyVideo && (resumeAt >= 0 || cards.slice(index).some((c) => !c.video && !c.quiz));
   const saved = !!(cur && findSaved('s', cur));
 
@@ -246,6 +248,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const modeSw = (
     <div className="mode-tabs">
       <button className={onlyVideo ? '' : 'on'} onClick={() => ui.go('feed')}><Icon name="copy" />{tt('문장')}<small>{textCards.length}</small></button>
+      <button onClick={() => ui.go('para')}><Icon name="book" />{tt('문단')}<small>1</small></button>
       <button className={onlyVideo ? 'on sh' : ''} onClick={() => ui.go('shorts')}><Icon name="play" />{tt('쇼츠')}<small>{vidCards.length}</small></button>
     </div>
   );
@@ -310,9 +313,11 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 
       {/* 카드와 같이 움직이지 않게 목록 밖에 둬요 */}
       {canStudy && <button className="study-btn" onClick={() => startStudy(resumeAt >= 0 ? resumeAt : index)}>
-        <i><svg viewBox="0 0 10 10"><path d="M1 0l8.5 5L1 10z" /></svg></i>
-        <span><b>{resumeAt >= 0 ? tt('이어서 공부하기') : tt('문장 묶음 공부하기')}</b><small>{resumeAt >= 0 ? tt('지금까지 {n}문장 했어요', { n: state.studyAt.n }) : tt('듣고 · 빈칸 채우기')}</small></span>
-        <em>{resumeAt >= 0 ? tt('계속하기') : tt('시작')}</em>
+        <i><Icon name="playFill" /></i>
+        <span><b>{pre > 0 ? tt('이어서 공부하기') : tt('문장 묶음 공부하기')}</b>
+          <small><span className="sb-dots" aria-hidden>{Array.from({ length: BUNDLE }, (_, k) => <span key={k} className={k < pre ? 'on' : ''} />)}</span>
+            {pre > 0 ? tt('{a}/{b} 했어요', { a: pre, b: BUNDLE }) : tt('{n}문장 · 약 3분', { n: BUNDLE })}</small></span>
+        <em>{pre > 0 ? tt('계속하기') : tt('시작')}</em>
       </button>}
 
       {onlyVideo && <div className="feed-top sh">{modeSw}</div>}
@@ -343,7 +348,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
       {/* 듣기와 속도: 카드를 넘겨도 오른쪽 위 같은 자리에 */}
       {!onlyVideo && cur && !cur.quiz && (
         <div className="listen">
-          <SpeedSeg play={(v) => speak(sentence(cur), cur.lang, { speed: v })} />
+          <SpeedSeg play={() => {}} /> {/* 속도만 바꾸고 바로 읽지는 않아요 */}
           <button className="say" aria-label={tt('발음 듣기')} onClick={() => speak(sentence(cur), cur.lang)}><Icon name="speak" /></button>
         </div>
       )}
