@@ -1077,4 +1077,8 @@ export const id: Record<string, string> = {
   "반가워요!": "Selamat datang!",
   "사진과 자기소개를 걸 수 있어요": "Tambahkan foto dan perkenalan singkat",
   "이렇게 말해 보면 어때요?": "Bingung mau bilang apa?",
+  "이용약관": "Ketentuan Layanan",
+  "서비스 규칙 · 그룹방 규칙": "Aturan layanan dan ruang grup",
+  "개인정보처리방침": "Kebijakan Privasi",
+  "무엇을 어디에 얼마나 보관하는지": "Apa yang disimpan, di mana, dan berapa lama",
 };

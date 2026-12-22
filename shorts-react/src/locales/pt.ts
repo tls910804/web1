@@ -822,4 +822,8 @@ export const pt: Record<string, string> = {
   "내일 또 나와요": "Voltam amanhã",
   "예시": "Exemplo",
   "{n}장": "{n} cartões",
+  "이용약관": "Termos de uso",
+  "서비스 규칙 · 그룹방 규칙": "Regras do serviço e das salas",
+  "개인정보처리방침": "Política de privacidade",
+  "무엇을 어디에 얼마나 보관하는지": "O que guardamos, onde e por quanto tempo",
 };

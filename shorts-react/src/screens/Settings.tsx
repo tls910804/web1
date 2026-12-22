@@ -128,6 +128,10 @@ export function Settings() {
         <Item icon="info" color="var(--sub)" label={tt('개인정보 안내')} value={CONTACT ? tt('무엇을 저장하고 보내는지 · 문의처') : tt('무엇을 저장하고 보내는지')} onClick={() => openSub('privacy')} />
         <Item icon="repeat" color="var(--sub)" label={tt('새로 고침')} value={tt('새로 배포한 내용 받기')} onClick={() => location.reload()} />
       </div>
+      <div className="my-card list">
+        <Item icon="info" color="var(--sub)" label={tt('이용약관')} value={tt('서비스 규칙 · 그룹방 규칙')} onClick={() => open('https://langshorts.com/terms.html', '_blank', 'noopener')} />
+        <Item icon="info" color="var(--sub)" label={tt('개인정보처리방침')} value={tt('무엇을 어디에 얼마나 보관하는지')} onClick={() => open('https://langshorts.com/privacy.html', '_blank', 'noopener')} />
+      </div>
       <img className="set-logo" src={`${import.meta.env.BASE_URL}apple-touch-icon.png`} alt="" width={44} height={44} />
       <Note>{tt('Langshorts · 외국어 문장과 뜻은 아직 원어민 검수 전이에요.')}</Note>
     </div></section>
