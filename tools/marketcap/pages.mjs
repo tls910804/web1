@@ -10,7 +10,7 @@ const [, , DATA, OUT, N = '1000'] = process.argv;
 const SITE = 'https://langshorts.com/marketcap/';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const { CFG, I18N, PAGE, SLUG, COMMON_NAMES } = vm.runInNewContext(
-  fs.readFileSync(path.join(here, '../../marketcap/i18n.js'), 'utf8') + ';({CFG,I18N,PAGE,SLUG,COMMON_NAMES})');
+  fs.readFileSync(path.join(here, '../../marketcap/names.js'), 'utf8') + fs.readFileSync(path.join(here, '../../marketcap/i18n.js'), 'utf8') + ';({CFG,I18N,PAGE,SLUG,COMMON_NAMES})');
 const LANGS = Object.keys(PAGE);
 
 const d = JSON.parse(fs.readFileSync(DATA, 'utf8'));

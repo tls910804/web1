@@ -13,13 +13,13 @@ const ZH_NAMES={AAPL:'苹果',MSFT:'微软',NVDA:'英伟达',GOOGL:'谷歌(Alpha
 
 const CFG={
   ko:{loc:'ko-KR',cur:'KRW',home:['KR'],seg:['KS','KQ'],fav:['TSLA','NVDA','PLTR','AAPL','MSFT','GOOGL','AMZN','AVGO','META','TSM','AMD','IONQ','NFLX','COIN','MSTR','SPCX','ANT'],
-    rival:[['005930.KS','TSM'],['000660.KS','MU'],['005380.KS','7203.T'],['035420.KS','035720.KS']],idx:['^KS11','^KQ11'],gold:'don',amt:[1e4,100],div:1e7,cmp:['005930.KS','TSM'],names:KO_NAMES},
+    rival:[['005930.KS','TSM'],['000660.KS','MU'],['005380.KS','7203.T'],['035420.KS','035720.KS']],idx:['^KS11','^KQ11'],gold:'don',amt:[1e4,100],div:1e7,cmp:['005930.KS','TSM'],names:{...WD_NAMES.ko,...KO_NAMES}},
   en:{loc:'en-US',cur:'USD',home:['US'],fav:['NVDA','TSLA','AAPL','PLTR','AMZN','MSFT','GOOGL','META','AMD','AVGO','NFLX','COIN','MSTR','SOFI','SPCX','ANT','MU','UBER'],
     rival:[['AAPL','MSFT'],['NVDA','AMD'],['TSLA','7203.T'],['JPM','BAC'],['KO','PEP']],idx:['^DJI'],gold:'oz',amt:[1,1000],div:1e4,cmp:['AAPL','MSFT']},
   ja:{loc:'ja-JP',cur:'JPY',home:['JP'],fav:['NVDA','TSLA','AAPL','MSFT','GOOGL','AMZN','META','PLTR','AVGO','NFLX','AMD','TSM','MU','COIN','SPCX','ANT'],
-    rival:[['7203.T','TSLA'],['6758.T','005930.KS'],['8306.T','JPM'],['9983.T','ITX.MC'],['7974.T','6758.T']],idx:['^N225'],gold:'g',amt:[1e4,100],div:1e6,cmp:['7203.T','TSLA'],names:JA_NAMES},
+    rival:[['7203.T','TSLA'],['6758.T','005930.KS'],['8306.T','JPM'],['9983.T','ITX.MC'],['7974.T','6758.T']],idx:['^N225'],gold:'g',amt:[1e4,100],div:1e6,cmp:['7203.T','TSLA'],names:{...WD_NAMES.ja,...JA_NAMES}},
   zh:{loc:'zh-CN',cur:'CNY',home:['CN','HK'],seg:['SS','SZ','HK'],fav:['NVDA','TSLA','AAPL','MSFT','GOOGL','AMZN','META','BABA','PDD','JD','BIDU','NIO','TSM','AMD','SPCX','ANT'],
-    rival:[['0700.HK','META'],['BABA','AMZN'],['002594.SZ','TSLA'],['600519.SS','MC.PA'],['300750.SZ','373220.KS']],idx:['000001.SS','^HSI'],gold:'g',amt:[1e4,10],div:1e5,cmp:['0700.HK','META'],names:ZH_NAMES},
+    rival:[['0700.HK','META'],['BABA','AMZN'],['002594.SZ','TSLA'],['600519.SS','MC.PA'],['300750.SZ','373220.KS']],idx:['000001.SS','^HSI'],gold:'g',amt:[1e4,10],div:1e5,cmp:['0700.HK','META'],names:{...WD_NAMES.zh,...ZH_NAMES}},
   es:{loc:'es-ES',cur:'USD',home:['ES','MX'],seg:['MC','MX'],fav:['NVDA','TSLA','AAPL','MSFT','GOOGL','AMZN','META','MELI','AMX','PLTR','AVGO','NFLX','AMD','KO','SPCX','ANT'],
     rival:[['ITX.MC','9983.T'],['SAN.MC','BBVA.MC'],['IBE.MC','NEE'],['WALMEX.MX','WMT']],idx:['^IBEX','^MXX'],gold:'oz',amt:[1,1000],div:1e4,cmp:['ITX.MC','9983.T']},
   id:{loc:'id-ID',cur:'IDR',home:['ID'],fav:['NVDA','TSLA','AAPL','MSFT','GOOGL','AMZN','META','PLTR','AMD','AVGO','NFLX','TSM','COIN','SPCX','ANT'],
