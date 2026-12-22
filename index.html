@@ -12,146 +12,350 @@
 <meta property="og:description" content="단어는 아는데 말이 안 나오나요? 바로 쓰는 문장을 한 장씩 넘기며 외우세요.">
 <meta property="og:image" content="https://langshorts.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script>document.documentElement.classList.add("js")</script>
 <style>
-/* 시안: Figma 디자인 시안 · 소개 페이지 v4. --k = 시안의 1px (화면이 좁아지면 그림도 같이 줄어요) */
-:root{--ink:#191b1e;--sub:#55595f;--soft:#f2f3f5;--blue:#4468d4;--blue-soft:#eef1fd;--k:1px;
---ui:"Noto Sans KR",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;--en:"Bricolage Grotesque","Noto Sans KR",sans-serif}
+/* 앱(/app/)과 같은 색·글꼴·카드. 앱 styles.css 값 그대로 */
+:root{--bg:#f4f5f7;--card:#fff;--ink:#191b1e;--sub:#55595f;--muted:#6b7077;--line:rgba(31,41,55,.09);--soft:rgba(31,41,55,.045);
+--blue:#0084fe;--blue-soft:#e6f3ff;--blue-l:#8cc8ff;--ok:#1f9d63;--ok-soft:#e6f5ed;--no:#e4703a;--no-soft:#fdeee6;--qz:#7c5cf0;
+--shadow:1px 1px 2px rgba(26,31,51,.05),5px 8px 24px -8px rgba(26,31,51,.11);--out:cubic-bezier(.23,1,.32,1);--spring:cubic-bezier(.3,1.6,.5,1);
+--ui:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif;
+--latin:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--ja:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif;--zh:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.6 var(--ui);word-break:keep-all;overflow-x:clip;-webkit-text-size-adjust:100%}
-h1,h2,p,ol{margin:0;padding:0}
-h1,h2{font-weight:700;letter-spacing:-.02em}
-h1{font-size:38px;line-height:1.24}
-h2{font-size:30px;line-height:1.4}
-em{font-style:normal;color:var(--blue)}
-p{color:var(--sub)}
-img{display:block;max-width:none}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.logo{position:absolute;z-index:1;top:20px;left:24px;display:flex;align-items:center;gap:10px;font:700 19px/1.2 var(--en)}
-.logo img{width:32px;height:32px;border-radius:8px}
-.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 32px;border-radius:99px;background:var(--blue);color:#fff;font-weight:700;font-size:17px;text-decoration:none;transition:background-color .15s,transform .15s}
-.btn:active{transform:scale(.97)}
-@media(hover:hover){.btn:hover{background:#3657bd}}
-.phone{position:absolute;width:var(--w);padding:calc(var(--w)*.029);border-radius:calc(var(--w)*.15);background:var(--ink);box-shadow:0 30px 60px rgba(26,43,102,.22)}
-.phone img{width:100%;height:auto;border-radius:calc(var(--w)*.12)}
-.card{position:absolute;padding:16px 20px;border-radius:20px;background:#fff;box-shadow:0 16px 40px rgba(26,43,102,.18);white-space:nowrap}
-.card span{display:block;color:var(--blue);font-weight:500;font-size:13px}
-.card b{display:block;font:700 20px/1.25 var(--en);margin:3px 0 4px}
-.card b:lang(ja){font-family:"Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif}
-.card p{font-size:14px}
-.mean b{color:var(--blue);font-size:24px;margin:0}
-.mean strong{font-size:16px}
+html{scroll-snap-type:y mandatory;scroll-padding-top:0;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--ui);word-break:keep-all;overflow-x:clip}
+::selection{background:#cfe6ff;color:var(--ink)}
+h1,h2,p{margin:0}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[lang=en],[lang=es]{font-family:var(--latin)}[lang=ja]{font-family:var(--ja)}[lang=zh]{font-family:var(--zh)}
 
-.hero{position:relative;overflow:hidden;padding-top:96px;text-align:center;background:linear-gradient(#fff 42%,#c9d6ff 66%,#a9dbff 84%,#c5f3e6)}
-.icon{width:76px;height:76px;margin:0 auto 18px;border-radius:19px;box-shadow:0 10px 28px rgba(26,43,102,.2)}
-.hero>p{margin:18px 0}
-.langs{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:20px;font-weight:500;font-size:15px}
-.langs svg{width:28px;height:28px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
-.langs span{margin-left:8px}
-/* 인형이 폰을 잡은 그림. 모든 크기는 폰 너비(--w) 기준 */
-.hold{--w:236px;position:relative;width:var(--w);height:calc(var(--w)*2.53);margin:calc(var(--w)*.02) auto 0}
-.hold .doll{position:absolute;left:50%;top:0;width:calc(var(--w)*1.65);height:auto;transform:translateX(-50%)}
-.hold .phone{left:0;top:calc(var(--w)*1.43)}
-.hold .paw{position:absolute;top:calc(var(--w)*1.311);width:calc(var(--w)*.34);height:auto;left:calc(var(--w)*-.075)}
-.hold .paw.r{left:auto;right:calc(var(--w)*-.075)}
-.h-en{left:-60px;top:calc(var(--w)*1.826);text-align:left}
-.h-ja{display:none}
+/* 위 막대: 로고, 앱 온보딩처럼 칸으로 나뉜 진행 막대, 시작 버튼 */
+.top{position:fixed;z-index:10;inset:0 0 auto;height:60px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:0 20px;background:var(--bg)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:17px;letter-spacing:-.01em;text-decoration:none}
+.logo img{width:30px;height:30px;border-radius:8px}
+.bar{display:flex;gap:4px;width:min(240px,40vw)}
+.bar i{flex:1;height:3px;border-radius:2px;background:#dcdee2;transition:background-color .3s}
+.bar i.on{background:var(--ink)}
+.go-s{justify-self:end;display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:18px;background:var(--blue);color:#fff;font-weight:700;font-size:14px;text-decoration:none;transition:scale .16s var(--out)}
+.go-s:active{scale:.96}
 
-.sec{position:relative;overflow:hidden}
-.in{position:relative;max-width:1440px;margin:0 auto}
-.txt{padding:64px 24px 0}
-.txt>*+*{margin-top:18px}
-.vis{position:relative;width:390px;margin:0 auto;left:calc(min(0px,(100vw - 390px)/2))}
-.gray{background:var(--soft)}
-.stats{display:flex;flex-wrap:wrap;gap:14px 24px}
-.stats div{display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.4;color:var(--sub)}
-.stats i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--ink)}
-.stats strong{display:block;font-size:20px;line-height:1.3;color:var(--ink)}
-ol{list-style:none;counter-reset:n;color:var(--sub)}
-li{counter-increment:n;padding:5px 0}
-li::before{content:counter(n);margin-right:12px;font-weight:700;color:var(--blue)}
-.chips{display:flex;gap:6px;margin:6px 0}
-.chips>span{padding:2px 14px;border-radius:99px;background:var(--blue-soft);color:var(--blue);font-size:24px}
-.v1{height:450px}.v1 .phone{--w:250px;left:75px;top:40px;transform:rotate(6deg)}.v1 .card{left:24px;top:270px}
-.v2{height:500px}.v2 .phone{--w:180px;top:90px}.v2 .a{left:4px}.v2 .b{left:204px}.v2 .c{--w:206px;left:92px;top:40px}
-.v3{height:560px}.v3 .a{--w:220px;left:160px;top:24px;opacity:.28}.v3 .b{--w:250px;left:50px;top:54px}.v3 .card{left:76px;top:112px;width:290px;white-space:normal}
-.end{background:linear-gradient(#fff,#dce4ff 55%,#c9d6ff)}
-.v4{height:560px}.v4 .card{left:24px;top:142px}.v4 .old{top:30px;opacity:.5;box-shadow:none}.v4 .doll{position:absolute;left:70px;top:210px;width:250px;height:auto}
-footer{padding:20px 24px 28px;font-size:13px;color:var(--sub);background:#c9d6ff}
+/* 한 화면 = 한 장. 위로 넘기면 다음 장 */
+.pg{position:relative;min-height:100svh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:80px 16px 40px}
+.hd{text-align:center;max-width:22em}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:1.28;text-wrap:balance}
+h1{font-size:30px}h2{font-size:26px}
+h1 em,h2 em{font-style:normal;color:var(--blue)}
+.hd p{margin-top:10px;color:var(--sub);font-size:16px}
+.js .pg .stage{opacity:0;translate:0 24px;transition:opacity .5s var(--out),translate .6s var(--out)}
+.js .pg.on .stage{opacity:1;translate:0 0}
+.js .pg.on .stage+.stage{transition-delay:.08s}
 
-@media(max-width:359px){.vis,.hold{zoom:.82}.vis{left:0}}
-@media(min-width:960px){
-:root{--k:min(1px,100vw/1440)}
-h1{font-size:calc(72*var(--k))}h2{font-size:calc(46*var(--k))}p,li{font-size:max(16px,calc(20*var(--k)))}
-.logo{top:32px;left:calc(80*var(--k));font-size:24px}.logo img{width:40px;height:40px}
-.hero{padding-top:104px}.icon{width:108px;height:108px;border-radius:27px;margin-bottom:28px}.hero>p{margin:26px 0}
-.langs{gap:8px;margin-top:26px;font-size:18px}.langs svg{width:36px;height:36px}
-.hold{--w:calc(360*var(--k));height:calc(var(--w)*2.61);margin-top:calc(var(--w)*-.02)}
-.card{padding:22px 28px;border-radius:26px}.card span{font-size:15px}.card b{font-size:calc(30*var(--k))}.card p{font-size:max(15px,calc(18*var(--k)))}
-.mean b{font-size:calc(34*var(--k))}.mean strong{font-size:20px}
-.h-en{left:calc(290*var(--k));top:calc(var(--w)*1.656)}
-.h-ja{display:block;left:auto;right:calc(324*var(--k));top:calc(var(--w)*1.906);text-align:left}
-.in{display:grid;grid-template-columns:1fr 1fr;align-items:center;height:calc(832*var(--k));min-height:560px}
-.txt{padding:0 0 0 calc(120*var(--k))}.txt>*+*{margin-top:calc(28*var(--k))}
-.flip .txt{order:2;padding-left:calc(100*var(--k))}
-.vis{left:0;width:100%;height:100%!important}
-.stats{gap:16px calc(44*var(--k))}.stats div{font-size:16px}.stats i{width:54px;height:54px}.stats strong{font-size:calc(26*var(--k))}
-.chips{gap:12px;margin:10px 0}.chips>span{padding:4px calc(21*var(--k));font-size:calc(38*var(--k))}
-.v1 .phone{--w:calc(400*var(--k));left:calc(90*var(--k));top:calc(80*var(--k));transform:rotate(8deg)}.v1 .card{left:calc(-30*var(--k));top:calc(490*var(--k))}
-.v2 .phone{--w:calc(300*var(--k));top:calc(220*var(--k))}.v2 .a{left:calc(60*var(--k))}.v2 .b{left:calc(460*var(--k))}.v2 .c{--w:calc(330*var(--k));left:calc(245*var(--k));top:calc(150*var(--k))}
-.v3 .a{--w:calc(330*var(--k));left:calc(260*var(--k));top:calc(110*var(--k))}.v3 .b{--w:calc(390*var(--k));left:calc(40*var(--k));top:calc(150*var(--k))}.v3 .card{left:calc(180*var(--k));top:calc(256*var(--k));width:calc(436*var(--k))}.v3 .card b{font-size:calc(26*var(--k))}
-.v4 .card{left:calc(120*var(--k));top:calc(250*var(--k))}.v4 .old{top:calc(100*var(--k));transform:scale(.8);transform-origin:0 0}.v4 .doll{left:calc(200*var(--k));top:calc(385*var(--k));width:calc(440*var(--k))}
-footer{padding:20px calc(80*var(--k)) 28px}
+/* 앱 둘러보기 카드 */
+.cd{position:relative;width:min(380px,100%);padding:18px 20px 22px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);text-align:left;overflow:hidden}
+.band{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:30px;font-size:14px;font-weight:500;color:var(--muted)}
+.band b{margin-right:8px;color:var(--ink);font:700 13px var(--latin)}
+.spd{display:flex;align-items:center;gap:6px}
+.seg{display:flex;padding:2px;border-radius:9px;background:var(--soft)}
+.seg button{min-width:36px;height:26px;padding:0 6px;border-radius:7px;font:600 12px var(--latin);color:var(--muted)}
+.seg button[aria-pressed=true]{background:var(--blue-soft);color:var(--blue)}
+.say{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;color:var(--ink)}
+.say.now{color:var(--blue)}
+.ws{display:flex;flex-wrap:wrap;gap:8px 6px;margin-top:26px}
+.w{display:inline-flex;align-items:center;min-height:40px;padding:3px 10px;border-radius:12px;background:var(--soft);font-weight:700;font-size:23px;line-height:1.3;letter-spacing:-.015em}
+.w.key{position:relative;padding:3px 13px;background:var(--blue-soft);color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue);transition:scale .16s var(--out)}
+.w.key:active{scale:.96}
+.tr{margin-top:12px;font-size:16px;color:var(--sub)}
+.tr b{font-weight:500;color:var(--blue)}
+.tip{margin-top:12px;padding:13px 15px;border-radius:12px;background:#f3f9ff;font-size:13.5px;line-height:1.6}
+.tip b{display:block;margin-bottom:4px;font-weight:700}
+/* 처음 한 번 '여기를 눌러 보세요' 말풍선 (앱 그대로) */
+.hint{position:absolute;left:50%;bottom:calc(100% + 9px);translate:-50% 0;padding:6px 11px;border-radius:9px;background:var(--blue);color:#fff;font:700 12px var(--ui);white-space:nowrap;pointer-events:none;animation:bob 1.6s ease-in-out 4}
+.hint::after{content:"";position:absolute;left:50%;top:100%;margin-left:-5px;border:5px solid transparent;border-top-color:var(--blue)}
+@keyframes bob{50%{translate:-50% -4px}}
+/* 표현을 누르면 아래에서 올라오는 뜻 시트 */
+.sheet{position:absolute;inset:auto 0 0;padding:22px 20px 20px;border-radius:20px 20px 0 0;background:var(--card);box-shadow:0 -10px 30px rgba(26,31,51,.12);translate:0 105%;transition:translate .42s var(--out);visibility:hidden}
+.sheet.open{translate:0 0;visibility:visible}
+.sheet::before{content:"";position:absolute;top:8px;left:50%;width:36px;height:4px;margin-left:-18px;border-radius:2px;background:#dcdee2}
+.sh-h{display:flex;align-items:center;gap:8px}
+.sh-h b{font-size:26px;font-weight:700;letter-spacing:-.02em}
+.sheet p{margin-top:4px;font-size:16px;color:var(--sub)}
+.sh-x{margin-top:16px;width:100%;height:44px;border-radius:12px;background:var(--soft);font-weight:600;font-size:15px}
+.note{font-size:13px;color:var(--muted);text-align:center}
+.cta{display:flex;flex-direction:column;align-items:center;gap:10px}
+.go{display:inline-flex;align-items:center;justify-content:center;width:min(340px,100%);height:54px;border-radius:27px;background:var(--blue);color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 8px 20px -6px rgba(0,132,254,.5);transition:scale .16s var(--out),background-color .15s}
+.go:active{scale:.97}
+@media(hover:hover){.go:hover,.go-s:hover{background:#0070d9}}
+.more{display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:13px;text-decoration:none}
+.more svg{width:20px;height:20px;animation:up 1.8s var(--out) 3}
+@keyframes up{0%,40%{translate:0 4px;opacity:.4}70%{translate:0 -3px;opacity:1}100%{translate:0 0}}
+
+/* 넘기기 체험: 카드 묶음 */
+.deck{position:relative;width:min(380px,100%);height:330px;touch-action:none;user-select:none;-webkit-user-select:none}
+.deck .cd{position:absolute;inset:0;height:100%;transition:translate .5s var(--out),opacity .35s,scale .5s var(--out)}
+.deck .cd.drag{transition:none}
+.deck .cd.wait{translate:0 32%;opacity:0;scale:.98}
+.deck .cd.gone{translate:0 -46%;opacity:0;scale:.96;pointer-events:none}
+.deck .cd.now>*{animation:rise .42s var(--out) both}
+.deck .cd.now>:nth-child(2){animation-delay:.05s}.deck .cd.now>:nth-child(3){animation-delay:.1s}.deck .cd.now>:nth-child(4){animation-delay:.15s}.deck .cd.now>:nth-child(n+5){animation-delay:.22s}
+@keyframes rise{from{opacity:0;translate:0 18px}}
+.dk-ctl{display:flex;align-items:center;gap:14px;font:600 14px var(--latin);color:var(--muted)}
+.next{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 18px;border-radius:22px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);color:var(--ink);font:700 15px var(--ui);transition:scale .16s var(--out)}
+.next:active{scale:.96}
+.next svg{width:18px;height:18px}
+
+/* 퀴즈 카드 (앱 그대로) */
+.ask{margin-top:24px;font-size:13px;font-weight:700;color:var(--qz)}
+.qz .ws{margin-top:10px}
+.blank{min-width:110px;border:2px dashed var(--qz);background:var(--card);color:transparent;transition:background-color .2s,color .2s,border-color .2s}
+.res{display:none;align-items:center;gap:9px;width:max-content;margin-top:20px;padding:5px 14px 5px 5px;border-radius:99px;font-size:15px;font-weight:700}
+.res i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff}.res svg{width:14px;height:14px;stroke-width:3}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.opts button{min-height:44px;padding:0 16px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);font:700 16px var(--latin);transition:scale .12s ease-out}
+.opts button:active:not(:disabled){scale:.97}
+.opts button:disabled{cursor:default}
+.qz.done .ask{display:none}.qz.done .res{display:flex;animation:pop .45s var(--spring)}
+.qz.ok .res{background:#e4f5ec;color:#1d8a55}.qz.ok .res i{background:#1d8a55}
+.qz.no .res{background:#fdece2;color:#c4561f}.qz.no .res i{background:#c4561f}
+.qz.done .blank{border-color:transparent;background:var(--ok-soft);color:var(--ok);animation:pop .35s var(--spring)}
+.opts .ok{border:2px solid var(--ok);background:var(--ok-soft);color:#1d8a55}
+.opts .no{border:2px solid var(--no);background:var(--no-soft);color:#c4561f;text-decoration:line-through;text-decoration-thickness:2px}
+.opts .dim{color:var(--muted);opacity:.6}
+.again{margin-top:14px;font-size:14px;font-weight:600;color:var(--blue);display:none}
+.qz.done .again{display:inline-block}
+@keyframes pop{from{opacity:0;scale:.6}}
+
+/* AI 채팅 */
+.chat{width:min(380px,100%);border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;text-align:left}
+.ch-top{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.ch-top img{width:36px;height:36px;border-radius:50%;object-fit:cover;background:var(--soft)}
+.ch-top b{display:block;font-size:15px}.ch-top span{display:block;font-size:12px;color:var(--muted)}
+.ch-body{display:flex;flex-direction:column;gap:10px;min-height:300px;padding:16px}
+.msg{max-width:84%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45}
+.msg small{display:block;margin-top:3px;font:400 12.5px var(--ui);color:var(--muted)}
+.ai{align-self:flex-start;background:var(--bg);border-top-left-radius:6px}
+.me{align-self:flex-end;background:var(--blue);color:#fff;border-top-right-radius:6px}
+.me small{color:rgba(255,255,255,.8)}
+.fix{align-self:flex-end;max-width:84%;padding:10px 14px;border-radius:14px;background:var(--blue-soft);font-size:13px;color:var(--sub)}
+.fix b{display:block;margin-top:2px;font:700 15px var(--latin);color:var(--blue)}
+.typing{display:flex;gap:4px;align-self:flex-start;padding:14px;border-radius:18px;border-top-left-radius:6px;background:var(--bg)}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9aa0a8;animation:dot 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{opacity:.35;translate:0 0}30%{opacity:1;translate:0 -3px}}
+.ch-body>*{animation:rise .35s var(--out) both}
+.js .ch-body>[hidden]{display:none}
+.replay{font-size:14px;font-weight:600;color:var(--blue)}
+
+/* 두 번 톡 저장 */
+.sv{cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;padding-bottom:62px}
+.mark{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:38px;height:38px;color:var(--muted)}
+.sv.saved .mark{color:var(--blue)}.sv.saved .mark svg{fill:currentColor;animation:pop .35s var(--spring)}
+.toast{position:fixed;left:50%;bottom:28px;z-index:11;translate:-50% 20px;padding:12px 18px;border-radius:14px;background:var(--ink);color:#fff;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,translate .35s var(--out)}
+.toast.show{opacity:1;translate:-50% 0}
+
+/* 마지막 장 */
+.langs{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:min(380px,100%);margin:0;padding:0;list-style:none}
+.langs li{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;padding:11px 12px;border-radius:14px;background:rgba(255,255,255,.6);text-align:left}
+.langs i{grid-row:span 2;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--soft);font:700 11px var(--latin);font-style:normal;color:var(--sub)}
+.langs b{font-size:15px;font-weight:700;line-height:1.25}
+.langs span{font-size:12px;color:var(--muted);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.end .go{width:min(340px,100%)}
+footer{position:absolute;bottom:18px;font-size:12px;color:var(--muted)}
+
+@media(max-width:520px){.top{grid-template-columns:auto 1fr auto;padding:0 14px}.logo span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.bar{width:auto}}
+@media(min-width:768px){
+  .top{padding:0 32px}
+  h1{font-size:40px}h2{font-size:36px}.hd p{font-size:17px}
+  .pg{gap:20px;padding:68px 16px 44px}
+  #p1{gap:16px}#p1 .ws{margin-top:18px}
+  .cd,.deck,.chat{width:400px}
 }
+@media(max-height:720px) and (max-width:767px){.pg{gap:16px;padding-top:72px}h1{font-size:26px}h2{font-size:23px}.ws{margin-top:18px}.w{font-size:21px;min-height:36px}.deck{height:300px}.ch-body{min-height:260px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header class="logo"><img src="/apple-touch-icon.png" width="40" height="40" alt="">Langshorts</header>
+<header class="top">
+  <a class="logo" href="/"><img src="/apple-touch-icon.png" width="30" height="30" alt=""><span>Langshorts</span></a>
+  <div class="bar" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+  <a class="go-s" href="/app/">시작하기</a>
+</header>
 <main>
-<section class="hero">
-  <img class="icon" src="/apple-touch-icon.png" width="108" height="108" alt="">
-  <h1>단어는 아는데<br><em>말이 안 나오나요?</em></h1>
-  <p>식당, 여행, 회사에서 바로 쓰는 문장을<br>한 장씩 넘기며 듣고 외우세요.</p>
-  <a class="btn" href="/app/">무료로 시작하기</a>
-  <div class="langs"><svg viewBox="0 0 36 36" role="img" aria-label="영어"><rect x="0" y="0" width="36" height="36" fill="#fff"/><rect x="0" y="0.0" width="36" height="2.9" fill="#b22234"/><rect x="0" y="5.54" width="36" height="2.9" fill="#b22234"/><rect x="0" y="11.08" width="36" height="2.9" fill="#b22234"/><rect x="0" y="16.62" width="36" height="2.9" fill="#b22234"/><rect x="0" y="22.15" width="36" height="2.9" fill="#b22234"/><rect x="0" y="27.69" width="36" height="2.9" fill="#b22234"/><rect x="0" y="33.23" width="36" height="2.9" fill="#b22234"/><rect x="0" y="0" width="20" height="19.4" fill="#3c3b6e"/><polygon points="5.0,2.9 5.4,4.0 6.5,4.0 5.6,4.7 5.9,5.8 5.0,5.1 4.1,5.8 4.4,4.7 3.5,4.0 4.6,4.0" fill="#fff"/><polygon points="5.0,8.1 5.4,9.2 6.5,9.2 5.6,9.9 5.9,11.0 5.0,10.3 4.1,11.0 4.4,9.9 3.5,9.2 4.6,9.2" fill="#fff"/><polygon points="5.0,13.4 5.4,14.5 6.5,14.5 5.6,15.2 5.9,16.3 5.0,15.6 4.1,16.3 4.4,15.2 3.5,14.5 4.6,14.5" fill="#fff"/><polygon points="10.0,2.9 10.4,4.0 11.5,4.0 10.6,4.7 10.9,5.8 10.0,5.1 9.1,5.8 9.4,4.7 8.5,4.0 9.6,4.0" fill="#fff"/><polygon points="10.0,8.1 10.4,9.2 11.5,9.2 10.6,9.9 10.9,11.0 10.0,10.3 9.1,11.0 9.4,9.9 8.5,9.2 9.6,9.2" fill="#fff"/><polygon points="10.0,13.4 10.4,14.5 11.5,14.5 10.6,15.2 10.9,16.3 10.0,15.6 9.1,16.3 9.4,15.2 8.5,14.5 9.6,14.5" fill="#fff"/><polygon points="15.0,2.9 15.4,4.0 16.5,4.0 15.6,4.7 15.9,5.8 15.0,5.1 14.1,5.8 14.4,4.7 13.5,4.0 14.6,4.0" fill="#fff"/><polygon points="15.0,8.1 15.4,9.2 16.5,9.2 15.6,9.9 15.9,11.0 15.0,10.3 14.1,11.0 14.4,9.9 13.5,9.2 14.6,9.2" fill="#fff"/><polygon points="15.0,13.4 15.4,14.5 16.5,14.5 15.6,15.2 15.9,16.3 15.0,15.6 14.1,16.3 14.4,15.2 13.5,14.5 14.6,14.5" fill="#fff"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="일본어"><rect x="0" y="0" width="36" height="36" fill="#fff"/><circle cx="18" cy="18" r="7.6" fill="#bc002d"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="중국어"><rect x="0" y="0" width="36" height="36" fill="#de2910"/><polygon points="11.5,6.6 12.8,10.3 16.6,10.3 13.6,12.7 14.7,16.4 11.5,14.2 8.3,16.4 9.4,12.7 6.4,10.3 10.2,10.3" fill="#ffde00"/><polygon points="20.0,4.0 20.4,5.2 21.7,5.2 20.7,6.0 21.1,7.3 20.0,6.5 18.9,7.3 19.3,6.0 18.3,5.2 19.6,5.2" fill="#ffde00"/><polygon points="23.8,8.6 24.2,9.8 25.5,9.8 24.5,10.6 24.9,11.9 23.8,11.1 22.7,11.9 23.1,10.6 22.1,9.8 23.4,9.8" fill="#ffde00"/><polygon points="23.8,14.7 24.2,15.9 25.5,15.9 24.5,16.7 24.9,18.0 23.8,17.2 22.7,18.0 23.1,16.7 22.1,15.9 23.4,15.9" fill="#ffde00"/><polygon points="20.0,19.4 20.4,20.6 21.7,20.6 20.7,21.4 21.1,22.7 20.0,21.9 18.9,22.7 19.3,21.4 18.3,20.6 19.6,20.6" fill="#ffde00"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="스페인어"><rect x="0" y="0" width="36" height="36" fill="#aa151b"/><rect x="0" y="9.7" width="36" height="16.6" fill="#f1bf00"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="인도네시아어"><rect x="0" y="0" width="36" height="36" fill="#fff"/><rect x="0" y="0" width="36" height="18" fill="#ce1126"/></svg><svg viewBox="0 0 36 36" role="img" aria-label="베트남어"><rect x="0" y="0" width="36" height="36" fill="#da251d"/><polygon points="18.0,9.6 20.1,15.7 26.6,15.8 21.4,19.7 23.3,25.9 18.0,22.2 12.7,25.9 14.6,19.7 9.4,15.8 15.9,15.7" fill="#ffcd00"/></svg><span>6개 언어</span></div>
-  <div class="hold">
-    <img class="doll" src="/home/doll.webp" width="1024" height="1536" alt="폰을 들고 있는 파란 털인형">
-    <div class="phone "><img src="/home/feed.webp" width="780" height="1688" alt="문장 카드를 넘겨 보는 앱 화면"></div>
-    <img class="paw" src="/home/paw0.webp" width="283" height="155" alt=""><img class="paw r" src="/home/paw1.webp" width="284" height="155" alt="">
-    <div class="card h-ja"><span>일본어</span><b lang="ja">二人です。</b><p>두 명이에요.</p></div>
-    <div class="card h-en"><span>카페·식당</span><b lang="en">I'd like a table for two.</b><p>두 명 자리 부탁해요.</p></div>
-  </div>
+
+<section class="pg on" id="p1" aria-labelledby="h1">
+  <div class="hd stage"><h1 id="h1">단어는 아는데<br><em>말이 안 나오죠?</em></h1>
+    <p>식당, 여행, 회사에서 바로 쓰는 문장을<br>한 장씩 넘기며 듣고 외워요.</p></div>
+  <article class="cd stage" id="c1">
+    <div class="band"><span><b>EN</b>🏠 일상</span>
+      <span class="spd"><span class="seg" role="group" aria-label="듣기 속도"><button aria-pressed="true" data-r="1">1×</button><button aria-pressed="false" data-r=".8">0.8×</button><button aria-pressed="false" data-r=".6">0.6×</button></span>
+      <button class="say" aria-label="문장 듣기" data-say="I'm running late, be there in ten."><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button></span></div>
+    <div class="ws" lang="en"><span class="w">I'm</span><button class="w key" aria-haspopup="dialog" aria-controls="sh1">running late,<span class="hint" lang="ko">여기를 눌러 보세요</span></button><span class="w">be</span><span class="w">there</span><span class="w">in</span><span class="w">ten.</span></div>
+    <p class="tr">좀 <b>늦어</b>, 10분 안에 갈게.</p>
+    <p class="tip"><b>💡 늦을 때 쓰는 대표 표현</b>I'm late는 이미 늦어 도착했을 때, running late는 가는 중에 늦어지고 있을 때 써요.</p>
+    <div class="sheet" id="sh1" role="dialog" aria-label="running late 뜻">
+      <div class="sh-h"><b lang="en">running late</b><button class="say" aria-label="표현 듣기" data-say="running late"><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button></div>
+      <p>예정보다 늦어지고 있다</p>
+      <button class="sh-x">닫기</button>
+    </div>
+  </article>
+  <div class="cta stage"><a class="go" href="/app/">무료로 시작하기</a><p class="note">설치도 가입도 없이 바로 열려요</p></div>
+  <a class="more" href="#p2"><svg class="i" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg>위로 넘겨 보세요</a>
 </section>
-<section class="sec"><div class="in">
-  <div class="txt"><h2>모르는 단어는<br><em>누르면 바로</em> 풀려요</h2>
-    <div class="stats"><div><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9h8M8 13h5"/></svg></i><span>언어마다<strong>1,000문장</strong></span></div>
-    <div><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></i><span>듣는 속도<strong>보통·느리게</strong></span></div></div>
-    <p>뜻은 물론이고, 왜 이렇게 말하는지도<br>그 자리에서 알려 줘요.</p></div>
-  <div class="vis v1"><div class="phone "><img src="/home/feed.webp" width="780" height="1688" alt="단어를 눌러 뜻을 보는 화면" loading=lazy></div>
-    <div class="card mean"><b lang="en">like</b><strong>~을 원하다</strong><p>I want보다 부드러워요.<br>식당 예약에 써요.</p></div></div>
-</div></section>
-<section class="sec gray"><div class="in flip">
-  <div class="txt"><h2>한 번에 <em>열 문장</em>만<br>끝내요</h2>
-    <ol><li>먼저 듣고 따라 말해요</li><li>빈칸을 직접 채워 봐요</li><li>틀린 것은 다시 나와요</li></ol></div>
-  <div class="vis v2"><div class="phone a"><img src="/home/feed.webp" width="780" height="1688" alt="문장 카드 화면" loading=lazy></div><div class="phone b"><img src="/home/quiz.webp" width="780" height="1688" alt="단어 뜻 고르기 화면" loading=lazy></div><div class="phone c"><img src="/home/blank.webp" width="780" height="1688" alt="빈칸 채우기 화면" loading=lazy></div></div>
-</div></section>
-<section class="sec"><div class="in">
-  <div class="txt"><h2>AI 친구와<span class="chips"><span>주문하기</span><span>길 묻기</span></span>미리 연습해요</h2>
-    <p>상대가 먼저 말을 걸어요.<br>말이 막히면 글로 써도 괜찮아요.</p></div>
-  <div class="vis v3"><div class="phone a"><img src="/home/feed.webp" width="780" height="1688" alt="" loading=lazy></div><div class="phone b"><img src="/home/people.webp" width="780" height="1688" alt="AI 채팅 상대를 고르는 화면" loading=lazy></div>
-    <div class="card "><span>Carlos · 식당 직원</span><b lang="en">Welcome to Abuela's! Table for two tonight?</b><p>어서 오세요! 두 분이세요?</p></div></div>
-</div></section>
-<section class="sec end"><div class="in flip">
-  <div class="txt"><h2>오늘 저녁에 쓸<br><em>한 문장</em>부터 시작해요</h2><p>설치 없이 바로 열려요.</p><a class="btn" href="/app/">무료로 시작하기</a></div>
-  <div class="vis v4"><div class="card old"><span>카페·식당</span><b lang="en">Can I get this to go?</b><p>이거 포장해 주실 수 있나요?</p></div>
-    <img class="doll" src="/home/doll.webp" width="1024" height="1536" alt="" loading="lazy">
-    <div class="card "><span>카페·식당</span><b lang="en">Could I have the check, please?</b><p>계산서 좀 주시겠어요?</p></div></div>
-</div></section>
+
+<section class="pg" id="p2" aria-labelledby="h2a">
+  <div class="hd stage"><h2 id="h2a">위로 넘기면<br><em>다음 문장</em>이에요</h2>
+    <p>문장마다 언제 쓰는지 짧은 팁이 붙어 있어요.</p></div>
+  <div class="deck stage" aria-live="polite">
+    <article class="cd now"><div class="band"><span><b>EN</b>☕ 카페·식당</span></div>
+      <div class="ws" lang="en"><span class="w">Could I have</span><span class="w key">the check,</span><span class="w">please?</span></div>
+      <p class="tr">계산서 좀 주시겠어요?</p>
+      <p class="tip"><b>💡 미국은 check, 영국은 bill</b>보통 손님이 요청해야 가져다줘요.</p></article>
+    <article class="cd wait"><div class="band"><span><b>JA</b>☕ 카페·식당</span></div>
+      <div class="ws" lang="ja"><span class="w key">二人</span><span class="w">です。</span></div>
+      <p class="tr">두 명이에요.</p>
+      <p class="tip"><b>💡 二人です</b>식당에서 인원을 말해요. 일본어는 '두 명'을 二人(ふたり)라고 불러요.</p></article>
+    <article class="cd wait"><div class="band"><span><b>ZH</b>☕ 카페·식당</span></div>
+      <div class="ws" lang="zh"><span class="w">可以</span><span class="w key">打包</span><span class="w">吗？</span></div>
+      <p class="tr">포장 되나요?</p>
+      <p class="tip"><b>💡 打包 = 포장, 남은 음식 싸기</b>테이크아웃뿐 아니라 먹다 남은 음식을 싸 갈 때도 打包라고 해요.</p></article>
+    <article class="cd wait"><div class="band"><span><b>EN</b>☕ 카페·식당</span></div>
+      <div class="ws" lang="en"><span class="w">For</span><span class="w key">here</span><span class="w">or</span><span class="w">to go?</span></div>
+      <p class="tr">드시고 가세요, 가져가세요?</p>
+      <p class="tip"><b>💡 매장 식사냐 포장이냐 묻는 말</b>먹고 가면 For here, 포장은 To go라고 답해요.</p></article>
+  </div>
+  <div class="dk-ctl stage"><button class="next"><svg class="i" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg>다음 문장</button><span class="cnt">1 / 4</span></div>
+</section>
+
+<section class="pg" id="p3" aria-labelledby="h2b">
+  <div class="hd stage"><h2 id="h2b">다섯 장마다<br><em>퀴즈</em>가 나와요</h2>
+    <p>방금 본 문장이에요. 빈칸을 채워 보세요.</p></div>
+  <article class="cd qz stage"><div class="band"><span><b>EN</b>🏠 일상</span></div>
+    <p class="ask">빈칸에 들어갈 말은?</p><p class="res"><i aria-hidden="true"></i><span></span></p>
+    <div class="ws" lang="en"><span class="w">I'm</span><span class="w blank">running late,</span><span class="w">be</span><span class="w">there</span><span class="w">in</span><span class="w">ten.</span></div>
+    <p class="tr">좀 늦어, 10분 안에 갈게.</p>
+    <div class="opts" lang="en"><button>got butterflies</button><button data-a>running late</button><button>breaks my heart</button><button>so over</button></div>
+    <button class="again">다시 풀기</button>
+  </article>
+</section>
+
+<section class="pg" id="p4" aria-labelledby="h2c">
+  <div class="hd stage"><h2 id="h2c">틀려도 괜찮아요<br><em>바로 고쳐 줘요</em></h2>
+    <p>AI 채팅에서 하고 싶은 말을 써 보세요.<br>한국어로 써도 영어로 바꿔 줘요.</p></div>
+  <div class="chat stage">
+    <div class="ch-top"><img src="/app/people/p-jake.webp" width="36" height="36" alt=""><div><b>Jake</b><span>바리스타 · 카페에서 주문하기</span></div></div>
+    <div class="ch-body" aria-live="polite">
+      <p class="msg ai" lang="en">Hi! What can I get started for you?<small lang="ko">안녕하세요! 뭐 드릴까요?</small></p>
+      <p class="msg me" lang="en" hidden>I want ice americano.</p>
+      <p class="fix" hidden>이렇게 말하면 더 자연스러워요<b>Can I get an iced americano?</b></p>
+      <p class="msg ai" lang="en" hidden>Sure! For here or to go?<small lang="ko">드시고 가세요, 가져가세요?</small></p>
+      <p class="msg me" hidden><span lang="en">To go, please.</span><small>"가져갈게요"를 영어로 바꿨어요</small></p>
+    </div>
+  </div>
+  <button class="replay stage">다시 보기</button>
+</section>
+
+<section class="pg" id="p5" aria-labelledby="h2d">
+  <div class="hd stage"><h2 id="h2d">마음에 든 문장은<br><em>두 번 톡</em></h2>
+    <p>배울래요에 모아 두고 다시 봐요.</p></div>
+  <article class="cd sv stage" tabindex="0" aria-label="두 번 눌러 저장하기">
+    <div class="band"><span><b>EN</b>☕ 카페·식당</span></div>
+    <div class="ws" lang="en"><span class="w">Can</span><span class="w">I</span><span class="w">get</span><span class="w">this</span><span class="w key">to go?</span></div>
+    <p class="tr">이거 포장해 주실 수 있나요?</p>
+    <p class="tip"><b>💡 포장은 take out 대신</b>미국에서는 to go를 가장 자연스럽게 써요.</p>
+    <span class="mark" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg></span>
+  </article>
+  <p class="note stage">카드를 두 번 눌러 보세요</p>
+</section>
+
+<section class="pg end" id="p6" aria-labelledby="h2e">
+  <div class="hd stage"><h2 id="h2e">오늘 저녁에 쓸<br><em>한 문장</em>부터 시작해요</h2><p>여섯 개 언어 중 원하는 만큼 골라 배워요.</p></div>
+  <ul class="langs stage" aria-label="배울 수 있는 언어">
+    <li><i>EN</i><b>영어</b><span lang="en">English</span></li><li><i>JA</i><b>일본어</b><span lang="ja">日本語</span></li>
+    <li><i>ZH</i><b>중국어</b><span lang="zh">中文</span></li><li><i>ES</i><b>스페인어</b><span lang="es">Español</span></li>
+    <li><i>ID</i><b>인도네시아어</b><span>Bahasa Indonesia</span></li><li><i>VI</i><b>베트남어</b><span>Tiếng Việt</span></li></ul>
+  <div class="cta stage"><a class="go" href="/app/">무료로 시작하기</a><p class="note">설치도 가입도 없이 바로 열려요</p></div>
+  <footer>© 2026 Langshorts</footer>
+</section>
 </main>
-<footer>© 2026 Langshorts</footer>
+<div class="toast" role="status">배울래요에 저장했어요</div>
+
+<script>
+// 지금 보이는 장: 위 막대 칸 채우기 + 들어올 때 모션
+const pages=[...document.querySelectorAll('.pg')],segs=document.querySelectorAll('.bar i');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const i=pages.indexOf(e.target);e.target.classList.add('on');segs.forEach((s,k)=>s.classList.toggle('on',k<=i));e.target.dispatchEvent(new Event('enter'))}),{threshold:.55});
+pages.forEach(p=>io.observe(p));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+</script>
+<script>
+// 1장: 듣기(기기 음성), 속도, 표현 누르면 뜻 시트
+(()=>{
+  const c=document.getElementById('c1'),sheet=c.querySelector('.sheet'),key=c.querySelector('.key');let rate=1;
+  c.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{rate=+b.dataset.r;c.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>{
+    if(!('speechSynthesis' in window))return;
+    speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(b.dataset.say);u.lang='en-US';u.rate=rate;
+    b.classList.add('now');u.onend=u.onerror=()=>b.classList.remove('now');speechSynthesis.speak(u)});
+  key.onclick=()=>{key.querySelector('.hint')?.remove();sheet.classList.add('open');sheet.querySelector('.sh-x').focus({preventScroll:true})};
+  sheet.querySelector('.sh-x').onclick=()=>{sheet.classList.remove('open');key.focus({preventScroll:true})};
+})();
+</script>
+<script>
+// 2장: 카드를 위로 밀거나 '다음 문장'을 누르면 넘어가요. 마지막 장 다음엔 처음으로
+(()=>{
+  const deck=document.querySelector('.deck'),cards=[...deck.children],cnt=document.querySelector('.cnt');let i=0,y0=null,dy=0;
+  const go=()=>{const a=cards[i];i=(i+1)%cards.length;const b=cards[i];
+    a.classList.remove('now','drag');a.style.translate='';a.classList.add('gone');
+    b.classList.remove('gone','wait');b.classList.add('now');cnt.textContent=`${i+1} / ${cards.length}`;
+    setTimeout(()=>{a.classList.remove('gone');a.classList.add('wait')},500)};
+  const back=()=>{const a=cards[i];i--;const b=cards[i];a.classList.remove('now');a.classList.add('wait');b.classList.remove('wait','gone');b.classList.add('now');cnt.textContent=`${i+1} / ${cards.length}`};
+  document.querySelector('.next').onclick=go;
+  deck.addEventListener('pointerdown',e=>{y0=e.clientY;dy=0;deck.setPointerCapture(e.pointerId);cards[i].classList.add('drag')});
+  deck.addEventListener('pointermove',e=>{if(y0===null)return;dy=e.clientY-y0;cards[i].style.translate=`0 ${Math.min(0,dy)*.8}px`});
+  const end=()=>{if(y0===null)return;y0=null;const c=cards[i];c.classList.remove('drag');c.style.translate='';
+    if(dy<-50){if(i===cards.length-1)document.getElementById('p3').scrollIntoView();else go()}
+    else if(dy>50&&i===0)document.getElementById('p1').scrollIntoView();
+    else if(dy>50)back()};
+  deck.addEventListener('pointerup',end);deck.addEventListener('pointercancel',end);
+})();
+</script>
+<script>
+// 3장: 퀴즈
+(()=>{
+  const q=document.querySelector('.qz'),bs=[...q.querySelectorAll('.opts button')],res=q.querySelector('.res');
+  bs.forEach(b=>b.onclick=()=>{const ok='a' in b.dataset;
+    q.classList.add('done',ok?'ok':'no');res.querySelector('i').innerHTML=ok?'<svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>':'<svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>';res.querySelector('span').textContent=ok?'정답이에요':'아깝게 틀렸어요';
+    bs.forEach(x=>{x.disabled=true;x.className='a' in x.dataset?'ok':x===b?'no':'dim'})});
+  q.querySelector('.again').onclick=()=>{q.classList.remove('done','ok','no');bs.forEach(x=>{x.disabled=false;x.className=''});bs[0].focus()};
+})();
+</script>
+<script>
+// 4장: 채팅이 한 줄씩 나와요 (사이사이 입력 중 점)
+(()=>{
+  const pg=document.getElementById('p4'),body=pg.querySelector('.ch-body'),steps=[...body.children].slice(1);let t=[],played=false;
+  const play=()=>{t.forEach(clearTimeout);t=[];body.querySelector('.typing')?.remove();steps.forEach(s=>s.hidden=true);
+    if(reduce){steps.forEach(s=>s.hidden=false);return}
+    let at=500;steps.forEach(s=>{const ai=s.classList.contains('ai');
+      if(ai){t.push(setTimeout(()=>{const d=document.createElement('p');d.className='typing';d.innerHTML='<i></i><i></i><i></i>';body.insertBefore(d,s)},at));at+=1100}
+      t.push(setTimeout(()=>{body.querySelector('.typing')?.remove();s.hidden=false},at));at+=s.classList.contains('fix')?1300:900})};
+  pg.addEventListener('enter',()=>{if(!played){played=true;play()}});
+  pg.querySelector('.replay').onclick=play;
+})();
+</script>
+<script>
+// 5장: 두 번 눌러 저장
+(()=>{
+  const c=document.querySelector('.sv'),toast=document.querySelector('.toast');let last=0,tt;
+  const save=()=>{c.classList.toggle('saved');toast.textContent=c.classList.contains('saved')?'배울래요에 저장했어요':'저장을 취소했어요';
+    toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),1600)};
+  c.addEventListener('pointerup',()=>{const n=Date.now();if(n-last<350){save();last=0}else last=n});
+  c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();save()}});
+})();
+</script>
 </body>
 </html>

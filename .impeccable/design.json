@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T00:00:00+09:00",
+  "title": "Design System: Langshorts",
+  "extensions": {
+    "colorMeta": {
+      "app-blue": {
+        "role": "primary",
+        "displayName": "App Blue",
+        "cssVar": "--blue",
+        "canonical": "#0084fe",
+        "oklch": "oklch(62.3% 0.205 255.0)",
+        "tonalRamp": [
+          "#00082b",
+          "#00215a",
+          "#003e8f",
+          "#005cc7",
+          "#1b81ee",
+          "#5fa7ff",
+          "#96cdff",
+          "#ccf2ff"
+        ]
+      },
+      "app-blue-pressed": {
+        "role": "primary",
+        "displayName": "App Blue Pressed",
+        "canonical": "#0070d9",
+        "oklch": "oklch(55.3% 0.182 254.9)",
+        "tonalRamp": [
+          "#000927",
+          "#002354",
+          "#004086",
+          "#005fbc",
+          "#3082e2",
+          "#68a8f7",
+          "#9ccdff",
+          "#d0f2ff"
+        ]
+      },
+      "blue-mist": {
+        "role": "primary",
+        "displayName": "Blue Mist",
+        "cssVar": "--blue-soft",
+        "canonical": "#e6f3ff",
+        "oklch": "oklch(95.8% 0.021 245.9)",
+        "tonalRamp": [
+          "#080c0e",
+          "#20262b",
+          "#3b434a",
+          "#58636c",
+          "#79848e",
+          "#9da6ae",
+          "#c3cad1",
+          "#eaeff4"
+        ]
+      },
+      "blue-haze": {
+        "role": "primary",
+        "displayName": "Blue Haze",
+        "cssVar": "--blue-l",
+        "canonical": "#8cc8ff",
+        "oklch": "oklch(81.2% 0.100 247.0)",
+        "tonalRamp": [
+          "#000c1a",
+          "#0a273e",
+          "#1d4567",
+          "#316592",
+          "#5387b6",
+          "#80aad1",
+          "#adcdec",
+          "#dbf2ff"
+        ]
+      },
+      "tip-wash": {
+        "role": "primary",
+        "displayName": "Tip Wash",
+        "canonical": "#f3f9ff",
+        "oklch": "oklch(97.9% 0.010 247.9)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4246",
+          "#5d6266",
+          "#7e8388",
+          "#a1a5aa",
+          "#c6c9cd",
+          "#eceff1"
+        ]
+      },
+      "quiz-violet": {
+        "role": "secondary",
+        "displayName": "Quiz Violet",
+        "cssVar": "--qz",
+        "canonical": "#7c5cf0",
+        "oklch": "oklch(58.8% 0.212 288.0)",
+        "tonalRamp": [
+          "#0c012a",
+          "#261259",
+          "#432a8e",
+          "#6243c6",
+          "#8167ed",
+          "#a193ff",
+          "#c5bdff",
+          "#ebe7ff"
+        ]
+      },
+      "answer-green": {
+        "role": "tertiary",
+        "displayName": "Answer Green",
+        "cssVar": "--ok",
+        "canonical": "#1f9d63",
+        "oklch": "oklch(61.6% 0.137 157.2)",
+        "tonalRamp": [
+          "#001103",
+          "#002f15",
+          "#00512b",
+          "#007543",
+          "#2f9864",
+          "#6cb88c",
+          "#a0d9b6",
+          "#d3fae1"
+        ]
+      },
+      "answer-green-text": {
+        "role": "tertiary",
+        "displayName": "Answer Green Text",
+        "canonical": "#1d8a55",
+        "oklch": "oklch(56.1% 0.125 156.3)",
+        "tonalRamp": [
+          "#001104",
+          "#002f16",
+          "#00502d",
+          "#0e7445",
+          "#3d9665",
+          "#73b78d",
+          "#a4d7b7",
+          "#d6f9e1"
+        ]
+      },
+      "answer-green-wash": {
+        "role": "tertiary",
+        "displayName": "Answer Green Wash",
+        "cssVar": "--ok-soft",
+        "canonical": "#e6f5ed",
+        "oklch": "oklch(95.7% 0.019 162.9)",
+        "tonalRamp": [
+          "#090c0a",
+          "#212724",
+          "#3c4440",
+          "#59645e",
+          "#79867f",
+          "#9ea8a2",
+          "#c3cbc7",
+          "#eaf0ed"
+        ]
+      },
+      "miss-orange": {
+        "role": "tertiary",
+        "displayName": "Miss Orange",
+        "cssVar": "--no",
+        "canonical": "#e4703a",
+        "oklch": "oklch(67.3% 0.159 43.7)",
+        "tonalRamp": [
+          "#1e0100",
+          "#461000",
+          "#722600",
+          "#a13d00",
+          "#c76030",
+          "#e28c67",
+          "#fbb79a",
+          "#ffe2ce"
+        ]
+      },
+      "miss-orange-text": {
+        "role": "tertiary",
+        "displayName": "Miss Orange Text",
+        "canonical": "#c4561f",
+        "oklch": "oklch(58.5% 0.155 43.5)",
+        "tonalRamp": [
+          "#1e0100",
+          "#451100",
+          "#712700",
+          "#a03f06",
+          "#c66234",
+          "#e18d69",
+          "#fab79c",
+          "#ffe3cf"
+        ]
+      },
+      "miss-orange-wash": {
+        "role": "tertiary",
+        "displayName": "Miss Orange Wash",
+        "cssVar": "--no-soft",
+        "canonical": "#fdeee6",
+        "oklch": "oklch(95.9% 0.020 50.2)",
+        "tonalRamp": [
+          "#0e0a08",
+          "#2a2420",
+          "#49403b",
+          "#6a5f58",
+          "#8c8079",
+          "#ada39d",
+          "#cfc7c3",
+          "#f3edea"
+        ]
+      },
+      "app-ground": {
+        "role": "neutral",
+        "displayName": "App Ground",
+        "cssVar": "--bg",
+        "canonical": "#f4f5f7",
+        "oklch": "oklch(97.0% 0.003 264.5)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#414243",
+          "#606163",
+          "#818284",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "card-white": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "cssVar": "--card",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "cssVar": "--ink",
+        "canonical": "#191b1e",
+        "oklch": "oklch(22.1% 0.007 258.4)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808286",
+          "#a3a5a8",
+          "#c8c9cb",
+          "#edeef0"
+        ]
+      },
+      "slate-sub": {
+        "role": "neutral",
+        "displayName": "Slate Sub",
+        "cssVar": "--sub",
+        "canonical": "#55595f",
+        "oklch": "oklch(46.3% 0.011 258.4)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4246",
+          "#5e6167",
+          "#7f8388",
+          "#a2a5aa",
+          "#c7c9cd",
+          "#edeef1"
+        ]
+      },
+      "muted-gray": {
+        "role": "neutral",
+        "displayName": "Muted Gray",
+        "cssVar": "--muted",
+        "canonical": "#6b7077",
+        "oklch": "oklch(54.3% 0.012 256.7)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4247",
+          "#5d6268",
+          "#7e8389",
+          "#a1a5ab",
+          "#c6c9ce",
+          "#eceff2"
+        ]
+      },
+      "track-gray": {
+        "role": "neutral",
+        "displayName": "Track Gray",
+        "canonical": "#dcdee2",
+        "oklch": "oklch(90.0% 0.006 264.5)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#414244",
+          "#606164",
+          "#818286",
+          "#a4a5a8",
+          "#c8c9cb",
+          "#eeeef0"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(31,41,55,.09)",
+        "cssVar": "--line",
+        "oklch": "oklch(27.8% 0.030 256.8)",
+        "tonalRamp": [
+          "#080b10",
+          "#20252d",
+          "#3b434e",
+          "#586271",
+          "#788393",
+          "#9da6b3",
+          "#c2cad4",
+          "#eaeff6"
+        ]
+      },
+      "chip-gray": {
+        "role": "neutral",
+        "displayName": "Chip Gray",
+        "canonical": "rgba(31,41,55,.045)",
+        "cssVar": "--soft",
+        "oklch": "oklch(27.8% 0.030 256.8)",
+        "tonalRamp": [
+          "#080b10",
+          "#20252d",
+          "#3b434e",
+          "#586271",
+          "#788393",
+          "#9da6b3",
+          "#c2cad4",
+          "#eaeff6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "First page headline; 40px from 768px, 26px on short phones."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Later page headlines; 36px from 768px, 23px on short phones."
+      },
+      "sentence": {
+        "displayName": "Sentence",
+        "purpose": "Learned-language word chips, in the system font for that language (ja: Hiragino/Yu Gothic, zh: PingFang/YaHei)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Primary button labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Leads, translations, sheet meaning. Chat text 15px/1.45."
+      },
+      "tip": {
+        "displayName": "Tip",
+        "purpose": "Tip box under each sentence, bold first line."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Category band, notes, quiz prompt, toast (12-14px)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-lift",
+        "value": "1px 1px 2px rgba(26,31,51,.05),5px 8px 24px -8px rgba(26,31,51,.11)",
+        "purpose": "Cards, chat panel, secondary button."
+      },
+      {
+        "name": "sheet-rise",
+        "value": "0 -10px 30px rgba(26,31,51,.12)",
+        "purpose": "Meaning sheet sliding up inside a card."
+      },
+      {
+        "name": "primary-glow",
+        "value": "0 8px 20px -6px rgba(0,132,254,.5)",
+        "purpose": "Large start button only."
+      },
+      {
+        "name": "key-ring",
+        "value": "inset 0 0 0 2px #0084fe",
+        "purpose": "Key-phrase chip ring."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.23,1,.32,1)",
+        "purpose": "Arrivals, sheet, deck, presses (--out)."
+      },
+      {
+        "name": "ease-spring",
+        "value": "cubic-bezier(.3,1.6,.5,1)",
+        "purpose": "Answer feedback and save pop (--spring)."
+      },
+      {
+        "name": "page-arrival",
+        "value": "opacity 0 -> 1, translate 0 24px -> 0; .5s/.6s ease-out; second block +.08s",
+        "purpose": "Blocks of a page when it is 55% visible."
+      },
+      {
+        "name": "rise",
+        "value": "from opacity 0, translate 0 18px; .35-.42s ease-out; stagger .05s",
+        "purpose": "New card contents and chat lines."
+      },
+      {
+        "name": "pop",
+        "value": "from opacity 0, scale .6; .35-.45s ease-spring",
+        "purpose": "Quiz result, filled blank, saved bookmark."
+      },
+      {
+        "name": "press",
+        "value": "scale .96-.97; .16s ease-out",
+        "purpose": "Buttons and key phrase on :active."
+      },
+      {
+        "name": "sheet",
+        "value": "translate 0 105% -> 0; .42s ease-out",
+        "purpose": "Meaning sheet open."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition none",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "max-width: 520px"
+      },
+      {
+        "name": "md",
+        "value": "min-width: 768px"
+      },
+      {
+        "name": "short-phone",
+        "value": "max-height: 720px and max-width: 767px"
+      }
+    ],
+    "notCanonized": [
+      "Quiz options in the correct/wrong state set 16px text in #1f9d63 / #e4703a on their washes (about 3:1); the system records the darker -text shades instead."
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Start button; blue pill with glow.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">무료로 시작하기</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;width:min(340px,100%);height:54px;border-radius:27px;background:var(--blue,#0084fe);color:#fff;font:800 17px \"Pretendard Variable\",Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 20px -6px rgba(0,132,254,.5);transition:scale .16s cubic-bezier(.23,1,.32,1),background-color .15s}.ds-btn-primary:hover{background:#0070d9}.ds-btn-primary:active{scale:.97}.ds-btn-primary:focus-visible{outline:2px solid #0084fe;outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "White pill with line icon, e.g. next sentence.",
+      "html": "<button class=\"ds-btn-secondary\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 15l6-6 6 6\"/></svg>다음 문장</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 18px;border-radius:22px;background:#fff;border:1px solid rgba(31,41,55,.09);box-shadow:1px 1px 2px rgba(26,31,51,.05),5px 8px 24px -8px rgba(26,31,51,.11);color:#191b1e;font:700 15px \"Pretendard Variable\",Pretendard,system-ui,sans-serif;cursor:pointer;transition:scale .16s cubic-bezier(.23,1,.32,1)}.ds-btn-secondary:active{scale:.96}.ds-btn-secondary:focus-visible{outline:2px solid #0084fe;outline-offset:3px}"
+    },
+    {
+      "name": "Sentence Card",
+      "kind": "card",
+      "refersTo": "card-sentence",
+      "description": "The app's feed card: band, word chips with one key phrase, translation, tip.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-band\"><b>EN</b>🏠 일상</div><div class=\"ds-ws\" lang=\"en\"><span class=\"ds-w\">I'm</span><button class=\"ds-w ds-key\">running late,</button><span class=\"ds-w\">be</span><span class=\"ds-w\">there</span><span class=\"ds-w\">in</span><span class=\"ds-w\">ten.</span></div><p class=\"ds-tr\">좀 <b>늦어</b>, 10분 안에 갈게.</p><p class=\"ds-tip\"><b>💡 늦을 때 쓰는 대표 표현</b>running late는 가는 중에 늦어지고 있을 때 써요.</p></article>",
+      "css": ".ds-card{width:min(380px,100%);padding:18px 20px 22px;border-radius:20px;background:#fff;border:1px solid rgba(31,41,55,.09);box-shadow:1px 1px 2px rgba(26,31,51,.05),5px 8px 24px -8px rgba(26,31,51,.11);font-family:\"Pretendard Variable\",Pretendard,system-ui,sans-serif;color:#191b1e;word-break:keep-all}.ds-band{font-size:14px;font-weight:500;color:#6b7077}.ds-band b{margin-right:8px;color:#191b1e;font:700 13px -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif}.ds-ws{display:flex;flex-wrap:wrap;gap:8px 6px;margin-top:26px}.ds-w{display:inline-flex;align-items:center;min-height:40px;padding:3px 10px;border:0;border-radius:12px;background:rgba(31,41,55,.045);color:#191b1e;font:700 23px/1.3 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;letter-spacing:-.015em}.ds-key{padding:3px 13px;background:#e6f3ff;color:#0084fe;box-shadow:inset 0 0 0 2px #0084fe;cursor:pointer;transition:scale .16s cubic-bezier(.23,1,.32,1)}.ds-key:active{scale:.96}.ds-key:focus-visible{outline:2px solid #0084fe;outline-offset:3px}.ds-tr{margin:12px 0 0;font-size:16px;color:#55595f}.ds-tr b{font-weight:500;color:#0084fe}.ds-tip{margin:12px 0 0;padding:13px 15px;border-radius:12px;background:#f3f9ff;font-size:13.5px;line-height:1.6}.ds-tip b{display:block;margin-bottom:4px}"
+    },
+    {
+      "name": "Word Chip / Key Phrase",
+      "kind": "chip",
+      "refersTo": "chip-key-phrase",
+      "description": "Gray word chip and the blue tappable key phrase.",
+      "html": "<span class=\"ds-chip\">Could I have</span> <button class=\"ds-chip ds-chip-key\">the check,</button>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;min-height:40px;padding:3px 10px;border:0;border-radius:12px;background:rgba(31,41,55,.045);color:#191b1e;font:700 23px/1.3 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;letter-spacing:-.015em}.ds-chip-key{padding:3px 13px;background:#e6f3ff;color:#0084fe;box-shadow:inset 0 0 0 2px #0084fe;cursor:pointer;transition:scale .16s cubic-bezier(.23,1,.32,1)}.ds-chip-key:active{scale:.96}.ds-chip-key:focus-visible{outline:2px solid #0084fe;outline-offset:3px}"
+    },
+    {
+      "name": "Quiz Options",
+      "kind": "custom",
+      "refersTo": "quiz-option",
+      "description": "Answer pills: default, correct, chosen wrong, dimmed.",
+      "html": "<div class=\"ds-opts\"><button class=\"ds-opt\">got butterflies</button><button class=\"ds-opt ds-ok\">running late</button><button class=\"ds-opt ds-no\">breaks my heart</button><button class=\"ds-opt ds-dim\">so over</button></div>",
+      "css": ".ds-opts{display:flex;flex-wrap:wrap;gap:8px}.ds-opt{min-height:44px;padding:0 16px;border-radius:16px;border:1.5px solid rgba(31,41,55,.09);background:#fff;color:#191b1e;font:700 16px -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;cursor:pointer;transition:scale .12s ease-out}.ds-opt:active{scale:.97}.ds-opt:focus-visible{outline:2px solid #0084fe;outline-offset:3px}.ds-ok{border:2px solid #1f9d63;background:#e6f5ed;color:#1d8a55}.ds-no{border:2px solid #e4703a;background:#fdeee6;color:#c4561f;text-decoration:line-through;text-decoration-thickness:2px}.ds-dim{color:#6b7077;opacity:.6}"
+    },
+    {
+      "name": "Chat Bubbles",
+      "kind": "custom",
+      "refersTo": "chat-bubble-ai",
+      "description": "AI and user bubbles with gloss line, and the correction note.",
+      "html": "<div class=\"ds-chat\"><p class=\"ds-msg ds-ai\">Hi! What can I get started for you?<small>안녕하세요! 뭐 드릴까요?</small></p><p class=\"ds-msg ds-me\">I want ice americano.</p><p class=\"ds-fix\">이렇게 말하면 더 자연스러워요<b>Can I get an iced americano?</b></p></div>",
+      "css": ".ds-chat{display:flex;flex-direction:column;gap:10px;width:min(380px,100%);padding:16px;border-radius:20px;background:#fff;border:1px solid rgba(31,41,55,.09);font-family:\"Pretendard Variable\",Pretendard,system-ui,sans-serif}.ds-msg{margin:0;max-width:84%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45}.ds-msg small{display:block;margin-top:3px;font-size:12.5px;color:#6b7077}.ds-ai{align-self:flex-start;background:#f4f5f7;color:#191b1e;border-top-left-radius:6px}.ds-me{align-self:flex-end;background:#0084fe;color:#fff;border-top-right-radius:6px}.ds-fix{margin:0;align-self:flex-end;max-width:84%;padding:10px 14px;border-radius:14px;background:#e6f3ff;font-size:13px;color:#55595f}.ds-fix b{display:block;margin-top:2px;font-size:15px;color:#0084fe}"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "button-primary-small",
+      "description": "Logo, segmented page progress, small start button.",
+      "html": "<header class=\"ds-top\"><span class=\"ds-logo\">Langshorts</span><div class=\"ds-bar\"><i class=\"on\"></i><i class=\"on\"></i><i></i><i></i><i></i><i></i></div><a class=\"ds-go-s\" href=\"#\">시작하기</a></header>",
+      "css": ".ds-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;height:60px;padding:0 20px;background:#f4f5f7;font-family:\"Pretendard Variable\",Pretendard,system-ui,sans-serif}.ds-logo{font-weight:700;font-size:17px;color:#191b1e}.ds-bar{display:flex;gap:4px;width:240px}.ds-bar i{flex:1;height:3px;border-radius:2px;background:#dcdee2}.ds-bar i.on{background:#191b1e}.ds-go-s{justify-self:end;display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:18px;background:#0084fe;color:#fff;font-weight:700;font-size:14px;text-decoration:none;transition:scale .16s cubic-bezier(.23,1,.32,1)}.ds-go-s:hover{background:#0070d9}.ds-go-s:active{scale:.96}.ds-go-s:focus-visible{outline:2px solid #0084fe;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Page Is the App",
+    "overview": "The landing page wears the app's own clothes and works like it. Every section is one full-screen page that snaps into place, and each page holds one real app object at its real size: a sentence card, a swipeable deck, a quiz, an AI chat, a save card. The visitor taps, swipes and answers on the page itself. Nothing is a screenshot or a mockup frame.\n\nThe world is quiet and bright: a cool light-gray ground, white cards lifted by a soft shadow, Pretendard for everything Korean, and one strong blue for every brand action. The sentences being learned stand apart in the device's own system font, broken into gray word chips, with one blue key phrase per sentence. Color beyond blue only appears when it means something: violet asks a quiz question, green says right, orange says wrong.\n\nMotion follows the app: blocks rise into place when a page arrives, feedback pops on a spring, presses shrink slightly. Decoration never moves by itself. There is no standing mascot; the app icon in the top bar is the only brand image.",
+    "keyCharacteristics": [
+      "One full-screen, scroll-snapped page per app object; headline above, working object in the middle, action below.",
+      "Light gray ground, white radius-20 cards, one blue.",
+      "Learned-language text in the system font, as word chips.",
+      "Real interactions instead of pictures of the app.",
+      "Rise and spring-pop motion only; no idle loops."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "App Blue is the only brand color. No second accent and no gradients; when something needs emphasis, it gets blue or nothing.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signal-Only Rule",
+        "body": "Violet belongs to the quiz; green and orange belong to the answer states. They never decorate.",
+        "section": "colors"
+      },
+      {
+        "name": "The Phone's Own Font Rule",
+        "body": "Text in the language being learned is tagged with its `lang` and set in the system font for that language. Korean UI text is always Pretendard.",
+        "section": "typography"
+      },
+      {
+        "name": "The Keep-All Rule",
+        "body": "Korean breaks between words only (`word-break: keep-all`), and headlines use balanced wrapping.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Object Per Page Rule",
+        "body": "On the landing page, each page carries one headline, one working app object and at most one action. No split hero, no feature grid.",
+        "section": "layout"
+      },
+      {
+        "name": "The No Idle Motion Rule",
+        "body": "Nothing moves unless the visitor arrived, acted or is waiting on a reply. No floating, breathing or looping decoration.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** put one working app object on each full-screen page, at its app size (380px, 400px on desktop).",
+      "**Do** use App Blue (#0084fe) for every primary action and headline emphasis, and nothing else for brand color.",
+      "**Do** set learned sentences as word chips in the system font with the right `lang`, with one blue key phrase.",
+      "**Do** use Answer Green Text (#1d8a55) and Miss Orange Text (#c4561f) for small text on their washes.",
+      "**Do** bring blocks in with the rise motion and confirm answers with the spring pop."
+    ],
+    "donts": [
+      "**Don't** use Quiz Violet (#7c5cf0) outside the quiz, or green and orange outside answer states.",
+      "**Don't** add floating, breathing or bobbing loops, or a standing mascot figure; the app icon is the only brand image.",
+      "**Don't** add a second accent color, gradients, or extra shadows beyond the three in Elevation & Depth."
+    ]
+  }
+}
