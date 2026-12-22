@@ -132,11 +132,28 @@ function drawKr(){
   <section class="card"><h2>${t('h.ctry')} <small>${t('h.ctry.s',DN.of(C.home[0]),hr)}</small></h2>
     <ul class="cb">${show.map(([c,v])=>`<li class="${C.home.includes(c)?'me':''}"><span class="n">${ctry.findIndex(x=>x[0]===c)+1}</span><span>${flag(c)} ${DN.of(c)}</span><span class="v">${capTxt(v)}</span><span class="bar" style="width:${Math.max(1,v/max*100)}%"></span></li>`).join('')}</ul></section>
   </div>`;
-  krm.onclick=()=>{hMore=!hMore;drawKr()};
+  krm.onclick=()=>{hMore=!hMore;drawKr()};pack();
   kr_.querySelectorAll('[data-ks]').forEach(b=>b.onclick=()=>{hSeg=b.dataset.ks;drawKr()});
 }
 const kr_=document.getElementById('kr');
-function tab(){const h=location.hash.slice(1),cur=['kr','mk','lab'].includes(h)?h:'world';for(const x of ['world','kr','mk','lab']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}if(cur==='world'&&rows.length)drawMap()}
+// 카드 판(.kg): 넓은 화면에선 카드를 높이에 맞춰 왼쪽·오른쪽 줄에 나눠 담고, 짧은 줄 마지막 카드를 늘려 빈 공간을 없애요
+function pack(){
+  document.querySelectorAll('.kg').forEach(g=>{
+    if(!g.offsetParent)return;  // 숨은 탭은 높이를 못 재서, 탭을 열 때 다시 해요
+    const cards=[...g.querySelectorAll(':scope>.card:not(.wide),:scope>.col>.card')];
+    if(cards.some(c=>c.dataset.o==null))cards.forEach((c,i)=>c.dataset.o=i);else cards.sort((a,b)=>a.dataset.o-b.dataset.o);
+    cards.forEach(c=>g.appendChild(c));g.querySelectorAll(':scope>.col').forEach(x=>x.remove());
+    if(innerWidth<=820)return;
+    // 카드 순서는 지키면서 두 줄 높이 차이가 가장 작은 나눔을 골라요 (카드가 몇 개뿐이라 다 해 봐요)
+    const h=cards.map(c=>c.offsetHeight+16),cols=[0,1].map(()=>Object.assign(document.createElement('div'),{className:'col'}));
+    let best=0,bd=1e9;
+    for(let m=0;m<1<<cards.length;m++){if(m&1)continue;let d=0;h.forEach((x,i)=>d+=m>>i&1?-x:x);if(Math.abs(d)<bd){bd=Math.abs(d);best=m}}
+    cards.forEach((c,i)=>cols[best>>i&1].appendChild(c));
+    g.append(...cols);
+  });
+}
+addEventListener('resize',()=>{clearTimeout(pack.t);pack.t=setTimeout(pack,200)});
+function tab(){const h=location.hash.slice(1),cur=['kr','mk','lab'].includes(h)?h:'world';for(const x of ['world','kr','mk','lab']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}if(cur==='world'&&rows.length)drawMap();pack()}
 addEventListener('hashchange',tab);tab();
 
 // 5. 세계 시장 탭: 금·코인·지수·원자재·환율·금리
@@ -183,6 +200,7 @@ function drawMk(){
   </div><p class="muted" style="margin:14px 4px 0">${t('mk.fn')}</p>`;
   if(cx.length)cxm.onclick=()=>{cxMore=!cxMore;drawMk()};
   if(etf.length)etm.onclick=()=>{etMore=!etMore;drawMk()};
+  pack();
 }
 // 코인·ETF 한 줄: 순위 · 글자 배지 · 이름 · 시총(순자산) · 오늘
 const arow=(x,i,sub)=>`<li data-d="${esc(x.symbol)}" tabindex="0"><span class="wrk">${i+1}</span><span class="logo" aria-hidden="true">${esc(x.name[0])}</span><div class="wn"><b>${esc(x.name)}</b><span>${sub}</span></div><div class="kv"><b>${capTxt(x.cap_usd)}</b></div>${chg(x.change_pct)}</li>`;
@@ -424,7 +442,7 @@ function drawLab(){
   ca.onchange=()=>setC(0,ca);cb.onchange=()=>setC(1,cb);
   lab.querySelectorAll('[data-cr]').forEach(b=>b.onclick=()=>{cmpR=b.dataset.cr;lab.querySelectorAll('[data-cr]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawCmp()});
   lab.querySelectorAll('[data-pa]').forEach(b=>b.onclick=()=>{past=b.dataset.pa;drawLab()});
-  drawCmp();
+  drawCmp();pack();
 }
 const lab=document.getElementById('lab');
 
