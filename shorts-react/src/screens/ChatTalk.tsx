@@ -6,9 +6,10 @@ import { aiFix, aiLimited, aiOn, aiReact, aiSuggest, aiTranslate, type Word } fr
 import { loadSaved, putSaved, type Msg, type Person } from '../lib/chat';
 import { needsEnglish } from '../lib/native';
 import { useActions } from '../lib/useActions';
+import { sfx } from '../lib/sfx';
 import { useUi } from '../ui';
 import { closeness, hush, ko } from './Call';
-import { Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, Tappable, useMic, WordPeek, Words } from './ChatParts';
+import { AskTip, Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, Tappable, useMic, WordPeek, Words } from './ChatParts';
 
 // 대본이 끝나도 대화는 이어져요. 그때 AI에게 주는 안내
 const FREE = 'React to what they said, then ask one new easy question that fits this chat. Do not say goodbye.';
@@ -97,6 +98,7 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
       return;
     }
     if (first) logAct('c');
+    sfx('get');
     setMsgs((m) => [...m, r ? { who: 'ai', en: r.en, tr: r.ko, turn: k + 1 } : { who: 'ai', en: next.ai, ko: next.ko, turn: k + 1 }]);
     setK(k + 1);
   };
@@ -170,8 +172,8 @@ export function ChatTalk({ p, greet, onBack }: { p: Person; greet: boolean; onBa
           ))}
         </div>
       </Rise>
-      <Foot value={text} onChange={setText} onSend={() => write(text, 'typed')} placeholder={tt('영어로 써 보세요')} lang="en" mic={mic} max={200} busy={wait} inputRef={input}
-        extra={<button type="button" className={`ct-xhelp${sug ? ' on' : ''}`} aria-label={tt('할 말 추천')} aria-expanded={!!sug} disabled={wait} onClick={() => (sug ? setSug(null) : suggest())}><Icon name="spark" /></button>} />
+      <AskTip on={!!sug} disabled={wait} onAsk={suggest} />
+      <Foot value={text} onChange={setText} onSend={() => write(text, 'typed')} placeholder={tt('영어로 써 보세요')} lang="en" mic={mic} max={200} busy={wait} inputRef={input} />
     </section>
   );
 }

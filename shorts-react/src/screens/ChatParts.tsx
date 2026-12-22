@@ -159,3 +159,9 @@ export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, bus
     </form>
   );
 }
+
+/** 입력창 바로 위 "이렇게 말해 보면 어때요?" 버튼. 누르면 추천 문장 카드가 떠요 (카드가 떠 있는 동안은 숨어요) */
+export function AskTip({ on, disabled, onAsk }: { on: boolean; disabled?: boolean; onAsk: () => void }) {
+  if (on) return null;
+  return <div className="ct-ask"><button type="button" disabled={disabled} onClick={onAsk}><Icon name="spark" />{tt('이렇게 말해 보면 어때요?')}</button></div>;
+}

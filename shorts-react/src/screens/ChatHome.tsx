@@ -4,7 +4,7 @@ import { tt, uiLang } from '../i18n';
 import { Icon } from '../components/Icon';
 import { loadSaved } from '../lib/chat';
 import { lang, langTag } from '../lib/text';
-import { roomOn } from '../lib/room';
+import { loadDms, roomOn } from '../lib/room';
 import { useStore } from '../store';
 import { Words } from './ChatParts';
 
@@ -74,7 +74,7 @@ function Typing({ native, learn }: { native: string; learn: string }) {
 }
 
 /** AI 채팅 탭의 첫 화면: 위 탭으로 기능을 고르면 움직이는 예시, 특징, 시작 버튼이 나와요 */
-export function ChatHome({ tab, onTab, onOpen }: { tab: Place; onTab: (p: Place) => void; onOpen: (p: Place) => void }) {
+export function ChatHome({ tab, onTab, onOpen, onList }: { tab: Place; onTab: (p: Place) => void; onOpen: (p: Place) => void; onList: () => void }) {
   const { state } = useStore();
   const learn = state.learn[0];
   const pages: Page[] = [
@@ -116,6 +116,7 @@ export function ChatHome({ tab, onTab, onOpen }: { tab: Place; onTab: (p: Place)
       <div className="ch-stage" data-c={p.id} aria-hidden="true" {...{ inert: '' }}>{p.scenes ? <Motion key={p.id} scenes={p.scenes} /> : <Typing native={uiLang()} learn={learn} />}</div>
       <ul role="tabpanel" aria-label={p.name}>{p.points.map(([icon, t]) => <li key={t}><i><Icon name={icon} /></i><span>{t.split('*').map((x, i) => (i % 2 ? <b key={i}>{x}</b> : x))}</span></li>)}</ul>
       <button className="rm-go" onClick={() => onOpen(p.id)}>{p.go}</button>
+      {p.id === 'room' && <button className="ch-list" onClick={onList}><Icon name="chat" />{tt('대화 목록')}{loadDms().length > 0 && <b>{loadDms().length}</b>}</button>}
     </section>
   );
 }
