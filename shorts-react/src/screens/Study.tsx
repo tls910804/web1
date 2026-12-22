@@ -27,10 +27,13 @@ const nextMs = (c: Card) => talkMs(c) + 2200;
 
 const hush = () => { stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
 
-/** alt: 정답은 아니지만 같은 뜻의 다른 표현을 써서 맞은 걸로 친 경우 */
-type Res = { card: Card; ok: boolean; alt?: boolean };
+/** alt: 정답은 아니지만 같은 뜻의 다른 표현을 써서 맞은 걸로 친 경우, k: 목록에서 몇 번째 (틀린 문장을 다시 하면 같은 카드가 또 나와서) */
+type Res = { card: Card; ok: boolean; alt?: boolean; k: number };
 
-/** 자동 공부: 한 번 듣기 → 빈칸 채우기 → 결과(저절로 다음). 그만할 때까지 끝없이 이어져요 */
+/** 둘러보기에서 시작한 공부는 10문장씩 한 묶음 */
+export const BUNDLE = 10;
+
+/** 자동 공부: 한 번 듣기 → 빈칸 채우기 → 결과(저절로 다음). 둘러보기에서 오면 10문장 묶음마다 결과를 보여 줘요 */
 export function Study() {
   const { state, set } = useStore();
   const { study, go, setIndex, speak } = useUi();
@@ -40,15 +43,24 @@ export function Study() {
   const [paused, setPaused] = useState(false);
   const [round, setRound] = useState(0); // 이어서 하기를 누르면 그 단계를 처음부터
   const [res, setRes] = useState<Res[]>([]);
-  const queue = study?.queue ?? [];
-  const c = queue[i];
   const endless = !study?.back; // 둘러보기에서 온 공부. 이야기에서 온 공부는 그 이야기 문장까지만
-  const answered = !!c && res.some((r) => r.card.id === c.id);
+  const [queue, setQueue] = useState(() => study?.queue ?? []); // 틀린 문장 다시 하기를 누르면 그 문장들이 끼어들어요
+  // 이어서 하기면 하던 묶음의 남은 칸만 (예: 4문장 했으면 6문장)
+  const [pre] = useState(() => (endless && study?.queue[0]?.id === state.studyAt.id ? state.studyAt.n % BUNDLE : 0));
+  const [from, setFrom] = useState(0);
+  const [again, setAgain] = useState(false); // 틀린 문장 다시 하는 중 (이어서 하기 위치는 안 바꿔요)
+  const [end, setEnd] = useState(() => (endless ? Math.min(BUNDLE - pre, queue.length) : queue.length));
+  const c = queue[i];
+  const answered = !!c && res.some((r) => r.k === i);
+  const size = end - from + (from === 0 ? pre : 0); // 지금 묶음 칸 수 (앞에서 이미 한 칸 포함)
+  const done0 = from === 0 ? pre : 0;
 
   const next = () => {
     hush();
-    if (i + 1 < queue.length) { setI(i + 1); setPhase('blank'); } else setPhase('done');
+    if (i + 1 < end) { setI(i + 1); setPhase('blank'); } else setPhase('done');
   };
+  /** 다음 묶음 또는 틀린 문장 다시: 묶음을 새로 정하고 처음 칸부터 */
+  const startAt = (at: number, n: number, re = false) => { hush(); setAgain(re); setFrom(at); setEnd(at + n); setI(at); setPhase('blank'); };
 
   // 빈칸을 만들 수 없는 카드는 바로 결과로
   useEffect(() => { if (c && phase === 'blank' && !c.key.length) setPhase('result'); }, [c?.id, phase]);
@@ -73,21 +85,25 @@ export function Study() {
   const stop = () => { if (!res.length) return exit(); hush(); setPaused(false); setPhase('done'); };
 
   if (phase === 'done') {
-    const okN = res.filter((r) => r.ok).length, all = okN === res.length && res.length > 0;
-    const more = !answered || i + 1 < queue.length;
+    const got = res.filter((r) => r.k >= from && r.k < end); // 이번 묶음에서 한 문장만
+    const okN = got.filter((r) => r.ok).length, all = okN === got.length && got.length > 0;
+    const wrong = got.filter((r) => !r.ok).map((r) => r.card);
+    const at = answered ? i + 1 : i; // 다음 묶음은 여기부터
+    const more = at < queue.length;
+    const retry = () => { setQueue((q) => [...q.slice(0, at), ...wrong, ...q.slice(at)]); startAt(at, wrong.length, true); };
     return (
       <section className="screen st-done">
         <Confetti gold={all} />
         <div className="st-done-body">
           <div className={`st-big${all ? ' gold' : ''}`}><Icon name="check" /></div>
-          <h2>{all ? tt('전부 맞혔어요!') : tt('{n}문장 끝!', { n: res.length })}</h2>
-          <p className="st-sum">{tt('빈칸 맞힘 {a} / {b}', { a: okN, b: res.length })}{streakOf(state.log) > 0 ? ` · ${tt('연속 {n}일', { n: streakOf(state.log) })}` : ''}</p>
+          <h2>{all ? tt('전부 맞혔어요!') : tt('{n}문장 끝!', { n: got.length })}</h2>
+          <p className="st-sum">{tt('빈칸 맞힘 {a} / {b}', { a: okN, b: got.length })}{streakOf(state.log) > 0 ? ` · ${tt('연속 {n}일', { n: streakOf(state.log) })}` : ''}</p>
           <b className="st-lbl">{tt('담고 싶은 문장만 눌러요')}</b>
           <div className="st-list">
-            {res.map(({ card: x }) => {
+            {got.map(({ card: x, ok, k }) => {
               const on = !!findSaved('s', x);
               return (
-                <div className="st-row" key={x.id}>
+                <div className={`st-row${ok ? '' : ' no'}`} key={k}>
                   <div><b lang={langTag(x.lang)}>{sentence(x)}</b><small>{trOf(x.tr, state.native)}</small></div>
                   <button className={`st-mark${on ? ' on' : ''}`} aria-label={tt('배울 문장으로 저장')} onClick={() => toggleSave('s', x)}><Icon name="mark" /></button>
                 </div>
@@ -96,7 +112,9 @@ export function Study() {
           </div>
         </div>
         <div className="foot">
-          {more && <Button kind="dark" style={{ minHeight: 52, background: 'var(--blue)', color: '#fff' }} onClick={() => { if (answered) setI(i + 1); setPhase('blank'); }}>{tt('이어서 공부하기')}</Button>}
+          {wrong.length > 0 && <Button kind="dark" style={{ minHeight: 52, background: 'var(--blue)', color: '#fff' }} onClick={retry}>{tt('틀린 {n}문장 다시 하기', { n: wrong.length })}</Button>}
+          {more && <Button kind={wrong.length ? 'line' : 'dark'} style={wrong.length ? { minHeight: 52 } : { minHeight: 52, background: 'var(--blue)', color: '#fff' }}
+            onClick={() => startAt(at, endless ? Math.min(BUNDLE, queue.length - at) : queue.length - at)}>{endless ? tt('다음 {n}문장', { n: Math.min(BUNDLE, queue.length - at) }) : tt('이어서 공부하기')}</Button>}
           <Button kind="link" onClick={exit}>{tt('그만하기')}</Button>
         </div>
       </section>
@@ -113,14 +131,15 @@ export function Study() {
     <section className={`screen study${result ? ' ' + result : ''}`}>
       <div className="st-top">
         <button className="ib" aria-label={tt('자동 공부 그만두기')} onClick={stop}><Icon name="close" /></button>
-        {/* 끝이 없는 공부는 몇 문장째인지만, 끝이 있으면 문장마다 한 칸 */}
-        {endless ? <b className="st-nth">{tt('{n}문장째', { n: i + 1 })}</b> : <><div className="st-dots" role="progressbar" aria-valuenow={i + 1} aria-valuemax={queue.length}>
-          {queue.map((x, k) => {
-            const r = res.find((y) => y.card.id === x.id);
-            return <i key={x.id} className={r ? (r.ok ? 'ok' : 'no') : k === i ? 'now' : ''} />;
+        {/* 묶음의 문장마다 한 칸: 맞힘 · 틀림 · 지금 (앞에서 이미 한 칸은 맞힘 색) */}
+        <div className="st-dots" role="progressbar" aria-valuenow={done0 + i - from + 1} aria-valuemax={size}>
+          {Array.from({ length: done0 }, (_, k) => <i key={`p${k}`} className="ok" />)}
+          {queue.slice(from, end).map((_, n) => {
+            const k = from + n, r = res.find((y) => y.k === k);
+            return <i key={k} className={r ? (r.ok ? 'ok' : 'no') : k === i ? 'now' : ''} />;
           })}
         </div>
-        <span className="st-cnt"><b>{i + 1}</b> / {queue.length}</span></>}
+        <span className="st-cnt"><b>{done0 + i - from + 1}</b> / {size}</span>
         <button className="ib" aria-label={tt('멈추기')} onClick={() => { hush(); setPaused(true); }}><Icon name="pause" /></button>
       </div>
 
@@ -139,7 +158,7 @@ export function Study() {
             <p><KoLine card={c} native={state.native} /></p>
           </div>
           {phase === 'blank'
-            ? <Blank key={c.id} card={c} onEnd={(ok, alt) => { if (ok) ding(); set((s) => ({ quiz: markQuiz(s.quiz, c.id, ok), ...(endless && { studyAt: { id: queue.slice(i + 1).find((x) => x.key.length)?.id ?? '', n: s.studyAt.id === c.id ? s.studyAt.n + 1 : 1 } }) })); setRes((r) => [...r, { card: c, ok, alt }]); setTimeout(() => setPhase((p) => (p === 'blank' ? 'result' : p)), ok ? 450 : 200); }} />
+            ? <Blank key={c.id} card={c} onEnd={(ok, alt) => { if (ok) ding(); set((s) => ({ quiz: markQuiz(s.quiz, c.id, ok), ...(endless && !again && { studyAt: { id: queue.slice(i + 1).find((x) => x.key.length)?.id ?? '', n: s.studyAt.id === c.id ? s.studyAt.n + 1 : 1 } }) })); setRes((r) => [...r, { card: c, ok, alt, k: i }]); setTimeout(() => setPhase((p) => (p === 'blank' ? 'result' : p)), ok ? 450 : 200); }} />
             : (
               <div className="st-en">
                 <p className="st-s" lang={langTag(c.lang)}>{c.words.map((w, k) => <span key={k} className={c.key.includes(k) ? 'key' : ''}>{w}{NO_SPACE[c.lang] ? '' : ' '}</span>)}</p>

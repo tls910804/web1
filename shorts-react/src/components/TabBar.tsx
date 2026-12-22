@@ -21,13 +21,13 @@ const TABS: { id: Screen; label: string; icon: 'compass' | 'play' | 'phone' | 'c
   { id: 'settings', label: '마이', icon: 'user' },
 ];
 
-export const TAB_SCREENS: Screen[] = ['feed', 'shorts', 'shorts2', 'call', 'rest', 'story', 'saved', 'stats', 'settings', 'vocab', 'chat'];
+export const TAB_SCREENS: Screen[] = ['feed', 'shorts', 'shorts2', 'call', 'rest', 'story', 'saved', 'stats', 'settings', 'vocab', 'chat', 'para'];
 
 export function TabBar() {
   const { screen, go } = useUi();
   const { state } = useStore();
   const n = todayCount(state);
-  const at = TABS.findIndex((t) => screen === t.id || (t.id === 'feed' && (screen === 'shorts' || screen === 'shorts2')) || (t.id === 'settings' && screen === 'stats'));
+  const at = TABS.findIndex((t) => screen === t.id || (t.id === 'feed' && (screen === 'shorts' || screen === 'shorts2' || screen === 'para')) || (t.id === 'settings' && screen === 'stats'));
   const bar = useRef<HTMLElement>(null);
   const from = useRef<number | null>(null); // 손가락이 처음 닿은 x
   const dragged = useRef(false);
