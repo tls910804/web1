@@ -149,11 +149,28 @@ function sectorPage(x, [code, list]) {
   return listPage(x, { rel: `sector/${code}`, list, h1: f(P.sH, n), title: f(P.sT, n, '{0}', '{1}'), desc: f(P.sD, n, ...top3(x, list), asof) });
 }
 
+// 코인·ETF 순위: 회사 페이지가 없어서 항목은 앱 상세로 연결
+const ASSETS = [['crypto', d.crypto || []], ['etf', d.etf || []]].filter(([, v]) => v.length >= MIN);
+function assetPage(x, [kind, list]) {
+  const { L, P, num, cap, date } = x, asof = date(upd), url = `${SITE}${L}/${kind}/`, k = kind === 'crypto' ? 'x' : 'e';
+  const nm = a => a.name, h1 = P[k + 'H'], title = f(P[k + 'T'], Math.min(TOPN, list.length), asof), desc = f(P[k + 'D'], ...list.slice(0, 3).map(nm), asof);
+  const price = p => p == null ? '-' : '$' + (p >= 100 ? num(p) : p >= 1 ? num(p, 2) : +p.toPrecision(3));
+  const body = `<nav class="bc"><a href="../">${esc(P.list)}</a> › ${esc(h1)}</nav>
+<article class="card"><h1 style="margin:0 0 6px;font-size:24px">${esc(h1)}</h1><p style="margin:0;color:var(--sub)">${esc(desc)}</p></article>
+<section class="card"><ol>${list.slice(0, TOPN).map((a, i) => `<li><span class="n">${num(i + 1)}</span><span class="c"><a href="../../?c=${encodeURIComponent(a.symbol)}&amp;lang=${L}">${esc(nm(a))}</a><small>${esc(a.symbol.replace(/\d*-USD$/, ''))} · ${price(a.price)}${a.fee != null ? ' · ' + esc(f(x.T['etf.fee'], num(a.fee, 2))) : ''}</small></span><span class="v">${cap(a.cap_usd)}</span></li>`).join('')}</ol></section>
+<footer>${esc(f(P.asof, asof))}</footer>`;
+  const ld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: list.slice(0, TOPN).map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: nm(a) })) },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: P.list, item: `${SITE}${L}/` }, { '@type': 'ListItem', position: 2, name: h1, item: url }] }];
+  return page({ L, title, desc, url, alt: l => `${SITE}${l}/${kind}/`, body, ld, home: '../../' });
+}
+
 function ranking(x) {
   const { L, P, num, cap, nm, nat, date } = x, url = `${SITE}${L}/`, asof = date(upd), top = rows.slice(0, 100);
   const title = f(P.listT, asof), desc = f(P.listD, nm(top[0]), nm(top[1]), nm(top[2]), asof);
   const body = `<article class="card"><h1 style="margin:0 0 6px;font-size:24px">${esc(P.list)}</h1><p style="margin:0;color:var(--sub)">${esc(desc)}</p>
 <a class="go" href="../?lang=${L}">${esc(P.all)}</a></article>
+${ASSETS.length ? `<section class="card"><p class="chips">${ASSETS.map(([k]) => `<a class="chip" href="${k}/">${esc(P[(k === 'crypto' ? 'x' : 'e') + 'H'])}</a>`).join('')}</p></section>` : ''}
 ${COUNTRIES.length ? `<section class="card"><h2>${esc(P.byC)}</h2><p class="chips">${COUNTRIES.map(([c, v]) => `<a class="chip" href="country/${c}/">${esc(x.nat(v[0].country))} <small>${num(v.length)}</small></a>`).join('')}</p></section>` : ''}
 ${SECTORS.length ? `<section class="card"><h2>${esc(P.byS)}</h2><p class="chips">${SECTORS.map(([c, v]) => `<a class="chip" href="sector/${c}/">${esc(x.sec(v[0].sector))} <small>${num(v.length)}</small></a>`).join('')}</p></section>` : ''}
 <section class="card"><ol>${top.map((r, i) => `<li><span class="n">${num(i + 1)}</span><span class="c"><a href="${slug(r)}/">${esc(nm(r))}</a><small>${esc(r.symbol)} · ${esc(nat(r.country))}</small></span><span class="v">${cap(r.cap_usd)}</span></li>`).join('')}</ol></section>
@@ -175,13 +192,14 @@ for (const L of LANGS) {
   rows.forEach((r, i) => write(slug(r), company(x, r, i)));
   for (const g of COUNTRIES) write(`country/${g[0]}`, countryPage(x, g));
   for (const g of SECTORS) write(`sector/${g[0]}`, sectorPage(x, g));
+  for (const g of ASSETS) write(g[0], assetPage(x, g));
 }
 const sm = (u, alt) => `<url><loc>${u}</loc>${LANGS.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${alt(l)}"/>`).join('')}<lastmod>${upd.toISOString().slice(0, 10)}</lastmod></url>`;
 for (const L of LANGS) {
   urls.push(sm(`${SITE}${L}/`, l => `${SITE}${l}/`));
   for (const r of rows) urls.push(sm(`${SITE}${L}/${slug(r)}/`, l => `${SITE}${l}/${slug(r)}/`));
-  for (const rel of [...COUNTRIES.map(g => `country/${g[0]}`), ...SECTORS.map(g => `sector/${g[0]}`)]) urls.push(sm(`${SITE}${L}/${rel}/`, l => `${SITE}${l}/${rel}/`));
+  for (const rel of [...COUNTRIES.map(g => `country/${g[0]}`), ...SECTORS.map(g => `sector/${g[0]}`), ...ASSETS.map(g => g[0])]) urls.push(sm(`${SITE}${L}/${rel}/`, l => `${SITE}${l}/${rel}/`));
 }
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
-if (files !== LANGS.length * (rows.length + 1 + COUNTRIES.length + SECTORS.length)) throw new Error('missing pages');
+if (files !== LANGS.length * (rows.length + 1 + COUNTRIES.length + SECTORS.length + ASSETS.length)) throw new Error('missing pages');
 console.log(`${files} pages, ${urls.length} sitemap urls → ${OUT}`);

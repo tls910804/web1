@@ -107,6 +107,13 @@ def main(prev):
         mk = fetch_markets(get)
         if mk: data["markets"] = mk
     except Exception as e: print("시장 데이터 못 받음:", e)
+    try:
+        from assets import fetch_crypto, fetch_etf
+        for k, f in (("crypto", fetch_crypto), ("etf", fetch_etf)):
+            v = f(get)
+            if v: data[k] = v
+            elif prev.get(k): data[k] = prev[k]  # 못 받으면 지난번 것 그대로
+    except Exception as e: print("코인·ETF 못 받음:", e)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
     SCACHE.write_text(json.dumps(scache, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
     for r in rows:
