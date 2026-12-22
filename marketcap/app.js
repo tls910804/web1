@@ -217,7 +217,9 @@ async function openDetail(s){
   <div class="seg" role="group" aria-label="${t('period')}">${RG.map(([k,l])=>`<button data-r="${k}" aria-pressed="${k===dRange}">${t(l)}</button>`).join('')}</div>
   <div id="dch" class="dch"><p class="muted">${t('loading')}</p></div>
   <div class="calc"><h3>${t('calc.h')}</h3><label>${t('calc.l',`<input id="amt" type="number" inputmode="numeric" min="1" value="${C.amt[1]}">`,'<span id="ago"></span>',C.amt[2]||CUR)}</label><p id="calc" class="muted">-</p></div>
-  <div id="dinfo" class="dinfo"></div>`;
+  ${r?.hd!=null?`<div class="dinfo"><dl><div><dt>${t('d.hd')}</dt><dd class="${r.hd>-.02?'up':'dn'}">${hdTxt(r.hd)}</dd></div></dl></div>`:''}
+  <div id="dinfo" class="dinfo"></div><div id="dnews"></div>
+  ${simList(r).length?`<div class="dsub"><h3>${t('sim.h')} <small>${t('sim.s')}</small></h3><ul class="kl">${simList(r).map(x=>krow(x,rk[x.symbol]-1,chg(x.change_pct))).join('')}</ul></div>`:''}`;
   if(!sheet.open)sheet.showModal();
   seo(s);
   sheet.querySelector('.x').onclick=()=>sheet.close();
@@ -225,7 +227,8 @@ async function openDetail(s){
   amt.oninput=calc;chart();
   if(r)fetch(`${API}/info?s=${encodeURIComponent(s)}`).then(x=>x.json()).then(i=>{if(dSym!==s||i.error)return;
     const nxt=(i.earnings||[]).find(x=>x*1000>Date.now())||(r.earn*1000>Date.now()?r.earn:null);
-    dinfo.innerHTML=`<dl>${i.sector?`<div><dt>${t('i.sector')}</dt><dd>${SEC(i.sector)} · ${esc(i.industry||'')}</dd></div>`:''}${i.country?`<div><dt>${t('i.hq')}</dt><dd>${nat(i.country)}</dd></div>`:''}${i.employees?`<div><dt>${t('i.emp')}</dt><dd>${t('emp',num(i.employees))}</dd></div>`:''}${nxt?`<div><dt>${t('i.next')}</dt><dd>${kday(nxt)}</dd></div>`:''}</dl>${i.summary?`<details><summary>${t('i.about')}</summary><p>${esc(i.summary)}…</p></details>`:''}`}).catch(()=>{});
+    dinfo.innerHTML=`<dl>${i.sector?`<div><dt>${t('i.sector')}</dt><dd>${SEC(i.sector)} · ${esc(i.industry||'')}</dd></div>`:''}${i.country?`<div><dt>${t('i.hq')}</dt><dd>${nat(i.country)}</dd></div>`:''}${i.employees?`<div><dt>${t('i.emp')}</dt><dd>${t('emp',num(i.employees))}</dd></div>`:''}${nxt?`<div><dt>${t('i.next')}</dt><dd>${kday(nxt)}</dd></div>`:''}</dl>${i.summary?`<details><summary>${t('i.about')}</summary><p>${esc(i.summary)}…</p></details>`:''}`;
+    if(i.news?.length)dnews.innerHTML=`<div class="dsub"><h3>${t('news.h')} <small>${t('news.en')}</small></h3><ul class="nw">${i.news.filter(n=>/^https:\/\//.test(n.u)).map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${esc(n.t)}</a><span>${esc(n.p||'')} · ${since(n.at)}</span></li>`).join('')}</ul></div>`}).catch(()=>{});
 }
 async function chart(){
   const s=dSym,rg=dRange;dch.innerHTML=`<p class="muted">${t('loading')}</p>`;
@@ -425,6 +428,23 @@ function drawLab(){
 }
 const lab=document.getElementById('lab');
 
+// 7. 오늘 많이 오른·내린 큰 회사 · 1년 최고가보다 많이 빠진 큰 회사
+let movDir='up';
+const krow=(r,i,right)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[r.symbol])} · ${capTxt(r.cap_usd)}</span></div>${right}</li>`;
+const hdTxt=h=>h>-.02?t('hd.near'):Math.round(h*100)+'%';
+function drawMov(){
+  const up=movDir==='up',list=rows.slice(0,500).filter(r=>r.change_pct!=null&&(up?r.change_pct>0:r.change_pct<0)).sort((a,b)=>up?b.change_pct-a.change_pct:a.change_pct-b.change_pct).slice(0,10);
+  mov.innerHTML=`<h2>${t('mov.h')} <small>${t('mov.s')}</small><span class="seg" role="group" aria-label="${t('mov.h')}">${['up','dn'].map(k=>`<button data-mv="${k}" aria-pressed="${k===movDir}">${t('mov.'+k)}</button>`).join('')}</span></h2>
+  <ul class="kl">${list.map((r,i)=>krow(r,i,chg(r.change_pct))).join('')||`<li class="muted">-</li>`}</ul>`;
+  mov.querySelectorAll('[data-mv]').forEach(b=>b.onclick=()=>{movDir=b.dataset.mv;drawMov()});
+  const dp=rows.slice(0,300).filter(r=>r.hd!=null&&r.hd<=-.1).sort((a,b)=>a.hd-b.hd).slice(0,10);
+  dip.hidden=!dp.length;
+  dip.innerHTML=`<h2>${t('dip.h')} <small>${t('dip.s')}</small></h2><ul class="kl">${dp.map((r,i)=>krow(r,i,`<span class="pill out">${hdTxt(r.hd)}</span>`)).join('')}</ul><p class="muted fn">${t('dip.fn')}</p>`;
+}
+// 상세 화면 아래: 같은 업종에서 바로 위·아래 순위 회사
+const simList=r=>{if(!r?.sector)return[];const g=rows.filter(x=>x.sector===r.sector),i=g.indexOf(r);return g.slice(Math.max(0,i-3),i).concat(g.slice(i+1,i+4))};
+const since=s=>{const m=Math.round((s*1000-Date.now())/6e4),f=new Intl.RelativeTimeFormat(L,{numeric:'auto'});return Math.abs(m)<60?f.format(m,'minute'):Math.abs(m)<1440?f.format(Math.round(m/60),'hour'):f.format(Math.round(m/1440),'day')};
+
 function draw(){
   const q=document.getElementById('q').value.toLowerCase();
   const hit=rows.map((r,i)=>({r,i})).filter(({r})=>(r.name+r.symbol+(NAMES[r.symbol]||'')).toLowerCase().includes(q)&&(!onlyFav||stars.has(r.symbol)));
@@ -441,7 +461,7 @@ async function load(){
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
       sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();drawBell();if(CUR==='KRW'&&!loadKimchi.done){loadKimchi.done=1;loadKimchi()}drawWar();drawMine();drawKr();drawMk();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();drawBell();if(CUR==='KRW'&&!loadKimchi.done){loadKimchi.done=1;loadKimchi()}drawWar();drawMov();drawMine();drawKr();drawMk();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');
 }

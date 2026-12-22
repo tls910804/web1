@@ -40,7 +40,7 @@ def run(cut):
             for x in qs:
                 c = x.get("currency") or "USD"; rt = rate(c); mc = x.get("marketCap")
                 if mc and rt: out.append({"symbol": x["symbol"], "name": x.get("longName") or x.get("shortName") or x["symbol"], "cap_usd": mc * rt,
-                    "price": (x.get("regularMarketPrice") or 0) * (UNIT[c][1] if c in UNIT else 1), "currency": UNIT.get(c, (c,))[0] if c in UNIT else c, "change_pct": x.get("regularMarketChangePercent"), "earn": x.get("earningsTimestampStart"), "earn_last": x.get("earningsTimestamp"), "div": x.get("dividendYield"),
+                    "price": (x.get("regularMarketPrice") or 0) * (UNIT[c][1] if c in UNIT else 1), "currency": UNIT.get(c, (c,))[0] if c in UNIT else c, "change_pct": x.get("regularMarketChangePercent"), "earn": x.get("earningsTimestampStart"), "earn_last": x.get("earningsTimestamp"), "div": x.get("dividendYield"), "hd": round(x["fiftyTwoWeekHighChangePercent"], 3) if x.get("fiftyTwoWeekHighChangePercent") is not None else None,
                     "vol_usd": (x.get("averageDailyVolume3Month") or 0) * (x.get("regularMarketPrice") or 0) * rt * (UNIT[c][1] if c in UNIT else 1)})
             last = qs[-1]; lm = (last.get("marketCap") or 0) * (rate(last.get("currency") or "USD") or 0)
             if len(qs) < 250 or lm < cut: break
