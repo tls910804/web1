@@ -1,6 +1,6 @@
 // 구글 로그인 + 관심 회사(★)를 계정(Firestore users/<uid>)에 저장해서 폰·PC에서 같이 보기
 // app.js 와는 window.MCAuth(로그인·저장)와 'mc-auth' 이벤트(로그인 상태·계정에 저장된 목록)로만 이야기해요
-import cfg from './fb-config.js?v=1';
+import cfg from './fb-config.js?v=2';
 const B = 'https://www.gstatic.com/firebasejs/11.10.0/';
 if (cfg.apiKey) {
   const [{ initializeApp }, A, F] = await Promise.all(['firebase-app', 'firebase-auth', 'firebase-firestore'].map((n) => import(B + n + '.js')));
