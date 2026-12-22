@@ -1077,4 +1077,6 @@ export const en: Record<string, string> = {
   "반가워요!": "Welcome!",
   "사진과 자기소개를 걸 수 있어요": "Add a photo and a short intro",
   "이렇게 말해 보면 어때요?": "Not sure what to say?",
+  "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "{n} in a row! Want to try {lv} sentences too?",
+  "{lv} 보기": "Show {lv}",
 };

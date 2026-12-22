@@ -16,7 +16,7 @@ import { ding, KoLine } from './Exercise';
 import { LEVELS } from '../constants';
 import { flick, preloadAudio } from '../lib/audio';
 import { useActions } from '../lib/useActions';
-import { langTag, sentence, trOf, langName, wordInfo } from '../lib/text';
+import { langTag, levelOf, sentence, trOf, langName, wordInfo } from '../lib/text';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import type { Card } from '../types';
@@ -123,6 +123,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 
   // 퀴즈 카드에서 고른 답 (카드 id → 고른 말)
   const [picked, setPicked] = useState<Record<string, string>>({});
+  const runOk = useRef(0); // 퀴즈 연속 정답 수
   const pick = (it: Item, a: string) => {
     if (!it.quiz || picked[it.id]) return;
     const ok = a === answerOf(it.quiz);
@@ -131,6 +132,14 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     if (!ok && !missed.includes(it.quiz.id)) setMissed(missedIds = [...missed, it.quiz.id]);
     if (ok) { ding(); speak(sentence(it.quiz), it.lang, { quiet: true }); }
     navigator.vibrate?.(ok ? 8 : [10, 40, 10]);
+    // 퀴즈를 3개 연속 맞히면 한 단계 어려운 문장을 딱 한 번 권해요 (안 누르면 다시 안 물어요)
+    runOk.current = ok ? runOk.current + 1 : 0;
+    const up = state.level === '초급' ? '중급' : state.level === '중급' ? '고급' : '';
+    if (runOk.current >= 3 && up && !state.levelAsked) {
+      set({ levelAsked: true });
+      setTimeout(() => toast(tt('{n}개 연속 정답이에요! {lv} 문장도 볼까요?', { n: runOk.current, lv: tt(up) }), tt('{lv} 보기', { lv: tt(up) }),
+        () => { resumeId = ''; set({ level: up, levelPicked: true }); setIndex(0); }), 600);
+    }
   };
 
   // 목록이 바뀌면 현재 위치로 다시 스크롤한다
@@ -295,7 +304,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
           <article className={`card${c.id === curId ? ' cur' : ''}`} key={c.id}>
             <div className={`card-body${c.video ? ' has-vid' : ''}${hid(c) ? ' tr-off' : ''}`} onClick={(e) => { if (hid(c) && (e.target as Element).closest('.tr-cover,.expr,.tip')) reveal(c.id); }}>
               {!onlyVideo && <div className="band">
-                <span className="band-l"><b className="band-lang">{LANG_ABBR[c.lang] || c.lang.toUpperCase()}</b><em>{EMOJI[c.cat] || '💬'} {tt(c.cat)}</em></span>
+                <span className="band-l"><b className="band-lang">{LANG_ABBR[c.lang] || c.lang.toUpperCase()}</b><em>{EMOJI[c.cat] || '💬'} {tt(c.cat)}</em>{state.level === '전체' && <small className="band-lv">· {tt(levelOf(c))}</small>}</span>
               </div>}
               {c.video && <VideoBlock video={c.video} active={c.id === curId} onSpoken={onSpoken(c)} />}
               {onlyVideo && <div className="sh-meta"><span>{tt(c.cat)} · {langName(c.lang)}</span><span>{i + 1} / {cards.length}</span></div>}
@@ -331,7 +340,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
         </div>
       </div>}
       {menu && <FilterMenu tabs={tabs} tab={activeTab} cats={activeCats} onClose={() => setMenu(false)}
-        onApply={(level, t, picked) => { resumeId = ''; set({ level }); setTab(t); setCats(picked); setIndex(0); setMenu(false); }} />}
+        onApply={(level, t, picked) => { resumeId = ''; set({ level, levelPicked: true }); setTab(t); setCats(picked); setIndex(0); setMenu(false); }} />}
 
       {guide && (
         <Dim className="feed-guide" onClick={closeGuide}>

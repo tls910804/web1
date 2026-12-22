@@ -157,7 +157,8 @@ export function Vocab() {
         onDone={(sel) => {
           const vocab = { ...state.vocab, [startKey(book)]: [0, Date.now()] as [number, number] };
           for (const k of sel) vocab[k] = knownLog();
-          set({ vocab });
+          // 둘러보기 첫 난이도: 20개 중 맞힌 수로 (필터에서 직접 고른 적 있으면 그대로)
+          set({ vocab, ...(!state.levelPicked && { level: sel.length >= 14 ? '고급' : sel.length >= 7 ? '중급' : '초급' }) });
           // 고른 뒤 바로 학습으로
           const q = pickFrom(vocab);
           setMode('learn'); setQueue(q); setView(q.length ? 'study' : 'home');
