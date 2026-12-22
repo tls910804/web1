@@ -41,6 +41,8 @@ const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor
 let cx=[],etf=[],cxMore=false,etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s);
 let wbase=null,base=null,rk={},by={},onlyFav=false,krw=0,markets=[];
 const stars=new Set(JSON.parse(localStorage.getItem('mc-stars')||'[]'));
+// ★ 저장: 이 기기 + 로그인했으면 계정에도 (auth.js)
+const saveStars=()=>{localStorage.setItem('mc-stars',JSON.stringify([...stars]));window.MCAuth?.save(stars)};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const short=n=>esc(n.replace(/,?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|Company|Co\.,? Ltd\.?|Ltd\.?|Limited|PLC|plc|N\.V\.|S\.A\.|AG|SE|PBC|Holdings?)$/,'').replace(/,?\s+(Inc\.?|Corp\.?|Co\.?|Ltd\.?)$/,''));
 const NAMES={...COMMON_NAMES,...C.names};
@@ -153,7 +155,7 @@ function pack(){
   });
 }
 addEventListener('resize',()=>{clearTimeout(pack.t);pack.t=setTimeout(pack,200)});
-function tab(){const h=location.hash.slice(1),cur=['kr','mk','lab'].includes(h)?h:'world';for(const x of ['world','kr','mk','lab']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}if(cur==='world'&&rows.length)drawMap();pack()}
+function tab(){const h=location.hash.slice(1),cur=['kr','mk','lab','my'].includes(h)?h:'world';for(const x of ['world','kr','mk','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}if(cur==='world'&&rows.length)drawMap();pack()}
 addEventListener('hashchange',tab);tab();
 
 // 5. 세계 시장 탭: 금·코인·지수·원자재·환율·금리
@@ -268,7 +270,7 @@ function calc(){
 }
 document.addEventListener('click',e=>{const el=e.target.closest('[data-d]');if(el&&!e.target.closest('button,a,input,select'))openDetail(el.dataset.d)});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches?.('[data-d]'))openDetail(e.target.dataset.d)});
-sheet.addEventListener('click',e=>{if(e.target===sheet)return sheet.close();const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);localStorage.setItem('mc-stars',JSON.stringify([...stars]));const on=stars.has(x);x0.classList.toggle('on',on);x0.innerHTML=on?STAR:STARO;x0.setAttribute('aria-pressed',on);draw();drawMine()});
+sheet.addEventListener('click',e=>{if(e.target===sheet)return sheet.close();const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();const on=stars.has(x);x0.classList.toggle('on',on);x0.innerHTML=on?STAR:STARO;x0.setAttribute('aria-pressed',on);draw();drawMine();drawMy()});
 
 function drawCal(){
   const now=Date.now()/1000,top=rows.slice(0,300);
@@ -448,6 +450,30 @@ function drawLab(){
 }
 const lab=document.getElementById('lab');
 
+// 8. 내 회사: ★ 저장한 회사만 모아 보기 + 구글 로그인(auth.js)으로 폰·PC 같이 쓰기
+let me=null;
+function drawMy(){
+  const my=document.getElementById('my');if(!rows.length)return;
+  const list=[...stars].filter(s=>by[s]).sort((x,y)=>rk[x]-rk[y]);
+  const log=window.MCAuth?`<section class="card mylog"><p>${me?t('my.on',esc(me.name)):t('my.off')}</p>${me?'':`<button id="mylogin">${t('login')}</button>`}</section>`:'';
+  my.innerHTML=`${log}<section class="card"><h2>${t('my.h')} <small>${t('my.s',num(list.length))}</small></h2>
+    ${list.length?`<ul class="kl">${list.map(s=>{const r=by[s];return `<li data-d="${s}" tabindex="0"><button class="st on" data-s="${s}" aria-pressed="true" aria-label="${t('tag.fav')}">${STAR}</button>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[s])}${move(s)} · ${capTxt(r.cap_usd)}</span></div>${spark(r.spark)}<span class="hdv">${r.hd!=null?t('d.hd')+' '+hdTxt(r.hd):''}</span>${chg(r.change_pct)}</li>`}).join('')}</ul>`:`<p class="muted">${t('my.empty')}</p>`}
+    <p class="muted fn"><a href="privacy.html">${t('pp')}</a></p></section>`;
+  if(window.mylogin)mylogin.onclick=()=>MCAuth.login();
+  my.querySelectorAll('.st').forEach(b0=>b0.onclick=()=>{stars.delete(b0.dataset.s);saveStars();draw();drawMine();drawMy()});
+}
+const loginBtn=document.getElementById('login');
+loginBtn.onclick=()=>me?confirm(t('logout.q'))&&MCAuth.logout():MCAuth.login();
+addEventListener('mc-auth',e=>{
+  me=e.detail.user;
+  // 로그인하면 이 기기 ★과 계정 ★을 합쳐서 양쪽에 저장해요
+  if(me){const c=e.detail.cloud;c.forEach(s=>stars.add(s));if(stars.size!==c.length)saveStars();else localStorage.setItem('mc-stars',JSON.stringify([...stars]))}
+  loginBtn.hidden=false;
+  loginBtn.innerHTML=me?`${me.photo?`<img src="${esc(me.photo)}" alt="" referrerpolicy="no-referrer">`:''}<span>${t('my.tab.on')}</span>`:`<span>${t('login')}</span>`;
+  loginBtn.setAttribute('aria-label',me?t('logout.q'):t('login'));
+  if(rows.length){draw();drawMine();drawMy()}
+});
+
 // 7. 오늘 많이 오른·내린 큰 회사 · 1년 최고가보다 많이 빠진 큰 회사
 let movDir='up';
 const krow=(r,i,right)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[r.symbol])} · ${capTxt(r.cap_usd)}</span></div>${right}</li>`;
@@ -481,12 +507,12 @@ async function load(){
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
       sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();drawBell();if(CUR==='KRW'&&!loadKimchi.done){loadKimchi.done=1;loadKimchi()}drawWar();drawMov();drawMine();drawKr();drawMk();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();drawBell();if(CUR==='KRW'&&!loadKimchi.done){loadKimchi.done=1;loadKimchi()}drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');
 }
 load();setInterval(load,300000);
-b.onclick=e=>{const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);localStorage.setItem('mc-stars',JSON.stringify([...stars]));draw();drawMine()};
+b.onclick=e=>{const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();draw();drawMine()};
 fav.onclick=()=>{onlyFav=!onlyFav;fav.classList.toggle('on',onlyFav);fav.setAttribute('aria-pressed',onlyFav);page=0;draw()};
 q.oninput=()=>{page=0;draw()};
 prev.onclick=()=>{page--;draw();scrollTo(0,0)};next.onclick=()=>{page++;draw();scrollTo(0,0)};
