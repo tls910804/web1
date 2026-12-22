@@ -9,7 +9,7 @@ const TZ=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
 const CUR=LANG!=='es'?C.cur:TZ.startsWith('Europe/')||TZ.startsWith('Atlantic/Canary')?'EUR':/^America\/(Mexico_City|Monterrey|Merida|Cancun|Chihuahua|Tijuana|Hermosillo|Mazatlan|Matamoros|Bahia_Banderas|Ojinaga)/.test(TZ)?'MXN':'USD';
 const FX=CUR==='USD'?null:CUR+'=X';
 
-document.documentElement.lang=LANG;document.title=t('title');
+document.documentElement.lang=LANG;document.title=t('title')+' | Langshorts MarketCap';
 document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
 document.querySelectorAll('[data-ip]').forEach(e=>{e.placeholder=t(e.dataset.ip);e.setAttribute('aria-label',t(e.dataset.ip))});
 document.querySelectorAll('[data-ia]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.ia)));
@@ -219,7 +219,7 @@ function seo(s){
   const u=new URLSearchParams(location.search),r=s&&by[s],tmp=document.createElement('i');
   s?u.set('c',s):u.delete('c');history.replaceState(null,'',location.pathname+(u.size?'?'+u:'')+location.hash);
   tmp.innerHTML=s?dname(s):'';const n=tmp.textContent;
-  document.title=s?`${n} ${t('d.cap')}${r?' · '+WR(rk[s]):''} | ${t('title')}`:t('title');
+  document.title=s?`${n} ${t('d.cap')}${r?' · '+WR(rk[s]):''} | ${t('title')}`:t('title')+' | Langshorts MarketCap';
   meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t('d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
   // 상위 회사는 검색용 정적 페이지(/marketcap/<언어>/<slug>/)가 원본이에요. 1000위 근처는 매일 바뀌어 900위까지만
   const c=new URLSearchParams();if(s)c.set('c',s);c.set('lang',LANG);
