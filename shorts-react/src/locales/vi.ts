@@ -1090,4 +1090,8 @@ export const vi: Record<string, string> = {
   "이렇게 말해 보면 어때요?": "Thử nói thế này nhé?",
   "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "Đúng {n} câu liên tiếp! Thử cả câu {lv} nhé?",
   "{lv} 보기": "Xem {lv}",
+  "이용약관": "Điều khoản sử dụng",
+  "서비스 규칙 · 그룹방 규칙": "Quy tắc dịch vụ và phòng nhóm",
+  "개인정보처리방침": "Chính sách quyền riêng tư",
+  "무엇을 어디에 얼마나 보관하는지": "Lưu gì, ở đâu và trong bao lâu",
 };

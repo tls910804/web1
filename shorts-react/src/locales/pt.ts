@@ -826,4 +826,8 @@ export const pt: Record<string, string> = {
   "{n}장": "{n} cartões",
   "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "{n} seguidas! Quer ver frases de nível {lv} também?",
   "{lv} 보기": "Ver {lv}",
+  "이용약관": "Termos de uso",
+  "서비스 규칙 · 그룹방 규칙": "Regras do serviço e das salas",
+  "개인정보처리방침": "Política de privacidade",
+  "무엇을 어디에 얼마나 보관하는지": "O que guardamos, onde e por quanto tempo",
 };

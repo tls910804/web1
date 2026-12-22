@@ -1081,4 +1081,8 @@ export const id: Record<string, string> = {
   "이렇게 말해 보면 어때요?": "Bingung mau bilang apa?",
   "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "{n} benar berturut-turut! Mau coba kalimat {lv} juga?",
   "{lv} 보기": "Lihat {lv}",
+  "이용약관": "Ketentuan Layanan",
+  "서비스 규칙 · 그룹방 규칙": "Aturan layanan dan ruang grup",
+  "개인정보처리방침": "Kebijakan Privasi",
+  "무엇을 어디에 얼마나 보관하는지": "Apa yang disimpan, di mana, dan berapa lama",
 };

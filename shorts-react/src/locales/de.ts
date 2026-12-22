@@ -826,4 +826,8 @@ export const de: Record<string, string> = {
   "{n}장": "{n} Karten",
   "{n}개 연속 정답이에요! {lv} 문장도 볼까요?": "{n} richtig in Folge! Auch Sätze auf Stufe {lv} ansehen?",
   "{lv} 보기": "{lv} zeigen",
+  "이용약관": "Nutzungsbedingungen",
+  "서비스 규칙 · 그룹방 규칙": "Regeln für Dienst und Gruppenräume",
+  "개인정보처리방침": "Datenschutzerklärung",
+  "무엇을 어디에 얼마나 보관하는지": "Was wir wo und wie lange speichern",
 };
