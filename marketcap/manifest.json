@@ -1,0 +1,10 @@
+{
+  "name": "글로벌 시가총액 순위",
+  "short_name": "시총 순위",
+  "start_url": "/marketcap/",
+  "scope": "/marketcap/",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#f4f5f7",
+  "icons": [{ "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }]
+}
