@@ -455,11 +455,11 @@ let me=null;
 function drawMy(){
   const my=document.getElementById('my');if(!rows.length)return;
   const list=[...stars].filter(s=>by[s]).sort((x,y)=>rk[x]-rk[y]);
-  const log=window.MCAuth?`<section class="card mylog"><p>${me?t('my.on',esc(me.name)):t('my.off')}</p>${me?'':`<button id="mylogin">${t('login')}</button>`}</section>`:'';
+  const log=window.MCAuth?`<section class="card mylog"><p>${me?t('my.on',esc(me.name)):t('my.off')}</p>${me?'':`<div id="mygbtn"><button id="mylogin">${t('login')}</button></div>`}</section>`:'';
   my.innerHTML=`${log}<section class="card"><h2>${t('my.h')} <small>${t('my.s',num(list.length))}</small></h2>
     ${list.length?`<ul class="kl">${list.map(s=>{const r=by[s];return `<li data-d="${s}" tabindex="0"><button class="st on" data-s="${s}" aria-pressed="true" aria-label="${t('tag.fav')}">${STAR}</button>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[s])}${move(s)} · ${capTxt(r.cap_usd)}</span></div>${spark(r.spark)}<span class="hdv">${r.hd!=null?t('d.hd')+' '+hdTxt(r.hd):''}</span>${chg(r.change_pct)}</li>`}).join('')}</ul>`:`<p class="muted">${t('my.empty')}</p>`}
     <p class="muted fn"><a href="privacy.html">${t('pp')}</a></p></section>`;
-  if(window.mylogin)mylogin.onclick=()=>MCAuth.login();
+  if(window.mylogin){mylogin.onclick=()=>MCAuth.login();MCAuth.button(mygbtn,L,1)}
   my.querySelectorAll('.st').forEach(b0=>b0.onclick=()=>{stars.delete(b0.dataset.s);saveStars();draw();drawMine();drawMy()});
 }
 const loginBtn=document.getElementById('login');
@@ -468,7 +468,9 @@ addEventListener('mc-auth',e=>{
   me=e.detail.user;
   // 로그인하면 이 기기 ★과 계정 ★을 합쳐서 양쪽에 저장해요
   if(me){const c=e.detail.cloud;c.forEach(s=>stars.add(s));if(stars.size!==c.length)saveStars();else localStorage.setItem('mc-stars',JSON.stringify([...stars]))}
-  loginBtn.hidden=false;
+  // 로그아웃 상태: 구글 공식 버튼(바로 뜸). 안 되면 예전 버튼
+  loginBtn.hidden=!me;gbtn.innerHTML='';gbtn.hidden=!!me;
+  if(!me)MCAuth.button(gbtn,L).then(ok=>{if(!ok){loginBtn.hidden=false;gbtn.hidden=true}});
   loginBtn.innerHTML=me?`${me.photo?`<img src="${esc(me.photo)}" alt="" referrerpolicy="no-referrer">`:''}<span>${t('my.tab.on')}</span>`:`<span>${t('login')}</span>`;
   loginBtn.setAttribute('aria-label',me?t('logout.q'):t('login'));
   if(rows.length){draw();drawMine();drawMy()}
