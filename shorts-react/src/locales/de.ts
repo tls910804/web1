@@ -830,4 +830,5 @@ export const de: Record<string, string> = {
   "서비스 규칙 · 그룹방 규칙": "Regeln für Dienst und Gruppenräume",
   "개인정보처리방침": "Datenschutzerklärung",
   "무엇을 어디에 얼마나 보관하는지": "Was wir wo und wie lange speichern",
+  "문단": "Absätze",
 };

@@ -1085,4 +1085,5 @@ export const es: Record<string, string> = {
   "서비스 규칙 · 그룹방 규칙": "Reglas del servicio y de las salas",
   "개인정보처리방침": "Política de privacidad",
   "무엇을 어디에 얼마나 보관하는지": "Qué guardamos, dónde y por cuánto tiempo",
+  "문단": "Párrafos",
 };
