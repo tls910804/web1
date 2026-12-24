@@ -1,0 +1,99 @@
+"""세계 순위 맨 위 '핫한 뉴스'의 언어별 현지 기사 3개.
+GDELT가 15분마다 공개하는 기사 목록에서 골라요 (상업적 사용 가능, 사이트에 출처 링크를 꼭 달아야 해요: gdeltproject.org)"""
+import calendar, datetime as dt, html, io, json, math, re, time, urllib.request, zipfile
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+GD = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv2/"  # data.gdeltproject.org와 같은 파일, https로
+JS = Path(__file__).resolve().parents[2] / "marketcap"
+SRC = {"kor": "ko", "jpn": "ja", "zho": "zh", "spa": "es", "ind": "id"}
+HOME = {"ko": (".KS", ".KQ"), "ja": (".T",), "zh": (".SS", ".SZ", ".HK"), "es": (".MC", ".MX"), "id": (".JK",)}
+# 증시 기사인지 알아보는 말
+KEY = {"ko": r"코스피|코스닥|증시|주가|주식|나스닥|시총|시가총액|신고가|상한가|하한가",
+       "ja": r"日経平均|株価|東証|株式(?!会社)|米国株|日本株|株高|株安|ストップ高|時価総額|ナスダック",
+       "zh": r"股价|涨停|跌停|美股|A股|港股|市值|沪指|恒指|恒生|股市|纳指|道指|涨超|跌超",
+       "es": r"\bbolsas? (?:de (?:valores|madrid|nueva york|m[eé]xico|tokio)|mexicana|europeas?|asi[aá]ticas?|espa[nñ]ola)|\blas bolsas\b|wall street|\bacciones (?:suben|caen|se disparan|se desploman)|\bibex\b|\bbmv\b|nasdaq|dow jones|s&p 500|burs[aá]til|mercados? (?:financieros?|de valores)",
+       "id": r"\bihsg\b|\bsaham\b|\bbursa (?:saham|efek|asia|eropa|global|as)\b|wall street|nasdaq"}
+TRAD = re.compile("[漲價個點億萬這對開關國際產業經濟電視證際報後來車學]")  # 중국어는 간체 화면이라 번체 기사는 빼요
+GENERIC = {"the", "bank", "china", "general", "american", "national", "united", "first", "grupo", "banco", "home", "international", "applied", "texas"}
+AD = re.compile("プレスリリース|\\[광고\\]|广告")
+AGE = 18 * 3600
+
+
+def names(lang):
+    """사이트가 쓰는 회사 이름(names.js, i18n.js) → {티커: 이름}"""
+    if lang not in ("ko", "ja", "zh"): return {}
+    wd = json.loads(re.search(r"WD_NAMES=(\{.*\})", (JS / "names.js").read_text("utf-8"))[1])[lang]
+    own = re.search(r"const %s_NAMES=\{(.*?)\};" % lang.upper(), (JS / "i18n.js").read_text("utf-8"), re.S)[1]
+    return {**wd, **{a or b: n for a, b, n in re.findall(r"(?:'([^']+)'|(\w+)):'([^']*)'", own)}}
+
+
+def companies(rows, lang):
+    """[(이름 정규식, 티커, 오늘 변동%)] — 세계 100위와 그 나라 상위 60곳"""
+    local, out = names(lang), []
+    home = [r for r in rows if r["symbol"].endswith(HOME[lang])][:60]
+    for r in {r["symbol"]: r for r in rows[:100] + home}.values():
+        n = local.get(r["symbol"])
+        ks = [k.strip() for k in re.split(r"[()]", n) if len(k.strip()) >= 2] if n else []
+        en = next((w for w in re.findall(r"\w+", r["name"]) if w.lower() != "the"), "")
+        if len(en) >= 4 and en.lower() not in GENERIC: ks.append(en)
+        ks = [r"\b%s\b" % re.escape(k) if k.isascii() else re.escape(k) for k in ks]
+        if ks: out.append((re.compile("|".join(ks), re.I), r["symbol"], abs(r.get("change_pct") or 0)))
+    return out
+
+
+def clean(t):
+    """'제목 | 증권 | 신문사' 에서 제목만"""
+    t = re.sub(r"\s+", " ", html.unescape(html.unescape(t))).strip()
+    return max(re.split(r"\s+[|｜_-]\s+|[|｜_]", t), key=len).strip()
+
+
+def parse(blob):
+    """GDELT 파일 하나 → [(언어, 기사)]"""
+    z = zipfile.ZipFile(io.BytesIO(blob))
+    for l in z.read(z.namelist()[0]).decode("utf-8", "replace").split("\n"):
+        f = l.split("\t")
+        if len(f) < 27 or not f[4].startswith("https://"): continue
+        lang = SRC.get((re.search(r"srclc:(\w+)", f[25]) or [0, 0])[1])
+        t = re.search("<PAGE_TITLE>(.*?)</PAGE_TITLE>", f[26])
+        if lang and t:
+            yield lang, {"t": clean(t[1]), "u": f[4], "p": f[3], "at": calendar.timegm(time.strptime(f[1][:14], "%Y%m%d%H%M%S"))}
+
+
+def pick(lang, items, comps, now):
+    """증시 말이 있고 회사가 많이 움직였고 여러 곳에서 다룬 새 기사일수록 위로. 회사마다 1개, 모두 3개"""
+    key, seen, pool = re.compile(KEY[lang], re.I), set(), []
+    for a in items:
+        if now - a["at"] > AGE or not 10 <= len(a["t"]) <= 160 or a["t"] in seen or AD.search(a["t"]): continue
+        if lang == "zh" and TRAD.search(a["t"]): continue
+        if not key.search(a["t"]): continue
+        hit = max((c for c in comps if c[0].search(a["t"])), key=lambda c: c[2], default=None)
+        seen.add(a["t"]); pool.append((a, hit))
+    buzz = {}
+    for _, h in pool:
+        if h: buzz[h[1]] = buzz.get(h[1], 0) + 1
+    score = lambda x: (2 + min(x[1][2], 10) / 2 + 2 * math.log2(buzz[x[1][1]]) if x[1] else 0) - (now - x[0]["at"]) / 3600 * .4
+    out, used, sites = [], set(), set()
+    for a, h in sorted(pool, key=score, reverse=True):
+        s = h[1] if h else ""
+        if s and s in used or a["p"] in sites and len(sites) < 3 and len({x["p"] for x, _ in pool}) > 2: continue
+        used.add(s); sites.add(a["p"]); out.append({**{k: a[k] for k in ("t", "u", "p", "at")}, "s": s})
+        if len(out) == 3: break
+    return out
+
+
+def fetch(prev, rows, now=None):
+    """새 파일만 받고(평소 1시간 치, 처음엔 6시간 치) 지난번에 고른 것과 다시 겨뤄요 → {언어: 기사 3개}"""
+    now = now or time.time()
+    t = dt.datetime.fromtimestamp(now, dt.timezone.utc).replace(second=0, microsecond=0)
+    t -= dt.timedelta(minutes=t.minute % 15)
+    n = 4 if all(len(prev.get(l) or []) == 3 for l in KEY) else 24
+    def get(i):
+        u = GD + (t - dt.timedelta(minutes=15 * i)).strftime("%Y%m%d%H%M%S") + ".translation.gkg.csv.zip"
+        try: return list(parse(urllib.request.urlopen(u, timeout=40).read()))
+        except Exception as e: print("뉴스 파일 건너뜀:", i, e); return []  # 막 나온 시각의 파일은 아직 없을 수 있어요
+    items = {l: list(prev.get(l) or []) for l in KEY}
+    with ThreadPoolExecutor(3) as ex:
+        for part in ex.map(get, range(n)):
+            for l, a in part: items[l].append(a)
+    return {l: pick(l, items[l], companies(rows, l), now) for l in KEY}

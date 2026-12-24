@@ -38,7 +38,7 @@ const flag=c=>String.fromCodePoint(...[...c].map(x=>127397+x.charCodeAt(0)));
 const nat=n=>{const c=CODE[n];return c?flag(c)+' '+DN.of(c):n||'-'};
 const spark=v=>v?`<svg class="sp" width="100" height="30" viewBox="-1 -2 101 104" preserveAspectRatio="none" aria-label="${t('sp',t(v.at(-1)>=v[0]?'rise':'fall'))}" role="img"><polyline fill="none" stroke="${v.at(-1)>=v[0]?'#e0352b':'#0070d9'}" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${v.map((y,i)=>(i*99/(v.length-1)).toFixed(1)+','+(99-y)).join(' ')}"/></svg>`:'-';
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>',STARO='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>';
-let cx=[],etf=[],cxMore=false,etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s);
+let hot_={},cx=[],etf=[],cxMore=false,etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s);
 let wbase=null,base=null,rk={},by={},onlyFav=false,krw=0,markets=[];
 const stars=new Set(JSON.parse(localStorage.getItem('mc-stars')||'[]'));
 // ★ 저장: 이 기기 + 로그인했으면 계정에도 (auth.js)
@@ -68,16 +68,10 @@ const plain=h=>{const x=document.createElement('textarea');x.innerHTML=h;return 
 const ARROW='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9m-3-3.5L12.5 8 9 11.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 // 1. 오늘의 순위 전쟁
-// 세계 순위 맨 위 한 줄: 오늘 TOP 10에서 누가 누구를 제쳤는지 (없으면 1·2위 차이)
+// 세계 순위 맨 위: 내 언어 현지 기사 3개 (자동 갱신이 골라 둬요). GDELT 출처 링크는 사용 조건이라 지우면 안 돼요
 function drawHot(){
-  const el=document.getElementById('hot');if(!rows.length)return;
-  const up=base?rows.slice(0,10).map((r,i)=>({r,n:i+1,o:base[r.symbol]||1e9})).filter(x=>x.o>x.n).sort((x,y)=>(y.o-y.n)-(x.o-x.n)||x.n-y.n)[0]:null;
-  const B=up&&rows.slice(up.n,up.o).find(x=>(base[x.symbol]||1e9)<up.o);
-  const [a,b]=rows;
-  el.dataset.d=(up||{r:a}).r.symbol;
-  el.innerHTML=up?`<span class="hb">🔥 TOP 10</span><span class="ht">${B?t('hot.pass',`<b>${nm(up.r)}</b>`,`<b>${nm(B)}</b>`,up.n):t('hot.in',`<b>${nm(up.r)}</b>`,up.n)}</span>`
-    :`<span class="hb">👑 1</span><span class="ht">${t('hot.gap',`<b>${nm(a)}</b>`,`<b>${nm(b)}</b>`,capTxt(a.cap_usd-b.cap_usd))}</span>`;
-  el.hidden=false;
+  const el=document.getElementById('hot'),l=(hot_[LANG]||[]).filter(n=>/^https:\/\//.test(n.u));el.hidden=!l.length;
+  el.innerHTML=`<h2>🔥 ${t('hot.h')}${LANG==='en'?'':` <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener nofollow">GDELT</a>`}</h2><ul>${l.map(n=>{const r=by[n.s];return `<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${r?logo(r):'<span class="logo" aria-hidden="true">📈</span>'}<div><b>${esc(n.t)}</b><span>${r?`${nm(r)} <i class="${r.change_pct>=0?'up':'dn'}">${pct(r.change_pct)}</i> · `:''}${esc(n.p)} · ${since(n.at)}</span></div></a></li>`}).join('')}</ul>`;
 }
 function drawWar(){drawHot();
   const mv=[],race=[];
@@ -483,7 +477,21 @@ function drawMy(){
 }
 const loginBtn=document.getElementById('login');
 loginBtn.onclick=()=>me?confirm(t('logout.q'))&&MCAuth.logout():MCAuth.login();
+// 오늘 방문자 수: 관리자로 로그인했을 때만 서버가 숫자를 줘요 (다른 사람은 403이라 안 보여요)
+let visTimer;
+async function drawVis(){
+  const el=document.getElementById('vis');clearTimeout(visTimer);
+  try{
+    const k=await MCAuth.token?.();if(!k){el.hidden=true;return}
+    const r=await fetch(API+'/visits',{headers:{authorization:'Bearer '+k}});
+    if(r.status===403){el.hidden=true;return}
+    if(r.ok){const v=await r.json();el.querySelector('summary').innerHTML=`👀&nbsp;<i>오늘&nbsp;</i>${num(v.today)}<i>명</i>`;
+      el.querySelector('div').innerHTML=`오늘 <b>${num(v.today)}명</b><br>어제 <b>${num(v.yesterday)}명</b><br>최근 7일 <b>${num(v.week)}명</b>`;el.hidden=false}
+  }catch(e){}
+  visTimer=setTimeout(drawVis,6e4);
+}
 addEventListener('mc-auth',e=>{
+  drawVis();
   me=e.detail.user;
   // 로그인하면 이 기기 ★과 계정 ★을 합쳐서 양쪽에 저장해요
   if(me){const c=e.detail.cloud;c.forEach(s=>stars.add(s));if(stars.size!==c.length)saveStars();else localStorage.setItem('mc-stars',JSON.stringify([...stars]))}
@@ -527,7 +535,7 @@ async function load(){
   for(const u of SRC){
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
-      sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;
+      sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};
       draw();drawCal();drawWeek();drawMap();drawMile();drawLab();drawBell();if(CUR==='KRW'&&!loadKimchi.done){loadKimchi.done=1;loadKimchi()}drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');

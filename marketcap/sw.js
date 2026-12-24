@@ -32,7 +32,7 @@ self.addEventListener('push', (e) => {
         if (lines.length) { title = L.moved; body = lines.join('\n'); }
       }
     } catch (err) { /* 못 받으면 기본 문구 */ }
-    await self.registration.showNotification(title, { body, tag: 'marketcap', icon: '/apple-touch-icon.png' });
+    await self.registration.showNotification(title, { body, tag: 'marketcap', icon: '/marketcap/apple-touch-icon.png' });
   })());
 });
 

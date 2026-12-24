@@ -43,3 +43,21 @@ assert ago([10, None, 20, 40], [0, Y * 2, Y * 4, Y * 5]) == {"g1": 0.5, "g5": 0.
 assert ago([10, 20], [0, Y]) is None
 assert "g5" not in ago([10, 20, 40], [Y * 3, Y * 4, Y * 5])  # 상장 2년: 5년 전 없음
 print("ago ok")
+
+from extra import pick_news
+N = {"symbol": "NVDA", "name": "NVIDIA Corporation"}
+art = lambda t, at, u="https://x/" , tk=("NVDA",): {"title": t, "providerPublishTime": at, "link": u, "relatedTickers": list(tk)}
+assert pick_news(N, [art("Antimony stock wilts", 999000), art("Nvidia stumbles", 998000)], 1000000)["t"] == "Nvidia stumbles"  # 제목에 이름이 있는 것만
+assert pick_news(N, [art("Nvidia old", 1)], 1000000) is None and pick_news(N, [art("Nvidia", 999000, "javascript:1")], 1000000) is None
+assert pick_news(N, [art("Nvidia", 999000)], 1000000, ["https://x/"]) is None and pick_news(N, None, 1) is None
+print("news ok")
+
+from localnews import KEY, clean, companies, pick
+assert clean("코스피 급등 | 증권 | 신문") == "코스피 급등" and clean("英伟达大涨领衔芯片股_财经_网") == "英伟达大涨领衔芯片股"
+a = lambda t, at=99000, p="a.com": {"t": t, "u": "https://" + t, "p": p, "at": at}
+cs = companies([{"symbol": "NVDA", "name": "NVIDIA Corporation", "change_pct": 4}, {"symbol": "AAPL", "name": "Apple Inc.", "change_pct": 1}], "ko")
+got = pick("ko", [a("코스피 오늘 하루 소폭 상승 마감"), a("엔비디아 주가 크게 올라 신기록 세워", p="b.com"), a("엔비디아 주가 또 오른다는 전망 나와", p="c.com"), a("오늘 날씨는 맑고 조금 추워요", p="d.com"), a("코스피 이틀 전에 나온 오래된 기사", 1)], cs, 100000)
+assert [g["s"] for g in got] == ["NVDA", ""], got  # 회사마다 1개, 증시와 상관없거나 오래된 기사는 빼기
+import re as _re
+for l, bad in {"ja": "レポート株式会社の新製品を発表", "es": "Coordinan acciones de prevención; sensor Nuevo En Bolsa", "id": "Bursa Transfer Super League"}.items(): assert not _re.search(KEY[l], bad, _re.I), l
+print("local news ok")

@@ -26,6 +26,7 @@ if (cfg.apiKey) {
       g.renderButton(el, { theme: 'outline', shape: 'rectangular', size: wide ? 'large' : 'medium', text: wide ? 'continue_with' : 'signin', locale });
       return true;
     },
+    token: () => me?.getIdToken(),
     save: (stars) => me && F.setDoc(F.doc(db, 'users', me.uid), { stars: [...stars].slice(0, 1000), updated: F.serverTimestamp() }).catch((e) => console.warn(e)),
   };
   A.onAuthStateChanged(auth, async (u) => {

@@ -84,10 +84,11 @@ function page({ L, title, desc, url, alt, body, ld, home }) {
   return `<!DOCTYPE html>
 <html lang="${L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WYN0FDSYCH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-WYN0FDSYCH")</script>
+<script>/* 방문자 수: 이 기기는 하루 한 번만 (한국 날짜) */try{var hd=new Date(Date.now()+324e5).toISOString().slice(0,10);if(location.hostname==="langshorts.com"&&localStorage.getItem("mc-hit")!==hd)fetch("https://marketcap-proto.ai-call-worker.workers.dev/hit",{method:"POST",keepalive:true}).then(function(r){if(r.ok)localStorage.setItem("mc-hit",hd)}).catch(function(){})}catch(e){}</script>
 <meta name="google-adsense-account" content="ca-pub-1041361584673517"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1041361584673517" crossorigin="anonymous"></script>
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">${alts}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="Langshorts"><meta name="twitter:card" content="summary">
-<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#f4f5f7">
+<link rel="icon" type="image/png" href="/marketcap/logo-96.png"><link rel="apple-touch-icon" href="/marketcap/apple-touch-icon.png"><meta name="theme-color" content="#f4f5f7">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>

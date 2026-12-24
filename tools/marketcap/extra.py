@@ -1,6 +1,6 @@
 # data_all.json에 본사 국가(country)와 최근 30일 종가(spark, 0~99)를 붙여요
 # 국가는 거의 안 바뀌어서 country.json과 지난번에 올린 데이터에서 다시 쓰고, 모르는 회사만 한 번에 MAX개까지 물어봐요
-import json, sys, datetime as dt, urllib.request, urllib.error, urllib.parse, http.cookiejar
+import json, re, sys, time, datetime as dt, urllib.request, urllib.error, urllib.parse, http.cookiejar
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 CACHE = Path(__file__).with_name("country.json")
@@ -33,6 +33,37 @@ def rebase(prev, now, field="base", week=False):
     if prev.get(field + "_day") == day and prev.get(field): return day, prev[field]
     if prev.get("rows"): return day, {r["symbol"]: i + 1 for i, r in enumerate(prev["rows"][:1000])}
     return day, None
+
+def pick_news(r, items, now, seen=()):
+    """그 회사 기사이고 제목에 이름(또는 티커)이 있는 이틀 안 기사 1개"""
+    words = lambda x: re.findall(r"\w+", x.lower())
+    keys = {next((w for w in words(r["name"]) if w != "the"), ""), r["symbol"].lower().split(".")[0]}
+    for n in sorted(items or [], key=lambda n: -n.get("providerPublishTime", 0)):
+        u, t, at = n.get("link") or "", n.get("title") or "", n.get("providerPublishTime", 0)
+        if u.startswith("https://") and u not in seen and now - at < 172800 and r["symbol"] in (n.get("relatedTickers") or []) and keys & set(words(t)):
+            return {"s": r["symbol"], "t": t, "u": u, "p": n.get("publisher", ""), "at": at}
+
+def add_hot(prev):
+    """세계 순위 맨 위 뉴스 3개. 영어는 100위 안에서 오늘 크게 움직인 순서로, 회사마다 1개. 막히면 멈추고 지난번 것을 써요.
+    다른 언어는 localnews.py가 현지 기사로 골라요"""
+    data = json.load(open("data_all.json"))
+    top = sorted((r for r in data["rows"][:100] if r.get("change_pct") is not None), key=lambda r: -abs(r["change_pct"]))
+    hot = []
+    try:
+        for r in top[:15]:
+            q = urllib.request.Request("https://query1.finance.yahoo.com/v1/finance/search?quotesCount=0&newsCount=8&q=" + urllib.parse.quote(r["symbol"]), headers={"User-Agent": "Mozilla/5.0"})
+            n = pick_news(r, json.load(urllib.request.urlopen(q, timeout=15)).get("news"), time.time(), [h["u"] for h in hot])
+            if n: hot.append(n)
+            if len(hot) == 3: break
+    except Exception as e: print("뉴스 못 받음:", e)
+    old = prev.get("hot") or {}
+    try:
+        from localnews import fetch
+        local = fetch(old, data["rows"])
+    except Exception as e: print("현지 뉴스 못 받음:", e); local = {k: v for k, v in old.items() if k != "en"}
+    data["hot"] = {**local, "en": hot if len(hot) == 3 else old.get("en") or hot}
+    json.dump(data, open("data_all.json", "w"), ensure_ascii=False, separators=(",", ":"))
+    print("hot", {k: len(v) for k, v in data["hot"].items()})
 
 def load_prev():
     try: return json.load(urllib.request.urlopen(PREV, timeout=30))
@@ -131,3 +162,5 @@ if __name__ == "__main__":
     add_base(prev)  # Yahoo가 막혀도 어제 순위는 남겨요
     try: main(prev)
     except Exception as e: print("extra 실패, 시세만 올려요:", e)  # 그래프·국가가 없어도 순위는 갱신
+    try: add_hot(prev)
+    except Exception as e: print("뉴스 실패:", e)
