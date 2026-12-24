@@ -118,8 +118,8 @@ function drawKr(){
   const fav=C.fav.filter(s=>by[s]).map(s=>by[s]).sort((a,b)=>(b.change_pct||0)-(a.change_pct||0));
   const home=rows.filter(isHome);
   const list=home.filter(r=>hSeg==='all'||r.symbol.endsWith('.'+hSeg));
-  const kitem=(r,i)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[r.symbol])}${move(r.symbol)} · ${capTxt(r.cap_usd)}</span></div><span class="ks">${spark(r.spark)}</span>${chg(r.change_pct)}</li>`;
-  const item=r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[r.symbol])}${move(r.symbol)} · ${capTxt(r.cap_usd)}</span></div>${chg(r.change_pct)}</li>`;
+  const kitem=(r,i)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.price.toLocaleString(L)} ${r.currency}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capTxt(r.cap_usd)}</span></div><span class="ks">${spark(r.spark)}</span>${chg(r.change_pct)}</li>`;
+  const item=r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.price.toLocaleString(L)} ${r.currency}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capTxt(r.cap_usd)}</span></div>${chg(r.change_pct)}</li>`;
   const top100=home.filter(r=>rk[r.symbol]<=100).length,sum=home.reduce((a,r)=>a+r.cap_usd,0);
   // 상장 시장으로 묶은 나라별 합계
   const tot={};rows.forEach(r=>{const c=mkt(r.symbol);if(c)tot[c]=(tot[c]||0)+r.cap_usd});
