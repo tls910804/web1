@@ -59,7 +59,9 @@ const koM=v=>v>=1e12?num(v/1e12,v<1e13?1:0)+'조 원':v>=1e8?num(v/1e8,v<1e10?2:
 const money=v=>LANG==='ko'&&CUR==='KRW'?koM(v):new Intl.NumberFormat(L,v>=1e6?{style:'currency',currency:CUR,notation:'compact',maximumSignificantDigits:4}:{style:'currency',currency:CUR,maximumFractionDigits:0}).format(v);
 const lp=usd=>{const r=rate();if(!FX||!r||usd==null)return'';const v=usd*r;
   return LANG==='ko'&&CUR==='KRW'?num(v,v<10?2:0)+'원':new Intl.NumberFormat(L,{style:'currency',currency:CUR,maximumFractionDigits:v<10?2:0}).format(v)};
-const also=usd=>{const s=lp(usd);return s?` <small class="lc">≈ ${s}</small>`:''};
+// 내 화폐를 크게, 달러를 작게
+const sw=(usd,usdStr)=>{const s=lp(usd);return s?`${s} <small class="lc">${usdStr}</small>`:usdStr};
+const capD=usd=>rate()&&FX?`${capTxt(usd)} <small class="lc">${fmt(usd)}</small>`:capTxt(usd);
 const capTxt=usd=>{const r=rate();return r?money(usd*r):fmt(usd)};
 const usdTxt=v=>LANG==='ko'?(v>=1e12?v/1e12+'조 달러':num(v/1e8)+'억 달러'):new Intl.NumberFormat(L,{style:'currency',currency:'USD',notation:'compact'}).format(v);
 const plain=h=>{const x=document.createElement('textarea');x.innerHTML=h;return x.value};
@@ -121,8 +123,8 @@ function drawKr(){
   const fav=C.fav.filter(s=>by[s]).map(s=>by[s]).sort((a,b)=>(b.change_pct||0)-(a.change_pct||0));
   const home=rows.filter(isHome);
   const list=home.filter(r=>hSeg==='all'||r.symbol.endsWith('.'+hSeg));
-  const kitem=(r,i)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.price.toLocaleString(L)} ${r.currency}</b>${r.currency==='USD'?also(r.price):''} · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capTxt(r.cap_usd)}</span></div><span class="ks">${spark(r.spark)}</span>${chg(r.change_pct)}</li>`;
-  const item=r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.price.toLocaleString(L)} ${r.currency}</b>${r.currency==='USD'?also(r.price):''} · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capTxt(r.cap_usd)}</span></div>${chg(r.change_pct)}</li>`;
+  const kitem=(r,i)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):r.price.toLocaleString(L)+' '+r.currency}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div><span class="ks">${spark(r.spark)}</span>${chg(r.change_pct)}</li>`;
+  const item=r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):r.price.toLocaleString(L)+' '+r.currency}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div>${chg(r.change_pct)}</li>`;
   const top100=home.filter(r=>rk[r.symbol]<=100).length,sum=home.reduce((a,r)=>a+r.cap_usd,0);
   // 상장 시장으로 묶은 나라별 합계
   const tot={};rows.forEach(r=>{const c=mkt(r.symbol);if(c)tot[c]=(tot[c]||0)+r.cap_usd});
@@ -131,7 +133,7 @@ function drawKr(){
   const vs=(a,b,la,lb)=>{const w=a.cap_usd/(a.cap_usd+b.cap_usd)*100,na=la||nm(a),nb=lb||nm(b),big=a.cap_usd>=b.cap_usd;
     return `<li class="vs"><div class="vh"><div>${logo(a)}<span>${na}</span></div><div>${logo(b)}<span>${nb}</span></div></div>
     <div class="vb" role="img" aria-label="${na} ${w.toFixed(0)}%, ${nb} ${(100-w).toFixed(0)}%"><i style="width:${w}%"></i><i style="flex:1"></i></div>
-    <div class="vt"><span><b>${capTxt(a.cap_usd)}</b>${rk[a.symbol]?' · '+WR(rk[a.symbol]):''}</span><span>${rk[b.symbol]?WR(rk[b.symbol])+' · ':''}<b>${capTxt(b.cap_usd)}</b></span></div>
+    <div class="vt"><span><b>${capD(a.cap_usd)}</b>${rk[a.symbol]?' · '+WR(rk[a.symbol]):''}</span><span>${rk[b.symbol]?WR(rk[b.symbol])+' · ':''}<b>${capD(b.cap_usd)}</b></span></div>
     <div class="vt"><span>${t('vs.big',big?na:nb,(Math.max(a.cap_usd,b.cap_usd)/Math.min(a.cap_usd,b.cap_usd)).toFixed(2))}</span></div></li>`};
   const rivals=C.rival.filter(([a,b])=>by[a]&&by[b]).map(([a,b])=>vs(by[a],by[b]));
   if(C.home[0]!=='US'&&by.AAPL)rivals.push(vs({symbol:'_H',name:DN.of(C.home[0]),cap_usd:sum},by.AAPL,t('vs.total',DN.of(C.home[0]),num(home.length)),t('vs.apple')));
@@ -143,7 +145,7 @@ function drawKr(){
     ${list.length>10?`<button class="more" id="krm">${hN<list.length?`${t('more+50')} (${num(hN)}/${num(list.length)})`:t('fold')}</button>`:''}</section>
   <section class="card"><h2>${t('h.rival')}</h2><ul>${rivals.join('')}</ul></section>
   <section class="card"><h2>${t('h.ctry')} <small>${t('h.ctry.s',DN.of(C.home[0]),hr)}</small></h2>
-    <ul class="cb">${show.map(([c,v])=>`<li class="${C.home.includes(c)?'me':''}"><span class="n">${ctry.findIndex(x=>x[0]===c)+1}</span><span>${flag(c)} ${DN.of(c)}</span><span class="v">${capTxt(v)}</span><span class="bar" style="width:${Math.max(1,v/max*100)}%"></span></li>`).join('')}</ul></section>
+    <ul class="cb">${show.map(([c,v])=>`<li class="${C.home.includes(c)?'me':''}"><span class="n">${ctry.findIndex(x=>x[0]===c)+1}</span><span>${flag(c)} ${DN.of(c)}</span><span class="v">${capD(v)}</span><span class="bar" style="width:${Math.max(1,v/max*100)}%"></span></li>`).join('')}</ul></section>
   <section class="card"><h2>${t('h.fav')} <small>${t('h.fav.s')}</small></h2>
     ${FX&&r?`<p class="fxl">${t('fxl',num(r,r<10?3:1),CUR)}</p>`:''}
     <ul class="kl">${fav.map(item).join('')}</ul></section>
@@ -181,7 +183,7 @@ const mval=m=>{const p=m.price,s=m.symbol;if(p==null)return'-';
   if(s==='^TNX')return p.toFixed(2)+'%';
   if(s==='^VIX'||s==='DX-Y.NYB')return p.toFixed(1);
   if(s[0]==='^'||s==='000001.SS')return num(p);
-  return px(p)+(s.endsWith('=X')?'':also(p))};
+  return s.endsWith('=X')?px(p):sw(p,px(p))};
 const px=p=>'$'+(p>=100?num(p):p>=1?num(p,2):+p.toPrecision(3));  // 코인은 0.00001달러도 있어요
 // 내 돈으로 본 값: 금은 한 돈(한국)·1그램(일·중·인니)·1온스, 코인은 환율만 곱한 값
 const mkr=m=>{const r=rate(),s=m.symbol;if(!m.price||!r||!FX)return'';
@@ -194,7 +196,7 @@ function drawMk(){
   const M=Object.fromEntries(markets.map(m=>[m.symbol,m]));
   const all=rows.slice(0,40).map(r=>({s:r.symbol,cap:r.cap_usd,name:nm(r),r})).concat(markets.filter(m=>m.cap_usd).map(m=>({s:m.symbol,cap:m.cap_usd,name:MN(m.symbol)[0],a:1}))).sort((a,b)=>b.cap-a.cap);
   const pos=s=>all.findIndex(x=>x.s===s)+1,ins=[],g=M['GC=F'],b=M['BTC-USD'];
-  if(g?.cap_usd)ins.push([t('tag.gold'),t('ins.gold',capTxt(g.cap_usd),pos('GC=F'),nm(rows[0]),(g.cap_usd/rows[0].cap_usd).toFixed(1))]);
+  if(g?.cap_usd)ins.push([t('tag.gold'),t('ins.gold',capD(g.cap_usd),pos('GC=F'),nm(rows[0]),(g.cap_usd/rows[0].cap_usd).toFixed(1))]);
   if(b?.cap_usd){const i=pos('BTC-USD');ins.push([t('tag.coin'),t('ins.btc',i,all[i-2]?.name||'-',all[i]?.name||'-')])}
   const idx=[...new Set(['^GSPC','^IXIC',...C.idx])].filter(s=>M[s]);
   if(idx.length)ins.push([t('tag.today'),idx.map(s=>`${MN(s)[0]} <b class="${M[s].change_pct>=0?'up':'dn'}">${pct(M[s].change_pct)}</b>`).join(', ')]);
@@ -207,7 +209,7 @@ function drawMk(){
   const list=ss=>[...new Set(ss)].filter(s=>s&&M[s]).map(s=>mrow(M[s])).join('');
   box.innerHTML=`<div class="kg">
   <section class="card wide"><h2>${t('mk.ins')}</h2><ul class="ins">${ins.map(([a,x])=>`<li><span class="tag">${a}</span><span>${x}</span></li>`).join('')}</ul></section>
-  <section class="card"><h2>${t('mk.assets')} <small>${t('mk.assets.s')}</small></h2><ul class="kl">${all.slice(0,20).map((x,i)=>`<li data-d="${x.s}" tabindex="0"${x.a?' class="as"':''}><span class="wrk">${i+1}</span>${x.a?badge(x.s):logo(x.r)}<div class="wn"><b>${x.name}</b><span>${t(x.a?'asset':'company')}</span></div><div class="kv"><b>${capTxt(x.cap)}</b></div></li>`).join('')}</ul></section>
+  <section class="card"><h2>${t('mk.assets')} <small>${t('mk.assets.s')}</small></h2><ul class="kl">${all.slice(0,20).map((x,i)=>`<li data-d="${x.s}" tabindex="0"${x.a?' class="as"':''}><span class="wrk">${i+1}</span>${x.a?badge(x.s):logo(x.r)}<div class="wn"><b>${x.name}</b><span>${t(x.a?'asset':'company')}</span></div><div class="kv"><b>${capD(x.cap)}</b></div></li>`).join('')}</ul></section>
   <section class="card"><h2>${t('mk.idx')}</h2><ul class="kl ml">${list([...C.idx,'^GSPC','^IXIC','^DJI','^N225','^HSI','000001.SS','^KS11'])}</ul></section>
   <section class="card"><h2>${t('mk.gold')}</h2><ul class="kl ml">${list(['GC=F','SI=F','BTC-USD','ETH-USD'])}</ul></section>
   <section class="card"><h2>${t('mk.fx')}</h2><ul class="kl ml">${list(['CL=F',FX,'DX-Y.NYB','^TNX','^VIX'])}</ul></section>
@@ -220,9 +222,9 @@ function drawMk(){
 // 코인 탭: 시가총액 상위 100개 코인
 function drawCoin(){
   const box=document.getElementById('coin');if(!cx.length)return;
-  box.innerHTML=`<section class="card"><h2>${t('cx.h')} <small>${t('cx.s')}</small></h2><ul class="kl">${cx.map((x,i)=>arow(x,i,`${esc(x.symbol.replace(/\d*-USD$/,''))} · ${px(x.price)}${also(x.price)}`)).join('')}</ul></section>`;
+  box.innerHTML=`<section class="card"><h2>${t('cx.h')} <small>${t('cx.s')}</small></h2><ul class="kl">${cx.map((x,i)=>arow(x,i,`${esc(x.symbol.replace(/\d*-USD$/,''))} · ${sw(x.price,px(x.price))}`)).join('')}</ul></section>`;
 }
-const arow=(x,i,sub)=>`<li data-d="${esc(x.symbol)}" tabindex="0"><span class="wrk">${i+1}</span>${logo({name:x.name,symbol:x.symbol.replace(/\d*-USD$/,'USD')})}<div class="wn"><b>${esc(x.name)}</b><span>${sub}</span></div><div class="kv"><b>${capTxt(x.cap_usd)}</b></div>${chg(x.change_pct)}</li>`;
+const arow=(x,i,sub)=>`<li data-d="${esc(x.symbol)}" tabindex="0"><span class="wrk">${i+1}</span>${logo({name:x.name,symbol:x.symbol.replace(/\d*-USD$/,'USD')})}<div class="wn"><b>${esc(x.name)}</b><span>${sub}</span></div><div class="kv"><b>${capD(x.cap_usd)}</b></div>${chg(x.change_pct)}</li>`;
 
 // 6. 회사 상세 · 그때 샀다면 · 실적 발표 · 주간 정리 · 김치 프리미엄 · 업종 지도 · 아침 알림
 const API='https://marketcap-proto.ai-call-worker.workers.dev';
@@ -249,8 +251,8 @@ async function openDetail(s){
   dSym=s;dRange='1y';const r=by[s],m=markets.find(x=>x.symbol===s)||XA(s),c=r?r.change_pct:m?.change_pct;
   sheet.innerHTML=`<div class="sh-h">${r?logo(r):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(s)}</span></div>
     ${r?`<button class="st${stars.has(s)?' on':''}" data-s="${s}" aria-pressed="${stars.has(s)}" aria-label="${t('tag.fav')}">${stars.has(s)?STAR:STARO}</button>`:''}<button class="x" aria-label="${t('close')}">✕</button></div>
-  <div class="sh-n">${r?`<div><span>${t('d.rank')}</span><b>${R(rk[s])}${move(s)}</b></div><div><span>${t('d.cap')}</span><b>${capTxt(r.cap_usd)}</b></div>`:''}
-    <div><span>${t('d.price')}</span><b>${r?`${r.price?.toLocaleString(L)} ${r.currency}${r.currency==='USD'?also(r.price):''}`:m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
+  <div class="sh-n">${r?`<div><span>${t('d.rank')}</span><b>${R(rk[s])}${move(s)}</b></div><div><span>${t('d.cap')}</span><b>${capD(r.cap_usd)}</b></div>`:''}
+    <div><span>${t('d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):`${r.price?.toLocaleString(L)} ${r.currency}`):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
   <div class="seg" role="group" aria-label="${t('period')}">${RG.map(([k,l])=>`<button data-r="${k}" aria-pressed="${k===dRange}">${t(l)}</button>`).join('')}</div>
   <div id="dch" class="dch"><p class="muted">${t('loading')}</p></div>
   <div class="calc"><h3>${t('calc.h')}</h3><label>${t('calc.l',`<input id="amt" type="number" inputmode="numeric" min="1" value="${C.amt[1]}">`,'<span id="ago"></span>',C.amt[2]||CUR)}</label><p id="calc" class="muted">-</p></div>
@@ -373,8 +375,8 @@ function drawMile(){
   rows.slice(0,300).forEach((r,i)=>{
     const c=r.change_pct;if(c==null)return;const prev=r.cap_usd/(1+c/100);
     const up=STEPS.filter(x=>prev<x&&r.cap_usd>=x).at(-1),dn=STEPS.filter(x=>prev>=x&&r.cap_usd<x)[0];
-    if(up)out.push({r,w:r.cap_usd,t:t('mile.up',usdTxt(up)+(lp(up)?` (≈ ${capTxt(up)})`:'')),p:t('p.up'),cls:'up'});
-    if(dn)out.push({r,w:r.cap_usd,t:t('mile.dn',usdTxt(dn)+(lp(dn)?` (≈ ${capTxt(dn)})`:'')),p:t('p.dn'),cls:'out'});
+    if(up)out.push({r,w:r.cap_usd,t:t('mile.up',lp(up)?`${capTxt(up)} (${usdTxt(up)})`:usdTxt(up)),p:t('p.up'),cls:'up'});
+    if(dn)out.push({r,w:r.cap_usd,t:t('mile.dn',lp(dn)?`${capTxt(dn)} (${usdTxt(dn)})`:usdTxt(dn)),p:t('p.dn'),cls:'out'});
     const o=base?.[r.symbol],n=i+1;
     if(o)for(const k of [1,3,10])if(n<=k&&o>k){out.push({r,w:r.cap_usd*2,t:k===1?t('mile.1'):t('mile.k',k,R(o),R(n)),p:k===1?R(1):'TOP '+k,cls:'up'});break}
     if(o&&C.home[0]!=='US'&&isHome(r)&&n<o&&n<=100)out.push({r,w:r.cap_usd*1.5,t:t('mile.home',DN.of(mkt(r.symbol)),R(o),R(n)),p:'▲'+(o-n),cls:'up'});
@@ -452,7 +454,7 @@ function drawLab(){
     <ul class="kl rw">${then.map((x,i)=>`<li data-d="${x.r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(x.r)}<div class="wn"><b>${nm(x.r)}</b><span>${t('rw.then',capTxt(x.v))}</span></div><span class="now">${t('rw.now',R(rk[x.r.symbol]))}</span></li>`).join('')}</ul>
     <p class="muted fn">${t('rw.fn')}</p></section>
   <section class="card"><h2>${t('nt.h')} <small>${t('nt.s')}</small></h2>
-    <ul class="cb">${nshow.map(([c,x])=>`<li class="${hc(c)?'me':''}"><span class="n">${na.findIndex(y=>y[0]===c)+1}</span><span>${nat(c)} <small class="muted">${t('nt.n',num(x.n),nm(x.top))}</small></span><span class="v">${capTxt(x.v)}</span><span class="bar" style="width:${Math.max(1,x.v/nmax*100)}%"></span></li>`).join('')||`<li class="muted">${t('nt.wait')}</li>`}</ul></section>
+    <ul class="cb">${nshow.map(([c,x])=>`<li class="${hc(c)?'me':''}"><span class="n">${na.findIndex(y=>y[0]===c)+1}</span><span>${nat(c)} <small class="muted">${t('nt.n',num(x.n),nm(x.top))}</small></span><span class="v">${capD(x.v)}</span><span class="bar" style="width:${Math.max(1,x.v/nmax*100)}%"></span></li>`).join('')||`<li class="muted">${t('nt.wait')}</li>`}</ul></section>
   <section class="card"><h2>${t('dv.h')} <small>${t('dv.s')}</small></h2>
     <ul class="kl">${dv.map(r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${t('dv.ex',money(C.div),money(C.div*r.div/100))}</span></div><b class="dy">${r.div.toFixed(2)}%</b></li>`).join('')||`<li class="muted">${t('dv.wait')}</li>`}</ul>
     <p class="muted fn">${t('dv.fn')}</p></section>
@@ -474,7 +476,7 @@ function drawMy(){
   const list=[...stars].filter(s=>by[s]).sort((x,y)=>rk[x]-rk[y]);
   const log=window.MCAuth?`<section class="card mylog"><p>${me?t('my.on',esc(me.name)):t('my.off')}</p>${me?'':`<div id="mygbtn"><button id="mylogin">${t('login')}</button></div>`}</section>`:'';
   my.innerHTML=`${log}<section class="card"><h2>${t('my.h')} <small>${t('my.s',num(list.length))}</small></h2>
-    ${list.length?`<ul class="kl">${list.map(s=>{const r=by[s];return `<li data-d="${s}" tabindex="0"><button class="st on" data-s="${s}" aria-pressed="true" aria-label="${t('tag.fav')}">${STAR}</button>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[s])}${move(s)} · ${capTxt(r.cap_usd)}</span></div>${spark(r.spark)}<span class="hdv">${r.hd!=null?t('d.hd')+' '+hdTxt(r.hd):''}</span>${chg(r.change_pct)}</li>`}).join('')}</ul>`:`<p class="muted">${t('my.empty')}</p>`}
+    ${list.length?`<ul class="kl">${list.map(s=>{const r=by[s];return `<li data-d="${s}" tabindex="0"><button class="st on" data-s="${s}" aria-pressed="true" aria-label="${t('tag.fav')}">${STAR}</button>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[s])}${move(s)} · ${capD(r.cap_usd)}</span></div>${spark(r.spark)}<span class="hdv">${r.hd!=null?t('d.hd')+' '+hdTxt(r.hd):''}</span>${chg(r.change_pct)}</li>`}).join('')}</ul>`:`<p class="muted">${t('my.empty')}</p>`}
     <p class="muted fn"><a href="privacy.html">${t('pp')}</a></p></section>`;
   if(window.mylogin){mylogin.onclick=()=>MCAuth.login();MCAuth.button(mygbtn,L,1)}
   my.querySelectorAll('.st').forEach(b0=>b0.onclick=()=>{stars.delete(b0.dataset.s);saveStars();draw();drawMine();drawMy()});
@@ -495,7 +497,7 @@ addEventListener('mc-auth',e=>{
 
 // 7. 오늘 많이 오른·내린 큰 회사 · 1년 최고가보다 많이 빠진 큰 회사
 let movDir='up';
-const krow=(r,i,right)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[r.symbol])} · ${capTxt(r.cap_usd)}</span></div>${right}</li>`;
+const krow=(r,i,right)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[r.symbol])} · ${capD(r.cap_usd)}</span></div>${right}</li>`;
 const hdTxt=h=>h>-.02?t('hd.near'):Math.round(h*100)+'%';
 function drawMov(){
   const up=movDir==='up',list=rows.slice(0,500).filter(r=>r.change_pct!=null&&(up?r.change_pct>0:r.change_pct<0)).sort((a,b)=>up?b.change_pct-a.change_pct:a.change_pct-b.change_pct).slice(0,10);
@@ -517,7 +519,7 @@ function draw(){
   info.textContent=t('pageinfo',page+1,pages,num(hit.length));prev.disabled=page==0;next.disabled=page>=pages-1;
   b.innerHTML=hit.slice(page*SIZE,(page+1)*SIZE).map(({r,i})=>{
     const c=r.change_pct,on=stars.has(r.symbol);
-    return `<tr data-d="${r.symbol}" tabindex="0"><td><button class="st${on?' on':''}" data-s="${r.symbol}" aria-pressed="${on}" aria-label="${esc(r.name)} ${t('tag.fav')}">${on?STAR:STARO}</button></td><td>${i+1}${move(r.symbol,1)}</td><td><div class="co">${logo(r)}<div>${nm(r)}<br><span class="sym">${NAMES[r.symbol]?esc(r.name)+' · ':''}${r.symbol}</span></div></div></td><td>${fmt(r.cap_usd)}${FX&&rate()?`<br><small class="lc">${capTxt(r.cap_usd)}</small>`:''}</td><td>${r.price?.toLocaleString(L)} ${r.currency}${r.currency==='USD'&&FX?`<br>${also(r.price).trim()}`:''}</td><td class="${c>=0?'up':'dn'}">${pct(c)}</td><td>${spark(r.spark)}</td><td class="nat">${nat(r.country)}</td></tr>`}).join('');
+    return `<tr data-d="${r.symbol}" tabindex="0"><td><button class="st${on?' on':''}" data-s="${r.symbol}" aria-pressed="${on}" aria-label="${esc(r.name)} ${t('tag.fav')}">${on?STAR:STARO}</button></td><td>${i+1}${move(r.symbol,1)}</td><td><div class="co">${logo(r)}<div>${nm(r)}<br><span class="sym">${NAMES[r.symbol]?esc(r.name)+' · ':''}${r.symbol}</span></div></div></td><td>${FX&&rate()?`${capTxt(r.cap_usd)}<br><small class="lc">${fmt(r.cap_usd)}</small>`:fmt(r.cap_usd)}</td><td>${r.currency==='USD'&&lp(r.price)?`${lp(r.price)}<br><small class="lc">${r.price.toLocaleString(L)} USD</small>`:`${r.price?.toLocaleString(L)} ${r.currency}`}</td><td class="${c>=0?'up':'dn'}">${pct(c)}</td><td>${spark(r.spark)}</td><td class="nat">${nat(r.country)}</td></tr>`}).join('');
 }
 // 데이터 주소: 자동 갱신이 올리는 GitHub 파일 → 예전 Worker(110개) → 같은 폴더 파일. 미리보기는 MC_SRC로 바꿔요
 const SRC=window.MC_SRC||['https://raw.githubusercontent.com/tls910804/web1/marketcap-data/data.json','https://marketcap-proto.ai-call-worker.workers.dev/','data_all.json'];
