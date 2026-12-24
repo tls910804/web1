@@ -1,7 +1,8 @@
 // 글로벌 시가총액 순위 — 화면 코드. 글자·언어별 설정은 i18n.js (I18N, CFG)
 const LANGS=['ko','en','ja','zh','es','id'];
 const LANG=(()=>{const q=new URLSearchParams(location.search).get('lang');if(LANGS.includes(q)){localStorage.setItem('mc-lang',q);return q}
-  const s=localStorage.getItem('mc-lang');if(LANGS.includes(s))return s;const n=(navigator.language||'en').slice(0,2);return LANGS.includes(n)?n:'en'})();
+  const s=localStorage.getItem('mc-lang');if(LANGS.includes(s))return s;
+  return (navigator.languages||[navigator.language||'en']).map(x=>x.slice(0,2)).find(x=>LANGS.includes(x))||'en'})();// 처음 오면 그 사람 기기 언어로
 const C=CFG[LANG],D=I18N[LANG],L=C.loc;
 const t=(k,...a)=>String(D[k]??I18N.en[k]??k).replace(/\{(\d)\}/g,(_,i)=>a[i]);
 // 돈 단위: 언어마다 정해 두고, 스페인어는 사는 곳(시간대)으로 유로·페소·달러를 골라요
@@ -235,8 +236,8 @@ function seo(s){
   document.title=s?`${n} ${t('d.cap')}${r?' · '+WR(rk[s]):''} | ${t('title')}`:t('title')+' | Langshorts MarketCap';
   meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t('d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
   // 상위 회사는 검색용 정적 페이지(/marketcap/<언어>/<slug>/)가 원본이에요. 1000위 근처는 매일 바뀌어 900위까지만
-  const c=new URLSearchParams();if(s)c.set('c',s);c.set('lang',LANG);
-  meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:SITE+'?'+c;
+  const c=s?'?'+new URLSearchParams({c:s,lang:LANG}):'';
+  meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:SITE+c;
 }
 sheet.addEventListener('close',()=>{dSym=null;seo(null)});
 const RG=[['1mo','r.1mo'],['1y','r.1y'],['5y','r.5y']];
@@ -338,29 +339,12 @@ function drawMap(){
 }
 addEventListener('resize',()=>{clearTimeout(drawMap.t);drawMap.t=setTimeout(drawMap,200)});
 
-// 아침 알림: 랭쇼츠 알림 서버(ai-call-worker/src/push.ts)가 내 시간 아침 8시에 깨우면 sw.js가 순위 변동을 띄워요
-const PUSH_API='https://langshort-push.ai-call-worker.workers.dev',PUSH_KEY='BM_VPvTuExd1Ntpb-or1axK2cv9al8f47lXZQuWa3dS6OzOSe9iug4RAjgC3vMJ-qAZXR_V3wnuWVAYsP8BydD8';
-const pushOK=()=>'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window;
-function drawBell(){
-  const on=localStorage.getItem('mc-push')==='1';
-  bell.textContent=t(on?'bell.on':'bell.off');bell.setAttribute('aria-pressed',on);
-  if(!pushOK())bell.title=t(/iPhone|iPad/.test(navigator.userAgent)?'bell.ios':'bell.nosup');
-}
-bell.onclick=async()=>{
-  if(!pushOK()){alert(bell.title);return}
-  const on=localStorage.getItem('mc-push')==='1';
-  try{const reg=await navigator.serviceWorker.register('sw.js');await navigator.serviceWorker.ready;
-    let sub=await reg.pushManager.getSubscription();
-    if(on){if(sub){await fetch(PUSH_API+'/unsub',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({url:sub.endpoint})});await sub.unsubscribe()}localStorage.removeItem('mc-push');return drawBell()}
-    if(await Notification.requestPermission()!=='granted')return alert(t('bell.denied'));
-    await (await caches.open('mc')).put('lang',new Response(LANG));// 알림 글자 언어 (sw.js가 읽어요)
-    const key=Uint8Array.from(atob(PUSH_KEY.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
-    sub=sub||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:key});
-    const r=await fetch(PUSH_API+'/sub',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({url:sub.endpoint,tz:TZ,m:true,e:false,due:0})});
-    if(!r.ok)throw r.status;localStorage.setItem('mc-push','1');drawBell();
-  }catch(e){alert(t('bell.fail'))}
-};
-if(localStorage.getItem('mc-push')==='1')caches.open('mc').then(c=>c.put('lang',new Response(LANG))).catch(()=>{});
+// 아침 알림은 없앴어요. 예전에 켠 기기는 다시 들어왔을 때 저절로 꺼 줘요 (서버에서도 빼고, sw.js도 지워요)
+if(localStorage.getItem('mc-push')==='1')(async()=>{
+  const reg=await navigator.serviceWorker.getRegistration('./'),sub=await reg?.pushManager.getSubscription();
+  if(sub){const r=await fetch('https://langshort-push.ai-call-worker.workers.dev/unsub',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({url:sub.endpoint})});if(!r.ok)return;await sub.unsubscribe()}
+  await reg?.unregister();localStorage.removeItem('mc-push');
+})().catch(()=>{});
 
 // 7. 큰 고비: 시총 큰 숫자를 넘거나, 1·3·10위 안으로 들어온 순간
 const STEPS=[1e11,2e11,5e11,...Array.from({length:10},(_,i)=>(i+1)*1e12)];
@@ -485,7 +469,8 @@ async function drawVis(){
     const k=await MCAuth.token?.();if(!k){el.hidden=true;return}
     const r=await fetch(API+'/visits',{headers:{authorization:'Bearer '+k}});
     if(r.status===403){el.hidden=true;return}
-    if(r.ok){const v=await r.json();el.querySelector('summary').innerHTML=`👀&nbsp;<i>오늘&nbsp;</i>${num(v.today)}<i>명</i>`;
+    if(r.ok){localStorage.setItem('mc-nohit','1');// 관리자 기기는 방문자로 안 세요
+      const v=await r.json();el.querySelector('summary').innerHTML=`👀&nbsp;<i>오늘&nbsp;</i>${num(v.today)}<i>명</i>`;
       el.querySelector('div').innerHTML=`오늘 <b>${num(v.today)}명</b><br>어제 <b>${num(v.yesterday)}명</b><br>최근 7일 <b>${num(v.week)}명</b>`;el.hidden=false}
   }catch(e){}
   visTimer=setTimeout(drawVis,6e4);
@@ -536,7 +521,7 @@ async function load(){
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
       sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();drawBell();if(CUR==='KRW'&&!loadKimchi.done){loadKimchi.done=1;loadKimchi()}drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW'&&!loadKimchi.done){loadKimchi.done=1;loadKimchi()}drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');
 }

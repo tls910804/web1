@@ -80,11 +80,11 @@ const logo = r => `<span class="logo" aria-hidden="true">${esc(r.name[0])}<img s
 const LN = { ko: '한국어', en: 'English', ja: '日本語', zh: '中文', es: 'Español', id: 'Bahasa Indonesia' };
 
 function page({ L, title, desc, url, alt, body, ld, home }) {
-  const alts = LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${alt(l)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${alt('en')}">`;
+  const alts = LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${alt(l)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${alt('en') === SITE + 'en/' ? SITE : alt('en')}">`;  // 첫 화면은 기기 언어로 열리는 /marketcap/ 이 기본
   return `<!DOCTYPE html>
 <html lang="${L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WYN0FDSYCH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-WYN0FDSYCH")</script>
-<script>/* 방문자 수: 이 기기는 하루 한 번만 (한국 날짜) */try{var hd=new Date(Date.now()+324e5).toISOString().slice(0,10);if(location.hostname==="langshorts.com"&&localStorage.getItem("mc-hit")!==hd)fetch("https://marketcap-proto.ai-call-worker.workers.dev/hit",{method:"POST",keepalive:true}).then(function(r){if(r.ok)localStorage.setItem("mc-hit",hd)}).catch(function(){})}catch(e){}</script>
+<script>/* 방문자 수: 이 기기는 하루 한 번만 (한국 날짜) */try{var hd=new Date(Date.now()+324e5).toISOString().slice(0,10);if(location.hostname==="langshorts.com"&&!localStorage.getItem("mc-nohit")&&localStorage.getItem("mc-hit")!==hd)fetch("https://marketcap-proto.ai-call-worker.workers.dev/hit",{method:"POST",keepalive:true}).then(function(r){if(r.ok)localStorage.setItem("mc-hit",hd)}).catch(function(){})}catch(e){}</script>
 <meta name="google-adsense-account" content="ca-pub-1041361584673517"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1041361584673517" crossorigin="anonymous"></script>
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">${alts}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="Langshorts"><meta name="twitter:card" content="summary">

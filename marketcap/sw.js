@@ -1,3 +1,4 @@
+// 아침 알림은 없앴어요(2026-12-24). 예전에 켠 기기가 다시 들어와 꺼질 때까지만 남겨 둬요
 // 아침 알림: 랭쇼츠 알림 서버(ai-call-worker/src/push.ts)가 아침 8시에 내용 없는 푸시를 보내면,
 // 여기서 최신 순위를 받아 '어제 대비 순위 변동'을 알림으로 띄워요. 글자 언어는 페이지가 caches('mc')의 'lang'에 적어 둬요.
 const DATA = 'https://raw.githubusercontent.com/tls910804/web1/marketcap-data/data.json';

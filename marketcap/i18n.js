@@ -50,7 +50,7 @@ ko:{'tab.coin':'코인 순위','hot.h':'지금 핫한 뉴스','tab.today':'오�
  'cal.h':'실적 발표 일정','cal.s':'상위 300곳 · 내 지역 날짜','cal.after':'발표 뒤 순위','cal.on':'{0} 발표','cal.none':'예정된 발표 정보가 아직 없어요',
  'wk.h':'이번 주 정리','wk.wait':'월요일 아침 순위가 저장되면 보여요','wk.s':'월요일 아침 대비','wk.weekend':'주말이라 시장은 쉬어요','wk.none':'이번 주는 상위 100위 변동이 없어요',
  'map.wait':'업종 정보를 모으는 중이에요. 갱신할 때마다 조금씩 채워져요',
- 'bell.on':'아침 8시 알림 켜짐','bell.off':'아침 8시 알림 받기','bell.ios':'아이폰은 공유 → 홈 화면에 추가한 뒤 받을 수 있어요','bell.nosup':'이 브라우저는 알림을 지원하지 않아요','bell.denied':'알림이 꺼져 있어요. 브라우저 설정에서 켜 주세요','bell.fail':'알림을 켜지 못했어요. 잠시 뒤 다시 해 주세요',
+ 
  'mile.h':'오늘의 기록 돌파','mile.up':'시가총액 <b>{0}</b>를 넘었어요','p.up':'돌파','mile.dn':'시가총액 {0} 아래로 내려왔어요','p.dn':'아래로','mile.1':'<b>세계 1위</b>에 올랐어요','mile.k':'<b>세계 {0}위 안</b>에 들어왔어요 ({1} → {2})','mile.home':'{0} 회사, 세계 <b>{1} → {2}</b>',
  'sh.title':'오늘의 시총 순위 전쟁',
  'cmp.h':'두 회사 비교','cmp.a':'첫 번째 회사','cmp.b':'두 번째 회사','cmp.x':'지금 시가총액은 <b>{0}</b> 쪽이 <b>{1}배</b> 커요',
@@ -84,7 +84,7 @@ en:{'tab.coin':'Crypto','hot.h':'Hot news now','tab.today':'Today','tab.my':'★
  'cal.h':'Earnings calendar','cal.s':'top 300 · your local date','cal.after':'Rank after earnings','cal.on':'Reported {0}','cal.none':'No upcoming earnings dates yet',
  'wk.h':'This week','wk.wait':"Shows once Monday's ranking is saved",'wk.s':'vs Monday','wk.weekend':'markets are closed for the weekend','wk.none':'No changes in the top 100 this week',
  'map.wait':'Collecting sector data. It fills in a little with every update',
- 'bell.on':'8 AM alert on','bell.off':'Get an 8 AM alert','bell.ios':'On iPhone, tap Share → Add to Home Screen first','bell.nosup':"This browser doesn't support notifications",'bell.denied':'Notifications are blocked. Turn them on in your browser settings','bell.fail':"Couldn't turn on alerts. Please try again later",
+ 
  'mile.h':'Records broken today','mile.up':'Market cap passed <b>{0}</b>','p.up':'Passed','mile.dn':'Market cap fell below {0}','p.dn':'Below','mile.1':'Became <b>#1 in the world</b>','mile.k':'Entered the <b>world top {0}</b> ({1} → {2})','mile.home':'{0} company, world <b>{1} → {2}</b>',
  'sh.title':"Today's market cap battles",
  'cmp.h':'Compare two companies','cmp.a':'First company','cmp.b':'Second company','cmp.x':'Right now <b>{0}</b> is <b>{1}×</b> bigger',
@@ -119,7 +119,7 @@ ja:{'tab.coin':'暗号資産','hot.h':'いま話題のニュース','tab.today':
  'cal.h':'決算発表の予定','cal.s':'上位300社 · 現地の日付','cal.after':'決算後の順位','cal.on':'{0} 発表','cal.none':'予定されている決算情報はまだありません',
  'wk.h':'今週のまとめ','wk.wait':'月曜の順位が保存されると表示されます','wk.s':'月曜と比べて','wk.weekend':'週末は市場がお休みです','wk.none':'今週は上位100社に変動がありません',
  'map.wait':'業種データを集めています。更新ごとに少しずつ埋まります',
- 'bell.on':'朝8時の通知オン','bell.off':'朝8時に通知を受け取る','bell.ios':'iPhoneは共有 → ホーム画面に追加してから受け取れます','bell.nosup':'このブラウザは通知に対応していません','bell.denied':'通知がオフです。ブラウザの設定でオンにしてください','bell.fail':'通知をオンにできませんでした。しばらくしてからお試しください',
+ 
  'mile.h':'今日の記録突破','mile.up':'時価総額が<b>{0}</b>を突破','p.up':'突破','mile.dn':'時価総額が{0}を下回りました','p.dn':'下回る','mile.1':'<b>世界1位</b>になりました','mile.k':'<b>世界{0}位以内</b>に入りました（{1} → {2}）','mile.home':'{0}企業、世界<b>{1} → {2}</b>',
  'sh.title':'今日の時価総額バトル',
  'cmp.h':'2社を比べる','cmp.a':'1社目','cmp.b':'2社目','cmp.x':'現在の時価総額は<b>{0}</b>が<b>{1}倍</b>大きい',
@@ -153,7 +153,7 @@ zh:{'tab.coin':'加密货币','hot.h':'当前热门新闻','tab.today':'今日�
  'cal.h':'财报日历','cal.s':'前300家 · 本地日期','cal.after':'财报后的排名','cal.on':'{0}发布','cal.none':'暂无即将发布的财报信息',
  'wk.h':'本周回顾','wk.wait':'周一排名保存后显示','wk.s':'与周一相比','wk.weekend':'周末休市','wk.none':'本周前100名没有变动',
  'map.wait':'正在收集行业数据，每次更新都会补充一些',
- 'bell.on':'早上8点提醒已开启','bell.off':'开启早上8点提醒','bell.ios':'iPhone请先点分享 → 添加到主屏幕','bell.nosup':'此浏览器不支持通知','bell.denied':'通知已关闭，请在浏览器设置中开启','bell.fail':'无法开启提醒，请稍后再试',
+ 
  'mile.h':'今日纪录突破','mile.up':'市值突破<b>{0}</b>','p.up':'突破','mile.dn':'市值跌破{0}','p.dn':'跌破','mile.1':'登上<b>全球第一</b>','mile.k':'进入<b>全球前{0}名</b>（{1} → {2}）','mile.home':'{0}公司，全球<b>{1} → {2}</b>',
  'sh.title':'今日市值排名争夺战',
  'cmp.h':'两家公司对比','cmp.a':'第一家公司','cmp.b':'第二家公司','cmp.x':'目前市值<b>{0}</b>大<b>{1}倍</b>',
@@ -187,7 +187,7 @@ es:{'tab.coin':'Cripto','hot.h':'Noticias destacadas','tab.today':'Hoy en el mer
  'cal.h':'Calendario de resultados','cal.s':'top 300 · tu fecha local','cal.after':'Puesto tras los resultados','cal.on':'Publicó el {0}','cal.none':'Aún no hay fechas de resultados',
  'wk.h':'Resumen de la semana','wk.wait':'Aparece cuando se guarde el ranking del lunes','wk.s':'frente al lunes','wk.weekend':'el mercado cierra el fin de semana','wk.none':'Sin cambios en el top 100 esta semana',
  'map.wait':'Recopilando sectores. Se completa un poco con cada actualización',
- 'bell.on':'Aviso de las 8:00 activado','bell.off':'Recibir aviso a las 8:00','bell.ios':'En iPhone, toca Compartir → Añadir a pantalla de inicio','bell.nosup':'Este navegador no admite notificaciones','bell.denied':'Las notificaciones están bloqueadas. Actívalas en el navegador','bell.fail':'No se pudo activar el aviso. Inténtalo más tarde',
+ 
  'mile.h':'Récords superados hoy','mile.up':'Su capitalización superó <b>{0}</b>','p.up':'Supera','mile.dn':'Su capitalización bajó de {0}','p.dn':'Baja','mile.1':'Llegó al <b>n.º 1 mundial</b>','mile.k':'Entró en el <b>top {0} mundial</b> ({1} → {2})','mile.home':'Empresa de {0}, mundial <b>{1} → {2}</b>',
  'sh.title':'Batallas de capitalización de hoy',
  'cmp.h':'Comparar dos empresas','cmp.a':'Primera empresa','cmp.b':'Segunda empresa','cmp.x':'Ahora <b>{0}</b> es <b>{1} veces</b> mayor',
@@ -221,7 +221,7 @@ id:{'tab.coin':'Kripto','hot.h':'Berita terhangat','tab.today':'Pasar hari ini',
  'cal.h':'Jadwal laporan keuangan','cal.s':'300 teratas · tanggal lokal','cal.after':'Peringkat setelah laporan','cal.on':'Rilis {0}','cal.none':'Belum ada jadwal laporan',
  'wk.h':'Ringkasan minggu ini','wk.wait':'Muncul setelah peringkat Senin tersimpan','wk.s':'dibanding Senin','wk.weekend':'pasar libur akhir pekan','wk.none':'Tidak ada perubahan di 100 besar minggu ini',
  'map.wait':'Sedang mengumpulkan data sektor. Terisi sedikit demi sedikit setiap pembaruan',
- 'bell.on':'Notifikasi jam 8 pagi aktif','bell.off':'Dapatkan notifikasi jam 8 pagi','bell.ios':'Di iPhone, ketuk Bagikan → Tambah ke Layar Utama dulu','bell.nosup':'Browser ini tidak mendukung notifikasi','bell.denied':'Notifikasi diblokir. Aktifkan di pengaturan browser','bell.fail':'Gagal mengaktifkan notifikasi. Coba lagi nanti',
+ 
  'mile.h':'Rekor terlampaui hari ini','mile.up':'Kapitalisasi menembus <b>{0}</b>','p.up':'Tembus','mile.dn':'Kapitalisasi turun di bawah {0}','p.dn':'Turun','mile.1':'Menjadi <b>#1 dunia</b>','mile.k':'Masuk <b>{0} besar dunia</b> ({1} → {2})','mile.home':'Perusahaan {0}, dunia <b>{1} → {2}</b>',
  'sh.title':'Perebutan kapitalisasi hari ini',
  'cmp.h':'Bandingkan dua perusahaan','cmp.a':'Perusahaan pertama','cmp.b':'Perusahaan kedua','cmp.x':'Saat ini <b>{0}</b> <b>{1}×</b> lebih besar',
