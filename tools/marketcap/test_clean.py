@@ -44,14 +44,6 @@ assert ago([10, 20], [0, Y]) is None
 assert "g5" not in ago([10, 20, 40], [Y * 3, Y * 4, Y * 5])  # 상장 2년: 5년 전 없음
 print("ago ok")
 
-from extra import pick_news
-N = {"symbol": "NVDA", "name": "NVIDIA Corporation"}
-art = lambda t, at, u="https://x/" , tk=("NVDA",): {"title": t, "providerPublishTime": at, "link": u, "relatedTickers": list(tk)}
-assert pick_news(N, [art("Antimony stock wilts", 999000), art("Nvidia stumbles", 998000)], 1000000)["t"] == "Nvidia stumbles"  # 제목에 이름이 있는 것만
-assert pick_news(N, [art("Nvidia old", 1)], 1000000) is None and pick_news(N, [art("Nvidia", 999000, "javascript:1")], 1000000) is None
-assert pick_news(N, [art("Nvidia", 999000)], 1000000, ["https://x/"]) is None and pick_news(N, None, 1) is None
-print("news ok")
-
 from localnews import KEY, clean, companies, pick
 assert clean("코스피 급등 | 증권 | 신문") == "코스피 급등" and clean("英伟达大涨领衔芯片股_财经_网") == "英伟达大涨领衔芯片股"
 a = lambda t, at=99000, p="a.com": {"t": t, "u": "https://" + t, "p": p, "at": at}

@@ -6,14 +6,15 @@ from pathlib import Path
 
 GD = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv2/"  # data.gdeltproject.org와 같은 파일, https로
 JS = Path(__file__).resolve().parents[2] / "marketcap"
-SRC = {"kor": "ko", "jpn": "ja", "zho": "zh", "spa": "es", "ind": "id"}
-HOME = {"ko": (".KS", ".KQ"), "ja": (".T",), "zh": (".SS", ".SZ", ".HK"), "es": (".MC", ".MX"), "id": (".JK",)}
+SRC = {"kor": "ko", "jpn": "ja", "zho": "zh", "spa": "es", "ind": "id"}  # 영어는 번역 정보가 없는 별도 파일로 와요
+HOME = {"ko": (".KS", ".KQ"), "ja": (".T",), "zh": (".SS", ".SZ", ".HK"), "es": (".MC", ".MX"), "id": (".JK",), "en": ()}
 # 증시 기사인지 알아보는 말
 KEY = {"ko": r"코스피|코스닥|증시|주가|주식|나스닥|시총|시가총액|신고가|상한가|하한가",
        "ja": r"日経平均|株価|東証|株式(?!会社)|米国株|日本株|株高|株安|ストップ高|時価総額|ナスダック",
        "zh": r"股价|涨停|跌停|美股|A股|港股|市值|沪指|恒指|恒生|股市|纳指|道指|涨超|跌超",
        "es": r"\bbolsas? (?:de (?:valores|madrid|nueva york|m[eé]xico|tokio)|mexicana|europeas?|asi[aá]ticas?|espa[nñ]ola)|\blas bolsas\b|wall street|\bacciones (?:suben|caen|se disparan|se desploman)|\bibex\b|\bbmv\b|nasdaq|dow jones|s&p 500|burs[aá]til|mercados? (?:financieros?|de valores)",
-       "id": r"\bihsg\b|\bsaham\b|\bbursa (?:saham|efek|asia|eropa|global|as)\b|wall street|nasdaq"}
+       "id": r"\bihsg\b|\bsaham\b|\bbursa (?:saham|efek|asia|eropa|global|as)\b|wall street|nasdaq",
+       "en": r"\bstocks?\b(?! (?:up on|photo|image))|\bshares (?:of|rise|fall|jump|surge|drop|slide|soar|climb|tumble)|wall street|\bnasdaq\b|\bs&p 500\b|dow jones|market cap|\bnikkei\b"}
 TRAD = re.compile("[漲價個點億萬這對開關國際產業經濟電視證際報後來車學]")  # 중국어는 간체 화면이라 번체 기사는 빼요
 GENERIC = {"the", "bank", "china", "general", "american", "national", "united", "first", "grupo", "banco", "home", "international", "applied", "texas"}
 AD = re.compile("プレスリリース|\\[광고\\]|广告")
@@ -31,7 +32,7 @@ def names(lang):
 def companies(rows, lang):
     """[(이름 정규식, 티커, 오늘 변동%)] — 세계 100위와 그 나라 상위 60곳"""
     local, out = names(lang), []
-    home = [r for r in rows if r["symbol"].endswith(HOME[lang])][:60]
+    home = [r for r in rows if HOME[lang] and r["symbol"].endswith(HOME[lang])][:60]
     for r in {r["symbol"]: r for r in rows[:100] + home}.values():
         n = local.get(r["symbol"])
         ks = [k.strip() for k in re.split(r"[()]", n) if len(k.strip()) >= 2] if n else []
@@ -48,13 +49,13 @@ def clean(t):
     return max(re.split(r"\s+[|｜_-]\s+|[|｜_]", t), key=len).strip()
 
 
-def parse(blob):
+def parse(blob, en=False):
     """GDELT 파일 하나 → [(언어, 기사)]"""
     z = zipfile.ZipFile(io.BytesIO(blob))
     for l in z.read(z.namelist()[0]).decode("utf-8", "replace").split("\n"):
         f = l.split("\t")
         if len(f) < 27 or not f[4].startswith("https://"): continue
-        lang = SRC.get((re.search(r"srclc:(\w+)", f[25]) or [0, 0])[1])
+        lang = "en" if en else SRC.get((re.search(r"srclc:(\w+)", f[25]) or [0, 0])[1])
         t = re.search("<PAGE_TITLE>(.*?)</PAGE_TITLE>", f[26])
         if lang and t:
             yield lang, {"t": clean(t[1]), "u": f[4], "p": f[3], "at": calendar.timegm(time.strptime(f[1][:14], "%Y%m%d%H%M%S"))}
@@ -88,12 +89,23 @@ def fetch(prev, rows, now=None):
     t = dt.datetime.fromtimestamp(now, dt.timezone.utc).replace(second=0, microsecond=0)
     t -= dt.timedelta(minutes=t.minute % 15)
     n = 4 if all(len(prev.get(l) or []) == 3 for l in KEY) else 24
-    def get(i):
-        u = GD + (t - dt.timedelta(minutes=15 * i)).strftime("%Y%m%d%H%M%S") + ".translation.gkg.csv.zip"
-        try: return list(parse(urllib.request.urlopen(u, timeout=40).read()))
+    def get(job):
+        i, en = job
+        u = GD + (t - dt.timedelta(minutes=15 * i)).strftime("%Y%m%d%H%M%S") + (".gkg.csv.zip" if en else ".translation.gkg.csv.zip")
+        try: return list(parse(urllib.request.urlopen(u, timeout=40).read(), en))
         except Exception as e: print("뉴스 파일 건너뜀:", i, e); return []  # 막 나온 시각의 파일은 아직 없을 수 있어요
     items = {l: list(prev.get(l) or []) for l in KEY}
     with ThreadPoolExecutor(3) as ex:
-        for part in ex.map(get, range(n)):
+        for part in ex.map(get, [(i, en) for i in range(n) for en in (False, True)]):
             for l, a in part: items[l].append(a)
     return {l: pick(l, items[l], companies(rows, l), now) for l in KEY}
+
+
+if __name__ == "__main__":  # data_all.json에 뉴스를 넣어요. 못 받은 언어는 지난번 것을 써요
+    from extra import load_prev
+    data = json.load(open("data_all.json"))
+    old = data.get("hot") or load_prev().get("hot") or {}
+    new = fetch(old, data["rows"])
+    data["hot"] = {l: new[l] or old.get(l) or [] for l in KEY}
+    json.dump(data, open("data_all.json", "w"), ensure_ascii=False, separators=(",", ":"))
+    print("hot", {k: len(v) for k, v in data["hot"].items()})

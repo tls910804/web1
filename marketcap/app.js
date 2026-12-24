@@ -71,7 +71,7 @@ const ARROW='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9m-3-3.5L
 // 세계 순위 맨 위: 내 언어 현지 기사 3개 (자동 갱신이 골라 둬요). GDELT 출처 링크는 사용 조건이라 지우면 안 돼요
 function drawHot(){
   const el=document.getElementById('hot'),l=(hot_[LANG]||[]).filter(n=>/^https:\/\//.test(n.u));el.hidden=!l.length;
-  el.innerHTML=`<h2>🔥 ${t('hot.h')}${LANG==='en'?'':` <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener nofollow">GDELT</a>`}</h2><ul>${l.map(n=>{const r=by[n.s];return `<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${r?logo(r):'<span class="logo" aria-hidden="true">📈</span>'}<div><b>${esc(n.t)}</b><span>${r?`${nm(r)} <i class="${r.change_pct>=0?'up':'dn'}">${pct(r.change_pct)}</i> · `:''}${esc(n.p)} · ${since(n.at)}</span></div></a></li>`}).join('')}</ul>`;
+  el.innerHTML=`<h2>🔥 ${t('hot.h')} <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener nofollow">GDELT</a></h2><ul>${l.map(n=>{const r=by[n.s];return `<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${r?logo(r):'<span class="logo" aria-hidden="true">📈</span>'}<div><b>${esc(n.t)}</b><span>${r?`${nm(r)} <i class="${r.change_pct>=0?'up':'dn'}">${pct(r.change_pct)}</i> · `:''}${esc(n.p)} · ${since(n.at)}</span></div></a></li>`}).join('')}</ul>`;
 }
 function drawWar(){drawHot();
   const mv=[],race=[];
