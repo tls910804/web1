@@ -79,7 +79,7 @@ export function Paragraph() {
           <div className="mode-tabs">
             <button onClick={() => ui.go('feed')}><Icon name="copy" />{tt('문장')}<small>{textN}</small></button>
             <button className="on" aria-current="page"><Icon name="book" />{tt('문단')}<small>1</small></button>
-            <button onClick={() => ui.go('shorts')}><Icon name="play" />{tt('쇼츠')}<small>{vidN}</small></button>
+            <button hidden onClick={() => ui.go('shorts')}><Icon name="play" />{tt('쇼츠')}<small>{vidN}</small></button>
           </div>
         </div>
       </div>

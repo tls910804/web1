@@ -176,25 +176,37 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   }, [cards, index]);
 
   const actsRef = useRef<HTMLDivElement>(null);
+  // 넘기는 동안엔 다시 그리지 않아요: 효과음·진동만 반쯤 넘어갈 때 바로, 카드 번호는 멈춘 뒤에 바꿔요 (아이폰에서 끊김 방지)
+  const atRef = useRef(index); atRef.current = index;
+  const passed = useRef(index);
+  const settle = useRef(0);
+  const commit = () => {
+    clearTimeout(settle.current);
+    const el = listRef.current;
+    if (!el || !el.clientHeight) return;
+    const i = Math.round(el.scrollTop / el.clientHeight);
+    if (i !== atRef.current) { if (!onlyVideo) resumeId = ''; setIndex(i); }
+  };
   const onScroll = () => {
     const el = listRef.current;
     if (!el || !el.clientHeight) return;
     const i = Math.round(el.scrollTop / el.clientHeight);
-    if (!onlyVideo) {
-      // 손가락을 따라: 나가는 카드는 위로 작아지며 흐려지고, 다음 카드는 작았다가 커지며 나타나요
-      const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-      el.querySelectorAll<HTMLElement>('.card').forEach((card) => {
-        const p = Math.max(-1, Math.min(1, (card.offsetTop - el.scrollTop) / el.clientHeight)), d = Math.abs(p); // -1 위로 나감 · 0 제자리 · 1 아래 대기
-        const body = card.firstElementChild as HTMLElement;
-        body.style.opacity = d && !calm ? `${Math.max(0, 1 - d * 1.3)}` : '';
-        // 실제 스크롤보다 조금 덜 움직여서 두 카드 사이가 비어 보이지 않게
-        body.style.transform = d && !calm ? `translateY(${-p * el.clientHeight * 0.4}px) scale(${1 - d * 0.3})` : '';
-      });
+    if (!onlyVideo && actsRef.current) {
+      // 카드 모양 효과는 CSS(scroll-driven animation)가 맡아요. 여기선 오른쪽 버튼만 살짝 흐리게
       const off = Math.abs(el.scrollTop / el.clientHeight - i); // 0(멈춤) ~ 0.5(딱 중간)
-      if (actsRef.current) actsRef.current.style.opacity = off && !calm ? `${1 - off * 2}` : '';
+      actsRef.current.style.opacity = off && !matchMedia('(prefers-reduced-motion:reduce)').matches ? `${1 - off * 2}` : '';
     }
-    if (i !== index) { if (!onlyVideo) resumeId = ''; setIndex(i); navigator.vibrate?.(6); if (!onlyVideo) flick(); }
+    if (i !== passed.current) { passed.current = i; navigator.vibrate?.(6); if (!onlyVideo) flick(); }
+    // scrollend가 없는 브라우저를 위해: 120ms 동안 움직임이 없으면 멈춘 걸로
+    clearTimeout(settle.current);
+    settle.current = window.setTimeout(commit, 120);
   };
+  useEffect(() => { passed.current = index; }, [index]);
+  useEffect(() => {
+    const el = listRef.current;
+    el?.addEventListener('scrollend', commit);
+    return () => { el?.removeEventListener('scrollend', commit); clearTimeout(settle.current); };
+  });
 
   // 카드 빈 곳을 두 번 탭하면 문장 저장
   const onListClick = (e: React.MouseEvent) => {
@@ -258,7 +270,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     <div className="mode-tabs">
       <button className={onlyVideo ? '' : 'on'} onClick={() => ui.go('feed')}><Icon name="copy" />{tt('문장')}<small>{textCards.length}</small></button>
       <button onClick={() => ui.go('para')}><Icon name="book" />{tt('문단')}<small>1</small></button>
-      <button className={onlyVideo ? 'on sh' : ''} onClick={() => ui.go('shorts')}><Icon name="play" />{tt('쇼츠')}<small>{vidCards.length}</small></button>
+      <button hidden className={onlyVideo ? 'on sh' : ''} onClick={() => ui.go('shorts')}> {/* 쇼츠 탭은 당분간 숨김 */}<Icon name="play" />{tt('쇼츠')}<small>{vidCards.length}</small></button>
     </div>
   );
   // 처음 한 번만: 문장 / 쇼츠가 무엇인지 알려 준다

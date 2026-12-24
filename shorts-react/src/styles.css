@@ -137,7 +137,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 /* 떠 있는 알약 모양. 높이 58px + 아래 8px = 66px로 예전 탭 바 자리 안에 들어가서, 화면마다 잡아 둔 아래 여백을 그대로 써요 */
 :root{--tab-b:max(8px, calc(env(safe-area-inset-bottom) - 14px));--tb:rgba(255,255,255,.82);--tb-line:rgba(0,0,0,.06);--tb-tx:#80848b;--tb-on:#111214;--tb-ind:rgba(0,0,0,.07);--tb-ind-sh:none}
 :root[data-theme="dark"],.app:has(.screen:is(.call-home,.call-live,.call-sum,.shorts2)){--tb:rgba(40,42,46,.78);--tb-line:rgba(255,255,255,.1);--tb-tx:#9a9fa6;--tb-on:#fff;--tb-ind:rgba(255,255,255,.14);--tb-ind-sh:none}
-.tabs{position:absolute;bottom:var(--tab-b);left:12px;right:12px;height:58px;display:flex;padding:4px;border-radius:29px;background:var(--tb);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.8);box-shadow:inset 0 0 0 1px var(--tb-line),inset 0 1px 0 rgba(255,255,255,.35),0 8px 24px rgba(0,0,0,.12);z-index:5;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.tabs{position:absolute;bottom:var(--tab-b);left:12px;right:12px;height:58px;display:flex;padding:4px;border-radius:29px;background:var(--tb);-webkit-backdrop-filter:blur(12px) saturate(1.7);backdrop-filter:blur(12px) saturate(1.8);box-shadow:inset 0 0 0 1px var(--tb-line),inset 0 1px 0 rgba(255,255,255,.35),0 8px 24px rgba(0,0,0,.12);z-index:5;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 /* 고른 탭 뒤의 알약: 누르면 커지고, 손가락을 따라가고, 놓으면 살짝 튕기며 자리 잡아요 (--i = 탭 번호) */
 .tab-ind{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px) / var(--n));border-radius:25px;background:var(--tb-ind);box-shadow:var(--tb-ind-sh);translate:calc(var(--i) * 100%) 0;transition:translate .45s cubic-bezier(.3,1.35,.5,1),scale .3s cubic-bezier(.3,1.6,.5,1)}
 .tabs.press .tab-ind{scale:1.08 1.12}.tabs.drag .tab-ind{transition:translate .06s linear,scale .3s}
@@ -2212,3 +2212,36 @@ button.vb-book{padding:12px 16px}button.vb-book:active{scale:.98}
 .listen .say:active{background:var(--track)}
 /* 카드 위 난이도: 컬러칩 없이 회색 작은 글씨 (필터가 '전체'일 때만) */
 .band-lv{margin-left:4px;font-size:12px;font-weight:500;color:var(--muted)}
+/* 카드 넘김 효과: 손가락을 따라 나가는 카드는 위로 작아지며 흐려지고, 다음 카드는 작았다가 커져요.
+   JS 대신 scroll-driven animation이라 화면(컴포지터)에서 바로 그려져요. 지원 안 되면 효과 없이 그냥 넘어가요 */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .screen:not(.shorts) .feed .card{view-timeline:--cardv block}
+    .screen:not(.shorts) .feed .card>.card-body{animation:cardFlow linear both;animation-timeline:--cardv;will-change:transform,opacity}
+  }
+}
+@keyframes cardFlow{
+  0%{opacity:0;translate:0 -40dvh;scale:.7}
+  11.5%{opacity:0}
+  50%{opacity:1;translate:0 0;scale:1}
+  88.5%{opacity:0}
+  100%{opacity:0;translate:0 40dvh;scale:.7}
+}
+/* 스피커는 속도 버튼 아래에 세로로 */
+.listen{flex-direction:column;align-items:flex-end;gap:8px}
+.listen .say{margin-left:0}
+.mode-tabs button[hidden]{display:none}
+/* 스피커가 위, 속도 버튼은 그 아래 세로 한 줄로 */
+.listen{flex-direction:column-reverse;align-items:center}
+.listen .spd-seg{flex-direction:column}
+/* 좁은 폰: 탭 옆 개수는 숨기고 글자를 조금 줄여서 필터·설정까지 한 줄에 */
+@media (max-width:430px){
+  .feed-top .mode-tabs{gap:14px}
+  .feed-top .mode-tabs button{font-size:16px;gap:5px}
+  .feed-top .mode-tabs small{display:none}
+}
+@media (max-width:380px){
+  .feed-top .mode-tabs{gap:12px}
+  .feed-top .mode-tabs button{font-size:15px}
+  .feed-top .ft-btn{flex:none}
+}

@@ -1085,4 +1085,5 @@ export const id: Record<string, string> = {
   "서비스 규칙 · 그룹방 규칙": "Aturan layanan dan ruang grup",
   "개인정보처리방침": "Kebijakan Privasi",
   "무엇을 어디에 얼마나 보관하는지": "Apa yang disimpan, di mana, dan berapa lama",
+  "문단": "Paragraf",
 };

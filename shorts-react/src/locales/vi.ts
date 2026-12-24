@@ -1094,4 +1094,5 @@ export const vi: Record<string, string> = {
   "서비스 규칙 · 그룹방 규칙": "Quy tắc dịch vụ và phòng nhóm",
   "개인정보처리방침": "Chính sách quyền riêng tư",
   "무엇을 어디에 얼마나 보관하는지": "Lưu gì, ở đâu và trong bao lâu",
+  "문단": "Đoạn văn",
 };
