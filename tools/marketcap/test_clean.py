@@ -53,3 +53,17 @@ assert [g["s"] for g in got] == ["NVDA", ""], got  # 회사마다 1개, 증시�
 import re as _re
 for l, bad in {"ja": "レポート株式会社の新製品を発表", "es": "Coordinan acciones de prevención; sensor Nuevo En Bolsa", "id": "Bursa Transfer Super League"}.items(): assert not _re.search(KEY[l], bad, _re.I), l
 print("local news ok")
+
+from localnews import CKEY
+assert [g["t"][:4] for g in pick("ko", [a("비트코인 하루 만에 5% 올라 신고가"), a("코스피 오늘 하루 소폭 상승 마감")], [], 100000, CKEY)] == ["비트코인"]
+from assets import DERIV, coin_hist, fetch_crypto
+for n in ("Wrapped Bitcoin", "Lido Staked ETH", "Lido wstETH", "WETH", "NVIDIA Tokenized bStocks", "Wrapped eETH"): assert DERIV.search(n), n
+for n in ("Bitcoin", "Ethereum", "Lido DAO", "Aave", "Ethena", "Stacks", "Mantle", "Usual USD", "Rocket"): assert not DERIV.search(n), n
+H = 3600; ts = [i * H for i in range(721)]
+h = coin_hist([100.0] * 745 + [110.0], [i * H for i in range(746)])
+assert h["h1"] == h["d7"] == h["d30"] == 10 and len(h["sp"]) == 28 and h["sp"][-1] == 99, h
+assert coin_hist([1.0] * 100, ts[:100])["d30"] is None  # 새로 나온 코인은 30일 값이 없어요
+C = lambda s, n, c: {"symbol": s, "shortName": n + " USD", "marketCap": c, "regularMarketPrice": 1}
+g = fetch_crypto(lambda u: {"finance": {"result": [{"quotes": [C("TON11419-USD", "Toncoin", 9), C("GRAM-USD", "Gram", 5), C("WBTC-USD", "Wrapped Bitcoin", 8), C("BTC-USD", "Bitcoin", 10), {**C("BLAST28480-USD", "Blast", 7), "regularMarketChangePercent": 1666808.9}]}]}} if "screener" in u else None)
+assert [x["symbol"] for x in g] == ["BTC-USD", "GRAM-USD"], g
+print("coins ok")

@@ -39,7 +39,7 @@ const flag=c=>String.fromCodePoint(...[...c].map(x=>127397+x.charCodeAt(0)));
 const nat=n=>{const c=CODE[n];return c?flag(c)+' '+DN.of(c):n||'-'};
 const spark=v=>v?`<svg class="sp" width="100" height="30" viewBox="-1 -2 101 104" preserveAspectRatio="none" aria-label="${t('sp',t(v.at(-1)>=v[0]?'rise':'fall'))}" role="img"><polyline fill="none" stroke="${v.at(-1)>=v[0]?'#e0352b':'#0070d9'}" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${v.map((y,i)=>(i*99/(v.length-1)).toFixed(1)+','+(99-y)).join(' ')}"/></svg>`:'-';
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>',STARO='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>';
-let hot_={},cx=[],etf=[],cxMore=false,etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s);
+let hot_={},cx=[],etf=[],etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s);
 let wbase=null,base=null,rk={},by={},onlyFav=false,krw=0,markets=[];
 const stars=new Set(JSON.parse(localStorage.getItem('mc-stars')||'[]'));
 // ★ 저장: 이 기기 + 로그인했으면 계정에도 (auth.js)
@@ -59,6 +59,7 @@ const rate=()=>!FX?1:FX==='KRW=X'&&krw?krw:markets.find(m=>m.symbol===FX)?.price
 const koM=v=>v>=1e12?num(v/1e12,v<1e13?1:0)+'조 원':v>=1e8?num(v/1e8,v<1e10?2:0)+'억 원':v>=1e4?num(Math.round(v/1e4))+'만 원':num(Math.round(v))+'원';
 const money=v=>LANG==='ko'&&CUR==='KRW'?koM(v):new Intl.NumberFormat(L,v>=1e6?{style:'currency',currency:CUR,notation:'compact',maximumSignificantDigits:4}:{style:'currency',currency:CUR,maximumFractionDigits:0}).format(v);
 const lp=usd=>{const r=rate();if(!FX||!r||usd==null)return'';const v=usd*r;
+  if(v&&Math.abs(v)<.1){const o={maximumSignificantDigits:2};return LANG==='ko'&&CUR==='KRW'?new Intl.NumberFormat(L,o).format(v)+'원':new Intl.NumberFormat(L,{style:'currency',currency:CUR,...o}).format(v)}
   return LANG==='ko'&&CUR==='KRW'?num(v,v<10?2:0)+'원':new Intl.NumberFormat(L,{style:'currency',currency:CUR,maximumFractionDigits:v<10?2:0}).format(v)};
 // 내 화폐를 크게, 달러를 작게
 const sw=(usd,usdStr)=>{const s=lp(usd);return s?`${s} <small class="lc">${usdStr}</small>`:usdStr};
@@ -70,9 +71,10 @@ const ARROW='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9m-3-3.5L
 
 // 1. 오늘의 순위 전쟁
 // 세계 순위 맨 위: 내 언어 현지 기사 3개 (자동 갱신이 골라 둬요). GDELT 출처 링크는 사용 조건이라 지우면 안 돼요
+const hotList=(l,h,of,ic)=>`<h2>🔥 ${h} <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener nofollow">GDELT</a></h2><ul>${l.map(n=>{const o=of(n.s);return `<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${o?o.logo:`<span class="logo" aria-hidden="true">${ic}</span>`}<div><b>${esc(n.t)}</b><span>${o?`${o.name} <i class="${o.c>=0?'up':'dn'}">${pct(o.c)}</i> · `:''}${esc(n.p)} · ${since(n.at)}</span></div></a></li>`}).join('')}</ul>`;
 function drawHot(){
   const el=document.getElementById('hot'),l=(hot_[LANG]||[]).filter(n=>/^https:\/\//.test(n.u));el.hidden=!l.length;
-  el.innerHTML=`<h2>🔥 ${t('hot.h')} <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener nofollow">GDELT</a></h2><ul>${l.map(n=>{const r=by[n.s];return `<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${r?logo(r):'<span class="logo" aria-hidden="true">📈</span>'}<div><b>${esc(n.t)}</b><span>${r?`${nm(r)} <i class="${r.change_pct>=0?'up':'dn'}">${pct(r.change_pct)}</i> · `:''}${esc(n.p)} · ${since(n.at)}</span></div></a></li>`}).join('')}</ul>`;
+  el.innerHTML=hotList(l,t('hot.h'),s=>{const r=by[s];return r&&{logo:logo(r),name:nm(r),c:r.change_pct}},'📈');
 }
 function drawWar(){drawHot();
   const mv=[],race=[];
@@ -166,7 +168,9 @@ function pack(){
   });
 }
 addEventListener('resize',()=>{clearTimeout(pack.t);pack.t=setTimeout(pack,200)});
-function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}if(cur==='today'&&rows.length)drawMap();pack()}
+// 고른 탭이 화면 밖에 있으면 가운데로
+const tabView=()=>{const a=document.querySelector('.tabs [aria-selected=true]'),n=a.parentNode;n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2};addEventListener('resize',tabView);
+function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
 addEventListener('hashchange',tab);tab();
 
 // 5. 세계 시장 탭: 금·코인·지수·원자재·환율·금리
@@ -213,19 +217,14 @@ function drawMk(){
   if(etf.length)etm.onclick=()=>{etMore=!etMore;drawMk()};
   pack();
 }
-// 코인·ETF 한 줄: 순위 · 글자 배지 · 이름 · 시총(순자산) · 오늘
-// 코인 탭: 시가총액 상위 100개 코인
-function drawCoin(){
-  const box=document.getElementById('coin');if(!cx.length)return;
-  box.innerHTML=`<section class="card"><h2>${t('cx.h')} <small>${t('cx.s')}</small></h2><ul class="kl">${cx.map((x,i)=>arow(x,i,`${esc(x.symbol.replace(/\d*-USD$/,''))} · ${sw(x.price,px(x.price))}`)).join('')}</ul></section>`;
-}
-const arow=(x,i,sub)=>`<li data-d="${esc(x.symbol)}" tabindex="0"><span class="wrk">${i+1}</span>${logo({name:x.name,symbol:x.symbol.replace(/\d*-USD$/,'USD')})}<div class="wn"><b>${esc(x.name)}</b><span>${sub}</span></div><div class="kv"><b>${capD(x.cap_usd)}</b></div>${chg(x.change_pct)}</li>`;
+// ETF 한 줄: 순위 · 로고 · 이름 · 순자산 · 오늘 (코인 탭은 coins.js)
+const arow=(x,i,sub)=>`<li data-d="${esc(x.symbol)}" tabindex="0"><span class="wrk">${i+1}</span>${logo(x)}<div class="wn"><b>${esc(x.name)}</b><span>${sub}</span></div><div class="kv"><b>${capD(x.cap_usd)}</b></div>${chg(x.change_pct)}</li>`;
 
 // 6. 회사 상세 · 그때 샀다면 · 실적 발표 · 주간 정리 · 김치 프리미엄 · 업종 지도 · 아침 알림
 const API='https://marketcap-proto.ai-call-worker.workers.dev';
 const SEC=s=>D.sec?.[s]||esc(s);
 const kday=x=>new Date(x*1000).toLocaleDateString(L,{month:'short',day:'numeric',weekday:'short'});
-const dname=s=>by[s]?nm(by[s]):XA(s)?esc(XA(s).name):esc(MN(s)[0]);
+const dname=s=>by[s]?nm(by[s]):XA(s)?esc(cname(XA(s))):esc(MN(s)[0]);
 // 회사별 주소(?c=NVDA): 열면 주소·제목·검색 설명을 그 회사로, 닫으면 원래대로
 const SITE='https://langshorts.com/marketcap/';
 const meta=(sel,make)=>document.head.querySelector(sel)||document.head.appendChild(Object.assign(document.createElement(make[0]),make[1]));
@@ -240,25 +239,25 @@ function seo(s){
   meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:SITE+c;
 }
 sheet.addEventListener('close',()=>{dSym=null;seo(null)});
-const RG=[['1mo','r.1mo'],['1y','r.1y'],['5y','r.5y']];
+const RG=[['1mo','r.1mo'],['1y','r.1y'],['5y','r.5y']],CRG=[['1d','r.1d'],['7d','r.7d'],...RG];
 let dSym=null,dRange='1y',dChart=null;
 async function openDetail(s){
-  dSym=s;dRange='1y';const r=by[s],m=markets.find(x=>x.symbol===s)||XA(s),c=r?r.change_pct:m?.change_pct;
-  sheet.innerHTML=`<div class="sh-h">${r?logo(r):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(s)}</span></div>
+  const k=cx.find(x=>x.symbol===s);dSym=s;dRange=k?'7d':'1y';dChart=null;const r=by[s],m=k||markets.find(x=>x.symbol===s)||XA(s),c=r?r.change_pct:m?.change_pct;
+  sheet.innerHTML=`<div class="sh-h">${r?logo(r):k?clogo(k):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(k?tick(k):s)}</span></div>${k?star(s):''}
     ${r?`<button class="st${stars.has(s)?' on':''}" data-s="${s}" aria-pressed="${stars.has(s)}" aria-label="${t('tag.fav')}">${stars.has(s)?STAR:STARO}</button>`:''}<button class="x" aria-label="${t('close')}">✕</button></div>
-  <div class="sh-n">${r?`<div><span>${t('d.rank')}</span><b>${R(rk[s])}${move(s)}</b></div><div><span>${t('d.cap')}</span><b>${capD(r.cap_usd)}</b></div>`:''}
-    <div><span>${t('d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):`${r.price?.toLocaleString(L)} ${r.currency}`):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
-  <div class="seg" role="group" aria-label="${t('period')}">${RG.map(([k,l])=>`<button data-r="${k}" aria-pressed="${k===dRange}">${t(l)}</button>`).join('')}</div>
+  <div class="sh-n">${r?`<div><span>${t('d.rank')}</span><b>${R(rk[s])}${move(s)}</b></div><div><span>${t('d.cap')}</span><b>${capD(r.cap_usd)}</b></div>`:k?`<div><span>${t('c.rank.d')}</span><b>${R(cx.indexOf(k)+1)}</b></div><div><span>${t('d.cap')}</span><b>${capD(k.cap_usd)}</b></div>`:''}
+    <div><span>${t(k?'c.price':'d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):`${r.price?.toLocaleString(L)} ${r.currency}`):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
+  <div class="seg" role="group" aria-label="${t('period')}">${(k?CRG:RG).map(([k,l])=>`<button data-r="${k}" aria-pressed="${k===dRange}">${t(l)}</button>`).join('')}</div>
   <div id="dch" class="dch"><p class="muted">${t('loading')}</p></div>
   <div class="calc"><h3>${t('calc.h')}</h3><label>${t('calc.l',`<input id="amt" type="number" inputmode="numeric" min="1" value="${C.amt[1]}">`,'<span id="ago"></span>',C.amt[2]||CUR)}</label><p id="calc" class="muted">-</p></div>
-  ${r?.hd!=null?`<div class="dinfo"><dl><div><dt>${t('d.hd')}</dt><dd class="${r.hd>-.02?'up':'dn'}">${hdTxt(r.hd)}</dd></div></dl></div>`:''}
+  ${k?coinInfo(k):''}${r?.hd!=null?`<div class="dinfo"><dl><div><dt>${t('d.hd')}</dt><dd class="${r.hd>-.02?'up':'dn'}">${hdTxt(r.hd)}</dd></div></dl></div>`:''}
   <div id="dinfo" class="dinfo"></div><div id="dnews"></div>
   ${simList(r).length?`<div class="dsub"><h3>${t('sim.h')} <small>${t('sim.s')}</small></h3><ul class="kl">${simList(r).map(x=>krow(x,rk[x.symbol]-1,chg(x.change_pct))).join('')}</ul></div>`:''}`;
   if(!sheet.open)sheet.showModal();
   seo(s);
   sheet.querySelector('.x').onclick=()=>sheet.close();
   sheet.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{dRange=b.dataset.r;sheet.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));chart()});
-  amt.oninput=calc;chart();
+  amt.oninput=calc;chart();if(k)coinConv(sheet.querySelector('.cv'),s);
   if(r)fetch(`${API}/info?s=${encodeURIComponent(s)}`).then(x=>x.json()).then(i=>{if(dSym!==s||i.error)return;
     const nxt=(i.earnings||[]).find(x=>x*1000>Date.now())||(r.earn*1000>Date.now()?r.earn:null);
     dinfo.innerHTML=`<dl>${i.sector?`<div><dt>${t('i.sector')}</dt><dd>${SEC(i.sector)} · ${esc(i.industry||'')}</dd></div>`:''}${i.country?`<div><dt>${t('i.hq')}</dt><dd>${nat(i.country)}</dd></div>`:''}${i.employees?`<div><dt>${t('i.emp')}</dt><dd>${t('emp',num(i.employees))}</dd></div>`:''}${nxt?`<div><dt>${t('i.next')}</dt><dd>${kday(nxt)}</dd></div>`:''}</dl>${i.summary?`<details><summary>${t('i.about')}</summary><p>${esc(i.summary)}…</p></details>`:''}`;
@@ -270,10 +269,11 @@ async function chart(){
     if(!d.c||d.c.length<2)throw 0;dChart=d;
     const v=d.c,lo=Math.min(...v),hi=Math.max(...v),up=v.at(-1)>=v[0],W=600,H=180;
     const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(H-(y-lo)/(hi-lo||1)*H).toFixed(1)}`).join(' ');
-    const ch=(v.at(-1)/v[0]-1)*100,col=up?'var(--rise)':'var(--fall)',per=t('during',t('r.'+rg));
+    const ch=(v.at(-1)/v[0]-1)*100,col=up?'var(--rise)':'var(--fall)',per=t('during',t('r.'+rg)),coin=cx.some(x=>x.symbol===s);
+    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>coin?lp(x)||px(x):x.toLocaleString(L);
     dch.innerHTML=`<div class="dch-t"><b class="${up?'up':'dn'}">${ch>0?'+':''}${ch.toFixed(1)}%</b> <span class="muted">${per}</span></div>
     <svg viewBox="0 -6 ${W} ${H+12}" preserveAspectRatio="none" role="img" aria-label="${per} ${ch.toFixed(1)}%"><polygon points="0,${H+6} ${pts} ${W},${H+6}" fill="${col}" opacity=".08"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
-    <div class="dch-x"><span>${new Date(d.t[0]*1000).toLocaleDateString(L)}</span><span>${t('hilo',hi.toLocaleString(L),lo.toLocaleString(L))}</span><span>${new Date(d.t.at(-1)*1000).toLocaleDateString(L)}</span></div>`;
+    <div class="dch-x"><span>${day(d.t[0])}</span><span>${t('hilo',val(hi),val(lo))}</span><span>${day(d.t.at(-1))}</span></div>`;
     calc();
   }catch(e){if(dSym===s)dch.innerHTML=`<p class="muted">${t('chartfail')}</p>`}
 }
@@ -284,7 +284,7 @@ function calc(){
 }
 document.addEventListener('click',e=>{const el=e.target.closest('[data-d]');if(el&&!e.target.closest('button,a,input,select'))openDetail(el.dataset.d)});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches?.('[data-d]'))openDetail(e.target.dataset.d)});
-sheet.addEventListener('click',e=>{if(e.target===sheet)return sheet.close();const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();const on=stars.has(x);x0.classList.toggle('on',on);x0.innerHTML=on?STAR:STARO;x0.setAttribute('aria-pressed',on);draw();drawMine();drawMy()});
+sheet.addEventListener('click',e=>{if(e.target===sheet)return sheet.close();const x0=e.target.closest('.st[data-s]');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();const on=stars.has(x);x0.classList.toggle('on',on);x0.innerHTML=on?STAR:STARO;x0.setAttribute('aria-pressed',on);draw();drawMine();drawMy()});
 
 function drawCal(){
   const now=Date.now()/1000,top=rows.slice(0,300);
@@ -305,8 +305,8 @@ function drawWeek(){
 // 김치 프리미엄 (한국어만): 업비트 원화 가격 vs 해외 가격 × 환율
 let kimchi={};
 async function loadKimchi(){
-  try{const d=await(await fetch('https://api.upbit.com/v1/ticker?markets=KRW-BTC,KRW-ETH')).json();
-    kimchi=Object.fromEntries(d.map(x=>[x.market==='KRW-BTC'?'BTC-USD':'ETH-USD',x.trade_price]));drawMk()}catch(e){}
+  try{const d=await(await fetch('https://api.upbit.com/v1/ticker/all?quote_currencies=KRW')).json(),u=Object.fromEntries(d.map(x=>[x.market.slice(4),x.trade_price]));
+    kimchi=Object.fromEntries(cx.filter(x=>u[tick(x)]).map(x=>[x.symbol,u[tick(x)]]));drawMk();drawCoin()}catch(e){}
 }
 const kp=s=>{const m=markets.find(x=>x.symbol===s);if(CUR!=='KRW'||!kimchi[s]||!m?.price||!krw)return null;return kimchi[s]/(m.price*krw)*100-100};
 
@@ -451,13 +451,13 @@ const lab=document.getElementById('lab');
 let me=null;
 function drawMy(){
   const my=document.getElementById('my');if(!rows.length)return;
-  const list=[...stars].filter(s=>by[s]).sort((x,y)=>rk[x]-rk[y]);
+  const list=[...stars].filter(s=>by[s]).sort((x,y)=>rk[x]-rk[y]),cl=cx.filter(x=>stars.has(x.symbol));
   const log=window.MCAuth?`<section class="card mylog"><p>${me?t('my.on',esc(me.name)):t('my.off')}</p>${me?'':`<div id="mygbtn"><button id="mylogin">${t('login')}</button></div>`}</section>`:'';
   my.innerHTML=`${log}<section class="card"><h2>${t('my.h')} <small>${t('my.s',num(list.length))}</small></h2>
     ${list.length?`<ul class="kl">${list.map(s=>{const r=by[s];return `<li data-d="${s}" tabindex="0"><button class="st on" data-s="${s}" aria-pressed="true" aria-label="${t('tag.fav')}">${STAR}</button>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[s])}${move(s)} · ${capD(r.cap_usd)}</span></div>${spark(r.spark)}<span class="hdv">${r.hd!=null?t('d.hd')+' '+hdTxt(r.hd):''}</span>${chg(r.change_pct)}</li>`}).join('')}</ul>`:`<p class="muted">${t('my.empty')}</p>`}
-    <p class="muted fn"><a href="privacy.html">${t('pp')}</a></p></section>`;
+    <p class="muted fn"><a href="privacy.html">${t('pp')}</a></p></section>${cl.length?`<section class="card"><h2>${t('c.my')} <small>${num(cl.length)}</small></h2><ul class="kl">${cl.map(x=>`<li data-d="${esc(x.symbol)}" tabindex="0">${star(x.symbol)}${clogo(x)}<div class="wn"><b>${esc(cname(x))}</b><span>${cpx(x)}</span></div>${spark(x.sp)}${chg(x.change_pct)}</li>`).join('')}</ul></section>`:''}`;
   if(window.mylogin){mylogin.onclick=()=>MCAuth.login();MCAuth.button(mygbtn,L,1)}
-  my.querySelectorAll('.st').forEach(b0=>b0.onclick=()=>{stars.delete(b0.dataset.s);saveStars();draw();drawMine();drawMy()});
+  my.querySelectorAll('.st[data-s]').forEach(b0=>b0.onclick=()=>{stars.delete(b0.dataset.s);saveStars();draw();drawMine();drawMy()});
 }
 const loginBtn=document.getElementById('login');
 loginBtn.onclick=()=>me?confirm(t('logout.q'))&&MCAuth.logout():MCAuth.login();
@@ -520,8 +520,8 @@ async function load(){
   for(const u of SRC){
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
-      sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW'&&!loadKimchi.done){loadKimchi.done=1;loadKimchi()}drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||XA(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');
 }
