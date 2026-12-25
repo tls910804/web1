@@ -264,6 +264,15 @@ const COIN_TEXT={
  'r.1d':['1일','1D','1日','1天','1 día','1 hari'],'r.7d':['7일','7D','7日','7天','7 días','7 hari'],'ago.1d':['1일 전','1 day ago','1日前','1天前','1 día','1 hari lalu'],'ago.7d':['7일 전','7 days ago','7日前','7天前','7 días','7 hari lalu'],
 };
 ['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in COIN_TEXT)I18N[l][k]=COIN_TEXT[k][i]});
+// 환율 탭 글자
+const FX_TEXT={
+ 'tab.fx':['환율','Exchange rates','為替','汇率','Divisas','Kurs'],'fx.r':['환율','Rate','レート','汇率','Cambio','Kurs'],
+ 'fx.h':['환율 계산기','Currency converter','為替計算','汇率换算','Conversor de divisas','Kalkulator kurs'],'fx.t':['나라별 환율','Rates by currency','通貨別レート','各国汇率','Cambio por divisa','Kurs per mata uang'],
+ 'fx.s':['{0} 기준','in {0}','{0}換算','以{0}计','en {0}','dalam {0}'],'fx.a':['바꿀 돈','From','両替する通貨','兑换前','De','Dari'],'fx.b':['받을 돈','To','受け取る通貨','兑换后','A','Ke'],
+ 'fx.amt':['금액','Amount','金額','金额','Importe','Jumlah'],'fx.sw':['서로 바꾸기','Swap','入れ替え','互换','Intercambiar','Tukar'],
+ 'fx.n':['참고용 환율이에요. 은행이나 환전소에서는 수수료가 붙어 조금 달라요.','For reference. Banks and exchange counters add a fee, so their rates differ.','参考レートです。銀行や両替所では手数料がかかり、少し異なります。','仅供参考。银行和兑换点会收取手续费，实际汇率略有不同。','Cambio de referencia. Los bancos y casas de cambio cobran comisión, así que su precio varía.','Kurs acuan. Bank dan money changer mengenakan biaya, jadi kursnya sedikit berbeda.'],
+};
+['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in FX_TEXT)I18N[l][k]=FX_TEXT[k][i]});
 // 코인 기호·갈래·주소: 앱(coins.js)과 검색용 페이지(pages.mjs)가 같이 써요
 const TICK={'USD136148-USD':'USD1','USD0-USD':'USD0','38590-USD':'币安人生'};
 const tick=x=>TICK[x.symbol]||x.symbol.replace(/\d*-USD$/,'');

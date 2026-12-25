@@ -31,3 +31,32 @@ def fetch_markets(get):
         if s == "GC=F" and m["price"]: m["cap_usd"] = m["price"] * GOLD_TONNES * OZ_PER_TONNE
         out.append(m)
     return out
+
+# 환율 탭: 1달러에 얼마인지(p), 오늘 변동 %(d), 최근 한 달 하루 값(c). 화면에서 나눠서 원·엔 등 다른 돈끼리도 계산해요
+FXC = "USD EUR JPY CNY GBP HKD TWD THB VND SGD PHP IDR MYR KRW AUD NZD CAD CHF INR MXN BRL TRY AED SAR ZAR SEK NOK DKK PLN CZK HUF ILS CLP COP PEN ARS".split()
+
+def fetch_fx(get):
+    want = [c + "=X" for c in FXC if c != "USD"]
+    q = get("https://query1.finance.yahoo.com/v7/finance/quote?symbols=" + urllib.parse.quote(",".join(want)))
+    if not q: return None
+    cur = lambda s: s.replace("=X", "")[-3:]  # 인도 루피만 USDINR=X로 돌아와요
+    days = {}
+    for i in range(0, len(want), 20):
+        sp = get("https://query1.finance.yahoo.com/v7/finance/spark?range=1mo&interval=1d&symbols=" + urllib.parse.quote(",".join(want[i:i + 20])))
+        for x in (sp or {}).get("spark", {}).get("result") or []:
+            try:
+                r = x["response"][0]
+                days[cur(x["symbol"])] = {t // 86400: c for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c}
+            except (KeyError, IndexError, TypeError): pass
+    cal = sorted({d for v in days.values() for d in v})  # 빠진 날은 전날 값으로 채워 날짜를 맞춰요
+    price = {cur(r["symbol"]): r for r in q["quoteResponse"]["result"] if r.get("regularMarketPrice")}
+    out = {"USD": {"p": 1, "d": 0, "c": [1] * len(cal)}}
+    for c in FXC:
+        if c == "USD" or c not in price: continue
+        o = out[c] = {"p": price[c]["regularMarketPrice"], "d": round(price[c].get("regularMarketChangePercent") or 0, 3)}
+        v = days.get(c)
+        if v and len(v) > 1:
+            last, o["c"] = v[min(v)], []
+            for d in cal:
+                last = v.get(d, last); o["c"].append(float(f"{last:.6g}"))
+    return out

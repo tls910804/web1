@@ -39,7 +39,7 @@ const flag=c=>String.fromCodePoint(...[...c].map(x=>127397+x.charCodeAt(0)));
 const nat=n=>{const c=CODE[n];return c?flag(c)+' '+DN.of(c):n||'-'};
 const spark=v=>v?`<svg class="sp" width="100" height="30" viewBox="-1 -2 101 104" preserveAspectRatio="none" aria-label="${t('sp',t(v.at(-1)>=v[0]?'rise':'fall'))}" role="img"><polyline fill="none" stroke="${v.at(-1)>=v[0]?'#e0352b':'#0070d9'}" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${v.map((y,i)=>(i*99/(v.length-1)).toFixed(1)+','+(99-y)).join(' ')}"/></svg>`:'-';
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>',STARO='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>';
-let hot_={},cx=[],etf=[],etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s);
+let hot_={},cx=[],etf=[],etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s)||FXP(s);
 let wbase=null,base=null,rk={},by={},onlyFav=false,krw=0,markets=[];
 const stars=new Set(JSON.parse(localStorage.getItem('mc-stars')||'[]'));
 // ★ 저장: 이 기기 + 로그인했으면 계정에도 (auth.js)
@@ -172,14 +172,14 @@ function pack(){
 addEventListener('resize',()=>{clearTimeout(pack.t);pack.t=setTimeout(pack,200)});
 // 고른 탭이 화면 밖에 있으면 가운데로
 const tabView=()=>{const a=document.querySelector('.tabs [aria-selected=true]'),n=a.parentNode;n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2};addEventListener('resize',tabView);
-function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
+function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','fx','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','fx','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
 addEventListener('hashchange',tab);tab();
 
 // 5. 세계 시장 탭: 금·코인·지수·원자재·환율·금리
 const MN=s=>(D.mn?.[s]||I18N.en.mn[s]||[s,'']);
 const AB={'GC=F':['Au','#f5c542','#5c4300'],'SI=F':['Ag','#d9dde3','#3b4048'],'BTC-USD':['₿','#f7931a','#fff'],'ETH-USD':['Ξ','#627eea','#fff']};
-const badge=s=>{const b=AB[s];return b?`<span class="logo" aria-hidden="true" style="background:${b[1]};color:${b[2]};font-size:15px">${b[0]}</span>`:`<span class="logo" aria-hidden="true">${esc(MN(s)[0][0])}</span>`};
-const mval=m=>{const p=m.price,s=m.symbol;if(p==null)return'-';
+const badge=s=>{const b=AB[s],f=FXP(s);return f?fxflag(f.a):b?`<span class="logo" aria-hidden="true" style="background:${b[1]};color:${b[2]};font-size:15px">${b[0]}</span>`:`<span class="logo" aria-hidden="true">${esc(MN(s)[0][0])}</span>`};
+const mval=m=>{const p=m.price,s=m.symbol;if(p==null)return'-';if(m.a)return fxval(m);
   if(s===FX)return LANG==='ko'?num(p,1)+'원':new Intl.NumberFormat(L,{style:'currency',currency:CUR,maximumFractionDigits:p<10?3:1}).format(p);
   if(s==='^TNX')return p.toFixed(2)+'%';
   if(s==='^VIX'||s==='DX-Y.NYB')return p.toFixed(1);
@@ -226,7 +226,7 @@ const arow=(x,i,sub)=>`<li data-d="${esc(x.symbol)}" tabindex="0"><span class="w
 const API='https://marketcap-proto.ai-call-worker.workers.dev';
 const SEC=s=>D.sec?.[s]||esc(s);
 const kday=x=>new Date(x*1000).toLocaleDateString(L,{month:'short',day:'numeric',weekday:'short'});
-const dname=s=>by[s]?nm(by[s]):XA(s)?esc(cname(XA(s))):esc(MN(s)[0]);
+const dname=s=>by[s]?nm(by[s]):FXP(s)?esc(CN.of(FXP(s).a)):XA(s)?esc(cname(XA(s))):esc(MN(s)[0]);
 // 회사별 주소(?c=NVDA): 열면 주소·제목·검색 설명을 그 회사로, 닫으면 원래대로
 const SITE='https://langshorts.com/marketcap/';
 const meta=(sel,make)=>document.head.querySelector(sel)||document.head.appendChild(Object.assign(document.createElement(make[0]),make[1]));
@@ -234,8 +234,8 @@ function seo(s){
   const u=new URLSearchParams(location.search),r=s&&by[s],tmp=document.createElement('i');
   s?u.set('c',s):u.delete('c');history.replaceState(null,'',location.pathname+(u.size?'?'+u:'')+location.hash);
   tmp.innerHTML=s?dname(s):'';const n=tmp.textContent;
-  document.title=s?`${n} ${t('d.cap')}${r?' · '+WR(rk[s]):''} | ${t('title')}`:t('title')+' | Langshorts MarketCap';
-  meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t('d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
+  document.title=s?`${n} ${t(FXP(s)?'fx.r':'d.cap')}${r?' · '+WR(rk[s]):''} | ${t('title')}`:t('title')+' | Langshorts MarketCap';
+  meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t(FXP(s)?'fx.r':'d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
   // 상위 회사는 검색용 정적 페이지(/marketcap/<언어>/<slug>/)가 원본이에요. 1000위 근처는 매일 바뀌어 900위까지만
   const c=s?'?'+new URLSearchParams({c:s,lang:LANG}):'',ci=cx.findIndex(x=>x.symbol===s);
   meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:ci>=0&&ci<150?`${SITE}${LANG}/crypto/${CSLUG(cx[ci])}/`:SITE+c;
@@ -256,10 +256,10 @@ const RG=[['1mo','r.1mo'],['1y','r.1y'],['5y','r.5y']],CRG=[['1d','r.1d'],['7d',
 let dSym=null,dRange='1y',dChart=null;
 async function openDetail(s){
   const k=cx.find(x=>x.symbol===s);dSym=s;dRange=k?'7d':'1y';dChart=null;const r=by[s],m=k||markets.find(x=>x.symbol===s)||XA(s),c=r?r.change_pct:m?.change_pct;
-  sheet.innerHTML=`<div class="sh-h">${r?logo(r):k?clogo(k):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(k?tick(k):s)}</span></div>${k?star(s):''}
+  sheet.innerHTML=`<div class="sh-h">${r?logo(r):k?clogo(k):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(k?tick(k):m?.a?m.a+'/'+m.b:s)}</span></div>${k?star(s):''}
     ${r?`<button class="st${stars.has(s)?' on':''}" data-s="${s}" aria-pressed="${stars.has(s)}" aria-label="${t('tag.fav')}">${stars.has(s)?STAR:STARO}</button>`:''}<button class="x" aria-label="${t('close')}">✕</button></div>
   <div class="sh-n">${r?`<div><span>${t('d.rank')}</span><b>${R(rk[s])}${move(s)}</b></div><div><span>${t('d.cap')}</span><b>${capD(r.cap_usd)}</b></div>`:k?`<div><span>${t('c.rank.d')}</span><b>${R(cx.indexOf(k)+1)}</b></div><div><span>${t('d.cap')}</span><b>${capD(k.cap_usd)}</b></div>`:''}
-    <div><span>${t(k?'c.price':'d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
+    <div><span>${t(k?'c.price':m?.a?'fx.r':'d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
   <div class="seg" role="group" aria-label="${t('period')}">${(k?CRG:RG).map(([k,l])=>`<button data-r="${k}" aria-pressed="${k===dRange}">${t(l)}</button>`).join('')}</div>
   <div id="dch" class="dch"><p class="muted">${t('loading')}</p></div>
   <div class="calc"><h3>${t('calc.h')}</h3><label>${t('calc.l',`<input id="amt" type="number" inputmode="numeric" min="1" value="${C.amt[1]}">`,'<span id="ago"></span>',C.amt[2]||CUR)}</label><p id="calc" class="muted">-</p></div>
@@ -276,14 +276,15 @@ async function openDetail(s){
     dinfo.innerHTML=`<dl>${i.sector?`<div><dt>${t('i.sector')}</dt><dd>${SEC(i.sector)} · ${esc(i.industry||'')}</dd></div>`:''}${i.country?`<div><dt>${t('i.hq')}</dt><dd>${nat(i.country)}</dd></div>`:''}${i.employees?`<div><dt>${t('i.emp')}</dt><dd>${t('emp',num(i.employees))}</dd></div>`:''}${nxt?`<div><dt>${t('i.next')}</dt><dd>${kday(nxt)}</dd></div>`:''}</dl>${i.summary?`<details><summary>${t('i.about')}</summary><p>${esc(i.summary)}…</p></details>`:''}`;
     if(i.news?.length)dnews.innerHTML=`<div class="dsub"><h3>${t('news.h')} <small>${t('news.en')}</small></h3><ul class="nw">${i.news.filter(n=>/^https:\/\//.test(n.u)).map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${esc(n.t)}</a><span>${esc(n.p||'')} · ${since(n.at)}</span></li>`).join('')}</ul></div>`}).catch(()=>{});
 }
+const getChart=async(s,rg)=>(await fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`)).json();
 async function chart(){
   const s=dSym,rg=dRange;dch.innerHTML=`<p class="muted">${t('loading')}</p>`;
-  try{const d=await(await fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`)).json();if(dSym!==s||dRange!==rg)return;
+  try{const d=await(FXP(s)?fxchart(s,rg):getChart(s,rg));if(dSym!==s||dRange!==rg)return;
     if(!d.c||d.c.length<2)throw 0;dChart=d;
     const v=d.c,lo=Math.min(...v),hi=Math.max(...v),up=v.at(-1)>=v[0],W=600,H=180;
     const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(H-(y-lo)/(hi-lo||1)*H).toFixed(1)}`).join(' ');
     const ch=(v.at(-1)/v[0]-1)*100,col=up?'var(--rise)':'var(--fall)',per=t('during',t('r.'+rg)),coin=cx.some(x=>x.symbol===s);
-    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>coin?lp(x)||px(x):x.toLocaleString(L);
+    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>coin?lp(x)||px(x):FXP(s)?fxnum(x*fxunit(FXP(s))):x.toLocaleString(L);
     dch.innerHTML=`<div class="dch-t"><b class="${up?'up':'dn'}">${ch>0?'+':''}${ch.toFixed(1)}%</b> <span class="muted">${per}</span></div>
     <svg viewBox="0 -6 ${W} ${H+12}" preserveAspectRatio="none" role="img" aria-label="${per} ${ch.toFixed(1)}%"><polygon points="0,${H+6} ${pts} ${W},${H+6}" fill="${col}" opacity=".08"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
     <div class="dch-x"><span>${day(d.t[0])}</span><span>${t('hilo',val(hi),val(lo))}</span><span>${day(d.t.at(-1))}</span></div>`;
@@ -533,8 +534,8 @@ async function load(){
   for(const u of SRC){
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
-      sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||XA(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};fxset(d.fx);
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();drawFx();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||XA(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');
 }

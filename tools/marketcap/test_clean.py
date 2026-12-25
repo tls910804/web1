@@ -32,6 +32,16 @@ mk = {m["symbol"]: m for m in fetch_markets(lambda u: fake if "quote?" in u else
 assert abs(mk["GC=F"]["cap_usd"] - 2000 * 222000 * 32150.7) < 1 and mk["GC=F"]["chg30"] == 5.26 and mk["BTC-USD"]["cap_usd"] == 1.8e12
 print("markets ok")
 
+from markets import fetch_fx
+D = 86400
+fq = {"quoteResponse": {"result": [{"symbol": "KRW=X", "regularMarketPrice": 1300.0, "regularMarketChangePercent": 1.0}, {"symbol": "USDINR=X", "regularMarketPrice": 90.0}]}}
+fs = {"spark": {"result": [{"symbol": "KRW=X", "response": [{"timestamp": [D, 2 * D, 3 * D], "indicators": {"quote": [{"close": [1200.0, 1250.0, 1300.0]}]}}]},
+                           {"symbol": "INR=X", "response": [{"timestamp": [2 * D, 3 * D], "indicators": {"quote": [{"close": [89.0, None]}]}}]}]}}
+fx = fetch_fx(lambda u: fq if "quote?" in u else fs)
+assert fx["KRW"] == {"p": 1300.0, "d": 1.0, "c": [1200.0, 1250.0, 1300.0]} and fx["USD"]["c"] == [1, 1, 1] and "INR" in fx and "JPY" not in fx
+assert fetch_fx(lambda u: None) is None
+print("fx ok")
+
 wk = {"rows": [{"symbol": "A"}, {"symbol": "B"}], "week_day": "2026-12-21", "week": {"B": 1}}
 assert rebase(wk, dt.datetime(2026, 12, 25, 10), "week", week=True) == ("2026-12-21", {"B": 1})  # 같은 주: 그대로
 assert rebase(wk, dt.datetime(2026, 12, 28, 23), "week", week=True) == ("2026-12-28", {"A": 1, "B": 2})  # 다음 월요일 아침: 새로
