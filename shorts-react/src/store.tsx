@@ -40,6 +40,8 @@ const defaults: AppState = {
   vocabFree: { n: 0 },
   vocabRun: { code: '', ids: [], done: [], miss: [], knew: [] },
   studyAt: { id: '', n: 0 },
+  paraAt: '',
+  paraDone: [],
   quiz: {},
 };
 
@@ -68,6 +70,7 @@ export function normalize(raw: Partial<AppState>): AppState {
     if (item.step === undefined) item.step = 0;
     return item;
   });
+  s.paraDone = s.paraDone.filter((x) => typeof x === 'string');
   if (!s.best || s.best < s.streak) s.best = s.streak;
   // 숨긴 언어를 배울 언어로 골라 둔 경우 빼요 (내 언어는 11개 다 돼요)
   // 내 언어도 배울 언어와 같은 6개만 (번역·팁이 있는 언어). 예전에 다른 언어를 골랐으면 영어로

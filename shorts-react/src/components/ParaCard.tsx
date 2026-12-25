@@ -1,0 +1,188 @@
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
+import { NO_SPACE } from '../constants';
+import { tt } from '../i18n';
+import { AUDIO_BASE, playSrc, stopAudio } from '../lib/audio';
+import { paraKey, type ParaRef } from '../lib/paraOrder';
+import { lineCard, mark, plain, segs } from '../lib/paraText';
+import { speechOk } from '../lib/speech';
+import { langTag } from '../lib/text';
+import { useActions } from '../lib/useActions';
+import { LANG_ABBR } from '../screens/Feed';
+import { useStore } from '../store';
+import { useUi } from '../ui';
+import { Button } from './Button';
+import { Icon } from './Icon';
+import { SpeedSeg } from './SpeedSeg';
+
+/** 표현([0 …]) 부분만 <b>로 감싸요 */
+const Marked = ({ line }: { line: string }) => <>{segs(line).map((s, i) => (s.n === 0 ? <b key={i}>{s.t}</b> : s.t))}</>;
+
+interface Props {
+  para: ParaRef;
+  /** 배우는 언어 글 [제목, 문장…] */
+  src: string[];
+  /** 내 언어 글. 줄과 번호가 src와 짝이 맞아요 */
+  tr: string[];
+  done: boolean;
+  onDone: () => void;
+  onPrev?: () => void;
+  onNext?: () => void;
+}
+
+/**
+ * 문단 하나 (글 카드 + 듣기 바). 모든 언어의 모든 문단이 이 부품과 styles.css '문단 탭' 하나로 그려져요.
+ * 언어·문단마다 다른 모양을 만들지 않아요. 다른 문단으로 바꿀 땐 key를 바꿔서 처음부터 새로 그려요.
+ */
+export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext }: Props) {
+  const { speak } = useUi();
+  const { state } = useStore();
+  const { findSaved, toggleSave } = useActions();
+  const { lang, m } = para, native = state.native;
+  const [title, ...lines] = src, [titleTr, ...linesTr] = tr;
+  const n = lines.length;
+  const srcTag = langTag(lang), trTag = langTag(native);
+  const cards = useMemo(() => src.slice(1).map((l, i) => lineCard(para, native, i, l, tr[i + 1])), [para, native, src, tr]);
+  const [at, setAt] = useState(-1); // 고른 문장 (-1: 아직 안 고름)
+  const [playing, setPlaying] = useState(false);
+  const [both, setBoth] = useState(false); // 해석 같이 보기
+  const [heard, setHeard] = useState<Set<number>>(() => new Set(wasDone ? lines.keys() : []));
+  const run = useRef(0); // 이어 듣기를 멈추면 다음 문장으로 안 넘어가게
+  const speed = useRef(state.speed);
+  speed.current = state.speed;
+  const done = heard.size === n;
+
+  // 음성 파일: public/audio/para/<언어>/<id>-<문장 번호>.m4a (배포 때 R2에도 올려야 해요). 없으면 기기 음성으로 읽어요
+  const file = (i: number) => `${AUDIO_BASE}para/${paraKey(lang, m.id)}-${i}.m4a`;
+  const noFile = useRef(false);
+  useEffect(() => {
+    // 누르기 전에 미리 알아 둬요: 아이폰은 누른 순간에 바로 읽어야 기기 음성이 나와요
+    let on = true;
+    fetch(file(0)).then((r) => { if (on && (!r.ok || r.headers.get('content-type')?.includes('html'))) noFile.current = true; }).catch(() => {});
+    return () => { on = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const stop = () => { run.current++; setPlaying(false); stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
+  useEffect(() => stop, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const hear = (i: number) => setHeard((h) => (h.has(i) ? h : new Set(h).add(i)));
+  useEffect(() => { if (done && !wasDone) onDone(); }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // 고른 문장이 아래 듣기 바에 가리면 보이는 곳까지 올려요
+  useEffect(() => {
+    if (at < 0) return;
+    const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+    requestAnimationFrame(() => document.querySelector('.para-text .cur')?.scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' }));
+  }, [at]);
+
+  /** 문장 하나를 읽고, 끝까지 읽었으면 then */
+  const say = (i: number, then: () => void) => {
+    const my = run.current;
+    const end = (ok = true) => { if (run.current !== my) return; if (ok) then(); else setPlaying(false); };
+    const device = () => {
+      noFile.current = true;
+      speak(plain(lines[i]), lang, { speed: speed.current, onEnd: end });
+      if (!speechOk()) end(false);
+    };
+    if (noFile.current) { stopAudio(); device(); } else playSrc(file(i), speed.current, end, device);
+  };
+  /** 문장 하나만 읽어요 */
+  const pick = (i: number) => {
+    stop(); setAt(i); hear(i);
+    setPlaying(true); // 문장 하나를 읽는 동안에도 재생 버튼이 '멈추기'로 보이게
+    say(i, () => setPlaying(false));
+  };
+  /** 지금 문장부터 끝까지 이어서 읽어요 */
+  const playFrom = (from: number) => {
+    const my = ++run.current;
+    setPlaying(true);
+    const step = (i: number) => {
+      if (run.current !== my) return;
+      if (i >= n) { setPlaying(false); return; }
+      setAt(i); hear(i);
+      say(i, () => setTimeout(() => step(i + 1), 280));
+    };
+    step(from);
+  };
+  const toggle = () => (playing ? stop() : playFrom(at < 0 || at === n - 1 ? 0 : at));
+  const saved = at >= 0 && !!findSaved('s', cards[at]);
+
+  return (
+    <>
+      <div className="para-scroll">
+        <article className="para-card">
+          <header className="para-head">
+            <span className="para-meta"><b>{LANG_ABBR[lang] || lang.toUpperCase()}</b>{tt(m.cat)} · {tt(m.level)}</span>
+            <h1 lang={srcTag}>{title}</h1>
+            <p lang={trTag}>{titleTr}</p>
+            <div className="para-prog" role="progressbar" aria-valuemin={0} aria-valuemax={n} aria-valuenow={heard.size} aria-label={tt('들은 문장')}>
+              <i><i style={{ transform: `scaleX(${heard.size / n})` }} /></i>
+              <span className={done ? 'fin' : ''}>{done ? <><Icon name="check" />{tt('다 들었어요')}</> : tt('들은 문장 {a}/{b}', { a: heard.size, b: n })}</span>
+            </div>
+          </header>
+
+          <div className="para-view" role="radiogroup" aria-label={tt('보기 방식')}>
+            <button role="radio" aria-checked={!both} className={both ? '' : 'on'} onClick={() => setBoth(false)}>{tt('원문만')}</button>
+            <button role="radio" aria-checked={both} className={both ? 'on' : ''} onClick={() => setBoth(true)}>{tt('해석 같이')}</button>
+          </div>
+
+          <div className={`para-text${at >= 0 ? ' focus' : ''}${both ? ' both' : ''}`}>
+            {lines.map((l, i) => (
+              <Fragment key={i}>
+                {i > 0 && !both && !NO_SPACE[lang] && ' '}
+                <span role="button" tabIndex={0} className={`s${i === at ? ' cur' : ''}`}
+                  onClick={() => pick(i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(i); } }}>
+                  <span className="en" lang={srcTag}>{i === at || both ? <Marked line={l} /> : plain(l)}</span>
+                  {findSaved('s', cards[i]) && <svg className="sv" viewBox="0 0 24 24" aria-label={tt('저장함')}><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z" /></svg>}
+                  {both && <span className="ko" lang={trTag}><Marked line={linesTr[i]} /></span>}
+                </span>
+              </Fragment>
+            ))}
+          </div>
+
+          <section className="para-words">
+            <h2>{tt('이 문단의 표현')}</h2>
+            <ul>
+              {lines.map((l, i) => (
+                <li key={i}><button className={i === at ? 'on' : ''} onClick={() => pick(i)}><span lang={srcTag}>{mark(l, 0)}</span><small lang={trTag}>{mark(linesTr[i], 0)}</small></button></li>
+              ))}
+            </ul>
+          </section>
+
+          <nav className="para-nav">
+            <Button kind="light" disabled={!onPrev} onClick={onPrev}>{tt('이전 문단')}</Button>
+            <Button kind="dark" disabled={!onNext} onClick={onNext}>{tt('다음 문단')}</Button>
+          </nav>
+        </article>
+      </div>
+
+      {/* 듣기 바: 어디까지 내려가도 같은 자리에 있어요. 문장을 고르면 그 문장 뜻이 나와요 */}
+      <div className="para-bar">
+        <div className="pb-top">
+          <span className="pb-n">{at >= 0 ? <><b>{at + 1}</b> / {n}</> : tt('{n}문장', { n })}</span>
+          {at >= 0 && <button key={`${at}${saved ? 'on' : ''}`} className={`pb-save${saved ? ' on' : ''}`}
+            aria-label={tt('배울 문장으로 저장')} aria-pressed={saved} onClick={() => toggleSave('s', cards[at])}><Icon name="mark" /></button>}
+        </div>
+        <div className="pb-text" aria-live="polite">
+          {at < 0 ? <p className="pb-ko pb-dim">{tt('문장을 누르면 뜻이 나와요')}</p>
+            : both ? <p key={at} className="pb-ko pb-key"><b lang={srcTag}>{mark(lines[at], 0)}</b><span lang={trTag}>{mark(linesTr[at], 0)}</span></p>
+            : <p key={at} className="pb-ko" lang={trTag}><Marked line={linesTr[at]} /></p>}
+        </div>
+        {at >= 0 && (
+          <ul key={at} className="pb-words" aria-label={tt('이 문장의 단어')}>
+            {[1, 2].filter((k) => mark(lines[at], k)).map((k) => <li key={k} lang={trTag}><b lang={srcTag}>{mark(lines[at], k)}</b>{mark(linesTr[at], k)}</li>)}
+          </ul>
+        )}
+        <div className="pb-row">
+          <div className="pb-nav">
+            <button aria-label={tt('이전 문장')} disabled={at <= 0} onClick={() => pick(at - 1)}><Icon name="back" /></button>
+            <button className={`pb-play${playing ? ' on' : ''}`} aria-label={playing ? tt('멈추기') : tt('이어 듣기')} onClick={toggle}>
+              <Icon name={playing ? 'pauseFill' : 'playFill'} />
+            </button>
+            <button aria-label={tt('다음 문장')} disabled={at >= n - 1} onClick={() => pick(at + 1)}><Icon name="back" /></button>
+          </div>
+          <SpeedSeg play={(v) => { speed.current = v; }} /> {/* 속도만 바꾸고 바로 읽지는 않아요 */}
+        </div>
+      </div>
+    </>
+  );
+}

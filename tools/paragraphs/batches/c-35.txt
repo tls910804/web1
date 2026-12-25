@@ -1,0 +1,89 @@
+@ plan-m31 | 중급 | 약속 | all
+en | Changing our day | Tuesdays are [0 no longer] working for [1 me]. | My manager has [0 moved] the team [1 meeting]. | Could we [0 switch to] [1 Thursdays]? | I would [0 hate to] drop our [1 lesson]. | Thursday [0 suits me] just as [1 well]. | Let's [0 give it a go] for a [1 month].
+ko | 요일 바꾸기 | 이제 화요일은 [1 저한테] [0 더는] 안 맞아요. | 팀장님이 [1 회의]를 [0 옮기셨거든요]. | [1 목요일]로 [0 바꿀 수 있을까요]? | [1 수업]을 [0 그만두긴 싫어요]. | 목요일도 저한테는 [0 똑같이] [1 좋아요]. | [1 한 달]만 [0 해 봅시다].
+ja | 曜日の変更 | 火曜は[1 私には][0 もう]合わなくなりました。 | 上司がチームの[1 会議]を[0 移したんです]。 | [1 木曜]に[0 変えられますか]。 | [1 レッスン]を[0 やめたくはないんです]。 | 木曜でも[1 十分][0 都合がいいです]。 | [1 一か月][0 試してみましょう]。
+zh | 改到星期四 | 星期二对[1 我][0 不再]合适了。 | 主管把团队[1 会议][0 挪了]。 | 能[0 换到][1 星期四]吗？ | 我[0 实在不想]停[1 课]。 | 星期四我[1 同样][0 方便]。 | 先[0 试]一个[1 月]吧。
+es | Cambiar de día | Los martes [0 ya no] [1 me] vienen bien. | Mi jefa ha [0 movido] la [1 reunión] de equipo. | ¿Podríamos [0 pasar a] los [1 jueves]? | [0 Me daría pena] dejar la [1 clase]. | El jueves me [0 viene] igual de [1 bien]. | [0 Probemos] durante un [1 mes].
+id | Ganti hari | Selasa [0 sudah tidak] cocok untuk [1 saya]. | Atasan saya [0 memindahkan] [1 rapat] tim. | Bisa kita [0 pindah ke] [1 Kamis]? | Saya [0 sayang kalau] [1 les] ini berhenti. | Kamis juga [1 sama] [0 pasnya]. | Kita [0 coba dulu] [1 sebulan].
+vi | Đổi ngày học | Thứ ba [0 không còn] hợp với [1 mình] nữa. | Sếp [0 dời] [1 họp] nhóm rồi. | Mình [0 chuyển sang] [1 thứ năm] được không? | Mình [0 không nỡ] bỏ [1 buổi học]. | Thứ năm mình [0 cũng tiện] y [1 vậy]. | Cứ [0 thử] một [1 tháng] xem.
+
+@ plan-m32 | 중급 | 약속 | ko
+en | Twice in a row | I have now [0 cancelled on] you [1 twice]. | I would [0 not blame you] for feeling [1 annoyed]. | My father was [0 taken into] [1 hospital] last week. | I should have [0 told you] the [1 reason]. | [0 Please pick] any day, and I will [1 keep] it. | I will even [0 come over to] your [1 side] of town.
+ko | 두 번 연속 | 제가 약속을 [1 두 번]이나 [0 깼네요]. | [1 짜증] 나셨대도 [0 할 말이 없어요]. | 지난주에 아버지가 [1 병원]에 [0 입원하셨어요]. | [1 이유]를 [0 말씀드렸어야 했는데]. | [0 아무 날이나 고르시면] 꼭 [1 지킬게요]. | 그쪽 [1 동네]로 [0 제가 갈게요].
+ja | 二回続けて | これで[1 二回]、約束を[0 取り消してしまいました]。 | [1 いら立たれて]も[0 当然です]。 | 先週、父が[1 病院]に[0 運ばれました]。 | [1 理由]を[0 お伝えすべきでした]。 | [0 どの日でも選んで]ください。必ず[1 守ります]。 | そちらの[1 近く]まで[0 私が伺います]。
+zh | 连着两次 | 我已经[0 放了你]两[1 次]鸽子。 | 你[1 生气]也[0 怪不得你]。 | 上周我父亲[0 住进了][1 医院]。 | 我本该[0 告诉你][1 原因]。 | [0 哪天都行你挑]，我一定[1 守约]。 | 我还可以[0 去]你那[1 一带]。
+es | Dos veces seguidas | Ya le he [0 fallado] [1 dos veces]. | [0 No le culparía] si está [1 molesto]. | La semana pasada [0 ingresaron] a mi padre en el [1 hospital]. | Debí [0 haberle dicho] el [1 motivo]. | [0 Elija] el día que quiera y lo [1 cumpliré]. | Incluso [0 iré hasta] su [1 barrio].
+id | Dua kali berturut | Sudah [1 dua kali] saya [0 membatalkan]. | [0 Wajar saja] kalau Anda [1 kesal]. | Minggu lalu ayah saya [0 masuk] [1 rumah sakit]. | Mestinya saya [0 memberi tahu] [1 alasannya]. | [0 Silakan pilih] hari apa pun, akan saya [1 tepati]. | Saya bahkan akan [0 datang ke] [1 daerah] Anda.
+vi | Hai lần liền | Mình đã [0 hủy hẹn] bạn [1 hai lần] rồi. | Bạn có [1 bực] cũng [0 đúng thôi]. | Tuần trước bố mình [0 phải nhập] [1 viện]. | Đáng lẽ mình nên [0 nói cho bạn] [1 lý do]. | [0 Bạn cứ chọn] ngày nào, mình sẽ [1 giữ lời]. | Mình còn [0 sang tận] [1 khu] bạn nữa.
+
+@ plan-m33 | 중급 | 약속 | ja
+en | May or October? | Flights in May cost [0 roughly half] as [1 much]. | But it is [0 the rainy] [1 season] there. | October is lovely, [0 though] rooms sell [1 out]. | I [0 lean toward] paying [1 more]. | We only get [0 a single] [1 week] off. | Fine, but [0 book] it [1 today].
+ko | 5월이냐 10월이냐 | 5월 항공권은 [1 값]이 [0 거의 절반이야]. | 근데 거긴 [0 그때가] [1 우기]야. | 10월은 좋지만 [1 방]이 [0 금방 차]. | 난 [1 더] 내는 [0 쪽에 마음이 가]. | 휴가는 [0 딱 한] [1 주]뿐이잖아. | 좋아. 대신 [1 오늘] [0 예약해].
+ja | 5月か10月か | ５月の航空券は[1 値段]が[0 ほぼ半分]。 | でも現地は[0 ちょうど][1 雨季]だよ。 | １０月はいいけど、[1 部屋]が[0 すぐ埋まる]。 | 私は[1 多く]払う[0 ほうに傾いてる]。 | 休みは[0 たった][1 一週間]だし。 | わかった。でも[1 今日][0 予約して]。
+zh | 五月还是十月 | 五月的机票[1 价钱][0 差不多减半]。 | 可那时当地[0 正是][1 雨季]。 | 十月很舒服，[0 不过][1 房间]会订光。 | 我[0 倾向于][1 多]花点钱。 | 咱们[0 只有一][1 周]假。 | 行，但[1 今天]就[0 订]。
+es | ¿Mayo u octubre? | En mayo el vuelo cuesta [0 casi la] [1 mitad]. | Pero allí es [0 plena] [1 temporada] de lluvias. | Octubre es precioso, [0 aunque] se agotan las [1 habitaciones]. | [0 Me inclino por] pagar [1 más]. | Solo tenemos [0 una única] [1 semana]. | Vale, pero [0 reserva] [1 hoy].
+id | Mei atau Oktober | Tiket bulan Mei [1 harganya] [0 kira-kira separuh]. | Tapi di sana [0 sedang] [1 musim] hujan. | Oktober enak, [0 meski] [1 kamar] cepat habis. | Aku [0 condong] bayar [1 lebih]. | Libur kita [0 cuma satu] [1 minggu]. | Oke, tapi [0 pesan] [1 hari ini].
+vi | Tháng năm hay tháng mười | Vé tháng năm [1 giá] [0 rẻ gần một nửa]. | Nhưng bên đó [0 đang giữa] [1 mùa] mưa. | Tháng mười đẹp, [0 có điều] [1 phòng] hết nhanh. | Mình [0 nghiêng về] chi [1 thêm]. | Tụi mình [0 chỉ có đúng một] [1 tuần] nghỉ. | Được, nhưng [0 đặt] [1 hôm nay] đi.
+
+@ plan-m34 | 중급 | 약속 | zh
+en | Missing the wedding | I am [0 afraid] I cannot make your [1 wedding]. | It [0 falls on] the day of my [1 licence] exam. | I tried to [0 change the date], without [1 success]. | I [0 feel terrible about] missing [1 it]. | May I [0 take you both] to [1 dinner] afterwards? | I want to hear [0 every last] [1 detail].
+ko | 결혼식에 못 가 | [0 안타깝게도] 네 [1 결혼식]에 못 가. | 내 [1 자격증] 시험 날이랑 [0 겹쳐]. | [1 날짜]를 [0 바꿔 보려 했는데] 안 됐어. | [1 그날]을 놓치는 게 [0 너무 속상해]. | 끝나고 [0 두 사람 다] [1 저녁] 사 줘도 돼? | [1 얘기] [0 하나도 빠짐없이] 듣고 싶어.
+ja | 式に行けません | [0 残念ながら][1 結婚式]に行けません。 | [1 資格]試験の日と[0 重なっているんです]。 | [1 日程]を[0 変えようとしましたが]、だめでした。 | [1 その日]を逃すのが[0 本当に心苦しいです]。 | 後で[0 お二人に][1 夕食]をごちそうさせて。 | [1 話]を[0 一つ残らず]聞きたいです。
+zh | 参加不了婚礼 | [0 很遗憾]，你的[1 婚礼]我去不了。 | 正好[0 赶上]我[1 资格证]考试那天。 | 我想[0 改期]，没[1 成]。 | 错过[1 这事]我[0 心里很过意不去]。 | 之后能[0 请你们俩]吃顿[1 饭]吗？ | [1 细节]我[0 一个都不想漏]。
+es | No iré a la boda | [0 Me temo que] no podré ir a tu [1 boda]. | [0 Cae en] el día de mi examen de [1 licencia]. | Intenté [0 cambiar la fecha], sin [1 éxito]. | [0 Me sabe fatal] perderme [1 eso]. | ¿Puedo [0 invitaros a los dos] a [1 cenar] después? | Quiero oír [0 hasta el último] [1 detalle].
+id | Tak bisa ke pernikahan | [0 Sayangnya] aku tak bisa ke [1 pernikahanmu]. | Itu [0 jatuh pada] hari ujian [1 lisensiku]. | Aku coba [0 ganti tanggal], tapi tidak [1 berhasil]. | Aku [0 merasa tidak enak sekali] melewatkan [1 itu]. | Boleh [0 traktir kalian berdua] [1 makan malam] nanti? | Aku mau dengar [0 sampai] [1 rinciannya].
+vi | Không dự được đám cưới | [0 Tiếc là] mình không dự [1 đám cưới] bạn được. | Nó [0 rơi đúng] ngày mình thi [1 chứng chỉ]. | Mình đã thử [0 đổi ngày] mà không [1 được]. | Lỡ [1 dịp đó] mình [0 áy náy lắm]. | Sau đó cho mình [0 mời hai bạn] ăn [1 tối] nhé? | Mình muốn nghe [0 không sót] một [1 chi tiết].
+
+@ plan-m35 | 중급 | 약속 | es
+en | About the club fee | I would like to [0 raise a point] about our monthly [1 fee]. | We [0 chip in] the same whether we [1 attend] or not. | Some of us [0 only make it] once a [1 month]. | Could we [0 pay per] [1 visit] instead? | I see the court [0 has to be] paid [1 regardless]. | Let's [0 put it to] a [1 vote] on Sunday.
+ko | 동호회 회비 | 월 [1 회비]에 대해 [0 한 말씀 드리려고요]. | [1 나오든] 안 나오든 똑같이 [0 걷잖아요]. | 저희 중엔 [1 한 달]에 한 번 [0 겨우 오는] 사람도 있어요. | 대신 [1 올] 때마다 [0 내면 안 될까요]? | 코트비는 [1 어쨌든] [0 내야 한다는] 건 알아요. | 일요일에 [1 투표]에 [0 부쳐 봅시다].
+ja | 会費について | 毎月の[1 会費]について[0 一つ提案があります]。 | [1 参加して]もしなくても同じ額を[0 出しています]。 | [1 月]に一度[0 しか来られない]人もいます。 | 代わりに[1 来た]回[0 ごとに払う]のはどうでしょう。 | コート代は[1 いずれにせよ][0 必要なのは]分かります。 | 日曜に[1 投票]に[0 かけましょう]。
+zh | 关于会费 | 我想就每月的[1 会费][0 提个意见]。 | [1 来]不来都[0 交]一样多。 | 有人一个[1 月][0 只能来]一次。 | 能不能改成[0 按][1 次]收？ | 我明白场地费[1 反正][0 得交]。 | 星期天[0 交]给大家[1 投票]吧。
+es | Sobre la cuota | Querría [0 plantear algo] sobre la [1 cuota] mensual. | [0 Ponemos] lo mismo tanto si [1 venimos] como si no. | Algunos [0 solo llegamos] a ir una vez al [1 mes]. | ¿Y si se [0 pagara por] [1 visita]? | Entiendo que la pista [0 hay que] pagarla [1 igualmente]. | [0 Sometámoslo] a [1 votación] el domingo.
+id | Soal iuran klub | Saya ingin [0 mengangkat satu hal] soal [1 iuran] bulanan. | Kita [0 patungan] sama rata, [1 hadir] atau tidak. | Sebagian dari kita [0 cuma sempat] sekali [1 sebulan]. | Bagaimana kalau [0 bayar per] [1 kedatangan] saja? | Saya paham lapangan [1 tetap] [0 harus] dibayar. | Kita [0 bawa ke] [1 pemungutan suara] hari Minggu.
+vi | Chuyện phí câu lạc bộ | Mình muốn [0 nêu ý kiến] về [1 phí] hằng tháng. | [1 Đi] hay không cũng [0 góp] như nhau. | Vài người một [1 tháng] [0 chỉ đến được] một lần. | Hay mình [0 đóng theo] [1 buổi] thôi? | Mình hiểu tiền sân [1 đằng nào] cũng [0 phải] trả. | Chủ nhật [0 đem ra] [1 biểu quyết] nhé.
+
+@ plan-m36 | 중급 | 약속 | id
+en | Forty minutes | Can I [0 be honest] about [1 something]? | I waited [0 the best part of] an [1 hour] in the cold. | One [1 message] would have [0 made all the difference]. | I am not [0 angry], just a bit [1 hurt]. | You are [0 quite right]; I have no [1 excuse]. | Next time I will [0 text you] the [1 moment] I am delayed.
+ko | 사십 분 | [1 한 가지] [0 솔직히 말해도 돼]? | 추운 데서 [1 한 시간] [0 가까이] 기다렸어. | [1 문자] 한 통이면 [0 전혀 달랐을 거야]. | [0 화난 건] 아니고 좀 [1 서운해]. | [0 네 말이 맞아]. [1 변명]할 게 없어. | 다음엔 늦어지는 [1 즉시] [0 문자할게].
+ja | 四十分 | [1 一つ]、[0 正直に言ってもいい]？ | 寒い中[1 一時間][0 近く]待ったよ。 | [1 連絡]が一本あれば[0 全然違ったのに]。 | [0 怒って]はいない。少し[1 傷ついた]だけ。 | [0 君の言う通り]。[1 言い訳]できない。 | 次は遅れると分かった[1 瞬間]に[0 連絡する]。
+zh | 四十分钟 | [1 有件事]能[0 实话实说]吗？ | 我在冷风里等了[0 差不多]一[1 小时]。 | 一条[1 消息]就能[0 大不一样]。 | 我不是[0 生气]，只是有点[1 难过]。 | [0 你说得对]，我没[1 借口]。 | 下次一耽搁我[1 立刻][0 发消息给你]。
+es | Cuarenta minutos | ¿Puedo [0 ser sincero] sobre [1 algo]? | Esperé [0 casi] una [1 hora] pasando frío. | Un [1 mensaje] [0 lo habría cambiado todo]. | No estoy [0 enfadado], solo algo [1 dolido]. | [0 Tienes toda la razón]; no tengo [1 excusa]. | La próxima [0 te escribo] en [1 cuanto] me retrase.
+id | Empat puluh menit | Boleh aku [0 jujur] soal [1 sesuatu]? | Aku menunggu [0 hampir] satu [1 jam] kedinginan. | Satu [1 pesan] saja sudah [0 beda sekali]. | Aku tidak [0 marah], cuma agak [1 sakit hati]. | [0 Kamu benar]; aku tidak punya [1 alasan]. | Lain kali [1 begitu] telat, aku [0 kabari kamu].
+vi | Bốn mươi phút | Mình [0 nói thật] một [1 chuyện] được không? | Mình đứng lạnh chờ [0 gần] một [1 tiếng]. | Chỉ một [1 tin nhắn] là [0 khác hẳn rồi]. | Mình không [0 giận], chỉ hơi [1 tủi]. | [0 Bạn nói phải]; mình không có gì để [1 bào chữa]. | Lần sau [1 vừa] trễ là mình [0 nhắn bạn] liền.
+
+@ plan-m37 | 중급 | 약속 | vi
+en | Covering a shift | Could you [0 cover for] me on [1 Saturday]? | My sister's [1 graduation] [0 takes place] that morning. | I would [0 return the favour] any [1 weekend]. | I [0 had plans], but they can [1 wait]. | You are [0 a real] [1 lifesaver]. | Just [0 clear it with] the [1 manager] first.
+ko | 근무 바꿔 줘 | [1 토요일]에 [0 대타 좀 해 줄래]? | 그날 오전에 동생 [1 졸업식]이 [0 있어]. | [1 주말] 언제든 [0 꼭 갚을게]. | [1 약속]이 [0 있었지만] 미뤄도 돼. | 너 [0 진짜] 내 [1 은인]이야. | 먼저 [1 점장님]께 [0 허락만 받아].
+ja | シフトを代わって | [1 土曜日]、[0 代わってくれない]？ | その朝に妹の[1 卒業式]が[0 あるの]。 | [1 週末]ならいつでも[0 お返しする]。 | [1 予定]は[0 あったけど]、後でいい。 | [0 本当に]命の[1 恩人]だよ。 | 先に[1 店長]の[0 了解だけ取って]。
+zh | 帮忙顶班 | [1 星期六]能[0 替]我一下吗？ | 我妹妹的[1 毕业典礼]那天上午[0 举行]。 | 哪个[1 周末]我都[0 还你人情]。 | 我[0 本有安排]，不过[1 可以往后放]。 | 你[0 真是]我的[1 救星]。 | 只是先[0 跟][1 经理]说一声。
+es | Cubrir un turno | ¿Me [0 cubres] el [1 sábado]? | La [1 graduación] de mi hermana [0 es] esa mañana. | Te [0 devuelvo el favor] cualquier [1 fin de semana]. | [0 Tenía planes], pero pueden [1 esperar]. | Eres [0 mi verdadero] [1 salvavidas]. | Solo [0 consúltalo con] el [1 encargado] antes.
+id | Gantikan sif | Bisa [0 gantikan] aku hari [1 Sabtu]? | [1 Wisuda] adikku [0 berlangsung] pagi itu. | Akhir [1 pekan] mana pun aku [0 balas budi]. | Aku [0 ada rencana], tapi bisa [1 ditunda]. | Kamu [0 benar-benar] [1 penyelamat]. | Cuma [0 minta izin] [1 manajer] dulu.
+vi | Làm thay ca | [1 Thứ bảy] bạn [0 làm thay] mình được không? | [1 Lễ tốt nghiệp] của em mình [0 diễn ra] sáng đó. | [1 Cuối tuần] nào mình cũng [0 trả ơn]. | Mình [0 có hẹn], nhưng [1 lùi] được. | Bạn [0 đúng là] [1 cứu tinh]. | Chỉ cần [0 xin phép] [1 quản lý] trước.
+
+@ plan-m38 | 중급 | 약속 | en
+en | No link | It is ten and I still [0 haven't received] the [1 link]. | I [0 sent it out] on [1 Monday]. | Could it have [0 ended up in] your [1 junk] folder? | Ah, there it is. [0 My] [1 mistake]. | It is [0 asking for] a [1 passcode]. | [0 Scroll down] to the last [1 line].
+ko | 링크가 없어요 | 열 시인데 아직 [1 링크]를 [0 못 받았어요]. | [1 월요일]에 [0 보내 드렸는데요]. | 혹시 [1 스팸]함에 [0 들어간 건] 아닐까요? | 아, 있네요. [0 제] [1 실수예요]. | [1 암호]를 [0 달라고 하는데요]. | 맨 아랫[1 줄]까지 [0 내려 보세요].
+ja | リンクがない | １０時ですが、まだ[1 リンク]が[0 届いていません]。 | [1 月曜日]に[0 お送りしました]が。 | [1 迷惑]メールに[0 入っていませんか]。 | あ、ありました。[0 私の][1 ミスです]。 | [1 パスコード]を[0 求められます]。 | 最後の[1 行]まで[0 スクロールしてください]。
+zh | 没收到链接 | 十点了，我还[0 没收到][1 链接]。 | 我[1 星期一]就[0 发出去了]。 | 会不会[0 跑到]您的[1 垃圾]箱里了？ | 啊，找到了。[0 是我]的[1 错]。 | 它[0 要我输][1 密码]。 | [0 往下翻]到最后一[1 行]。
+es | Sin enlace | Son las diez y aún [0 no he recibido] el [1 enlace]. | Lo [0 envié] el [1 lunes]. | ¿Habrá [0 acabado en] la carpeta de [1 spam]? | Ah, ahí está. [1 Error] [0 mío]. | Me [0 pide] un [1 código]. | [0 Baje hasta] la última [1 línea].
+id | Tautan tak ada | Sudah jam sepuluh, saya [0 belum menerima] [1 tautannya]. | Sudah saya [0 kirim] hari [1 Senin]. | Mungkin [0 nyasar ke] folder [1 spam]? | Ah, ada. [1 Kesalahan] [0 saya]. | Ia [0 meminta] [1 kode sandi]. | [0 Gulir ke bawah] sampai [1 baris] terakhir.
+vi | Không thấy liên kết | Mười giờ rồi mà tôi [0 chưa nhận được] [1 liên kết]. | Tôi [0 gửi đi] từ [1 thứ hai] rồi mà. | Hay nó [0 lọt vào] hộp thư [1 rác]? | À, đây rồi. [1 Lỗi] [0 của tôi]. | Nó [0 đòi] [1 mật mã]. | Anh [0 kéo xuống] [1 dòng] cuối.
+
+@ plan-m39 | 중급 | 약속 | all
+en | The deposit | We had to [0 call off] our [1 booking] for Saturday. | Is the deposit [0 by any chance] [1 refundable]? | It depends on how much [1 notice] you [0 give]. | Ours is [0 a full] five [1 days]. | Then you will [0 get back] [1 everything]. | It should [0 reach your card] within a [1 week].
+ko | 예약금 | 토요일 [1 예약]을 [0 취소하게 됐어요]. | 예약금은 [0 혹시] [1 환불되나요]? | 얼마나 [1 미리] [0 알려 주시느냐]에 따라 달라요. | 저희는 [0 꼬박] [1 닷새] 전이에요. | 그럼 [1 전액] [0 돌려받으실 거예요]. | [1 일주일] 안에 [0 카드로 들어갈 거예요].
+ja | 予約金 | 土曜の[1 予約]を[0 取りやめることになりました]。 | 予約金は[0 もしかして][1 返金されますか]。 | どれだけ[1 事前]に[0 知らせるか]によります。 | こちらは[0 まるまる]５[1 日]前です。 | それなら[1 全額][0 戻ります]。 | [1 一週間]以内に[0 カードに反映されるはずです]。
+zh | 定金 | 星期六的[1 预订]我们只好[0 取消]。 | 定金[0 不知能不能][1 退]？ | 要看您[0 提前]多久[1 通知]。 | 我们[0 整整]提前了五[1 天]。 | 那您能[0 拿回][1 全部]。 | [1 一周]内应该[0 到您卡上]。
+es | La señal | Hemos tenido que [0 anular] la [1 reserva] del sábado. | ¿La señal es [0 por casualidad] [1 reembolsable]? | Depende del [1 aviso] que [0 dé]. | El nuestro es de cinco [1 días] [0 completos]. | Entonces [0 recuperará] [1 todo]. | Debería [0 llegar a su tarjeta] en una [1 semana].
+id | Uang muka | Kami terpaksa [0 membatalkan] [1 pesanan] hari Sabtu. | Apakah uang mukanya [0 barangkali] bisa [1 kembali]? | Tergantung seberapa awal [1 pemberitahuan] yang Anda [0 berikan]. | Kami [0 genap] lima [1 hari] sebelumnya. | Kalau begitu Anda [0 mendapat kembali] [1 semuanya]. | Mestinya [0 masuk ke kartu] dalam [1 seminggu].
+vi | Tiền cọc | Tụi mình đành [0 hủy] [1 đặt chỗ] hôm thứ bảy. | Tiền cọc [0 liệu có] được [1 hoàn] không ạ? | Còn tùy anh [1 báo] [0 trước] bao lâu. | Bên mình báo trước [0 tròn] năm [1 ngày]. | Vậy anh được [0 nhận lại] [1 toàn bộ]. | Trong [1 một tuần] tiền sẽ [0 về thẻ].
+
+@ plan-m40 | 중급 | 약속 | all
+en | No ninth seat | A colleague wants to [0 tag along] on [1 Sunday]. | The trouble is, the [1 van] is already [0 full]. | We [0 counted on] eight [1 people] exactly. | [0 Squeezing in] a ninth would not be [1 safe]. | Could you [0 let him down] [1 gently]? | I will [0 save him a seat] on the [1 next] trip.
+ko | 아홉 번째 자리는 없어 | 동료 한 명이 [1 일요일]에 [0 따라가고 싶대]. | 문제는 [1 승합차]가 [0 이미 꽉 찼어]. | 우리는 딱 여덟 [1 명]으로 [0 잡았거든]. | 아홉 명 [0 끼워 태우는] 건 [1 안전]하지 않아. | [1 좋게] [0 거절해 줄래]? | [1 다음]엔 [0 자리 맡아 둘게].
+ja | ９人目の席はない | 同僚が[1 日曜日]に[0 ついて来たいって]。 | 困ったことに、[1 ワゴン車]は[0 もう満員]。 | ちょうど８[1 人]で[0 見込んでいた]から。 | ９人目を[0 押し込む]のは[1 安全]じゃない。 | [1 やんわり][0 断ってくれる]？ | [1 次]の回は[0 席を取っておくよ]。
+zh | 第九个座位没有了 | 有个同事[1 星期天]想[0 一起去]。 | 问题是[1 面包车][0 已经满了]。 | 我们[0 算好的]正好八个[1 人]。 | [0 硬塞]第九个不[1 安全]。 | 你能[1 委婉地][0 回绝他]吗？ | [1 下]次我[0 给他留座]。
+es | No hay novena plaza | Un compañero quiere [0 apuntarse] el [1 domingo]. | El problema es que la [1 furgoneta] ya [0 está llena]. | [0 Contábamos con] ocho [1 personas] justas. | [0 Meter a presión] a un noveno no sería [1 seguro]. | ¿Puedes [0 decirle que no] con [1 tacto]? | Le [0 guardo sitio] en el [1 próximo] viaje.
+id | Tak ada kursi kesembilan | Ada rekan mau [0 ikut] hari [1 Minggu]. | Masalahnya, [1 mobil van] [0 sudah penuh]. | Kita [0 memperhitungkan] pas delapan [1 orang]. | [0 Menjejalkan] orang kesembilan tidak [1 aman]. | Bisa [0 tolak dia] dengan [1 halus]? | Perjalanan [1 berikutnya] aku [0 sisakan kursi] untuknya.
+vi | Không có ghế thứ chín | Một đồng nghiệp muốn [1 chủ nhật] [0 đi ké]. | Kẹt là [1 xe] [0 đã kín chỗ]. | Tụi mình [0 tính] đúng tám [1 người]. | [0 Nhét thêm] người thứ chín thì không [1 an toàn]. | Bạn [0 từ chối] khéo, [1 nhẹ nhàng] giúp nhé? | Chuyến [1 sau] mình [0 giữ chỗ cho anh ấy].

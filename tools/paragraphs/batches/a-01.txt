@@ -1,0 +1,89 @@
+@ cafe-b01 | 초급 | 카페·식당 | all
+en | The Last Piece | [0 There is only] one piece of [1 cake] left. | A man and I [0 look at] it at the same [1 time]. | "[0 You can have] it," he says [1 kindly]. | I [1 thank] him and [0 sit down] happily. | Then he [0 orders] a whole new [1 cake].
+ko | 마지막 한 조각 | [1 케이크]가 [0 딱 한 조각밖에 없어요]. | 어떤 남자와 제가 [1 동시에] 그걸 [0 쳐다봐요]. | 남자가 [1 친절하게] "[0 드세요]"라고 해요. | 저는 [1 고맙다]고 하고 기분 좋게 [0 자리에 앉아요]. | 그런데 그 남자는 새 [1 케이크]를 통째로 [0 주문해요].
+ja | 最後の一切れ | [1 ケーキ]が[0 一切れしか残っていません]。 | 知らない男の人と私は[1 同時に]それを[0 見ます]。 | 男の人は[1 優しく]「[0 どうぞ]」と言います。 | 私は[1 お礼を言って]、うれしく[0 席に座ります]。 | すると男の人は新しい[1 ケーキ]を丸ごと[0 注文します]。
+zh | 最后一块 | [1 蛋糕][0 只剩下]一块了。 | 一个男人和我[1 同时][0 看着]它。 | 他[1 客气地]说：“[0 你吃吧]。” | 我[1 谢过]他，开心地[0 坐下了]。 | 然后他[0 点了]一整个新[1 蛋糕]。
+es | El último trozo | [0 Solo queda] un trozo de [1 tarta]. | Un señor y yo lo [0 miramos] al mismo [1 tiempo]. | «[0 Para ti]», me dice [1 amablemente]. | Le [1 doy las gracias] y [0 me siento] feliz. | Entonces él [0 pide] una [1 tarta] entera.
+id | Potongan Terakhir | [0 Hanya tersisa] satu potong [1 kue]. | Seorang pria dan saya [0 melihatnya] pada [1 waktu] yang sama. | "[0 Silakan ambil]," katanya dengan [1 ramah]. | Saya [1 berterima kasih] dan [0 duduk] dengan senang. | Lalu dia [0 memesan] satu [1 kue] utuh yang baru.
+vi | Miếng cuối cùng | [0 Chỉ còn lại] một miếng [1 bánh]. | Một người đàn ông và mình [0 nhìn] nó cùng [1 lúc]. | "[0 Bạn ăn đi]," anh ấy nói rất [1 tử tế]. | Mình [1 cảm ơn] rồi vui vẻ [0 ngồi xuống]. | Sau đó anh ấy [0 gọi] nguyên một cái [1 bánh] mới.
+
+@ cafe-b02 | 초급 | 카페·식당 | ko
+en | So Spicy | I [0 went to] a [1 noodle] shop in Seoul. | The owner asked, "[0 Is spicy okay]?" [1 Proudly] I said yes. | [0 After one bite], my [1 face] turned red. | I [0 drank] three glasses of [1 water]. | The kid [0 next to me] ate it very [1 calmly].
+ko | 너무 매워 | 서울에 있는 [1 국숫집]에 [0 갔어요]. | 사장님이 "[0 매운 거 괜찮아요]?"라고 물었고, 저는 [1 자신 있게] 네라고 했어요. | [0 한 입 먹자] [1 얼굴]이 빨개졌어요. | [1 물]을 세 잔이나 [0 마셨어요]. | [0 옆자리] 아이는 아주 [1 태연하게] 먹었어요.
+ja | 辛すぎる | ソウルの[1 麺]の店に[0 行きました]。 | 店の人に「[0 辛くても平気ですか]」と聞かれて、私は[1 自信を持って]はいと答えました。 | [0 一口食べると]、[1 顔]が赤くなりました。 | [1 水]を三杯も[0 飲みました]。 | [0 隣の席の]子どもはとても[1 平気そうに]食べていました。
+zh | 太辣了 | 我在首尔[0 去了]一家[1 面]馆。 | 老板问：“[0 能吃辣吗]？”我[1 自信地]说能。 | [0 刚吃一口]，我的[1 脸]就红了。 | 我[0 喝了]三杯[1 水]。 | [0 旁边的]小孩吃得很[1 淡定]。
+es | Demasiado picante | [0 Fui a] un bar de [1 fideos] en Seúl. | La dueña preguntó: «[0 ¿Te va el picante]?», y dije [1 orgulloso] que sí. | [0 Tras un bocado], la [1 cara] se me puso roja. | [0 Me bebí] tres vasos de [1 agua]. | El niño [0 de al lado] comía muy [1 tranquilo].
+id | Terlalu Pedas | Saya [0 pergi ke] warung [1 mi] di Seoul. | Pemiliknya bertanya, "[0 Kuat pedas]?", lalu saya jawab iya dengan [1 bangga]. | [0 Setelah satu suap], [1 wajah] saya jadi merah. | Saya [0 minum] tiga gelas [1 air]. | Anak [0 di sebelah saya] makan dengan sangat [1 santai].
+vi | Cay quá | Mình [0 đã đến] một quán [1 mì] ở Seoul. | Chủ quán hỏi: "[0 Ăn cay được không]?", mình [1 tự tin] bảo được. | [0 Mới ăn một miếng], [1 mặt] mình đã đỏ bừng. | Mình [0 uống] liền ba cốc [1 nước]. | Đứa bé [0 ngồi bên cạnh] vẫn ăn rất [1 thản nhiên].
+
+@ cafe-b03 | 초급 | 카페·식당 | all
+en | My Name on a Cup | I [0 always] give my [1 name] at the [2 counter]. | Today the [1 cup] [0 says] "Tina." | My name is [0 not even] [1 close] to that. | But the [1 coffee] is [0 really good]. | So [0 from now on], I am [1 Tina] here.
+ko | 컵에 적힌 이름 | 저는 [2 계산대]에서 [0 항상] [1 이름]을 말해요. | 오늘 [1 컵]에는 [0 "티나"라고 적혀 있어요]. | 제 이름이랑은 [0 하나도] [1 안 비슷해요]. | 그런데 [1 커피]가 [0 정말 맛있어요]. | 그래서 [0 이제부터] 여기서 저는 [1 티나]예요.
+ja | カップの名前 | 私は[2 カウンター]で[0 いつも][1 名前]を言います。 | 今日の[1 カップ]には[0 「ティナ」と書いてあります]。 | 私の名前と[0 全然][1 似ていません]。 | でも[1 コーヒー]は[0 本当においしいです]。 | だから[0 これからは]、ここでは私は[1 ティナ]です。
+zh | 杯子上的名字 | 我[0 总是]在[2 柜台]报上[1 名字]。 | 今天[1 杯子]上[0 写着]“蒂娜”。 | 这跟我的名字[0 一点也不][1 像]。 | 可是[1 咖啡][0 真的很好喝]。 | 所以[0 从现在起]，在这里我就是[1 蒂娜]。
+es | El nombre en el vaso | [0 Siempre] digo mi [1 nombre] en la [2 barra]. | Hoy en el [1 vaso] [0 pone] «Tina». | Mi nombre [0 ni siquiera] se [1 parece]. | Pero el [1 café] está [0 muy rico]. | Así que [0 desde ahora], aquí soy [1 Tina].
+id | Nama di Gelas | Saya [0 selalu] menyebut [1 nama] di [2 kasir]. | Hari ini di [1 gelasnya] [0 tertulis] "Tina". | Itu [0 sama sekali tidak] [1 mirip] nama saya. | Tapi [1 kopinya] [0 enak sekali]. | Jadi [0 mulai sekarang], di sini saya [1 Tina].
+vi | Cái tên trên cốc | Ở [2 quầy], mình [0 lúc nào cũng] đọc [1 tên]. | Hôm nay trên [1 cốc] [0 ghi là] "Tina". | Nó [0 chẳng hề] [1 giống] tên mình. | Nhưng [1 cà phê] [0 ngon thật sự]. | Thế nên [0 từ giờ], ở đây mình là [1 Tina].
+
+@ cafe-b04 | 초급 | 카페·식당 | ja
+en | The Ticket Machine | I [0 wanted to eat] [1 ramen] in Tokyo. | The shop had a [1 ticket] machine [0 by the door]. | I [0 could not read] the [1 buttons]. | So I [1 pushed] the [0 biggest one]. | [0 It was] a bowl of extra [1 pork] for three people.
+ko | 식권 자판기 | 도쿄에서 [1 라멘]이 [0 먹고 싶었어요]. | 가게 [0 문 옆에] [1 식권] 자판기가 있었어요. | [1 버튼] 글자를 [0 읽을 수 없었어요]. | 그래서 [0 제일 큰 것]을 [1 눌렀어요]. | 그건 [1 고기]를 잔뜩 올린 [0 3인분이었어요].
+ja | 食券機 | 東京で[1 ラーメン]が[0 食べたくなりました]。 | 店の[0 入り口の横に][1 食券]の機械がありました。 | [1 ボタン]の字が[0 読めませんでした]。 | だから[0 一番大きいの]を[1 押しました]。 | それは[1 チャーシュー]たっぷりの[0 三人前でした]。
+zh | 点餐机 | 我在东京[0 想吃][1 拉面]。 | 店[0 门口]有一台[1 餐券]机。 | [1 按钮]上的字我[0 看不懂]。 | 所以我[1 按了][0 最大的那个]。 | 那[0 原来是]一碗加了很多[1 叉烧]的三人份。
+es | La máquina de tiques | En Tokio [0 me apetecía] un [1 ramen]. | [0 Junto a la puerta] había una máquina de [1 tiques]. | [0 No podía leer] los [1 botones]. | Así que [1 pulsé] [0 el más grande]. | [0 Era] un plato para tres con mucha [1 carne].
+id | Mesin Tiket | Di Tokyo, saya [0 ingin makan] [1 ramen]. | [0 Di dekat pintu] ada mesin [1 tiket]. | Saya [0 tidak bisa membaca] tulisan di [1 tombolnya]. | Jadi saya [1 tekan] [0 yang paling besar]. | [0 Ternyata itu] porsi tiga orang dengan banyak [1 daging].
+vi | Máy bán phiếu ăn | Ở Tokyo, mình [0 muốn ăn] [1 ramen]. | [0 Cạnh cửa] quán có một cái máy bán [1 phiếu]. | Mình [0 không đọc được] chữ trên các [1 nút]. | Thế là mình [1 bấm] [0 cái to nhất]. | [0 Hóa ra đó là] suất ba người với đầy [1 thịt].
+
+@ cafe-b05 | 초급 | 카페·식당 | all
+en | Birthday Surprise | [0 Today is] my friend's [1 birthday]. | I [0 asked] the waiter for a small [1 candle]. | The lights [0 went off] and music [1 started]. | But the cake [0 went to] the wrong [1 table]. | A [1 stranger] blew it out [0 with a smile].
+ko | 생일 깜짝 파티 | [0 오늘은] 친구 [1 생일이에요]. | 종업원에게 작은 [1 초]를 [0 부탁했어요]. | 불이 [0 꺼지고] 음악이 [1 시작됐어요]. | 그런데 케이크가 다른 [1 테이블]로 [0 갔어요]. | [1 모르는 사람]이 [0 웃으면서] 촛불을 껐어요.
+ja | 誕生日サプライズ | [0 今日は]友だちの[1 誕生日です]。 | 店員さんに小さい[1 ろうそく]を[0 お願いしました]。 | 電気が[0 消えて]、音楽が[1 始まりました]。 | でもケーキは違う[1 テーブル]に[0 行きました]。 | [1 知らない人]が[0 笑顔で]火を消しました。
+zh | 生日惊喜 | [0 今天是]朋友的[1 生日]。 | 我[0 请]服务员准备一根小[1 蜡烛]。 | 灯[0 灭了]，音乐[1 响起了]。 | 可是蛋糕[0 送到了]别的[1 桌子]。 | 一个[1 陌生人][0 笑着]把蜡烛吹灭了。
+es | Sorpresa de cumpleaños | [0 Hoy es] el [1 cumpleaños] de mi amiga. | [0 Le pedí] una [1 vela] pequeña al camarero. | La luz [0 se apagó] y la música [1 empezó]. | Pero la tarta [0 fue a] otra [1 mesa]. | Un [1 desconocido] sopló la vela [0 con una sonrisa].
+id | Kejutan Ulang Tahun | [0 Hari ini] teman saya [1 ulang tahun]. | Saya [0 minta] sebatang [1 lilin] kecil kepada pelayan. | Lampunya [0 mati] dan musik [1 mulai] terdengar. | Tapi kuenya [0 diantar ke] [1 meja] yang salah. | Seorang [1 orang asing] meniup lilinnya [0 sambil tersenyum].
+vi | Bất ngờ sinh nhật | [0 Hôm nay là] [1 sinh nhật] bạn mình. | Mình [0 nhờ] phục vụ một cây [1 nến] nhỏ. | Đèn [0 tắt] và nhạc [1 nổi lên]. | Nhưng cái bánh lại [0 được mang đến] nhầm [1 bàn]. | Một [1 người lạ] [0 cười tươi] thổi tắt nến.
+
+@ cafe-b06 | 초급 | 카페·식당 | zh
+en | Sharing a Table | The little [1 restaurant] in Chengdu [0 was full]. | An old woman [0 sat down] at my [1 table]. | She [0 looked at] my food and [1 shook] her head. | Then she [0 ordered] two more [1 dishes] for me. | [0 That day], I ate like her [1 grandchild].
+ko | 합석 | 청두의 작은 [1 식당]은 [0 자리가 꽉 찼어요]. | 할머니 한 분이 제 [1 테이블]에 [0 앉으셨어요]. | 할머니는 제 음식을 [0 보더니] 고개를 [1 저었어요]. | 그러고는 저에게 [1 요리] 두 개를 더 [0 시켜 주셨어요]. | [0 그날] 저는 할머니의 [1 손주]처럼 먹었어요.
+ja | 相席 | 成都の小さな[1 食堂]は[0 満席でした]。 | おばあさんが私の[1 テーブル]に[0 座りました]。 | 私の料理を[0 見て]、首を[1 横に振りました]。 | それから私に[1 料理]を二つ[0 頼んでくれました]。 | [0 その日]、私は[1 孫]のように食べました。
+zh | 拼桌 | 成都的那家小[1 饭馆][0 坐满了]。 | 一位老奶奶[0 坐到]我的[1 桌]边。 | 她[0 看了看]我的饭，[1 摇了]摇头。 | 然后她又帮我[0 点了]两个[1 菜]。 | [0 那天]，我像她的[1 孙子]一样吃饭。
+es | Mesa compartida | El pequeño [1 restaurante] de Chengdu [0 estaba lleno]. | Una anciana [0 se sentó] en mi [1 mesa]. | [0 Miró] mi comida y [1 negó] con la cabeza. | Luego [0 pidió] dos [1 platos] más para mí. | [0 Ese día] comí como su [1 nieto].
+id | Berbagi Meja | [1 Restoran] kecil di Chengdu itu [0 sudah penuh]. | Seorang nenek [0 duduk] di [1 meja] saya. | Dia [0 melihat] makanan saya, lalu [1 menggeleng]. | Kemudian dia [0 memesankan] dua [1 masakan] lagi untuk saya. | [0 Hari itu], saya makan seperti [1 cucunya].
+vi | Ngồi chung bàn | [1 Quán ăn] nhỏ ở Thành Đô [0 đã kín chỗ]. | Một bà cụ [0 ngồi xuống] [1 bàn] của mình. | Bà [0 nhìn] đồ ăn của mình rồi [1 lắc] đầu. | Sau đó bà [0 gọi thêm] hai [1 món] cho mình. | [0 Hôm đó], mình ăn như [1 cháu] của bà.
+
+@ cafe-b07 | 초급 | 카페·식당 | all
+en | The Quiet Café | I [0 looked for] a [1 quiet] café to study. | I [0 found] one with soft [1 chairs]. | [0 At first], only a [1 cat] was there. | [0 Soon], twenty [1 children] came in for a party. | I [0 gave up] and ate [1 cake] with them.
+ko | 조용한 카페 | 공부하려고 [1 조용한] 카페를 [0 찾았어요]. | 푹신한 [1 의자]가 있는 곳을 [0 발견했어요]. | [0 처음에는] [1 고양이] 한 마리뿐이었어요. | [0 곧] [1 아이] 스무 명이 파티를 하러 들어왔어요. | 저는 [0 포기하고] 같이 [1 케이크]를 먹었어요.
+ja | 静かなカフェ | 勉強するために[1 静かな]カフェを[0 探しました]。 | 柔らかい[1 いす]のある店を[0 見つけました]。 | [0 はじめは]、[1 猫]が一匹いるだけでした。 | [0 すぐに]、パーティーの[1 子ども]が二十人入ってきました。 | 私は[0 あきらめて]、一緒に[1 ケーキ]を食べました。
+zh | 安静的咖啡馆 | 我想学习，就[0 找]一家[1 安静的]咖啡馆。 | 我[0 找到了]一家有软[1 椅子]的。 | [0 一开始]，只有一只[1 猫]。 | [0 很快]，二十个[1 孩子]进来开派对。 | 我[0 放弃了]，和他们一起吃[1 蛋糕]。
+es | El café tranquilo | [0 Busqué] un café [1 tranquilo] para estudiar. | [0 Encontré] uno con [1 sillas] muy cómodas. | [0 Al principio], solo había un [1 gato]. | [0 Pronto] entraron veinte [1 niños] de una fiesta. | [0 Me rendí] y comí [1 tarta] con ellos.
+id | Kafe yang Tenang | Saya [0 mencari] kafe yang [1 tenang] untuk belajar. | Saya [0 menemukan] kafe dengan [1 kursi] empuk. | [0 Awalnya], hanya ada seekor [1 kucing]. | [0 Tak lama kemudian], dua puluh [1 anak] masuk untuk berpesta. | Saya [0 menyerah] dan makan [1 kue] bersama mereka.
+vi | Quán cà phê yên tĩnh | Mình [0 đi tìm] một quán [1 yên tĩnh] để học. | Mình [0 tìm thấy] một quán có [1 ghế] êm. | [0 Lúc đầu], chỉ có một con [1 mèo]. | [0 Chẳng bao lâu], hai mươi [1 đứa trẻ] kéo vào mở tiệc. | Mình [0 bỏ cuộc] và ăn [1 bánh] cùng chúng.
+
+@ cafe-b08 | 초급 | 카페·식당 | es
+en | Dinner Time | I [0 arrived in] Madrid and felt [1 hungry]. | [0 At seven], I went to a [1 restaurant]. | The [1 door] [0 was closed]. | A man said, "We [0 open] at half past [1 eight]." | [0 I waited] with a small bag of [1 chips].
+ko | 저녁 시간 | 마드리드에 [0 도착했는데] [1 배가 고팠어요]. | [0 일곱 시에] [1 식당]에 갔어요. | [1 문]이 [0 닫혀 있었어요]. | 어떤 아저씨가 "[1 여덟] 시 반에 [0 열어요]"라고 했어요. | 저는 작은 [1 감자칩] 한 봉지를 들고 [0 기다렸어요].
+ja | 夕食の時間 | マドリードに[0 着いて]、[1 おなかがすきました]。 | [0 七時に]、[1 レストラン]に行きました。 | [1 ドア]は[0 閉まっていました]。 | 男の人が「[1 八]時半に[0 開きます]」と言いました。 | 私は小さい[1 ポテトチップス]の袋を持って[0 待ちました]。
+zh | 晚饭时间 | 我[0 到了]马德里，[1 肚子很饿]。 | [0 七点]，我去了一家[1 餐厅]。 | [1 门][0 关着]。 | 一位大叔说：“我们[1 八]点半[0 开门]。” | 我拿着一小袋[1 薯片][0 等着]。
+es | La hora de cenar | [0 Llegué a] Madrid con mucha [1 hambre]. | [0 A las siete] fui a un [1 restaurante]. | La [1 puerta] [0 estaba cerrada]. | Un señor dijo: «[0 Abrimos] a las [1 ocho] y media». | [0 Esperé] con una bolsa pequeña de [1 patatas].
+id | Jam Makan Malam | Saya [0 tiba di] Madrid dalam keadaan [1 lapar]. | [0 Pukul tujuh], saya pergi ke sebuah [1 restoran]. | [1 Pintunya] [0 masih tertutup]. | Seorang bapak berkata, "Kami [0 buka] pukul setengah [1 sembilan]." | [0 Saya menunggu] sambil membawa sebungkus kecil [1 keripik].
+vi | Giờ ăn tối | Mình [0 đến] Madrid và thấy [1 đói]. | [0 Lúc bảy giờ], mình đến một [1 nhà hàng]. | [1 Cửa] [0 vẫn đóng]. | Một bác nói: "[1 Tám] rưỡi chúng tôi mới [0 mở cửa]." | [0 Mình ngồi đợi] với một gói [1 khoai tây chiên] nhỏ.
+
+@ cafe-b09 | 초급 | 카페·식당 | all
+en | Too Sweet | I [0 usually] drink coffee without [1 sugar]. | Today a new [1 worker] [0 made] my coffee. | It [0 was as sweet as] [1 candy]. | He [0 looked very] [1 nervous]. | So I said "Delicious!" and [0 drank it all] with a [1 smile].
+ko | 너무 달아 | 저는 [0 보통] [1 설탕] 없이 커피를 마셔요. | 오늘은 새로 온 [1 직원]이 커피를 [0 만들었어요]. | 커피가 [1 사탕]처럼 [0 정말 달았어요]. | 직원은 아주 [1 긴장해] [0 보였어요]. | 그래서 저는 "맛있어요!"라고 하고 [1 웃으면서] [0 다 마셨어요].
+ja | 甘すぎる | 私は[0 いつも]、[1 砂糖]なしでコーヒーを飲みます。 | 今日は新しい[1 店員]さんがコーヒーを[0 作りました]。 | [1 あめ]みたいに[0 甘かったです]。 | 店員さんは[0 とても][1 緊張した様子でした]。 | だから私は「おいしい！」と言って、[1 笑顔]で[0 全部飲みました]。
+zh | 太甜了 | 我[0 平时]喝咖啡不加[1 糖]。 | 今天是一位新[1 店员]给我[0 做的]。 | 咖啡[0 甜得像][1 糖果]。 | 他[0 看起来很][1 紧张]。 | 所以我说“好喝！”，[1 笑着][0 全喝光了]。
+es | Demasiado dulce | [0 Normalmente] tomo el café sin [1 azúcar]. | Hoy un [1 empleado] nuevo me [0 preparó] el café. | [0 Estaba tan dulce como] un [1 caramelo]. | Él [0 parecía muy] [1 nervioso]. | Así que dije «¡Riquísimo!» y [0 me lo bebí todo] con una [1 sonrisa].
+id | Terlalu Manis | Saya [0 biasanya] minum kopi tanpa [1 gula]. | Hari ini [1 pegawai] baru yang [0 membuat] kopi saya. | Rasanya [0 semanis] [1 permen]. | Dia [0 kelihatan sangat] [1 gugup]. | Jadi saya bilang "Enak!" dan [0 menghabiskannya] sambil [1 tersenyum].
+vi | Ngọt quá | Mình [0 thường] uống cà phê không [1 đường]. | Hôm nay một [1 nhân viên] mới [0 pha] cà phê cho mình. | Nó [0 ngọt như] [1 kẹo]. | Cậu ấy [0 trông rất] [1 hồi hộp]. | Vậy nên mình khen "Ngon quá!" rồi [1 mỉm cười] [0 uống hết].
+
+@ cafe-b10 | 초급 | 카페·식당 | id
+en | The Sambal | In Bandung, I [0 had lunch] at a [1 warung]. | A small bowl of red [1 sauce] [0 was on] the table. | I [0 thought it was] [1 tomato] sauce. | I [0 put a lot of] it on my [1 rice]. | Everyone [0 stopped eating] and [1 watched] me.
+ko | 삼발 | 반둥의 [1 와룽]에서 [0 점심을 먹었어요]. | 식탁에 빨간 [1 소스] 그릇이 [0 놓여 있었어요]. | 저는 그게 [1 토마토] 소스라고 [0 생각했어요]. | 그걸 [1 밥]에 [0 듬뿍 얹었어요]. | 모두가 [0 먹다 말고] 저를 [1 지켜봤어요].
+ja | サンバル | バンドンの[1 食堂]で[0 昼ご飯を食べました]。 | テーブルに赤い[1 ソース]の器が[0 置いてありました]。 | 私は[1 トマト]ソースだと[0 思いました]。 | それを[1 ご飯]に[0 たっぷりかけました]。 | みんなが[0 食べるのをやめて]、私を[1 見つめました]。
+zh | 参巴酱 | 在万隆，我在一家[1 小吃店][0 吃午饭]。 | 桌上[0 放着]一小碗红色的[1 酱]。 | 我[0 以为那是][1 番茄]酱。 | 我往[1 米饭]上[0 放了很多]。 | 大家都[0 停下筷子][1 看着]我。
+es | El sambal | En Bandung [0 almorcé] en un [1 warung]. | En la mesa [0 había] un cuenco de [1 salsa] roja. | [0 Creí que era] salsa de [1 tomate]. | [0 Le eché mucha] a mi [1 arroz]. | Todos [0 dejaron de comer] para [1 mirarme].
+id | Sambal | Di Bandung, saya [0 makan siang] di sebuah [1 warung]. | Di meja [0 ada] semangkuk kecil [1 saus] merah. | Saya [0 kira itu] saus [1 tomat]. | Saya [0 menuang banyak] ke atas [1 nasi]. | Semua orang [0 berhenti makan] dan [1 memperhatikan] saya.
+vi | Sốt sambal | Ở Bandung, mình [0 ăn trưa] tại một [1 quán nhỏ]. | Trên bàn [0 có] một bát [1 sốt] màu đỏ. | Mình [0 cứ tưởng là] sốt [1 cà chua]. | Mình [0 cho thật nhiều] lên [1 cơm]. | Mọi người [0 ngừng ăn] và [1 nhìn] mình.

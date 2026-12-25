@@ -1,0 +1,89 @@
+@ school-b21 | 초급 | 학교 | all
+en | I cannot see the board | "Ms Sato, I [0 cannot see] the [1 board]." | "Do you [0 need your] [1 glasses]?" | "They are [0 at home]. I [1 forgot] them." | "Then [0 come and sit] at the [1 front]." | "Thank you. Now I can [0 read the] [1 letters]."
+ko | 칠판이 안 보여요 | "선생님, [1 칠판]이 [0 안 보여요]." | "[1 안경]이 [0 필요하니]?" | "[0 집에 있어요]. [1 깜빡했어요]." | "그럼 [1 앞]에 [0 와서 앉으렴]." | "감사합니다. 이제 [1 글씨]를 [0 읽을 수 있어요]."
+ja | 黒板が見えません | 「先生、[1 黒板]が[0 見えません]。」 | 「[1 めがね]が[0 要りますか]。」 | 「[0 家にあります]。[1 忘れました]。」 | 「では[1 前]に[0 来て座りなさい]。」 | 「ありがとうございます。これで[1 字]が[0 読めます]。」
+zh | 看不见黑板 | “老师，我[0 看不见][1 黑板]。” | “你[0 需要][1 眼镜]吗？” | “眼镜[0 在家里]，我[1 忘带]了。” | “那就[0 过来坐]在[1 前面]。” | “谢谢老师，现在[0 能看清][1 字]了。”
+es | No veo la pizarra | «Profe, [0 no veo] la [1 pizarra]». | «¿[0 Necesitas tus] [1 gafas]?». | «Están [0 en casa]. Las he [1 olvidado]». | «Pues [0 ven a sentarte] [1 delante]». | «Gracias. Ahora puedo [0 leer las] [1 letras]».
+id | Tidak kelihatan | "Bu, saya [0 tidak bisa melihat] [1 papan tulis]." | "Kamu [0 perlu] [1 kacamata]?" | "[0 Ada di rumah]. Saya [1 lupa] membawanya." | "Kalau begitu [0 sini duduk] di [1 depan]." | "Terima kasih. Sekarang saya bisa [0 membaca] [1 tulisannya]."
+vi | Em không thấy bảng | "Thưa cô, em [0 không nhìn thấy] [1 bảng]." | "Em [0 cần đeo] [1 kính] à?" | "Kính [0 ở nhà] ạ. Em [1 quên] mang." | "Vậy em [0 lên đây ngồi] ở [1 phía trước]." | "Em cảm ơn cô. Giờ em [0 đọc được] [1 chữ] rồi."
+
+@ school-b22 | 초급 | 학교 | ko
+en | The nurse's room | "Nurse, my [1 stomach] [0 hurts a lot]." | "[0 Since when] does it [1 hurt]?" | "Since [0 right after] [1 lunch]." | "[0 Lie down] on this [1 bed] for a while." | "Can I [0 call my] [1 mother]?"
+ko | 보건실에서 | "선생님, [1 배]가 [0 많이 아파요]." | "[0 언제부터] [1 아팠니]?" | "[1 점심] [0 먹은 직후부터요]." | "이 [1 침대]에 잠깐 [0 누워 있어]." | "[1 엄마]한테 [0 전화해도 돼요]?"
+ja | 保健室で | 「先生、[1 おなか]が[0 すごく痛いです]。」 | 「[0 いつから][1 痛い]の？」 | 「[1 昼ご飯]の[0 すぐ後からです]。」 | 「この[1 ベッド]で少し[0 横になりなさい]。」 | 「[1 母]に[0 電話してもいいですか]。」
+zh | 在医务室 | “老师，我[1 肚子][0 疼得厉害]。” | “[0 从什么时候]开始[1 疼]的？” | “[1 午饭][0 刚吃完]就疼了。” | “在这张[1 床]上[0 躺一会儿]。” | “我可以[0 打电话给][1 妈妈]吗？”
+es | En la enfermería | «Enfermera, [0 me duele mucho] la [1 barriga]». | «¿[0 Desde cuándo] te [1 duele]?». | «[0 Desde justo después] de [1 comer]». | «[0 Túmbate] un rato en esta [1 camilla]». | «¿Puedo [0 llamar a mi] [1 madre]?».
+id | Di ruang UKS | "Bu, [1 perut] saya [0 sakit sekali]." | "[0 Sejak kapan] [1 sakitnya]?" | "[0 Sejak sehabis] [1 makan siang]." | "[0 Berbaringlah] sebentar di [1 ranjang] ini." | "Boleh saya [0 menelepon] [1 Ibu]?"
+vi | Ở phòng y tế | "Cô ơi, em [0 đau lắm] ở [1 bụng]." | "Em [1 đau] [0 từ khi nào]?" | "[0 Ngay sau] khi ăn [1 trưa] ạ." | "Em [0 nằm nghỉ] một lát trên [1 giường] này." | "Em [0 gọi cho] [1 mẹ] được không ạ?"
+
+@ school-b23 | 초급 | 학교 | all
+en | Joining a club | "I [0 want to join] the music [1 club]." | "Can you [0 play any] [1 instrument]?" | "No, but I [0 really want] to [1 learn]." | "We [0 meet every] [1 Wednesday] after class." | "Great. [0 What should I] [1 bring]?"
+ko | 동아리 가입 | "음악 [1 동아리]에 [0 들어가고 싶어요]." | "[0 다룰 줄 아는] [1 악기] 있어요?" | "아니요, 그래도 [0 정말] [1 배우고] 싶어요." | "우리는 [1 수요일]마다 수업 후에 [0 모여요]." | "좋아요. 뭘 [1 가져오면] [0 되나요]?"
+ja | クラブに入る | 「音楽[1 クラブ]に[0 入りたいです]。」 | 「[0 弾ける][1 楽器]はありますか。」 | 「いいえ、でも[0 ぜひ][1 習いたいです]。」 | 「毎週[1 水曜日]の放課後に[0 集まります]。」 | 「よかった。[0 何を][1 持ってくれば]いいですか。」
+zh | 加入社团 | “我[0 想加入]音乐[1 社]。” | “你[0 会弹]什么[1 乐器]吗？” | “不会，但我[0 很想][1 学]。” | “我们每[1 周三]放学后[0 聚一次]。” | “太好了。我[0 该带][1 什么]？”
+es | Apuntarse a un club | «[0 Quiero apuntarme] al [1 club] de música». | «¿[0 Sabes tocar] algún [1 instrumento]?». | «No, pero [0 tengo muchas ganas] de [1 aprender]». | «[0 Quedamos todos los] [1 miércoles] después de clase». | «Genial. ¿[0 Qué tengo que] [1 llevar]?».
+id | Masuk klub | "Saya [0 ingin ikut] [1 klub] musik." | "Kamu [0 bisa main] [1 alat musik]?" | "Tidak, tapi saya [0 ingin sekali] [1 belajar]." | "Kami [0 berkumpul setiap] [1 Rabu] sepulang sekolah." | "Asyik. [0 Apa yang harus] saya [1 bawa]?"
+vi | Vào câu lạc bộ | "Em [0 muốn vào] [1 câu lạc bộ] âm nhạc." | "Em [0 biết chơi] [1 nhạc cụ] nào không?" | "Không ạ, nhưng em [0 rất muốn] [1 học]." | "Bọn chị [0 họp vào] [1 thứ Tư] hằng tuần sau giờ học." | "Hay quá. Em [0 cần phải] [1 mang] gì ạ?"
+
+@ school-b24 | 초급 | 학교 | ja
+en | What is the homework | "I was [0 not listening]. What is the [1 homework]?" | "Read [1 pages] ten [0 to fifteen]." | "And the [1 math] [0 questions too]?" | "Only the [0 odd numbers]. Hand it in [1 Friday]." | "You [0 saved my] [1 life]."
+ko | 숙제가 뭐야 | "[0 못 들었어]. [1 숙제]가 뭐야?" | "10[1 쪽]부터 [0 15쪽까지] 읽기." | "[1 수학] [0 문제도] 있어?" | "[0 홀수 번호만]. [1 금요일]에 내." | "네 덕분에 [1 살았어]. [0 정말 고마워]."
+ja | 宿題は何 | 「[0 聞いてなかった]。[1 宿題]は何？」 | 「十[1 ページ]から[0 十五ページまで]読むの。」 | 「[1 数学]の[0 問題も]？」 | 「[0 奇数の番号だけ]。[1 金曜日]に出して。」 | 「[1 命]の[0 恩人だよ]。」
+zh | 作业是什么 | “我[0 没听见]。[1 作业]是什么？” | “读第十[1 页][0 到第十五页]。” | “[1 数学][0 题也要做]吗？” | “[0 只做单数题]，[1 周五]交。” | “你[0 救了我]一[1 命]。”
+es | Qué hay de deberes | «[0 No estaba escuchando]. ¿Qué hay de [1 deberes]?». | «Leer de la [1 página] diez [0 a la quince]». | «¿[0 Y también] los ejercicios de [1 mates]?». | «Solo [0 los impares]. Se entregan el [1 viernes]». | «[0 Me has salvado] la [1 vida]».
+id | PR-nya apa | "Aku [0 tidak dengar]. [1 PR]-nya apa?" | "Baca [1 halaman] sepuluh [0 sampai lima belas]." | "Soal [1 matematika] [0 juga]?" | "[0 Nomor ganjil saja]. Kumpulkan [1 Jumat]." | "Kamu [0 menyelamatkan] [1 nyawaku]."
+vi | Bài tập là gì | "Tớ [0 không nghe kịp]. [1 Bài tập] là gì thế?" | "Đọc từ [1 trang] mười [0 đến mười lăm]." | "Bài [1 toán] [0 nữa] à?" | "[0 Chỉ câu số lẻ] thôi. [1 Thứ Sáu] nộp." | "Cậu [0 cứu] [1 mạng] tớ đấy."
+
+@ school-b25 | 초급 | 학교 | zh
+en | Borrowing a book | "[0 Can I borrow] this [1 book]?" | "Yes. [0 Show me] your student [1 card]." | "[0 How long] can I [1 keep] it?" | "[0 Two weeks]. You can [1 extend] it once." | "What if I [0 give it back] [1 late]?"
+ko | 책 빌리기 | "이 [1 책] [0 빌릴 수 있어요]?" | "네. [1 학생증]을 [0 보여 주세요]." | "[0 얼마 동안] [1 볼] 수 있어요?" | "[0 이 주일이요]. 한 번 [1 연장]할 수 있어요." | "[1 늦게] [0 돌려드리면] 어떻게 돼요?"
+ja | 本を借りる | 「この[1 本]を[0 借りられますか]。」 | 「はい。学生[1 証]を[0 見せてください]。」 | 「[0 どのくらい][1 借りて]いられますか。」 | 「[0 二週間です]。一回[1 延長]できます。」 | 「[1 遅れて][0 返したら]どうなりますか。」
+zh | 借书 | “这本[1 书][0 可以借]吗？” | “可以。请[0 出示]学生[1 证]。” | “[0 能借多久]？可以[1 放]我这儿几天？” | “[0 两个星期]，可以[1 续借]一次。” | “要是[1 晚]了才[0 还]会怎样？”
+es | Sacar un libro | «¿[0 Puedo llevarme] este [1 libro]?». | «Sí. [0 Enséñame] tu [1 carné] de estudiante». | «¿[0 Cuánto tiempo] me lo puedo [1 quedar]?». | «[0 Dos semanas]. Puedes [1 renovarlo] una vez». | «¿Y si lo [0 devuelvo] [1 tarde]?».
+id | Meminjam buku | "[0 Bolehkah saya pinjam] [1 buku] ini?" | "Boleh. [0 Tunjukkan] [1 kartu] pelajarmu." | "[0 Berapa lama] boleh saya [1 bawa]?" | "[0 Dua minggu]. Bisa [1 diperpanjang] sekali." | "Kalau saya [0 kembalikan] [1 terlambat]?"
+vi | Mượn sách | "Em [0 mượn được] quyển [1 sách] này không ạ?" | "Được. Em [0 cho cô xem] [1 thẻ] học sinh." | "Em được [1 giữ] [0 bao lâu] ạ?" | "[0 Hai tuần]. Được [1 gia hạn] một lần." | "Nếu em [0 trả] [1 muộn] thì sao ạ?"
+
+@ school-b26 | 초급 | 학교 | es
+en | My first day here | "Hi, I am [0 new here]. My [1 name] is Leo." | "[0 Nice to meet you]. I am Ana, your [1 neighbour]." | "[0 Where is] the [1 toilet]?" | "Go [0 down the] [1 hall] and turn left." | "[0 Will you eat] [1 lunch] with me?"
+ko | 전학 온 첫날 | "안녕, 나 [0 새로 왔어]. 내 [1 이름]은 레오야." | "[0 반가워]. 난 네 [1 짝] 아나야." | "[1 화장실]이 [0 어디야]?" | "[1 복도]를 [0 쭉 가서] 왼쪽이야." | "나랑 [1 점심] [0 같이 먹을래]?"
+ja | 転校の初日 | 「こんにちは、[0 新しく来ました]。[1 名前]はレオです。」 | 「[0 よろしくね]。[1 隣の席]のアナです。」 | 「[1 トイレ]は[0 どこですか]。」 | 「[1 廊下]を[0 まっすぐ行って]左です。」 | 「[1 お昼]を[0 一緒に食べない]？」
+zh | 转学第一天 | “你好，我[0 是新来的]。我的[1 名字]叫利奥。” | “[0 很高兴认识你]。我是你[1 同桌]安娜。” | “[1 厕所][0 在哪儿]？” | “顺着[1 走廊][0 直走]，然后左拐。” | “[1 午饭][0 要不要一起吃]？”
+es | Mi primer día aquí | «Hola, [0 soy nuevo]. Mi [1 nombre] es Leo». | «[0 Encantada]. Soy Ana, tu [1 compañera]». | «¿[0 Dónde está] el [1 baño]?». | «Sigue [0 recto por] el [1 pasillo] y a la izquierda». | «¿[0 Quieres comer] el [1 almuerzo] conmigo?».
+id | Hari pertama di sini | "Hai, aku [0 anak baru]. [1 Nama]-ku Leo." | "[0 Senang kenalan]. Aku Ana, teman [1 sebangkumu]." | "[1 Toilet] [0 ada di mana]?" | "Jalan [0 terus di] [1 lorong] lalu belok kiri." | "[0 Mau bareng aku] [1 makan siang]?"
+vi | Ngày đầu ở trường mới | "Chào cậu, mình [0 mới đến]. [1 Tên] mình là Leo." | "[0 Rất vui được gặp]. Mình là Ana, [1 bạn cùng bàn] của cậu." | "[1 Nhà vệ sinh] [0 ở đâu] thế?" | "Cứ [0 đi hết] [1 hành lang] rồi rẽ trái." | "Cậu [0 ăn cùng mình] bữa [1 trưa] không?"
+
+@ school-b27 | 초급 | 학교 | id
+en | Changing seats | "Sir, [0 may I change] my [1 seat]?" | "[0 Is something] [1 wrong]?" | "The [1 sun] is [0 right in my eyes]." | "Then [0 close the] [1 curtain]." | "There is [0 no] [1 curtain], sir."
+ko | 자리 바꾸기 | "선생님, [1 자리] [0 바꿔도 돼요]?" | "[0 무슨] [1 문제] 있니?" | "[1 햇빛]이 [0 눈에 바로 들어와요]." | "그럼 [1 커튼]을 [0 치렴]." | "선생님, [1 커튼]이 [0 없어요]."
+ja | 席替えのお願い | 「先生、[1 席]を[0 替えてもいいですか]。」 | 「[0 何か][1 問題]でも？」 | 「[1 日差し]が[0 まともに目に入ります]。」 | 「では[1 カーテン]を[0 閉めなさい]。」 | 「先生、[1 カーテン]が[0 ありません]。」
+zh | 换座位 | “老师，我[0 可以换][1 座位]吗？” | “有什么[1 问题][0 吗]？” | “[1 太阳][0 直晒我眼睛]。” | “那就[0 拉上][1 窗帘]。” | “老师，[0 没有][1 窗帘]。”
+es | Cambiar de sitio | «Profe, ¿[0 puedo cambiarme] de [1 sitio]?». | «¿[0 Pasa algún] [1 problema]?». | «El [1 sol] me [0 da en los ojos]». | «Pues [0 cierra la] [1 cortina]». | «Es que [0 no hay] [1 cortina]».
+id | Pindah duduk | "Pak, [0 bolehkah saya pindah] [1 tempat duduk]?" | "[0 Ada] [1 masalah]?" | "[1 Matahari] [0 kena mata saya]." | "Ya [0 tutup] [1 tirainya]." | "Pak, [0 tidak ada] [1 tirai]."
+vi | Đổi chỗ ngồi | "Thưa thầy, em [0 xin được đổi] [1 chỗ] ạ?" | "[0 Có] [1 vấn đề] gì?" | "[1 Nắng] [0 chiếu thẳng vào mắt em]." | "Thì [0 kéo] [1 rèm] lại." | "Thưa thầy, [0 làm gì có] [1 rèm]."
+
+@ school-b28 | 초급 | 학교 | vi
+en | Borrowing a ruler | "Do you have a [1 ruler] I [0 can use]?" | "Sure, but [1 return] it [0 after class]." | "[0 Do you also] have an [1 eraser]?" | "Here. [0 Anything] [1 else]?" | "Well, [0 could I borrow] some [1 paper]?"
+ko | 자 빌리기 | "[0 쓸 수 있는] [1 자] 있어?" | "응, 대신 [0 수업 끝나고] [1 돌려줘]." | "[1 지우개]도 [0 혹시 있어]?" | "여기. [1 또] [0 필요한 거 있어]?" | "음, [1 종이]도 [0 빌려줄래]?"
+ja | 定規を借りる | 「[0 使える][1 定規]はある？」 | 「いいよ、でも[0 授業の後で][1 返して]ね。」 | 「[1 消しゴム]も[0 持ってる]？」 | 「はい。[1 ほかに][0 何か要る]？」 | 「えっと、[1 紙]も[0 貸してくれる]？」
+zh | 借尺子 | “你有[0 能借我用的][1 尺子]吗？” | “有，不过[0 下课后]要[1 还]我。” | “[1 橡皮][0 你也有吗]？” | “给。[1 还要][0 别的吗]？” | “嗯，[1 纸][0 能借我点吗]？”
+es | Pedir una regla | «¿Tienes una [1 regla] que [0 pueda usar]?». | «Claro, pero [1 devuélvela] [0 después de clase]». | «¿[0 No tendrás también] una [1 goma]?». | «Toma. ¿[0 Algo] [1 más]?». | «Bueno, ¿[0 me dejas] un poco de [1 papel]?».
+id | Pinjam penggaris | "Punya [1 penggaris] yang [0 bisa kupakai]?" | "Ada, tapi [1 kembalikan] [0 setelah pelajaran]." | "[1 Penghapus] [0 punya juga]?" | "Nih. [0 Ada] [1 lagi]?" | "Hmm, [0 boleh pinjam] [1 kertas]?"
+vi | Mượn thước | "Cậu có [1 thước] [0 cho tớ dùng] không?" | "Có, nhưng [0 hết giờ] phải [1 trả] đấy." | "Thế [1 tẩy] [0 có luôn không]?" | "Đây. [0 Còn gì] [1 nữa] không?" | "Ờm, [0 cho tớ xin] tờ [1 giấy] nhé?"
+
+@ school-b29 | 초급 | 학교 | all
+en | A sorry note | Mr Ruiz, I am [0 sorry that] I was [1 late] today. | My [0 alarm did] not [1 ring]. | I also [0 left my] [1 bag] on the bus. | It [0 will not] [1 happen] again. | [0 From now on], I will use two [1 alarms].
+ko | 반성 쪽지 | 루이스 선생님, 오늘 [1 지각해서] [0 죄송합니다]. | [0 알람이] [1 안 울렸어요]. | [1 가방]도 버스에 [0 두고 내렸어요]. | 다시는 이런 [1 일] [0 없을 거예요]. | [0 앞으로는] [1 알람]을 두 개 맞출게요.
+ja | おわびのメモ | ルイス先生、今日は[1 遅刻して][0 すみませんでした]。 | [0 目覚ましが][1 鳴りませんでした]。 | [1 かばん]もバスに[0 置き忘れました]。 | もう[1 二度と][0 しません]。 | [0 これからは][1 目覚まし]を二つ使います。
+zh | 道歉字条 | 鲁伊斯老师，[0 对不起]，我今天[1 迟到]了。 | 我的[0 闹钟]没[1 响]。 | 我还把[1 书包][0 落在]公交车上了。 | [1 以后][0 不会了]。 | [0 从现在起]，我定两个[1 闹钟]。
+es | Nota de disculpa | Señor Ruiz, [0 siento haber] llegado [1 tarde] hoy. | No [0 sonó mi] [1 despertador]. | Además [0 me dejé la] [1 mochila] en el autobús. | No [0 volverá a] [1 pasar]. | [0 A partir de ahora] pondré dos [1 alarmas].
+id | Catatan minta maaf | Pak Ruiz, [0 maaf] saya [1 terlambat] hari ini. | [0 Alarm saya] tidak [1 berbunyi]. | [1 Tas] saya juga [0 tertinggal] di bus. | Ini tidak [0 akan] [1 terulang]. | [0 Mulai sekarang] saya pakai dua [1 alarm].
+vi | Giấy xin lỗi | Thưa thầy Ruiz, em [0 xin lỗi vì] hôm nay đi [1 muộn]. | [0 Chuông báo thức] của em không [1 kêu]. | Em còn [0 bỏ quên] [1 cặp] trên xe buýt. | Chuyện này sẽ [0 không] [1 lặp lại] nữa ạ. | [0 Từ giờ trở đi], em đặt hai [1 chuông].
+
+@ school-b30 | 초급 | 학교 | en
+en | Asking about the test | "[0 What is on] the [1 test]?" | "[0 Chapters one to] [1 three]." | "Will there be [1 speaking] [0 as well]?" | "Yes. You will [0 talk about] your [1 family]." | "I need to [0 practise with] my [1 grandma]."
+ko | 시험 범위 | "[1 시험]에 [0 뭐가 나와요]?" | "[0 1단원부터] [1 3단원]까지야." | "[1 말하기]도 [0 있어요]?" | "응. [1 가족]에 [0 대해 말할 거야]." | "[1 할머니]랑 [0 연습해야겠어요]."
+ja | 試験の範囲 | 「[1 テスト]には[0 何が出ますか]。」 | 「[0 一課から][1 三課]までです。」 | 「[1 会話]の試験[0 もありますか]。」 | 「はい。[1 家族]に[0 ついて話します]。」 | 「[1 おばあちゃん]と[0 練習しなきゃ]。」
+zh | 考试范围 | “[1 考试][0 考什么]？” | “[0 第一课到][1 第三课]。” | “[1 口语][0 也考吗]？” | “考。你要[0 讲讲]你的[1 家人]。” | “我得找[1 奶奶][0 练一练]了。”
+es | Qué entra en el examen | «¿[0 Qué entra en] el [1 examen]?». | «[0 De la unidad uno a la] [1 tres]». | «¿Habrá [0 también] parte [1 oral]?». | «Sí. Vais a [0 hablar de] vuestra [1 familia]». | «Tengo que [0 practicar con] mi [1 abuela]».
+id | Bahan ujian | "[0 Apa saja yang keluar] di [1 ujian]?" | "[0 Bab satu sampai] [1 tiga]." | "[0 Ada] ujian [1 lisan] juga?" | "Ada. Kamu akan [0 bercerita tentang] [1 keluargamu]." | "Aku harus [0 latihan dengan] [1 Nenek]."
+vi | Hỏi phạm vi thi | "[1 Bài kiểm tra] [0 có những gì] ạ?" | "[0 Từ bài một đến] bài [1 ba]." | "Có thi [1 nói] [0 nữa không] ạ?" | "Có. Em sẽ [0 nói về] [1 gia đình] mình." | "Em phải [0 luyện với] [1 bà] thôi."

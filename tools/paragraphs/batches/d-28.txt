@@ -1,0 +1,89 @@
+@ feel-b31 | 초급 | 감정 | all
+en | After the failed test | [0 I'm sorry] about your driving [1 test]. | [0 You must be] really [1 disappointed]. | [0 It's not] the end of the [1 world]. | [0 You can] always try [1 again]. | [0 Let me] buy you [1 lunch].
+ko | 시험에 떨어진 날 | 운전면허 [1 시험] 일은 [0 안타까워]. | 정말 [1 속상]하[0 겠다]. | [1 세상]이 끝난 건 [0 아니야]. | [1 다시] 보면 [0 되잖아]. | [1 점심]은 [0 내가 살게].
+ja | 試験に落ちた日 | 運転の[1 試験]、[0 残念だったね]。 | すごく[1 がっかりした][0 でしょう]。 | この[1 世]の終わり[0 じゃないよ]。 | [1 また][0 受ければいいんだから]。 | [1 お昼]は[0 おごらせて]。
+zh | 考试没过 | 驾照[1 考试]的事，[0 真可惜]。 | 你[0 一定]很[1 失望]吧。 | 又[0 不是][1 世界]末日。 | [0 大不了][1 再]考一次。 | [0 让我]请你吃[1 午饭]。
+es | Después del suspenso | [0 Siento] lo de tu [1 examen] de conducir. | [0 Debes de estar] muy [1 decepcionada]. | [0 No es] el fin del [1 mundo]. | [0 Siempre puedes] intentarlo [1 otra vez]. | [0 Déjame] invitarte a [1 comer].
+id | Sesudah gagal ujian | [0 Aku ikut sedih] soal [1 ujian] SIM-mu. | [0 Kamu pasti] sangat [1 kecewa]. | Ini [0 bukan] akhir [1 dunia]. | Kamu [0 masih bisa] coba [1 lagi]. | [0 Biar aku] traktir [1 makan siang].
+vi | Sau lần thi trượt | [0 Tiếc quá], chuyện [1 thi] bằng lái ấy. | [0 Chắc là] bạn [1 thất vọng] lắm. | [0 Đâu phải] là tận [1 thế]. | Bạn [0 vẫn có thể] thi [1 lại] mà. | [0 Để mình] mời bạn ăn [1 trưa].
+
+@ feel-b32 | 초급 | 감정 | ko
+en | You passed! | [0 I heard] the good [1 news]. | [0 Congratulations] on passing the [1 exam]! | [0 You really] [1 deserve] it. | [0 I knew] you would [1 make it]. | [0 When do] we [1 celebrate]?
+ko | 합격했다며! | 좋은 [1 소식] [0 들었어]. | [1 시험] 합격 [0 축하해]! | 너는 [0 정말] [1 그럴 만해]. | 네가 [1 해낼] [0 줄 알았어]. | [1 축하 파티]는 [0 언제 해]?
+ja | 合格したんだって！ | いい[1 知らせ]、[0 聞いたよ]。 | [1 試験]の合格、[0 おめでとう]！ | [0 本当に][1 頑張った]もんね。 | [1 受かる]と[0 思ってたよ]。 | [1 お祝い]は[0 いつする]？
+zh | 听说你过了 | 好[1 消息]我[0 听说了]。 | [0 恭喜]你通过[1 考试]！ | 你[0 真的]很[1 应得]。 | [0 我就知道]你能[1 成]。 | 咱们[0 什么时候][1 庆祝]？
+es | ¡Aprobaste! | [0 Me he enterado] de la buena [1 noticia]. | ¡[0 Enhorabuena] por aprobar el [1 examen]! | [0 De verdad que] te lo [1 mereces]. | [0 Sabía que] lo ibas a [1 lograr]. | ¿[0 Cuándo] lo [1 celebramos]?
+id | Kamu lulus! | [0 Aku dengar] [1 kabar] baiknya. | [0 Selamat] sudah lulus [1 ujian]! | Kamu [0 benar-benar] [1 pantas] mendapatkannya. | [0 Aku tahu] kamu pasti [1 bisa]. | [0 Kapan] kita [1 rayakan]?
+vi | Đậu rồi à! | [0 Mình nghe] [1 tin] vui rồi. | [0 Chúc mừng] bạn đã đậu kỳ [1 thi]! | Bạn [0 thật sự] [1 xứng đáng]. | [0 Mình biết mà], thế nào bạn cũng [1 làm được]. | [0 Bao giờ] mình [1 ăn mừng] đây?
+
+@ feel-b33 | 초급 | 감정 | es
+en | A little hurt | [0 Can I be] [1 honest] with you? | [0 I felt] a bit [1 left out] on Saturday. | [0 Nobody told] me about the [1 picnic]. | [0 I would have] loved to [1 come]. | [0 Next time], please [1 ask] me.
+ko | 조금 서운했어 | [1 솔직하게] [0 말해도 돼]? | 토요일에 좀 [1 소외된] [0 기분이었어]. | [1 소풍] 얘기는 [0 아무도 안 해 줬어]. | 나도 [1 가면] [0 정말 좋았을 텐데]. | [0 다음엔] 나한테도 [1 물어봐] 줘.
+ja | ちょっと寂しかった | [1 正直に][0 言ってもいい]？ | 土曜は少し[1 仲間外れ]の[0 気がした]。 | [1 ピクニック]のこと、[0 誰も教えてくれなかった]。 | [1 行き][0 たかったのに]。 | [0 今度は]私にも[1 声をかけて]ね。
+zh | 有点失落 | [0 我能][1 实话]实说吗？ | 星期六我[0 觉得]有点被[1 冷落]。 | [1 野餐]的事[0 没人告诉]我。 | 我[0 本来很想][1 去]的。 | [0 下次]记得[1 问]我一声。
+es | Un poco dolida | ¿[0 Puedo ser] [1 sincera] contigo? | El sábado [0 me sentí] un poco [1 excluida]. | [0 Nadie me avisó] del [1 pícnic]. | [0 Me habría encantado] [1 ir]. | [0 La próxima vez], por favor, [1 pregúntame].
+id | Agak sedih | [0 Boleh aku] [1 jujur]? | Sabtu kemarin [0 aku merasa] agak [1 tersisih]. | [0 Tidak ada yang bilang] soal [1 piknik] itu. | [0 Padahal aku] ingin sekali [1 ikut]. | [0 Lain kali], tolong [1 ajak] aku.
+vi | Hơi tủi thân | Mình [0 nói] [1 thật] nhé? | Hôm thứ Bảy mình [0 cảm thấy] hơi bị [1 bỏ rơi]. | [0 Chẳng ai bảo] mình về buổi [1 dã ngoại]. | [0 Mình đã rất muốn] [1 đi] cùng. | [0 Lần sau], nhớ [1 rủ] mình nhé.
+
+@ feel-b34 | 초급 | 감정 | all
+en | The mug I broke | [0 I have to] [1 tell] you something. | [0 I accidentally] broke your blue [1 mug]. | [0 I'm really] [1 sorry] about it. | [0 I know] you [1 loved] it. | [0 I'll get] you a [1 new] one.
+ko | 내가 깬 머그컵 | [1 말할] [0 게 있어]. | 네 파란 [1 머그컵]을 [0 실수로 깼어]. | [0 정말] [1 미안해]. | 네가 [1 아끼던] [0 거 알아]. | [1 새] 걸로 [0 사 줄게].
+ja | 割ってしまったマグ | [1 話さ][0 なきゃいけないことがあるの]。 | あなたの青い[1 マグ]を[0 うっかり割っちゃった]。 | [0 本当に][1 ごめんね]。 | [1 お気に入り]だった[0 のは知ってる]。 | [1 新しい]のを[0 買って返すね]。
+zh | 我摔碎了杯子 | [0 我得]跟你[1 说]件事。 | 我[0 不小心]打碎了你的蓝色[1 杯子]。 | [0 真的很][1 对不起]。 | [0 我知道]你很[1 喜欢]它。 | [0 我给你买]个[1 新]的。
+es | La taza que rompí | [0 Tengo que] [1 contarte] algo. | [0 Sin querer] he roto tu [1 taza] azul. | [0 De verdad que] lo [1 siento]. | [0 Sé que] te [1 encantaba]. | [0 Te compraré] una [1 nueva].
+id | Cangkir yang kupecahkan | [0 Aku harus] [1 bilang] sesuatu. | [0 Aku tidak sengaja] memecahkan [1 cangkir] birumu. | [0 Aku benar-benar] minta [1 maaf]. | [0 Aku tahu] kamu [1 sayang] cangkir itu. | [0 Nanti aku belikan] yang [1 baru].
+vi | Cái cốc mình làm vỡ | [0 Mình phải] [1 nói] chuyện này. | [0 Mình lỡ tay] làm vỡ cái [1 cốc] xanh của bạn. | [0 Mình thật sự] [1 xin lỗi]. | [0 Mình biết] bạn [1 quý] nó lắm. | [0 Mình sẽ mua] đền cái [1 mới].
+
+@ feel-b35 | 초급 | 감정 | en
+en | You have to hear this | [0 Have you] heard this [1 song]? | [0 It makes] me feel so [1 calm]. | [0 I love] the [1 piano] at the start. | [0 You should] listen to it at [1 night]. | [0 Tell me] what you [1 think].
+ko | 이 노래 들어 봐 | 이 [1 노래] [0 들어 봤어]? | 들으면 마음이 [1 편안]해[0 져]. | 처음에 나오는 [1 피아노]가 [0 너무 좋아]. | [1 밤]에 [0 들어 봐]. | 어떻게 [1 생각하는지] [0 말해 줘].
+ja | この曲聴いてみて | この[1 曲]、[0 聴いたことある]？ | 聴くとすごく[1 落ち着いた]気持ち[0 になるの]。 | 最初の[1 ピアノ]が[0 大好き]。 | [1 夜]に[0 聴くといいよ]。 | どう[1 思った]か[0 教えてね]。
+zh | 这首歌你听听 | 这首[1 歌]你[0 听过吗]？ | 一听心里就[0 变得]很[1 平静]。 | 开头的[1 钢琴][0 我特别喜欢]。 | [0 你最好][1 晚上]听。 | 听完[0 告诉我]你的[1 想法]。
+es | Tienes que oír esto | ¿[0 Has oído] esta [1 canción]? | [0 Me deja] muy [1 tranquila]. | [0 Me encanta] el [1 piano] del principio. | [0 Deberías] escucharla de [1 noche]. | [0 Dime] qué te [1 parece].
+id | Dengerin deh | [0 Sudah dengar] [1 lagu] ini? | Lagunya [0 bikin aku] merasa [1 tenang]. | [0 Aku suka sekali] [1 piano] di awalnya. | [0 Coba] dengarkan waktu [1 malam]. | [0 Kasih tahu aku] apa [1 pendapatmu].
+vi | Nghe bài này đi | Bạn [0 nghe] [1 bài] này chưa? | Nghe [0 làm mình] thấy [1 bình yên] lắm. | [0 Mình mê] tiếng [1 đàn piano] đoạn đầu. | [0 Bạn nên] nghe vào ban [1 đêm]. | [0 Cho mình biết] bạn [1 thấy] sao nhé.
+
+@ feel-b36 | 초급 | 감정 | ja
+en | The new title | [0 Is it true] that you got [1 promoted]? | [0 That's] [1 wonderful]! | [0 You've worked] so [1 hard] for this. | [0 Your parents] must be so [1 proud]. | [0 Don't forget] us, [1 boss].
+ko | 팀장님이 됐대 | [1 승진]했다는 게 [0 정말이야]? | [0 정말] [1 잘됐다]! | 이걸 위해 [1 열심히] [0 해 왔잖아]. | [0 부모님이] 정말 [1 자랑스러워]하시겠다. | [1 팀장님], 우리 [0 잊지 마세요].
+ja | 昇進のお祝い | [1 昇進]したって[0 本当]？ | [0 それは][1 すごい]！ | そのために[1 一生懸命][0 やってきたもんね]。 | [0 ご両親も]きっと[1 鼻が高い]よ。 | [1 課長]、私たちを[0 忘れないでね]。
+zh | 你升职了 | 听说你[1 升职]了，[0 是真的吗]？ | [0 那真是][1 太好了]！ | 为了这个你[0 一直很][1 努力]。 | [0 你爸妈]肯定特别[1 骄傲]。 | [1 领导]，[0 别忘了]我们啊。
+es | El ascenso | ¿[0 Es verdad que] te han [1 ascendido]? | ¡[0 Eso es] [1 maravilloso]! | [0 Has trabajado] muy [1 duro] para esto. | [0 Tus padres] estarán muy [1 orgullosos]. | [0 No te olvides] de nosotros, [1 jefa].
+id | Naik jabatan | [0 Benar] kamu [1 naik jabatan]? | [0 Itu] [1 hebat] sekali! | [0 Kamu sudah] kerja [1 keras] demi ini. | [0 Orang tuamu] pasti [1 bangga]. | [0 Jangan lupa] sama kami, [1 Bos].
+vi | Lên chức rồi | [0 Có thật] là bạn được [1 thăng chức] không? | [0 Thế thì] [1 tuyệt] quá! | [0 Bạn đã] cố gắng [1 rất nhiều] vì nó. | [0 Bố mẹ bạn] chắc [1 tự hào] lắm. | [0 Đừng quên] tụi này nhé, [1 sếp].
+
+@ feel-b37 | 초급 | 감정 | zh
+en | You look tired | [0 Are you] [1 okay] today? | [0 You seem] a little [1 down]. | [0 You don't have to] [1 talk] about it. | [0 I'm here] if you [1 need] me. | [0 How about] a short [1 walk]?
+ko | 너 괜찮아? | 오늘 [1 괜찮]은 [0 거야]? | 좀 [1 기운 없어] [0 보여]. | 굳이 [1 말]하지 [0 않아도 돼]. | [1 필요하면] [0 내가 있어]. | 잠깐 [1 산책] [0 어때]?
+ja | 大丈夫？ | 今日、[1 大丈夫][0 なの]？ | ちょっと[1 元気がない][0 ように見える]。 | 無理に[1 話さ][0 なくてもいいよ]。 | [1 必要]なら[0 ここにいるから]。 | 少し[1 散歩][0 しない]？
+zh | 你还好吗 | 你今天[1 还好][0 吗]？ | [0 看起来]有点[1 低落]。 | [0 不想][1 说]也没关系。 | [1 需要]的话[0 我在]。 | [0 要不要]出去[1 走走]？
+es | ¿Estás bien? | ¿[0 Estás] [1 bien] hoy? | [0 Te veo] un poco [1 apagada]. | [0 No hace falta que] [1 hables] de ello. | [0 Aquí estoy] si me [1 necesitas]. | ¿[0 Qué tal] un [1 paseo] corto?
+id | Kamu baik-baik saja? | [0 Kamu] [1 baik-baik] saja hari ini? | [0 Kamu kelihatan] agak [1 murung]. | [0 Tidak usah] [1 cerita] kalau belum mau. | [0 Aku ada] kalau kamu [1 butuh]. | [0 Bagaimana kalau] [1 jalan-jalan] sebentar?
+vi | Bạn ổn không? | Hôm nay bạn [1 ổn] [0 chứ]? | [0 Trông bạn] hơi [1 buồn]. | [0 Không cần phải] [1 kể] đâu. | [1 Cần] gì thì [0 có mình đây]. | [0 Hay là] mình [1 đi dạo] chút?
+
+@ feel-b38 | 초급 | 감정 | all
+en | Sad news | [0 I heard about] your [1 grandfather]. | [0 I'm so] [1 sorry] for your loss. | [0 He was] a very [1 kind] man. | [0 Take] all the [1 time] you need. | [0 Call me] any [1 time].
+ko | 슬픈 소식 | [1 할아버지] [0 소식 들었어]. | [0 정말] [1 마음]이 아파. | [1 따뜻한] [0 분이셨지]. | [1 시간]은 [0 충분히 가져]. | [1 언제]든 [0 전화해].
+ja | 悲しい知らせ | [1 おじいさん]のこと、[0 聞いたよ]。 | [0 本当に][1 ご愁傷さま]です。 | とても[1 優しい][0 方だったね]。 | 必要なだけ[1 時間][0 をかけてね]。 | [1 いつ]でも[0 電話して]。
+zh | 难过的消息 | [1 爷爷]的事我[0 听说了]。 | [0 请]你[1 节哀]。 | [0 他是]个很[1 和善]的人。 | [0 慢慢来]，不用赶[1 时间]。 | [1 随时][0 给我打电话]。
+es | Una mala noticia | [0 Me he enterado de] lo de tu [1 abuelo]. | [0 Lo] [1 siento] muchísimo. | [0 Era] un hombre muy [1 bueno]. | [0 Tómate] todo el [1 tiempo] que necesites. | [0 Llámame] a cualquier [1 hora].
+id | Kabar duka | [0 Aku dengar soal] [1 kakekmu]. | [0 Aku turut] [1 berduka] ya. | [0 Beliau orangnya] sangat [1 baik]. | [0 Ambil] [1 waktu] sebanyak yang kamu perlu. | [0 Telepon aku] [1 kapan] saja.
+vi | Tin buồn | [0 Mình nghe tin] về [1 ông] bạn rồi. | [0 Mình xin] [1 chia buồn]. | [0 Ông là] người rất [1 hiền]. | [0 Cứ dành] bao nhiêu [1 thời gian] cũng được. | [0 Gọi cho mình] bất cứ [1 lúc] nào.
+
+@ feel-b39 | 초급 | 감정 | vi
+en | A bakery I found | [0 I found] a great [1 bakery]. | [0 You have to] try the salt [1 bread]. | [0 It's still] warm in the [1 morning]. | [0 I ate] three of them [1 yesterday]. | [0 I'm] so [1 happy] about it.
+ko | 빵집을 발견했어 | 끝내주는 [1 빵집] [0 찾았어]. | 거기 [1 소금빵]은 [0 꼭 먹어 봐]. | [1 아침]에는 [0 아직 따끈해]. | [1 어제]는 [0 세 개나 먹었어]. | [0 나 지금] 너무 [1 행복해].
+ja | パン屋を見つけた | すごくいい[1 パン屋]を[0 見つけた]。 | [1 塩パン]は[0 絶対食べて]。 | [1 朝]は[0 まだ温かいの]。 | [1 昨日]は[0 三つも食べた]。 | [0 もう]本当に[1 幸せ]。
+zh | 发现一家面包店 | 我[0 发现了]一家超棒的[1 面包店]。 | 他家的盐[1 面包][0 你一定要尝]。 | [1 早上]去[0 还是热的]。 | 我[1 昨天][0 一口气吃了]三个。 | 我[0 真是]太[1 幸福]了。
+es | Una panadería nueva | [0 He encontrado] una [1 panadería] genial. | [0 Tienes que] probar el [1 pan] de sal. | Por la [1 mañana] [0 sigue] calentito. | [1 Ayer] [0 me comí] tres. | [0 Estoy] muy [1 feliz] con esto.
+id | Nemu toko roti | [0 Aku nemu] [1 toko roti] enak. | [0 Kamu harus] coba [1 roti] garamnya. | [1 Pagi] hari [0 masih] hangat. | [1 Kemarin] [0 aku makan] tiga. | [0 Aku] jadi [1 senang] sekali.
+vi | Tiệm bánh mới | [0 Mình tìm được] một [1 tiệm bánh] ngon lắm. | [0 Bạn phải] thử [1 bánh mì] muối ở đó. | Buổi [1 sáng] bánh [0 vẫn còn] ấm. | [1 Hôm qua] [0 mình ăn] ba cái. | [0 Mình thấy] [1 vui] ghê.
+
+@ feel-b40 | 초급 | 감정 | id
+en | Look at that sky | [0 Look at] the [1 sky]! | [0 I've never] seen such a [1 color]. | [0 It's like] a [1 painting]. | [0 Let's stay] a few more [1 minutes]. | [0 I'm glad] we came [1 here].
+ko | 저 하늘 좀 봐 | [1 하늘] [0 좀 봐]! | 저런 [1 색]은 [0 처음 봐]. | 꼭 [1 그림] [0 같아]. | 몇 [1 분]만 [0 더 있자]. | [1 여기] 오길 [0 잘했다].
+ja | あの空を見て | [1 空]を[0 見て]！ | こんな[1 色]、[0 見たことない]。 | まるで[1 絵][0 みたい]。 | あと何[1 分]か[0 いようよ]。 | [1 ここ]に[0 来てよかった]。
+zh | 看那片天 | [0 快看][1 天空]！ | 这种[1 颜色]我[0 从没见过]。 | [0 就像]一幅[1 画]。 | [0 咱们再待]几[1 分钟]吧。 | [0 幸好]来了[1 这儿]。
+es | Mira ese cielo | ¡[0 Mira] el [1 cielo]! | [0 Nunca he] visto un [1 color] así. | [0 Parece] un [1 cuadro]. | [0 Quedémonos] unos [1 minutos] más. | [0 Qué bien que] hayamos venido [1 aquí].
+id | Lihat langit itu | [0 Lihat] [1 langitnya]! | [0 Aku belum pernah] lihat [1 warna] begitu. | [0 Seperti] [1 lukisan] saja. | [0 Kita di sini dulu] beberapa [1 menit] lagi. | [0 Untung] kita ke [1 sini].
+vi | Nhìn trời kìa | [0 Nhìn] [1 trời] kìa! | [0 Mình chưa từng] thấy [1 màu] nào như thế. | [0 Cứ như] một bức [1 tranh]. | [0 Mình nán lại] vài [1 phút] nữa đi. | [0 May mà] mình đến [1 đây].

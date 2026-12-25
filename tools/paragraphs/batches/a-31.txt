@@ -1,0 +1,89 @@
+@ trip-b31 | 초급 | 여행 | all
+en | Where Are Tickets? | "[0 Where can I buy] a [1 ticket]?" | A woman [0 pointed at] a [1 small machine]. | The machine [0 wanted only] [1 coins]. | I [0 had only] a [1 big bill]. | She [0 broke it] with her [1 own coins].
+ko | 표는 어디서 사요? | "[1 표]는 [0 어디서 사요]?" | 아주머니가 [1 작은 기계]를 [0 가리켰어요]. | 기계는 [1 동전]만 [0 받았어요]. | 저는 [1 큰 지폐]밖에 [0 없었어요]. | 아주머니가 [1 본인 동전]으로 [0 바꿔 주셨어요].
+ja | 切符はどこで | 「[1 切符]は[0 どこで買えますか]。」 | 女性が[1 小さな機械]を[0 指さしました]。 | 機械は[1 硬貨]しか[0 受け付けませんでした]。 | 私は[1 大きなお札]しか[0 持っていませんでした]。 | 女性は[1 自分の小銭]で[0 両替してくれました]。
+zh | 哪里买票 | “[0 在哪儿买][1 票]？” | 一位阿姨[0 指了指][1 一台小机器]。 | 机器[0 只收][1 硬币]。 | 我[0 只有]一张[1 大钞]。 | 她用[1 自己的硬币][0 帮我换开了]。
+es | ¿Dónde hay billetes? | «¿[0 Dónde compro] un [1 billete]?». | Una señora [0 señaló] una [1 máquina pequeña]. | La máquina [0 solo quería] [1 monedas]. | Yo [0 solo tenía] un [1 billete grande]. | Ella me lo [0 cambió] con [1 sus monedas].
+id | Beli Tiket di Mana? | "[0 Di mana beli] [1 tiket]?" | Seorang ibu [0 menunjuk] [1 mesin kecil]. | Mesinnya [0 cuma menerima] [1 koin]. | Saya [0 cuma punya] [1 uang besar]. | Ia [0 menukarnya] dengan [1 koinnya sendiri].
+vi | Mua vé ở đâu | "[0 Mua] [1 vé] ở đâu ạ?" | Một cô [0 chỉ vào] [1 cái máy nhỏ]. | Máy [0 chỉ nhận] [1 tiền xu]. | Mình [0 chỉ có] [1 tờ tiền to]. | Cô [0 đổi giúp] bằng [1 xu của cô].
+
+@ trip-b32 | 초급 | 여행 | ko
+en | The Right Bus? | "[0 Does this bus go to] the [1 beach]?" | The driver [0 nodded] and [1 smiled]. | I [0 rode for] one [1 whole hour]. | I [0 saw only] [1 rice fields]. | "He [0 nods at] [1 everyone]," a student said.
+ko | 이 버스 맞아요? | "이 버스 [1 바닷가] [0 가요]?" | 기사님이 [0 끄덕이며] [1 웃었어요]. | [1 꼬박 한 시간]을 [0 타고 갔어요]. | [1 논]만 [0 보였어요]. | 한 학생이 말했어요. "[1 아무한테나] [0 끄덕이세요]."
+ja | このバスで合ってる？ | 「このバスは[1 海]へ[0 行きますか]。」 | 運転手さんは[0 うなずいて][1 笑いました]。 | [1 まる一時間][0 乗りました]。 | [1 田んぼ]しか[0 見えませんでした]。 | 学生が「[1 誰にでも][0 うなずくんです]」と言いました。
+zh | 是这班车吗 | “这车[0 到不到][1 海边]？” | 司机[0 点点头]，还[1 笑了笑]。 | 我[0 坐了][1 整整一小时]。 | 眼前[0 只有][1 稻田]。 | 一个学生说：“他对[1 谁][0 都点头]。”
+es | ¿Es este autobús? | «¿[0 Va este autobús a] la [1 playa]?». | El conductor [0 asintió] y [1 sonrió]. | [0 Viajé] [1 una hora entera]. | [0 Solo vi] [1 arrozales]. | «[0 Asiente a] [1 todo el mundo]», dijo un estudiante.
+id | Benar Bus Ini? | "[0 Bus ini ke] [1 pantai]?" | Sopirnya [0 mengangguk] sambil [1 tersenyum]. | Saya [0 naik selama] [1 sejam penuh]. | Saya [0 cuma lihat] [1 sawah]. | "Dia [0 mengangguk ke] [1 semua orang]," kata seorang siswa.
+vi | Đúng xe này không | "Xe này [0 có ra] [1 biển] không ạ?" | Bác tài [0 gật đầu] rồi [1 cười]. | Mình [0 ngồi xe] [1 suốt một tiếng]. | Chỉ [0 thấy toàn] [1 ruộng lúa]. | Một bạn học sinh bảo: "[1 Ai] bác ấy [0 cũng gật]."
+
+@ trip-b33 | 초급 | 여행 | ja
+en | Slowly, Please | The man [0 explained the way] very [1 fast]. | "[0 Could you speak] more [1 slowly]?" | He [0 said it again], [1 word by word]. | I [0 still did not] [1 understand]. | So he [0 walked with me] [1 all the way].
+ko | 천천히 말해 주세요 | 아저씨가 아주 [1 빠르게] [0 길을 설명했어요]. | "좀 더 [1 천천히] [0 말씀해 주실래요]?" | 아저씨는 [1 한 단어씩] [0 다시 말해 줬어요]. | 그래도 [1 이해가] [0 안 됐어요]. | 결국 [1 끝까지] [0 같이 걸어가 줬어요].
+ja | ゆっくりお願いします | 男性はとても[1 早口]で[0 道を説明しました]。 | 「もう少し[1 ゆっくり][0 話してもらえますか]。」 | 彼は[1 一語ずつ][0 もう一度言いました]。 | それでも[1 理解][0 できませんでした]。 | すると[1 最後まで][0 一緒に歩いてくれました]。
+zh | 请说慢一点 | 大叔[0 指路]说得特别[1 快]。 | “[0 能说]得[1 慢一点]吗？” | 他[1 一个词一个词地][0 又说了一遍]。 | 我[0 还是]没[1 听懂]。 | 于是他[1 一路][0 陪我走到了地方]。
+es | Más despacio | El hombre [0 explicó el camino] muy [1 rápido]. | «¿[0 Puede hablar] más [1 despacio]?». | Él [0 lo repitió], [1 palabra por palabra]. | Yo [0 seguía sin] [1 entender]. | Así que [0 me acompañó] [1 hasta allí].
+id | Pelan-pelan, Pak | Bapak itu [0 menjelaskan jalan] sangat [1 cepat]. | "[0 Bisa bicara] lebih [1 pelan]?" | Ia [0 mengulanginya] [1 kata demi kata]. | Saya [0 tetap tidak] [1 paham]. | Akhirnya ia [0 mengantar saya] [1 sampai tujuan].
+vi | Chú nói chậm thôi | Chú ấy [0 chỉ đường] rất [1 nhanh]. | "Chú [0 nói chậm lại] [1 một chút] được không ạ?" | Chú [0 nhắc lại] [1 từng chữ một]. | Mình [0 vẫn chưa] [1 hiểu]. | Thế là chú [0 đi cùng mình] [1 đến tận nơi].
+
+@ trip-b34 | 초급 | 여행 | zh
+en | May I Borrow One? | It [0 began to pour] outside the [1 hotel]. | "[0 May I borrow] an [1 umbrella]?" | The clerk [0 gave me] a [1 pink one]. | It had [0 big rabbit] [1 ears]. | Everyone [0 took a photo of] [1 me].
+ko | 우산 빌릴 수 있어요? | [1 호텔] 밖에 비가 [0 쏟아지기 시작했어요]. | "[1 우산] 좀 [0 빌릴 수 있어요]?" | 직원이 [1 분홍색 우산]을 [0 줬어요]. | 커다란 토끼 [1 귀]가 [0 달려 있었어요]. | 다들 [1 저]를 [0 찍었어요].
+ja | 借りられますか | [1 ホテル]の外は[0 土砂降りになりました]。 | 「[1 傘]を[0 借りられますか]。」 | フロントは[1 ピンクの傘]を[0 くれました]。 | 大きなうさぎの[1 耳]が[0 付いていました]。 | みんなが[1 私]を[0 撮りました]。
+zh | 能借一把吗 | [1 酒店]外[0 下起了大雨]。 | “[0 能借]把[1 伞]吗？” | 前台[0 递给我]一把[1 粉色的]。 | 上面[0 带着]两只大兔[1 耳朵]。 | 大家都[0 对着][1 我]拍照。
+es | ¿Me presta uno? | [0 Se puso a diluviar] frente al [1 hotel]. | «¿[0 Me presta] un [1 paraguas]?». | El recepcionista [0 me dio] uno [1 rosa]. | [0 Tenía] dos grandes [1 orejas] de conejo. | Todos [0 me hicieron] [1 fotos].
+id | Boleh Pinjam? | [0 Hujan deras turun] di luar [1 hotel]. | "[0 Boleh pinjam] [1 payung]?" | Petugas [0 memberi saya] yang [1 merah muda]. | Ada [0 dua telinga kelinci] [1 besar] di atasnya. | Semua orang [0 memotret] [1 saya].
+vi | Cho mượn được không | Bên ngoài [1 khách sạn] trời [0 đổ mưa to]. | "[0 Cho em mượn] cái [1 ô] được không ạ?" | Chị lễ tân [0 đưa cho mình] cái [1 màu hồng]. | Trên ô [0 có hai] cái [1 tai thỏ] to đùng. | Ai cũng [0 chụp ảnh] [1 mình].
+
+@ trip-b35 | 초급 | 여행 | es
+en | The Key Card | My [1 room key] [0 did not work]. | I [0 tried it] ten [1 times]. | I went down and [0 asked for] [1 help]. | "[0 What is] your [1 room number]?" | I [0 had been opening] the [1 wrong door].
+ko | 카드 키가 안 돼요 | 제 [1 방 열쇠]가 [0 안 먹었어요]. | 열 [1 번]이나 [0 대 봤어요]. | 내려가서 [1 도움]을 [0 청했어요]. | "[1 방 번호]가 [0 몇 번이세요]?" | 저는 [1 남의 방문]을 [0 열고 있었어요].
+ja | カードキー | 私の[1 部屋の鍵]が[0 使えませんでした]。 | 十[1 回]も[0 試しました]。 | 下へ行って[1 助け]を[0 求めました]。 | 「[1 お部屋番号]は[0 何番ですか]。」 | 私は[1 違うドア]を[0 開けようとしていました]。
+zh | 房卡打不开 | 我的[1 房卡][0 刷不开]。 | 我[0 试了]十[1 遍]。 | 我下楼[0 找人][1 帮忙]。 | “[1 房间号][0 是多少]？” | 原来我[0 一直在开][1 别人的门]。
+es | La tarjeta no abre | Mi [1 llave] [0 no funcionaba]. | [0 La probé] diez [1 veces]. | Bajé a [0 pedir] [1 ayuda]. | «¿[0 Cuál es] su [1 número de habitación]?». | [0 Estaba abriendo] la [1 puerta equivocada].
+id | Kartu Kunci Macet | [1 Kunci kamar] saya [0 tidak berfungsi]. | Saya [0 mencobanya] sepuluh [1 kali]. | Saya turun [0 minta] [1 bantuan]. | "[1 Nomor kamarnya] [0 berapa]?" | Ternyata saya [0 membuka] [1 pintu yang salah].
+vi | Thẻ không mở được | [1 Thẻ phòng] của mình [0 không ăn]. | Mình [0 quẹt thử] mười [1 lần]. | Mình xuống [0 nhờ] [1 giúp]. | "[1 Số phòng] của chị [0 là bao nhiêu] ạ?" | Ra là mình [0 đang mở] [1 nhầm cửa].
+
+@ trip-b36 | 초급 | 여행 | id
+en | No Hot Water | The [1 shower] [0 was ice cold]. | I [0 called the desk] and [1 said so]. | "[0 Please wait] ten [1 minutes]." | I [0 waited in] my [1 towel]. | Then I [0 turned it] the [1 other way].
+ko | 뜨거운 물이 안 나와요 | [1 샤워기] 물이 [0 얼음장 같았어요]. | [0 프런트에 전화해] 그렇다고 [1 말했어요]. | "[1 십 분]만 [0 기다려 주세요]." | [1 수건]을 [0 두르고 기다렸어요]. | 그러다 [1 반대쪽]으로 [0 돌려 봤어요].
+ja | お湯が出ません | [1 シャワー]が[0 氷のように冷たかったです]。 | [0 フロントに電話して]そう[1 伝えました]。 | 「[1 十分]ほど[0 お待ちください]。」 | [1 タオル]を[0 巻いて待ちました]。 | それから[1 反対側]に[0 回してみました]。
+zh | 没有热水 | [1 淋浴][0 冰得刺骨]。 | 我[0 打给前台]，照实[1 说了]。 | “[0 请稍等]十[1 分钟]。” | 我[0 裹着][1 浴巾]等。 | 后来我[0 往][1 另一边]一拧。
+es | No hay agua caliente | La [1 ducha] [0 salía helada]. | [0 Llamé a recepción] y [1 lo dije]. | «[0 Espere] diez [1 minutos]». | [0 Esperé envuelta en] la [1 toalla]. | Luego [0 la giré] hacia el [1 otro lado].
+id | Air Panasnya Mati | [1 Pancurannya] [0 sedingin es]. | Saya [0 menelepon resepsionis] dan [1 bilang begitu]. | "[0 Mohon tunggu] sepuluh [1 menit]." | Saya [0 menunggu berbalut] [1 handuk]. | Lalu saya [0 memutarnya] ke [1 arah sebaliknya].
+vi | Không có nước nóng | [1 Vòi sen] [0 lạnh như đá]. | Mình [0 gọi lễ tân] và [1 báo vậy]. | "[0 Xin đợi] mười [1 phút] ạ." | Mình [0 quấn] [1 khăn tắm] ngồi đợi. | Rồi mình [0 vặn thử] sang [1 bên kia].
+
+@ trip-b37 | 초급 | 여행 | vi
+en | Can I Walk There? | "[0 Is it far] to the [1 temple]?" | "[0 Five minutes] by [1 motorbike]," he said. | "And [0 on foot]?" I [1 asked]. | He [0 laughed] for a [1 while]. | Then he [0 lent me] his [1 hat].
+ko | 걸어갈 수 있어요? | "[1 절]까지 [0 멀어요]?" | 아저씨는 "[1 오토바이]로 [0 오 분]"이라고 했어요. | "[0 걸어서는요]?" 하고 [1 물었어요]. | 아저씨는 [1 한참] [0 웃었어요]. | 그러더니 [1 모자]를 [0 빌려줬어요].
+ja | 歩けますか | 「[1 お寺]まで[0 遠いですか]。」 | 「[1 バイク]で[0 五分]だよ」と言われました。 | 「[0 歩きだと]？」と[1 聞きました]。 | 彼は[1 しばらく][0 笑いました]。 | それから[1 帽子]を[0 貸してくれました]。
+zh | 走得到吗 | “到[1 寺庙][0 远吗]？” | 他说：“[1 摩托车][0 五分钟]。” | 我又[1 问]：“[0 走路呢]？” | 他[0 笑了]好[1 一阵]。 | 然后他把[1 帽子][0 借给了我]。
+es | ¿Se puede ir andando? | «¿[0 Está lejos] el [1 templo]?». | «[0 Cinco minutos] en [1 moto]», dijo. | «¿Y [0 a pie]?», [1 pregunté]. | Él [0 se rió] un buen [1 rato]. | Luego [0 me prestó] su [1 sombrero].
+id | Bisa Jalan Kaki? | "[1 Candinya] [0 jauh tidak]?" | "[0 Lima menit] naik [1 motor]," katanya. | "Kalau [0 jalan kaki]?" [1 tanya saya]. | Ia [0 tertawa] cukup [1 lama]. | Lalu ia [0 meminjamkan] [1 topinya].
+vi | Đi bộ được không | "Đến [1 chùa] [0 có xa không] ạ?" | Chú bảo: "[1 Xe máy] [0 năm phút]." | "Thế [0 đi bộ] thì sao ạ?" mình [1 hỏi]. | Chú [0 cười] một [1 hồi lâu]. | Rồi chú [0 cho mình mượn] cái [1 mũ].
+
+@ trip-b38 | 초급 | 여행 | all
+en | May I Take a Photo? | I [0 saw] a beautiful [1 old door]. | "[0 May I take] a [1 photo]?" | The grandmother [0 said no] and [1 went inside]. | I [0 put away] my [1 camera]. | She came out [0 wearing] her [1 best jacket].
+ko | 사진 찍어도 돼요? | 아름다운 [1 오래된 문]을 [0 봤어요]. | "[1 사진] 좀 [0 찍어도 될까요]?" | 할머니는 [0 안 된다며] [1 안으로 들어가셨어요]. | 저는 [1 카메라]를 [0 집어넣었어요]. | 할머니가 [1 제일 좋은 웃옷]을 [0 입고 나오셨어요].
+ja | 撮ってもいいですか | 美しい[1 古い扉]を[0 見つけました]。 | 「[1 写真]を[0 撮ってもいいですか]。」 | おばあさんは[0 だめと言って][1 中へ入りました]。 | 私は[1 カメラ]を[0 しまいました]。 | おばあさんは[1 一番いい上着]を[0 着て出てきました]。
+zh | 能拍照吗 | 我[0 看见]一扇漂亮的[1 老门]。 | “[0 可以拍]张[1 照片]吗？” | 老奶奶[0 说不行]，[1 进屋去了]。 | 我[0 收起了][1 相机]。 | 她[0 穿着][1 最好的外套]出来了。
+es | ¿Puedo hacer una foto? | [0 Vi] una [1 puerta antigua] preciosa. | «¿[0 Puedo hacer] una [1 foto]?». | La abuela [0 dijo que no] y [1 se metió dentro]. | [0 Guardé] la [1 cámara]. | Salió [0 con] su [1 mejor chaqueta].
+id | Boleh Memotret? | Saya [0 melihat] [1 pintu tua] yang indah. | "[0 Boleh ambil] [1 foto]?" | Nenek itu [0 bilang tidak] lalu [1 masuk]. | Saya [0 menyimpan] [1 kamera]. | Ia keluar [0 memakai] [1 jaket terbaiknya].
+vi | Cho chụp ảnh nhé | Mình [0 thấy] một [1 cánh cửa cũ] rất đẹp. | "[0 Cho cháu chụp] tấm [1 ảnh] được không ạ?" | Bà [0 bảo không] rồi [1 đi vào nhà]. | Mình [0 cất] [1 máy ảnh]. | Bà bước ra, [0 mặc] [1 chiếc áo đẹp nhất].
+
+@ trip-b39 | 초급 | 여행 | all
+en | Sorry About Your Foot | The [1 train] [0 stopped suddenly]. | I [0 stepped on] a man's [1 foot]. | "[0 I am sorry]!" I said in [1 Japanese]. | He [0 said sorry] [1 too]. | We [0 bowed] until my [1 station].
+ko | 발 밟아서 미안해요 | [1 전철]이 [0 갑자기 멈췄어요]. | 어느 아저씨의 [1 발]을 [0 밟았어요]. | [1 일본어]로 "[0 죄송합니다]!"라고 했어요. | 아저씨도 [1 똑같이] [0 죄송하다고] 했어요. | 우리는 [1 제 역]까지 [0 고개를 숙였어요].
+ja | 足を踏みました | [1 電車]が[0 急に止まりました]。 | 男性の[1 足]を[0 踏みました]。 | [1 日本語]で「[0 すみません]！」と言いました。 | 彼も[1 同じように][0 すみませんと言いました]。 | 私たちは[1 私の駅]まで[0 おじぎし合いました]。
+zh | 踩到您了 | [1 电车][0 突然停下]。 | 我[0 踩了]一位大叔的[1 脚]。 | 我用[1 日语]说：“[0 对不起]！” | 他[1 也][0 说对不起]。 | 我们[0 互相鞠躬]到[1 我下车]。
+es | Perdón por el pisotón | El [1 tren] [0 frenó de golpe]. | [0 Pisé] el [1 pie] a un señor. | «¡[0 Perdón]!», dije en [1 japonés]. | Él [1 también] [0 pidió perdón]. | [0 Nos hicimos reverencias] hasta [1 mi estación].
+id | Maaf Terinjak | [1 Keretanya] [0 berhenti mendadak]. | Saya [0 menginjak] [1 kaki] seorang bapak. | "[0 Maaf]!" kata saya dalam [1 bahasa Jepang]. | Ia [1 juga] [0 minta maaf]. | Kami [0 saling membungkuk] sampai [1 stasiun saya].
+vi | Xin lỗi giẫm chân | [1 Tàu] [0 phanh gấp]. | Mình [0 giẫm lên] [1 chân] một bác. | "[0 Cháu xin lỗi]!" mình nói bằng [1 tiếng Nhật]. | Bác [1 cũng] [0 xin lỗi]. | Hai bác cháu [0 cúi chào nhau] đến [1 ga của mình].
+
+@ trip-b40 | 초급 | 여행 | all
+en | The Plug Does Not Fit | My [1 charger] [0 did not fit] the wall. | "[0 Do you have] an [1 adapter]?" | The owner [0 opened] a [1 big box]. | It [0 was full of] [1 forgotten adapters]. | I [0 will not forget] to return [1 mine].
+ko | 플러그가 안 맞아요 | 제 [1 충전기]가 벽에 [0 안 들어갔어요]. | "[1 어댑터] [0 있어요]?" | 사장님이 [1 큰 상자]를 [0 열었어요]. | [1 손님들이 두고 간 어댑터]로 [0 가득했어요]. | [1 제 것]은 [0 잊지 않고] 돌려드릴 거예요.
+ja | 差し込めません | 私の[1 充電器]は壁に[0 合いませんでした]。 | 「[1 変換プラグ]は[0 ありますか]。」 | 宿の主人は[1 大きな箱]を[0 開けました]。 | [1 忘れ物のプラグ]で[0 いっぱいでした]。 | [1 私の分]は[0 忘れずに]返します。
+zh | 插头插不上 | 我的[1 充电器]跟墙上插座[0 对不上]。 | “[0 有没有][1 转换插头]？” | 老板[0 打开]一个[1 大箱子]。 | 里面[0 全是][1 客人落下的插头]。 | [1 我这个]，我[0 一定记得]还。
+es | El enchufe no entra | Mi [1 cargador] [0 no encajaba] en la pared. | «¿[0 Tiene] un [1 adaptador]?». | El dueño [0 abrió] una [1 caja grande]. | [0 Estaba llena de] [1 adaptadores olvidados]. | [0 No olvidaré] devolver [1 el mío].
+id | Colokan Tidak Pas | [1 Pengisi daya] saya [0 tidak masuk] ke dinding. | "[0 Ada] [1 adaptor]?" | Pemiliknya [0 membuka] [1 kotak besar]. | Isinya [0 penuh] [1 adaptor yang tertinggal]. | Saya [0 tidak akan lupa] mengembalikan [1 milik saya].
+vi | Phích không vừa | [1 Cục sạc] của mình [0 cắm không vừa] ổ tường. | "[0 Có] [1 ổ chuyển] không ạ?" | Ông chủ [0 mở] một [1 thùng to]. | Trong đó [0 toàn là] [1 ổ chuyển khách bỏ quên]. | [1 Cái của mình] thì [0 nhất định không quên] trả.

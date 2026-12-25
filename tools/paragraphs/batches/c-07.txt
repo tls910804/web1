@@ -1,0 +1,89 @@
+@ plan-b01 | 초급 | 약속 | es
+en | See you at nine | Lucia and I [0 agreed to] have [1 dinner] at nine. | I [0 arrived at] nine [1 sharp]. | The [1 waiter] [0 looked surprised] to see me. | I ate three baskets of [1 bread] [0 while waiting]. | She [0 showed up] at ten and said I was [1 early].
+ko | 아홉 시에 만나 | 루시아랑 아홉 시에 [1 저녁]을 [0 먹기로 했어요]. | 저는 아홉 시 [1 정각]에 [0 도착했어요]. | [1 종업원]이 저를 보고 [0 놀란 것 같았어요]. | [0 기다리는 동안] [1 빵]을 세 바구니 먹었어요. | 루시아는 열 시에 [0 나타나서] 제가 [1 일찍] 왔다고 했어요.
+ja | ９時に会おうね | ルシアと９時に[1 夕食]を食べる[0 約束をしました]。 | 私は９時[1 ぴったり]に[0 着きました]。 | [1 店員さん]は私を見て[0 驚いたようでした]。 | [0 待っている間に]、[1 パン]を３かご食べました。 | 彼女は１０時に[0 現れて]、私が[1 早い]と言いました。
+zh | 九点见 | 我和露西亚[0 约好]九点吃[1 晚饭]。 | 我九点[1 整][0 到了]。 | [1 服务员]看到我，[0 好像很吃惊]。 | [0 等她的时候]，我吃了三篮[1 面包]。 | 她十点才[0 出现]，还说我来[1 早]了。
+es | Nos vemos a las nueve | Lucía y yo [0 quedamos para] [1 cenar] a las nueve. | [0 Llegué] a las nueve en [1 punto]. | El [1 camarero] [0 puso cara de sorpresa] al verme. | Me comí tres cestas de [1 pan] [0 mientras esperaba]. | Ella [0 apareció] a las diez y dijo que yo había llegado [1 pronto].
+id | Ketemu jam sembilan | Aku dan Lucia [0 sepakat untuk] [1 makan malam] pukul sembilan. | Aku [0 sampai] pukul sembilan [1 tepat]. | [1 Pelayannya] [0 terlihat heran] melihatku. | Aku menghabiskan tiga keranjang [1 roti] [0 sambil menunggu]. | Dia [0 muncul] pukul sepuluh dan bilang aku datang [1 kepagian].
+vi | Hẹn chín giờ nhé | Mình và Lucia [0 hẹn nhau] [1 ăn tối] lúc chín giờ. | Mình [0 đến nơi] đúng chín giờ [1 chẵn]. | [1 Anh phục vụ] [0 trông có vẻ ngạc nhiên] khi thấy mình. | [0 Trong lúc chờ], mình ăn hết ba giỏ [1 bánh mì]. | Mười giờ bạn ấy mới [0 xuất hiện], còn bảo mình đến [1 sớm].
+
+@ plan-b02 | 초급 | 약속 | all
+en | The wrong Saturday | I [0 had plans with] Sam on [1 Saturday]. | I wore my best [1 jacket] and [0 waited for] him at the [2 café]. | After thirty minutes, I [0 sent him] a [1 message]. | He replied, “[0 You mean] [1 next] week, right?” | So I had cake [0 by myself] and said it was [1 practice].
+ko | 토요일을 착각했어요 | [1 토요일]에 샘이랑 [0 약속이 있었어요]. | 제일 좋은 [1 재킷]을 입고 [2 카페]에서 [0 기다렸어요]. | 삼십 분 뒤에 [1 문자]를 [0 보냈어요]. | “[1 다음] 주 [0 말하는 거지]?”라는 답이 왔어요. | 그래서 [0 혼자] 케이크를 먹으며 [1 연습]이라고 했어요.
+ja | 土曜日ちがい | [1 土曜日]、サムと[0 約束がありました]。 | いちばんいい[1 上着]を着て、[2 カフェ]で[0 待ちました]。 | ３０分後、[1 メッセージ]を[0 送りました]。 | 「[1 来週]って[0 意味だよね]？」と返事が来ました。 | それで[0 一人で]ケーキを食べて、[1 予行練習]だと言いました。
+zh | 记错了星期六 | [1 星期六]我和山姆[0 有个约会]。 | 我穿上最好的[1 外套]，在[2 咖啡馆][0 等他]。 | 半个小时后，我[0 给他发了]条[1 消息]。 | 他回道：“你[0 说的是][1 下个]星期吧？” | 于是我[0 一个人]吃了蛋糕，就当是[1 彩排]。
+es | El sábado equivocado | El [1 sábado] [0 había quedado con] Sam. | Me puse mi mejor [1 chaqueta] y [0 lo esperé] en la [2 cafetería]. | A la media hora [0 le mandé] un [1 mensaje]. | Contestó: «[0 Te refieres a] la semana que [1 viene], ¿no?». | Así que me comí el pastel [0 a solas] y dije que era un [1 ensayo].
+id | Salah hari Sabtu | [1 Sabtu] itu aku [0 ada janji dengan] Sam. | Aku memakai [1 jaket] terbaikku dan [0 menunggunya] di [2 kafe]. | Setelah tiga puluh menit, aku [0 mengiriminya] [1 pesan]. | Balasnya, “[0 Maksudmu] minggu [1 depan], kan?” | Jadi aku makan kue [0 sendirian] dan menyebutnya [1 latihan].
+vi | Nhầm thứ bảy | [1 Thứ bảy] mình [0 có hẹn với] Sam. | Mình diện cái [1 áo khoác] đẹp nhất, ngồi [0 chờ cậu ấy] ở [2 quán cà phê]. | Ba mươi phút sau, mình [0 gửi] một [1 tin nhắn]. | Cậu ấy trả lời: “[0 Ý cậu là] tuần [1 sau] đúng không?” | Thế là mình ăn bánh [0 một mình], coi như [1 tập dượt].
+
+@ plan-b03 | 초급 | 약속 | en
+en | Which entrance? | We [0 were going to] meet at the [1 cinema]. | “I am [0 outside] the main [1 door],” I texted. | “So am I,” she [1 answered], but I [0 could not see] her. | We [0 kept waving] on the phone, like two lost [1 tourists]. | [0 It turned out] she was at a cinema in another [1 town].
+ko | 어느 입구야? | 우리는 [1 영화관]에서 [0 만나기로 되어 있었어요]. | “나 [1 정문] [0 앞이야]”라고 문자를 보냈어요. | 친구는 “나도”라고 [1 답했는데] 아무리 봐도 [0 안 보였어요]. | 우리는 길 잃은 [1 관광객]처럼 전화에 대고 [0 계속 손을 흔들었어요]. | [0 알고 보니] 친구는 다른 [1 동네] 영화관에 있었어요.
+ja | どの入口？ | 私たちは[1 映画館]で会う[0 ことになっていました]。 | 「正面の[1 ドア]の[0 前にいるよ]」と送りました。 | 「私も」と[1 返事]が来たのに、姿が[0 見えませんでした]。 | 迷子の[1 観光客]みたいに、電話をしながら[0 手を振り続けました]。 | [0 なんと]彼女は、別の[1 町]の映画館にいました。
+zh | 哪个门？ | 我们[0 本来要]在[1 电影院]见面。 | 我发消息说：“我在正[1 门][0 外面]。” | 她[1 回答]“我也是”，可我就是[0 看不见]她。 | 我们像两个迷路的[1 游客]，拿着手机[0 不停地挥手]。 | [0 结果发现]，她在另一个[1 城市]的电影院。
+es | ¿Qué entrada? | [0 Íbamos a] vernos en el [1 cine]. | «Estoy [0 fuera], en la [1 puerta] principal», le escribí. | «Yo también», [1 respondió], pero yo [0 no la veía]. | [0 No dejábamos de saludar] al teléfono, como dos [1 turistas] perdidos. | [0 Resultó que] ella estaba en un cine de otra [1 ciudad].
+id | Pintu yang mana? | Kami [0 rencananya akan] bertemu di [1 bioskop]. | “Aku di [0 depan] [1 pintu] utama,” tulisku. | “Aku juga,” [1 jawabnya], tapi aku [0 tidak bisa melihatnya]. | Kami [0 terus melambai] sambil menelepon, seperti dua [1 turis] tersesat. | [0 Ternyata] dia ada di bioskop di [1 kota] lain.
+vi | Cửa nào cơ? | Bọn mình [0 định sẽ] gặp nhau ở [1 rạp phim]. | Mình nhắn: “Tớ đang [0 ở ngoài] [1 cửa] chính.” | Bạn ấy [1 trả lời] “Tớ cũng thế”, mà mình [0 chẳng thấy đâu]. | Hai đứa vừa gọi điện vừa [0 vẫy tay liên tục] như hai [1 khách du lịch] lạc đường. | [0 Hóa ra] bạn ấy đang ở rạp phim tại một [1 thành phố] khác.
+
+@ plan-b04 | 초급 | 약속 | ko
+en | On my way | I [0 told] Jiho I was [1 already] on the bus. | In fact, I was [0 still] under my [1 blanket]. | I washed my hair [0 in five minutes] and [1 ran] out. | At the [1 station], Jiho [0 was nowhere to be seen]. | Then I got a message: “I am [0 almost there],” with a photo of his [1 pillow].
+ko | 가는 중이야 | 지호한테 [1 벌써] 버스 탔다고 [0 말했어요]. | 사실은 [0 아직] [1 이불] 속이었어요. | [0 오 분 만에] 머리를 감고 [1 뛰어나갔어요]. | [1 역]에 지호는 [0 코빼기도 안 보였어요]. | 그때 [1 베개] 사진과 함께 “나 [0 거의 다 왔어]”라는 문자가 왔어요.
+ja | 向かってるよ | ジホに、[1 もう]バスに乗ったと[0 言いました]。 | 本当は、[0 まだ][1 布団]の中でした。 | [0 ５分で]髪を洗って、[1 走って]出ました。 | [1 駅]に、ジホの[0 姿はどこにもありませんでした]。 | すると、[1 まくら]の写真と一緒に「[0 もうすぐ着く]」と届きました。
+zh | 在路上了 | 我[0 告诉]志浩，我[1 已经]上公交车了。 | 其实我[0 还]在[1 被子]里。 | 我[0 五分钟就]洗完头，[1 跑]了出去。 | 到了[1 车站]，志浩[0 连个影子都没有]。 | 这时我收到一张[1 枕头]的照片，还有一句“我[0 快到了]”。
+es | Ya voy | [0 Le dije] a Jiho que [1 ya] estaba en el autobús. | En realidad [0 seguía] bajo la [1 manta]. | Me lavé el pelo [0 en cinco minutos] y salí [1 corriendo]. | En la [1 estación], a Jiho [0 no se le veía por ningún lado]. | Entonces me llegó un «[0 ya casi estoy]» con una foto de su [1 almohada].
+id | Lagi di jalan | Aku [0 bilang] ke Jiho bahwa aku [1 sudah] di bus. | Padahal aku [0 masih] di bawah [1 selimut]. | Aku keramas [0 dalam lima menit] lalu [1 lari] keluar. | Di [1 stasiun], Jiho [0 sama sekali tidak kelihatan]. | Lalu masuk pesan “aku [0 hampir sampai]” beserta foto [1 bantalnya].
+vi | Đang trên đường | Mình [0 bảo] Jiho là mình [1 đã] lên xe buýt. | Thật ra mình [0 vẫn còn] trong [1 chăn]. | Mình gội đầu [0 trong năm phút] rồi [1 chạy] ra ngoài. | Đến [1 ga], [0 chẳng thấy bóng dáng] Jiho đâu. | Đúng lúc đó có tin nhắn “Tớ [0 sắp đến rồi]” kèm ảnh cái [1 gối] của cậu ấy.
+
+@ plan-b05 | 초급 | 약속 | all
+en | Rain check | We [0 had promised to] go [1 hiking] on Sunday. | I did not [0 feel like] going, but I [1 packed] my bag. | It [0 started to] [1 rain] in the morning. | My friend called and said she was “[0 so] [1 sorry]”. | We both [1 sounded] sad [0 for about] one second.
+ko | 비가 와서 다행 | 일요일에 [1 등산]을 [0 가기로 약속했었어요]. | 가고 [0 싶지 않았지만] 가방은 [1 챙겼어요]. | 아침부터 [1 비]가 [0 오기 시작했어요]. | 친구가 전화해서 “[0 너무] [1 아쉽다]”고 했어요. | 우리 둘 다 [0 일 초 정도는] 슬픈 [1 목소리였어요].
+ja | 雨で中止 | 日曜日に[1 登山]に行く[0 約束でした]。 | [0 行く気はしませんでしたが]、荷物は[1 詰めました]。 | 朝から[1 雨]が[0 降り出しました]。 | 友だちが電話で「[0 本当に][1 残念]」と言いました。 | 二人とも[0 １秒ぐらいは]悲しそうな[1 声]でした。
+zh | 下雨太好了 | 我们[0 约好了]星期天去[1 爬山]。 | 我一点儿也[0 不想]去，不过还是[1 收拾]了背包。 | 早上[0 开始][1 下雨]了。 | 朋友打电话说：“[0 太][1 可惜]了。” | 我们俩的[1 声音][0 大概]难过了一秒钟。
+es | Se suspende por lluvia | [0 Habíamos prometido] ir de [1 senderismo] el domingo. | [0 No me apetecía] ir, pero [1 preparé] la mochila. | Por la mañana [0 empezó a] [1 llover]. | Mi amiga llamó para decir que era «[0 una auténtica] [1 pena]». | Las dos [1 sonamos] tristes [0 durante más o menos] un segundo.
+id | Batal karena hujan | Kami [0 sudah berjanji akan] [1 mendaki] hari Minggu. | Aku [0 sedang tidak ingin] pergi, tapi aku tetap [1 mengemas] tas. | Pagi-pagi [0 mulai] turun [1 hujan]. | Temanku menelepon dan bilang, “[0 Sayang] [1 sekali].” | Kami berdua [1 terdengar] sedih [0 selama kira-kira] satu detik.
+vi | Mưa đúng lúc | Bọn mình [0 đã hẹn nhau] chủ nhật đi [1 leo núi]. | Mình [0 chẳng muốn] đi chút nào, nhưng vẫn [1 xếp] ba lô. | Sáng ra trời [0 bắt đầu] [1 mưa]. | Bạn gọi điện bảo: “[0 Tiếc] [1 quá] đi!” | Giọng cả hai đứa [1 nghe] buồn được [0 khoảng] một giây.
+
+@ plan-b06 | 초급 | 약속 | ja
+en | Exit seven | Ken said, “Let's [0 meet at] [1 exit] seven.” | The station was [0 as big as] a small [1 city]. | I [0 followed] the yellow [1 signs] and arrived at exit seventy. | I [0 asked for directions] from a [1 kind] old man. | He [0 walked me there], and then he asked me where exit one [1 was].
+ko | 7번 출구 | 켄이 “7번 [1 출구]에서 [0 만나자]”고 했어요. | 그 역은 작은 [1 도시] [0 뺨치게 컸어요]. | 노란 [1 표지판]을 [0 따라갔더니] 70번 출구가 나왔어요. | [1 친절한] 할아버지께 [0 길을 물었어요]. | 할아버지는 저를 [0 데려다주신] 뒤 1번 출구는 [1 어디냐]고 물으셨어요.
+ja | ７番出口 | ケンが「７番[1 出口]で[0 会おう]」と言いました。 | その駅は、小さな[1 町]が[0 一つ入るほど広かったです]。 | 黄色い[1 案内板]を[0 たどったら]、７０番出口に着きました。 | [1 親切な]おじいさんに[0 道を聞きました]。 | おじいさんは[0 連れて行ってくれた]あと、１番出口は[1 どこか]と私に聞きました。
+zh | 七号出口 | 阿健说：“我们在七号[1 出口][0 见面]吧。” | 那个车站[0 大得像]一座小[1 城市]。 | 我[0 跟着]黄色的[1 指示牌]走，到了七十号出口。 | 我向一位[1 热心]的老爷爷[0 问路]。 | 他[0 把我送到]那儿以后，问我一号出口在[1 哪儿]。
+es | La salida siete | Ken dijo: «[0 Quedamos en] la [1 salida] siete». | La estación era [0 tan grande como] una [1 ciudad] pequeña. | [0 Seguí] los [1 carteles] amarillos y acabé en la salida setenta. | [0 Le pregunté el camino] a un señor mayor muy [1 amable]. | [0 Me acompañó hasta allí] y luego me preguntó [1 dónde] estaba la salida uno.
+id | Pintu keluar tujuh | Ken bilang, “Kita [0 ketemu di] [1 pintu keluar] tujuh, ya.” | Stasiun itu [0 sebesar] sebuah [1 kota] kecil. | Aku [0 mengikuti] [1 papan petunjuk] kuning dan sampai di pintu tujuh puluh. | Aku [0 bertanya jalan] kepada seorang kakek yang [1 baik hati]. | Beliau [0 mengantarku], lalu bertanya pintu satu ada di [1 mana].
+vi | Cửa số bảy | Ken bảo: “[0 Gặp nhau ở] [1 cửa ra] số bảy nhé.” | Cái ga ấy [0 rộng như] một [1 thành phố] nhỏ. | Mình [0 đi theo] [1 biển chỉ dẫn] màu vàng và đến cửa số bảy mươi. | Mình [0 hỏi đường] một ông cụ [1 tốt bụng]. | Ông [0 dẫn mình đến nơi], rồi hỏi mình cửa số một ở [1 đâu].
+
+@ plan-b07 | 초급 | 약속 | id
+en | Nearly there | Dewi and I [0 planned to] leave at [1 eight]. | At eight, she wrote, “[0 I'm about to] [1 shower].” | At nine, she wrote, “[0 On the way]!” from her [1 kitchen]. | I know because I was [0 sitting in] her [1 living room]. | She came out, saw me and said the [1 traffic] was [0 really bad].
+ko | 거의 다 왔어 | 데위랑 [1 여덟 시]에 [0 출발하기로 했어요]. | 여덟 시에 “이제 [0 막] [1 씻으려고]”라고 왔어요. | 아홉 시에는 [1 부엌]에서 “[0 가는 중]!”이라고 보냈어요. | 제가 그 집 [1 거실]에 [0 앉아 있어서] 알아요. | 데위는 나오다가 저를 보고 [1 길]이 [0 너무 막혔다]고 했어요.
+ja | もうすぐ着く | デウィと[1 ８時]に出る[0 予定でした]。 | ８時に「今から[1 シャワー]を[0 浴びるところ]」と来ました。 | ９時には、[1 台所]から「[0 今向かってる]！」と送ってきました。 | 私は彼女の家の[1 居間]に[0 座っていた]ので、わかるのです。 | 彼女は出てきて私を見ると、[1 道]が[0 すごく混んでた]と言いました。
+zh | 马上到 | 我和黛薇[0 打算][1 八点]出发。 | 八点她发来消息：“我[0 正要][1 洗澡]。” | 九点她在[1 厨房]里发：“[0 在路上了]！” | 我知道，因为我正[0 坐在]她家[1 客厅]里。 | 她出来看见我，说[1 路上][0 堵得厉害]。
+es | Ya casi llego | Dewi y yo [0 pensábamos] salir a las [1 ocho]. | A las ocho escribió: «[0 Estoy a punto de] [1 ducharme]». | A las nueve escribió desde la [1 cocina]: «¡[0 De camino]!». | Lo sé porque yo estaba [0 sentada en] su [1 salón]. | Salió, me vio y dijo que el [1 tráfico] estaba [0 fatal].
+id | Sebentar lagi sampai | Aku dan Dewi [0 berencana] berangkat pukul [1 delapan]. | Pukul delapan dia menulis, “Aku [0 baru mau] [1 mandi].” | Pukul sembilan dia mengetik “[0 OTW]!” dari [1 dapurnya]. | Aku tahu karena aku sedang [0 duduk di] [1 ruang tamunya]. | Dia keluar, melihatku, lalu bilang [1 jalanan] [0 macet parah].
+vi | Sắp đến nơi | Mình và Dewi [0 định] [1 tám giờ] xuất phát. | Tám giờ, bạn ấy nhắn: “Tớ [0 chuẩn bị đi] [1 tắm] đây.” | Chín giờ, bạn ấy đứng trong [1 bếp] nhắn: “[0 Đang trên đường]!” | Mình biết vì mình đang [0 ngồi ở] [1 phòng khách] nhà bạn ấy. | Bạn ấy đi ra, thấy mình thì bảo [1 đường] [0 tắc kinh khủng].
+
+@ plan-b08 | 초급 | 약속 | all
+en | Keeping a secret | We were [0 getting ready for] a [1 surprise] party for Tom. | I [0 had to] keep him [1 busy] until seven. | I asked him to [0 help me] choose [1 socks]. | [0 After two hours] of socks, he looked very [1 tired]. | At the party, he said, “[0 I knew it]; nobody needs socks that [1 much].”
+ko | 비밀 지키기 | 톰의 [1 깜짝] 파티를 [0 준비하고 있었어요]. | 저는 일곱 시까지 톰을 [1 바쁘게] 붙잡아 [0 둬야 했어요]. | [1 양말] 고르는 걸 [0 도와 달라고] 했어요. | 양말만 [0 두 시간 보고 나니] 톰은 무척 [1 지쳐] 보였어요. | 파티에서 톰이 말했어요. “[0 그럴 줄 알았어]. 누가 양말을 그렇게 [1 열심히] 골라.”
+ja | 秘密を守る | トムの[1 サプライズ]パーティーを[0 準備していました]。 | 私は７時まで、トムを[1 忙しく]させ[0 なければなりませんでした]。 | [1 靴下]を選ぶのを[0 手伝って]と頼みました。 | 靴下を[0 ２時間見たあと]、トムはとても[1 疲れて]いました。 | パーティーで彼は言いました。「[0 やっぱりね]。靴下にそんなに[1 熱心な]人はいないよ」
+zh | 保守秘密 | 我们正在为汤姆[0 准备][1 惊喜]派对。 | 我[0 得]让他[1 忙]到七点。 | 我让他[0 帮我]挑[1 袜子]。 | [0 挑了两个小时]袜子后，他看起来很[1 累]。 | 在派对上他说：“[0 我就知道]，谁会这么[1 认真]地挑袜子。”
+es | Guardar el secreto | [0 Estábamos preparando] una fiesta [1 sorpresa] para Tom. | [0 Tenía que] mantenerlo [1 ocupado] hasta las siete. | Le pedí que [0 me ayudara] a elegir [1 calcetines]. | [0 Tras dos horas] de calcetines, parecía muy [1 cansado]. | En la fiesta dijo: «[0 Lo sabía]; nadie necesita [1 tantos] calcetines».
+id | Menjaga rahasia | Kami sedang [0 menyiapkan] pesta [1 kejutan] untuk Tom. | Aku [0 harus] membuatnya [1 sibuk] sampai pukul tujuh. | Aku memintanya [0 membantuku] memilih [1 kaus kaki]. | [0 Setelah dua jam] melihat kaus kaki, dia tampak sangat [1 lelah]. | Di pesta dia bilang, “[0 Sudah kuduga]; mana ada orang seserius [1 itu] memilih kaus kaki.”
+vi | Giữ bí mật | Bọn mình đang [0 chuẩn bị] một bữa tiệc [1 bất ngờ] cho Tom. | Mình [0 phải] làm cậu ấy [1 bận rộn] đến bảy giờ. | Mình nhờ cậu ấy [0 giúp mình] chọn [1 tất]. | [0 Sau hai tiếng] ngắm tất, trông cậu ấy [1 mệt] lắm. | Đến tiệc, cậu ấy bảo: “[0 Biết ngay mà], làm gì có ai chọn tất [1 kỹ] thế.”
+
+@ plan-b09 | 초급 | 약속 | vi
+en | Coffee someday | Minh always says, “[0 Let's get] [1 coffee] someday.” | Today I [0 finally] asked, “[1 Which] day?” | He [0 thought for] a very [1 long] time. | Then he [0 pulled out] two [1 stools] right there. | [0 It turns out] someday can be [1 now].
+ko | 언제 커피 한잔 | 민은 늘 “언제 [1 커피] [0 한잔하자]”고 해요. | 오늘은 [0 드디어] “[1 어느] 날?”이냐고 물었어요. | 민은 아주 [1 오래] [0 생각했어요]. | 그러더니 그 자리에서 [1 의자] 두 개를 [0 꺼냈어요]. | 그 ‘언제’가 [1 지금]일 [0 수도 있더라고요].
+ja | いつかコーヒー | ミンはいつも「いつか[1 コーヒー]を[0 飲もうね]」と言います。 | 今日は[0 ついに]、「[1 どの]日？」と聞きました。 | ミンはとても[1 長い]あいだ[0 考えました]。 | それから、その場で[1 腰かけ]を二つ[0 出してきました]。 | 「いつか」は[1 今]でも[0 いいようです]。
+zh | 改天喝咖啡 | 阿明总说：“改天[0 一起喝][1 咖啡]啊。” | 今天我[0 终于]问：“[1 哪]天？” | 他[0 想了]好[1 久]。 | 然后他当场[0 拿出来]两张小[1 凳子]。 | [0 原来]“改天”也可以是[1 现在]。
+es | Un café un día de estos | Minh siempre dice: «Un día [0 nos tomamos] un [1 café]». | Hoy [0 por fin] le pregunté: «¿[1 Qué] día?». | [0 Se lo pensó] durante un [1 largo] rato. | Luego [0 sacó] dos [1 taburetes] allí mismo. | [0 Resulta que] «un día» puede ser [1 ahora].
+id | Kapan-kapan ngopi | Minh selalu bilang, “Kapan-kapan [0 kita minum] [1 kopi], ya.” | Hari ini aku [0 akhirnya] bertanya, “Hari [1 apa]?” | Dia [0 berpikir] [1 lama] sekali. | Lalu dia [0 mengeluarkan] dua [1 bangku] saat itu juga. | [0 Ternyata] “kapan-kapan” bisa berarti [1 sekarang].
+vi | Hôm nào cà phê | Minh lúc nào cũng bảo: “Hôm nào [0 mình đi] [1 cà phê] nhé.” | Hôm nay mình [0 cuối cùng cũng] hỏi: “Hôm [1 nào]?” | Cậu ấy [0 nghĩ] rất [1 lâu]. | Rồi cậu ấy [0 lôi ra] hai cái [1 ghế đẩu] ngay tại chỗ. | [0 Hóa ra] “hôm nào” cũng có thể là [1 bây giờ].
+
+@ plan-b10 | 초급 | 약속 | zh
+en | The west gate | Lin said, “[0 See you] at the [1 west] gate.” | I [0 am not good at] [1 directions]. | So I [0 waited for] the sun to [1 go down]. | Lin [0 got tired of] waiting and [1 found] me. | [0 From now on], we will meet at the [1 bakery].
+ko | 서문에서 | 린이 “[1 서]문에서 [0 보자]”고 했어요. | 저는 [1 방향] 찾기를 [0 잘 못해요]. | 그래서 해가 [1 지기]를 [0 기다렸어요]. | 린은 [0 기다리다 지쳐서] 저를 [1 찾아냈어요]. | [0 앞으로는] [1 빵집]에서 만날 거예요.
+ja | 西門で | リンが「[1 西]門で[0 会おう]ね」と言いました。 | 私は[1 方角]が[0 苦手です]。 | そこで、太陽が[1 沈む]のを[0 待ちました]。 | リンは[0 待ちくたびれて]、私を[1 見つけました]。 | [0 これからは]、[1 パン屋]で会います。
+zh | 西门见 | 阿林说：“[1 西]门[0 见]。” | 我这个人[0 不太会]认[1 方向]。 | 于是我[0 等着]太阳[1 下山]。 | 阿林[0 等得不耐烦了]，就来[1 找到]了我。 | [0 从今以后]，我们在[1 面包店]见。
+es | La puerta oeste | Lin dijo: «[0 Nos vemos] en la puerta [1 oeste]». | [0 Se me dan mal] los [1 puntos cardinales]. | Así que [0 esperé a] que el sol [1 se pusiera]. | Lin [0 se cansó de] esperar y me [1 encontró]. | [0 A partir de ahora], quedaremos en la [1 panadería].
+id | Gerbang barat | Lin bilang, “[0 Sampai ketemu] di gerbang [1 barat].” | Aku [0 tidak pandai] soal [1 arah mata angin]. | Jadi aku [0 menunggu] matahari [1 terbenam]. | Lin [0 bosan] menunggu lalu [1 menemukanku]. | [0 Mulai sekarang], kami bertemu di [1 toko roti].
+vi | Cổng phía tây | Lin bảo: “[0 Gặp nhau] ở cổng [1 tây] nhé.” | Mình [0 rất kém] khoản [1 phương hướng]. | Thế là mình [0 đợi] mặt trời [1 lặn]. | Lin [0 chờ phát chán] rồi [1 tìm ra] mình. | [0 Từ giờ trở đi], bọn mình hẹn ở [1 tiệm bánh].

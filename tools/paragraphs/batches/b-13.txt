@@ -1,0 +1,89 @@
+@ school-b11 | 초급 | 학교 | all
+en | Raising my hand | The teacher [0 asks a] [1 question]. | I [0 know the] [1 answer]! | I [0 put up my] [1 hand] very high. | She [0 chooses] [1 someone else]. | Now I [0 scratch my] [1 head] and smile.
+ko | 손 들기 | 선생님이 [1 질문]을 [0 하세요]. | 저는 [1 정답]을 [0 알아요]! | [1 손]을 아주 높이 [0 들어요]. | 선생님은 [1 다른 사람]을 [0 골라요]. | 저는 [1 머리]를 [0 긁으며] 웃어요.
+ja | 手を挙げる | 先生が[1 質問]を[0 します]。 | 私は[1 答え]が[0 分かります]！ | [1 手]をとても高く[0 挙げます]。 | 先生は[1 ほかの人]を[0 指します]。 | 私は[1 頭]を[0 かいて]、笑います。
+zh | 举手 | 老师[0 问了]一个[1 问题]。 | 我[0 知道][1 答案]！ | 我把[1 手][0 举得]老高。 | 老师[0 点了][1 别人]。 | 我只好[0 挠挠][1 头]笑一笑。
+es | Levantar la mano | La profe [0 hace una] [1 pregunta]. | ¡[0 Me sé] la [1 respuesta]! | [0 Levanto] la [1 mano] muy alto. | Ella [0 elige a] [1 otra persona]. | Yo [0 me rasco] la [1 cabeza] y sonrío.
+id | Angkat tangan | Bu guru [0 mengajukan] [1 pertanyaan]. | Saya [0 tahu] [1 jawabannya]! | Saya [0 mengangkat] [1 tangan] tinggi-tinggi. | Beliau [0 memilih] [1 orang lain]. | Saya [0 menggaruk] [1 kepala] sambil tersenyum.
+vi | Giơ tay | Cô [0 đặt một] [1 câu hỏi]. | Mình [0 biết] [1 đáp án]! | Mình [0 giơ] [1 tay] thật cao. | Cô lại [0 gọi] [1 bạn khác]. | Mình đành [0 gãi] [1 đầu] cười trừ.
+
+@ school-b12 | 초급 | 학교 | ko
+en | Class rules | [0 Do not eat] [1 snacks] during class. | [0 Keep your] [1 phone] in your bag. | [0 Be on time] after the [1 bell]. | [0 No sleeping], even with your [1 eyes] open. | [0 The teacher may] eat snacks for [1 research].
+ko | 교실 규칙 | 수업 중에는 [1 과자]를 [0 먹지 않습니다]. | [1 휴대폰]은 가방에 [0 넣어 둡니다]. | [1 종]이 치면 [0 제시간에 앉습니다]. | [1 눈]을 뜨고 있어도 [0 자면 안 됩니다]. | 선생님은 [1 연구용]으로 과자를 [0 드실 수 있습니다].
+ja | 教室の決まり | 授業中は[1 お菓子]を[0 食べないこと]。 | [1 携帯]はかばんに[0 しまっておくこと]。 | [1 チャイム]が鳴ったら[0 時間通りに席に着くこと]。 | たとえ[1 目]を開けていても[0 寝てはいけません]。 | 先生は[1 研究]のためならお菓子を[0 食べてもよい]。
+zh | 班级守则 | 上课时[0 不要吃][1 零食]。 | [1 手机]请[0 放在]书包里。 | [1 铃]响后请[0 按时]坐好。 | 就算[1 眼睛]睁着，也[0 不许睡觉]。 | 老师为了[1 研究]，[0 可以吃]零食。
+es | Normas de clase | [0 No se comen] [1 chuches] en clase. | [0 Guardad] el [1 móvil] en la mochila. | [0 Sed puntuales] cuando suene el [1 timbre]. | [0 Prohibido dormir], aunque sea con los [1 ojos] abiertos. | [0 El profesor puede] comer chuches con fines de [1 investigación].
+id | Aturan kelas | [0 Dilarang makan] [1 camilan] saat pelajaran. | [0 Simpan] [1 ponsel] di dalam tas. | [0 Duduk tepat waktu] setelah [1 bel] berbunyi. | [0 Tidak boleh tidur], meskipun dengan [1 mata] terbuka. | [0 Guru boleh] makan camilan untuk [1 penelitian].
+vi | Nội quy lớp | [0 Không ăn] [1 quà vặt] trong giờ học. | [1 Điện thoại] phải [0 cất] trong cặp. | [1 Trống] đánh là [0 phải vào chỗ đúng giờ]. | [0 Cấm ngủ], kể cả khi [1 mắt] vẫn mở. | [0 Thầy cô được phép] ăn quà vặt để [1 nghiên cứu].
+
+@ school-b13 | 초급 | 학교 | en
+en | The class rabbit | It is [0 my turn to] take the class [1 rabbit] home. | I [0 give it] a [1 carrot]. | It [0 prefers] my sister's [1 homework]. | My sister [0 bursts into] [1 tears]. | I [0 have never liked] a rabbit so [1 much].
+ko | 학급 토끼 | 학급 [1 토끼]를 집에 데려갈 [0 제 차례]예요. | 토끼에게 [1 당근]을 [0 줘요]. | 토끼는 언니의 [1 숙제]를 [0 더 좋아해요]. | 언니가 [1 눈물]을 [0 터뜨려요]. | 토끼가 [1 이렇게] [0 마음에 든 적은 없어요].
+ja | クラスのうさぎ | クラスの[1 うさぎ]を家に連れて帰る[0 番が来ました]。 | [1 にんじん]を[0 あげます]。 | うさぎは姉の[1 宿題][0 のほうが好きです]。 | 姉は急に[1 涙]を[0 こぼします]。 | うさぎを[1 こんなに][0 好きになったことはありません]。
+zh | 班里的兔子 | [0 轮到我]把班里的[1 兔子]带回家了。 | 我[0 喂它][1 胡萝卜]。 | 它[0 更喜欢]姐姐的[1 作业]。 | 姐姐一下子[0 掉下了][1 眼泪]。 | 我[0 从没喜欢过]哪只兔子到[1 这个地步]。
+es | El conejo de la clase | [0 Me toca] llevarme a casa el [1 conejo] de la clase. | [0 Le doy] una [1 zanahoria]. | Él [0 prefiere] los [1 deberes] de mi hermana. | Mi hermana [0 rompe a] [1 llorar]. | [0 Nunca me había caído] un conejo tan [1 bien].
+id | Kelinci kelas | [0 Giliran saya] membawa pulang [1 kelinci] kelas. | Saya [0 memberinya] [1 wortel]. | Dia [0 lebih suka] [1 PR] kakak saya. | Kakak [0 langsung pecah] [1 tangisnya]. | Saya [0 belum pernah] menyukai kelinci [1 sebegitunya].
+vi | Con thỏ của lớp | [0 Đến lượt mình] đưa [1 thỏ] của lớp về nhà. | Mình [0 cho nó ăn] [1 cà rốt]. | Nó lại [0 khoái hơn] [1 bài tập] của chị mình. | Chị mình [0 òa lên] [1 khóc]. | Mình [0 chưa từng ưa] con thỏ nào [1 đến thế].
+
+@ school-b14 | 초급 | 학교 | ja
+en | The school photo | [1 Today] is [0 school photo day]. | Mom [0 cuts my] [1 hair] last night. | It is [0 much too] [1 short]. | I [0 put on] a [1 hat]. | The cameraman says, "[0 Take it off], [1 young man]."
+ko | 학교 사진 | [1 오늘]은 [0 학교 사진 찍는 날]이에요. | 어젯밤에 엄마가 [1 머리]를 [0 잘라 줬어요]. | [0 너무] [1 짧아요]. | 그래서 [1 모자]를 [0 써요]. | 사진사 아저씨가 말해요. "[1 학생], [0 그거 벗어요]."
+ja | 学校の写真 | [1 今日]は[0 学校の写真撮影の日]です。 | ゆうべ母が[1 髪]を[0 切ってくれました]。 | [0 あまりにも][1 短いです]。 | それで[1 帽子]を[0 かぶります]。 | カメラマンが言います。「[1 君]、[0 それ取って]。」
+zh | 学校照相日 | [1 今天]是[0 学校拍照的日子]。 | 昨晚妈妈给我[0 剪了][1 头发]。 | [1 短][0 得过头了]。 | 我[0 戴上了]一顶[1 帽子]。 | 摄影师说：“[1 同学]，[0 摘下来]。”
+es | La foto del cole | [1 Hoy] es [0 el día de la foto escolar]. | Anoche mamá [0 me cortó] el [1 pelo]. | Está [0 demasiado] [1 corto]. | [0 Me pongo] un [1 gorro]. | El fotógrafo dice: «[0 Quítatelo], [1 chaval]».
+id | Foto sekolah | [1 Hari ini] [0 hari foto sekolah]. | Semalam Ibu [0 memotong] [1 rambut] saya. | Jadinya [0 kelewat] [1 pendek]. | Saya [0 memakai] [1 topi]. | Tukang fotonya bilang, "[0 Dilepas], [1 Nak]."
+vi | Ảnh thẻ ở trường | [1 Hôm nay] là [0 ngày chụp ảnh ở trường]. | Tối qua mẹ [0 cắt cho mình] quả [1 đầu] mới. | Nó [1 ngắn] [0 quá trời]. | Mình [0 đội] cái [1 mũ] vào. | Bác thợ bảo: "[0 Bỏ ra nào], [1 cậu bé]."
+
+@ school-b15 | 초급 | 학교 | zh
+en | A note to my desk mate | [0 Can I borrow] your [1 eraser]? | Mine [0 rolled under] the [1 teacher's desk]. | I [0 am afraid to] [1 go] and get it. | [0 In return], you can use my red [1 pencil]. | P.S. [0 Do not tell anyone], it was your [1 eraser].
+ko | 짝꿍에게 쪽지 | [1 지우개] [0 좀 빌려도 돼]? | 내 건 [1 교탁] [0 밑으로 굴러갔어]. | [1 가지러] 가기가 [0 무서워]. | [0 대신] 내 빨간 [1 색연필] 써도 돼. | 추신. 그거 사실 네 [1 지우개]였어, [0 아무한테도 말하지 마].
+ja | 隣の子へのメモ | [1 消しゴム]、[0 借りてもいい]？ | 私のは[1 先生の机]の[0 下に転がっていった]。 | [1 取りに行く]のが[0 怖いの]。 | [0 お返しに]、赤い[1 鉛筆]を使っていいよ。 | 追伸。あれ実は君の[1 消しゴム]だった。[0 誰にも言わないで]。
+zh | 给同桌的纸条 | [0 能借我]你的[1 橡皮]吗？ | 我的[0 滚到]了[1 讲台]底下。 | 我[0 不敢][1 去]捡。 | [0 作为回报]，你可以用我的红[1 铅笔]。 | 另外：那其实是你的[1 橡皮]，[0 别告诉别人]。
+es | Nota para mi compañero | ¿[0 Me dejas] tu [1 goma]? | La mía [0 ha rodado debajo de] la [1 mesa del profe]. | [0 Me da miedo] [1 ir] a cogerla. | [0 A cambio], puedes usar mi [1 lápiz] rojo. | P. D. En realidad era tu [1 goma]; [0 no se lo digas a nadie].
+id | Secarik pesan untuk teman sebangku | [0 Boleh pinjam] [1 penghapusmu]? | Punyaku [0 menggelinding ke bawah] [1 meja guru]. | Aku [0 takut mau] [1 pergi] mengambilnya. | [0 Sebagai gantinya], kamu boleh pakai [1 pensil] merahku. | NB: itu sebenarnya [1 penghapusmu], [0 jangan bilang siapa-siapa].
+vi | Mẩu giấy gửi bạn cùng bàn | [0 Cho tớ mượn] [1 cục tẩy] được không? | Của tớ [0 lăn xuống gầm] [1 bàn giáo viên]. | Tớ [0 không dám] [1 ra] nhặt. | [0 Đổi lại], cậu được dùng [1 bút chì] đỏ của tớ. | Tái bút: thật ra đó là [1 cục tẩy] của cậu, [0 đừng nói với ai].
+
+@ school-b16 | 초급 | 학교 | es
+en | Running in PE | We [0 have to run] five [1 laps]. | I [0 start very fast] to look [1 strong]. | [0 After one] lap, I cannot [1 breathe]. | I [0 stop to tie] my [1 shoe]. | My shoe [0 has no] [1 laces].
+ko | 체육 시간 달리기 | 운동장 다섯 [1 바퀴]를 [0 뛰어야 해요]. | [1 세 보이려고] [0 아주 빠르게 출발해요]. | [0 한 바퀴 만에] [1 숨]이 안 쉬어져요. | [1 신발]끈을 [0 묶는 척 멈춰요]. | 제 신발엔 [1 끈]이 [0 없어요].
+ja | 体育の持久走 | 校庭を五[1 周][0 走らなければなりません]。 | [1 強そうに]見せるため、[0 ものすごく速くスタートします]。 | [0 一周で]もう[1 息]ができません。 | [1 靴]ひもを[0 結ぶふりをして止まります]。 | 私の靴に[1 ひも]は[0 ありません]。
+zh | 体育课跑步 | 我们[0 得跑]五[1 圈]。 | 为了显得[1 厉害]，我[0 起跑特别快]。 | [0 才一圈]，我就喘不上[1 气]了。 | 我[0 停下来系][1 鞋]带。 | 可我的鞋[0 根本没有][1 带子]。
+es | Correr en gimnasia | [0 Hay que correr] cinco [1 vueltas]. | [0 Salgo a toda velocidad] para parecer [1 fuerte]. | [0 Con una sola] vuelta ya no puedo [1 respirar]. | [0 Me paro a atarme] la [1 zapatilla]. | Mi zapatilla [0 no tiene] [1 cordones].
+id | Lari saat olahraga | Kami [0 harus berlari] lima [1 putaran]. | Saya [0 memulai dengan sangat kencang] supaya tampak [1 kuat]. | [0 Baru satu] putaran, saya sudah tidak bisa [1 bernapas]. | Saya [0 berhenti untuk mengikat] tali [1 sepatu]. | Sepatu saya [0 tidak punya] [1 tali].
+vi | Chạy giờ thể dục | Cả lớp [0 phải chạy] năm [1 vòng]. | Để trông [1 khỏe], mình [0 xuất phát thật nhanh]. | [0 Mới một] vòng mà đã không [1 thở] nổi. | Mình [0 dừng lại buộc dây] [1 giày]. | Giày mình [0 làm gì có] [1 dây].
+
+@ school-b17 | 초급 | 학교 | id
+en | The bean in the cup | We [0 each plant] a [1 bean] in a cup. | I [0 water it] three times a [1 day]. | My friend's bean [0 grows a] green [1 leaf]. | Mine [0 only grows] a bad [1 smell]. | The teacher says it [0 has learned to] [1 swim].
+ko | 컵 속의 콩 | 각자 컵에 [1 콩]을 [0 하나씩 심어요]. | 저는 [1 하루]에 세 번 [0 물을 줘요]. | 친구의 콩은 초록 [1 잎]이 [0 나와요]. | 제 건 고약한 [1 냄새]가 [0 날 뿐이에요]. | 선생님은 제 콩이 [1 수영]을 [0 배웠대요].
+ja | コップの豆 | 一人ずつコップに[1 豆]を[0 まきます]。 | 私は一[1 日]に三回[0 水をやります]。 | 友達の豆からは緑の[1 葉]が[0 出ます]。 | 私のは嫌な[1 におい][0 しか出ません]。 | 先生は、私の豆は[1 泳ぎ]を[0 覚えたのだと]言います。
+zh | 纸杯里的豆子 | 我们[0 每人种]一颗[1 豆子]在纸杯里。 | 我一[1 天][0 浇]三次水。 | 朋友的豆子[0 长出了]绿[1 叶子]。 | 我的[0 只长出]一股臭[1 味]。 | 老师说，它是[0 学会了][1 游泳]。
+es | La judía del vaso | [0 Cada uno planta] una [1 judía] en un vaso. | [0 La riego] tres veces al [1 día]. | A la de mi amigo [0 le sale una] [1 hoja] verde. | A la mía [0 solo le sale] un mal [1 olor]. | La profe dice que [0 ha aprendido a] [1 nadar].
+id | Kacang dalam gelas | Kami [0 masing-masing menanam] sebutir [1 kacang] di gelas. | Saya [0 menyiramnya] tiga kali [1 sehari]. | Kacang teman saya [0 mengeluarkan] [1 daun] hijau. | Punya saya [0 cuma mengeluarkan] [1 bau] busuk. | Kata Bu guru, kacang saya sudah [0 belajar] [1 berenang].
+vi | Hạt đỗ trong cốc | [0 Mỗi đứa trồng] một [1 hạt đỗ] vào cốc. | Mình [0 tưới nó] ba lần một [1 ngày]. | Hạt của bạn mình [0 mọc ra] cái [1 lá] xanh. | Hạt của mình [0 chỉ bốc ra] một [1 mùi] khó ngửi. | Cô bảo nó đã [0 học được cách] [1 bơi].
+
+@ school-b18 | 초급 | 학교 | vi
+en | The white shirt | On the last day, we [0 write on] each other's [1 shirts]. | Nam [0 draws a] [1 cat] on my back. | Lan writes, "[0 Do not forget] [1 me]." | [0 At home], Mom takes my shirt to [1 wash] it. | I [0 hold on to it] and will not [1 let go].
+ko | 하얀 교복 | 마지막 날에는 서로의 [1 교복]에 [0 글씨를 써요]. | 남이는 제 등에 [1 고양이]를 [0 그려요]. | 란이는 "[1 나]를 [0 잊지 마]"라고 써요. | [0 집에 오니] 엄마가 [1 빨겠다고] 옷을 가져가요. | 저는 옷을 [0 꼭 붙잡고] [1 놓지] 않아요.
+ja | 白い制服 | 最後の日には、お互いの[1 シャツ]に[0 寄せ書きをします]。 | ナムは私の背中に[1 猫]を[0 描きます]。 | ランは「[1 私]を[0 忘れないで]」と書きます。 | [0 家に帰ると]、母が[1 洗おうと]シャツを取ります。 | 私は[0 しっかりつかんで][1 放しません]。
+zh | 白校服 | 毕业那天，我们在彼此的[1 校服]上[0 写字]。 | 阿南在我背上[0 画了一只][1 猫]。 | 阿兰写道：“[0 别忘了][1 我]。” | [0 一到家]，妈妈就要拿去[1 洗]。 | 我[0 死死抓住]不肯[1 松手]。
+es | La camisa blanca | El último día [0 nos escribimos en] las [1 camisas]. | Nam me [0 dibuja un] [1 gato] en la espalda. | Lan escribe: «[0 No te olvides] de [1 mí]». | [0 Al llegar a casa], mamá quiere [1 lavar] la camisa. | Yo [0 la agarro fuerte] y no la [1 suelto].
+id | Seragam putih | Di hari terakhir, kami [0 saling menulis di] [1 seragam]. | Nam [0 menggambar] [1 kucing] di punggung saya. | Lan menulis, "[0 Jangan lupakan] [1 aku]." | [0 Sampai di rumah], Ibu mau [1 mencuci] seragam itu. | Saya [0 memegangnya erat-erat] dan tidak mau [1 melepaskannya].
+vi | Chiếc áo trắng | Ngày cuối, cả lớp [0 ký tên lên] [1 áo] của nhau. | Nam [0 vẽ một con] [1 mèo] sau lưng mình. | Lan viết: "[0 Đừng quên] [1 tớ] nhé." | [0 Về đến nhà], mẹ đòi đem áo đi [1 giặt]. | Mình [0 giữ khư khư], nhất quyết không [1 buông].
+
+@ school-b19 | 초급 | 학교 | all
+en | A call to the teacher | "Hello, teacher. Minho [0 cannot come] today because he has a [1 fever]." | "Oh no. [0 Who is] [1 speaking]?" | "[0 This is] his [1 father]." | "Your voice [0 sounds very] [1 young]." | "[0 That is because] I eat a lot of [1 vegetables]."
+ko | 선생님께 건 전화 | "선생님, 민호가 [1 열]이 나서 오늘 [0 못 가요]." | "저런. [1 전화하신 분]은 [0 누구세요]?" | "[1 아빠] [0 되는 사람입니다]." | "목소리가 [0 아주] [1 어리게 들리네요]." | "[1 채소]를 [0 많이 먹어서 그래요]."
+ja | 先生への電話 | 「先生、ミンホは[1 熱]があるので今日は[0 行けません]。」 | 「あら大変。[1 お電話]は[0 どなたですか]？」 | 「ミンホの[1 父][0 でございます]。」 | 「お声が[0 ずいぶん][1 若いですね]。」 | 「[1 野菜]をたくさん食べている[0 からです]。」
+zh | 给老师打电话 | “老师，敏浩[1 发烧]了，今天[0 去不了]。” | “哎呀。[0 请问是哪位]在[1 打电话]？” | “[0 我是]他[1 爸爸]。” | “您的声音[0 听起来很][1 年轻]啊。” | “[0 那是因为]我[1 蔬菜]吃得多。”
+es | Llamada a la profe | «Profe, Minho [0 no puede ir] hoy porque tiene [1 fiebre]». | «Vaya. ¿[0 Con quién] [1 hablo]?» | «[0 Soy] su [1 padre]». | «[0 Suena usted muy] [1 joven]». | «[0 Es que] como mucha [1 verdura]».
+id | Menelepon guru | "Bu, Minho [0 tidak bisa masuk] hari ini karena [1 demam]." | "Aduh. [0 Dengan siapa] saya [1 bicara]?" | "[0 Ini] [1 ayahnya]." | "Suara Bapak [0 terdengar sangat] [1 muda]." | "[0 Itu karena] saya banyak makan [1 sayur]."
+vi | Gọi điện cho cô | "Thưa cô, Minho [1 sốt] nên hôm nay [0 không đi học được] ạ." | "Ôi. [0 Ai đang] [1 nói chuyện] đấy?" | "[0 Tôi là] [1 bố] cháu." | "Giọng anh [0 nghe] [1 trẻ] quá." | "[0 Đó là vì] tôi ăn nhiều [1 rau]."
+
+@ school-b20 | 초급 | 학교 | es
+en | The long holiday | It is the [0 first day after] the [1 holiday]. | My [1 bag] is [0 full of] new things. | I [0 cannot find] my [1 classroom]. | A small child [0 shows me] the [1 way]. | It is [0 a little] [1 embarrassing].
+ko | 긴 방학 뒤 | [1 방학]이 끝나고 [0 첫날]이에요. | [1 가방]에는 새 물건이 [0 가득해요]. | 제 [1 교실]을 [0 못 찾겠어요]. | 꼬마 아이가 [1 길]을 [0 알려 줘요]. | [0 조금] [1 창피해요].
+ja | 長い休みのあと | [1 休み]が終わって[0 最初の日]です。 | [1 かばん]は新しい物[0 でいっぱいです]。 | 自分の[1 教室]が[0 見つかりません]。 | 小さい子が[1 道]を[0 教えてくれます]。 | [0 ちょっと][1 恥ずかしいです]。
+zh | 长假之后 | 今天是[1 假期]结束后的[0 第一天]。 | 我的[1 书包]里[0 装满了]新东西。 | 我[0 找不到]自己的[1 教室]了。 | 一个小朋友[0 给我指]了[1 路]。 | 这[0 有点][1 丢人]。
+es | Después de las vacaciones | Es el [0 primer día después de] las [1 vacaciones]. | Mi [1 mochila] está [0 llena de] cosas nuevas. | [0 No encuentro] mi [1 aula]. | Un niño pequeño me [0 enseña] el [1 camino]. | Da [0 un poco de] [1 vergüenza].
+id | Setelah libur panjang | Ini [0 hari pertama setelah] [1 liburan]. | [1 Tas] saya [0 penuh dengan] barang baru. | Saya [0 tidak bisa menemukan] [1 kelas] saya. | Seorang anak kecil [0 menunjukkan] [1 jalannya]. | Rasanya [0 agak] [1 memalukan].
+vi | Sau kỳ nghỉ dài | Hôm nay là [0 ngày đầu tiên sau] [1 kỳ nghỉ]. | [1 Cặp] mình [0 đầy ắp] đồ mới. | Mình [0 không tìm ra] [1 lớp học] của mình. | Một em nhỏ [0 chỉ cho mình] [1 đường]. | Cũng [0 hơi] [1 ngượng].

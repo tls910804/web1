@@ -1,0 +1,89 @@
+@ home-b21 | 초급 | 집 | all
+en | The lights | You [0 left the light on] in the [1 bathroom] again. | Sorry, I [0 was in a hurry] this [1 morning]. | Please [0 turn it off] when you [1 go out]. | Okay. I will [0 put a note] on the [1 door]. | Good idea. That [0 will help] us both [1 remember].
+ko | 전등 | 너 또 [1 화장실] [0 불 켜 놓고 갔어]. | 미안, 오늘 [1 아침]에 [0 급했어]. | [1 나갈] 때는 [0 꼭 꺼 줘]. | 알았어. [1 문]에 [0 쪽지 붙여 둘게]. | 좋은 생각이야. 우리 둘 다 [1 기억하는] 데 [0 도움이 될 거야].
+ja | 電気 | また[1 お風呂場]の[0 電気がつけっぱなしだったよ]。 | ごめん、今[1 朝]は[0 急いでたんだ]。 | [1 出かける]ときは[0 消してね]。 | わかった。[1 ドア]に[0 メモを貼っておく]。 | いいね。二人とも[1 思い出す]のに[0 役立つよ]。
+zh | 灯 | 你又[0 忘了关][1 卫生间]的灯。 | 对不起，今天[1 早上][0 太赶了]。 | [1 出门]时请[0 把灯关掉]。 | 好的。我在[1 门]上[0 贴张条]。 | 好主意。这样[0 能帮]我俩[1 记住]。
+es | La luz | [0 Te has dejado la luz encendida] del [1 baño] otra vez. | Perdón, esta [1 mañana] [0 iba con prisa]. | [0 Apágala] cuando [1 salgas], por favor. | Vale. [0 Pondré una nota] en la [1 puerta]. | Buena idea. Así [0 nos ayudará] a [1 acordarnos].
+id | Lampu | Kamu [0 lupa mematikan lampu] [1 kamar mandi] lagi. | Maaf, tadi [1 pagi] aku [0 terburu-buru]. | Tolong [0 matikan] kalau kamu [1 pergi]. | Oke. Aku akan [0 tempel catatan] di [1 pintu]. | Ide bagus. Itu akan [0 membantu] kita berdua [1 ingat].
+vi | Cái đèn | Cậu lại [0 quên tắt đèn] [1 nhà tắm] rồi. | Xin lỗi, [1 sáng] nay mình [0 vội quá]. | Lúc [1 ra ngoài] thì [0 nhớ tắt] nhé. | Ừ. Để mình [0 dán mẩu giấy] lên [1 cửa]. | Ý hay đấy. Thế sẽ [0 giúp] cả hai [1 nhớ].
+
+@ home-b22 | 초급 | 집 | ko
+en | The dripping tap | Hello, the [1 tap] in my kitchen [0 is leaking]. | It [0 drips all night] into the [1 sink]. | Can you [0 come and check] it [1 today]? | I [0 can't come] until [1 five]. | That's fine. I [0 will wait] at [1 home].
+ko | 새는 수도꼭지 | 안녕하세요, 저희 부엌 [1 수도꼭지]가 [0 새요]. | [1 싱크대]로 [0 밤새 똑똑 떨어져요]. | [1 오늘] [0 와서 봐 주실 수 있어요]? | [1 다섯] 시까지는 [0 못 가요]. | 괜찮아요. [1 집]에서 [0 기다릴게요].
+ja | 蛇口の水漏れ | こんにちは、台所の[1 蛇口]が[0 漏れています]。 | [1 流し]に[0 一晩中ぽたぽた落ちます]。 | [1 今日][0 見に来てもらえますか]。 | [1 ５]時までは[0 行けません]。 | 大丈夫です。[1 家]で[0 待っています]。
+zh | 水龙头漏水 | 您好，我家厨房的[1 水龙头][0 漏水了]。 | [0 整夜滴滴答答]地滴进[1 水槽]。 | 您[1 今天]能[0 来看一下吗]？ | [1 五]点以前我[0 去不了]。 | 没关系，我在[1 家][0 等着]。
+es | El grifo que gotea | Hola, el [1 grifo] de mi cocina [0 pierde agua]. | [0 Gotea toda la noche] en el [1 fregadero]. | ¿Puede [0 venir a mirarlo] [1 hoy]? | [0 No puedo ir] hasta las [1 cinco]. | No pasa nada. [0 Esperaré] en [1 casa].
+id | Keran bocor | Halo, [1 keran] dapur saya [0 bocor]. | Airnya [0 menetes semalaman] ke [1 wastafel]. | Bisa [0 datang mengecek] [1 hari ini]? | Saya [0 tidak bisa datang] sebelum jam [1 lima]. | Tidak apa-apa. Saya [0 tunggu] di [1 rumah].
+vi | Vòi nước rỉ | Chào chú, [1 vòi nước] bếp nhà cháu [0 bị rỉ]. | Nước [0 nhỏ giọt suốt đêm] xuống [1 bồn rửa]. | [1 Hôm nay] chú [0 qua xem được không ạ]? | Trước [1 năm] giờ chú [0 chưa qua được]. | Không sao ạ. Cháu [0 đợi] ở [1 nhà].
+
+@ home-b23 | 초급 | 집 | ja
+en | Borrowing a ladder | Hi, I [0 live next door]. Do you have a [1 ladder]? | I [0 need to change] a [1 light bulb]. | Sure. It is [0 in the] [1 garage]. | [0 Be careful], it is a bit [1 old]. | Thank you. I will [0 bring it back] by [1 noon].
+ko | 사다리 빌리기 | 안녕하세요, [0 옆집 사는데요]. [1 사다리] 있으세요? | [1 전구]를 [0 갈아야 해서요]. | 그럼요. [1 차고] [0 안에 있어요]. | 좀 [1 낡았으니] [0 조심하세요]. | 감사합니다. [1 점심때]까지 [0 가져다 드릴게요].
+ja | はしごを借りる | こんにちは、[0 隣の者です]。[1 はしご]はありますか。 | [1 電球]を[0 替えないといけなくて]。 | いいですよ。[1 車庫]の[0 中にあります]。 | ちょっと[1 古い]ので[0 気をつけて]。 | ありがとうございます。[1 昼]までに[0 返します]。
+zh | 借梯子 | 您好，我[0 住隔壁]。您家有[1 梯子]吗？ | 我[0 得换]个[1 灯泡]。 | 有啊，[0 就在][1 车库]里。 | 有点[1 旧]了，[0 小心点]。 | 谢谢。我[1 中午]前[0 还回来]。
+es | Pedir una escalera | Hola, [0 vivo al lado]. ¿Tiene una [1 escalera]? | [0 Tengo que cambiar] una [1 bombilla]. | Claro. Está [0 dentro del] [1 garaje]. | [0 Ten cuidado], está un poco [1 vieja]. | Gracias. [0 Se la devuelvo] antes del [1 mediodía].
+id | Pinjam tangga | Halo, saya [0 tinggal di sebelah]. Punya [1 tangga]? | Saya [0 harus mengganti] [1 bola lampu]. | Ada. [0 Ada di dalam] [1 garasi]. | [0 Hati-hati], agak [1 tua]. | Terima kasih. [0 Saya kembalikan] sebelum [1 tengah hari].
+vi | Mượn thang | Chào bác, cháu [0 ở ngay bên cạnh]. Bác có [1 thang] không ạ? | Cháu [0 cần thay] cái [1 bóng đèn]. | Có chứ. [0 Để trong] [1 nhà xe] ấy. | [0 Cẩn thận nhé], nó hơi [1 cũ]. | Cháu cảm ơn. [1 Trưa] cháu [0 mang trả] ạ.
+
+@ home-b24 | 초급 | 집 | zh
+en | Fridge rules | We [0 share] one [1 fridge] in this flat. | [0 Put your name] on your [1 food]. | The top [1 shelf] [0 belongs to] Mei. | [0 Throw away] old [1 milk] on Fridays. | [0 Please ask] before you take an [1 egg].
+ko | 냉장고 규칙 | 우리 집은 [1 냉장고] 하나를 [0 같이 써요]. | 자기 [1 음식]에는 [0 이름을 써요]. | 맨 위 [1 칸]은 [0 메이 거예요]. | 오래된 [1 우유]는 금요일마다 [0 버려요]. | [1 달걀]을 가져가기 전에는 [0 꼭 물어봐요].
+ja | 冷蔵庫のルール | この部屋では一台の[1 冷蔵庫]を[0 一緒に使います]。 | 自分の[1 食べ物]には[0 名前を書きます]。 | 一番上の[1 段]は[0 メイの場所です]。 | 古い[1 牛乳]は金曜日に[0 捨てます]。 | [1 卵]を取る前は[0 聞いてください]。
+zh | 冰箱规矩 | 我们合租屋里[0 共用]一台[1 冰箱]。 | 自己的[1 食物]要[0 写上名字]。 | 最上面那[1 层][0 归小梅]。 | 过期的[1 牛奶]每周五[0 扔掉]。 | 拿[1 鸡蛋]前[0 请先问一声]。
+es | Normas de la nevera | En este piso [0 compartimos] una [1 nevera]. | [0 Pon tu nombre] en tu [1 comida]. | El [1 estante] de arriba [0 es de] Mei. | Los viernes [0 se tira] la [1 leche] vieja. | [0 Pregunta antes de] coger un [1 huevo].
+id | Aturan kulkas | Di rumah ini kami [0 berbagi] satu [1 kulkas]. | [0 Tulis namamu] di [1 makananmu]. | [1 Rak] paling atas [0 punya] Mei. | [1 Susu] basi [0 dibuang] tiap Jumat. | [0 Tanya dulu] sebelum mengambil [1 telur].
+vi | Nội quy tủ lạnh | Nhà mình [0 dùng chung] một cái [1 tủ lạnh]. | [0 Ghi tên] lên [1 đồ ăn] của mình. | [1 Ngăn] trên cùng [0 là của] Mei. | [1 Sữa] cũ thì thứ sáu [0 vứt đi]. | [0 Hỏi trước] khi lấy [1 trứng].
+
+@ home-b25 | 초급 | 집 | es
+en | A blocked sink | The water [0 will not go down] in the [1 sink]. | I [0 think] something is [1 stuck]. | [0 Try pouring] hot [1 water] into it. | Still nothing. Let's [0 call] a [1 plumber]. | Wait, I [0 found] my [1 ring] in the pipe!
+ko | 막힌 세면대 | [1 세면대] 물이 [0 안 내려가요]. | [0 아무래도] 뭐가 [1 낀] 것 같아요. | 뜨거운 [1 물]을 [0 부어 봐요]. | 그래도 안 돼요. [1 배관공]을 [0 불러요]. | 잠깐, 관에서 제 [1 반지]를 [0 찾았어요]!
+ja | 詰まった洗面台 | [1 洗面台]の水が[0 流れません]。 | 何か[1 詰まっている][0 と思います]。 | 熱い[1 お湯]を[0 流してみて]。 | まだだめ。[1 水道屋]を[0 呼びましょう]。 | 待って、管の中で[1 指輪]を[0 見つけた]！
+zh | 堵住的水池 | [1 水池]里的水[0 下不去]。 | 我[0 觉得]有东西[1 卡住]了。 | [0 倒点]热[1 水]试试。 | 还是不行。[0 叫]个[1 水管工]吧。 | 等等，我在管子里[0 找到了]我的[1 戒指]！
+es | El lavabo atascado | El agua [0 no baja] en el [1 lavabo]. | [0 Creo que] hay algo [1 atascado]. | [0 Prueba a echar] [1 agua] caliente. | Sigue igual. [0 Llamemos] a un [1 fontanero]. | ¡Espera, [0 he encontrado] mi [1 anillo] en la tubería!
+id | Wastafel mampet | Air di [1 wastafel] [0 tidak mau turun]. | [0 Kayaknya] ada yang [1 nyangkut]. | [0 Coba tuang] [1 air] panas. | Masih sama. Ayo [0 panggil] [1 tukang ledeng]. | Tunggu, aku [0 menemukan] [1 cincinku] di pipa!
+vi | Bồn rửa bị tắc | Nước trong [1 bồn rửa] [0 không chịu rút]. | [0 Mình nghĩ] có gì đó [1 mắc] trong đó. | [0 Thử đổ] [1 nước] nóng vào xem. | Vẫn vậy. [0 Gọi] [1 thợ ống nước] thôi. | Khoan, mình [0 tìm thấy] [1 nhẫn] của mình trong ống!
+
+@ home-b26 | 초급 | 집 | id
+en | Lost keys | I [0 can't find] my [1 house keys]. | Did you [0 look in] your coat [1 pocket]? | Yes, and [0 under] the [1 bed] too. | [0 When did you] last [1 use] them? | Oh! They are [0 still in] the [1 door].
+ko | 열쇠 어디 갔지 | [1 집 열쇠]를 [0 못 찾겠어]. | 코트 [1 주머니] [0 안은 봤어]? | 응, [1 침대] [0 밑]도 봤어. | 마지막으로 [1 쓴] 게 [0 언제야]? | 앗! [1 문]에 [0 그대로 꽂혀 있어].
+ja | 鍵はどこ | [1 家の鍵]が[0 見つからない]。 | コートの[1 ポケット]は[0 見た]？ | うん、[1 ベッド]の[0 下]も見た。 | 最後に[1 使った]のは[0 いつ]？ | あっ！[1 ドア]に[0 差したままだ]。
+zh | 钥匙呢 | 我[0 找不到]我的[1 家门钥匙]了。 | 你[0 看过]外套[1 口袋]了吗？ | 看了，[1 床][0 底下]也看了。 | 你最后一次[1 用]是[0 什么时候]？ | 啊！[0 还插在][1 门]上。
+es | Las llaves perdidas | [0 No encuentro] las [1 llaves de casa]. | ¿Has [0 mirado en] el [1 bolsillo] del abrigo? | Sí, y [0 debajo de] la [1 cama] también. | ¿[0 Cuándo] las [1 usaste] por última vez? | ¡Ay! Están [0 todavía en] la [1 puerta].
+id | Kunci hilang | Aku [0 tidak bisa menemukan] [1 kunci rumah]. | Sudah [0 cek di] [1 saku] jaket? | Sudah, di [0 bawah] [1 tempat tidur] juga. | [0 Kapan] terakhir kamu [1 pakai]? | Oh! [0 Masih menempel] di [1 pintu].
+vi | Mất chìa khóa | Mình [0 tìm không ra] [1 chìa khóa nhà]. | Cậu [0 xem trong] [1 túi] áo khoác chưa? | Rồi, cả [0 dưới] [1 giường] nữa. | Lần cuối cậu [1 dùng] là [0 lúc nào]? | Ơ! Nó [0 vẫn cắm] ở [1 cửa].
+
+@ home-b27 | 초급 | 집 | vi
+en | Where should the sofa go? | [0 Let's move] the sofa near the [1 window]. | But then the sun will [0 hit] the [1 TV]. | How about [0 against] that [1 wall]? | The [1 door] [0 won't open] there. | Fine. It [0 stays in] the [1 middle].
+ko | 소파는 어디에 | 소파를 [1 창문] 옆으로 [0 옮기자]. | 그럼 [1 텔레비전]에 햇빛이 [0 비치잖아]. | 저 [1 벽]에 [0 붙이면] 어때? | 거기면 [1 문]이 [0 안 열려]. | 알았어. [1 가운데]에 [0 그냥 두자].
+ja | ソファはどこに | ソファを[1 窓]のそばに[0 動かそう]。 | でもそれだと[1 テレビ]に日が[0 当たるよ]。 | あの[1 壁]に[0 寄せるのは]どう？ | そこだと[1 ドア]が[0 開かない]。 | わかった。[1 真ん中]に[0 置いておこう]。
+zh | 沙发放哪儿 | [0 咱们把]沙发挪到[1 窗户]边吧。 | 那太阳会[0 照到][1 电视]上。 | [0 靠着]那面[1 墙]怎么样？ | 放那儿[1 门][0 打不开]。 | 好吧，就[0 留在][1 中间]。
+es | ¿Dónde va el sofá? | [0 Pongamos] el sofá junto a la [1 ventana]. | Pero entonces el sol [0 dará en] la [1 tele]. | ¿Y si lo ponemos [0 contra] esa [1 pared]? | Ahí la [1 puerta] [0 no se abre]. | Vale. [0 Se queda en] el [1 medio].
+id | Sofa ditaruh di mana? | [0 Ayo pindahkan] sofanya ke dekat [1 jendela]. | Nanti [1 TV]-nya [0 kena] matahari. | Kalau [0 mepet] [1 tembok] itu? | Di situ [1 pintunya] [0 tidak bisa dibuka]. | Ya sudah. [0 Tetap di] [1 tengah].
+vi | Kê sofa ở đâu | [0 Mình chuyển] sofa ra cạnh [1 cửa sổ] đi. | Thế thì nắng [0 rọi vào] [1 tivi]. | Hay [0 kê sát] [1 tường] kia? | Chỗ đó [1 cửa] [0 không mở được]. | Thôi. Cứ [0 để ở] [1 giữa] vậy.
+
+@ home-b28 | 초급 | 집 | all
+en | Cold morning | The [1 heater] [0 does not start] today. | I [0 check] the [1 switch] first. | Then I [0 read] the small [1 manual]. | It says to [0 press] the red [1 button] twice. | Warm air [0 comes out], and I [1 smile].
+ko | 추운 아침 | 오늘 [1 난방기]가 [0 안 켜져요]. | 먼저 [1 스위치]를 [0 확인해요]. | 그다음 작은 [1 설명서]를 [0 읽어요]. | 빨간 [1 버튼]을 두 번 [0 누르라고] 되어 있어요. | 따뜻한 바람이 [0 나오고], 저는 [1 웃어요].
+ja | 寒い朝 | 今日は[1 暖房]が[0 つきません]。 | まず[1 スイッチ]を[0 確かめます]。 | それから小さな[1 説明書]を[0 読みます]。 | 赤い[1 ボタン]を２回[0 押すと]書いてあります。 | 温かい風が[0 出てきて]、[1 にっこり]します。
+zh | 寒冷的早晨 | 今天[1 暖气][0 打不开]。 | 我先[0 检查][1 开关]。 | 然后[0 看]那本小[1 说明书]。 | 上面说红[1 按钮]要[0 按]两下。 | 暖风[0 出来了]，我[1 笑了]。
+es | Una mañana fría | Hoy el [1 calefactor] [0 no arranca]. | Primero [0 reviso] el [1 interruptor]. | Luego [0 leo] el pequeño [1 manual]. | Dice que hay que [0 pulsar] dos veces el [1 botón] rojo. | [0 Sale] aire caliente y [1 sonrío].
+id | Pagi yang dingin | Hari ini [1 pemanasnya] [0 tidak mau menyala]. | Aku [0 cek] [1 sakelarnya] dulu. | Lalu aku [0 baca] [1 buku panduan] kecil. | Katanya [0 tekan] [1 tombol] merah dua kali. | Udara hangat [0 keluar], dan aku [1 tersenyum].
+vi | Sáng lạnh | Hôm nay [1 máy sưởi] [0 không chạy]. | Trước hết mình [0 kiểm tra] [1 công tắc]. | Rồi mình [0 đọc] cuốn [1 hướng dẫn] nhỏ. | Trong đó ghi [0 bấm] [1 nút] đỏ hai lần. | Hơi ấm [0 phả ra], mình [1 mỉm cười].
+
+@ home-b29 | 초급 | 집 | all
+en | A note about boxes | Please [0 flatten] every cardboard [1 box]. | [0 Take off] the [1 tape] first. | [0 Put them] next to the back [1 door]. | The truck [0 comes] on [1 Tuesday] morning. | Wet [1 paper] [0 does not count].
+ko | 상자 버리는 법 | 종이 [1 상자]는 전부 [0 납작하게 펴 주세요]. | 먼저 [1 테이프]를 [0 떼세요]. | [1 뒷문] 옆에 [0 두세요]. | 수거차는 [1 화요일] 아침에 [0 와요]. | 젖은 [1 종이]는 [0 안 돼요].
+ja | 段ボールの出し方 | [1 段ボール]はすべて[0 つぶしてください]。 | まず[1 テープ]を[0 はがします]。 | [1 裏口]の横に[0 置いてください]。 | 回収車は[1 火曜]の朝に[0 来ます]。 | ぬれた[1 紙]は[0 対象外です]。
+zh | 纸箱处理须知 | 请把每个纸[1 箱][0 压扁]。 | 先把[1 胶带][0 撕掉]。 | [0 放在][1 后门]旁边。 | 收运车[1 星期二]早上[0 来]。 | 湿的[1 纸][0 不收]。
+es | Aviso sobre cajas | Por favor, [0 aplasten] todas las [1 cajas] de cartón. | [0 Quiten] la [1 cinta] primero. | [0 Déjenlas] junto a la [1 puerta] trasera. | El camión [0 pasa] el [1 martes] por la mañana. | El [1 papel] mojado [0 no vale].
+id | Cara buang kardus | Tolong [0 gepengkan] semua [1 kardus]. | [0 Lepas] [1 selotipnya] dulu. | [0 Taruh] di samping [1 pintu] belakang. | Truk [0 datang] hari [1 Selasa] pagi. | [1 Kertas] basah [0 tidak diterima].
+vi | Lưu ý về thùng giấy | Vui lòng [0 đạp dẹp] mọi [1 thùng] giấy. | Nhớ [0 bóc] [1 băng dính] trước. | [0 Để] cạnh [1 cửa] sau. | Xe rác [0 đến] sáng [1 thứ ba]. | [1 Giấy] ướt thì [0 không nhận].
+
+@ home-b30 | 초급 | 집 | en
+en | Guest rules | [0 Make yourself at home] in our [1 house]. | You can [0 help yourself to] tea and [1 snacks]. | Clean [1 towels] are [0 in the] cupboard. | [0 Please take off] your [1 shoes] at the door. | [0 Wake me up] if you need [1 anything].
+ko | 손님을 위한 안내 | 우리 [1 집]에서는 [0 편하게 지내]. | 차랑 [1 간식]은 [0 마음껏 먹어]. | 깨끗한 [1 수건]은 수납장 [0 안에 있어]. | 현관에서 [1 신발]은 [0 벗어 줘]. | [1 뭐] 필요하면 [0 나 깨워].
+ja | お客さんへ | この[1 家]では[0 くつろいでね]。 | お茶と[1 お菓子]は[0 自由にどうぞ]。 | きれいな[1 タオル]は戸棚の[0 中にあります]。 | 玄関で[1 靴]を[0 脱いでください]。 | [1 何か]必要なら[0 起こしてね]。
+zh | 给客人的话 | 到我们[1 家]里，[0 别客气]。 | 茶和[1 零食][0 随便吃]。 | 干净的[1 毛巾][0 在柜子里]。 | 进门请[0 脱掉][1 鞋子]。 | 需要[1 什么]就[0 叫醒我]。
+es | Normas para invitados | [0 Siéntete como en casa] en nuestro [1 piso]. | [0 Sírvete] té y [1 picoteo]. | Las [1 toallas] limpias están [0 en el] armario. | [0 Quítate] los [1 zapatos] en la puerta. | [0 Despiértame] si necesitas [1 algo].
+id | Aturan untuk tamu | [0 Anggap saja rumah sendiri] di [1 rumah] kami. | [0 Silakan ambil sendiri] teh dan [1 camilan]. | [1 Handuk] bersih ada [0 di dalam] lemari. | [0 Tolong lepas] [1 sepatu] di pintu. | [0 Bangunkan aku] kalau butuh [1 sesuatu].
+vi | Dặn khách ở nhà | Đến [1 nhà] mình thì [0 cứ tự nhiên]. | Trà với [1 bánh kẹo] [0 cứ tự lấy] nhé. | [1 Khăn] sạch [0 để trong] tủ. | Vào cửa nhớ [0 cởi] [1 giày]. | Cần [1 gì] thì [0 gọi mình dậy].

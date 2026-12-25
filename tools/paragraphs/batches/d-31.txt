@@ -1,0 +1,89 @@
+@ love-b25 | 초급 | 연애 | all
+en | Happy anniversary | [0 Happy] one-year [1 anniversary]! | [0 I can't believe] it's been a [1 year]. | [0 I made] you a small [1 card]. | [0 Thank you for] always being [1 kind]. | [0 I love you] more every [1 day].
+ko | 1주년 축하해 | 우리 [1 1주년] [0 축하해]! | 벌써 [1 1년]이라니 [0 안 믿겨]. | 작은 [1 카드] [0 만들었어]. | 늘 [1 다정하게] [0 대해 줘서 고마워]. | [1 날]이 갈수록 [0 더 좋아해].
+ja | 一周年おめでとう | 一[1 周年]、[0 おめでとう]！ | もう[1 一年]なんて[0 信じられない]。 | 小さな[1 カード]を[0 作ったの]。 | いつも[1 優しく][0 してくれてありがとう]。 | [1 日]ごとに[0 もっと好きになる]。
+zh | 一周年快乐 | 一[1 周年][0 快乐]！ | [0 真不敢相信]已经一[1 年]了。 | 我给你[0 做了]张小[1 卡片]。 | [0 谢谢你]一直这么[1 好]。 | 我一[1 天][0 比一天更爱你]。
+es | Feliz aniversario | ¡[0 Feliz] primer [1 aniversario]! | [0 No me puedo creer] que ya haya pasado un [1 año]. | [0 Te he hecho] una [1 tarjetita]. | [0 Gracias por] ser siempre tan [1 bueno]. | [0 Te quiero] más cada [1 día].
+id | Selamat setahun | [0 Selamat] [1 ulang tahun] jadian yang pertama! | [0 Tidak menyangka] sudah satu [1 tahun]. | [0 Aku buatkan] [1 kartu] kecil untukmu. | [0 Terima kasih sudah] selalu [1 baik]. | [0 Aku makin sayang] setiap [1 hari].
+vi | Mừng một năm yêu | [0 Mừng] [1 kỷ niệm] một năm của mình! | [0 Không tin nổi] đã được một [1 năm]. | [0 Em làm tặng anh] tấm [1 thiệp] nhỏ. | [0 Cảm ơn anh đã] luôn [1 tốt] với em. | [1 Ngày] nào em [0 cũng yêu anh hơn].
+
+@ love-b26 | 초급 | 연애 | ko
+en | I missed your call | [0 Sorry I] missed your [1 call]. | [0 My phone] was in my [1 bag]. | [0 Is everything] [1 all right]? | [0 I just wanted] to hear your [1 voice]. | [0 Then let's] talk until you fall [1 asleep].
+ko | 전화를 못 받았어 | [1 전화] [0 못 받아서 미안해]. | [0 휴대폰이] [1 가방]에 있었어. | [1 별일] [0 없는 거지]? | 그냥 네 [1 목소리] [0 듣고 싶었어]. | [0 그럼] 네가 [1 잠들] 때까지 얘기하자.
+ja | 電話に出られなくて | [1 電話]に[0 出られなくてごめん]。 | [0 スマホが][1 かばん]の中だったの。 | [1 何か][0 あった]？ | ただ[1 声]が[0 聞きたかっただけ]。 | [0 じゃあ]、[1 眠る]まで話そう。
+zh | 没接到你电话 | [0 对不起]，没接到你[1 电话]。 | [0 手机]放在[1 包]里了。 | [1 没什么事][0 吧]？ | 就是[0 想听听]你的[1 声音]。 | [0 那我们]聊到你[1 睡着]为止。
+es | No vi tu llamada | [0 Perdona por] no ver tu [1 llamada]. | [0 El móvil] estaba en el [1 bolso]. | ¿[0 Está todo] [1 bien]? | [0 Solo quería] oír tu [1 voz]. | [0 Pues vamos a] hablar hasta que te [1 duermas].
+id | Teleponmu tak terangkat | [0 Maaf aku] tidak angkat [1 teleponmu]. | [0 HP-ku] ada di dalam [1 tas]. | [0 Semuanya] [1 baik-baik] saja? | [0 Cuma ingin] dengar [1 suaramu]. | [0 Kalau begitu] kita ngobrol sampai kamu [1 tidur].
+vi | Lỡ cuộc gọi | [0 Xin lỗi em] lỡ [1 cuộc gọi] của anh. | [0 Điện thoại] em để trong [1 túi]. | [0 Mọi chuyện] [1 ổn] chứ anh? | [0 Anh chỉ muốn] nghe [1 giọng] em. | [0 Vậy mình] nói chuyện đến khi anh [1 ngủ] nhé.
+
+@ love-b27 | 초급 | 연애 | en
+en | You seem quiet | [0 Did I do] something [1 wrong]? | [0 You've been] very [1 quiet] today. | [0 It's just that] you didn't notice my [1 haircut]. | [0 Oh no], it looks really [1 lovely]. | [0 Too late], you owe me [1 ice cream].
+ko | 왜 말이 없어? | 내가 뭐 [1 잘못]한 [0 거 있어]? | 오늘 [0 왜 이렇게] [1 조용해]? | 내 [1 머리] 자른 걸 [0 못 알아봤잖아]. | [0 앗], 정말 [1 예쁘다]. | [0 늦었어], [1 아이스크림] 사.
+ja | なんで黙ってるの | 私、何か[1 悪いこと][0 した]？ | 今日は[0 ずいぶん][1 静か]だね。 | [1 髪]を切ったのに[0 気づかないんだもん]。 | [0 しまった]、すごく[1 似合ってる]。 | [0 もう遅い]、[1 アイス]おごって。
+zh | 怎么不说话 | 是不是我[0 做]错[1 什么]了？ | 你今天[0 怎么这么][1 安静]？ | 我剪了[1 头发]你[0 都没发现]。 | [0 哎呀]，真的很[1 好看]。 | [0 晚了]，你欠我一个[1 冰淇淋]。
+es | Estás muy callada | ¿[0 He hecho] algo [1 mal]? | [0 Has estado] muy [1 callada] hoy. | [0 Es que] no has notado mi [1 corte de pelo]. | [0 Ay, no], te queda muy [1 bonito]. | [0 Demasiado tarde], me debes un [1 helado].
+id | Kok diam saja | [0 Aku ada] [1 salah], ya? | Hari ini [0 kamu kok] [1 diam] sekali? | [0 Habisnya] kamu tidak sadar [1 rambutku] dipotong. | [0 Aduh], [1 cantik] sekali lho. | [0 Sudah telat], kamu utang [1 es krim].
+vi | Sao im thế | Anh [0 làm gì] [1 sai] à? | Hôm nay [0 sao em] [1 ít nói] thế? | [0 Tại vì] anh không nhận ra [1 tóc] em mới cắt. | [0 Chết thật], trông [1 xinh] lắm mà. | [0 Muộn rồi], anh nợ em cây [1 kem].
+
+@ love-b28 | 초급 | 연애 | es
+en | The cold boyfriend | [0 You sound] like you have a [1 cold]. | [0 My throat] [1 hurts] a little. | [0 Have you taken] any [1 medicine]? | [0 Not yet], I'm too [1 lazy]. | [0 I'll bring] you some warm [1 soup].
+ko | 감기 걸린 남자친구 | 너 [1 감기] 걸린 [0 목소리야]. | [1 목]이 [0 좀 아파]. | [1 약]은 [0 먹었어]? | [0 아직], [1 귀찮아서]. | 따뜻한 [1 국] [0 가져다줄게].
+ja | 風邪の彼 | [1 風邪]ひいた[0 みたいな声だね]。 | [1 のど]が[0 ちょっと痛い]。 | [1 薬]は[0 飲んだ]？ | [0 まだ]、[1 面倒で]。 | 温かい[1 スープ][0 持っていくね]。
+zh | 男朋友感冒了 | [0 听你声音]像是[1 感冒]了。 | [0 嗓子]有点[1 疼]。 | [0 吃]过[1 药]了吗？ | [0 还没]，我[1 懒得]弄。 | [0 我给你送]点热[1 汤]过去。
+es | El novio resfriado | [0 Suenas] como si tuvieras un [1 resfriado]. | [0 La garganta] me [1 duele] un poco. | ¿[0 Te has tomado] alguna [1 medicina]? | [0 Todavía no], me da [1 pereza]. | [0 Te llevo] una [1 sopa] calentita.
+id | Pacar lagi pilek | [0 Suaramu kayak] lagi [1 flu]. | [0 Tenggorokanku] agak [1 sakit]. | [0 Sudah minum] [1 obat]? | [0 Belum], aku [1 malas]. | [0 Aku bawakan] [1 sup] hangat, ya.
+vi | Người yêu bị cảm | [0 Nghe giọng anh] như đang [1 cảm] ấy. | [0 Cổ họng anh] hơi [1 đau]. | Anh [0 uống] [1 thuốc] chưa? | [0 Chưa], anh [1 lười] quá. | [0 Để em mang] ít [1 canh] nóng qua.
+
+@ love-b29 | 초급 | 연애 | all
+en | Movie or walk | [0 What do you] want to do [1 tonight]? | [0 Anything is] fine with [1 me]. | [0 That's not] a real [1 answer]. | [0 Then how about] a walk by the [1 river]? | [0 Only if] you hold my [1 hand].
+ko | 오늘 뭐 하지 | [1 오늘 밤]에 [0 뭐 하고 싶어]? | [1 나]는 [0 아무거나 좋아]. | 그건 [1 대답]이 [0 아니지]. | [0 그럼] [1 강변] 산책 어때? | [1 손] [0 잡아 주면].
+ja | 今夜どうする | [1 今夜]、[0 何したい]？ | [1 私]は[0 何でもいい]よ。 | それは[1 答え]に[0 なってない]。 | [0 じゃあ][1 川沿い]を散歩するのは？ | [1 手]を[0 つないでくれるなら]。
+zh | 今晚干什么 | [1 今晚][0 想干什么]？ | [1 我]都[0 可以]。 | 这[0 可不算][1 回答]。 | [0 那]去[1 河边]走走怎么样？ | [0 除非]你牵我的[1 手]。
+es | ¿Plan para hoy? | ¿[0 Qué quieres] hacer [1 esta noche]? | A [1 mí] [0 me da igual]. | [0 Eso no es] una [1 respuesta]. | ¿[0 Qué tal] un paseo por el [1 río]? | [0 Solo si] me das la [1 mano].
+id | Nanti malam ngapain | [0 Mau ngapain] [1 nanti malam]? | [1 Aku] sih [0 apa saja boleh]. | [0 Itu bukan] [1 jawaban]. | [0 Kalau begitu] jalan di tepi [1 sungai], yuk? | [0 Asal] kamu pegang [1 tanganku].
+vi | Tối nay làm gì | [1 Tối nay] em [0 muốn làm gì]? | [1 Em] thì [0 gì cũng được]. | [0 Thế không phải là] [1 câu trả lời]. | [0 Vậy] đi dạo bờ [1 sông] nhé? | [0 Nếu] anh nắm [1 tay] em.
+
+@ love-b30 | 초급 | 연애 | ja
+en | The photo | [0 Can you] take a [1 photo] of me? | [0 Stand] a bit to the [1 left]. | [0 Did you] cut off my [1 feet]? | [0 Only a] little [1 bit]. | [0 Give me] the [1 camera], please.
+ko | 사진 좀 찍어 줘 | 나 [1 사진] 좀 [0 찍어 줄래]? | [1 왼쪽]으로 [0 조금만 서 봐]. | 내 [1 발] [0 잘랐어]? | [0 아주] [1 살짝]. | [1 카메라] [0 이리 줘].
+ja | 写真を撮って | [1 写真]、[0 撮ってくれる]？ | もう少し[1 左]に[0 立って]。 | 私の[1 足]、[0 切れてない]？ | [0 ほんの][1 少し]だけ。 | [1 カメラ][0 貸して]。
+zh | 帮我拍张照 | [0 能帮我]拍张[1 照]吗？ | 往[1 左][0 站一点]。 | 你是不是把我的[1 脚][0 切掉了]？ | [0 就]切了[1 一点点]。 | [0 把][1 相机]给我。
+es | La foto | ¿[0 Me puedes] hacer una [1 foto]? | [0 Ponte] un poco a la [1 izquierda]. | ¿[0 Me has] cortado los [1 pies]? | [0 Solo un] [1 poquito]. | [0 Dame] la [1 cámara], anda.
+id | Fotoin dong | [0 Bisa] [1 fotoin] aku? | [0 Berdiri] agak ke [1 kiri]. | [1 Kakiku] [0 kepotong], ya? | [0 Cuma] [1 sedikit] kok. | [0 Sini] [1 kameranya].
+vi | Chụp giúp tấm ảnh | [0 Anh chụp] giúp em tấm [1 ảnh] nhé? | [0 Đứng] nhích sang [1 trái]. | Anh [0 cắt mất] [1 chân] em à? | [0 Chỉ một] [1 tí] thôi. | [0 Đưa em] cái [1 máy ảnh] nào.
+
+@ love-b31 | 초급 | 연애 | zh
+en | One more time, please | [0 I really] [1 like] your laugh. | [0 What did you] just [1 say]? | [0 You heard] me the first [1 time]. | [0 The train] was too [1 loud]. | [0 I said] you are my favorite [1 person].
+ko | 한 번만 더 말해 줘 | 나는 네 웃음이 [0 정말] [1 좋아]. | [0 방금] 뭐라고 [1 했어]? | [1 처음]에 [0 들었잖아]. | [0 지하철이] 너무 [1 시끄러웠어]. | 네가 제일 좋은 [1 사람]이라고 [0 했어].
+ja | もう一度だけ聞かせて | あなたの笑い方、[0 本当に][1 好き]。 | [0 今]なんて[1 言った]の？ | [1 一回目]で[0 聞こえたでしょ]。 | [0 電車が]すごく[1 うるさくて]。 | 一番好きな[1 人]だって[0 言ったの]。
+zh | 再说一次嘛 | 我[0 真的很][1 喜欢]你笑的样子。 | 你[0 刚才][1 说]什么？ | 第一[1 遍]你[0 就听见了]。 | [0 地铁]太[1 吵]了。 | [0 我说]，你是我最喜欢的[1 人]。
+es | Repítemelo otra vez | [0 De verdad] me [1 gusta] tu risa. | ¿[0 Qué acabas de] [1 decir]? | [0 Me oíste] a la primera [1 vez]. | [0 El metro] hacía mucho [1 ruido]. | [0 He dicho] que eres mi [1 persona] favorita.
+id | Sekali lagi dong | [0 Aku benar-benar] [1 suka] tawamu. | [0 Tadi kamu] [1 bilang] apa? | [1 Pertama] kali [0 juga sudah dengar]. | [0 Keretanya] terlalu [1 berisik]. | [0 Aku bilang], kamu [1 orang] favoritku.
+vi | Nhắc lại lần nữa đi | [0 Em thật sự] [1 thích] tiếng cười của anh. | [0 Em vừa] [1 nói] gì cơ? | [1 Lần] đầu [0 anh nghe rồi mà]. | [0 Tàu điện] [1 ồn] quá. | [0 Em bảo] anh là [1 người] em thích nhất.
+
+@ love-b32 | 초급 | 연애 | vi
+en | Introducing my parents | [0 My mom wants] to [1 meet] you. | [0 I'm a bit] [1 nervous]. | [0 What should] I [1 wear]? | [0 Just wear] something [1 comfortable]. | [0 She will] love your [1 smile].
+ko | 엄마가 보자셔 | [0 우리 엄마가] 너 [1 보고 싶어 하셔]. | 나 [0 좀] [1 떨려]. | [1 뭐] [0 입고 가지]? | [1 편한] 걸로 [0 그냥 입어]. | 네 [1 웃는 얼굴]을 [0 좋아하실 거야].
+ja | 母に会ってほしい | [0 母があなたに][1 会いたい]って。 | [0 ちょっと][1 緊張する]。 | [1 何]を[0 着ていけばいい]？ | [1 楽な]服を[0 着ればいいよ]。 | あなたの[1 笑顔]を[0 きっと気に入るよ]。
+zh | 我妈想见你 | [0 我妈想][1 见见]你。 | 我[0 有点][1 紧张]。 | [0 我该][1 穿]什么？ | [0 穿]得[1 舒服]就行。 | [0 她会]喜欢你的[1 笑容]。
+es | Mi madre quiere verte | [0 Mi madre quiere] [1 conocerte]. | [0 Estoy un poco] [1 nervioso]. | ¿[0 Qué] me [1 pongo]? | [0 Ponte] algo [1 cómodo] y ya. | [0 Le va a] encantar tu [1 sonrisa].
+id | Mama mau ketemu | [0 Mamaku ingin] [1 ketemu] kamu. | [0 Aku agak] [1 gugup]. | [0 Sebaiknya] [1 pakai] apa? | [0 Pakai saja] yang [1 nyaman]. | [0 Dia pasti] suka [1 senyummu].
+vi | Mẹ muốn gặp | [0 Mẹ em muốn] [1 gặp] anh. | [0 Anh hơi] [1 run]. | [0 Anh nên] [1 mặc] gì đây? | [0 Cứ mặc] đồ [1 thoải mái]. | [0 Mẹ sẽ] thích [1 nụ cười] của anh.
+
+@ love-m25 | 중급 | 연애 | all
+en | Feeling left on read | [0 Can we talk about] something that's been on my [1 mind]? | [0 When you don't reply] for a whole day, I start to [1 worry]. | [0 I'm not asking you to] answer within a [1 minute]. | [0 A short message like] “busy, talk later” would be more than [1 enough]. | [0 I guess I just] need to know you're [1 thinking] of me. | [0 Does that sound] fair to [1 you]?
+ko | 답장 좀 해 줘 | 계속 [1 마음]에 있던 걸 [0 얘기해도 될까]? | 하루 종일 [0 답이 없으면] 난 [1 걱정]이 돼. | [1 1분] 안에 [0 답하라는 건 아니야]. | ‘바빠, 이따 연락할게’ [0 정도의 짧은 말]이면 [1 충분해]. | 네가 내 [1 생각]을 한다는 걸 [0 알고 싶은가 봐]. | [1 네] 생각엔 [0 괜찮은 것 같아]?
+ja | 返事がほしい | ずっと[1 気]になってたこと、[0 話してもいい]？ | 一日中[0 返事がないと]、[1 心配]になる。 | [1 一分]以内に返してと[0 言ってるわけじゃない]。 | 「忙しい、後でね」[0 くらいの一言]で[1 十分]。 | 私のことを[1 考えて]くれてると[0 知りたいだけかも]。 | [1 あなた]はこれで[0 いいと思う]？
+zh | 回我一下嘛 | 有件事一直在我[1 心]里，[0 能聊聊吗]？ | 你一整天[0 不回]，我就开始[1 担心]。 | [0 我不是要你]一[1 分钟]内回。 | [0 哪怕一句]“忙着，晚点说”就[1 够]了。 | [0 我大概只是]想知道你在[1 想]着我。 | [0 你觉得]这样公平吗，对[1 你]来说？
+es | Me dejas en visto | ¿[0 Podemos hablar de] algo que me ronda la [1 cabeza]? | [0 Cuando no contestas] en todo el día, empiezo a [1 preocuparme]. | [0 No te pido que] respondas en un [1 minuto]. | [0 Un mensajito tipo] “liado, luego hablamos” sería más que [1 suficiente]. | [0 Supongo que solo] necesito saber que [1 piensas] en mí. | ¿[0 Te parece] justo a [1 ti]?
+id | Balas dong | [0 Boleh kita bahas] sesuatu yang mengganjal di [1 pikiranku]? | [0 Kalau kamu tidak balas] seharian, aku mulai [1 khawatir]. | [0 Aku tidak minta] dibalas dalam satu [1 menit]. | [0 Pesan pendek seperti] “sibuk, nanti ya” sudah [1 cukup] sekali. | [0 Mungkin aku cuma] perlu tahu kamu [1 memikirkan] aku. | [0 Menurutmu] itu adil buat [1 kamu]?
+vi | Trả lời em đi | [0 Mình nói chuyện] điều cứ vướng trong [1 đầu] em được không? | [0 Khi anh không trả lời] cả ngày, em bắt đầu [1 lo]. | [0 Em đâu đòi anh] đáp trong một [1 phút]. | [0 Một tin ngắn kiểu] “đang bận, lát nói” là quá [1 đủ]. | [0 Chắc em chỉ] cần biết anh đang [1 nghĩ] đến em. | [0 Anh thấy] vậy có công bằng với [1 anh] không?
+
+@ love-m26 | 중급 | 연애 | ko
+en | The playlist of apologies | [0 I know I was] out of line when I mocked your [1 cooking]. | [0 You had spent] the whole afternoon on that [1 stew]. | [0 The worst part is] that it was actually pretty [1 good]. | [0 I was in a] bad mood because of my [1 boss]. | [0 Let me make it up to you] by doing the [1 dishes] all week. | [0 And maybe] you could teach me the [1 recipe]?
+ko | 요리 흉본 거 미안 | 네 [1 요리]를 놀린 건 [0 내가 선을 넘었어]. | 그 [1 찌개]에 오후를 [0 통째로 썼잖아]. | [0 제일 나쁜 건] 그게 사실 꽤 [1 맛있었다]는 거야. | [1 부장님] 때문에 [0 기분이 안 좋았어]. | 일주일 내내 [1 설거지]해서 [0 만회할게]. | [0 그리고 혹시] [1 만드는 법] 좀 가르쳐 줄래?
+ja | 料理をけなしてごめん | あなたの[1 料理]をからかったのは[0 言いすぎだった]。 | あの[1 煮込み]に午後を[0 丸ごと使ってくれたのに]。 | [0 最悪なのは]、実はかなり[1 おいしかった]こと。 | [1 上司]のせいで[0 機嫌が悪かったの]。 | 一週間[1 皿洗い]をして[0 埋め合わせさせて]。 | [0 それと]、[1 作り方]を教えてくれない？
+zh | 不该嫌你做饭 | 笑你[1 做饭]，[0 是我过分了]。 | 那锅[1 炖菜]你[0 花了]整整一下午。 | [0 最糟的是]，其实还挺[1 好吃]。 | 是因为[1 领导]，[0 我心情不好]。 | [0 让我补偿你]，这一周[1 碗]都我洗。 | [0 还有]，能教我[1 做法]吗？
+es | Perdón por tu guiso | [0 Sé que me pasé] cuando me burlé de tu [1 cocina]. | [0 Habías pasado] toda la tarde con ese [1 guiso]. | [0 Lo peor es] que en realidad estaba bastante [1 bueno]. | [0 Estaba de] mal humor por culpa de mi [1 jefe]. | [0 Déjame compensarte] fregando los [1 platos] toda la semana. | ¿[0 Y quizá] me enseñas la [1 receta]?
+id | Maaf soal masakanmu | [0 Aku tahu aku] keterlaluan waktu mengejek [1 masakanmu]. | [0 Kamu sudah] menghabiskan sesorean untuk [1 sup] itu. | [0 Parahnya], sebenarnya rasanya cukup [1 enak]. | [0 Suasana hatiku] jelek gara-gara [1 bosku]. | [0 Biar kutebus] dengan cuci [1 piring] seminggu penuh. | [0 Dan mungkin] kamu bisa ajari aku [1 resepnya]?
+vi | Xin lỗi vì chê món ăn | [0 Anh biết mình] quá lời khi trêu chuyện [1 bếp núc] của em. | [0 Em đã mất] cả buổi chiều cho nồi [1 canh] ấy. | [0 Tệ nhất là] thật ra nó khá [1 ngon]. | [0 Anh đang] bực vì [1 sếp]. | [0 Để anh chuộc lỗi] bằng việc rửa [1 bát] cả tuần. | [0 Với lại] em dạy anh [1 công thức] được không?

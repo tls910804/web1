@@ -1,0 +1,89 @@
+@ cafe-b31 | 초급 | 카페·식당 | all
+en | Another Spoon, Please | I [0 dropped my spoon] on the [1 floor]. | "[0 Could I get] a [1 new one]?" | The waiter [0 brought me] three [1 spoons]. | "[0 Just in case]," he [1 said]. | I [0 needed] all [1 three].
+ko | 숟가락 하나 더 주세요 | [1 바닥]에 [0 숟가락을 떨어뜨렸어요]. | "[1 새 것] [0 좀 주실 수 있어요]?" | 직원이 [1 숟가락]을 세 개 [0 갖다줬어요]. | "[0 혹시 모르니까요]," 하고 [1 말했어요]. | [1 세 개]가 [0 다 필요했어요].
+ja | スプーンをもう一本 | [1 床]に[0 スプーンを落としました]。 | 「[1 新しいの]を[0 もらえますか]。」 | 店員さんは[1 スプーン]を三本[0 持ってきました]。 | 「[0 念のためです]」と[1 言いました]。 | [1 三本]とも[0 必要でした]。
+zh | 再来一把勺子 | 我[0 把勺子掉在]了[1 地上]。 | “[0 能给我]一把[1 新的]吗？” | 服务员[0 给我拿来]三把[1 勺子]。 | 他[1 说]：“[0 以防万一]。” | [1 三把]我[0 全用上了]。
+es | Otra cuchara | [0 Se me cayó la cuchara] al [1 suelo]. | «¿[0 Me trae] una [1 nueva]?». | El camarero [0 me trajo] tres [1 cucharas]. | «[0 Por si acaso]», [1 dijo]. | [0 Necesité] las [1 tres].
+id | Minta Sendok Lagi | [0 Sendok saya jatuh] ke [1 lantai]. | "[0 Boleh minta] yang [1 baru]?" | Pelayan [0 membawakan saya] tiga [1 sendok]. | "[0 Buat jaga-jaga]," [1 katanya]. | [1 Ketiganya] ternyata [0 terpakai].
+vi | Cho xin cái thìa khác | Mình [0 làm rơi thìa] xuống [1 sàn]. | "[0 Cho em xin] cái [1 mới] được không ạ?" | Anh phục vụ [0 mang cho mình] ba cái [1 thìa]. | Anh [1 bảo]: "[0 Phòng hờ nhé]." | Mình [0 dùng hết] cả [1 ba].
+
+@ cafe-b32 | 초급 | 카페·식당 | ko
+en | Where Can I Charge? | My phone [0 was almost] [1 dead]. | "[0 Is there] an [1 outlet] here?" | The owner [0 pointed under] the [1 big table]. | I [0 sat on the floor] and [1 drank my coffee]. | Three [1 other people] [0 joined me].
+ko | 충전할 데 있어요? | 휴대폰이 [1 꺼지기] [0 직전이었어요]. | "여기 [1 콘센트] [0 있어요]?" | 사장님은 [1 큰 테이블] [0 밑을 가리켰어요]. | 저는 [0 바닥에 앉아] [1 커피를 마셨어요]. | [1 다른 사람] 셋이 [0 옆에 와서 앉았어요].
+ja | 充電できますか | 携帯の電池が[1 切れる][0 寸前でした]。 | 「[1 コンセント]は[0 ありますか]。」 | 店主は[1 大きなテーブル]の[0 下を指さしました]。 | 私は[0 床に座って][1 コーヒーを飲みました]。 | [1 ほかの人]が三人[0 仲間入りしました]。
+zh | 哪里能充电 | 我的手机[0 快要][1 没电了]。 | “这儿[0 有没有][1 插座]？” | 老板[0 指了指][1 大桌子]底下。 | 我[0 坐在地上][1 喝咖啡]。 | 又有三个[1 别的客人][0 也坐了过来]。
+es | ¿Dónde cargo? | Mi móvil [0 estaba casi] [1 sin batería]. | «¿[0 Hay algún] [1 enchufe]?». | El dueño [0 señaló debajo de] la [1 mesa grande]. | [0 Me senté en el suelo] a [1 tomarme el café]. | Otras tres [1 personas] [0 se me unieron].
+id | Bisa Isi Daya? | Ponsel saya [0 hampir] [1 mati]. | "[0 Ada] [1 colokan] di sini?" | Pemiliknya [0 menunjuk ke bawah] [1 meja besar]. | Saya [0 duduk di lantai] sambil [1 minum kopi]. | Tiga [1 orang lain] [0 ikut bergabung].
+vi | Sạc ở đâu ạ | Điện thoại mình [0 sắp] [1 sập nguồn]. | "Ở đây [0 có] [1 ổ cắm] không ạ?" | Chủ quán [0 chỉ xuống gầm] [1 cái bàn lớn]. | Mình [0 ngồi bệt xuống sàn] và [1 uống cà phê]. | Thêm ba [1 người khác] [0 nhập hội].
+
+@ cafe-b33 | 초급 | 카페·식당 | ja
+en | It Is Cold | My [1 soup] [0 was not warm] at all. | "[0 Could you heat it up]?" I [1 asked quietly]. | The cook [0 looked at] the [1 menu]. | "[0 It is supposed to be] [1 cold]," she said. | I [0 ate it] with a [1 very red face].
+ko | 식었어요 | 제 [1 수프]가 [0 하나도 안 따뜻했어요]. | "[0 데워 주실 수 있어요]?" 하고 [1 조용히 물었어요]. | 요리사는 [1 메뉴판]을 [0 쳐다봤어요]. | "[1 차갑게] [0 먹는 거예요]." | 저는 [1 새빨간 얼굴]로 [0 다 먹었어요].
+ja | 冷めています | 私の[1 スープ]は[0 まったく温かくありませんでした]。 | 「[0 温めてもらえますか]」と[1 小声で聞きました]。 | 料理人は[1 メニュー]を[0 見ました]。 | 「[1 冷たいまま][0 出す料理です]。」 | 私は[1 真っ赤な顔]で[0 食べました]。
+zh | 汤凉了 | 我的[1 汤][0 一点都不热]。 | 我[1 小声问]：“[0 能热一下吗]？” | 厨师[0 看了看][1 菜单]。 | 她说：“[0 这道菜本来就是][1 冷的]。” | 我[1 红着脸][0 把它喝完了]。
+es | Está fría | Mi [1 sopa] [0 no estaba caliente] en absoluto. | «¿[0 Me la puede calentar]?», [1 pregunté bajito]. | La cocinera [0 miró] el [1 menú]. | «[0 Se sirve] [1 fría]», dijo. | [0 Me la tomé] con la [1 cara muy roja].
+id | Sudah Dingin | [1 Sup] saya [0 sama sekali tidak hangat]. | "[0 Bisa dipanaskan]?" saya [1 bertanya pelan]. | Koki [0 melihat] [1 menunya]. | "[0 Memang disajikan] [1 dingin]," katanya. | Saya [0 menghabiskannya] dengan [1 muka merah padam].
+vi | Nguội rồi ạ | Bát [1 súp] của mình [0 chẳng ấm chút nào]. | Mình [1 hỏi nhỏ]: "[0 Hâm nóng giúp em được không ạ]?" | Cô đầu bếp [0 nhìn] [1 thực đơn]. | Cô bảo: "[0 Món này vốn ăn] [1 lạnh] mà." | Mình [1 đỏ bừng mặt] mà [0 ăn hết].
+
+@ cafe-b34 | 초급 | 카페·식당 | all
+en | I Am So Sorry | I [0 knocked over] my [1 water glass]. | The water [0 ran onto] a man's [1 newspaper]. | "[0 I am so sorry]," I [1 said twice]. | "[0 No problem], I was [1 only holding it]." | He [0 was fast] [1 asleep before].
+ko | 정말 죄송합니다 | [1 물컵]을 [0 엎었어요]. | 물이 어느 아저씨의 [1 신문]으로 [0 흘러갔어요]. | "[0 정말 죄송합니다]," 하고 [1 두 번 말했어요]. | "[0 괜찮아요], [1 들고만 있었어요]." | 아저씨는 [1 조금 전까지] [0 푹 주무셨거든요].
+ja | 本当にすみません | [1 水のコップ]を[0 倒しました]。 | 水が男性の[1 新聞]へ[0 流れました]。 | 「[0 本当にすみません]」と[1 二回言いました]。 | 「[0 大丈夫]、[1 持っていただけです]。」 | 彼は[1 さっきまで][0 ぐっすり寝ていました]。
+zh | 真对不起 | 我[0 打翻了][1 水杯]。 | 水[0 流到了]一位大叔的[1 报纸]上。 | 我[1 连说两遍]：“[0 真对不起]。” | “[0 没事]，我[1 只是拿着它]。” | 原来他[1 刚才]一直[0 睡得正香]。
+es | Lo siento muchísimo | [0 Tiré] mi [1 vaso de agua]. | El agua [0 corrió hasta] el [1 periódico] de un señor. | «[0 Lo siento muchísimo]», [1 dije dos veces]. | «[0 No pasa nada], [1 solo lo sostenía]». | [1 Hasta hace un momento] [0 dormía profundamente].
+id | Maaf Sekali | Saya [0 menumpahkan] [1 gelas air]. | Airnya [0 mengalir ke] [1 koran] seorang bapak. | "[0 Maaf sekali]," saya [1 ucapkan dua kali]. | "[0 Tidak apa-apa], cuma [1 saya pegang saja]." | [1 Tadi] ia [0 tertidur pulas].
+vi | Em xin lỗi ạ | Mình [0 làm đổ] [1 cốc nước]. | Nước [0 chảy sang] [1 tờ báo] của một chú. | Mình [1 nói hai lần]: "[0 Cháu xin lỗi ạ]." | "[0 Không sao], chú [1 cầm cho có thôi]." | Ra là [1 nãy giờ] chú [0 ngủ say sưa].
+
+@ cafe-b35 | 초급 | 카페·식당 | zh
+en | Which One Is Better? | "[0 Which is better], [1 beef or fish]?" | "[0 Both are good]," said the [1 waiter]. | "Which one [0 do you] [1 eat]?" | He [0 thought for] a [1 long time]. | "I [0 bring my] [1 own lunch]."
+ko | 뭐가 더 맛있어요? | "[1 소고기랑 생선] 중에 [0 뭐가 더 맛있어요]?" | [1 직원]이 "[0 둘 다 맛있어요]"라고 했어요. | "직원분은 [0 어느 걸] [1 드세요]?" | 직원은 [1 한참] [0 생각했어요]. | "저는 [1 도시락]을 [0 싸 와요]."
+ja | どちらがおいしいですか | 「[1 牛と魚]、[0 どちらがおいしいですか]。」 | [1 店員さん]は「[0 どちらもおいしいです]」と言いました。 | 「[0 あなたは]どちらを[1 食べますか]。」 | 彼は[1 長いこと][0 考えました]。 | 「[1 お弁当]を[0 持ってきています]。」
+zh | 哪个更好吃 | “[1 牛肉和鱼]，[0 哪个更好吃]？” | [1 服务员]说：“[0 都很好吃]。” | “那[0 您自己]平时[1 吃哪个]？” | 他[0 想了][1 好久]。 | “我[0 自己带][1 午饭]。”
+es | ¿Cuál está mejor? | «¿[0 Qué está mejor], [1 la carne o el pescado]?». | «[0 Las dos cosas]», dijo el [1 camarero]. | «¿Y [0 usted cuál] [1 come]?». | [0 Se lo pensó] un [1 buen rato]. | «Yo [0 me traigo] la [1 comida de casa]».
+id | Mana yang Lebih Enak? | "[0 Lebih enak mana], [1 sapi atau ikan]?" | "[0 Dua-duanya enak]," kata [1 pelayan]. | "Kalau [0 Mas sendiri] [1 makan yang mana]?" | Ia [0 berpikir] [1 lama sekali]. | "Saya [0 bawa] [1 bekal sendiri]."
+vi | Món nào ngon hơn | "[1 Bò hay cá], [0 món nào ngon hơn] ạ?" | [1 Anh phục vụ] đáp: "[0 Món nào cũng ngon]." | "Thế [0 anh thì] [1 ăn món nào]?" | Anh [0 nghĩ ngợi] [1 rất lâu]. | "Anh [0 tự mang] [1 cơm nhà]."
+
+@ cafe-b36 | 초급 | 카페·식당 | es
+en | One More Is Coming | "[0 We are waiting for] [1 one more] person." | "[0 May we order] [1 later]?" | We [0 drank water] for [1 an hour]. | Then my friend [0 sent] a [1 message]. | "I [0 am at] the [1 wrong restaurant]."
+ko | 한 명 더 올 거예요 | "[1 한 명] [0 더 올 거예요]." | "주문은 [1 이따가] [0 해도 될까요]?" | 우리는 [1 한 시간] 동안 [0 물만 마셨어요]. | 그때 친구가 [1 문자]를 [0 보냈어요]. | "나 [1 다른 식당]에 [0 와 있어]."
+ja | もう一人来ます | 「[1 あと一人][0 来ます]。」 | 「注文は[1 後で][0 いいですか]。」 | 私たちは[1 一時間][0 水を飲みました]。 | すると友達から[1 メッセージ]が[0 来ました]。 | 「[1 違う店]に[0 いる]。」
+zh | 还有一位 | “我们[0 还在等][1 一个人]。” | “可以[1 等一下][0 再点吗]？” | 我们[0 喝水]喝了[1 一个小时]。 | 这时朋友[0 发来]一条[1 消息]。 | “我[0 到了][1 别的餐厅]。”
+es | Falta una persona | «[0 Estamos esperando] a [1 alguien más]». | «¿[0 Podemos pedir] [1 luego]?». | [0 Bebimos agua] durante [1 una hora]. | Entonces mi amigo [0 envió] un [1 mensaje]. | «[0 Estoy en] el [1 restaurante equivocado]».
+id | Masih Ada Satu Lagi | "[0 Kami masih menunggu] [1 satu orang]." | "[0 Boleh pesan] [1 nanti]?" | Kami [0 minum air] selama [1 satu jam]. | Lalu teman saya [0 mengirim] [1 pesan]. | "Aku [0 ada di] [1 restoran yang salah]."
+vi | Còn một người nữa | "[0 Bọn em đang đợi] [1 một người] nữa ạ." | "[1 Lát nữa] [0 gọi món] được không ạ?" | Tụi mình [0 uống nước lọc] suốt [1 một tiếng]. | Rồi đứa bạn [0 gửi] [1 tin nhắn]. | "Tao [0 đang ở] [1 nhầm quán]."
+
+@ cafe-b37 | 초급 | 카페·식당 | id
+en | Can I Change My Order? | "[0 Can I change] my [1 order]?" | "[0 No] [1 noodles], rice please." | The cook [0 shouted from] the [1 kitchen]. | "The noodles [0 are already] [1 swimming]!" | "Then [0 I will take] [1 both]."
+ko | 주문 바꿔도 돼요? | "[1 주문] [0 바꿔도 돼요]?" | "[1 국수] [0 말고] 밥으로 주세요." | 요리사가 [1 주방]에서 [0 소리쳤어요]. | "국수는 [0 벌써] [1 헤엄치고 있어요]!" | "그럼 [1 둘 다] [0 먹을게요]."
+ja | 注文を変えてもいい？ | 「[1 注文]を[0 変えてもいいですか]。」 | 「[1 麺]は[0 やめて]、ご飯で。」 | 料理人が[1 厨房]から[0 叫びました]。 | 「麺は[0 もう][1 泳いでますよ]！」 | 「じゃあ[1 両方][0 いただきます]。」
+zh | 能改一下吗 | “[0 能改一下][1 点的东西]吗？” | “[1 面][0 不要了]，换米饭。” | 厨师在[1 厨房]里[0 喊]。 | “面[0 早就]在锅里[1 游泳了]！” | “那我[1 两个都][0 要了]。”
+es | ¿Puedo cambiar? | «¿[0 Puedo cambiar] mi [1 pedido]?». | «[0 Sin] [1 fideos], arroz, por favor». | El cocinero [0 gritó desde] la [1 cocina]. | «¡Los fideos [0 ya están] [1 nadando]!». | «Pues [0 me quedo con] [1 los dos]».
+id | Boleh Ganti Pesanan? | "[0 Boleh ganti] [1 pesanan]?" | "[0 Jangan] [1 mi], nasi saja." | Koki [0 berteriak dari] [1 dapur]. | "Minya [0 sudah telanjur] [1 berenang]!" | "Kalau begitu [0 saya ambil] [1 dua-duanya]."
+vi | Đổi món được không | "[0 Cho em đổi] [1 món] được không ạ?" | "[0 Thôi không ăn] [1 mì], cho em cơm." | Chú đầu bếp [0 gọi vọng từ] [1 trong bếp]. | "Mì [0 đang] [1 bơi trong nồi] rồi!" | "Thế thì em [0 lấy] [1 cả hai]."
+
+@ cafe-b38 | 초급 | 카페·식당 | vi
+en | A Bit Too Cold | The [1 air conditioner] [0 was very strong]. | "[0 Could you turn it] [1 down]?" | The man [0 gave me] a [1 blanket] instead. | Then he [0 gave] blankets to [1 everyone]. | The café [0 looked like] a [1 sleepover].
+ko | 좀 추워요 | [1 에어컨]이 [0 아주 셌어요]. | "[1 조금만] [0 줄여 주실래요]?" | 사장님은 대신 [1 담요]를 [0 주셨어요]. | 그러고는 [1 모든 손님]에게 담요를 [0 나눠 줬어요]. | 카페가 [1 합숙소] [0 같아졌어요].
+ja | ちょっと寒いです | [1 冷房]が[0 とても強かったです]。 | 「[1 少し][0 弱めてもらえますか]。」 | 店主は代わりに[1 毛布]を[0 くれました]。 | それから[1 全員]に毛布を[0 配りました]。 | カフェは[1 お泊まり会]のように[0 なりました]。
+zh | 有点冷 | [1 空调][0 开得很足]。 | “能[0 调小][1 一点]吗？” | 老板却[0 递给我]一条[1 毯子]。 | 接着他给[1 所有客人]都[0 发了]毯子。 | 咖啡馆[0 看上去像][1 集体宿舍]。
+es | Un poco de frío | El [1 aire acondicionado] [0 estaba muy fuerte]. | «¿[0 Podría bajarlo] [1 un poco]?». | El hombre [0 me dio] en su lugar una [1 manta]. | Luego [0 repartió] mantas a [1 todo el mundo]. | El café [0 parecía] una [1 fiesta de pijamas].
+id | Agak Kedinginan | [1 AC-nya] [0 kencang sekali]. | "[0 Bisa dikecilkan] [1 sedikit]?" | Bapak itu malah [0 memberi saya] [1 selimut]. | Lalu ia [0 membagikan] selimut ke [1 semua orang]. | Kafe itu [0 jadi mirip] [1 acara menginap].
+vi | Hơi lạnh ạ | [1 Máy lạnh] [0 mở mạnh quá]. | "[0 Chú vặn nhỏ] [1 một chút] được không ạ?" | Chú lại [0 đưa cho mình] cái [1 chăn]. | Rồi chú [0 phát] chăn cho [1 tất cả mọi người]. | Quán cà phê [0 trông như] [1 nhà ngủ tập thể].
+
+@ cafe-b39 | 초급 | 카페·식당 | all
+en | The Bill, Please | "[0 Could we have] the [1 bill]?" | The [1 old owner] [0 did not have] a computer. | He [0 counted] our [1 empty plates]. | My brother quietly [0 hid] [1 one plate]. | The owner [0 charged him] for [1 two].
+ko | 계산서 주세요 | "[1 계산서] [0 좀 주시겠어요]?" | [1 할아버지 사장님]은 컴퓨터가 [0 없었어요]. | 우리의 [1 빈 접시]를 [0 세셨어요]. | 동생이 몰래 [1 접시 하나]를 [0 숨겼어요]. | 사장님은 동생에게 [1 두 개] 값을 [0 받았어요].
+ja | お会計お願いします | 「[1 お会計]を[0 お願いできますか]。」 | [1 年配の店主]はパソコンを[0 持っていませんでした]。 | 私たちの[1 空いた皿]を[0 数えました]。 | 弟がこっそり[1 一枚]を[0 隠しました]。 | 店主は弟に[1 二枚分]を[0 請求しました]。
+zh | 麻烦结账 | “[0 麻烦给我们][1 结账]。” | [1 老店主][0 没有]电脑。 | 他[0 数了数]我们的[1 空盘子]。 | 弟弟悄悄[0 藏起了][1 一个盘子]。 | 店主[0 收了他][1 两个]的钱。
+es | La cuenta, por favor | «¿[0 Nos trae] la [1 cuenta]?». | El [1 dueño mayor] [0 no tenía] ordenador. | [0 Contó] nuestros [1 platos vacíos]. | Mi hermano [0 escondió] a escondidas [1 un plato]. | El dueño [0 le cobró] [1 dos].
+id | Minta Bonnya | "[0 Boleh minta] [1 bonnya]?" | [1 Kakek pemiliknya] [0 tidak punya] komputer. | Ia [0 menghitung] [1 piring kosong] kami. | Adik saya diam-diam [0 menyembunyikan] [1 satu piring]. | Pemiliknya [0 menagihnya] untuk [1 dua].
+vi | Tính tiền ạ | "[0 Cho cháu xin] [1 hóa đơn] ạ." | [1 Ông chủ già] [0 không có] máy tính. | Ông [0 đếm] [1 đĩa không] của tụi mình. | Em trai mình lén [0 giấu đi] [1 một cái đĩa]. | Ông [0 tính tiền nó] thành [1 hai cái].
+
+@ cafe-b40 | 초급 | 카페·식당 | all
+en | My Food Has Not Come | "[0 Excuse me], where is my [1 sandwich]?" | "It [0 is coming] [1 right away]." | I [0 waited] ten [1 more minutes]. | A dog [0 outside] was [1 eating a sandwich]. | The waiter [0 started making] a [1 new one].
+ko | 제 음식이 안 나왔어요 | "[0 저기요], 제 [1 샌드위치]는요?" | "[1 금방] [0 나와요]." | [1 십 분]을 [0 더 기다렸어요]. | [0 밖에서] 개가 [1 샌드위치를 먹고] 있었어요. | 직원이 [1 새 것]을 [0 만들기 시작했어요].
+ja | 料理がまだです | 「[0 すみません]、私の[1 サンドイッチ]は？」 | 「[1 すぐ][0 参ります]。」 | さらに[1 十分][0 待ちました]。 | [0 外で]犬が[1 サンドイッチを食べていました]。 | 店員さんは[1 新しいの]を[0 作り始めました]。
+zh | 我的还没上 | “[0 不好意思]，我的[1 三明治]呢？” | “[1 马上][0 就来]。” | 我又[0 等了][1 十分钟]。 | [0 门外]一只狗正在[1 吃三明治]。 | 服务员[0 开始做][1 新的]。
+es | Mi comida no llega | «[0 Perdone], ¿y mi [1 bocadillo]?». | «[1 Enseguida] [0 sale]». | [0 Esperé] [1 diez minutos más]. | [0 Fuera], un perro [1 se comía un bocadillo]. | El camarero [0 empezó a hacer] [1 otro].
+id | Pesanan Belum Datang | "[0 Permisi], [1 roti lapis] saya mana?" | "[1 Sebentar lagi] [0 datang]." | Saya [0 menunggu] [1 sepuluh menit lagi]. | [0 Di luar], seekor anjing sedang [1 makan roti lapis]. | Pelayan [0 mulai membuat] [1 yang baru].
+vi | Món em chưa ra | "[0 Anh ơi], [1 bánh mì] của em đâu ạ?" | "[1 Ra ngay] [0 đây em]." | Mình [0 đợi] thêm [1 mười phút]. | [0 Ngoài cửa], một chú chó đang [1 ăn bánh mì]. | Anh phục vụ [0 bắt đầu làm] [1 cái khác].

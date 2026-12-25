@@ -1,0 +1,89 @@
+@ plan-m21 | 중급 | 약속 | all
+en | Moving an interview | Good morning. I [0 am calling about] my [1 interview] on Wednesday. | Something [0 has come up] at [1 home]. | Would it be [0 at all possible] to [1 reschedule]? | We [0 have an opening] on [1 Friday] morning. | That would [0 suit me] [1 perfectly]. | Thank you for [0 being so] [1 understanding].
+ko | 면접 날짜 바꾸기 | 안녕하세요, 수요일 [1 면접] [0 때문에 전화드렸습니다]. | [1 집]에 [0 일이 생겨서요]. | [1 일정 변경]이 [0 혹시 가능할까요]? | [1 금요일] 오전에 [0 자리가 하나 있어요]. | 저에게는 [1 아주] [0 잘 맞습니다]. | [1 이해해] 주셔서 [0 정말] 감사합니다.
+ja | 面接の日程変更 | おはようございます。水曜日の[1 面接]の[0 件でお電話しました]。 | [1 家]で[0 急用ができまして]。 | [1 日程を変更する]ことは[0 可能でしょうか]。 | [1 金曜日]の午前に[0 空きがあります]。 | それなら[1 大変][0 都合がいいです]。 | [1 ご理解][0 いただき]ありがとうございます。
+zh | 改面试时间 | 早上好，我[0 打电话是为了]周三的[1 面试]。 | [1 家里][0 出了点事]。 | [0 不知是否可以][1 改个时间]？ | [1 周五]上午[0 有个空档]。 | 那对我[1 非常][0 合适]。 | 谢谢您[0 这么][1 体谅]。
+es | Cambiar una entrevista | Buenos días, [0 llamo por] mi [1 entrevista] del miércoles. | [0 Ha surgido algo] en [1 casa]. | ¿Sería [0 posible] [1 cambiar la fecha]? | [0 Tenemos un hueco] el [1 viernes] por la mañana. | Me [0 viene] [1 perfecto]. | Gracias por ser tan [1 comprensivos] [0 conmigo].
+id | Menjadwal ulang wawancara | Selamat pagi, saya [0 menelepon soal] [1 wawancara] hari Rabu. | [0 Ada urusan mendadak] di [1 rumah]. | [0 Apakah mungkin] [1 dijadwal ulang]? | [0 Ada slot kosong] hari [1 Jumat] pagi. | Itu [0 cocok] [1 sekali] untuk saya. | Terima kasih [0 sudah] [1 memaklumi].
+vi | Dời lịch phỏng vấn | Chào chị, em [0 gọi về] buổi [1 phỏng vấn] hôm thứ tư ạ. | [1 Nhà] em [0 có việc đột xuất]. | [0 Liệu có thể] [1 dời lịch] được không ạ? | Sáng [1 thứ sáu] [0 còn chỗ trống]. | Vậy thì [1 rất] [0 tiện cho em]. | Em cảm ơn chị [0 đã] [1 thông cảm].
+
+@ plan-m22 | 중급 | 약속 | ko
+en | Lend me your Saturday | I [0 am moving] at the end of the [1 month]. | Could you possibly [0 give me a hand] with the [1 boxes]? | I [0 should be able to], unless my [1 shift] changes. | There is no need to [0 lift anything] [1 heavy]. | I will [0 treat you to] [1 lunch] afterwards. | [0 Count me in], and send me the [1 address].
+ko | 토요일 하루만 빌려줘 | 이번 [1 달] 말에 [0 이사해]. | 혹시 [1 상자] 옮기는 거 [0 도와줄 수 있어]? | [1 근무]만 안 바뀌면 [0 갈 수 있을 거야]. | [1 무거운] 건 [0 안 들어도 돼]. | 끝나고 [1 점심] [0 살게]. | [0 나도 낄게]. [1 주소] 보내 줘.
+ja | 土曜日を一日貸して | [1 月]末に[0 引っ越すんだ]。 | [1 段ボール]運びを[0 手伝ってもらえないかな]。 | [1 シフト]が変わらなければ[0 行けるはず]。 | [1 重い]ものは[0 持たなくていいから]。 | 終わったら[1 昼ご飯]を[0 ごちそうする]。 | [0 参加するよ]。[1 住所]を送って。
+zh | 把你的周六借我 | 我[1 月]底[0 要搬家]。 | 能不能[0 帮我]搬搬[1 箱子]？ | 只要[1 排班]不变，[0 应该可以]。 | [1 重]东西[0 不用你搬]。 | 搬完我[0 请你]吃[1 午饭]。 | [0 算我一个]，把[1 地址]发给我。
+es | Préstame tu sábado | [0 Me mudo] a final de [1 mes]. | ¿Podrías [0 echarme una mano] con las [1 cajas]? | [0 Debería poder], salvo que me cambien el [1 turno]. | No hace falta que [0 cargues] nada [1 pesado]. | Después te [0 invito a] [1 comer]. | [0 Cuenta conmigo] y mándame la [1 dirección].
+id | Pinjami aku hari Sabtumu | Aku [0 mau pindah] akhir [1 bulan] ini. | Bisa [0 bantu aku] angkat [1 kardus]? | [0 Seharusnya bisa], kecuali [1 jadwal kerjaku] berubah. | Tidak perlu [0 angkat] yang [1 berat]. | Habis itu aku [0 traktir] [1 makan siang]. | [0 Aku ikut]. Kirim [1 alamatnya].
+vi | Cho mình mượn ngày thứ bảy | Cuối [1 tháng] này mình [0 chuyển nhà]. | Bạn [0 giúp mình một tay] bê [1 thùng] được không? | [1 Ca làm] không đổi thì [0 chắc là được]. | Không cần [0 khuân] đồ [1 nặng] đâu. | Xong mình [0 đãi] [1 bữa trưa]. | [0 Tính mình một suất]. Gửi [1 địa chỉ] đi.
+
+@ plan-m23 | 중급 | 약속 | ja
+en | Plan B for the hike | The forecast says there is a [0 chance of] [1 rain] on Saturday. | [0 Shall we call off] the [1 hike]? | Let's [0 decide on] Friday [1 night]. | If it is wet, we can [0 go to] the [1 market] instead. | Either way, [0 keep] the morning [1 free]. | [0 Sounds like] a [1 plan].
+ko | 등산의 차선책 | 예보에 토요일 [1 비] [0 올 수도 있대]. | [1 등산] [0 취소할까]? | 금요일 [1 밤]에 [0 정하자]. | 비가 오면 대신 [1 시장]에 [0 가면 돼]. | 어느 쪽이든 오전은 [1 비워] [0 둬]. | [1 계획] [0 괜찮네].
+ja | 山登りの代案 | 予報では、土曜日は[1 雨]の[0 可能性があるって]。 | [1 山登り]は[0 中止する]？ | 金曜の[1 夜]に[0 決めよう]。 | 雨なら代わりに[1 市場]に[0 行けばいい]。 | どちらにしても午前は[1 空けて][0 おいて]。 | いい[1 案]だ[0 ね]。
+zh | 爬山的备选方案 | 预报说星期六[0 有可能]下[1 雨]。 | 要不要[0 取消][1 爬山]？ | 星期五[1 晚上]再[0 定]吧。 | 要是下雨，可以改[0 去][1 市场]。 | 不管怎样，上午都[0 留][1 出来]。 | [0 听起来]是个好[1 主意]。
+es | Plan B para la excursión | El pronóstico dice que hay [0 riesgo de] [1 lluvia] el sábado. | ¿[0 Suspendemos] la [1 excursión]? | [0 Decidámoslo] el viernes por la [1 noche]. | Si llueve, podemos [0 ir al] [1 mercado]. | En cualquier caso, [0 deja] la mañana [1 libre]. | [0 Me parece] un buen [1 plan].
+id | Rencana cadangan mendaki | Ramalan bilang ada [0 kemungkinan] [1 hujan] hari Sabtu. | Kita [0 batalkan] [1 pendakiannya]? | Kita [0 putuskan] Jumat [1 malam] saja. | Kalau hujan, kita bisa [0 pergi ke] [1 pasar]. | Yang jelas, [0 biarkan] paginya [1 kosong]. | [0 Kedengarannya] [1 oke].
+vi | Phương án hai khi leo núi | Dự báo nói thứ bảy [0 có khả năng] [1 mưa]. | Mình [0 hủy] buổi [1 leo núi] nhé? | [1 Tối] thứ sáu hẵng [0 quyết]. | Nếu mưa thì [0 đi] [1 chợ] thay cũng được. | Đằng nào cũng [0 để] buổi sáng [1 trống] nhé. | [1 Phương án] [0 nghe được đấy].
+
+@ plan-m24 | 중급 | 약속 | zh
+en | A surprise farewell | Nina is [0 leaving for] Canada at the end of [1 June]. | We want to [0 throw her] a surprise [1 party]. | Whatever you do, don't [0 let it slip] [1 beforehand]. | I will [0 lure her out] with talk of a quiet [1 coffee]. | Can you [0 be in charge of] the [1 photos]? | Everyone should [0 be in place] by [1 six] sharp.
+ko | 깜짝 송별회 | 니나가 [1 6월] 말에 [0 캐나다로 떠나]. | 깜짝 [1 파티]를 [0 열어 주려고 해]. | 무슨 일이 있어도 [1 미리] [0 흘리지 마]. | 조용히 [1 커피] 마시자며 내가 [0 불러낼게]. | [1 사진]은 네가 [0 맡아 줄래]? | 모두 [1 여섯] 시 정각까지 [0 자리 잡아야 해].
+ja | サプライズ送別会 | ニーナは[1 ６月]末に[0 カナダへ旅立つ]。 | サプライズ[1 パーティー]を[0 開いてあげたい]。 | 何があっても[1 事前に][0 口を滑らせないで]。 | 静かに[1 コーヒー]でもと言って[0 連れ出すね]。 | [1 写真]は[0 任せていい]？ | 全員、[1 ６]時きっかりまでに[0 配置について]。
+zh | 惊喜送别会 | 妮娜[1 六月]底就[0 要去]加拿大了。 | 我们想[0 给她办]个惊喜[1 派对]。 | 无论如何别[1 提前][0 说漏嘴]。 | 我就说安静地喝杯[1 咖啡]，把她[0 约出来]。 | [1 照片]能[0 交给你]吗？ | 大家要在[1 六]点整前[0 就位]。
+es | Despedida sorpresa | Nina [0 se marcha a] Canadá a finales de [1 junio]. | Queremos [0 montarle] una [1 fiesta] sorpresa. | Sobre todo, no [0 se te escape] [1 antes]. | [0 La sacaré] con la excusa de un [1 café] tranquilo. | ¿Puedes [0 encargarte de] las [1 fotos]? | Todo el mundo debe [0 estar en su sitio] a las [1 seis] en punto.
+id | Pesta perpisahan kejutan | Nina [0 akan berangkat ke] Kanada akhir [1 Juni]. | Kita mau [0 mengadakan] [1 pesta] kejutan untuknya. | Apa pun yang terjadi, jangan [0 keceplosan] [1 sebelumnya]. | Aku akan [0 memancingnya keluar] dengan ajakan [1 ngopi] santai. | Bisa [0 pegang urusan] [1 foto]? | Semua harus [0 siap di tempat] jam [1 enam] tepat.
+vi | Tiệc chia tay bất ngờ | Cuối [1 tháng sáu] Nina [0 lên đường đi] Canada. | Tụi mình muốn [0 tổ chức] một [1 bữa tiệc] bất ngờ. | Làm gì thì làm, đừng [0 lỡ miệng] [1 trước]. | Mình sẽ rủ đi [1 cà phê] cho yên tĩnh để [0 dụ ra ngoài]. | Bạn [0 lo phần] [1 ảnh] được không? | Mọi người phải [0 vào vị trí] đúng [1 sáu] giờ.
+
+@ plan-m25 | 중급 | 약속 | es
+en | A road trip budget | Before we book the [1 car], let's [0 agree on] a few things. | We will [0 take turns] at the [1 wheel]. | Fuel gets [0 split] three [1 ways]. | Whoever sits in front [0 is in charge of] the [1 music]. | If anyone gets [1 tired], we [0 pull over], no arguing. | [0 Does that sound] [1 fair]?
+ko | 자동차 여행 규칙 | [1 차]를 빌리기 전에 몇 가지 [0 정해 두자]. | [1 운전]은 [0 돌아가면서] 해. | [1 기름값]은 셋이 [0 나누고]. | 앞자리에 앉은 사람이 [1 음악]을 [0 책임지기]. | 누구든 [1 피곤하면] 따지지 말고 [0 차를 세우는 거야]. | 이 정도면 [1 공평한] [0 것 같아]?
+ja | ドライブ旅行の約束 | [1 車]を借りる前に、いくつか[0 決めておこう]。 | [1 運転]は[0 交代で]する。 | [1 ガソリン代]は３人で[0 割る]。 | 助手席の人が[1 音楽]の[0 担当]。 | 誰かが[1 疲れたら]、文句なしで[0 車を止める]。 | これで[1 公平][0 かな]？
+zh | 自驾游约定 | 租[1 车]之前，咱们先[0 说定]几件事。 | [1 开车][0 轮流]来。 | [1 油钱]三个人[0 平摊]。 | 坐副驾的[0 负责]放[1 音乐]。 | 谁要是[1 累了]，就[0 靠边停车]，不许争。 | 这样[0 算]不算[1 公平]？
+es | Reglas del viaje en coche | Antes de reservar el [1 coche], [0 pongámonos de acuerdo en] algo. | [0 Nos turnaremos] al [1 volante]. | La gasolina se [0 divide] entre [1 tres]. | Quien vaya delante [0 se encarga de] la [1 música]. | Si alguien se [1 cansa], [0 paramos a un lado], sin discutir. | ¿[0 Os parece] [1 justo]?
+id | Aturan jalan-jalan naik mobil | Sebelum memesan [1 mobil], ayo [0 sepakati] beberapa hal. | Kita [0 bergantian] pegang [1 setir]. | Bensin [0 dibagi] [1 tiga]. | Yang duduk di depan [0 bertugas mengurus] [1 musik]. | Kalau ada yang [1 capek], kita [0 menepi], tanpa debat. | [0 Menurut kalian] [1 adil] tidak?
+vi | Luật đi đường dài | Trước khi thuê [1 xe], mình [0 thống nhất] vài điều nhé. | Tụi mình [0 thay nhau] cầm [1 lái]. | Tiền xăng [0 chia] làm [1 ba]. | Ai ngồi ghế trước thì [0 phụ trách] mở [1 nhạc]. | Có người [1 mệt] là [0 tấp vào lề], khỏi cãi. | [0 Thế có] [1 công bằng] không?
+
+@ plan-m26 | 중급 | 약속 | id
+en | A group booking | I [0 am calling to confirm] our booking for [1 twelve]. | Two people have [0 dropped out] since [1 last week]. | Is it [0 all right] to [1 lower] the number? | Also, one guest [0 is allergic to] [1 peanuts]. | We will [0 make a note] and tell the [1 chef]. | If anything changes, please [0 give us a call] by [1 noon].
+ko | 단체 예약 확인 | [1 열두] 명 예약을 [0 확인하려고 전화드렸어요]. | [1 지난주]보다 두 명이 [0 빠졌거든요]. | 인원을 [1 줄여도] [0 괜찮을까요]? | 그리고 한 분은 [1 땅콩] [0 알레르기가 있어요]. | [0 적어 두고] [1 주방장]님께 전해 드릴게요. | 변동이 있으면 [1 정오]까지 [0 전화 주세요].
+ja | 団体予約の確認 | [1 １２]名の予約を[0 確認したくてお電話しました]。 | [1 先週]から２人[0 抜けました]。 | 人数を[1 減らしても][0 大丈夫ですか]。 | それから、一人は[1 ピーナッツ][0 アレルギーがあります]。 | [0 控えておいて][1 料理長]に伝えます。 | 変更があれば、[1 正午]までに[0 お電話ください]。
+zh | 确认团体预订 | 我[0 打电话确认]一下[1 十二]人的预订。 | [1 上周]以后有两个人[0 退出了]。 | 把人数[1 减一减][0 可以吗]？ | 另外，有位客人[1 花生][0 过敏]。 | 我们会[0 记下来]并告诉[1 主厨]。 | 若有变动，请在[1 中午]前[0 打个电话]。
+es | Confirmar una reserva de grupo | [0 Llamo para confirmar] nuestra reserva de [1 doce]. | Dos personas se han [0 caído] desde la [1 semana pasada]. | ¿[0 Está bien] [1 reducir] el número? | Además, alguien [0 es alérgico a] los [1 cacahuetes]. | [0 Tomamos nota] y avisamos al [1 cocinero]. | Si algo cambia, [0 llámenos] antes del [1 mediodía].
+id | Konfirmasi pesanan rombongan | Saya [0 menelepon untuk memastikan] pesanan kami untuk [1 dua belas] orang. | Dua orang [0 batal ikut] sejak [1 minggu lalu]. | [0 Tidak apa-apa] kalau jumlahnya [1 dikurangi]? | Lalu, satu tamu [0 alergi] [1 kacang]. | Kami [0 catat] dan sampaikan ke [1 koki]. | Kalau ada perubahan, [0 telepon kami] sebelum [1 tengah hari].
+vi | Xác nhận đặt bàn đông người | Mình [0 gọi để xác nhận] bàn đã đặt cho [1 mười hai] người. | Từ [1 tuần trước] đã có hai người [0 rút]. | Mình [1 giảm] số người [0 được không]? | Thêm nữa, có một khách [0 bị dị ứng] [1 đậu phộng]. | Bên em [0 ghi lại] và báo [1 bếp trưởng] ạ. | Có gì thay đổi, chị [0 gọi cho em] trước [1 trưa] nhé.
+
+@ plan-m27 | 중급 | 약속 | vi
+en | A play date | Would Leo like to [0 come over] on [1 Saturday]? | He [0 would love to]. What [1 time] suits you? | Any time after lunch [0 is fine by] [1 us]. | I can [0 drop him off] around [1 two]. | Is there anything he [0 is not allowed to] [1 eat]? | Just sweets [0 close to] [1 dinner], please.
+ko | 아이들 놀이 약속 | 레오가 [1 토요일]에 [0 놀러 올래요]? | [0 엄청 좋아할 거예요]. [1 몇 시]가 편하세요? | 점심 뒤면 [1 저희는] [0 언제든 괜찮아요]. | [1 두] 시쯤 [0 데려다줄게요]. | 아이가 [1 먹으면] [0 안 되는] 게 있나요? | [1 저녁] [0 가까이에] 단것만 빼 주세요.
+ja | 子どもの遊ぶ約束 | レオくん、[1 土曜日]に[0 遊びに来ませんか]。 | [0 大喜びします]。[1 何時]がいいですか。 | 昼食後なら[1 うちは][0 いつでもかまいません]。 | [1 ２]時ごろ[0 送っていきます]。 | [1 食べると][0 いけない]ものはありますか。 | [1 夕食][0 前の]甘い物だけ控えてください。
+zh | 约孩子玩 | 利奥[1 星期六]想不想[0 来我家玩]？ | 他[0 肯定乐意]。您[1 几点]方便？ | 午饭后[1 我们][0 随时都行]。 | 我[1 两]点左右[0 送他过去]。 | 有什么他[0 不能][1 吃]的吗？ | 就是[0 临近][1 晚饭]别给甜食。
+es | Quedar para jugar | ¿Le gustaría a Leo [0 venir a casa] el [1 sábado]? | [0 Le encantaría]. ¿A qué [1 hora] os viene bien? | Después de comer, a [1 nosotros] [0 nos da igual]. | [0 Lo dejo allí] sobre las [1 dos]. | ¿Hay algo que [0 no pueda] [1 comer]? | Solo dulces no [0 cerca de] la [1 cena], por favor.
+id | Janji main anak | Leo mau [0 main ke rumah] hari [1 Sabtu]? | Dia [0 pasti senang]. [1 Jam] berapa yang enak? | Setelah makan siang, [1 kami] [0 kapan saja bisa]. | Aku [0 antar dia] sekitar jam [1 dua]. | Ada yang [0 tidak boleh] dia [1 makan]? | Cuma jangan yang manis [0 menjelang] [1 makan malam].
+vi | Hẹn cho bọn trẻ chơi | Leo có muốn [1 thứ bảy] [0 sang nhà chơi] không? | Cháu [0 thích mê ấy]. Mấy [1 giờ] thì tiện chị? | Sau bữa trưa thì [1 nhà mình] [0 lúc nào cũng được]. | Tầm [1 hai] giờ mình [0 đưa cháu sang]. | Có món gì cháu [0 không được] [1 ăn] không? | Chỉ đừng cho đồ ngọt [0 sát] giờ [1 cơm tối] nhé.
+
+@ plan-m28 | 중급 | 약속 | all
+en | Double booking | We [0 booked the court] for [1 seven]. | So did we. There [0 must be] some [1 mistake]. | The man at the desk [0 looks up] the [1 schedule]. | It [0 turns out] the system [1 saved] both. | [0 Why don't we] play [1 doubles] together? | [0 Fine by me], as long as you go [1 easy].
+ko | 겹친 코트 예약 | 저희가 [1 일곱] 시 [0 코트를 예약했는데요]. | 저희도요. 뭔가 [1 착오]가 [0 있나 봐요]. | 직원이 [1 예약표]를 [0 찾아봐요]. | [0 알고 보니] 시스템이 둘 다 [1 저장했대요]. | 같이 [1 복식] [0 치는 건 어때요]? | [1 살살] 하신다면 [0 저야 좋죠].
+ja | コートの二重予約 | [1 ７]時の[0 コートを予約したんですが]。 | こちらもです。何かの[1 間違い][0 に違いありません]。 | 受付の人が[1 予定表]を[0 調べます]。 | [0 結局]、システムが両方[1 保存していました]。 | 一緒に[1 ダブルス]を[0 しませんか]。 | [1 手加減]してくれるなら[0 いいですよ]。
+zh | 场地订重了 | 我们[0 订了]七点的[1 场地]。 | 我们也是。[0 肯定是]哪里[1 弄错]了。 | 前台[0 查了查][1 预订表]。 | [0 原来]系统把两个都[1 存]了。 | [0 不如]我们一起打[1 双打]？ | 只要你们手下[1 留情]，[0 我没意见]。
+es | Reserva duplicada | [0 Reservamos la pista] para las [1 siete]. | Nosotros también. [0 Debe de haber] algún [1 error]. | El de recepción [0 consulta] el [1 horario]. | [0 Resulta que] el sistema [1 guardó] las dos. | ¿[0 Y si] jugamos un [1 dobles] juntos? | [0 Por mí bien], mientras no seáis muy [1 duros].
+id | Lapangan terpesan ganda | Kami [0 sudah pesan lapangan] jam [1 tujuh]. | Kami juga. [0 Pasti ada] [1 kekeliruan]. | Petugas meja [0 mengecek] [1 jadwal]. | [0 Ternyata] sistem [1 menyimpan] dua-duanya. | [0 Bagaimana kalau] kita main [1 ganda] bareng? | [0 Aku setuju], asal mainnya [1 santai].
+vi | Đặt trùng sân | Tụi mình [0 đã đặt sân] lúc [1 bảy] giờ. | Bên này cũng vậy. [0 Chắc có] [1 nhầm lẫn] gì rồi. | Anh trực quầy [0 tra] [1 lịch]. | [0 Hóa ra] hệ thống [1 lưu] cả hai. | [0 Hay là mình] đánh [1 đôi] chung? | [0 Được thôi], miễn là bạn [1 nhẹ tay].
+
+@ plan-m29 | 중급 | 약속 | all
+en | Taking a rain check | I [0 was really looking forward to] our [1 dinner]. | Unfortunately, I [0 have to work] [1 late]. | Could [1 we] [0 take a rain check]? | Of course. Don't [0 push yourself] too [1 hard]. | How does the [0 week after] [1 next] look? | [0 Pencil me in], and I will [1 confirm].
+ko | 다음으로 미루기 | 우리 [1 저녁] [0 정말 기대했는데]. | 아쉽게도 [1 늦게]까지 [0 일해야 해]. | [1 우리] [0 다음 기회로 미뤄도 될까]? | 물론이지. 너무 [1 무리] [0 하지 마]. | [1 다다음] [0 주는 어때]? | [0 일단 적어 둬]. 내가 [1 확정해] 줄게.
+ja | また今度に | 私たちの[1 夕食]、[0 本当に楽しみにしてた]んだけど。 | 残念ながら[1 遅く]まで[0 働かないといけない]。 | [1 私たち]、[0 また今度にしてもいい]？ | もちろん。あまり[1 無理][0 しないで]ね。 | [1 再来週]あたりは[0 どう]？ | [0 仮で入れておいて]。[1 確定]するから。
+zh | 改天再约 | 我[0 一直很期待]咱们那顿[1 晚饭]。 | 可惜我[0 得加班]到很[1 晚]。 | [1 咱们]能[0 改天再约]吗？ | 当然。别[0 把自己]逼得太[1 狠]。 | [1 下下][0 周怎么样]？ | [0 先帮我记上]，我再[1 确认]。
+es | Dejarlo para otro día | [0 Tenía muchas ganas de] nuestra [1 cena]. | Por desgracia, [0 tengo que trabajar] hasta [1 tarde]. | ¿[1 Podemos] [0 dejarlo para otro día]? | Claro. No [0 te exijas] [1 demasiado]. | ¿Qué tal la [0 semana] [1 después] de la que viene? | [0 Apúntame] y luego lo [1 confirmo].
+id | Diundur dulu | Aku [0 sangat menantikan] [1 makan malam] kita. | Sayangnya aku [0 harus lembur] sampai [1 larut]. | [1 Boleh] [0 ditunda ke lain waktu]? | Tentu. Jangan [0 memaksakan diri] terlalu [1 keras]. | [0 Minggu] [1 setelah] minggu depan bagaimana? | [0 Catat dulu namaku], nanti aku [1 konfirmasi].
+vi | Để dịp khác | Mình [0 mong mãi] [1 bữa tối] của tụi mình. | Tiếc là mình [0 phải làm việc] đến [1 khuya]. | [1 Mình] [0 hẹn dịp khác] được không? | Được chứ. Đừng [0 ép mình] quá [1 sức]. | [0 Tuần] [1 kế] tuần sau thì sao? | [0 Cứ ghi tạm tên mình], mình sẽ [1 chốt] sau.
+
+@ plan-m30 | 중급 | 약속 | en
+en | Viewing a flat | I saw your advert and would like to [0 arrange a] [1 viewing]. | Are you [0 free] on Thursday [1 evening]? | I [0 could make] it straight after [1 work]. | Please [0 bear in mind] the lift is [1 broken]. | That is fine. [0 Which floor] is the [1 flat]? | The sixth. [0 Wear] comfortable [1 shoes].
+ko | 집 보러 가기 | 광고를 보고 [1 집] 보는 [0 약속을 잡고 싶어요]. | 목요일 [1 저녁]에 [0 시간 되세요]? | [1 퇴근]하고 바로 [0 갈 수 있어요]. | 승강기가 [1 고장]이라는 건 [0 알아 두세요]. | 괜찮아요. [1 집]은 [0 몇 층]이에요? | 육 층이요. 편한 [1 신발]을 [0 신고 오세요].
+ja | 内見の約束 | 広告を見たので、[1 内見]の[0 予約をしたいのですが]。 | 木曜の[1 夕方]は[0 空いていますか]。 | [1 仕事]のあとすぐ[0 行けます]。 | エレベーターが[1 故障]中なのは[0 ご承知ください]。 | 大丈夫です。[1 部屋]は[0 何階]ですか。 | ６階です。歩きやすい[1 靴]で[0 来てください]。
+zh | 约看房 | 我看到广告，想[0 约个时间]去[1 看房]。 | 周四[1 晚上]您[0 有空]吗？ | 我[1 下班]后[0 马上能到]。 | 请[0 注意]，电梯[1 坏]了。 | 没关系。[1 房子][0 在几楼]？ | 六楼。请[0 穿]双舒服的[1 鞋]。
+es | Visitar un piso | He visto el anuncio y querría [0 concertar una] [1 visita]. | ¿Está [0 libre] el jueves por la [1 tarde]? | [0 Podría llegar] justo después del [1 trabajo]. | [0 Tenga en cuenta] que el ascensor está [1 roto]. | No importa. ¿[0 En qué planta] está el [1 piso]? | En la sexta. [0 Lleve] [1 zapatos] cómodos.
+id | Janji lihat unit | Saya lihat iklannya dan ingin [0 mengatur jadwal] [1 lihat unit]. | Apakah Anda [0 senggang] Kamis [1 sore]? | Saya [0 bisa datang] langsung sepulang [1 kerja]. | [0 Perlu diingat], liftnya [1 rusak]. | Tidak masalah. [1 Unitnya] [0 di lantai berapa]? | Lantai enam. [0 Pakai] [1 sepatu] yang nyaman.
+vi | Hẹn xem nhà | Mình thấy tin đăng và muốn [0 hẹn] buổi [1 xem nhà]. | [1 Tối] thứ năm anh [0 rảnh] không? | Mình [0 đến được] ngay sau khi [1 tan làm]. | Bạn [0 lưu ý giúp] là thang máy đang [1 hỏng]. | Không sao. [1 Căn hộ] [0 ở tầng mấy] ạ? | Tầng sáu. Nhớ [0 đi] đôi [1 giày] thoải mái.

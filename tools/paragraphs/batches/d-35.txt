@@ -1,0 +1,89 @@
+@ clinic-h23 | 고급 | 병원 | all
+en | Visiting with nothing to say | [0 I never know what to bring] to a hospital, and flowers are apparently not [1 allowed]. | [0 I therefore arrived with] a bag of tangerines and a prepared stock of cheerful [1 remarks]. | [0 The remarks ran out] in under four minutes, as remarks of that kind [1 will]. | [0 What followed was a silence] I spent peeling fruit with unnecessary [1 care]. | [0 I was on the point of] making my excuses when my uncle closed his [1 eyes]. | [0 "Don't go yet," he said]; "it is good to hear someone doing [1 something]." | [0 So I stayed and peeled] all eleven, none of which either of us [1 ate].
+ko | 할 말 없는 병문안 | [0 병원엔 뭘 사 가야 할지 늘 모르겠어요]. 꽃은 [1 반입]이 안 된대요. | 그래서 귤 한 봉지와 미리 준비한 밝은 [1 이야깃거리]를 [0 들고 갔어요]. | 그런 [1 이야기]가 으레 그렇듯 [0 4분도 안 돼 바닥났어요]. | [0 이어진 침묵 동안] 저는 쓸데없이 [1 정성껏] 귤껍질을 깠어요. | [0 막 일어서려던 참에] 삼촌이 [1 눈]을 감았어요. | [0 "아직 가지 마라]. 누가 [1 뭔가] 하는 소리를 들으니 좋구나." | [0 그래서 남아서] 열한 개를 다 깠고, 둘 다 한 개도 [1 안 먹었어요].
+ja | 話すことのないお見舞い | [0 病院に何を持って行けばいいのか、いつもわかりません]。花は[1 持ち込めない]そうです。 | そこでみかん一袋と、用意しておいた明るい[1 話題]を[0 抱えて行きました]。 | その手の[1 話題]の常として、[0 四分足らずで尽きました]。 | [0 続く沈黙のあいだ]、私は無駄に[1 丁寧に]皮をむきました。 | [0 そろそろ帰ろうとしたところで]、叔父が[1 目]を閉じました。 | [0 「まだ帰るな]。だれかが、[1 何か]している音は、いいものだ」 | [0 それで残って]十一個全部むきましたが、二人とも一つも[1 食べませんでした]。
+zh | 无话可说的探病 | [0 去医院该带什么我从来搞不清]，花据说是不让[1 带]的。 | [0 于是我拎着]一袋橘子，外加备好的一堆喜庆[1 话]去了。 | 那种[1 话]向来不经说，[0 不到四分钟就用完了]。 | [0 接下来的沉默里]，我剥橘子剥得过分[1 仔细]。 | [0 我正要]起身告辞，叔叔合上了[1 眼睛]。 | [0 "先别走，"他说]，"听见有人在做点[1 什么]，挺好。" | [0 我就留下剥完了]十一个，两个人一个也没[1 吃]。
+es | Visita sin nada que decir | [0 Nunca sé qué llevar] a un hospital, y por lo visto las flores no están [1 permitidas]. | [0 Así que llegué con] una bolsa de mandarinas y un surtido preparado de [1 frases] alegres. | [0 Las frases se agotaron] en menos de cuatro minutos, como [1 suelen]. | [0 Siguió un silencio] que pasé pelando fruta con un [1 esmero] innecesario. | [0 Estaba a punto de] despedirme cuando mi tío cerró los [1 ojos]. | [0 «No te vayas todavía», dijo]; «da gusto oír a alguien haciendo [1 algo]». | [0 Me quedé y pelé] las once, de las que ninguno de los dos [1 comió] una.
+id | Menjenguk tanpa obrolan | [0 Aku tak pernah tahu harus bawa apa] ke rumah sakit, dan bunga rupanya tidak [1 boleh]. | [0 Maka aku datang membawa] sekantong jeruk dan persediaan [1 ucapan] ceria. | [0 Stoknya habis] dalam empat menit, seperti [1 lazimnya] ucapan semacam itu. | [0 Lalu hening], yang kuisi dengan mengupas jeruk secara terlalu [1 teliti]. | [0 Aku baru mau] pamit ketika pamanku memejamkan [1 mata]. | [0 "Jangan pulang dulu," katanya]; "enak dengar ada orang mengerjakan [1 sesuatu]." | [0 Jadi aku tinggal dan mengupas] sebelas buah, dan tak satu pun dari kami [1 memakannya].
+vi | Thăm bệnh chẳng biết nói gì | [0 Mình chẳng bao giờ biết nên mang gì] vào viện, còn hoa nghe đâu không được [1 phép]. | [0 Thế là mình xách đến] một túi quýt cùng một mớ [1 lời] vui vẻ soạn sẵn. | [0 Mớ ấy cạn sạch] trong chưa đầy bốn phút, thứ [1 chuyện] đó vốn thế. | [0 Tiếp đó là im lặng], mình ngồi bóc quýt [1 kỹ] quá mức cần thiết. | [0 Mình vừa định] xin phép về thì chú nhắm [1 mắt] lại. | [0 "Khoan về," chú nói]; "nghe có người đang làm [1 gì đó] thấy dễ chịu." | [0 Vậy là mình ở lại bóc] hết mười một quả, hai chú cháu chẳng ai [1 ăn].
+
+@ clinic-h24 | 고급 | 병원 | id
+en | Admitting I stopped | [0 I have a small confession to make] before you write that everything is going [1 well]. | [0 I stopped doing the exercises] roughly a fortnight after you [1 showed] them to me. | [0 It wasn't laziness exactly]; one of them hurt, and I was too polite to [1 mention] it. | [0 Once I had missed a week], returning felt like turning up late to my own [1 failure]. | [0 I therefore told you last time] that things were progressing, which was pure [1 invention]. | [0 If you can bear to start over], I will report what I actually [1 do]. | [0 Which is to say], three evenings out of seven, on a good [1 week].
+ko | 그만뒀다고 고백합니다 | 다 [1 잘되고] 있다고 적으시기 전에 [0 작게 고백할 게 있어요]. | [1 가르쳐 주신] 지 보름쯤 지나서 [0 운동을 그만뒀어요]. | [0 꼭 게을러서는 아니었어요]. 하나가 아팠는데 차마 [1 말을] 못 했죠. | [0 일주일을 빼먹고 나니] 다시 하는 게 제 [1 실패]에 지각하는 기분이었어요. | [0 그래서 지난번에] 나아지고 있다고 한 건 순전히 [1 지어낸] 말이었어요. | [0 다시 시작해 주실 수 있다면], 실제로 [1 하는] 만큼만 보고할게요. | [0 그러니까] 잘 되는 [1 주]에도 일곱 밤 중 세 번이에요.
+ja | やめていました | 順調[1 だと]お書きになる前に、[0 小さな告白があります]。 | [1 教えて]いただいて二週間ほどで、[0 体操をやめました]。 | [0 怠けとも言い切れません]。一つが痛くて、遠慮して[1 言え]なかったのです。 | [0 一週間休んでしまうと]、再開は自分の[1 挫折]に遅刻するような気分でした。 | [0 ですから前回]、良くなっていると言ったのは、まったくの[1 作り話]です。 | [0 もう一度最初から付き合っていただけるなら]、実際に[1 やった]分だけ報告します。 | [0 つまり]、調子の良い[1 週]でも七晩のうち三回です。
+zh | 坦白我停了 | 您写下一切[1 顺利]之前，[0 我有个小小的坦白]。 | 您[1 教]我之后大约两个星期，[0 那些动作我就不做了]。 | [0 倒也不全是懒]，有一个会疼，我不好意思[1 提]。 | [0 一旦落下一周]，再捡起来就像给自己的[1 失败]迟到赴约。 | [0 所以上次我说]有进展，纯属[1 瞎编]。 | [0 您要是肯从头再来]，我就[1 做]多少报多少。 | [0 也就是说]，好的那种[1 星期]，七个晚上里有三个。
+es | Confieso que lo dejé | [0 Tengo una pequeña confesión que hacer] antes de que anote que todo va [1 bien]. | [0 Dejé de hacer los ejercicios] unas dos semanas después de que me los [1 enseñara]. | [0 No fue exactamente pereza]; uno me dolía y fui demasiado educado para [1 decirlo]. | [0 Una vez perdida una semana], volver era como llegar tarde a mi propio [1 fracaso]. | [0 Así que la última vez le dije] que avanzaba, lo cual fue pura [1 invención]. | [0 Si tiene ánimo para empezar de nuevo], le informaré de lo que de verdad [1 haga]. | [0 Es decir], tres noches de siete en una [1 semana] buena.
+id | Mengaku sudah berhenti | [0 Ada pengakuan kecil] sebelum Anda menulis bahwa semuanya berjalan [1 baik]. | [0 Saya berhenti berlatih] kira-kira dua minggu setelah Anda [1 mencontohkannya]. | [0 Bukan semata malas]; satu gerakan terasa sakit, dan saya sungkan [1 menyebutnya]. | [0 Begitu bolos seminggu], mulai lagi rasanya seperti telat datang ke [1 kegagalan] sendiri. | [0 Jadi waktu terakhir saya bilang] ada kemajuan, itu murni [1 karangan]. | [0 Kalau Anda sanggup mengulang], saya akan lapor apa yang benar-benar saya [1 kerjakan]. | [0 Artinya], tiga malam dari tujuh, di [1 minggu] yang bagus.
+vi | Thú nhận đã bỏ tập | [0 Tôi có điều nhỏ phải thú nhận] trước khi anh ghi là mọi thứ đang [1 tốt]. | [0 Tôi bỏ tập] chừng hai tuần sau khi anh [1 chỉ] cho. | [0 Cũng không hẳn vì lười]; có một động tác bị đau, mà tôi ngại [1 nói]. | [0 Lỡ nghỉ một tuần], tập lại cứ như đến muộn với [1 thất bại] của chính mình. | [0 Nên lần trước tôi bảo] có tiến triển, đó thuần là [1 bịa]. | [0 Nếu anh chịu làm lại từ đầu], tôi sẽ báo đúng những gì mình [1 làm]. | [0 Nghĩa là], ba tối trong bảy, vào [1 tuần] suôn sẻ.
+
+@ film-b19 | 초급 | 드라마·영화 | ko
+en | Which episode? | [0 Which] [1 episode] are you on? | [0 I'm on] number [1 five]. | [0 Please don't] tell me the [1 ending]. | [0 I won't], but get some [1 tissues]. | [0 That already] tells me [1 everything].
+ko | 몇 화까지 봤어 | [1 몇 화]까지 [0 봤어]? | [1 5화] [0 보는 중이야]. | [1 결말]은 [0 말하지 마]. | [0 안 할게]. 근데 [1 휴지] 준비해. | [0 그 말로] [1 다] 알겠다.
+ja | 何話まで見た？ | [1 何話]まで[0 見た]？ | [1 五話]を[0 見てるところ]。 | [1 結末]は[0 言わないで]。 | [0 言わないけど]、[1 ティッシュ]は用意して。 | [0 それで]もう[1 全部]わかった。
+zh | 看到第几集 | 你[0 看到]第[1 几]集了？ | [0 正看到]第[1 五]集。 | [1 结局][0 千万别说]。 | [0 我不说]，不过备好[1 纸巾]。 | [0 这话一出]，我[1 全]明白了。
+es | ¿Por dónde vas? | ¿[0 Por qué] [1 capítulo] vas? | [0 Voy por] el [1 cinco]. | [0 No me cuentes] el [1 final]. | [0 No lo haré], pero ten [1 pañuelos]. | [0 Con eso ya] me lo dices [1 todo].
+id | Sampai episode berapa? | [0 Sudah sampai] [1 episode] berapa? | [0 Lagi di] nomor [1 lima]. | [0 Jangan kasih tahu] [1 akhirnya]. | [0 Tidak akan], tapi siapkan [1 tisu]. | [0 Itu saja sudah] membocorkan [1 semuanya].
+vi | Xem đến tập mấy | Bạn [0 xem đến] [1 tập] mấy rồi? | [0 Mình đang ở] tập [1 năm]. | [0 Đừng kể] [1 cái kết] nhé. | [0 Không kể đâu], nhưng chuẩn bị [1 khăn giấy] đi. | [0 Nói thế là] biết [1 hết] rồi.
+
+@ film-b20 | 초급 | 드라마·영화 | en
+en | The login | [0 Can I use] your [1 account] tonight? | [0 What's wrong] with [1 yours]? | [0 I forgot] to [1 pay]. | [0 Fine], but don't change the [1 language]. | [0 I would] [1 never].
+ko | 계정 좀 빌려줘 | 오늘 밤 네 [1 계정] [0 써도 돼]? | [1 네 건] [0 어쩌고]? | [1 결제]하는 걸 [0 깜빡했어]. | [0 좋아]. 근데 [1 언어]는 바꾸지 마. | [1 절대] [0 안 그래].
+ja | アカウント貸して | 今夜、[1 アカウント][0 使っていい]？ | [1 自分の]は[0 どうしたの]？ | [1 支払い]を[0 忘れちゃって]。 | [0 いいけど]、[1 言語]は変えないで。 | [1 絶対]に[0 しないよ]。
+zh | 借个账号 | 今晚[0 能用]你的[1 账号]吗？ | [1 你自己的][0 怎么了]？ | 我[0 忘了][1 交钱]。 | [0 行]，不过别改[1 语言]。 | 我[1 绝对][0 不会]。
+es | La cuenta | ¿[0 Puedo usar] tu [1 cuenta] esta noche? | ¿[0 Qué le pasa] a la [1 tuya]? | [0 Se me olvidó] [1 pagar]. | [0 Vale], pero no cambies el [1 idioma]. | [0 Jamás lo] [1 haría].
+id | Pinjam akun | [0 Boleh pakai] [1 akunmu] malam ini? | [0 Memangnya] [1 punyamu] kenapa? | [0 Aku lupa] [1 bayar]. | [0 Boleh], tapi jangan ganti [1 bahasanya]. | [1 Tidak] [0 akan pernah].
+vi | Mượn tài khoản | Tối nay [0 cho mượn] [1 tài khoản] nhé? | [1 Của bạn] [0 bị sao]? | [0 Mình quên] [1 đóng tiền]. | [0 Được], nhưng đừng đổi [1 ngôn ngữ]. | [1 Không] [0 đời nào].
+
+@ film-b21 | 초급 | 드라마·영화 | ja
+en | Who's your favorite? | [0 Who is] your favorite [1 character]? | [0 I like] the [1 grandmother]. | [0 She only] appears [1 twice]. | [0 But she] steals every [1 scene]. | [0 You have] good [1 taste].
+ko | 최애 캐릭터 | 제일 좋아하는 [1 캐릭터]가 [0 누구야]? | 나는 [1 할머니]가 [0 좋아]. | [0 겨우] [1 두 번] 나오잖아. | [0 그래도] 나오는 [1 장면]마다 압도해. | [1 보는 눈] [0 있네].
+ja | 推しはだれ？ | 一番好きな[1 キャラ]は[0 だれ]？ | [1 おばあちゃん]が[0 好き]。 | [1 二回]しか[0 出ないじゃん]。 | [0 でも]出る[1 場面]は全部持っていくよ。 | [1 見る目]が[0 あるね]。
+zh | 最喜欢谁 | 你最喜欢的[1 角色][0 是谁]？ | 我[0 喜欢]那个[1 奶奶]。 | 她[0 总共才]出现[1 两次]。 | [0 可是]每场[1 戏]都被她抢了。 | 你[0 很有][1 眼光]。
+es | Tu personaje favorito | ¿[0 Quién es] tu [1 personaje] favorito? | [0 Me gusta] la [1 abuela]. | [0 Solo] sale [1 dos veces]. | [0 Pero] se come cada [1 escena]. | [0 Tienes] buen [1 gusto].
+id | Tokoh favorit | [0 Siapa] [1 tokoh] favoritmu? | [0 Aku suka] si [1 nenek]. | Dia [0 cuma] muncul [1 dua kali]. | [0 Tapi] tiap [1 adegan] dia yang paling menonjol. | [0 Seleramu] [1 bagus] juga.
+vi | Nhân vật yêu thích | [1 Nhân vật] bạn thích nhất [0 là ai]? | [0 Mình thích] [1 bà cụ]. | Bà [0 chỉ] xuất hiện [1 hai lần]. | [0 Nhưng] [1 cảnh] nào bà cũng nổi nhất. | [0 Bạn có] [1 gu] đấy.
+
+@ film-b22 | 초급 | 드라마·영화 | es
+en | Was it good? | [0 How was] the [1 film]? | [0 It was] too [1 long]. | [0 Did you] like the [1 music]? | [0 The music] was the best [1 part]. | [0 I might] listen to it [1 again].
+ko | 영화 어땠어 | [1 영화] [0 어땠어]? | [0 너무] [1 길었어]. | [1 음악]은 [0 좋았어]? | [0 음악이] 제일 좋은 [1 부분]이었어. | [1 다시] [0 들을 것 같아].
+ja | どうだった？ | [1 映画]、[0 どうだった]？ | [1 長][0 すぎた]。 | [1 音楽]は[0 よかった]？ | [0 音楽が]いちばんいい[1 ところ]だった。 | [1 また][0 聴くかも]。
+zh | 好看吗 | [1 电影][0 怎么样]？ | [0 太][1 长]了。 | [1 音乐]你[0 喜欢吗]？ | [0 音乐是]最好的[1 部分]。 | 我[0 可能会][1 再]听。
+es | ¿Qué tal? | ¿[0 Qué tal] la [1 peli]? | [0 Era] demasiado [1 larga]. | ¿[0 Te gustó] la [1 música]? | [0 La música] fue lo [1 mejor]. | [0 Igual la] escucho [1 otra vez].
+id | Bagus tidak? | [1 Filmnya] [0 bagaimana]? | [0 Terlalu] [1 panjang]. | [0 Kamu suka] [1 musiknya]? | [0 Musiknya] [1 bagian] terbaik. | [0 Mungkin kudengar] [1 lagi].
+vi | Phim hay không | [1 Phim] [0 thế nào]? | [1 Dài] [0 quá]. | Bạn [0 thích] [1 nhạc] không? | [0 Nhạc là] [1 phần] hay nhất. | [0 Chắc mình sẽ] nghe [1 lại].
+
+@ film-b23 | 초급 | 드라마·영화 | zh
+en | Snacks first | [0 Wait], don't [1 start] yet. | [0 I'm making] [1 popcorn]. | [0 How long] will it [1 take]? | [0 Three] [1 minutes]. | [0 You said] that ten minutes [1 ago].
+ko | 간식 먼저 | [0 잠깐], 아직 [1 틀지] 마. | [1 팝콘] [0 만들고 있어]. | [0 얼마나] [1 걸려]? | [1 3분]이면 [0 돼]. | [1 10분 전]에도 [0 그랬잖아].
+ja | おやつが先 | [0 待って]、まだ[1 始めないで]。 | [1 ポップコーン][0 作ってるから]。 | [0 どのくらい][1 かかる]？ | [1 三分][0 だよ]。 | [1 十分前]にも[0 そう言ったよ]。
+zh | 先备零食 | [0 等等]，先别[1 放]。 | [0 我在做][1 爆米花]。 | [0 要]多[1 久]？ | [1 三分钟][0 就好]。 | [1 十分钟前]你[0 就这么说]了。
+es | Primero las palomitas | [0 Espera], no le [1 des] todavía. | [0 Estoy haciendo] [1 palomitas]. | ¿[0 Cuánto] vas a [1 tardar]? | [0 Tres] [1 minutos]. | [1 Hace diez minutos] [0 dijiste eso].
+id | Camilan dulu | [0 Tunggu], jangan [1 diputar] dulu. | [0 Aku lagi bikin] [1 popcorn]. | [0 Berapa] [1 lama]? | [0 Tiga] [1 menit]. | [1 Sepuluh menit lalu] [0 juga bilang begitu].
+vi | Đồ ăn vặt đã | [0 Khoan], đừng [1 bật] vội. | [0 Mình đang làm] [1 bỏng ngô]. | [0 Mất] bao [1 lâu]? | [0 Ba] [1 phút]. | [1 Mười phút trước] [0 cũng nói thế].
+
+@ film-b24 | 초급 | 드라마·영화 | vi
+en | The scary part | [0 Tell me] when it's [1 over]. | [0 Are you] closing your [1 eyes]? | [0 I'm just] resting [1 them]. | [0 You're holding] my [1 arm] very tight. | [0 That's for] your own [1 safety].
+ko | 무서운 장면 | [1 끝나면] [0 말해 줘]. | 너 지금 [1 눈] [0 감고 있어]? | [0 그냥] [1 눈] 좀 쉬는 거야. | [1 팔]을 [0 너무 꽉 잡았잖아]. | 다 네 [1 안전]을 [0 위해서야].
+ja | 怖い場面 | [1 終わったら][0 教えて]。 | [1 目]、[0 閉じてる]？ | [1 目]を[0 休めてるだけ]。 | [1 腕]、[0 すごく強くつかんでるよ]。 | あなたの[1 安全]の[0 ためだから]。
+zh | 吓人那段 | [1 完了][0 告诉我]。 | 你[0 是不是]闭着[1 眼]？ | 我[0 只是让][1 眼睛]歇歇。 | 你[0 把我][1 胳膊]抓得好紧。 | [0 这是为了]你的[1 安全]。
+es | La parte de miedo | [0 Avísame] cuando [1 acabe]. | ¿[0 Estás] cerrando los [1 ojos]? | [0 Solo los] estoy [1 descansando]. | [0 Me estás apretando] mucho el [1 brazo]. | [0 Es por] tu propia [1 seguridad].
+id | Bagian seramnya | [0 Kasih tahu] kalau sudah [1 selesai]. | [0 Kamu lagi] tutup [1 mata]? | [0 Cuma] [1 mengistirahatkannya]. | [0 Kamu pegang] [1 tanganku] kencang sekali. | [0 Ini demi] [1 keselamatanmu].
+vi | Đoạn đáng sợ | [0 Hết] [1 đoạn] này thì bảo nhé. | Anh [0 đang] nhắm [1 mắt] à? | [0 Anh chỉ] cho [1 nó] nghỉ tí. | [0 Anh bấu] [1 tay] em chặt quá. | [0 Để giữ] [1 an toàn] cho em thôi.
+
+@ film-m19 | 중급 | 드라마·영화 | all
+en | Recommend me something | [0 I've had a long week] and I want something that won't make me [1 think]. | [0 How do you feel about] cooking shows where nobody ever [1 shouts]? | [0 There's one set in] a village bakery, and every episode ends [1 happily]. | [0 The only danger is that] you'll be starving by the [1 end]. | [0 Is it the kind of thing] I can fall asleep [1 to]? | [0 That's practically what] it was [1 made] for.
+ko | 뭐 볼지 추천해 줘 | [0 긴 한 주를 보냈더니] [1 생각] 안 해도 되는 게 보고 싶어. | 아무도 [1 소리 안 지르는] 요리 프로그램 [0 어때]? | 시골 빵집이 [0 배경인 게 있는데], 매회 [1 훈훈하게] 끝나. | [0 유일한 위험은] 다 [1 볼] 때쯤 배가 고파진다는 거야. | 틀어 놓고 [1 잠들어도] 되는 [0 그런 거야]? | [0 거의 그러라고] [1 만든] 거야.
+ja | おすすめを教えて | [0 長い一週間だったから]、[1 考え]なくていいものが見たい。 | だれも[1 怒鳴らない]料理番組は[0 どう]？ | 村のパン屋が[0 舞台のがあって]、毎回[1 ほっこり]終わるの。 | [0 唯一の危険は]、見[1 終わる]ころに猛烈にお腹がすくこと。 | [0 見ながら][1 寝落ち]できるような感じ？ | [0 むしろそのために][1 作られた]ようなものだよ。
+zh | 给我推荐点啥 | [0 累了一星期]，想看点不用动[1 脑子]的。 | 从来没人[1 吼]的做饭节目，[0 你觉得怎么样]？ | [0 有一部讲]村里面包店的，每集结局都[1 暖暖的]。 | [0 唯一的危险是]，看[1 完]你会饿得不行。 | [0 是那种]看着看着能[1 睡着]的吗？ | [0 它简直就是为这个][1 拍]的。
+es | Recomiéndame algo | [0 He tenido una semana larga] y quiero algo que no me haga [1 pensar]. | ¿[0 Qué te parecen] los programas de cocina donde nadie [1 grita]? | [0 Hay uno ambientado en] una panadería de pueblo, y cada capítulo acaba [1 bien]. | [0 El único peligro es que] al [1 final] estarás muerta de hambre. | ¿[0 Es de esos con los que] puedo quedarme [1 dormida]? | [0 Prácticamente para eso] lo [1 hicieron].
+id | Rekomendasikan dong | [0 Minggu ini melelahkan] dan aku mau tontonan yang tidak bikin [1 mikir]. | [0 Bagaimana kalau] acara masak yang tak ada orang [1 berteriak]? | [0 Ada satu yang berlatar] toko roti desa, dan tiap episode berakhir [1 manis]. | [0 Bahayanya cuma] kamu bakal kelaparan pas [1 selesai]. | [0 Apakah jenis yang] bisa ditonton sambil [1 ketiduran]? | [0 Malah memang untuk itu] acaranya [1 dibuat].
+vi | Gợi ý phim đi | [0 Cả tuần mệt rồi], mình muốn xem gì đó khỏi phải [1 nghĩ]. | [0 Bạn thấy sao về] chương trình nấu ăn chẳng ai [1 quát] ai? | [0 Có một cái lấy bối cảnh] tiệm bánh ở làng, tập nào cũng kết [1 ấm áp]. | [0 Nguy cơ duy nhất là] xem [1 xong] bạn đói meo. | [0 Có phải kiểu] vừa xem vừa [1 ngủ] được không? | [0 Người ta gần như làm ra] nó để [1 thế] mà.
+
+@ film-m20 | 중급 | 드라마·영화 | ko
+en | Disagreeing nicely | [0 I know you loved it], but the ending didn't quite work for [1 me]. | [0 How could you say that]? I cried for ten whole [1 minutes]. | [0 The acting was superb]; my problem is with the [1 script]. | [0 It felt as if] they suddenly ran out of [1 time]. | [0 Now that you mention it], the wedding did come out of [1 nowhere]. | [0 See, we're not] so far [1 apart] after all.
+ko | 다른 감상 말하기 | [0 너는 좋았겠지만], [1 나]한테 결말은 좀 안 와닿았어. | [0 어떻게 그런 말을 해]? 난 [1 10분]을 내리 울었는데. | [0 연기는 훌륭했어]. 문제는 [1 각본]이야. | 갑자기 [1 시간]이 [0 모자랐던 것 같달까]. | [0 듣고 보니] 결혼식은 좀 [1 뜬금없긴] 했어. | [0 봐], 우리 그렇게 [1 다르지] 않잖아.
+ja | 感想が違うとき | [0 あなたは好きだったと思うけど]、[1 私]には結末がしっくりこなかった。 | [0 よくそんなこと言えるね]。私は丸[1 十分]泣いたのに。 | [0 演技は最高だった]。問題は[1 脚本]なの。 | 急に[1 時間]が[0 なくなったみたいで]。 | [0 言われてみれば]、結婚式は[1 唐突]だったかも。 | [0 ほら]、そんなに[1 違わない]でしょ。
+zh | 观感不一样 | [0 我知道你很喜欢]，可结局对[1 我]来说差点意思。 | [0 你怎么能这么说]？我足足哭了[1 十分钟]。 | [0 演得是真好]，我的问题在[1 剧本]。 | [0 就好像]他们突然没[1 时间]了。 | [0 你这么一说]，那场婚礼确实[1 莫名其妙]。 | [0 你看]，咱们也没[1 差]多远嘛。
+es | No estar de acuerdo | [0 Sé que te encantó], pero a [1 mí] el final no me convenció. | ¿[0 Cómo puedes decir eso]? Lloré [1 diez minutos] enteros. | [0 La actuación era soberbia]; mi problema es con el [1 guion]. | [0 Daba la sensación de que] de pronto se quedaban sin [1 tiempo]. | [0 Ahora que lo dices], la boda sí salió de la [1 nada]. | [0 Ves, tampoco estamos] tan [1 lejos].
+id | Beda pendapat | [0 Aku tahu kamu suka], tapi akhirnya kurang kena buat [1 aku]. | [0 Kok bisa bilang begitu]? Aku nangis [1 sepuluh menit] penuh. | [0 Aktingnya luar biasa]; masalahku di [1 naskahnya]. | [0 Rasanya seperti] mereka mendadak kehabisan [1 waktu]. | [0 Setelah kamu sebut], pernikahannya memang muncul [1 tiba-tiba]. | [0 Tuh, kita tidak] terlalu [1 beda] juga.
+vi | Khác ý một chút | [0 Mình biết bạn mê], nhưng với [1 mình] cái kết chưa tới. | [0 Sao bạn nói thế được]? Mình khóc ròng [1 mười phút]. | [0 Diễn thì tuyệt]; mình vướng ở [1 kịch bản]. | [0 Cứ như thể] họ bỗng hết [1 giờ]. | [0 Bạn nói mới để ý], đám cưới đúng là [1 từ trên trời] rơi xuống. | [0 Thấy chưa], mình đâu [1 khác] nhau mấy.

@@ -1,0 +1,89 @@
+@ love-b17 | 초급 | 연애 | all
+en | Are you free? | [0 Are you] [1 free] this Sunday? | [0 I have] two [1 tickets] for a show. | [0 Would you like to] [1 come] with me? | If you're [1 busy], [0 that's okay]. | [0 Just] [1 let me know].
+ko | 시간 있어요? | 이번 [1 일요일]에 [0 시간 있어요]? | 공연 [1 표]가 두 장 [0 있어요]. | 저랑 [1 같이] [0 갈래요]? | [1 바쁘면] [0 괜찮아요]. | [0 그냥] [1 알려 주세요].
+ja | 時間ありますか | 今度の[1 日曜日]、[0 空いていますか]。 | 公演の[1 チケット]が二枚[0 あります]。 | [1 一緒に][0 行きませんか]。 | [1 忙しければ][0 大丈夫です]。 | [0 一言][1 教えてください]。
+zh | 你有空吗 | 这个[1 星期天]你[0 有空吗]？ | 我[0 有]两张演出[1 票]。 | [0 要不要][1 一起]去？ | 你要是[1 忙]，[0 没关系]。 | [0 跟我][1 说一声]就行。
+es | ¿Estás libre? | ¿[0 Estás] libre este [1 domingo]? | [0 Tengo] dos [1 entradas] para un espectáculo. | ¿[0 Te apetece] [1 venir] conmigo? | Si estás [1 ocupada], [0 no pasa nada]. | [0 Solo] [1 avísame].
+id | Ada waktu? | Hari [1 Minggu] ini kamu [0 ada waktu]? | [0 Aku punya] dua [1 tiket] pertunjukan. | [0 Mau] [1 ikut] denganku? | Kalau [1 sibuk], [0 tidak apa-apa]. | [0 Tinggal] [1 kabari] saja.
+vi | Bạn rảnh không? | [1 Chủ nhật] này bạn [0 rảnh không]? | [0 Mình có] hai [1 vé] xem diễn. | [0 Bạn có muốn] [1 đi cùng] không? | Nếu bạn [1 bận] thì [0 không sao đâu]. | [0 Cứ] [1 báo mình] nhé.
+
+@ love-b18 | 초급 | 연애 | ko
+en | What should we eat? | “[0 What do you] want to [1 eat]?” | “[0 Anything is] [1 fine] with me.” | “[0 How about] [1 noodles]?” | “[0 We had] those [1 yesterday].” | “[0 So it's not] [1 anything].”
+ko | 뭐 먹을까 | “[1 뭐 먹고] [0 싶어]?” | “[1 아무거나] [0 다 좋아].” | “[1 국수] [0 어때]?” | “그건 [1 어제] [0 먹었잖아].” | “[1 아무거나]가 [0 아니네].”
+ja | 何食べる | 「何が[1 食べ][0 たい]？」 | 「[1 何でも][0 いいよ]」 | 「[1 麺][0 はどう]？」 | 「それは[1 昨日][0 食べたでしょ]」 | 「[1 何でも][0 じゃないじゃん]」
+zh | 吃什么 | “你[0 想][1 吃]什么？” | “我[1 什么][0 都行]。” | “吃[1 面][0 怎么样]？” | “那个[1 昨天][0 刚吃过]。” | “[0 那就不是][1 什么都行]嘛。”
+es | ¿Qué comemos? | «¿Qué [0 te apetece] [1 comer]?». | «[1 Cualquier cosa] [0 me va bien]». | «¿[0 Qué tal] unos [1 fideos]?». | «Eso [0 ya lo comimos] [1 ayer]». | «[0 Entonces no es] [1 cualquier cosa]».
+id | Mau makan apa | “[0 Mau] [1 makan] apa?” | “[1 Apa saja] [0 boleh].” | “[0 Bagaimana kalau] [1 mi]?” | “Itu [0 sudah kita makan] [1 kemarin].” | “[0 Berarti bukan] [1 apa saja].”
+vi | Ăn gì đây | “[0 Anh muốn] [1 ăn] gì?” | “[1 Gì] [0 cũng được].” | “[0 Hay là ăn] [1 mì]?” | “Món đó [1 hôm qua] [0 ăn rồi mà].” | “[0 Thế đâu phải] [1 gì cũng được].”
+
+@ love-b19 | 초급 | 연애 | all
+en | Get home safe | [0 It's getting] very [1 late]. | [0 Let me] walk you to the [1 station]. | [0 You don't have to] [1 worry]. | [0 Text me] when you get [1 home]. | [0 I had a] [1 great] time today.
+ko | 조심히 들어가 | [0 벌써] 많이 [1 늦었네]. | [1 역]까지 [0 데려다줄게]. | [1 걱정] [0 안 해도 돼]. | [1 집]에 가면 [0 문자해]. | 오늘 [1 정말] [0 즐거웠어].
+ja | 気をつけて帰ってね | [0 もう]だいぶ[1 遅い]ね。 | [1 駅]まで[0 送るよ]。 | [1 心配]しなく[0 ても大丈夫]。 | [1 家]に着いたら[0 連絡して]。 | 今日は[1 本当に][0 楽しかった]。
+zh | 路上小心 | [0 时间已经]很[1 晚]了。 | [0 我送你]到[1 车站]吧。 | 你[0 不用][1 担心]。 | 到[1 家][0 给我发消息]。 | 今天[1 真的][0 很开心]。
+es | Llega bien a casa | [0 Se está haciendo] muy [1 tarde]. | [0 Te acompaño] a la [1 estación]. | [0 No hace falta que] te [1 preocupes]. | [0 Escríbeme] cuando llegues a [1 casa]. | Hoy [0 lo he pasado] [1 genial].
+id | Hati-hati di jalan | [0 Sudah mulai] sangat [1 malam]. | [0 Biar kuantar] sampai [1 stasiun]. | Kamu [0 tidak perlu] [1 khawatir]. | [0 Kabari aku] kalau sudah sampai [1 rumah]. | Hari ini [0 aku] [1 senang] sekali.
+vi | Về cẩn thận nhé | [0 Cũng đã] [1 muộn] lắm rồi. | [0 Để mình] đưa bạn ra [1 ga]. | Bạn [0 không cần] [1 lo] đâu. | Về đến [1 nhà] thì [0 nhắn mình] nhé. | Hôm nay mình [1 rất] [0 vui].
+
+@ love-b20 | 초급 | 연애 | en
+en | A haircut | [0 I got] a new [1 haircut] today. | My husband [0 doesn't] [1 notice]. | I [0 sit right] [1 in front of] him. | “[0 Is that a] new [1 lamp]?” he asks. | [0 I give] [1 up].
+ko | 새로 한 머리 | 오늘 [1 머리]를 새로 [0 했어요]. | 남편은 [1 눈치를] [0 못 채요]. | 저는 남편 [1 바로 앞]에 [0 앉아요]. | “저 [1 전등] [0 새로 샀어]?” 남편이 물어요. | 저는 [1 그냥] [0 포기해요].
+ja | 新しい髪型 | 今日、[1 髪]を新しく[0 しました]。 | 夫は[1 気づき][0 ません]。 | 私は夫の[1 真ん前]に[0 座ります]。 | 「その[1 電気]、[0 新しいの]？」と聞かれます。 | 私は[1 もう][0 あきらめます]。
+zh | 新发型 | 今天我[0 剪了]个新[1 发型]。 | 我老公[0 没][1 发现]。 | 我就[0 坐在]他[1 正对面]。 | 他问：“那[1 灯][0 是新的]吗？” | 我[1 彻底][0 放弃]了。
+es | Corte de pelo | Hoy [0 me he hecho] un nuevo [1 corte]. | Mi marido [0 no se] [1 fija]. | [0 Me siento] justo [1 delante] de él. | «¿Esa [1 lámpara] [0 es nueva]?», pregunta. | [0 Me doy por] [1 vencida].
+id | Potong rambut | Hari ini aku [0 baru saja] [1 potong rambut]. | Suamiku [0 tidak] [1 sadar]. | Aku [0 duduk] tepat di [1 depannya]. | “[1 Lampu] itu [0 baru ya]?” tanyanya. | [0 Aku] [1 menyerah].
+vi | Mái tóc mới | Hôm nay mình [0 mới đi] [1 cắt tóc]. | Chồng mình [0 chẳng] [1 để ý]. | Mình [0 ngồi ngay] [1 trước mặt] anh. | “Cái [1 đèn] kia [0 mới mua à]?” anh hỏi. | Mình [0 xin] [1 chịu thua].
+
+@ love-b21 | 초급 | 연애 | es
+en | A small favor | [0 Can I ask] you a [1 favor]? | [0 Could you] [1 hold] my bag? | My [1 shoelace] is [0 coming loose]. | [0 Thank you], you are so [1 kind]. | [0 May I] buy you [1 coffee]?
+ko | 작은 부탁 | [1 부탁] 하나 [0 해도 될까요]? | 제 가방 좀 [1 들어] [0 주실래요]? | [1 신발 끈]이 [0 풀리려고 해요]. | [0 감사해요], 참 [1 친절하시네요]. | 제가 [1 커피] [0 사도 될까요]?
+ja | 小さなお願い | [1 お願い]を一つ[0 してもいいですか]。 | かばんを[1 持って][0 もらえますか]。 | [1 靴ひも]が[0 ほどけそうで]。 | [0 ありがとう]、とても[1 親切]ですね。 | [1 コーヒー]を[0 ごちそうしてもいいですか]。
+zh | 一个小请求 | [0 可以请]你帮个[1 忙]吗？ | [0 能不能]帮我[1 拿]一下包？ | 我的[1 鞋带][0 快松了]。 | [0 谢谢]，你人真[1 好]。 | [0 我可以]请你喝杯[1 咖啡]吗？
+es | Un pequeño favor | ¿[0 Puedo pedirte] un [1 favor]? | ¿[0 Me podrías] [1 sujetar] el bolso? | [0 Se me está desatando] el [1 cordón]. | [0 Gracias], eres muy [1 amable]. | ¿[0 Te puedo] invitar a un [1 café]?
+id | Bantuan kecil | [0 Boleh minta] [1 tolong]? | [0 Bisa] [1 pegang] tasku? | [1 Tali sepatuku] [0 mau lepas]. | [0 Terima kasih], kamu [1 baik] sekali. | [0 Boleh aku] traktir [1 kopi]?
+vi | Một việc nhỏ | [0 Mình nhờ] bạn một [1 việc] được không? | Bạn [1 cầm] túi giúp mình [0 được không]? | [1 Dây giày] mình [0 sắp tuột]. | [0 Cảm ơn], bạn [1 tốt bụng] quá. | [0 Mình mời] bạn ly [1 cà phê] nhé?
+
+@ love-b22 | 초급 | 연애 | all
+en | Sorry about yesterday | [0 I'm sorry] about [1 yesterday]. | [0 I didn't mean] to [1 shout]. | [0 I was] just very [1 hungry]. | [0 Can we] start [1 over]? | [0 I brought] your favorite [1 cake].
+ko | 어제는 미안했어 | [1 어제] 일은 [0 미안해]. | [1 소리 지를] [0 생각은 아니었어]. | 그냥 너무 [1 배가] [0 고팠어]. | 우리 [1 다시] [0 시작할까]? | 네가 좋아하는 [1 케이크] [0 사 왔어].
+ja | 昨日はごめん | [1 昨日]のことは[0 ごめんね]。 | [1 怒鳴る][0 つもりはなかった]。 | ただ、すごく[1 おなかが][0 すいていて]。 | [1 もう一度][0 やり直せる]？ | 君の好きな[1 ケーキ]を[0 買ってきた]。
+zh | 昨天对不起 | [1 昨天]的事[0 对不起]。 | 我[0 不是故意要][1 吼]你。 | 我[0 只是]太[1 饿]了。 | 我们[1 重新][0 开始好吗]？ | 我[0 买了]你最爱的[1 蛋糕]。
+es | Perdón por lo de ayer | [0 Perdona] por lo de [1 ayer]. | [0 No quería] [1 gritar]. | [0 Es que tenía] mucha [1 hambre]. | ¿[0 Podemos] empezar de [1 nuevo]? | [0 Te he traído] tu [1 tarta] favorita.
+id | Maaf soal kemarin | [0 Maaf] soal [1 kemarin]. | Aku [0 tidak bermaksud] [1 membentak]. | Aku [0 cuma] sedang sangat [1 lapar]. | [0 Bisa kita] mulai dari [1 awal]? | [0 Kubawakan] [1 kue] kesukaanmu.
+vi | Xin lỗi chuyện hôm qua | [0 Mình xin lỗi] chuyện [1 hôm qua]. | Mình [0 không cố ý] [1 quát]. | [0 Chỉ là] mình [1 đói] quá. | [0 Mình bắt đầu] [1 lại] nhé? | [0 Mình mua] [1 bánh] bạn thích nè.
+
+@ love-b23 | 초급 | 연애 | zh
+en | Meeting the friends | [0 These are] my [1 friends]. | [0 They have] heard a [1 lot] about you. | [0 Don't be] [1 shy]. | [0 They only] bite on [1 Fridays]. | [0 Just be] [1 yourself].
+ko | 친구들 소개 | [0 여기는] 내 [1 친구들]이야. | 네 얘기를 [1 많이] [0 들었대]. | [1 부끄러워] [0 하지 마]. | 얘네는 [1 금요일]에만 [0 물어]. | [1 평소대로] [0 하면 돼].
+ja | 友達に紹介 | [0 こちらが]私の[1 友達]。 | 君の話は[1 たくさん][0 聞いてるって]。 | [1 恥ずかしが][0 らないで]。 | かみつくのは[1 金曜日][0 だけだから]。 | [1 いつも通り]で[0 いいよ]。
+zh | 见朋友 | [0 这些是]我的[1 朋友]。 | 你的事他们[0 听说了][1 很多]。 | [0 别][1 害羞]。 | 他们[0 只在][1 星期五]咬人。 | [0 做你][1 自己]就好。
+es | Conocer a los amigos | [0 Estos son] mis [1 amigos]. | [0 Han oído] [1 mucho] sobre ti. | [0 No seas] [1 tímido]. | [0 Solo muerden] los [1 viernes]. | [0 Sé] tú [1 mismo].
+id | Kenalan dengan teman | [0 Ini] [1 teman-temanku]. | [0 Mereka sudah] [1 banyak] dengar soal kamu. | [0 Jangan] [1 malu]. | [0 Mereka cuma] menggigit hari [1 Jumat]. | [0 Jadi] [1 diri sendiri] saja.
+vi | Ra mắt bạn bè | [0 Đây là] [1 bạn] của em. | [0 Tụi nó nghe] kể về anh [1 nhiều] rồi. | Anh [0 đừng] [1 ngại]. | [0 Tụi nó chỉ] cắn vào [1 thứ Sáu]. | Anh [0 cứ là] [1 chính mình] thôi.
+
+@ love-b24 | 초급 | 연애 | ja
+en | Missing you on a trip | [0 I arrived] at the [1 hotel]. | The bed is [0 too] [1 big]. | [0 I wish] you were [1 here]. | [0 Did you] water the [1 plants]? | [0 I'll call] you [1 tonight].
+ko | 출장지에서 | [1 호텔]에 [0 도착했어]. | 침대가 [0 너무] [1 커]. | 네가 [1 여기] [0 있으면 좋겠어]. | [1 화분]에 물 [0 줬어]? | [1 오늘 밤]에 [0 전화할게].
+ja | 出張先から | [1 ホテル]に[0 着いたよ]。 | ベッドが[1 大き][0 すぎる]。 | 君が[1 ここに][0 いたらいいのに]。 | [1 植木]に水は[0 あげた]？ | [1 今夜][0 電話するね]。
+zh | 出差路上想你 | 我[0 到][1 酒店]了。 | 床[0 太][1 大]了。 | [0 要是]你在[1 这儿]就好了。 | [1 花][0 浇了吗]？ | 我[1 今晚][0 给你打电话]。
+es | De viaje | [0 Ya he llegado] al [1 hotel]. | La cama es [0 demasiado] [1 grande]. | [0 Ojalá] estuvieras [1 aquí]. | ¿[0 Has regado] las [1 plantas]? | [1 Esta noche] [0 te llamo].
+id | Dari tempat dinas | [0 Aku sudah sampai] di [1 hotel]. | Ranjangnya [0 terlalu] [1 besar]. | [0 Andai] kamu ada di [1 sini]. | [1 Tanamannya] [0 sudah disiram]? | [1 Malam ini] [0 kutelepon].
+vi | Đi công tác nhớ nhà | [0 Anh đến] [1 khách sạn] rồi. | Giường [0 rộng] [1 quá]. | [0 Giá mà] em ở [1 đây]. | Em [0 tưới] [1 cây] chưa? | [1 Tối nay] [0 anh gọi].
+
+@ love-m17 | 중급 | 연애 | all
+en | Splitting the bill | On our third date I [0 reached for] the [1 bill] at the same moment he did. | [0 Neither of us] was willing to [1 let go]. | The waiter [0 stood there] holding the card [1 machine]. | I suggested that we [0 take turns], starting [1 tonight]. | He said [0 that sounded like] a plan for quite a few more [1 dinners]. | [0 I hadn't thought of] it that way, but I did not [1 object].
+ko | 계산서 실랑이 | 세 번째 데이트에서 그 사람과 동시에 [1 계산서]로 [0 손을 뻗었어요]. | [0 둘 다] [1 놓을] 생각이 없었어요. | 종업원은 카드 [1 단말기]를 들고 [0 서 있었어요]. | 저는 [1 오늘 밤]부터 [0 번갈아 내자고] 했어요. | 그는 [1 저녁 식사]를 꽤 여러 번 더 할 [0 계획처럼 들린다고] 했어요. | [0 그런 생각은 못 했지만], [1 반대하지는] 않았어요.
+ja | 伝票の取り合い | 三度目のデートで、彼と同時に[1 伝票]に[0 手を伸ばしました]。 | [0 どちらも][1 放す]気はありませんでした。 | 店員さんはカードの[1 端末]を持って[0 立っていました]。 | 私は[1 今夜]から[0 交代で払おう]と提案しました。 | 彼は、この先何度も[1 夕食]をする[0 計画に聞こえる]と言いました。 | [0 そんなつもりはなかったのですが]、[1 反対は]しませんでした。
+zh | 抢账单 | 第三次约会，我和他同时[0 伸手去拿][1 账单]。 | [0 我们俩谁也]不肯[1 松手]。 | 服务员拿着刷卡[1 机][0 站在那儿]。 | 我提议[0 轮流付]，从[1 今晚]开始。 | 他说[0 这听起来像]还要吃好多顿[1 晚饭]的计划。 | [0 我倒没这么想过]，不过也没[1 反对]。
+es | Pagar la cuenta | En la tercera cita [0 alargué la mano hacia] la [1 cuenta] a la vez que él. | [0 Ninguno de los dos] quería [1 soltarla]. | El camarero [0 se quedó ahí] con el [1 datáfono] en la mano. | Propuse que [0 nos turnáramos], empezando [1 esta noche]. | Él dijo que [0 eso sonaba a] un plan para unas cuantas [1 cenas] más. | [0 No lo había pensado] así, pero no [1 me opuse].
+id | Rebutan tagihan | Di kencan ketiga aku [0 meraih] [1 tagihan] bersamaan dengan dia. | [0 Kami berdua] tak mau [1 melepaskannya]. | Pelayan [0 berdiri saja] sambil memegang [1 mesin] kartu. | Kuusulkan kami [0 bergiliran], mulai [1 malam ini]. | Katanya [0 itu terdengar seperti] rencana untuk banyak [1 makan malam] lagi. | [0 Aku tak terpikir] begitu, tapi aku tidak [1 keberatan].
+vi | Giành nhau trả tiền | Buổi hẹn thứ ba, mình [0 với tay lấy] [1 hóa đơn] cùng lúc với anh ấy. | [0 Chẳng ai] chịu [1 buông]. | Bạn phục vụ [0 đứng đó] cầm cái [1 máy quẹt thẻ]. | Mình đề nghị [0 thay phiên nhau], bắt đầu từ [1 tối nay]. | Anh bảo [0 nghe như] kế hoạch cho khá nhiều [1 bữa tối] nữa. | [0 Mình chưa nghĩ tới] ý ấy, nhưng cũng không [1 phản đối].
+
+@ love-m18 | 중급 | 연애 | ko
+en | A careful confession | [0 There's something] I need to say before I lose my [1 nerve]. | [0 You don't have to] answer [1 right away]. | I have liked you [0 for longer than] I care to [1 admit]. | If you only see me as a friend, [0 I can live with] [1 that]. | I just [0 didn't want to] keep [1 pretending]. | [0 Take as long as] you [1 need].
+ko | 조심스러운 고백 | [1 용기]가 사라지기 전에 [0 할 말이 있어]. | [1 바로] 대답 [0 안 해도 돼]. | 나는 [1 인정하고] 싶은 것보다 [0 훨씬 오래전부터] 널 좋아했어. | 네가 나를 친구로만 본다면, [1 그것도] [0 받아들일 수 있어]. | 그냥 더는 [1 아닌 척] [0 하고 싶지 않았어]. | [1 필요한] 만큼 [0 천천히 생각해].
+ja | 慎重な告白 | [1 勇気]がなくなる前に[0 言いたいことがあるの]。 | [1 すぐに]返事を[0 しなくていいよ]。 | [1 認めたくない]ほど[0 ずっと前から]好きだった。 | 友達としか思えないなら、[1 それ]でも[0 受け止められる]。 | ただ、これ以上[1 とぼけて][0 いたくなかったの]。 | [1 必要な]だけ[0 ゆっくり考えて]。
+zh | 小心翼翼的表白 | 趁我还没泄[1 气]，[0 有件事]要说。 | 你[0 不用][1 马上]回答。 | 我喜欢你的时间，比我愿意[1 承认]的[0 要长得多]。 | 你要是只当我是朋友，[1 那样]我也[0 能接受]。 | 我只是[0 不想]再[1 装]下去了。 | 你[1 需要]多久[0 就想多久]。
+es | Confesión con cuidado | [0 Hay algo que] tengo que decirte antes de perder el [1 valor]. | [0 No tienes que] contestar [1 enseguida]. | Me gustas [0 desde hace más de lo que] quisiera [1 reconocer]. | Si solo me ves como amiga, [0 puedo vivir con] [1 eso]. | Es que [0 no quería] seguir [1 fingiendo]. | [0 Tómate todo lo que] [1 necesites].
+id | Pengakuan hati-hati | [0 Ada yang] harus kukatakan sebelum [1 nyaliku] hilang. | Kamu [0 tidak harus] menjawab [1 sekarang]. | Aku sudah suka kamu [0 lebih lama daripada] yang mau ku[1 akui]. | Kalau kamu cuma menganggapku teman, [0 aku bisa terima] [1 itu]. | Aku cuma [0 tidak mau] terus [1 pura-pura]. | [0 Ambil waktu selama] yang kamu [1 butuhkan].
+vi | Tỏ tình dè dặt | [0 Có điều này] mình phải nói trước khi hết [1 can đảm]. | Bạn [0 không cần] trả lời [1 ngay]. | Mình thích bạn [0 lâu hơn nhiều so với] mức mình muốn [1 thừa nhận]. | Nếu bạn chỉ coi mình là bạn, [1 thế] thì mình [0 vẫn chịu được]. | Chỉ là mình [0 không muốn] [1 giả vờ] nữa. | Bạn [0 cứ nghĩ] bao lâu tùy [1 ý].

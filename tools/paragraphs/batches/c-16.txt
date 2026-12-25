@@ -1,0 +1,89 @@
+@ plan-b11 | 초급 | 약속 | all
+en | Meet at the clock | Mia: Let's [0 meet at] the big [1 clock]. | Sam: Which one? There [0 are two] in this [1 station]. | Mia: The one [0 next to] the [1 bakery]. | Sam: I [0 am standing] by the [1 bakery] now. | Mia: Me too. [0 Turn around]. You are [1 holding] a map.
+ko | 시계탑에서 만나 | 미아: 큰 [1 시계] [0 앞에서 만나]. | 샘: 어느 거? 이 [1 역]에는 [0 두 개가 있어]. | 미아: [1 빵집] [0 옆에 있는] 거. | 샘: 나 지금 [1 빵집] 옆에 [0 서 있어]. | 미아: 나도. [0 뒤돌아 봐]. 너 지도 [1 들고 있네].
+ja | 時計の下で | ミア：大きい[1 時計]の[0 ところで会おう]。 | サム：どっち？この[1 駅]には[0 二つあるよ]。 | ミア：[1 パン屋]の[0 隣のほう]。 | サム：今、[1 パン屋]のそばに[0 立ってる]。 | ミア：私も。[0 後ろを向いて]。地図を[1 持ってる]ね。
+zh | 钟下见 | 米娅：我们在大[1 钟][0 那儿见]。 | 山姆：哪一个？这个[1 车站][0 有两个]。 | 米娅：[1 面包店][0 旁边]那个。 | 山姆：我现在就[0 站在][1 面包店]边上。 | 米娅：我也是。你[0 转过身]。你[1 拿着]地图呢。
+es | Quedamos en el reloj | Mia: [0 Quedamos en] el [1 reloj] grande. | Sam: ¿Cuál? En esta [1 estación] [0 hay dos]. | Mia: El que está [0 al lado de] la [1 panadería]. | Sam: Ahora [0 estoy de pie] junto a la [1 panadería]. | Mia: Yo también. [0 Date la vuelta]. [1 Llevas] un mapa.
+id | Ketemu di jam besar | Mia: Kita [0 ketemu di] [1 jam] besar, ya. | Sam: Yang mana? Di [1 stasiun] ini [0 ada dua]. | Mia: Yang [0 di sebelah] [1 toko roti]. | Sam: Aku sekarang [0 berdiri] di dekat [1 toko roti]. | Mia: Aku juga. [0 Balik badan]. Kamu [1 memegang] peta.
+vi | Hẹn ở đồng hồ | Mia: Mình [0 hẹn nhau ở] cái [1 đồng hồ] to nhé. | Sam: Cái nào? [1 Ga] này [0 có hai cái]. | Mia: Cái [0 cạnh] [1 tiệm bánh]. | Sam: Mình đang [0 đứng] ở [1 tiệm bánh] đây. | Mia: Mình cũng vậy. [0 Quay lại đi]. Bạn đang [1 cầm] bản đồ kìa.
+
+@ plan-b12 | 초급 | 약속 | ko
+en | Pick a day | [0 Are you free] this [1 week]? | On Monday I [0 have to] see the [1 dentist]. | Tuesday is [0 my turn] to walk the [1 dog]. | Wednesday [0 works for] me after [1 six]. | Great, [0 let's say] Wednesday at [1 seven].
+ko | 날짜 고르기 | 이번 [1 주]에 [0 시간 있어]? | 월요일에는 [1 치과]에 [0 가야 해]. | 화요일은 [1 강아지] 산책 [0 내 차례야]. | 수요일 [1 여섯] 시 이후면 [0 괜찮아]. | 좋아, 수요일 [1 일곱] 시로 [0 하자].
+ja | 日にち決め | 今[1 週]、[0 空いてる]？ | 月曜日は[1 歯医者]に[0 行かなきゃ]。 | 火曜日は[1 犬]の散歩が[0 私の番]。 | 水曜日の[1 ６時]以降なら[0 大丈夫]。 | いいね、水曜日の[1 ７時][0 にしよう]。
+zh | 选个日子 | 这[1 星期]你[0 有空吗]？ | 星期一我[0 得去]看[1 牙医]。 | 星期二[0 轮到我]遛[1 狗]。 | 星期三[1 六]点以后我[0 可以]。 | 太好了，[0 那就定]星期三[1 七]点。
+es | Elegir un día | ¿[0 Estás libre] esta [1 semana]? | El lunes [0 tengo que] ir al [1 dentista]. | El martes [0 me toca] pasear al [1 perro]. | El miércoles [0 me viene bien] a partir de las [1 seis]. | Genial, [0 quedamos] el miércoles a las [1 siete].
+id | Pilih hari | [1 Minggu] ini [0 kamu ada waktu]? | Senin aku [0 harus] ke [1 dokter gigi]. | Selasa [0 giliranku] mengajak [1 anjing] jalan. | Rabu [0 aku bisa] setelah jam [1 enam]. | Sip, [0 kita sepakati] Rabu jam [1 tujuh].
+vi | Chọn ngày | [1 Tuần] này bạn [0 rảnh không]? | Thứ hai mình [0 phải] đi [1 nha sĩ]. | Thứ ba [0 đến lượt mình] dắt [1 chó] đi dạo. | Thứ tư sau [1 sáu] giờ thì [0 được]. | Tuyệt, [0 chốt] thứ tư lúc [1 bảy] giờ nhé.
+
+@ plan-b13 | 초급 | 약속 | ja
+en | The umbrella promise | It [0 started to] rain after [1 school]. | Ken [0 lent me] his only [1 umbrella]. | "[0 Give it back] tomorrow," he said with a [1 smile]. | Then he [0 ran home] with his bag on his [1 head]. | Tomorrow I will [0 bring it] back with a [1 cookie].
+ko | 우산 약속 | [1 학교] 끝나고 비가 [0 오기 시작했어요]. | 켄은 하나뿐인 [1 우산]을 [0 빌려줬어요]. | “내일 [0 돌려줘].” 켄이 [1 웃으며] 말했어요. | 그러고는 가방을 [1 머리]에 이고 [0 집으로 뛰어갔어요]. | 내일은 [1 쿠키]랑 같이 [0 가져다줄 거예요].
+ja | 傘の約束 | [1 学校]のあと、雨が[0 降り始めました]。 | ケンはたった一本の[1 傘]を[0 貸してくれました]。 | 「明日[0 返してね]」と[1 笑って]言いました。 | そしてかばんを[1 頭]にのせて[0 走って帰りました]。 | 明日は[1 クッキー]を添えて[0 持っていきます]。
+zh | 雨伞之约 | [1 放学]后[0 下起了]雨。 | 小健把他唯一的[1 雨伞][0 借给了我]。 | 他[1 笑着]说：“明天[0 还我]。” | 然后把书包顶在[1 头]上[0 跑回家]了。 | 明天我会带着[1 饼干][0 还给他]。
+es | La promesa del paraguas | [0 Empezó a] llover después del [1 colegio]. | Ken [0 me prestó] su único [1 paraguas]. | «[0 Devuélvemelo] mañana», dijo con una [1 sonrisa]. | Luego [0 corrió a casa] con la mochila en la [1 cabeza]. | Mañana se lo [0 llevaré] con una [1 galleta].
+id | Janji payung | Sepulang [1 sekolah], hujan [0 mulai turun]. | Ken [0 meminjamiku] satu-satunya [1 payung] miliknya. | “[0 Kembalikan] besok,” katanya sambil [1 tersenyum]. | Lalu dia [0 berlari pulang] dengan tas di atas [1 kepala]. | Besok akan [0 kubawa] bersama sepotong [1 kue kering].
+vi | Lời hẹn chiếc ô | [1 Tan học], trời [0 bắt đầu] mưa. | Ken [0 cho mình mượn] chiếc [1 ô] duy nhất. | “Mai [0 trả nhé],” cậu ấy [1 cười] nói. | Rồi cậu ấy đội cặp lên [1 đầu] [0 chạy về nhà]. | Mai mình sẽ [0 mang trả] kèm một cái [1 bánh quy].
+
+@ plan-b14 | 초급 | 약속 | all
+en | Message: running late | Sorry, I [0 am running] ten [1 minutes] late. | My [1 bus] [0 is stuck] behind a truck. | The truck is [0 full of] [1 ducks]. | Please [0 order] a [1 coffee] for me. | I [0 will pay] you [1 back], I promise.
+ko | 메시지: 좀 늦어 | 미안, 십 [1 분] [0 늦을 것 같아]. | 내 [1 버스]가 트럭 뒤에 [0 갇혔어]. | 트럭에 [1 오리]가 [0 가득해]. | 내 [1 커피]도 하나 [0 시켜 줘]. | 꼭 [1 돈]은 [0 갚을게], 약속해.
+ja | メッセージ：遅れます | ごめん、１０[1 分][0 遅れそう]。 | 私の[1 バス]がトラックの後ろで[0 動けないの]。 | トラックは[1 アヒル]で[0 いっぱい]。 | 私の[1 コーヒー]も[0 頼んでおいて]。 | [1 お金]は必ず[0 返すから]。
+zh | 消息：要迟到了 | 对不起，我[0 要晚到]十[1 分钟]。 | 我的[1 公交车][0 堵在]一辆卡车后面了。 | 卡车上[0 装满了][1 鸭子]。 | 帮我[0 点]一杯[1 咖啡]吧。 | [1 钱]我一定[0 还你]，说话算数。
+es | Mensaje: llego tarde | Perdona, [0 voy con] diez [1 minutos] de retraso. | Mi [1 autobús] [0 está atascado] detrás de un camión. | El camión [0 va lleno de] [1 patos]. | [0 Pídeme] un [1 café], por favor. | Te [0 pagaré] el [1 dinero], te lo prometo.
+id | Pesan: aku telat | Maaf, aku [0 bakal telat] sepuluh [1 menit]. | [1 Busku] [0 terjebak] di belakang truk. | Truknya [0 penuh dengan] [1 bebek]. | Tolong [0 pesankan] [1 kopi] untukku. | [1 Uangnya] pasti [0 kuganti], janji.
+vi | Tin nhắn: mình đến muộn | Xin lỗi, mình [0 bị muộn] mười [1 phút]. | [1 Xe buýt] của mình [0 kẹt] sau một xe tải. | Xe tải [0 chở đầy] [1 vịt]. | [0 Gọi giúp] mình một ly [1 cà phê] nhé. | [1 Tiền] mình sẽ [0 trả lại], hứa đấy.
+
+@ plan-b15 | 초급 | 약속 | zh
+en | Saturday picnic | [0 Let's have] a picnic in the [1 park] on Saturday. | I will [0 take care of] the [1 sandwiches]. | Can you [0 bring] a big [1 blanket]? | If it [0 rains], we eat in my [1 living room]. | It rained, and the [1 cat] [0 sat on] the sandwiches.
+ko | 토요일 소풍 | 토요일에 [1 공원]에서 소풍 [0 하자]. | [1 샌드위치]는 내가 [0 맡을게]. | 큰 [1 돗자리] 좀 [0 가져올 수 있어]? | 비가 [0 오면] 우리 집 [1 거실]에서 먹자. | 비가 왔고, [1 고양이]가 샌드위치 위에 [0 앉았어요].
+ja | 土曜のピクニック | 土曜日、[1 公園]でピクニック[0 しよう]。 | [1 サンドイッチ]は[0 私に任せて]。 | 大きい[1 シート]を[0 持ってきてくれる]？ | 雨が[0 降ったら]、うちの[1 居間]で食べよう。 | 雨が降り、[1 猫]がサンドイッチの上に[0 座りました]。
+zh | 周六野餐 | 星期六我们去[1 公园][0 野餐吧]。 | [1 三明治][0 包在我身上]。 | 你能[0 带]一块大[1 垫子]来吗？ | 要是[0 下雨]，就在我家[1 客厅]吃。 | 结果下雨了，[1 猫][0 坐在]了三明治上。
+es | Picnic del sábado | El sábado [0 hagamos] un picnic en el [1 parque]. | Yo [0 me encargo de] los [1 bocadillos]. | ¿Puedes [0 traer] una [1 manta] grande? | Si [0 llueve], comemos en mi [1 salón]. | Llovió, y el [1 gato] [0 se sentó en] los bocadillos.
+id | Piknik hari Sabtu | Sabtu [0 kita piknik] di [1 taman], yuk. | [1 Roti lapis] [0 biar aku urus]. | Bisa [0 bawakan] [1 tikar] besar? | Kalau [0 hujan], kita makan di [1 ruang tamu] rumahku. | Ternyata hujan, dan [1 kucing] [0 duduk di atas] roti lapisnya.
+vi | Dã ngoại thứ bảy | Thứ bảy [0 đi dã ngoại] ở [1 công viên] nhé. | [1 Bánh mì kẹp] để mình [0 lo]. | Bạn [0 mang] được tấm [1 thảm] to không? | Nếu [0 mưa] thì ăn ở [1 phòng khách] nhà mình. | Trời mưa thật, và [1 mèo] [0 ngồi lên] bánh mì.
+
+@ plan-b16 | 초급 | 약속 | es
+en | Movie night rules | Friday is [0 movie night] at Leo's [1 house]. | Everyone [0 brings] one [1 snack]. | No phones [0 are allowed] on the [1 sofa]. | The guest [0 gets to] choose the [1 film]. | Leo always [0 falls asleep] before the [1 ending].
+ko | 영화의 밤 규칙 | 금요일은 레오 [1 집]에서 [0 영화의 밤]이에요. | 모두 [1 간식]을 하나씩 [0 가져와요]. | [1 소파]에서는 휴대폰 [0 금지]예요. | [1 영화]는 손님이 [0 고를 수 있어요]. | 레오는 늘 [1 결말] 전에 [0 잠들어요].
+ja | 映画の夜のルール | 金曜はレオの[1 家]で[0 映画の夜]です。 | みんな[1 おやつ]を一つ[0 持ってきます]。 | [1 ソファ]では携帯[0 禁止]です。 | [1 映画]はお客さんが[0 選べます]。 | レオはいつも[1 結末]の前に[0 寝てしまいます]。
+zh | 电影之夜的规矩 | 星期五在里奥[1 家]是[0 电影之夜]。 | 每人[0 带]一样[1 零食]。 | [1 沙发]上[0 不许]看手机。 | [1 片子][0 由客人来]选。 | 里奥总是在[1 结局]前[0 睡着]。
+es | Normas de la noche de cine | El viernes es [0 noche de cine] en [1 casa] de Leo. | Cada uno [0 trae] un [1 picoteo]. | En el [1 sofá] [0 no se permiten] móviles. | El invitado [0 puede] elegir la [1 película]. | Leo siempre [0 se duerme] antes del [1 final].
+id | Aturan malam film | Jumat adalah [0 malam film] di [1 rumah] Leo. | Semua [0 membawa] satu [1 camilan]. | Ponsel [0 dilarang] di atas [1 sofa]. | Tamu [0 boleh] memilih [1 filmnya]. | Leo selalu [0 tertidur] sebelum [1 tamat].
+vi | Luật đêm xem phim | Thứ sáu là [0 đêm xem phim] ở [1 nhà] Leo. | Ai cũng [0 mang theo] một món [1 ăn vặt]. | Trên [1 sofa] thì [0 cấm] dùng điện thoại. | Khách [0 được] chọn [1 phim]. | Leo lần nào cũng [0 ngủ gục] trước [1 đoạn kết].
+
+@ plan-b17 | 초급 | 약속 | id
+en | Dad, it's game day | Dad, please [0 remember]: my [1 game] is today. | It [0 begins] at four o'clock at the [1 school]. | [0 Don't forget] my clean [1 socks]. | You [0 promised] to shout very [1 loudly]. | But [0 not my] baby [1 name], please.
+ko | 아빠, 오늘 경기야 | 아빠, [0 기억해 줘]. 오늘 내 [1 경기]야. | [1 학교]에서 네 시에 [0 시작해]. | 깨끗한 [1 양말] [0 잊지 마]. | 아주 [1 크게] 응원하기로 [0 약속했지]. | 그래도 아기 때 [1 이름]은 [0 부르지 말아] 줘.
+ja | パパ、今日は試合 | パパ、[0 忘れないで]。今日は私の[1 試合]です。 | [1 学校]で４時に[0 始まります]。 | きれいな[1 靴下]を[0 忘れずに]。 | とても[1 大きな声]で応援すると[0 約束したよね]。 | でも赤ちゃんのころの[1 呼び名]は[0 やめて]ね。
+zh | 爸爸，今天比赛 | 爸爸，[0 记住]哦：今天有我的[1 比赛]。 | 四点在[1 学校][0 开始]。 | [0 别忘了]我的干净[1 袜子]。 | 你[0 答应过]要[1 大声]喊加油。 | 但是[0 别喊]我的[1 小名]，拜托。
+es | Papá, hoy juego | Papá, [0 acuérdate]: hoy es mi [1 partido]. | [0 Empieza] a las cuatro en el [1 colegio]. | [0 No olvides] mis [1 calcetines] limpios. | [0 Prometiste] animar muy [1 fuerte]. | Pero [0 sin usar] mi [1 apodo] de bebé, por favor.
+id | Ayah, hari ini tanding | Ayah, [0 ingat ya], hari ini [1 pertandinganku]. | [0 Mulai] jam empat di [1 sekolah]. | [0 Jangan lupa] [1 kaus kaki] bersihku. | Ayah [0 janji] mau bersorak [1 keras] sekali. | Tapi [0 jangan pakai] [1 panggilan] waktu bayiku, ya.
+vi | Bố ơi, hôm nay con thi đấu | Bố ơi, [0 nhớ nhé]: hôm nay con có [1 trận đấu]. | [0 Bắt đầu] lúc bốn giờ ở [1 trường]. | [0 Đừng quên] [1 tất] sạch của con. | Bố [0 hứa] sẽ cổ vũ thật [1 to] đấy. | Nhưng [0 đừng gọi] con bằng [1 tên] hồi bé nhé.
+
+@ plan-b18 | 초급 | 약속 | vi
+en | See you among the shelves | Nora: Can we [0 study together] at the [1 library]? | Ben: Sure, but I [0 talk] a [1 lot]. | Nora: Then we [0 pass] little [1 notes]. | Ben: Here is my first [1 note]: I am [0 hungry]. | Nora: [0 Me too]. Let's go get [1 noodles].
+ko | 책장 사이에서 만나 | 노라: [1 도서관]에서 [0 같이 공부할래]? | 벤: 좋아, 근데 나 [1 말]이 [0 많아]. | 노라: 그럼 [1 쪽지]를 [0 주고받자]. | 벤: 첫 [1 쪽지]야. 나 [0 배고파]. | 노라: [0 나도]. [1 국수] 먹으러 가자.
+ja | 本棚のあいだで会おう | ノラ：[1 図書館]で[0 一緒に勉強しない]？ | ベン：いいよ。でも僕は[1 おしゃべり]が[0 多いよ]。 | ノラ：じゃあ[1 メモ]を[0 回そう]。 | ベン：最初の[1 メモ]。[0 おなかすいた]。 | ノラ：[0 私も]。[1 ラーメン]を食べに行こう。
+zh | 书架间见 | 诺拉：我们能在[1 图书馆][0 一起学习]吗？ | 本：行啊，可我[1 话][0 很多]。 | 诺拉：那就[0 传]小[1 纸条]。 | 本：第一张[1 纸条]：我[0 饿了]。 | 诺拉：[0 我也是]。去吃[1 面]吧。
+es | Nos vemos entre los estantes | Nora: ¿Podemos [0 estudiar juntos] en la [1 biblioteca]? | Ben: Vale, pero [0 hablo] [1 mucho]. | Nora: Entonces nos [0 pasamos] [1 notitas]. | Ben: Primera [1 notita]: [0 tengo hambre]. | Nora: [0 Yo también]. Vamos a comer [1 fideos].
+id | Ketemu di antara rak buku | Nora: Bisa kita [0 belajar bareng] di [1 perpustakaan]? | Ben: Boleh, tapi aku [0 banyak] [1 bicara]. | Nora: Kalau begitu kita [0 kirim-kiriman] [1 catatan] kecil. | Ben: Ini [1 catatan] pertama: aku [0 lapar]. | Nora: [0 Aku juga]. Ayo makan [1 mi].
+vi | Gặp nhau giữa những kệ sách | Nora: Mình [0 học chung] ở [1 thư viện] được không? | Ben: Được, nhưng mình [0 nói] [1 nhiều] lắm. | Nora: Thế thì mình [0 chuyền] [1 giấy] cho nhau. | Ben: Tờ [1 giấy] đầu tiên: mình [0 đói]. | Nora: [0 Mình cũng vậy]. Đi ăn [1 mì] thôi.
+
+@ plan-b19 | 초급 | 약속 | en
+en | New Year plan | This year, I [0 made a promise] to my [1 grandpa]. | I will [0 visit him] every [1 month]. | He will [0 teach me] how to play [1 chess]. | I will [0 show him] how to use his [1 phone]. | So far, he [0 wins] and I am very [1 patient].
+ko | 새해 약속 | 올해 [1 할아버지]께 [0 약속했어요]. | [1 달]마다 [0 찾아뵐 거예요]. | 할아버지는 [1 체스] 두는 법을 [0 가르쳐 주실 거예요]. | 저는 [1 휴대폰] 쓰는 법을 [0 알려 드릴 거예요]. | 지금까지는 할아버지가 [0 이기시고] 저는 아주 [1 참고] 있어요.
+ja | 新年の約束 | 今年、[1 祖父]に[0 約束しました]。 | 毎[1 月]、[0 会いに行きます]。 | 祖父は[1 チェス]の指し方を[0 教えてくれます]。 | 私は[1 携帯]の使い方を[0 教えてあげます]。 | 今のところ、祖父が[0 勝ち]、私はとても[1 我慢強い]です。
+zh | 新年约定 | 今年，我向[1 爷爷][0 许了个诺]。 | 我每个[1 月]都[0 去看他]。 | 他[0 教我]下[1 国际象棋]。 | 我[0 教他]用[1 手机]。 | 到目前为止，他[0 一直赢]，我很有[1 耐心]。
+es | Propósito de Año Nuevo | Este año [0 le hice una promesa] a mi [1 abuelo]. | [0 Iré a verlo] todos los [1 meses]. | Él [0 me enseñará] a jugar al [1 ajedrez]. | Yo [0 le enseñaré] a usar el [1 móvil]. | De momento, él [0 gana] y yo tengo mucha [1 paciencia].
+id | Janji tahun baru | Tahun ini aku [0 berjanji] kepada [1 Kakek]. | Aku akan [0 menjenguknya] tiap [1 bulan]. | Kakek akan [0 mengajariku] main [1 catur]. | Aku akan [0 menunjukkan] cara memakai [1 ponsel]. | Sejauh ini Kakek [0 menang] dan aku sangat [1 sabar].
+vi | Lời hứa năm mới | Năm nay mình [0 đã hứa] với [1 ông]. | [1 Tháng] nào mình cũng [0 đến thăm ông]. | Ông sẽ [0 dạy mình] chơi [1 cờ vua]. | Mình sẽ [0 chỉ ông] cách dùng [1 điện thoại]. | Đến giờ thì ông [0 toàn thắng] còn mình rất [1 kiên nhẫn].
+
+@ plan-b20 | 초급 | 약속 | all
+en | Sign at the bakery | We [0 are closed] this [1 Monday]. | Our [1 baker] [0 is getting married]! | Please [0 come back] on [1 Tuesday] for bread. | There will be free [1 cake] [0 for everyone]. | [0 Don't tell] the [1 baker]; it is a surprise.
+ko | 빵집 안내문 | 이번 [1 월요일]은 [0 쉽니다]. | 우리 [1 제빵사]가 [0 결혼해요]! | 빵은 [1 화요일]에 [0 다시 오세요]. | [0 모두에게] 공짜 [1 케이크]를 드려요. | [1 제빵사]에게는 [0 말하지 마세요]. 깜짝 선물이에요.
+ja | パン屋の貼り紙 | 今週の[1 月曜日]は[0 お休みします]。 | うちの[1 パン職人]が[0 結婚します]！ | パンは[1 火曜日]に[0 また来てください]。 | [0 皆様に]無料の[1 ケーキ]があります。 | [1 職人]には[0 内緒にして]ください。サプライズです。
+zh | 面包店告示 | 本[1 星期一][0 休息]。 | 我们的[1 面包师][0 要结婚了]！ | 买面包请[1 星期二][0 再来]。 | 届时[0 人人]都有免费[1 蛋糕]。 | [0 别告诉][1 面包师]，这是个惊喜。
+es | Cartel en la panadería | Este [1 lunes] [0 cerramos]. | ¡Nuestro [1 panadero] [0 se casa]! | [0 Vuelvan] el [1 martes] a por pan. | Habrá [1 tarta] gratis [0 para todos]. | [0 No se lo digan] al [1 panadero]; es una sorpresa.
+id | Pengumuman toko roti | [1 Senin] ini kami [0 tutup]. | [1 Tukang roti] kami [0 mau menikah]! | Silakan [0 kembali] hari [1 Selasa] untuk roti. | Ada [1 kue] gratis [0 untuk semua orang]. | [0 Jangan bilang] ke [1 tukang rotinya], ini kejutan.
+vi | Thông báo tiệm bánh | [1 Thứ hai] này tiệm [0 đóng cửa]. | Anh [1 thợ bánh] của chúng tôi [0 cưới vợ]! | Mua bánh mì xin [1 thứ ba] [0 quay lại]. | Sẽ có [1 bánh kem] miễn phí [0 cho mọi người]. | [0 Đừng nói] với [1 thợ bánh] nhé, bí mật đấy.

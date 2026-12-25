@@ -1,0 +1,89 @@
+@ trip-b01 | 초급 | 여행 | all
+en | The Heavy Bag | I [0 packed] my [1 suitcase] for a two-day trip. | My mother [0 tried to lift] it and [1 laughed]. | "Are you [0 moving to] another [1 country]?" she asked. | I [0 took out] four pairs of [1 shoes]. | Then she [0 put in] ten jars of [1 food] for my aunt.
+ko | 무거운 가방 | 이틀짜리 여행을 가려고 [1 여행 가방]을 [0 쌌어요]. | 엄마가 그걸 [0 들어 보려다가] [1 웃었어요]. | "다른 [1 나라]로 [0 이사 가니]?" 하고 물었어요. | 저는 [1 신발] 네 켤레를 [0 뺐어요]. | 그러자 엄마는 이모 드릴 [1 반찬] 열 통을 [0 넣었어요].
+ja | 重いかばん | 一泊二日の旅行のために[1 スーツケース]を[0 詰めました]。 | 母はそれを[0 持ち上げようとして]、[1 笑いました]。 | 「[1 外国]に[0 引っ越すの]？」と聞かれました。 | 私は[1 靴]を四足[0 出しました]。 | すると母は、おばに渡す[1 おかず]を十個も[0 入れました]。
+zh | 沉重的箱子 | 为了两天的旅行，我[0 收拾了][1 行李箱]。 | 妈妈[0 想提起来]，结果[1 笑了]。 | 她问：“你要[0 搬去]别的[1 国家]吗？” | 我[0 拿出了]四双[1 鞋]。 | 然后她给阿姨[0 放进去]十罐[1 吃的]。
+es | La maleta pesada | [0 Hice] la [1 maleta] para un viaje de dos días. | Mi madre [0 intentó levantarla] y se [1 rio]. | «¿Te [0 vas a vivir] a otro [1 país]?», preguntó. | [0 Saqué] cuatro pares de [1 zapatos]. | Entonces ella [0 metió] diez botes de [1 comida] para mi tía.
+id | Koper Berat | Saya [0 mengemas] [1 koper] untuk perjalanan dua hari. | Ibu [0 mencoba mengangkatnya] lalu [1 tertawa]. | "Kamu mau [0 pindah ke] [1 negara] lain?" tanyanya. | Saya [0 mengeluarkan] empat pasang [1 sepatu]. | Lalu Ibu [0 memasukkan] sepuluh stoples [1 makanan] untuk Tante.
+vi | Chiếc vali nặng | Mình [0 xếp đồ] vào [1 vali] cho chuyến đi hai ngày. | Mẹ [0 thử nhấc] nó lên rồi [1 cười]. | Mẹ hỏi: "Con [0 chuyển đến] [1 nước] khác ở à?" | Mình [0 bỏ ra] bốn đôi [1 giày]. | Thế là mẹ [0 nhét vào] mười hũ [1 đồ ăn] gửi cho dì.
+
+@ trip-b02 | 초급 | 여행 | en
+en | The Wrong Side | On my first day in London, I [0 waited for] the [1 bus]. | It [0 did not come] for a long [1 time]. | Then I [0 saw] three buses across the [1 street]. | I was [0 on the wrong side] of the [1 road]. | A kind [1 child] [0 pointed this out] to me.
+ko | 반대편 | 런던에 온 첫날 저는 [1 버스]를 [0 기다렸어요]. | [1 시간]이 오래 지나도 [0 오지 않았어요]. | 그때 [1 길] 건너편에 버스 세 대가 [0 보였어요]. | 저는 [1 도로]의 [0 반대편에] 서 있었어요. | 친절한 [1 아이]가 그걸 [0 알려 줬어요].
+ja | 反対側 | ロンドンに来た初日、私は[1 バス]を[0 待ちました]。 | 長い[1 時間]、バスは[0 来ませんでした]。 | すると[1 通り]の向こうにバスが三台[0 見えました]。 | 私は[1 道路]の[0 反対側に]いたのです。 | 親切な[1 子ども]がそれを[0 教えてくれました]。
+zh | 站错了边 | 到伦敦的第一天，我在[0 等][1 公交车]。 | 过了很长[1 时间]车都[0 没来]。 | 后来我[0 看见][1 街]对面有三辆公交车。 | 原来我站[0 反了]，在[1 马路]的另一边。 | 一个好心的[1 小孩][0 告诉了我]。
+es | El lado equivocado | Mi primer día en Londres [0 esperé] el [1 autobús]. | [0 No llegó] en mucho [1 tiempo]. | Entonces [0 vi] tres autobuses al otro lado de la [1 calle]. | Yo estaba [0 en el lado equivocado] de la [1 carretera]. | Un [1 niño] amable me lo [0 explicó].
+id | Sisi yang Salah | Pada hari pertama di London, saya [0 menunggu] [1 bus]. | [1 Waktu] berlalu lama, tetapi bus [0 tidak datang]. | Lalu saya [0 melihat] tiga bus di seberang [1 jalan]. | Ternyata saya berada [0 di sisi yang salah] dari [1 jalan raya]. | Seorang [1 anak] baik hati [0 memberi tahu saya].
+vi | Sai bên đường | Ngày đầu ở London, mình [0 đứng đợi] [1 xe buýt]. | Mãi một [1 lúc] lâu xe [0 không đến]. | Rồi mình [0 thấy] ba chiếc xe buýt bên kia [1 phố]. | Hóa ra mình đứng [0 nhầm bên] [1 đường]. | Một [1 em bé] tốt bụng [0 chỉ cho mình].
+
+@ trip-b03 | 초급 | 여행 | all
+en | The Window | I [0 paid extra] for a [1 window] seat on the plane. | I [0 wanted to see] the [1 mountains]. | But my seat [0 was next to] a plain [1 wall]. | The man [0 in front of] me slept with his window [1 closed]. | So I [0 watched] a video about [1 mountains] instead.
+ko | 비행기 창가 | 비행기 [1 창가] 자리를 [0 돈을 더 내고] 샀어요. | [1 산]을 [0 보고 싶었어요]. | 그런데 제 자리 [0 옆에는] 그냥 [1 벽]뿐이었어요. | [0 앞자리] 아저씨는 창문을 [1 닫은] 채 잤어요. | 그래서 저는 대신 [1 산] 영상을 [0 봤어요].
+ja | 窓側の席 | 飛行機の[1 窓]側の席に[0 追加料金を払いました]。 | [1 山]が[0 見たかったのです]。 | でも私の席の[0 隣は]ただの[1 壁]でした。 | [0 前の]席の人は窓を[1 閉めて]寝ていました。 | だから代わりに[1 山]の動画を[0 見ました]。
+zh | 靠窗座位 | 为了飞机上的[1 靠窗]座位，我[0 多花了钱]。 | 我[0 想看看][1 山]。 | 可我的座位[0 旁边]只是一面[1 墙]。 | [0 前面]的大叔[1 关着]窗睡觉。 | 于是我只好[0 看]关于[1 山]的视频。
+es | La ventanilla | [0 Pagué más] por un asiento de [1 ventanilla] en el avión. | [0 Quería ver] las [1 montañas]. | Pero [0 al lado de] mi asiento solo había una [1 pared]. | El señor [0 de delante] durmió con la ventanilla [1 cerrada]. | Así que [0 vi] un vídeo de [1 montañas].
+id | Kursi Jendela | Saya [0 membayar lebih] demi kursi [1 jendela] di pesawat. | Saya [0 ingin melihat] [1 gunung]. | Tapi [0 di samping] kursi saya hanya ada [1 dinding]. | Bapak [0 di depan] saya tidur dengan jendela [1 tertutup]. | Jadi saya [0 menonton] video tentang [1 gunung] saja.
+vi | Ghế cạnh cửa sổ | Mình [0 trả thêm tiền] để ngồi ghế [1 cửa sổ] trên máy bay. | Mình [0 muốn ngắm] [1 núi]. | Nhưng [0 bên cạnh] ghế mình chỉ là một bức [1 tường]. | Bác [0 ngồi trước] thì ngủ, cửa sổ [1 đóng] kín. | Thế là mình đành [0 xem] video về [1 núi].
+
+@ trip-b04 | 초급 | 여행 | ko
+en | The Night Train | I [0 took] the night [1 train] from Seoul to Busan. | I [0 set an alarm] and closed my [1 eyes]. | When I [0 woke up], I saw the [1 sea]. | "Great, I [0 am here]!" I thought [1 happily]. | But the train [0 had already gone] back to [1 Seoul] and returned.
+ko | 밤 기차 | 서울에서 부산까지 밤 [1 기차]를 [0 탔어요]. | [0 알람을 맞추고] [1 눈]을 감았어요. | [0 일어나 보니] [1 바다]가 보였어요. | "좋아, [0 도착했다]!" 하고 [1 기쁘게] 생각했어요. | 그런데 기차는 [0 이미] [1 서울]에 갔다가 다시 온 거였어요.
+ja | 夜行列車 | ソウルから釜山まで夜の[1 列車]に[0 乗りました]。 | [0 アラームをかけて]、[1 目]を閉じました。 | [0 起きると]、[1 海]が見えました。 | 「よし、[0 着いた]！」と[1 うれしく]思いました。 | でも列車は[0 もう]一度[1 ソウル]へ行って戻ってきた後でした。
+zh | 夜车 | 我从首尔[0 坐]夜间[1 火车]去釜山。 | 我[0 定好闹钟]，闭上了[1 眼睛]。 | 我[0 一醒来]就看见了[1 大海]。 | 我[1 高兴地]想：“太好了，[0 到了]！” | 可是火车[0 早就]回过一趟[1 首尔]又开回来了。
+es | El tren nocturno | [0 Cogí] el [1 tren] nocturno de Seúl a Busan. | [0 Puse la alarma] y cerré los [1 ojos]. | [0 Al despertar] vi el [1 mar]. | «¡Bien, [0 ya he llegado]!», pensé [1 feliz]. | Pero el tren [0 ya había vuelto] a [1 Seúl] y regresado otra vez.
+id | Kereta Malam | Saya [0 naik] [1 kereta] malam dari Seoul ke Busan. | Saya [0 memasang alarm] dan memejamkan [1 mata]. | [0 Begitu bangun], saya melihat [1 laut]. | "Asyik, [0 sudah sampai]!" pikir saya dengan [1 gembira]. | Ternyata kereta [0 sudah] sempat ke [1 Seoul] dan kembali lagi.
+vi | Chuyến tàu đêm | Mình [0 đi] [1 tàu] đêm từ Seoul xuống Busan. | Mình [0 đặt báo thức] rồi nhắm [1 mắt]. | [0 Vừa tỉnh dậy] thì thấy [1 biển]. | "Hay quá, [0 đến nơi rồi]!" mình [1 vui mừng] nghĩ. | Hóa ra tàu [0 đã kịp] quay về [1 Seoul] rồi chạy lại.
+
+@ trip-b05 | 초급 | 여행 | all
+en | My New Friend | A [1 dog] [0 followed me] on the island all day. | It [0 waited] outside every [1 shop]. | I [0 gave it] half of my [1 sandwich]. | I [0 thought] we were [1 friends] forever. | Then it [0 left with] a tourist who had [1 sausages].
+ko | 새 친구 | 섬에서 [1 개] 한 마리가 하루 종일 저를 [0 따라다녔어요]. | [1 가게]마다 밖에서 [0 기다렸어요]. | 저는 [1 샌드위치] 반을 [0 줬어요]. | 우리가 영원한 [1 친구]라고 [0 생각했어요]. | 그런데 개는 [1 소시지]를 든 관광객을 [0 따라갔어요].
+ja | 新しい友だち | 島で一匹の[1 犬]が一日中私に[0 ついてきました]。 | どの[1 店]でも外で[0 待っていました]。 | 私は[1 サンドイッチ]を半分[0 あげました]。 | ずっと[1 友だち]だと[0 思いました]。 | すると犬は[1 ソーセージ]を持った観光客と[0 行ってしまいました]。
+zh | 新朋友 | 在岛上，一只[1 狗]整天[0 跟着我]。 | 每到一家[1 店]，它都在外面[0 等]。 | 我把[1 三明治][0 分给它]一半。 | 我[0 以为]我们会永远是[1 朋友]。 | 结果它[0 跟着]一个拿[1 香肠]的游客走了。
+es | Mi nuevo amigo | En la isla un [1 perro] [0 me siguió] todo el día. | [0 Esperaba] fuera de cada [1 tienda]. | [0 Le di] la mitad de mi [1 bocadillo]. | [0 Creí] que éramos [1 amigos] para siempre. | Luego [0 se fue con] un turista que llevaba [1 salchichas].
+id | Teman Baru | Di pulau itu seekor [1 anjing] [0 mengikuti saya] seharian. | Dia [0 menunggu] di luar setiap [1 toko]. | Saya [0 memberinya] setengah [1 roti lapis]. | Saya [0 kira] kami akan jadi [1 sahabat] selamanya. | Lalu dia [0 pergi bersama] turis yang membawa [1 sosis].
+vi | Người bạn mới | Trên đảo, một chú [1 chó] [0 đi theo mình] cả ngày. | Đến [1 cửa hàng] nào nó cũng [0 đợi] bên ngoài. | Mình [0 cho nó] nửa cái [1 bánh mì kẹp]. | Mình [0 tưởng] hai đứa sẽ là [1 bạn] mãi mãi. | Rồi nó [0 đi theo] một du khách cầm [1 xúc xích].
+
+@ trip-b06 | 초급 | 여행 | ja
+en | The Hot Spring | I [0 went to] a hot [1 spring] in the snowy mountains. | The [1 water] [0 felt wonderful] after a long walk. | An old [1 monkey] [0 sat] near the edge. | It [0 looked at] me and then at my [1 towel]. | I [0 came back] to the room without the [1 towel].
+ko | 온천 | 눈 쌓인 산속의 [1 온천]에 [0 갔어요]. | 오래 걸은 뒤라 [1 물]이 [0 정말 좋았어요]. | 늙은 [1 원숭이] 한 마리가 가장자리에 [0 앉아 있었어요]. | 원숭이는 저를 [0 보더니] 제 [1 수건]을 봤어요. | 저는 [1 수건] 없이 방으로 [0 돌아왔어요].
+ja | 温泉 | 雪山の[1 温泉]に[0 行きました]。 | 長く歩いた後の[1 お湯]は[0 最高でした]。 | 年をとった[1 猿]が端に[0 座っていました]。 | 猿は私を[0 見て]、次に私の[1 タオル]を見ました。 | 私は[1 タオル]なしで部屋に[0 戻りました]。
+zh | 温泉 | 我[0 去了]雪山里的一处[1 温泉]。 | 走了很久之后，[1 水][0 舒服极了]。 | 一只老[1 猴子][0 坐]在池边。 | 它[0 看了看]我，又看了看我的[1 毛巾]。 | 我没带着[1 毛巾][0 回到了]房间。
+es | Las aguas termales | [0 Fui a] unas [1 termas] en las montañas nevadas. | Tras una larga caminata, el [1 agua] [0 sentaba de maravilla]. | Un [1 mono] viejo [0 estaba sentado] en el borde. | Me [0 miró] y luego miró mi [1 toalla]. | [0 Volví] a la habitación sin la [1 toalla].
+id | Pemandian Air Panas | Saya [0 pergi ke] [1 pemandian] air panas di pegunungan bersalju. | Setelah berjalan jauh, [1 airnya] [0 terasa nikmat sekali]. | Seekor [1 monyet] tua [0 duduk] di tepi kolam. | Dia [0 memandang] saya, lalu memandang [1 handuk] saya. | Saya [0 kembali] ke kamar tanpa [1 handuk].
+vi | Suối nước nóng | Mình [0 đi] tắm [1 suối] nước nóng trên núi tuyết. | Sau khi đi bộ lâu, [1 nước] ấm [0 dễ chịu vô cùng]. | Một con [1 khỉ] già [0 ngồi] bên mép hồ. | Nó [0 nhìn] mình rồi nhìn sang cái [1 khăn]. | Mình [0 trở về] phòng mà không còn [1 khăn].
+
+@ trip-b07 | 초급 | 여행 | all
+en | The Map | My [1 phone] [0 died] in the old town. | I [0 bought] a paper [1 map] from a small stand. | I [0 walked for] an hour to find the [1 museum]. | [0 Finally], I asked a [1 police officer]. | He [0 turned] my map [1 upside down] and smiled.
+ko | 지도 | 구시가지에서 [1 휴대폰]이 [0 꺼졌어요]. | 작은 가판대에서 종이 [1 지도]를 [0 샀어요]. | [1 박물관]을 찾느라 한 시간을 [0 걸었어요]. | [0 결국] [1 경찰관]에게 물어봤어요. | 경찰관은 제 지도를 [1 위아래로] [0 뒤집어 주고] 웃었어요.
+ja | 地図 | 古い町で[1 携帯]の電池が[0 切れました]。 | 小さな売店で紙の[1 地図]を[0 買いました]。 | [1 博物館]を探して一時間[0 歩きました]。 | [0 とうとう][1 お巡りさん]に聞きました。 | お巡りさんは私の地図を[1 上下逆に][0 直して]、ほほえみました。
+zh | 地图 | 在老城里，我的[1 手机][0 没电了]。 | 我在一个小摊上[0 买了]一张纸质[1 地图]。 | 为了找[1 博物馆]，我[0 走了]一个小时。 | [0 最后]我问了一位[1 警察]。 | 他把我的地图[1 倒][0 转过来]，笑了。
+es | El mapa | En el casco antiguo mi [1 móvil] [0 se apagó]. | [0 Compré] un [1 mapa] de papel en un quiosco. | [0 Caminé] una hora buscando el [1 museo]. | [0 Al final] le pregunté a un [1 policía]. | Él [0 giró] mi mapa, que estaba [1 al revés], y sonrió.
+id | Peta | Di kota tua, [1 ponsel] saya [0 mati]. | Saya [0 membeli] [1 peta] kertas di sebuah kios kecil. | Saya [0 berjalan] satu jam mencari [1 museum]. | [0 Akhirnya] saya bertanya kepada seorang [1 polisi]. | Dia [0 memutar] peta saya yang ternyata [1 terbalik] dan tersenyum.
+vi | Tấm bản đồ | Ở khu phố cổ, [1 điện thoại] mình [0 hết pin]. | Mình [0 mua] một tấm [1 bản đồ] giấy ở quầy nhỏ. | Mình [0 đi bộ] một tiếng để tìm [1 bảo tàng]. | [0 Cuối cùng] mình hỏi một chú [1 công an]. | Chú [0 xoay] tấm bản đồ đang [1 lộn ngược] rồi cười.
+
+@ trip-b08 | 초급 | 여행 | zh
+en | The Panda | We [0 got up] early to see the [1 pandas] in Chengdu. | We [0 stood in line] for two [1 hours]. | At last, we [0 found] the famous [1 baby] panda. | It [0 was sleeping] with its [1 back] to us. | We all [0 took pictures] of its round [1 bottom].
+ko | 판다 | 청두에서 [1 판다]를 보려고 일찍 [0 일어났어요]. | 두 [1 시간] 동안 [0 줄을 섰어요]. | 드디어 유명한 [1 아기] 판다를 [0 찾았어요]. | 판다는 [1 등]을 돌리고 [0 자고 있었어요]. | 우리는 모두 동그란 [1 엉덩이]를 [0 찍었어요].
+ja | パンダ | 成都で[1 パンダ]を見るために早く[0 起きました]。 | 二[1 時間][0 並びました]。 | ついに有名な[1 赤ちゃん]パンダを[0 見つけました]。 | パンダはこちらに[1 背中]を向けて[0 寝ていました]。 | みんなで丸い[1 お尻]の[0 写真を撮りました]。
+zh | 熊猫 | 为了在成都看[1 熊猫]，我们很早就[0 起床了]。 | 我们[0 排了]两个[1 小时]的队。 | 终于[0 找到了]那只有名的熊猫[1 宝宝]。 | 它[1 背]对着我们[0 在睡觉]。 | 大家都[0 拍下了]它圆圆的[1 屁股]。
+es | El panda | En Chengdu [0 nos levantamos] temprano para ver los [1 pandas]. | [0 Hicimos cola] durante dos [1 horas]. | Por fin [0 encontramos] a la famosa [1 cría]. | [0 Dormía] dándonos la [1 espalda]. | Todos [0 hicimos fotos] de su [1 trasero] redondo.
+id | Panda | Kami [0 bangun] pagi-pagi untuk melihat [1 panda] di Chengdu. | Kami [0 mengantre] selama dua [1 jam]. | Akhirnya kami [0 menemukan] [1 bayi] panda yang terkenal itu. | Dia [0 sedang tidur] membelakangkan [1 punggungnya]. | Kami semua [0 memotret] [1 pantatnya] yang bulat.
+vi | Gấu trúc | Chúng mình [0 dậy] sớm để xem [1 gấu trúc] ở Thành Đô. | Cả bọn [0 xếp hàng] suốt hai [1 tiếng]. | Cuối cùng cũng [0 tìm thấy] bé gấu [1 con] nổi tiếng. | Nó [0 đang ngủ], quay [1 lưng] về phía chúng mình. | Ai cũng [0 chụp ảnh] cái [1 mông] tròn vo.
+
+@ trip-b09 | 초급 | 여행 | all
+en | The Postcard | I [0 wrote] a [1 postcard] from the beach. | I told Grandma I [0 missed] her [1 cooking]. | I [0 put it] in a red [1 box] near the hotel. | I [0 got home] one [1 month] ago. | The postcard [0 has not arrived] yet, but the [1 weather] there was lovely.
+ko | 엽서 | 바닷가에서 [1 엽서]를 [0 썼어요]. | 할머니 [1 음식]이 [0 그립다고] 적었어요. | 호텔 근처 빨간 [1 통]에 [0 넣었어요]. | 저는 한 [1 달] 전에 [0 집에 왔어요]. | 엽서는 아직 [0 도착하지 않았지만], 거기 [1 날씨]는 참 좋았어요.
+ja | 絵はがき | 海辺で[1 絵はがき]を[0 書きました]。 | 祖母の[1 料理]が[0 恋しい]と書きました。 | ホテルの近くの赤い[1 箱]に[0 入れました]。 | 私は一[1 か月]前に[0 帰ってきました]。 | はがきはまだ[0 届いていません]が、あちらの[1 天気]は最高でした。
+zh | 明信片 | 我在海边[0 写了]一张[1 明信片]。 | 我告诉奶奶我[0 想念]她做的[1 菜]。 | 我把它[0 放进]酒店附近的红色[1 邮筒]。 | 我一个[1 月]前就[0 到家了]。 | 明信片[0 还没到]，不过那边的[1 天气]真不错。
+es | La postal | [0 Escribí] una [1 postal] desde la playa. | Le dije a la abuela que [0 echaba de menos] su [1 cocina]. | [0 La metí] en un [1 buzón] rojo cerca del hotel. | [0 Volví a casa] hace un [1 mes]. | La postal [0 no ha llegado] todavía, pero allí hacía un [1 tiempo] precioso.
+id | Kartu Pos | Saya [0 menulis] [1 kartu pos] dari pantai. | Saya bilang kepada Nenek bahwa saya [0 rindu] [1 masakannya]. | Saya [0 memasukkannya] ke [1 kotak] merah dekat hotel. | Saya [0 sudah pulang] satu [1 bulan] yang lalu. | Kartu itu [0 belum sampai], tetapi [1 cuaca] di sana bagus sekali.
+vi | Tấm bưu thiếp | Mình [0 viết] một tấm [1 bưu thiếp] ở bãi biển. | Mình bảo bà là [0 nhớ] [1 cơm] bà nấu. | Mình [0 bỏ nó] vào [1 hòm thư] đỏ gần khách sạn. | Mình [0 về nhà] được một [1 tháng] rồi. | Bưu thiếp [0 vẫn chưa đến], nhưng [1 thời tiết] ở đó thì tuyệt lắm.
+
+@ trip-b10 | 초급 | 여행 | vi
+en | Crossing the Road | In Hanoi, I [0 stood at] the [1 corner] for ten minutes. | The [1 motorbikes] [0 never stopped]. | A small [1 grandmother] [0 took my hand]. | She walked [1 slowly] and [0 did not look] left or right. | [0 On the other side], she asked for a [1 photo] of my brave face.
+ko | 길 건너기 | 하노이에서 [1 길모퉁이]에 십 분 동안 [0 서 있었어요]. | [1 오토바이]가 [0 멈추질 않았어요]. | 작은 [1 할머니]가 [0 제 손을 잡았어요]. | 할머니는 [1 천천히] 걸었고 양옆을 [0 보지도 않았어요]. | [0 건너편에서] 할머니는 제 용감한 얼굴 [1 사진]을 찍자고 했어요.
+ja | 道を渡る | ハノイで、十分間[1 街角]に[0 立っていました]。 | [1 バイク]は[0 全然止まりません]。 | 小柄な[1 おばあさん]が[0 私の手を取りました]。 | おばあさんは[1 ゆっくり]歩き、左右を[0 見もしません]でした。 | [0 渡り終えると]、私の勇ましい顔の[1 写真]を撮ろうと言いました。
+zh | 过马路 | 在河内，我在[1 街角][0 站了]十分钟。 | [1 摩托车][0 从来不停]。 | 一位瘦小的[1 老奶奶][0 牵起我的手]。 | 她走得很[1 慢]，左右[0 看都不看]。 | [0 到了对面]，她要给我那张勇敢的脸拍[1 照片]。
+es | Cruzar la calle | En Hanói [0 me quedé] diez minutos en la [1 esquina]. | Las [1 motos] [0 no paraban nunca]. | Una [1 abuela] pequeñita [0 me cogió la mano]. | Caminó [1 despacio] y [0 ni miró] a los lados. | [0 Al otro lado], me pidió una [1 foto] de mi cara de valiente.
+id | Menyeberang Jalan | Di Hanoi, saya [0 berdiri di] [1 sudut] jalan selama sepuluh menit. | [1 Motornya] [0 tak pernah berhenti]. | Seorang [1 nenek] bertubuh kecil [0 menggandeng tangan saya]. | Dia berjalan [1 pelan] dan [0 tidak menoleh] ke kiri atau kanan. | [0 Sampai di seberang], dia minta [1 foto] wajah pemberani saya.
+vi | Sang đường | Ở Hà Nội, mình [0 đứng ở] [1 góc phố] mười phút. | [1 Xe máy] [0 chẳng bao giờ dừng]. | Một [1 bà cụ] nhỏ nhắn [0 nắm lấy tay mình]. | Bà đi [1 chậm rãi] và [0 chẳng buồn nhìn] trái phải. | [0 Sang đến bên kia], bà đòi chụp [1 ảnh] gương mặt dũng cảm của mình.

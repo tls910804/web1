@@ -1,0 +1,89 @@
+@ day-b31 | 초급 | 일상 | all
+en | The top shelf | Excuse me, could you [0 help me] for a [1 moment]? | I [0 can't reach] that [1 box]. | This one? [0 Here you go]. It is [1 heavy]. | Thank you. You are [0 very] [1 tall]. | No problem. [0 Anything] [1 else]?
+ko | 맨 위 선반 | 저기요, [1 잠깐] [0 도와주실 수 있어요]? | 저 [1 상자]에 [0 손이 안 닿아요]. | 이거요? [0 여기 있어요]. [1 무거워요]. | 고마워요. [1 키]가 [0 정말 크시네요]. | 별말씀을요. [1 더] [0 필요한 거 있어요]?
+ja | 一番上の棚 | すみません、[1 ちょっと][0 手伝ってもらえますか]。 | あの[1 箱]に[0 手が届かないんです]。 | これですか。[0 はい、どうぞ]。[1 重いですよ]。 | ありがとう。[1 背]が[0 とても高いですね]。 | いえいえ。[1 ほかに][0 何かありますか]。
+zh | 最上层的架子 | 打扰一下，能[0 帮我][1 一下]吗？ | 那个[1 盒子]我[0 够不着]。 | 这个吗？[0 给你]。挺[1 沉]的。 | 谢谢。您个子[0 真][1 高]。 | 不客气。[1 别的][0 还要吗]？
+es | El estante de arriba | Perdone, ¿me [0 echa una mano] un [1 momento]? | [0 No llego a] esa [1 caja]. | ¿Esta? [0 Aquí tiene]. [1 Pesa]. | Gracias. Es usted [0 muy] [1 alto]. | De nada. ¿[0 Algo] [1 más]?
+id | Rak paling atas | Permisi, bisa [0 bantu saya] [1 sebentar]? | Saya [0 tidak bisa menjangkau] [1 kotak] itu. | Yang ini? [0 Ini dia]. [1 Berat], lho. | Terima kasih. Anda [0 sangat] [1 tinggi]. | Sama-sama. Ada [0 lagi] yang [1 lain]?
+vi | Ngăn kệ trên cùng | Xin lỗi, anh [0 giúp em] một [1 chút] được không? | Em [0 với không tới] cái [1 hộp] kia. | Cái này hả? [0 Của em đây]. [1 Nặng] đấy. | Cảm ơn anh. Anh [1 cao] [0 thật]. | Không có gì. Còn [0 cần gì] [1 nữa] không?
+
+@ day-b32 | 초급 | 일상 | ko
+en | The end of the line | Sorry, the [1 line] [0 starts back there]. | Oh! I [0 didn't see] the other [1 people]. | [0 That's okay]. It is easy to [1 miss]. | I am [0 in a hurry]. My [1 bus] is coming. | Then [0 go ahead of] [1 me].
+ko | 줄 끝 | 죄송한데, [1 줄]은 [0 저 뒤부터예요]. | 앗! 다른 [1 사람들]을 [0 못 봤어요]. | [0 괜찮아요]. [1 놓치기] 쉬워요. | 제가 좀 [0 급해서요]. [1 버스]가 와요. | 그럼 [1 제] [0 앞에 서세요].
+ja | 列の最後 | すみません、[1 列]は[0 後ろからですよ]。 | あっ！ほかの[1 人]が[0 見えませんでした]。 | [0 大丈夫ですよ]。[1 見落とし]やすいですから。 | [0 急いでいて]。[1 バス]が来るんです。 | じゃあ、[1 私の][0 前にどうぞ]。
+zh | 队尾 | 不好意思，[1 队]是[0 从后面排的]。 | 哎呀！我[0 没看见]别的[1 人]。 | [0 没关系]，很容易[1 看漏]。 | 我[0 有点急]，[1 公交车]要来了。 | 那你[0 排到][1 我]前面吧。
+es | El final de la cola | Perdone, la [1 cola] [0 empieza allí atrás]. | ¡Ay! [0 No había visto] a la otra [1 gente]. | [0 No pasa nada]. Es fácil no [1 verla]. | [0 Tengo prisa]. Viene mi [1 autobús]. | Entonces [0 pase delante de] [1 mí].
+id | Ujung antrean | Maaf, [1 antreannya] [0 mulai dari belakang]. | Oh! Saya [0 tidak melihat] [1 orang] lain. | [0 Tidak apa-apa]. Memang gampang [1 terlewat]. | Saya [0 sedang buru-buru]. [1 Bus] saya datang. | Kalau begitu, [0 silakan di depan] [1 saya].
+vi | Cuối hàng | Xin lỗi, [1 hàng] [0 bắt đầu từ đằng sau] ạ. | Ôi! Mình [0 không thấy] những [1 người] kia. | [0 Không sao]. Dễ [1 sót] lắm. | Mình [0 đang vội]. [1 Xe buýt] sắp tới. | Vậy bạn [0 đứng trước] [1 mình] đi.
+
+@ day-b33 | 초급 | 일상 | ja
+en | My foot | Ouch! You [0 stepped on] my [1 foot]. | I am [0 so sorry]. Are you [1 hurt]? | It [0 hurts a bit], but I can [1 walk]. | I was [0 looking at] my [1 phone]. | [0 Please watch] the [1 road] next time.
+ko | 내 발 | 아야! 제 [1 발] [0 밟으셨어요]. | [0 정말 죄송해요]. [1 다치셨어요]? | [0 좀 아프지만] [1 걸을] 수는 있어요. | [1 휴대폰]을 [0 보고 있었어요]. | 다음엔 [1 길] [0 좀 보고 다니세요].
+ja | 私の足 | 痛っ！私の[1 足]を[0 踏みましたよ]。 | [0 本当にすみません]。[1 けが]はないですか。 | [0 少し痛いけど]、[1 歩けます]。 | [1 携帯]を[0 見ていました]。 | 次は[1 道]を[0 よく見てくださいね]。
+zh | 我的脚 | 哎哟！你[0 踩到]我的[1 脚]了。 | [0 真对不起]。你[1 受伤]了吗？ | [0 有点疼]，不过能[1 走]。 | 我刚才在[0 看][1 手机]。 | 下次[0 请看着]点[1 路]。
+es | Mi pie | ¡Ay! Me [0 ha pisado] el [1 pie]. | [0 Lo siento muchísimo]. ¿Se ha [1 hecho daño]? | [0 Duele un poco], pero puedo [1 andar]. | Iba [0 mirando] el [1 móvil]. | La próxima vez, [0 mire por dónde] [1 pisa].
+id | Kaki saya | Aduh! Anda [0 menginjak] [1 kaki] saya. | [0 Maaf sekali]. Anda [1 terluka]? | [0 Agak sakit], tapi masih bisa [1 jalan]. | Tadi saya [0 sedang melihat] [1 ponsel]. | Lain kali [0 tolong perhatikan] [1 jalan], ya.
+vi | Chân tôi | Ui da! Anh [0 giẫm lên] [1 chân] tôi rồi. | Tôi [0 xin lỗi nhiều]. Chị có [1 đau] không? | [0 Hơi nhói], nhưng [1 đi] được. | Lúc nãy tôi mải [0 nhìn] [1 điện thoại]. | Lần sau anh [0 nhớ để ý] [1 đường] nhé.
+
+@ day-b34 | 초급 | 일상 | zh
+en | Please sit | [0 Please take] my [1 seat]. | No, thank you. I [0 get off] [1 soon]. | [0 Are you sure]? Your bags look [1 heavy]. | Then could you [0 hold] this [1 one]? | Of course. I will [0 keep it] [1 safe].
+ko | 앉으세요 | 여기 제 [1 자리]에 [0 앉으세요]. | 아니에요. 저 [1 곧] [0 내려요]. | [0 정말요]? 짐이 [1 무거워] 보여요. | 그럼 이거 [1 하나]만 [0 들어 줄래요]? | 그럼요. [1 안전하게] [0 가지고 있을게요].
+ja | 座ってください | こちらの[1 席]に[0 どうぞ]。 | いいえ、[1 もうすぐ][0 降りますから]。 | [0 本当ですか]。荷物が[1 重そうです]。 | じゃあ、これ[1 一つ]を[0 持ってもらえますか]。 | もちろん。[1 大事に][0 持っています]。
+zh | 您请坐 | [0 请坐]我的[1 座位]吧。 | 不用了，我[1 马上][0 下车]。 | [0 真的吗]？您的包看着挺[1 重]。 | 那你能帮我[0 拿]这[1 一个]吗？ | 当然。我会[0 拿]得[1 稳稳的]。
+es | Siéntese | [0 Siéntese en] mi [1 sitio], por favor. | No, gracias. [0 Me bajo] [1 pronto]. | ¿[0 Seguro]? Sus bolsas parecen [1 pesadas]. | Entonces, ¿me [0 sujeta] [1 una]? | Claro. La [0 llevo] bien [1 segura].
+id | Silakan duduk | [0 Silakan duduk di] [1 kursi] saya. | Tidak usah. Saya [1 sebentar lagi] [0 turun]. | [0 Yakin]? Tas Ibu kelihatan [1 berat]. | Kalau begitu, bisa [0 pegangkan] yang [1 satu] ini? | Tentu. Saya [0 jaga] baik-baik supaya [1 aman].
+vi | Mời ngồi | Bác [0 ngồi vào] [1 chỗ] cháu đi ạ. | Thôi, bác [1 sắp] [0 xuống] rồi. | [0 Thật không ạ]? Túi bác trông [1 nặng] quá. | Vậy cháu [0 cầm giúp] bác [1 một] cái nhé? | Dạ được. Cháu [0 giữ] cho [1 cẩn thận].
+
+@ day-b35 | 초급 | 일상 | es
+en | A dead battery | My [1 phone] is [0 about to die]. | [0 Can I] [1 charge] it here? | [0 Sure]. There is a [1 socket] by the door. | How much [0 does it] [1 cost]? | [0 Nothing]. Just do not [1 forget] it.
+ko | 배터리가 없어요 | [1 휴대폰]이 [0 꺼지려고 해요]. | 여기서 [1 충전해도] [0 돼요]? | [0 그럼요]. 문 옆에 [1 콘센트] 있어요. | [1 얼마] [0 내면 돼요]? | [0 안 받아요]. [1 잊고] 가지만 마세요.
+ja | 電池切れ | [1 携帯]が[0 切れそうです]。 | ここで[1 充電][0 してもいいですか]。 | [0 どうぞ]。ドアの横に[1 コンセント]があります。 | [1 いくら][0 かかりますか]。 | [0 無料です]。[1 忘れない]でくださいね。
+zh | 手机没电了 | 我[1 手机][0 快没电了]。 | [0 能不能]在这儿[1 充电]？ | [0 可以]。门边有个[1 插座]。 | [0 要]多少[1 钱]？ | [0 不要钱]。别[1 忘了]拿就行。
+es | Sin batería | El [1 móvil] está [0 a punto de apagarse]. | ¿[0 Puedo] [1 cargarlo] aquí? | [0 Claro]. Hay un [1 enchufe] junto a la puerta. | ¿Cuánto [0 me va a] [1 costar]? | [0 Nada]. Solo no se lo [1 olvide].
+id | Baterai habis | [1 Ponsel] saya [0 hampir mati]. | [0 Boleh] [1 isi daya] di sini? | [0 Boleh]. Ada [1 colokan] di dekat pintu. | [1 Bayarnya] [0 berapa]? | [0 Gratis]. Asal jangan [1 lupa] dibawa.
+vi | Hết pin | [1 Điện thoại] mình [0 sắp tắt nguồn]. | Mình [1 sạc] nhờ ở đây [0 được không]? | [0 Được chứ]. Cạnh cửa có [1 ổ cắm]. | [1 Phí] [0 hết bao nhiêu] ạ? | [0 Không lấy tiền]. Đừng [1 quên] máy là được.
+
+@ day-b36 | 초급 | 일상 | id
+en | Bus or subway? | [0 Which is] [1 faster], the bus or the subway? | The subway, but you [0 have to] [1 change] once. | [0 What about] the [1 bus]? | It [0 goes straight] there, but it is [1 slow]. | I will [0 take] the bus and [1 sleep].
+ko | 버스냐 지하철이냐 | 버스랑 지하철 중 [0 어느 게] [1 빨라요]? | 지하철인데, 한 번 [1 갈아타야] [0 해요]. | [0 그럼] [1 버스]는요? | [0 바로 가지만] [1 느려요]. | 버스 [0 타고] [1 잘래요].
+ja | バスか地下鉄か | バスと地下鉄、[0 どちらが][1 速いですか]。 | 地下鉄ですが、[1 一度][0 乗り換えないといけません]。 | [0 では]、[1 バス]は？ | [0 直行しますが]、[1 遅いです]。 | バスに[0 乗って][1 寝ます]。
+zh | 公交还是地铁 | 公交和地铁，[0 哪个][1 快]？ | 地铁快，不过[0 得][1 换乘]一次。 | [0 那][1 公交]呢？ | [0 直达]，就是[1 慢]。 | 那我[0 坐]公交，正好[1 睡觉]。
+es | ¿Autobús o metro? | ¿[0 Cuál es] más [1 rápido], el autobús o el metro? | El metro, pero [0 hay que] [1 cambiar] una vez. | ¿[0 Y qué hay del] [1 autobús]? | [0 Va directo], pero es [1 lento]. | [0 Cogeré] el autobús y a [1 dormir].
+id | Bus atau MRT | [0 Mana yang] lebih [1 cepat], bus atau MRT? | MRT, tapi [0 harus] [1 pindah] sekali. | [0 Kalau] [1 bus]? | [0 Langsung sampai], tapi [1 lambat]. | Saya [0 naik] bus saja, sambil [1 tidur].
+vi | Xe buýt hay tàu điện | Xe buýt với tàu điện, [0 cái nào] [1 nhanh] hơn ạ? | Tàu điện, nhưng [0 phải] [1 đổi tuyến] một lần. | [0 Còn] [1 xe buýt]? | [0 Đi thẳng tới] nơi, mà [1 chậm]. | Vậy mình [0 bắt] xe buýt rồi [1 ngủ].
+
+@ day-b37 | 초급 | 일상 | vi
+en | The big dog | Excuse me, your dog [0 is not on] a [1 lead]. | He is [0 very] [1 friendly]. | I know, but my child is [0 afraid of] [1 dogs]. | [0 I understand]. I will [1 hold] him now. | Thank you [0 for] [1 understanding].
+ko | 큰 개 | 저기요, 개가 [1 목줄]을 [0 안 했네요]. | 애가 [0 아주] [1 순해요]. | 알아요. 근데 우리 아이가 [1 개]를 [0 무서워해요]. | [0 알겠어요]. 지금 [1 잡을게요]. | [1 이해해] [0 주셔서] 고마워요.
+ja | 大きな犬 | すみません、ワンちゃんに[1 リード]が[0 ついていません]。 | この子は[0 とても][1 人なつこい]んです。 | でも、うちの子は[1 犬]を[0 怖がるんです]。 | [0 わかりました]。今[1 つかまえます]。 | ご[1 理解][0 ありがとうございます]。
+zh | 大狗 | 不好意思，您的狗[0 没拴][1 绳]。 | 它[0 很][1 温顺]的。 | 我知道，可我孩子[0 怕][1 狗]。 | [0 我明白了]，这就[1 拉住]它。 | [0 谢谢]您的[1 理解]。
+es | El perro grande | Perdone, su perro [0 no lleva] la [1 correa]. | Es [0 muy] [1 cariñoso]. | Ya, pero a mi niño le [0 dan miedo] los [1 perros]. | [0 Entiendo]. Ahora lo [1 sujeto]. | Gracias [0 por] su [1 comprensión].
+id | Anjing besar | Maaf, anjing Anda [0 tidak pakai] [1 tali]. | Dia [0 sangat] [1 jinak], kok. | Saya tahu, tapi anak saya [0 takut] [1 anjing]. | [0 Saya mengerti]. Saya [1 pegang] sekarang. | Terima kasih [0 atas] [1 pengertiannya].
+vi | Con chó to | Xin lỗi, chó nhà anh [0 không đeo] [1 dây xích]. | Nó [1 hiền] [0 lắm]. | Em biết, nhưng con em [0 sợ] [1 chó]. | [0 Anh hiểu rồi]. Anh [1 giữ] nó ngay đây. | Cảm ơn anh [0 đã] [1 thông cảm].
+
+@ day-b38 | 초급 | 일상 | en
+en | Hold the door | Could you [0 hold the door] for [1 me]? | [0 Of course]. You have so many [1 bags]! | I [0 did all my] [1 shopping] at once. | Which [0 floor] are you [1 going] to? | The third. [0 Could you press] the [1 button]?
+ko | 문 좀 잡아 주세요 | [1 저] 좀 도와서 [0 문 좀 잡아 주실래요]? | [0 물론이죠]. [1 짐]이 정말 많네요! | [1 장]을 [0 한꺼번에 봤어요]. | [1 몇] [0 층] 가세요? | 삼 층이요. [1 버튼] [0 눌러 주시겠어요]?
+ja | ドアをお願い | [1 私の]ために[0 ドアを押さえてもらえますか]。 | [0 もちろん]。[1 荷物]がたくさんですね！ | [1 買い物]を[0 一度に済ませたんです]。 | [1 何]階へ[0 行きますか]。 | ３階です。[1 ボタン]を[0 押してもらえますか]。
+zh | 帮忙扶下门 | 能帮[1 我][0 扶一下门]吗？ | [0 当然]。你这么多[1 袋子]！ | 我[0 一次性把][1 东西]全买了。 | 您[1 去][0 几楼]？ | 三楼。[0 能帮我按]一下[1 按钮]吗？
+es | La puerta, por favor | ¿Me puede [0 sujetar la puerta] a [1 mí]? | [0 Por supuesto]. ¡Cuántas [1 bolsas]! | [0 He hecho toda la] [1 compra] de una vez. | ¿A qué [0 piso] [1 va]? | Al tercero. ¿[0 Puede pulsar] el [1 botón]?
+id | Tolong tahan pintunya | Bisa [0 tahankan pintu] untuk [1 saya]? | [0 Tentu]. Banyak sekali [1 tasnya]! | Saya [0 belanja sekaligus] semua [1 kebutuhan]. | Mau [1 ke] [0 lantai] berapa? | Lantai tiga. [0 Bisa tekan] [1 tombolnya]?
+vi | Giữ cửa giúp | Anh [0 giữ cửa] giúp [1 em] được không? | [0 Được chứ]. Nhiều [1 túi] quá! | Em [0 gom một lần] đi [1 chợ] luôn. | Em [1 lên] [0 tầng] mấy? | Tầng ba. Anh [0 bấm hộ] cái [1 nút] nhé?
+
+@ day-b39 | 초급 | 일상 | all
+en | Spilled coffee | Oh no! I [0 spilled] coffee on your [1 bag]. | [0 Don't worry]. It is an [1 old] one. | I will [0 wipe it] with a [1 tissue]. | Look, it [0 comes off] [1 easily]. | Still, let me [0 buy you] a [1 drink].
+ko | 커피를 쏟았어요 | 어떡해! [1 가방]에 커피를 [0 쏟았어요]. | [0 걱정 마세요]. [1 낡은] 거예요. | [1 휴지]로 [0 닦아 드릴게요]. | 봐요, [1 쉽게] [0 지워져요]. | 그래도 [1 음료] 하나 [0 사 드릴게요].
+ja | コーヒーをこぼした | 大変！[1 かばん]にコーヒーを[0 こぼしてしまいました]。 | [0 気にしないで]。[1 古い]物ですから。 | [1 ティッシュ]で[0 拭きますね]。 | ほら、[1 簡単に][0 落ちます]。 | でも、[1 飲み物]を[0 ごちそうさせてください]。
+zh | 咖啡洒了 | 糟糕！我把咖啡[0 洒]在你[1 包]上了。 | [0 别担心]，是个[1 旧]包。 | 我用[1 纸巾][0 擦擦]。 | 看，[1 一下]就[0 擦掉了]。 | 不过还是让我[0 请你]喝杯[1 饮料]吧。
+es | Café derramado | ¡Ay, no! Le he [0 tirado] café en el [1 bolso]. | [0 No se preocupe]. Es [1 viejo]. | Lo [0 limpio] con un [1 pañuelo]. | Mire, [0 sale] [1 fácilmente]. | Aun así, déjeme [0 invitarle a] una [1 bebida].
+id | Kopi tumpah | Aduh! Saya [0 menumpahkan] kopi ke [1 tas] Anda. | [0 Tenang saja]. Itu tas [1 lama]. | Saya [0 lap] pakai [1 tisu]. | Lihat, [1 gampang] [0 hilang]. | Tetap saja, saya [0 traktir] [1 minum], ya.
+vi | Đổ cà phê | Chết rồi! Mình [0 làm đổ] cà phê lên [1 túi] bạn. | [0 Đừng lo]. Túi [1 cũ] ấy mà. | Để mình lấy [1 khăn giấy] [0 lau]. | Nhìn này, [0 sạch] [1 dễ] lắm. | Dù vậy để mình [0 mời bạn] ly [1 nước] nhé.
+
+@ day-b40 | 초급 | 일상 | all
+en | Coins for the locker | Can you [0 break] a big [1 note]? | I need [1 coins] [0 for] the locker. | Sorry, we [0 can't open] the [1 till]. | You could [0 try] the [1 bakery] next door. | [0 Good idea]. I will buy [1 bread] there.
+ko | 사물함에 넣을 동전 | 큰 [1 지폐] 좀 [0 바꿔 주실 수 있어요]? | [0 사물함에 쓸] [1 동전]이 필요해서요. | 죄송해요, [1 계산대]를 [0 열 수가 없어요]. | 옆 [1 빵집]에 [0 가 보세요]. | [0 좋은 생각이네요]. 거기서 [1 빵]을 살게요.
+ja | ロッカー用の小銭 | 大きい[1 お札]を[0 崩してもらえますか]。 | [0 ロッカーに使う][1 小銭]が必要で。 | すみません、[1 レジ]は[0 開けられないんです]。 | 隣の[1 パン屋]に[0 行ってみては]。 | [0 いい考えですね]。そこで[1 パン]を買います。
+zh | 存包柜要硬币 | 能帮我[0 破开]一张大[1 钞票]吗？ | 我要[1 硬币][0 用在]储物柜上。 | 抱歉，[1 收银机][0 不能随便开]。 | 你可以去隔壁[1 面包店][0 试试]。 | [0 好主意]，我去那儿买[1 面包]。
+es | Monedas para la taquilla | ¿Me puede [0 cambiar] un [1 billete] grande? | Necesito [1 monedas] [0 para] la taquilla. | Lo siento, [0 no podemos abrir] la [1 caja]. | Puede [0 probar en] la [1 panadería] de al lado. | [0 Buena idea]. Compraré [1 pan] allí.
+id | Koin untuk loker | Bisa [0 pecahkan] [1 uang] besar ini? | Saya butuh [1 koin] [0 untuk] loker. | Maaf, [1 laci kasir] [0 tidak bisa dibuka]. | Coba saja [0 ke] [1 toko roti] sebelah. | [0 Ide bagus]. Saya beli [1 roti] di sana.
+vi | Tiền xu cho tủ đồ | Chị [0 đổi giúp] em tờ [1 tiền] to được không? | Em cần [1 tiền xu] [0 để dùng] cho tủ đồ. | Xin lỗi, chị [0 không mở được] [1 ngăn kéo]. | Em [0 thử sang] [1 tiệm bánh] bên cạnh xem. | [0 Ý hay đấy ạ]. Em sẽ mua [1 bánh mì] ở đó.

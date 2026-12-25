@@ -1,0 +1,89 @@
+@ home-b11 | 초급 | 집 | all
+en | The pudding in the fridge | “[0 Who ate] my [1 pudding]?” my sister asked. | “[0 Not me],” I said, very [1 calmly]. | “[0 Then why] is there cream on your [1 nose]?” | I [0 thought about it] for a [1 moment]. | “[0 Perhaps] it was a very [1 friendly] pudding.”
+ko | 냉장고의 푸딩 | “내 [1 푸딩] [0 누가 먹었어]?” 언니가 물었어요. | “[0 나는 아니야].” 저는 아주 [1 태연하게] 말했어요. | “[0 그럼 왜] 네 [1 코]에 크림이 묻어 있어?” | 저는 [1 잠깐] [0 생각해 봤어요]. | “[0 아마] 아주 [1 붙임성 좋은] 푸딩이었나 봐.”
+ja | 冷蔵庫のプリン | 「私の[1 プリン]、[0 誰が食べたの]？」と姉が聞きました。 | 「[0 私じゃないよ]」と、とても[1 落ち着いて]答えました。 | 「[0 じゃあ、どうして][1 鼻]にクリームがついてるの？」 | 私は[1 少しの間][0 考えました]。 | 「[0 たぶん]、すごく[1 人なつっこい]プリンだったんだよ」
+zh | 冰箱里的布丁 | 姐姐问：“我的[1 布丁][0 是谁吃的]？” | 我非常[1 淡定]地说：“[0 反正不是我]。” | “[0 那为什么]你[1 鼻子]上有奶油？” | 我[0 想了][1 一会儿]。 | “[0 也许]那是个特别[1 黏人]的布丁吧。”
+es | El flan de la nevera | «¿[0 Quién se ha comido] mi [1 flan]?», preguntó mi hermana. | «[0 Yo no]», dije muy [1 tranquilo]. | «¿[0 Entonces por qué] tienes nata en la [1 nariz]?». | [0 Lo pensé] un [1 momento]. | «[0 A lo mejor] era un flan muy [1 cariñoso]».
+id | Puding di kulkas | “[0 Siapa yang makan] [1 pudingku]?” tanya kakakku. | “[0 Bukan aku],” jawabku dengan sangat [1 tenang]. | “[0 Lalu kenapa] ada krim di [1 hidungmu]?” | Aku [0 memikirkannya] [1 sebentar]. | “[0 Mungkin saja] pudingnya terlalu [1 ramah].”
+vi | Bánh flan trong tủ lạnh | Chị hỏi: “[0 Ai ăn mất] hộp [1 bánh flan] của chị?” | Mình đáp rất [1 bình thản]: “[0 Không phải em].” | “[0 Thế sao] trên [1 mũi] em dính kem?” | Mình [0 ngẫm nghĩ] một [1 lát]. | “[0 Chắc là] cái bánh ấy [1 quấn người] quá.”
+
+@ home-b12 | 초급 | 집 | en
+en | The robot cleaner | Our new [1 robot] cleaner [0 works very hard]. | It [0 bumps into] the same [1 chair] ten times. | It [0 is afraid of] the black [1 rug]. | Yesterday it [0 ran away] through the open [1 door]. | We found it [0 cleaning] the neighbor's [1 hallway] happily.
+ko | 로봇 청소기 | 새로 산 [1 로봇] 청소기는 [0 아주 열심히 일해요]. | 같은 [1 의자]에 열 번이나 [0 부딪혀요]. | 검은 [1 깔개]는 [0 무서워해요]. | 어제는 열린 [1 문]으로 [0 도망갔어요]. | 찾아보니 옆집 [1 복도]를 신나게 [0 청소하고 있었어요].
+ja | ロボット掃除機 | 新しい[1 ロボット]掃除機は、[0 とても働き者です]。 | 同じ[1 いす]に１０回も[0 ぶつかります]。 | 黒い[1 じゅうたん]は[0 怖がります]。 | きのうは開いた[1 ドア]から[0 逃げ出しました]。 | 見つけたときは、お隣の[1 廊下]を楽しそうに[0 掃除していました]。
+zh | 扫地机器人 | 新买的扫地[1 机器人][0 干活很卖力]。 | 同一把[1 椅子]它能[0 撞上]十次。 | 那块黑[1 地毯]，它[0 不敢靠近]。 | 昨天它从开着的[1 门][0 逃走了]。 | 找到它时，它正在邻居家[1 走廊]里开心地[0 打扫]。
+es | El robot aspirador | Nuestro [1 robot] aspirador nuevo [0 trabaja muchísimo]. | [0 Choca contra] la misma [1 silla] diez veces. | [0 Le tiene miedo a] la [1 alfombra] negra. | Ayer [0 se escapó] por la [1 puerta] abierta. | Lo encontramos [0 limpiando] feliz el [1 pasillo] del vecino.
+id | Robot penyapu | [1 Robot] penyapu baru kami [0 rajin sekali bekerja]. | Dia [0 menabrak] [1 kursi] yang sama sepuluh kali. | Dia [0 takut pada] [1 karpet] hitam. | Kemarin dia [0 kabur] lewat [1 pintu] yang terbuka. | Kami menemukannya sedang asyik [0 membersihkan] [1 lorong] tetangga.
+vi | Robot hút bụi | Con [1 robot] hút bụi mới [0 làm việc chăm lắm]. | Cùng một cái [1 ghế] mà nó [0 đâm vào] mười lần. | Nó [0 sợ] tấm [1 thảm] đen. | Hôm qua nó [0 bỏ trốn] qua [1 cửa] để mở. | Tìm thấy thì nó đang hớn hở [0 lau dọn] [1 hành lang] nhà hàng xóm.
+
+@ home-b13 | 초급 | 집 | ja
+en | Bath concert | I [0 love singing] in the [1 bath]. | The [1 walls] [0 make my voice] sound great. | Today I sang my [1 favorite] song [0 three times]. | [0 After my bath], I met my neighbor at the [1 mailbox]. | She said, “[0 The second] one was the [1 best].”
+ko | 목욕탕 콘서트 | 저는 [1 욕조]에서 [0 노래하는 걸 좋아해요]. | [1 벽] 덕분에 제 목소리가 [0 멋지게 들려요]. | 오늘은 [1 제일 좋아하는] 노래를 [0 세 번이나] 불렀어요. | [0 목욕을 마치고] [1 우편함] 앞에서 옆집 분을 만났어요. | 그분이 말했어요. “[0 두 번째]가 [1 최고였어요].”
+ja | お風呂コンサート | 私は[1 お風呂]で[0 歌うのが大好きです]。 | [1 壁]のおかげで、[0 声がよく響きます]。 | 今日は[1 お気に入り]の歌を[0 ３回も]歌いました。 | [0 お風呂のあと]、[1 郵便受け]の前でお隣さんに会いました。 | お隣さんは「[0 ２回目]が[1 一番よかった]です」と言いました。
+zh | 浴室演唱会 | 我[0 很喜欢]在[1 浴缸]里唱歌。 | 四面[1 墙][0 让我的声音]特别好听。 | 今天我把[1 最爱]的歌唱了[0 整整三遍]。 | [0 洗完澡]，我在[1 信箱]前碰到了邻居。 | 她说：“[0 第二遍]唱得[1 最好]。”
+es | Concierto en la bañera | [0 Me encanta cantar] en la [1 bañera]. | Las [1 paredes] [0 hacen que mi voz] suene genial. | Hoy he cantado mi canción [1 favorita] [0 tres veces]. | [0 Después del baño], me encontré a la vecina junto al [1 buzón]. | Me dijo: «[0 La segunda] ha sido la [1 mejor]».
+id | Konser kamar mandi | Aku [0 suka sekali menyanyi] di [1 bak mandi]. | [1 Dindingnya] [0 membuat suaraku] terdengar merdu. | Hari ini aku menyanyikan lagu [1 kesukaanku] [0 sampai tiga kali]. | [0 Sehabis mandi], aku bertemu tetangga di dekat [1 kotak surat]. | Katanya, “[0 Yang kedua] paling [1 bagus].”
+vi | Liveshow phòng tắm | Mình [0 mê hát] trong [1 bồn tắm]. | Bốn bức [1 tường] [0 làm giọng mình] nghe rất hay. | Hôm nay mình hát bài [1 tủ] [0 những ba lần]. | [0 Tắm xong], mình gặp chị hàng xóm chỗ [1 hòm thư]. | Chị bảo: “[0 Lần thứ hai] là [1 hay nhất] đấy.”
+
+@ home-b14 | 초급 | 집 | zh
+en | The wifi password | A [1 guest] [0 asked for] our wifi password. | My mother [1 changed] it, so I [0 did not know] it. | She [0 wrote it] on a [1 paper]: “Wash the dishes first.” | I thought it was a [1 joke], but it was [0 the real password]. | Our guest is [0 very smart], so he washed them [1 anyway].
+ko | 와이파이 비밀번호 | [1 손님]이 우리 집 와이파이 비밀번호를 [0 물어봤어요]. | 엄마가 [1 바꿔서] 저는 [0 알 수가 없었어요]. | 엄마는 [1 종이]에 “설거지부터 해”라고 [0 써 줬어요]. | [1 농담]인 줄 알았는데 [0 진짜 비밀번호였어요]. | 손님은 [0 아주 똑똑해서] [1 일단] 설거지를 했어요.
+ja | Wi-Fiのパスワード | [1 お客さん]がうちのWi-Fiのパスワードを[0 聞きました]。 | 母が[1 変えた]ので、私は[0 知りませんでした]。 | 母は[1 紙]に「先に皿を洗いなさい」と[0 書きました]。 | [1 冗談]だと思ったら、[0 本物のパスワードでした]。 | お客さんは[0 とても賢いので]、[1 とりあえず]皿を洗いました。
+zh | 无线网密码 | [1 客人][0 问]我家的无线网密码。 | 妈妈[1 改过]了，我也[0 不知道]。 | 她在[1 纸]上[0 写道]：“先把碗洗了。” | 我以为是[1 开玩笑]，没想到那[0 就是密码]。 | 客人[0 很机灵]，[1 还是]先把碗洗了。
+es | La contraseña del wifi | Un [1 invitado] [0 pidió] la contraseña de nuestro wifi. | Mi madre la había [1 cambiado], así que yo [0 no la sabía]. | Ella [0 escribió] en un [1 papel]: «Primero friega los platos». | Creí que era una [1 broma], pero era [0 la contraseña de verdad]. | Nuestro invitado es [0 muy listo], así que fregó [1 de todos modos].
+id | Kata sandi wifi | Seorang [1 tamu] [0 menanyakan] kata sandi wifi kami. | Ibu sudah [1 menggantinya], jadi aku [0 tidak tahu]. | Ibu [0 menuliskannya] di [1 kertas]: “Cuci piring dulu.” | Kukira itu [1 lelucon], ternyata [0 memang kata sandinya]. | Tamu kami [0 pintar sekali], jadi dia [1 tetap saja] mencuci piring.
+vi | Mật khẩu wifi | Một vị [1 khách] [0 hỏi xin] mật khẩu wifi nhà mình. | Mẹ mới [1 đổi] nên mình [0 không biết]. | Mẹ [0 ghi ra] mảnh [1 giấy]: “Rửa bát trước đã.” | Mình tưởng mẹ [1 đùa], hóa ra [0 đó là mật khẩu thật]. | Anh khách [0 rất biết điều], [1 đằng nào] cũng đi rửa bát.
+
+@ home-b15 | 초급 | 집 | es
+en | The toast alarm | I [0 made some] [1 toast] this morning. | The fire [1 alarm] [0 started screaming]. | I [0 waved a] [1 towel] under it like crazy. | The whole [1 building] [0 woke up]. | The bread was [0 only a little] [1 brown].
+ko | 토스트 경보 | 오늘 아침에 [1 토스트]를 [0 만들었어요]. | 화재 [1 경보기]가 [0 비명을 질렀어요]. | 저는 그 밑에서 미친 듯이 [1 수건]을 [0 흔들었어요]. | [1 건물] 전체가 [0 잠에서 깼어요]. | 빵은 [0 아주 살짝] [1 노릇했을] 뿐이에요.
+ja | トースト警報 | 今朝、[1 トースト]を[0 作りました]。 | 火災[1 報知器]が[0 鳴り出しました]。 | 私はその下で必死に[1 タオル]を[0 振りました]。 | [1 建物]じゅうが[0 目を覚ましました]。 | パンは[0 ほんの少し][1 きつね色]だっただけです。
+zh | 烤面包警报 | 今天早上我[0 烤了]点儿[1 面包片]。 | 火警[1 警报器][0 尖叫起来]。 | 我在下面拼命[0 挥着][1 毛巾]。 | 整栋[1 楼]的人都[0 醒了]。 | 面包[0 只是稍微有点][1 焦黄]而已。
+es | La alarma de las tostadas | Esta mañana [0 preparé] unas [1 tostadas]. | La [1 alarma] de incendios [0 se puso a chillar]. | [0 Agité] una [1 toalla] debajo como un loco. | Todo el [1 edificio] [0 se despertó]. | El pan estaba [0 solo un poquito] [1 dorado].
+id | Alarm roti panggang | Pagi ini aku [0 membuat] [1 roti panggang]. | [1 Alarm] kebakaran [0 langsung menjerit]. | Aku [0 mengibaskan] [1 handuk] di bawahnya seperti orang gila. | Seisi [1 gedung] [0 terbangun]. | Padahal rotinya [0 cuma sedikit] [1 kecokelatan].
+vi | Còi báo cháy và lát bánh | Sáng nay mình [0 nướng ít] [1 bánh mì]. | [1 Còi] báo cháy [0 hú ầm lên]. | Mình [0 quạt lấy quạt để] cái [1 khăn] bên dưới. | Cả [1 tòa nhà] [0 thức giấc]. | Mà bánh [0 chỉ hơi] [1 vàng] thôi.
+
+@ home-b16 | 초급 | 집 | id
+en | Notice on the door | [0 Please take off] your [1 shoes]. | The floor [0 was mopped] five [1 minutes] ago. | [0 This means] you too, [1 Dad]. | Slippers are [0 on the left] side of the [1 step]. | [0 Anyone who] forgets will mop it [1 again].
+ko | 현관의 안내문 | [1 신발]을 [0 벗어 주세요]. | 바닥은 오 [1 분] 전에 [0 닦았습니다]. | [1 아빠]도 [0 포함입니다]. | 슬리퍼는 [1 현관 턱] [0 왼쪽에] 있습니다. | [0 잊는 사람은] 바닥을 [1 다시] 닦습니다.
+ja | 玄関のお願い | [1 靴]を[0 脱いでください]。 | 床は５[1 分]前に[0 ふいたばかりです]。 | [1 お父さん]も[0 もちろんです]。 | スリッパは[1 上がり口]の[0 左側に]あります。 | [0 忘れた人は]、床を[1 もう一度]ふきます。
+zh | 门口告示 | [0 请脱掉]您的[1 鞋子]。 | 地板五[1 分钟]前[0 刚拖过]。 | [1 爸爸]，[0 也包括您]。 | 拖鞋在[1 台阶][0 左边]。 | [0 忘记的人]要把地[1 再]拖一遍。
+es | Aviso en la puerta | [0 Quitaos] los [1 zapatos], por favor. | El suelo [0 está recién fregado] desde hace cinco [1 minutos]. | [0 Esto va] también por ti, [1 papá]. | Las zapatillas están [0 a la izquierda] del [1 escalón]. | [0 Quien] se olvide tendrá que fregar [1 otra vez].
+id | Kertas di pintu rumah | [0 Harap lepas] [1 sepatu] Anda. | Lantai [0 baru saja dipel] lima [1 menit] yang lalu. | [1 Ayah] juga [0 termasuk]. | Sandal ada [0 di sebelah kiri] [1 undakan]. | [0 Siapa pun yang] lupa harus mengepel [1 lagi].
+vi | Thông báo trước cửa | [0 Xin vui lòng cởi] [1 giày]. | Sàn [0 vừa được lau] cách đây năm [1 phút]. | [1 Bố] [0 cũng không ngoại lệ] nhé. | Dép đi trong nhà ở [0 bên trái] [1 bậc thềm]. | [0 Ai mà] quên thì phải lau [1 lại].
+
+@ home-b17 | 초급 | 집 | vi
+en | The spider and I | A [1 spider] [0 lives in] the corner of my [2 room]. | I [0 wanted to] move it with a [1 cup]. | Then I saw it [0 catch a] [1 fly]. | We [0 made a deal] without any [1 words]. | It [0 pays the rent] in [1 insects].
+ko | 거미와 나 | [1 거미] 한 마리가 제 [2 방] 구석에 [0 살아요]. | [1 컵]으로 [0 옮기려고 했어요]. | 그런데 [1 파리]를 [0 잡는 걸] 봤어요. | 우리는 [1 말] 한마디 없이 [0 거래를 했어요]. | 거미는 [1 벌레]로 [0 월세를 내요].
+ja | クモと私 | [1 クモ]が一匹、私の[2 部屋]の隅に[0 住んでいます]。 | [1 コップ]で[0 移そうとしました]。 | ところが、[1 ハエ]を[0 捕まえるのを]見ました。 | 私たちは[1 言葉]なしで[0 取り引きしました]。 | クモは[1 虫]で[0 家賃を払っています]。
+zh | 蜘蛛和我 | 一只[1 蜘蛛][0 住在]我[2 房间]的角落。 | 我本来[0 打算]用[1 杯子]把它请走。 | 后来我看见它[0 抓住了]一只[1 苍蝇]。 | 我们一句[1 话]没说就[0 达成了交易]。 | 它用[1 虫子][0 交房租]。
+es | La araña y yo | Una [1 araña] [0 vive en] el rincón de mi [2 cuarto]. | [0 Quería] sacarla con un [1 vaso]. | Entonces la vi [0 cazar] una [1 mosca]. | [0 Hicimos un trato] sin decir [1 palabra]. | Ella [0 paga el alquiler] en [1 insectos].
+id | Aku dan laba-laba | Seekor [1 laba-laba] [0 tinggal di] sudut [2 kamarku]. | Aku [0 tadinya mau] memindahkannya pakai [1 gelas]. | Lalu kulihat dia [0 menangkap] seekor [1 lalat]. | Kami [0 membuat kesepakatan] tanpa sepatah [1 kata]. | Dia [0 membayar sewa] dengan [1 serangga].
+vi | Mình và con nhện | Một con [1 nhện] [0 sống ở] góc [2 phòng] mình. | Mình [0 định] lấy [1 cốc] đem nó đi. | Thế rồi mình thấy nó [0 tóm được] một con [1 ruồi]. | Hai bên [0 giao kèo] mà chẳng cần [1 lời] nào. | Nó [0 trả tiền nhà] bằng [1 côn trùng].
+
+@ home-b18 | 초급 | 집 | ko
+en | Who moved my chair? | “[0 Did you move] my [1 chair]?” Dad asked. | “I only moved it [0 a little bit] to [1 sweep].” | “Now I [0 cannot see] the [1 television].” | “But you always [0 fall asleep] in five [1 minutes].” | “Yes, and I like to sleep [0 facing] the [1 screen].”
+ko | 누가 내 의자를 옮겼어 | “내 [1 의자] [0 네가 옮겼니]?” 아빠가 물었어요. | “[1 청소하느라] [0 아주 조금] 옮겼어요.” | “이제 [1 텔레비전]이 [0 안 보이잖아].” | “아빠는 어차피 오 [1 분]이면 [0 잠드시잖아요].” | “그래도 [1 화면]을 [0 마주 보고] 자는 게 좋아.”
+ja | 誰が椅子を動かした | 「私の[1 いす]、[0 動かしたのか]」と父が聞きました。 | 「[1 掃除する]ために、[0 ほんの少し]だけね」 | 「これじゃ[1 テレビ]が[0 見えないじゃないか]」 | 「でもお父さん、いつも５[1 分]で[0 寝ちゃうでしょ]」 | 「そうだ。でも[1 画面]に[0 向かって]寝るのが好きなんだ」
+zh | 谁挪了我的椅子 | 爸爸问：“我的[1 椅子][0 是你挪的]吗？” | “为了[1 扫地]，我只挪了[0 一点点]。” | “现在我[0 看不见][1 电视]了。” | “可您每次五[1 分钟]就[0 睡着]了啊。” | “对，可我喜欢[0 对着][1 屏幕]睡。”
+es | ¿Quién ha movido mi silla? | «¿[0 Has movido tú] mi [1 silla]?», preguntó papá. | «Solo [0 un poquito], para [1 barrer]». | «Ahora [0 no veo] la [1 tele]». | «Pero si siempre [0 te duermes] a los cinco [1 minutos]». | «Sí, y me gusta dormir [0 de cara a] la [1 pantalla]».
+id | Siapa memindahkan kursiku? | “[0 Kamu memindahkan] [1 kursiku]?” tanya Ayah. | “Cuma [0 sedikit saja], buat [1 menyapu].” | “Sekarang Ayah [0 tidak bisa melihat] [1 TV].” | “Tapi Ayah selalu [0 ketiduran] dalam lima [1 menit].” | “Iya, dan Ayah suka tidur [0 menghadap] [1 layar].”
+vi | Ai dời ghế của bố | Bố hỏi: “[0 Con dời] cái [1 ghế] của bố à?” | “Con chỉ xích [0 một tí] để [1 quét nhà].” | “Giờ bố [0 chẳng thấy] [1 ti vi] đâu.” | “Nhưng năm [1 phút] là bố [0 ngủ gật] rồi mà.” | “Đúng, nhưng bố thích ngủ [0 đối diện với] [1 màn hình].”
+
+@ home-b19 | 초급 | 집 | all
+en | Making the bed | I [0 decided to] make my [1 bed] every day. | On Monday it [0 looked like] a [1 hotel]. | On Tuesday I only [1 pulled] the blanket [0 up to] the pillow. | On Wednesday the [1 cat] was [0 sleeping on] it, so I stopped. | [0 It would be] [1 rude] to wake her.
+ko | 이불 정리 | 저는 날마다 [1 침대]를 [0 정리하기로 했어요]. | 월요일에는 [1 호텔] [0 같았어요]. | 화요일에는 이불을 [0 베개까지만] [1 끌어 올렸어요]. | 수요일에는 [1 고양이]가 [0 그 위에서 자고 있어서] 그만뒀어요. | 깨우는 건 [1 실례]일 [0 테니까요].
+ja | ベッドメイク | 毎日[1 ベッド]を[0 整えることにしました]。 | 月曜日は[1 ホテル]みたい[0 でした]。 | 火曜日は、布団を[0 まくらのところまで][1 引き上げた]だけです。 | 水曜日は[1 猫]が[0 その上で寝ていた]ので、やめました。 | 起こすのは[1 失礼][0 でしょうから]。
+zh | 铺床 | 我[0 决定]每天都铺[1 床]。 | 星期一，它[0 看起来像][1 酒店]的床。 | 星期二，我只把被子[1 拉]到枕头[0 那儿]。 | 星期三[1 猫][0 在上面睡觉]，我就不铺了。 | 吵醒它[0 那可太][1 失礼]了。
+es | Hacer la cama | [0 Decidí] hacer la [1 cama] todos los días. | El lunes [0 parecía la de] un [1 hotel]. | El martes solo [1 tiré] de la manta [0 hasta] la almohada. | El miércoles la [1 gata] estaba [0 durmiendo encima], así que lo dejé. | [0 Sería] de mala [1 educación] despertarla.
+id | Merapikan tempat tidur | Aku [0 memutuskan untuk] merapikan [1 tempat tidur] setiap hari. | Hari Senin [0 kelihatan seperti] di [1 hotel]. | Hari Selasa aku cuma [1 menarik] selimut [0 sampai ke] bantal. | Hari Rabu [1 kucingku] sedang [0 tidur di atasnya], jadi aku berhenti. | [0 Rasanya] [1 tidak sopan] kalau membangunkannya.
+vi | Chuyện gấp chăn | Mình [0 quyết định] ngày nào cũng dọn [1 giường]. | Thứ hai, trông [0 chẳng khác gì] [1 khách sạn]. | Thứ ba, mình chỉ [1 kéo] chăn [0 lên đến] gối. | Thứ tư, [1 con mèo] đang [0 ngủ trên đó] nên mình thôi. | Đánh thức nó [0 thì] [1 bất lịch sự] quá.
+
+@ home-b20 | 초급 | 집 | all
+en | A letter to my old sofa | Dear sofa, [0 thank you for] ten good [1 years]. | You [0 caught] every [1 coin] I dropped. | You [0 never complained] about my [1 naps]. | The new one is [0 nice to look at], but very [1 hard]. | I [0 already] [1 miss] you.
+ko | 낡은 소파에게 | 소파야, 좋은 십 [1 년] [0 고마웠어]. | 내가 흘린 [1 동전]을 넌 다 [0 받아 줬지]. | 내 [1 낮잠]에 [0 불평 한 번 안 했어]. | 새 소파는 [0 보기에는 좋은데] 아주 [1 딱딱해]. | [0 벌써] 네가 [1 그립다].
+ja | 古いソファへ | ソファさん、すてきな１０[1 年]を[0 ありがとう]。 | 私が落とした[1 小銭]は、全部[0 受け止めてくれました]。 | 私の[1 昼寝]に[0 一度も文句を言いませんでした]。 | 新しいのは[0 見た目はいい]けれど、とても[1 かたい]です。 | [0 もう]あなたが[1 恋しい]です。
+zh | 给旧沙发的信 | 亲爱的沙发，[0 谢谢你]这美好的十[1 年]。 | 我掉的每一枚[1 硬币]，你都[0 接住了]。 | 我天天[1 打盹]，你[0 从不抱怨]。 | 新沙发[0 好看是好看]，就是太[1 硬]了。 | 我[0 已经开始][1 想]你了。
+es | Carta a mi viejo sofá | Querido sofá, [0 gracias por] diez buenos [1 años]. | [0 Recogiste] cada [1 moneda] que se me cayó. | [0 Nunca te quejaste] de mis [1 siestas]. | El nuevo es [0 bonito de ver], pero muy [1 duro]. | [0 Ya] te [1 echo de menos].
+id | Surat untuk sofa lama | Sofa tersayang, [0 terima kasih atas] sepuluh [1 tahun] yang indah. | Kamu [0 menampung] setiap [1 koin] yang kujatuhkan. | Kamu [0 tak pernah mengeluh] soal [1 tidur siangku]. | Yang baru [0 enak dipandang], tapi [1 keras] sekali. | Aku [0 sudah] [1 rindu] kamu.
+vi | Thư gửi ghế sofa cũ | Sofa thân mến, [0 cảm ơn vì] mười [1 năm] tuyệt vời. | [1 Đồng xu] nào mình đánh rơi, bạn đều [0 hứng lấy]. | Mình [1 ngủ trưa] suốt mà bạn [0 chưa hề kêu ca]. | Cái ghế mới [0 nhìn thì đẹp], nhưng [1 cứng] lắm. | Mình [0 đã thấy] [1 nhớ] bạn rồi.

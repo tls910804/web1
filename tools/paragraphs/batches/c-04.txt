@@ -1,0 +1,89 @@
+@ home-b01 | 초급 | 집 | all
+en | The lonely sock | I [0 did the] [1 laundry] on Sunday morning. | One [1 sock] [0 was missing] again. | I [0 looked for] it under the [1 bed]. | I found three coins there, but [0 no] [1 sock]. | At night, I saw it [0 on] my [1 cat's] favorite cushion.
+ko | 외로운 양말 | 일요일 아침에 [1 빨래]를 [0 했어요]. | [1 양말] 한 짝이 또 [0 없어졌어요]. | [1 침대] 밑을 [0 찾아봤어요]. | 거기에 동전은 세 개 있었지만 [1 양말]은 [0 없었어요]. | 밤에 보니 [1 고양이]가 아끼는 방석 [0 위에] 있었어요.
+ja | ひとりぼっちの靴下 | 日曜日の朝、[1 洗濯]を[0 しました]。 | [1 靴下]がまた片方[0 なくなりました]。 | [1 ベッド]の下を[0 探してみました]。 | そこに硬貨は３枚ありましたが、[1 靴下]は[0 ありませんでした]。 | 夜見ると、[1 猫]のお気に入りのクッションの[0 上に]ありました。
+zh | 孤单的袜子 | 星期天早上我[0 洗了][1 衣服]。 | 有一只[1 袜子]又[0 不见了]。 | 我在[1 床]底下[0 找了找]。 | 那儿有三个硬币，可是[0 没有][1 袜子]。 | 晚上我发现它[0 在][1 猫]最喜欢的垫子上。
+es | El calcetín solitario | El domingo por la mañana [0 puse] la [1 lavadora]. | Otra vez [0 faltaba] un [1 calcetín]. | [0 Lo busqué] debajo de la [1 cama]. | Allí encontré tres monedas, pero [0 ni rastro del] [1 calcetín]. | Por la noche lo vi [0 encima del] cojín favorito de mi [1 gato].
+id | Kaus kaki kesepian | Minggu pagi aku [0 mencuci] [1 pakaian]. | Lagi-lagi satu [1 kaus kaki] [0 hilang]. | Aku [0 mencarinya] di kolong [1 tempat tidur]. | Di sana ada tiga koin, tapi [0 tidak ada] [1 kaus kaki]. | Malamnya aku melihatnya [0 di atas] bantal kesayangan [1 kucingku].
+vi | Chiếc tất cô đơn | Sáng chủ nhật mình [0 giặt] [1 quần áo]. | Một chiếc [1 tất] lại [0 biến mất]. | Mình [0 tìm thử] dưới gầm [1 giường]. | Dưới đó có ba đồng xu nhưng [0 chẳng thấy] [1 tất] đâu. | Tối đến mình thấy nó [0 nằm trên] cái đệm yêu thích của [1 con mèo].
+
+@ home-b02 | 초급 | 집 | ko
+en | Midnight noodles | [0 At midnight], I [1 boiled] water for ramen. | I [0 tried not to] wake my [1 parents]. | Then the [1 lid] [0 fell on] the floor. | My father [0 came out] in his [1 pajamas]. | He did not get [1 angry]; he [0 brought] two pairs of chopsticks.
+ko | 한밤의 라면 | [0 밤 열두 시에] 라면 물을 [1 끓였어요]. | [1 부모님]이 [0 안 깨게 하려고 했어요]. | 그런데 [1 뚜껑]이 바닥에 [0 떨어졌어요]. | 아빠가 [1 잠옷] 차림으로 [0 나오셨어요]. | [1 화내]는 대신 젓가락 두 벌을 [0 가져오셨어요].
+ja | 真夜中のラーメン | [0 夜中の１２時に]、ラーメンのお湯を[1 沸かしました]。 | [1 両親]を[0 起こさないようにしました]。 | ところが[1 ふた]が床に[0 落ちました]。 | 父が[1 パジャマ]のまま[0 出てきました]。 | [1 怒る]かわりに、はしを二膳[0 持ってきました]。
+zh | 半夜的泡面 | [0 半夜十二点]，我[1 烧]水煮泡面。 | 我[0 尽量不]吵醒[1 爸妈]。 | 结果[1 锅盖][0 掉在]了地上。 | 爸爸穿着[1 睡衣][0 走了出来]。 | 他没有[1 生气]，而是[0 拿来了]两双筷子。
+es | Fideos de medianoche | [0 A las doce de la noche] puse agua a [1 hervir] para unos fideos. | [0 Intenté no] despertar a mis [1 padres]. | Entonces la [1 tapa] [0 se cayó al] suelo. | Mi padre [0 salió] en [1 pijama]. | No se [1 enfadó]; [0 trajo] dos pares de palillos.
+id | Mi tengah malam | [0 Tengah malam], aku [1 merebus] air untuk mi instan. | Aku [0 berusaha tidak] membangunkan [1 orang tuaku]. | Tiba-tiba [1 tutup] panci [0 jatuh ke] lantai. | Ayah [0 keluar] masih memakai [1 piyama]. | Ayah tidak [1 marah]; malah [0 membawa] dua pasang sumpit.
+vi | Mì lúc nửa đêm | [0 Mười hai giờ đêm], mình [1 đun] nước nấu mì gói. | Mình [0 cố không] làm [1 bố mẹ] thức giấc. | Thế mà cái [1 vung nồi] lại [0 rơi xuống] sàn. | Bố [0 đi ra], trên người còn mặc [1 đồ ngủ]. | Bố không [1 mắng], chỉ [0 mang ra] hai đôi đũa.
+
+@ home-b03 | 초급 | 집 | all
+en | A plant called Bob | I bought a small [1 plant] and [0 named it] Bob. | I [0 give him] water every [1 morning]. | Bob [0 did not look] very [1 happy]. | [0 Maybe] he drank too [1 much]. | Now we [0 both] drink water only when we are [1 thirsty].
+ko | 밥이라는 화분 | 작은 [1 식물]을 사서 밥이라고 [0 이름 붙였어요]. | [1 아침]마다 밥에게 물을 [0 줘요]. | 그런데 밥은 별로 [1 행복해] [0 보이지 않았어요]. | 물을 너무 [1 많이] 마신 [0 것 같아요]. | 이제 우리는 [0 둘 다] [1 목마를] 때만 물을 마셔요.
+ja | ボブという植物 | 小さい[1 植物]を買って、ボブと[0 名づけました]。 | 毎[1 朝]、ボブに水を[0 あげます]。 | でもボブは、あまり[1 幸せ]そうに[0 見えませんでした]。 | 水を[1 たくさん]飲みすぎた[0 のかもしれません]。 | 今は[0 二人とも]、[1 のどがかわいた]ときだけ水を飲みます。
+zh | 叫阿宝的盆栽 | 我买了一盆小[1 植物]，给它[0 起名叫]阿宝。 | 我每天[1 早上]都[0 给它]浇水。 | 可阿宝看起来[0 不太][1 开心]。 | [0 可能]它喝得太[1 多]了。 | 现在我们[0 俩都]是[1 渴]了才喝水。
+es | Una planta llamada Paco | Compré una [1 planta] pequeña y [0 le puse de nombre] Paco. | Cada [1 mañana] [0 le doy] agua. | Pero Paco [0 no parecía] muy [1 contento]. | [0 Quizá] bebía [1 demasiado]. | Ahora [0 los dos] bebemos agua solo cuando tenemos [1 sed].
+id | Tanaman bernama Budi | Aku membeli [1 tanaman] kecil dan [0 menamainya] Budi. | Setiap [1 pagi] aku [0 memberinya] air. | Tapi Budi [0 tidak kelihatan] [1 senang]. | [0 Mungkin] dia minum terlalu [1 banyak]. | Sekarang [0 kami berdua] minum air hanya kalau [1 haus].
+vi | Cái cây tên Bông | Mình mua một cái [1 cây] nhỏ và [0 đặt tên là] Bông. | [1 Sáng] nào mình cũng [0 cho nó] uống nước. | Nhưng Bông [0 trông không được] [1 vui] lắm. | [0 Chắc là] nó uống [1 nhiều] quá. | Giờ [0 cả hai đứa] chỉ uống nước khi [1 khát].
+
+@ home-b04 | 초급 | 집 | ja
+en | The warm table | We [0 took out] the [1 heated table] in November. | I put my [1 feet] under it [0 just for a moment]. | [0 After that], nobody wanted to [1 stand up]. | My sister [0 asked me to] bring the [1 oranges]. | We [1 played] rock paper scissors, and [0 I lost].
+ko | 따뜻한 탁자 | 11월에 [1 코타쓰]를 [0 꺼냈어요]. | [0 잠깐만] 있으려고 [1 발]을 넣었어요. | [0 그 뒤로] 아무도 [1 일어나고] 싶어 하지 않았어요. | 언니가 저한테 [1 귤]을 [0 가져다 달라고 했어요]. | 가위바위보를 [1 했는데] [0 제가 졌어요].
+ja | こたつの魔力 | １１月に[1 こたつ]を[0 出しました]。 | [0 ちょっとだけ]のつもりで、[1 足]を入れました。 | [0 それから]、だれも[1 立ち上がり]たがりません。 | 姉が私に[1 みかん]を[0 持ってきてと言いました]。 | じゃんけんを[1 して]、[0 私が負けました]。
+zh | 暖桌的魔力 | 十一月，我们把[1 暖桌][0 拿了出来]。 | 我想[0 就一会儿]，把[1 脚]伸了进去。 | [0 从那以后]，谁也不想[1 站起来]。 | 姐姐[0 让我]去拿[1 橘子]。 | 我们[1 玩]了剪刀石头布，[0 我输了]。
+es | La mesa calentita | En noviembre [0 sacamos] la [1 mesa camilla]. | Metí los [1 pies] debajo [0 solo un momento]. | [0 Desde entonces], nadie quiere [1 levantarse]. | Mi hermana [0 me pidió que] trajera las [1 mandarinas]. | [1 Jugamos] a piedra, papel o tijera y [0 perdí yo].
+id | Meja hangat | Bulan November kami [0 mengeluarkan] [1 meja penghangat]. | Aku memasukkan [1 kaki] ke bawahnya [0 sebentar saja]. | [0 Sejak itu], tak ada yang mau [1 berdiri]. | Kakakku [0 memintaku] mengambilkan [1 jeruk]. | Kami [1 main] suit, dan [0 aku kalah].
+vi | Cái bàn sưởi | Tháng mười một, nhà mình [0 lấy] [1 bàn sưởi] ra. | Mình định [0 một lát thôi] nên thò [1 chân] vào. | [0 Từ lúc đó], chẳng ai muốn [1 đứng dậy] nữa. | Chị [0 bảo mình] đi lấy [1 quýt]. | Hai chị em [1 chơi] oẳn tù tì, và [0 mình thua].
+
+@ home-b05 | 초급 | 집 | zh
+en | Dumpling shapes | Grandma [0 taught me to] make [1 dumplings] today. | Hers stood [0 in a row] like little [1 ducks]. | Mine [0 fell over] and [1 opened]. | She said, “[0 Never mind], they are all [1 delicious].” | But she [0 gave] my dumplings to [1 Grandpa].
+ko | 만두 모양 | 오늘 할머니가 [1 만두] 빚는 법을 [0 가르쳐 주셨어요]. | 할머니 만두는 아기 [1 오리]처럼 [0 줄지어] 섰어요. | 제 만두는 [0 쓰러지고] [1 터졌어요]. | 할머니는 “[0 괜찮아], 다 [1 맛있어]”라고 하셨어요. | 그런데 제 만두는 [1 할아버지]께 [0 드렸어요].
+ja | ぎょうざの形 | 今日、祖母が[1 ぎょうざ]の包み方を[0 教えてくれました]。 | 祖母のは、子どもの[1 アヒル]のように[0 一列に]並びました。 | 私のは[0 倒れて]、[1 開いてしまいました]。 | 祖母は「[0 大丈夫]、全部[1 おいしい]よ」と言いました。 | でも、私のぎょうざは[1 祖父]に[0 あげました]。
+zh | 饺子的样子 | 今天奶奶[0 教我]包[1 饺子]。 | 她包的像小[1 鸭子]一样[0 排成一排]。 | 我包的都[0 倒了]，还[1 开口]了。 | 奶奶说：“[0 没关系]，都很[1 好吃]。” | 可是她把我包的[0 都给了][1 爷爷]。
+es | La forma de las empanadillas | Hoy mi abuela [0 me ha enseñado a] hacer [1 empanadillas]. | Las suyas quedaron [0 en fila] como [1 patitos]. | Las mías [0 se cayeron] y [1 se abrieron]. | Ella dijo: «[0 No pasa nada], todas están [1 ricas]». | Pero las mías [0 se las dio] al [1 abuelo].
+id | Bentuk pangsit | Hari ini Nenek [0 mengajariku] membuat [1 pangsit]. | Punya Nenek berdiri [0 berbaris] seperti anak [1 bebek]. | Punyaku [0 roboh] dan [1 terbuka]. | Kata Nenek, “[0 Tidak apa-apa], semuanya [1 enak].” | Tapi pangsit buatanku [0 diberikan] kepada [1 Kakek].
+vi | Hình dáng há cảo | Hôm nay bà [0 dạy mình] gói [1 há cảo]. | Há cảo của bà đứng [0 thành hàng] như đàn [1 vịt] con. | Của mình thì [0 đổ nghiêng] và [1 bung ra]. | Bà bảo: “[0 Không sao], cái nào cũng [1 ngon].” | Thế mà há cảo mình gói, bà [0 đưa hết] cho [1 ông].
+
+@ home-b06 | 초급 | 집 | all
+en | Where is the remote? | The TV [1 remote] [0 disappeared] last night. | I [0 checked] under every [1 cushion]. | My brother said [0 it was not] his [1 fault]. | [0 An hour later], I opened the [1 fridge] for some milk. | There it was, [0 nice and] [1 cool], next to the cheese.
+ko | 리모컨은 어디에 | 어젯밤에 텔레비전 [1 리모컨]이 [0 사라졌어요]. | [1 방석] 밑을 전부 [0 확인했어요]. | 동생은 자기 [1 잘못]이 [0 아니라고 했어요]. | [0 한 시간 뒤에] 우유를 꺼내려고 [1 냉장고]를 열었어요. | 거기 치즈 옆에 [0 아주] [1 시원하게] 있었어요.
+ja | リモコンはどこ | ゆうべ、テレビの[1 リモコン]が[0 消えました]。 | [1 クッション]の下を全部[0 調べました]。 | 弟は、自分の[1 せい]では[0 ないと言いました]。 | [0 １時間後]、牛乳を出そうと[1 冷蔵庫]を開けました。 | チーズの隣に、[0 よく][1 冷えて]いました。
+zh | 遥控器去哪儿了 | 昨天晚上，电视[1 遥控器][0 不见了]。 | 我把每个[1 靠垫]下面都[0 查了一遍]。 | 弟弟说[0 不是]他的[1 错]。 | [0 一个小时后]，我打开[1 冰箱]拿牛奶。 | 它就在奶酪旁边，[0 冰得][1 凉凉的]。
+es | ¿Dónde está el mando? | Anoche el [1 mando] de la tele [0 desapareció]. | [0 Miré] debajo de todos los [1 cojines]. | Mi hermano dijo que [0 no era] [1 culpa] suya. | [0 Una hora después], abrí la [1 nevera] para sacar leche. | Allí estaba, [0 bien] [1 fresquito], al lado del queso.
+id | Ke mana remotnya? | Tadi malam [1 remot] TV [0 menghilang]. | Aku [0 memeriksa] bawah setiap [1 bantal]. | Adikku bilang itu [0 bukan] [1 salahnya]. | [0 Satu jam kemudian], aku membuka [1 kulkas] untuk mengambil susu. | Ternyata ada di sana, di samping keju, [0 sudah] [1 dingin].
+vi | Điều khiển đâu rồi | Tối qua cái [1 điều khiển] ti vi [0 biến đâu mất]. | Mình [0 lật tìm] dưới từng cái [1 gối]. | Em trai bảo [0 không phải] [1 lỗi] của nó. | [0 Một tiếng sau], mình mở [1 tủ lạnh] lấy sữa. | Nó nằm ngay cạnh miếng phô mai, [0 mát] [1 lạnh].
+
+@ home-b07 | 초급 | 집 | id
+en | Our smallest roommate | A little [1 gecko] [0 lives on] our [2 ceiling]. | At first, I [0 was afraid of] its loud [1 voice]. | Mother says it [0 helps us] by eating [1 mosquitoes]. | Last night it [0 jumped onto] my [1 pillow]. | [0 I moved] to the sofa, and it took my [1 bed].
+ko | 가장 작은 룸메이트 | 우리 집 [2 천장]에 작은 [1 도마뱀]이 [0 살아요]. | 처음에는 그 큰 [1 울음소리]가 [0 무서웠어요]. | 엄마는 그게 [1 모기]를 먹어서 [0 우리를 도와준다]고 해요. | 어젯밤에 그게 제 [1 베개]로 [0 뛰어내렸어요]. | [0 저는] 소파로 옮겼고, 녀석이 [1 침대]를 차지했어요.
+ja | いちばん小さい同居人 | うちの[2 天井]には、小さい[1 ヤモリ]が[0 住んでいます]。 | 最初は、大きな[1 鳴き声]が[0 怖かったです]。 | 母は、[1 蚊]を食べて[0 助けてくれる]と言います。 | ゆうべ、それが私の[1 まくら]に[0 飛び降りました]。 | [0 私は]ソファに移り、ヤモリが[1 ベッド]をとりました。
+zh | 最小的室友 | 一只小[1 壁虎][0 住在]我们家的[2 天花板]上。 | 一开始，我很[0 怕]它大大的[1 叫声]。 | 妈妈说它吃[1 蚊子]，是在[0 帮我们]。 | 昨天晚上它[0 跳到了]我的[1 枕头]上。 | [0 我搬]到沙发上，它占了我的[1 床]。
+es | El compañero más pequeño | Una pequeña [1 salamanquesa] [0 vive en] nuestro [2 techo]. | Al principio [0 me daba miedo] su [1 voz] tan fuerte. | Mi madre dice que [0 nos ayuda] porque come [1 mosquitos]. | Anoche [0 saltó sobre] mi [1 almohada]. | [0 Me fui] al sofá, y ella se quedó con mi [1 cama].
+id | Teman serumah terkecil | Seekor [1 cicak] kecil [0 tinggal di] [2 langit-langit] rumah kami. | Awalnya aku [0 takut pada] [1 suaranya] yang nyaring. | Kata Ibu, cicak itu [0 membantu kita] karena makan [1 nyamuk]. | Tadi malam dia [0 melompat ke] [1 bantalku]. | [0 Aku pindah] ke sofa, dan dia menguasai [1 kasurku].
+vi | Bạn cùng nhà bé nhất | Một con [1 thạch sùng] nhỏ [0 sống trên] [2 trần nhà] mình. | Lúc đầu mình [0 sợ] [1 tiếng kêu] to của nó. | Mẹ bảo nó ăn [1 muỗi] nên [0 giúp được nhà mình]. | Tối qua nó [0 nhảy xuống] [1 gối] của mình. | [0 Mình dọn] ra ghế sofa, còn nó chiếm cái [1 giường].
+
+@ home-b08 | 초급 | 집 | all
+en | Mom is coming | My mother [0 called to say] she was [1 near]. | I had [0 only] twenty minutes to [1 clean]. | I [0 pushed] all my clothes into the [1 closet]. | She smiled and said the room [0 looked] very [1 tidy]. | Then she [0 opened the door] to [1 hang up] her coat.
+ko | 엄마가 오신다 | 엄마가 [1 근처]라고 [0 전화하셨어요]. | [1 청소할] 시간이 [0 이십 분밖에] 없었어요. | 옷을 전부 [1 옷장]에 [0 밀어 넣었어요]. | 엄마는 웃으며 방이 아주 [1 깔끔해] [0 보인다]고 하셨어요. | 그러고는 코트를 [1 걸려고] [0 문을 열었어요].
+ja | 母が来る | 母が[1 近く]にいると[0 電話してきました]。 | [1 掃除する]時間は２０分[0 しか]ありませんでした。 | 服を全部[1 クローゼット]に[0 押し込みました]。 | 母は笑って、部屋がとても[1 きれいに][0 見える]と言いました。 | そして、コートを[1 かけよう]と[0 扉を開けました]。
+zh | 妈妈要来了 | 妈妈[0 打电话说]她就在[1 附近]。 | 我[0 只有]二十分钟[1 打扫]房间。 | 我把衣服全[0 塞进了][1 衣柜]。 | 妈妈笑着说房间[0 看起来]很[1 整齐]。 | 然后她[0 打开柜门]，想把大衣[1 挂]起来。
+es | Viene mamá | Mi madre [0 llamó para decir] que estaba [1 cerca]. | [0 Solo] tenía veinte minutos para [1 limpiar]. | [0 Metí a presión] toda la ropa en el [1 armario]. | Ella sonrió y dijo que la habitación [0 se veía] muy [1 ordenada]. | Luego [0 abrió la puerta] para [1 colgar] el abrigo.
+id | Ibu mau datang | Ibu [0 menelepon dan bilang] beliau sudah [1 dekat]. | Aku [0 cuma] punya dua puluh menit untuk [1 bersih-bersih]. | Aku [0 menjejalkan] semua baju ke dalam [1 lemari]. | Ibu tersenyum dan bilang kamarku [0 kelihatan] sangat [1 rapi]. | Lalu Ibu [0 membuka pintu lemari] untuk [1 menggantung] mantelnya.
+vi | Mẹ sắp đến | Mẹ [0 gọi điện báo] đang ở [1 gần] đây. | Mình [0 chỉ có] hai mươi phút để [1 dọn dẹp]. | Mình [0 nhét hết] quần áo vào [1 tủ]. | Mẹ cười, khen phòng [0 trông] rất [1 gọn gàng]. | Rồi mẹ [0 mở cửa tủ] để [1 treo] áo khoác.
+
+@ home-b09 | 초급 | 집 | vi
+en | One mosquito | I [0 was about to] sleep when I heard a [1 mosquito]. | I [0 turned on] the light and it [1 hid]. | I waited [0 without moving], holding a [1 slipper]. | [0 At last] it landed on the [1 wall]. | I hit it, and my [1 neighbor] [0 knocked back].
+ko | 모기 한 마리 | [1 모기] 소리를 들은 건 [0 잠들기 직전이었어요]. | 불을 [0 켜니까] 모기가 [1 숨었어요]. | [1 슬리퍼]를 들고 [0 꼼짝 않고] 기다렸어요. | [0 드디어] 모기가 [1 벽]에 앉았어요. | 제가 탁 치자 [1 옆집]에서도 [0 똑똑 두드렸어요].
+ja | 一匹の蚊 | [0 寝ようとしたとき]、[1 蚊]の音が聞こえました。 | 電気を[0 つけると]、蚊は[1 隠れました]。 | [1 スリッパ]を持って、[0 じっと]待ちました。 | [0 ついに]、蚊が[1 壁]に止まりました。 | バシッとたたくと、[1 お隣さん]が[0 たたき返しました]。
+zh | 一只蚊子 | 我[0 正要]睡觉，就听见了[1 蚊子]的声音。 | 我一[0 开]灯，它就[1 躲]起来了。 | 我拿着[1 拖鞋]，[0 一动不动]地等着。 | 它[0 终于]停在了[1 墙]上。 | 我啪地一打，[1 邻居]也[0 敲墙回应]。
+es | Un solo mosquito | [0 Estaba a punto de] dormirme cuando oí un [1 mosquito]. | [0 Encendí] la luz y [1 se escondió]. | Esperé [0 sin moverme], con una [1 zapatilla] en la mano. | [0 Por fin] se posó en la [1 pared]. | Di un golpe y mi [1 vecino] [0 contestó con otro].
+id | Satu ekor nyamuk | Aku [0 baru mau] tidur ketika mendengar [1 nyamuk]. | Aku [0 menyalakan] lampu, lalu dia [1 bersembunyi]. | Aku menunggu [0 tanpa bergerak] sambil memegang [1 sandal]. | [0 Akhirnya] dia hinggap di [1 dinding]. | Aku memukulnya, dan [1 tetanggaku] [0 membalas mengetuk].
+vi | Một con muỗi | Mình [0 sắp sửa] ngủ thì nghe tiếng [1 muỗi]. | Mình [0 bật] đèn lên, nó liền [1 trốn mất]. | Mình cầm [1 dép] đứng chờ, [0 không nhúc nhích]. | [0 Cuối cùng] nó đậu lên [1 tường]. | Mình đập một cái, [1 hàng xóm] [0 gõ tường đáp lại].
+
+@ home-b10 | 초급 | 집 | en
+en | Three extra screws | I [0 ordered] a new [1 chair] online. | It [0 came in] a flat box with many [1 pieces]. | I built it [0 without reading] the [1 instructions]. | It looks great, but there are three [1 screws] [0 left over]. | Now I [0 let] my [1 guests] sit on it first.
+ko | 남은 나사 세 개 | 인터넷으로 새 [1 의자]를 [0 주문했어요]. | [1 부품]이 잔뜩 든 납작한 상자로 [0 왔어요]. | [1 설명서]를 [0 읽지 않고] 조립했어요. | 멋져 보이는데 [1 나사]가 세 개 [0 남았어요]. | 이제 [1 손님]부터 먼저 [0 앉게 해요].
+ja | 余ったねじ３本 | ネットで新しい[1 いす]を[0 注文しました]。 | [1 部品]がたくさん入った平たい箱が[0 届きました]。 | [1 説明書]を[0 読まずに]組み立てました。 | 見た目はすてきですが、[1 ねじ]が３本[0 余りました]。 | 今は、[1 お客さん]に先に座って[0 もらいます]。
+zh | 多出来的三颗螺丝 | 我在网上[0 订了]一把新[1 椅子]。 | [0 送来的]是一个扁扁的箱子，里面很多[1 零件]。 | 我[0 没看][1 说明书]就装好了。 | 看起来很不错，可是[0 多出来]三颗[1 螺丝]。 | 现在我都[0 让][1 客人]先坐。
+es | Tres tornillos de más | [0 Pedí] una [1 silla] nueva por internet. | [0 Llegó en] una caja plana con muchas [1 piezas]. | La monté [0 sin leer] las [1 instrucciones]. | Ha quedado genial, pero [0 han sobrado] tres [1 tornillos]. | Ahora [0 dejo que] mis [1 invitados] se sienten primero.
+id | Tiga sekrup sisa | Aku [0 memesan] [1 kursi] baru lewat internet. | [0 Datangnya] dalam kotak tipis berisi banyak [1 bagian]. | Aku merakitnya [0 tanpa membaca] [1 petunjuk]. | Kelihatannya bagus, tapi ada tiga [1 sekrup] yang [0 tersisa]. | Sekarang aku [0 mempersilakan] [1 tamu] duduk lebih dulu.
+vi | Ba con ốc thừa | Mình [0 đặt mua] một cái [1 ghế] mới trên mạng. | Hàng [0 đến trong] một thùng dẹt với rất nhiều [1 bộ phận]. | Mình lắp mà [0 không đọc] [1 hướng dẫn]. | Trông đẹp lắm, nhưng [0 còn thừa] ba con [1 ốc vít]. | Giờ mình toàn [0 để] [1 khách] ngồi thử trước.

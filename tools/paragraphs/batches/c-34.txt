@@ -1,0 +1,89 @@
+@ plan-b31 | 초급 | 약속 | all
+en | One hour later | Can we meet [0 an hour] [1 later]? | My [1 class] [0 runs late] today. | [0 Sure]. How about [1 four]? | Four is [0 perfect]. [1 Sorry]. | No worries. I will [0 read] a [1 book].
+ko | 한 시간만 늦게 | [0 한 시간] [1 늦게] 만나도 돼? | 오늘 [1 수업]이 [0 늦게 끝나]. | [0 그래]. [1 네] 시 어때? | 네 시 [0 딱 좋아]. [1 미안]. | 괜찮아. [1 책] [0 읽고 있을게].
+ja | 一時間後に | [0 一時間][1 遅く]会ってもいい？ | 今日は[1 授業]が[0 長引くの]。 | [0 いいよ]。[1 ４]時はどう？ | ４時で[0 ばっちり]。[1 ごめんね]。 | 平気。[1 本]を[0 読んでる]。
+zh | 晚一小时 | 能[1 晚][0 一个小时]见吗？ | 今天[1 课][0 要拖堂]。 | [0 行]，[1 四]点怎么样？ | 四点[0 正好]。[1 抱歉]。 | 没事，我[0 看]会儿[1 书]。
+es | Una hora más tarde | ¿Quedamos [0 una hora] más [1 tarde]? | Hoy la [1 clase] [0 se alarga]. | [0 Vale]. ¿A las [1 cuatro]? | A las cuatro [0 perfecto]. [1 Perdona]. | Tranquilo. [0 Leeré] un [1 libro].
+id | Mundur sejam | Bisa ketemu [0 sejam] lebih [1 lambat]? | [1 Kelasku] hari ini [0 molor]. | [0 Boleh]. Jam [1 empat] bagaimana? | Jam empat [0 pas]. [1 Maaf], ya. | Santai. Aku [0 baca] [1 buku] dulu.
+vi | Lùi một tiếng | Mình gặp [1 muộn] hơn [0 một tiếng] được không? | Hôm nay [1 lớp] mình [0 tan trễ]. | [0 Được]. [1 Bốn] giờ nhé? | Bốn giờ [0 chuẩn luôn]. [1 Xin lỗi] nha. | Không sao. Mình [0 đọc] [1 sách].
+
+@ plan-b32 | 초급 | 약속 | ko
+en | Another place | The café is [0 closed] [1 today]. | Oh no. Where [0 should we] [1 go]? | There is a [1 library] [0 nearby]. | Can we [0 talk] [1 there]? | On the first floor, [1 yes]. [0 See you there].
+ko | 장소 바꾸기 | 그 카페 [1 오늘] [0 문 닫았어]. | 이런. 그럼 어디로 [1 가면] [0 좋을까]? | [0 근처에] [1 도서관] 있어. | [1 거기]서 [0 얘기해도 돼]? | 일 층에선 [1 돼]. [0 거기서 보자].
+ja | 場所を変える | あのカフェ、[1 今日]は[0 休みだよ]。 | えっ。どこに[1 行けば][0 いい]？ | [0 近くに][1 図書館]があるよ。 | [1 そこ]で[0 話してもいい]の？ | １階なら[1 いいよ]。[0 そこでね]。
+zh | 换个地方 | 那家咖啡馆[1 今天][0 关门]。 | 糟了。我们[0 该][1 去]哪儿？ | [0 附近]有个[1 图书馆]。 | [1 那儿]能[0 说话]吗？ | 一楼[1 可以]。[0 那儿见]。
+es | Otro sitio | La cafetería [1 hoy] [0 está cerrada]. | Vaya. ¿Adónde [0 podemos] [1 ir]? | Hay una [1 biblioteca] [0 cerca]. | ¿Se puede [0 hablar] [1 allí]? | En la primera planta, [1 sí]. [0 Nos vemos allí].
+id | Ganti tempat | Kafenya [0 tutup] [1 hari ini]. | Aduh. Kita [0 sebaiknya] [1 ke mana]? | Ada [1 perpustakaan] [0 dekat sini]. | Boleh [0 mengobrol] di [1 sana]? | Di lantai satu [1 boleh]. [0 Ketemu di sana].
+vi | Đổi chỗ | Quán cà phê [1 hôm nay] [0 đóng cửa]. | Chết. Vậy mình [0 nên] [1 đi] đâu? | [0 Gần đây] có cái [1 thư viện]. | Ở [1 đó] [0 nói chuyện] được không? | Tầng một thì [1 được]. [0 Gặp ở đó nhé].
+
+@ plan-b33 | 초급 | 약속 | ja
+en | Not tomorrow | I [0 can't do] [1 tomorrow]. | Is [0 the day after] [1 tomorrow] good? | [1 Wednesday]? [0 Let me] check. | I am [0 free] in the [1 evening]. | Great. [0 Don't] [1 forget].
+ko | 내일 말고 | [1 내일]은 [0 안 돼]. | [1 내일 말고] [0 모레]는 괜찮아? | [1 수요일]? [0 어디] 볼게. | [1 저녁]엔 [0 비어 있어]. | 좋아. [1 까먹지] [0 마].
+ja | 明日はだめ | [1 明日]は[0 無理なの]。 | [0 あさって]は[1 どう]？ | [1 水曜日]？[0 ちょっと]見るね。 | [1 夕方]なら[0 空いてる]。 | [0 よかった]。[1 忘れないで]ね。
+zh | 明天不行 | [1 明天]我[0 不行]。 | [0 后天][1 可以]吗？ | [1 星期三]？[0 让我]查查。 | 我[1 晚上][0 有空]。 | 太好了。[0 别][1 忘了]。
+es | Mañana no | [1 Mañana] [0 no puedo]. | ¿Te va bien [0 pasado] [1 mañana]? | ¿El [1 miércoles]? [0 Déjame] mirar. | Por la [1 tarde] [0 estoy libre]. | Genial. [0 No te] [1 olvides].
+id | Jangan besok | [1 Besok] aku [0 tidak bisa]. | Kalau [1 lusa], [0 bisa tidak]? | Hari [1 Rabu]? [0 Coba] kulihat. | [1 Sore] aku [0 senggang]. | Sip. [0 Jangan] [1 lupa].
+vi | Mai không được | [1 Mai] mình [0 không được]. | [0 Ngày kia] thì [1 ổn] không? | [1 Thứ tư] à? [0 Để mình] xem. | [1 Buổi tối] mình [0 rảnh]. | Hay quá. [0 Đừng] [1 quên] đấy.
+
+@ plan-b34 | 초급 | 약속 | zh
+en | Film or museum? | [0 Shall we] see a [1 film] on Saturday? | I [0 would rather] go to the [1 museum]. | It [0 is free] on the [1 first] Saturday. | Really? [0 That settles] [1 it]. | [0 Let's meet] at the [1 entrance].
+ko | 영화냐 박물관이냐 | 토요일에 [1 영화] [0 볼까]? | 난 [1 박물관]에 [0 가고 싶은데]. | [1 첫째] 토요일엔 [0 공짜야]. | 정말? [1 그럼] [0 정해졌네]. | [1 입구]에서 [0 만나자].
+ja | 映画か博物館か | 土曜に[1 映画]を[0 見ない]？ | [0 どちらかといえば][1 博物館]がいいな。 | [1 第一]土曜は[0 無料だよ]。 | 本当？[1 それ]で[0 決まりだ]。 | [1 入り口]で[0 会おう]。
+zh | 电影还是博物馆 | 星期六[0 要不要]看[1 电影]？ | 我[0 更想]去[1 博物馆]。 | [1 第一个]星期六[0 免费]。 | 真的？[1 那][0 就定了]。 | [1 门口][0 见]。
+es | ¿Cine o museo? | ¿[0 Vemos] una [1 película] el sábado? | [0 Preferiría] ir al [1 museo]. | El [1 primer] sábado [0 es gratis]. | ¿En serio? [1 Pues] [0 decidido]. | [0 Quedamos] en la [1 entrada].
+id | Film atau museum | [0 Bagaimana kalau] nonton [1 film] Sabtu? | Aku [0 lebih ingin] ke [1 museum]. | Sabtu [1 pertama] [0 gratis]. | Serius? [0 Sudah] [1 diputuskan]. | [0 Ketemu] di [1 pintu masuk].
+vi | Phim hay bảo tàng | Thứ bảy [0 đi] xem [1 phim] không? | Mình [0 thích] đi [1 bảo tàng] hơn. | Thứ bảy [1 đầu tiên] [0 được miễn phí]. | Thật à? [1 Vậy] [0 chốt luôn]. | [0 Gặp] ở [1 cổng] nhé.
+
+@ plan-b35 | 초급 | 약속 | es
+en | I missed it | I am sorry I [0 didn't come] [1 yesterday]. | I [0 was] very [1 worried]. | My phone [0 was off] and I [1 overslept]. | [0 It happens]. Are you [1 okay]? | Yes. Let me [0 make it up to] [1 you].
+ko | 못 가서 미안 | [1 어제] [0 못 가서] 미안해. | [1 많이] [0 걱정했어]. | 휴대폰은 [0 꺼졌고] [1 늦잠] 잤어. | [0 그럴 수 있지]. [1 괜찮아]? | 응. [1 내가] [0 갚을게].
+ja | 行けなくてごめん | [1 昨日]は[0 行けなくて]ごめん。 | [1 すごく][0 心配した]よ。 | 携帯の[0 電源が切れて]いて、[1 寝坊した]。 | [0 そういうこともあるよ]。[1 大丈夫]？ | うん。[1 君に][0 埋め合わせするね]。
+zh | 没赴约 | 对不起，[1 昨天]我[0 没来]。 | 我[1 很][0 担心]。 | 手机[0 关机了]，我还[1 睡过头]了。 | [0 常有的事]。你[1 没事]吧？ | 没事。让我[0 补偿][1 你]。
+es | No llegué | Perdona, [1 ayer] [0 no fui]. | [0 Estaba] muy [1 preocupado]. | El móvil [0 estaba apagado] y [1 me dormí]. | [0 Suele pasar]. ¿Estás [1 bien]? | Sí. Deja que [0 te lo compense] a [1 ti].
+id | Maaf tak datang | Maaf, [1 kemarin] aku [0 tidak datang]. | Aku [1 sangat] [0 khawatir]. | Ponselku [0 mati] dan aku [1 kesiangan]. | [0 Biasa itu]. Kamu [1 baik-baik]? | Iya. Biar [0 kutebus] ke [1 kamu].
+vi | Lỡ hẹn | Xin lỗi, [1 hôm qua] mình [0 không đến]. | Mình [0 lo] [1 lắm]. | Máy mình [0 tắt nguồn], lại còn [1 ngủ quên]. | [0 Chuyện thường mà]. Bạn [1 ổn] chứ? | Ừ. Để mình [0 đền bù cho] [1 bạn].
+
+@ plan-b36 | 초급 | 약속 | id
+en | One more person | Can my [1 sister] [0 come along] tonight? | [0 The more] the [1 merrier]. | But we [0 need one more] [1 chair]. | I will [0 call] the [1 restaurant]. | [0 Tell her] to come [1 hungry].
+ko | 한 명 더 | 오늘 밤에 내 [1 동생]도 [0 같이 가도 돼]? | [1 사람] [0 많을수록 좋지]. | [1 의자]가 [0 하나 더 필요해]. | 내가 [1 식당]에 [0 전화할게]. | [1 배]를 [0 비우고 오라고 해].
+ja | もう一人 | 今夜、[1 妹]も[0 一緒に来ていい]？ | [1 人]は[0 多いほど楽しい]。 | でも[1 いす]が[0 もう一つ要る]。 | 私が[1 店]に[0 電話する]。 | [1 おなか]を[0 すかせて来てと言って]。
+zh | 再带一个人 | 今晚我[1 妹妹]能[0 一起来]吗？ | [1 人][0 越多越热闹]。 | 不过[0 还得加]一把[1 椅子]。 | 我给[1 餐厅][0 打电话]。 | [0 叫她][1 饿着肚子]来。
+es | Una más | ¿Puede [0 venir] mi [1 hermana] esta noche? | [0 Cuantos más], [1 mejor]. | Pero [0 falta] una [1 silla]. | Yo [0 llamo] al [1 restaurante]. | [0 Dile] que venga con [1 hambre].
+id | Tambah satu orang | Boleh [1 adikku] [0 ikut] malam ini? | [0 Makin banyak] makin [1 seru]. | Tapi [0 perlu tambah] satu [1 kursi]. | Biar aku [0 telepon] [1 restorannya]. | [0 Suruh dia] datang dengan perut [1 kosong].
+vi | Thêm một người | Tối nay [1 em gái] mình [0 đi cùng] được không? | [0 Càng đông] càng [1 vui]. | Nhưng [0 cần thêm] một cái [1 ghế]. | Để mình [0 gọi] cho [1 nhà hàng]. | [0 Dặn em ấy] để [1 bụng đói] mà đến.
+
+@ plan-b37 | 초급 | 약속 | vi
+en | Go in first | I am [0 running] [1 late]. | Should I [0 wait] [1 outside]? | No, it is cold. [0 Go on] [1 in]. | [0 What should] I [1 order] for you? | [0 Anything] [1 warm].
+ko | 먼저 들어가 | [0 아무래도] 나 좀 [1 늦을] 것 같아. | [1 밖]에서 [0 기다릴까]? | 아냐, 추워. [1 먼저] [0 들어가]. | 네 거 [0 뭐] [1 시킬까]? | [1 따뜻한] 거 [0 아무거나].
+ja | 先に入って | [0 ちょっと][1 遅れそう]なんだ。 | [1 外]で[0 待ってようか]。 | いや、寒いから[1 先に][0 入ってて]。 | 君の分は[0 何を][1 頼もう]？ | [1 温かい]ものなら[0 何でも]。
+zh | 你先进去 | 我[0 要]来[1 晚]了。 | 我在[1 外面][0 等]吗？ | 别，冷。你[1 先][0 进去]。 | 我给你[1 点][0 什么]？ | [1 热的]，[0 什么都行]。
+es | Entra tú | [0 Voy con] [1 retraso]. | ¿Te [0 espero] [1 fuera]? | No, hace frío. [0 Ve] [1 entrando]. | ¿[0 Qué] te [1 pido]? | [0 Cualquier cosa] [1 caliente].
+id | Masuk duluan | Aku [0 bakal] [1 telat]. | Perlu aku [0 tunggu] di [1 luar]? | Jangan, dingin. [0 Masuk] [1 duluan]. | Aku [1 pesankan] [0 apa]? | [0 Apa saja] yang [1 hangat].
+vi | Vào trước đi | Mình [0 sắp bị] [1 trễ]. | Mình [0 đợi] ở [1 ngoài] nhé? | Đừng, lạnh lắm. [0 Cứ vào] [1 trước]. | Mình [1 gọi] [0 món gì] cho bạn? | [0 Gì cũng được], miễn [1 nóng].
+
+@ plan-b38 | 초급 | 약속 | en
+en | Wake me up | Can you [0 wake me up] at [1 six]? | [0 Why] so [1 early]? | I [0 have to catch] the first [1 train]. | [0 Set] an [1 alarm] too. | Good [1 idea]. I [0 sleep like a log].
+ko | 깨워 줘 | [1 여섯] 시에 [0 깨워 줄래]? | [0 왜] 그렇게 [1 일찍]? | 첫 [1 기차]를 [0 타야 해]. | [1 알람]도 [0 맞춰 놔]. | 좋은 [1 생각]이야. 난 [0 업어 가도 몰라].
+ja | 起こして | [1 ６]時に[0 起こしてくれる]？ | [0 どうして]そんなに[1 早く]？ | 始発の[1 電車]に[0 乗らなきゃ]。 | [1 目覚まし]も[0 かけて]おいて。 | いい[1 考え]。私は[0 ぐっすり寝ちゃうから]。
+zh | 叫我起床 | 你能[1 六]点[0 叫醒我]吗？ | [0 怎么]这么[1 早]？ | 我[0 得赶]头班[1 火车]。 | 也[0 定]个[1 闹钟]吧。 | 好[1 主意]，我[0 睡得很死]。
+es | Despiértame | ¿Me [0 despiertas] a las [1 seis]? | ¿[0 Por qué] tan [1 temprano]? | [0 Tengo que coger] el primer [1 tren]. | [0 Pon] también una [1 alarma]. | Buena [1 idea]. [0 Duermo como un tronco].
+id | Bangunkan aku | Bisa [0 bangunkan aku] jam [1 enam]? | [0 Kok] [1 pagi] sekali? | Aku [0 harus naik] [1 kereta] pertama. | [0 Pasang] [1 alarm] juga. | [1 Ide] bagus. Aku [0 tidur seperti batu].
+vi | Gọi mình dậy | Bạn [0 gọi mình dậy] lúc [1 sáu] giờ nhé? | [0 Sao] [1 sớm] thế? | Mình [0 phải bắt] chuyến [1 tàu] đầu. | [0 Đặt] cả [1 báo thức] đi. | [1 Ý] hay. Mình [0 ngủ say như chết].
+
+@ plan-b39 | 초급 | 약속 | all
+en | Too tired today | Are we [0 still on] for [1 tonight]? | [0 Honestly], I am very [1 tired]. | [0 No problem]. Get some [1 sleep]. | Can we do [0 next week] [1 instead]? | Of course. [0 Take] [1 care].
+ko | 오늘은 쉴게 | 오늘 [1 밤] 약속 [0 그대로지]? | [0 솔직히] 너무 [1 피곤해]. | [0 괜찮아]. [1 푹] 자. | [1 대신] [0 다음 주]에 볼까? | 그럼. [1 몸] [0 챙겨].
+ja | 今日は疲れた | [1 今夜]の約束は[0 そのままだよね]？ | [0 正直]、すごく[1 疲れてる]。 | [0 大丈夫]。[1 ゆっくり]寝て。 | [1 代わりに][0 来週]でもいい？ | もちろん。[1 体を][0 大事にね]。
+zh | 今天太累 | [1 今晚]的约[0 还算数]吗？ | [0 说实话]，我很[1 累]。 | [0 没事]，好好[1 睡]。 | [1 改成][0 下周]行吗？ | 当然。[0 保重][1 身体]。
+es | Hoy no puedo más | ¿[0 Sigue en pie] lo de [1 esta noche]? | [0 La verdad], estoy muy [1 cansado]. | [0 No pasa nada]. [1 Duerme]. | ¿Lo dejamos para [0 la semana que viene] [1 mejor]? | Claro. [0 Cuídate] [1 mucho].
+id | Capek hari ini | [1 Malam ini] [0 jadi, kan]? | [0 Jujur], aku [1 capek] sekali. | [0 Tidak apa-apa]. [1 Tidur] saja. | [1 Gantinya] [0 minggu depan] boleh? | Tentu. [0 Jaga] [1 diri].
+vi | Hôm nay mệt quá | [1 Tối nay] [0 vẫn hẹn] chứ? | [0 Thật ra] mình [1 mệt] quá. | [0 Không sao]. [1 Ngủ] đi. | [1 Đổi sang] [0 tuần sau] được không? | Được chứ. [0 Giữ gìn] [1 sức khỏe].
+
+@ plan-b40 | 초급 | 약속 | all
+en | Walking the dog | Can you [0 walk] my [1 dog] on Friday? | I will be home [0 very] [1 late]. | [0 Happy to]. What [1 time]? | Around six. The [1 key] is [0 with the neighbour]. | [0 Leave it] to [1 me].
+ko | 강아지 산책 | 금요일에 우리 [1 개] [0 산책 좀 시켜 줄래]? | 내가 [0 아주] [1 늦게] 와. | [0 좋아]. [1 몇 시]에? | 여섯 시쯤. [1 열쇠]는 [0 옆집에 있어]. | [1 나]한테 [0 맡겨].
+ja | 犬の散歩 | 金曜、うちの[1 犬]を[0 散歩させてくれる]？ | 帰りが[0 とても][1 遅くなるの]。 | [0 喜んで]。[1 何時]？ | ６時ごろ。[1 鍵]は[0 お隣にある]。 | [1 私]に[0 任せて]。
+zh | 帮忙遛狗 | 星期五能帮我[0 遛][1 狗]吗？ | 我回来[0 很][1 晚]。 | [0 乐意]。[1 几点]？ | 六点左右。[1 钥匙][0 在邻居那儿]。 | [0 包在][1 我]身上。
+es | Pasear al perro | ¿Me [0 paseas] al [1 perro] el viernes? | Llegaré [0 muy] [1 tarde]. | [0 Encantado]. ¿A qué [1 hora]? | Sobre las seis. La [1 llave] [0 la tiene el vecino]. | [0 Déjalo] de [1 mi] cuenta.
+id | Ajak jalan anjing | Jumat bisa [0 ajak jalan] [1 anjingku]? | Aku pulang [1 larut] [0 sekali]. | [0 Dengan senang hati]. [1 Jam] berapa? | Sekitar jam enam. [1 Kuncinya] [0 di tetangga]. | [0 Serahkan] pada [1 aku].
+vi | Dắt chó đi dạo | Thứ sáu bạn [0 dắt] [1 chó] giúp mình nhé? | Mình về [1 muộn] [0 lắm]. | [0 Sẵn lòng]. [1 Mấy giờ]? | Tầm sáu giờ. [1 Chìa khóa] [0 gửi bên hàng xóm]. | [0 Cứ để] [1 mình] lo.

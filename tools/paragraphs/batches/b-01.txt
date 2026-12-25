@@ -1,0 +1,89 @@
+@ work-b01 | 초급 | 회사 | all
+en | The wrong mug | [0 Every morning], I drink coffee from my [1 blue mug]. | Today the mug [0 is not on] my [1 desk]. | My [1 boss] is [0 drinking from] it. | He [0 looks very happy] with his [1 coffee]. | I [0 decide to] buy a new [1 mug].
+ko | 사라진 머그컵 | [0 아침마다] [1 파란 머그컵]으로 커피를 마셔요. | 그런데 오늘은 [1 책상] 위에 컵이 [0 없어요]. | [1 부장님]이 그 [0 컵으로 마시고 있어요]. | [1 커피]를 드시는 표정이 [0 아주 행복해 보여요]. | 저는 [1 컵]을 새로 [0 사기로 해요].
+ja | 消えたマグカップ | [0 毎朝]、[1 青いマグカップ]でコーヒーを飲みます。 | でも今日は[1 机]の上にカップが[0 ありません]。 | [1 部長]がそのカップ[0 で飲んでいます]。 | [1 コーヒー]を飲む顔は[0 とても幸せそうです]。 | 私は新しい[1 カップ]を買う[0 ことにします]。
+zh | 我的杯子呢 | [0 每天早上]，我都用[1 蓝色的杯子]喝咖啡。 | 可是今天[1 桌子]上[0 没有]杯子。 | [1 经理]正[0 在用它喝]。 | 他喝着[1 咖啡]，[0 看起来很幸福]。 | 我[0 决定]买一个新[1 杯子]。
+es | La taza equivocada | [0 Cada mañana] tomo café en mi [1 taza azul]. | Hoy la taza [0 no está en] mi [1 mesa]. | Mi [1 jefe] [0 está bebiendo] de ella. | [0 Parece muy feliz] con su [1 café]. | [0 Decido] comprar otra [1 taza].
+id | Cangkir yang hilang | [0 Setiap pagi], saya minum kopi dengan [1 cangkir biru] saya. | Hari ini cangkir itu [0 tidak ada di] [1 meja] saya. | [1 Bos] saya [0 sedang minum] dari cangkir itu. | Dia [0 kelihatan sangat senang] dengan [1 kopinya]. | Saya [0 memutuskan untuk] membeli [1 cangkir] baru.
+vi | Cái cốc mất tích | [0 Sáng nào] mình cũng uống cà phê bằng [1 cái cốc xanh]. | Hôm nay cái cốc [0 không có trên] [1 bàn] mình. | [1 Sếp] [0 đang uống bằng] nó. | Sếp [0 trông rất vui] với [1 ly cà phê]. | Mình [0 quyết định] mua [1 cốc] mới.
+
+@ work-b02 | 초급 | 회사 | ko
+en | What is for lunch | At 11 o'clock, I [0 start thinking about] [1 lunch]. | My [1 team] [0 cannot choose] a place. | One person [0 wants to eat] [1 noodles]. | Another person [0 had noodles] [1 yesterday]. | [0 In the end], we go to the [1 same place] again.
+ko | 오늘 점심 뭐 먹지 | 11시가 되면 [1 점심] [0 생각이 나기 시작해요]. | 우리 [1 팀]은 식당을 [0 잘 못 골라요]. | 한 사람은 [1 국수]를 [0 먹고 싶어 해요]. | 다른 사람은 [1 어제] [0 국수를 먹었어요]. | [0 결국] 우리는 또 [1 같은 식당]에 가요.
+ja | 今日の昼ごはん | 11時になると、[1 昼ごはん]の[0 ことを考え始めます]。 | うちの[1 チーム]は店が[0 なかなか選べません]。 | 一人は[1 ラーメン]が[0 食べたいと言います]。 | もう一人は[1 昨日]、[0 ラーメンを食べました]。 | [0 結局]、また[1 同じ店]に行きます。
+zh | 中午吃什么 | 一到十一点，我就[0 开始想][1 午饭]的事。 | 我们[1 小组]总是[0 选不出]饭馆。 | 一个人[0 想吃][1 面条]。 | 另一个人[1 昨天]刚[0 吃过面条]。 | [0 最后]，我们又去了[1 同一家店]。
+es | Qué hay para comer | A las once [0 empiezo a pensar en] la [1 comida]. | Mi [1 equipo] [0 no sabe elegir] un sitio. | Una persona [0 quiere comer] [1 fideos]. | Otra persona [0 comió fideos] [1 ayer]. | [0 Al final] vamos otra vez al [1 mismo sitio].
+id | Makan siang apa hari ini | Jam sebelas, saya [0 mulai memikirkan] [1 makan siang]. | [1 Tim] saya [0 tidak bisa memilih] tempat. | Satu orang [0 ingin makan] [1 mi]. | Orang lain [0 sudah makan mi] [1 kemarin]. | [0 Akhirnya] kami ke [1 tempat yang sama] lagi.
+vi | Trưa nay ăn gì | Cứ mười một giờ là mình [0 bắt đầu nghĩ đến] [1 bữa trưa]. | [1 Nhóm] mình [0 không chọn được] quán. | Một người [0 muốn ăn] [1 mì]. | Người khác [1 hôm qua] [0 đã ăn mì rồi]. | [0 Cuối cùng] cả nhóm lại đến [1 quán cũ].
+
+@ work-b03 | 초급 | 회사 | all
+en | You are on mute | I [0 have an online meeting] at [1 nine]. | I [0 talk for] five [1 minutes]. | Then I see that my [1 microphone] [0 is off]. | [0 Nobody says anything], because they are [1 busy] too. | My [1 cat] [0 heard every word].
+ko | 음소거였어요 | [1 아홉 시]에 [0 온라인 회의가 있어요]. | 저는 5[1 분] [0 동안 말해요]. | 그런데 [1 마이크]가 [0 꺼져 있어요]. | 다들 [1 바빠서] [0 아무 말도 안 해요]. | 우리 [1 고양이]만 [0 처음부터 끝까지 들었어요].
+ja | ミュートでした | [1 9時]から[0 オンライン会議があります]。 | 私は5[1 分][0 間話します]。 | でも、[1 マイク]が[0 切れていました]。 | みんな[1 忙しくて]、[0 何も言いません]。 | うちの[1 猫]だけは[0 全部聞いていました]。
+zh | 原来我静音了 | [1 九点]我[0 有一个线上会议]。 | 我[0 讲了]五[1 分钟]。 | 后来发现[1 麦克风][0 是关着的]。 | 大家都很[1 忙]，[0 谁也没说话]。 | 只有我的[1 猫][0 全听见了]。
+es | Tenías el micro apagado | [0 Tengo una reunión en línea] a las [1 nueve]. | [0 Hablo durante] cinco [1 minutos]. | Luego veo que mi [1 micrófono] [0 está apagado]. | [0 Nadie dice nada] porque todos están [1 ocupados]. | Mi [1 gato] [0 lo ha oído todo].
+id | Mikrofonnya mati | Saya [0 ada rapat daring] jam [1 sembilan]. | Saya [0 bicara selama] lima [1 menit]. | Lalu saya lihat [1 mikrofon] saya [0 dalam keadaan mati]. | [0 Tidak ada yang bilang apa-apa] karena mereka juga [1 sibuk]. | Hanya [1 kucing] saya yang [0 mendengar semuanya].
+vi | Quên bật mic | Mình [0 có buổi họp trực tuyến] lúc [1 chín giờ]. | Mình [0 nói suốt] năm [1 phút]. | Rồi mình thấy [1 mic] [0 đang tắt]. | [0 Chẳng ai nói gì] vì ai cũng [1 bận]. | Chỉ có [1 con mèo] của mình là [0 nghe hết].
+
+@ work-b04 | 초급 | 회사 | en
+en | Cake in the kitchen | [0 There is] a [1 big cake] in the office [2 kitchen]. | [0 There is no] name on the [1 box]. | I [0 take a small piece] because I am [1 hungry]. | It is so [1 delicious] that I [0 take one more]. | Then Anna says, "[0 Who ate] my [1 birthday cake]?"
+ko | 탕비실의 케이크 | 회사 [2 탕비실]에 [1 큰 케이크]가 [0 있어요]. | [1 상자]에 이름이 [0 안 적혀 있어요]. | [1 배고파서] [0 조금만 잘라 먹어요]. | 너무 [1 맛있어서] [0 하나 더 먹어요]. | 그때 애나 씨가 말해요. "제 [1 생일 케이크] [0 누가 먹었어요]?"
+ja | 給湯室のケーキ | 会社の[2 給湯室]に[1 大きいケーキ]が[0 あります]。 | [1 箱]に名前が[0 書いてありません]。 | [1 お腹がすいた]ので、[0 少しだけもらいます]。 | とても[1 おいしい]ので、[0 もう一つ食べます]。 | そこでアンナさんが言います。「私の[1 誕生日ケーキ]を[0 食べたのは誰ですか]」
+zh | 茶水间的蛋糕 | 公司[2 茶水间]里[0 有一个][1 大蛋糕]。 | [1 盒子]上[0 没写]名字。 | 我[1 饿了]，就[0 切了一小块]。 | 太[1 好吃]了，我又[0 拿了一块]。 | 这时安娜说：“[0 谁吃了]我的[1 生日蛋糕]？”
+es | La tarta de la cocina | [0 Hay] una [1 tarta grande] en la [2 cocina] de la oficina. | [0 No hay ningún] nombre en la [1 caja]. | [0 Cojo un trozo pequeño] porque tengo [1 hambre]. | Está tan [1 buena] que [0 cojo otro]. | Entonces Anna dice: «¿[0 Quién se ha comido] mi [1 tarta de cumpleaños]?».
+id | Kue di dapur kantor | [0 Ada] [1 kue besar] di [2 dapur] kantor. | [0 Tidak ada] nama di [1 kotaknya]. | Saya [0 ambil sepotong kecil] karena [1 lapar]. | [1 Enak] sekali, jadi saya [0 ambil satu lagi]. | Lalu Anna berkata, "[0 Siapa yang makan] [1 kue ulang tahun] saya?"
+vi | Cái bánh ở phòng trà | Trong [2 phòng trà] công ty [0 có] [1 cái bánh to]. | Trên [1 hộp] [0 không ghi] tên ai. | Mình [1 đói] nên [0 cắt một miếng nhỏ]. | [1 Ngon] quá nên mình [0 lấy thêm một miếng]. | Rồi chị Anna hỏi: "[0 Ai ăn mất] [1 bánh sinh nhật] của tôi?"
+
+@ work-b05 | 초급 | 회사 | ja
+en | The quiet elevator | I [0 get on] the [1 elevator] with the company president. | [0 It is very] [1 quiet] inside. | I want to [0 say something] about the [1 weather]. | But my [1 stomach] [0 speaks first]. | The president [0 smiles and gives me] a [1 candy].
+ko | 조용한 엘리베이터 | 사장님과 같이 [1 엘리베이터]를 [0 타요]. | 안은 [0 아주] [1 조용해요]. | [1 날씨] 얘기라도 [0 꺼내고 싶어요]. | 그런데 제 [1 배]가 [0 먼저 말해요]. | 사장님은 [0 웃으면서] [1 사탕] 하나를 주세요.
+ja | 静かなエレベーター | 社長と一緒に[1 エレベーター]に[0 乗ります]。 | 中は[0 とても][1 静か]です。 | [1 天気]の話でも[0 しようと思います]。 | でも、私の[1 お腹]が[0 先にしゃべります]。 | 社長は[0 笑って]、[1 あめ]を一つくれます。
+zh | 安静的电梯 | 我和社长一起[0 坐][1 电梯]。 | 里面[0 特别][1 安静]。 | 我想[0 聊点什么]，比如[1 天气]。 | 可是我的[1 肚子][0 先开口了]。 | 社长[0 笑着给了我]一颗[1 糖]。
+es | El ascensor silencioso | [0 Me subo al] [1 ascensor] con el presidente. | Dentro [0 hay mucho] [1 silencio]. | Quiero [0 decir algo] sobre el [1 tiempo]. | Pero mi [1 estómago] [0 habla primero]. | El presidente [0 sonríe y me da] un [1 caramelo].
+id | Lift yang sunyi | Saya [0 naik] [1 lift] bersama direktur utama. | Di dalamnya [0 sangat] [1 sunyi]. | Saya ingin [0 bicara sesuatu] tentang [1 cuaca]. | Tetapi [1 perut] saya [0 bicara lebih dulu]. | Pak direktur [0 tersenyum dan memberi saya] sebutir [1 permen].
+vi | Thang máy yên lặng | Mình [0 đi chung] [1 thang máy] với giám đốc. | Bên trong [0 vô cùng] [1 yên lặng]. | Mình định [0 nói gì đó] về [1 thời tiết]. | Nhưng [1 cái bụng] mình [0 lên tiếng trước]. | Giám đốc [0 cười rồi đưa mình] một viên [1 kẹo].
+
+@ work-b06 | 초급 | 회사 | all
+en | The plant on my desk | My [1 coworker] [0 gives me] a small [2 plant]. | He says it [0 does not need] much [1 water]. | So I [0 forget about] it for a [1 month]. | Now it [0 looks] very [1 tired]. | I say sorry and [0 give it] a whole [1 bottle].
+ko | 책상 위의 화분 | [1 동료]가 작은 [2 화분]을 [0 줘요]. | [1 물]은 많이 [0 안 줘도 된다]고 해요. | 그래서 [1 한 달] 동안 [0 까맣게 잊어요]. | 이제 화분이 아주 [1 피곤해] [0 보여요]. | 저는 사과하고 [1 한 병]을 다 [0 부어 줘요].
+ja | 机の上の鉢植え | [1 同僚]が小さい[2 鉢植え]を[0 くれます]。 | [1 水]はあまり[0 やらなくてもいい]と言います。 | それで[1 1か月]、すっかり[0 忘れてしまいます]。 | 今、鉢植えはとても[1 疲れた]ように[0 見えます]。 | 私は謝って、[1 1本分]を全部[0 あげます]。
+zh | 桌上的小盆栽 | [1 同事][0 送我]一小盆[2 植物]。 | 他说[0 不用]浇太多[1 水]。 | 结果我[0 忘了它]整整[1 一个月]。 | 现在它[0 看起来]很[1 累]。 | 我向它道歉，[0 给它浇了]一整[1 瓶]。
+es | La planta de mi mesa | Un [1 compañero] [0 me regala] una [2 planta] pequeña. | Dice que [0 no necesita] mucha [1 agua]. | Así que [0 me olvido de] ella durante un [1 mes]. | Ahora [0 parece] muy [1 cansada]. | Le pido perdón y [0 le doy] una [1 botella] entera.
+id | Tanaman di meja saya | [1 Rekan kerja] [0 memberi saya] [2 tanaman] kecil. | Katanya tanaman itu [0 tidak perlu] banyak [1 air]. | Jadi saya [0 lupa sama sekali] selama [1 sebulan]. | Sekarang dia [0 kelihatan] sangat [1 lelah]. | Saya minta maaf dan [0 menyiramnya] dengan sebotol penuh, satu [1 botol].
+vi | Chậu cây trên bàn | [1 Đồng nghiệp] [0 tặng mình] một [2 chậu cây] nhỏ. | Anh ấy bảo cây [0 không cần] nhiều [1 nước]. | Thế là mình [0 quên luôn] cả [1 tháng]. | Giờ cây [0 trông] rất [1 mệt]. | Mình xin lỗi rồi [0 tưới cho nó] cả [1 chai].
+
+@ work-b07 | 초급 | 회사 | zh
+en | Five more minutes | I usually [0 take a nap] after [1 lunch]. | Today I [0 sleep on] two [1 chairs]. | I [0 wake up] because someone is [1 laughing]. | It [0 is already] three [1 o'clock]. | There is a [1 blanket] on me, and I [0 do not know who] brought it.
+ko | 5분만 더 | 저는 보통 [1 점심]을 먹고 [0 낮잠을 자요]. | 오늘은 [1 의자] 두 개 [0 위에서 자요]. | 누가 [1 웃는] 소리에 [0 잠이 깨요]. | [0 벌써] 3[1 시]예요. | 몸에 [1 담요]가 덮여 있는데 [0 누가 덮어 줬는지 몰라요].
+ja | あと5分だけ | 私はいつも[1 昼ごはん]の後で[0 昼寝をします]。 | 今日は[1 いす]を二つ並べて[0 寝ます]。 | 誰かの[1 笑い声]で[0 目が覚めます]。 | [0 もう]3[1 時]です。 | 体に[1 毛布]がかけてありますが、[0 誰がかけたのか分かりません]。
+zh | 再睡五分钟 | 吃完[1 午饭]，我一般会[0 睡个午觉]。 | 今天我[0 睡在]两把[1 椅子]上。 | 听见有人[1 笑]，我就[0 醒了]。 | [0 已经]三[1 点]了。 | 我身上盖着一条[1 毯子]，[0 不知道是谁]给我盖的。
+es | Cinco minutos más | Normalmente [0 me echo una siesta] después de la [1 comida]. | Hoy [0 duermo sobre] dos [1 sillas]. | [0 Me despierto] porque alguien se está [1 riendo]. | Según el [1 reloj], [0 ya son] las tres. | Tengo una [1 manta] encima y [0 no sé quién] la ha traído.
+id | Lima menit lagi | Saya biasanya [0 tidur siang] setelah [1 makan siang]. | Hari ini saya [0 tidur di atas] dua [1 kursi]. | Saya [0 terbangun] karena ada yang [1 tertawa]. | [0 Sudah] [1 jam] tiga. | Ada [1 selimut] di badan saya, dan saya [0 tidak tahu siapa] yang menaruhnya.
+vi | Thêm năm phút nữa | Ăn [1 cơm trưa] xong, mình thường [0 ngủ trưa một giấc]. | Hôm nay mình [0 nằm ngủ trên] hai [1 cái ghế]. | Nghe có người [1 cười], mình [0 tỉnh dậy]. | [0 Đã] ba [1 giờ] rồi. | Trên người mình có [1 cái chăn], [0 không biết ai] đắp cho.
+
+@ work-b08 | 초급 | 회사 | es
+en | First day at work | It is my first day, and I [0 am very] [1 nervous]. | A kind woman [0 shows me] the [1 printer]. | She [0 explains everything] very [1 slowly]. | At noon, I [0 find out that] she is a [1 visitor]. | She [0 was just waiting for] a [2 meeting] and felt [1 bored].
+ko | 첫 출근 | 첫날이라서 [0 너무] [1 긴장돼요]. | 친절한 여자분이 [1 프린터]를 [0 보여 줘요]. | 아주 [1 천천히] [0 다 설명해 줘요]. | 점심때 그분이 [1 손님]이라는 [0 걸 알게 돼요]. | [2 회의]를 [0 기다리면서] [1 심심했던] 거래요.
+ja | 初出勤 | 初日なので、[0 とても][1 緊張しています]。 | 親切な女性が[1 プリンター]を[0 教えてくれます]。 | とても[1 ゆっくり][0 全部説明してくれます]。 | お昼に、その人が[1 お客さん]だ[0 と分かります]。 | [1 暇]だったので、[2 会議]を[0 待っていただけでした]。
+zh | 上班第一天 | 今天第一天上班，我[0 特别][1 紧张]。 | 一位热心的女士[0 带我看]了[1 打印机]。 | 她[0 把一切都讲得]很[1 慢]很清楚。 | 到了中午，我才[0 发现]她是[1 客人]。 | 她只是在[0 等]一个[2 会议]，觉得[1 无聊]。
+es | Primer día de trabajo | Es mi primer día y [0 estoy muy] [1 nerviosa]. | Una mujer amable [0 me enseña] la [1 impresora]. | [0 Me lo explica todo] muy [1 despacio]. | A mediodía [0 me entero de que] es una [1 visita]. | [0 Solo estaba esperando] una [2 reunión] y se [1 aburría].
+id | Hari pertama kerja | Ini hari pertama saya, dan saya [0 sangat] [1 gugup]. | Seorang ibu yang ramah [0 menunjukkan] [1 mesin cetak]. | Dia [0 menjelaskan semuanya] dengan [1 pelan-pelan]. | Siangnya saya [0 baru tahu bahwa] dia seorang [1 tamu]. | Dia [0 hanya sedang menunggu] [2 rapat] dan merasa [1 bosan].
+vi | Ngày đầu đi làm | Hôm nay ngày đầu nên mình [0 rất] [1 hồi hộp]. | Một chị tốt bụng [0 chỉ cho mình] [1 máy in]. | Chị ấy [0 giải thích hết mọi thứ] thật [1 chậm]. | Đến trưa mình [0 mới biết] chị ấy là [1 khách]. | Chị [0 chỉ đang đợi] [2 họp] và thấy [1 chán].
+
+@ work-b09 | 초급 | 회사 | id
+en | Rain at six | It is six o'clock, and I [0 want to go] [1 home]. | [0 It starts to] rain very [1 hard]. | I [0 do not have] an [1 umbrella]. | My boss says, "[0 While you wait], can you check this [1 report]?" | I [0 run out] into the rain with a [1 smile].
+ko | 여섯 시의 비 | 여섯 시예요. [1 집]에 [0 가고 싶어요]. | 비가 아주 [1 세게] [0 오기 시작해요]. | 저는 [1 우산]이 [0 없어요]. | 부장님이 말해요. "[0 기다리는 동안] 이 [1 보고서] 좀 볼래요?" | 저는 [1 웃으면서] 빗속으로 [0 뛰어나가요].
+ja | 6時の雨 | 6時です。[1 家]に[0 帰りたいです]。 | とても[1 強い]雨が[0 降り始めます]。 | 私は[1 傘]を[0 持っていません]。 | 部長が言います。「[0 待っている間に]、この[1 報告書]を見てくれる？」 | 私は[1 笑顔]で雨の中へ[0 飛び出します]。
+zh | 六点下起了雨 | 六点了，我[0 想回][1 家]。 | 雨[0 开始下得]很[1 大]。 | 我[0 没带][1 雨伞]。 | 经理说：“[0 等雨停的时候]，看一下这份[1 报告]吧？” | 我[1 笑着][0 冲进了]雨里。
+es | Lluvia a las seis | Son las seis y [0 quiero irme] a [1 casa]. | [0 Empieza a] llover muy [1 fuerte]. | [0 No tengo] [1 paraguas]. | Mi jefe dice: «[0 Mientras esperas], ¿miras este [1 informe]?». | [0 Salgo corriendo] bajo la lluvia con una [1 sonrisa].
+id | Hujan jam enam | Sudah jam enam, dan saya [0 ingin pulang] ke [1 rumah]. | Hujan [0 mulai turun] sangat [1 deras]. | Saya [0 tidak punya] [1 payung]. | Bos berkata, "[0 Sambil menunggu], bisa cek [1 laporan] ini?" | Saya [0 lari keluar] ke tengah hujan sambil [1 tersenyum].
+vi | Mưa lúc sáu giờ | Sáu giờ rồi, mình [0 muốn về] [1 nhà]. | Trời [0 bắt đầu] mưa rất [1 to]. | Mình [0 không mang] [1 ô]. | Sếp bảo: "[0 Trong lúc đợi], xem giúp [1 báo cáo] này nhé?" | Mình [1 cười] rồi [0 chạy thẳng ra] ngoài mưa.
+
+@ work-b10 | 초급 | 회사 | vi
+en | The fan war | It is [0 very] [1 hot] in our office. | Minh [0 turns on] the [1 fan] next to me. | All my [1 papers] [0 fly away]. | I [0 turn it off], and Minh turns it on [1 again]. | [0 From tomorrow], I will bring [1 stones] to work.
+ko | 선풍기 전쟁 | 우리 사무실은 [0 너무] [1 더워요]. | 민 씨가 제 옆의 [1 선풍기]를 [0 켜요]. | 제 [1 서류]가 다 [0 날아가요]. | 제가 [0 끄면] 민 씨가 [1 다시] 켜요. | [0 내일부터] 회사에 [1 돌]을 가져올 거예요.
+ja | 扇風機戦争 | うちの事務所は[0 とても][1 暑いです]。 | ミンさんが私の横の[1 扇風機]を[0 つけます]。 | 私の[1 書類]が全部[0 飛んでいきます]。 | 私が[0 消すと]、ミンさんが[1 また]つけます。 | [0 明日から]、会社に[1 石]を持ってきます。
+zh | 电扇大战 | 我们办公室[0 特别][1 热]。 | 阿明[0 打开了]我旁边的[1 电扇]。 | 我的[1 文件]全[0 飞走了]。 | 我[0 一关掉]，阿明[1 又]打开。 | [0 从明天起]，我要带[1 石头]来上班。
+es | La guerra del ventilador | En nuestra oficina [0 hace mucho] [1 calor]. | Minh [0 enciende] el [1 ventilador] que está a mi lado. | Todos mis [1 papeles] [0 salen volando]. | Yo [0 lo apago] y Minh lo enciende [1 otra vez]. | [0 A partir de mañana] traeré [1 piedras] al trabajo.
+id | Perang kipas angin | Kantor kami [0 sangat] [1 panas]. | Minh [0 menyalakan] [1 kipas angin] di sebelah saya. | Semua [1 kertas] saya [0 beterbangan]. | Saya [0 matikan], lalu Minh menyalakannya [1 lagi]. | [0 Mulai besok], saya akan membawa [1 batu] ke kantor.
+vi | Cuộc chiến cái quạt | Văn phòng mình [0 rất] [1 nóng]. | Minh [0 bật] [1 cái quạt] cạnh mình. | [1 Giấy tờ] của mình [0 bay hết]. | Mình [0 tắt đi], Minh [1 lại] bật lên. | [0 Từ mai], mình sẽ mang [1 đá] đi làm.

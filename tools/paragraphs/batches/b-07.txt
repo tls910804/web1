@@ -1,0 +1,89 @@
+@ msg-b01 | 초급 | 연락 | all
+en | A message for Mom | I [0 send a message] to my [1 boyfriend]. | It says, "[0 I miss you], my [1 sweet potato]." | Then I [0 look at] the [1 name]: it is my mom. | She [0 answers right away], "Me too, [1 little carrot]." | Now my [1 whole family] [0 calls me] Carrot.
+ko | 엄마한테 간 문자 | [1 남자친구]에게 [0 문자를 보내요]. | "[0 보고 싶어], 내 [1 고구마]"라고 써요. | 그런데 [1 이름]을 [0 보니] 엄마예요. | 엄마가 [0 바로 답해요]. "나도, 우리 [1 당근]." | 이제 [1 온 가족]이 저를 [0 당근이라고 불러요].
+ja | 母に届いたメッセージ | [1 彼氏]に[0 メッセージを送ります]。 | 「[0 会いたいな]、私の[1 おいもちゃん]」と書きます。 | ところが[1 名前]を[0 見ると]、母でした。 | 母は[0 すぐに返事をします]。「私もよ、[1 にんじんちゃん]」 | 今では[1 家族全員]が私を[0 にんじんと呼びます]。
+zh | 发给妈妈的消息 | 我给[1 男朋友][0 发消息]。 | 上面写着：“[0 想你了]，我的[1 小红薯]。” | 然后我[0 一看][1 名字]，是妈妈。 | 她[0 马上回复]：“我也是，[1 小萝卜]。” | 现在[1 全家人]都[0 叫我]小萝卜。
+es | Un mensaje para mamá | Le [0 mando un mensaje] a mi [1 novio]. | Dice: «[0 Te echo de menos], mi [1 boniato]». | Luego [0 miro] el [1 nombre]: es mi madre. | Ella [0 contesta enseguida]: «Yo también, [1 zanahoria]». | Ahora [1 toda mi familia] [0 me llama] Zanahoria.
+id | Pesan nyasar ke Ibu | Saya [0 mengirim pesan] ke [1 pacar] saya. | Isinya, "[0 Aku kangen], [1 ubi manisku]." | Lalu saya [0 melihat] [1 namanya], ternyata Ibu. | Ibu [0 langsung membalas], "Ibu juga, [1 wortel kecil]." | Sekarang [1 seluruh keluarga] [0 memanggil saya] Wortel.
+vi | Tin nhắn gửi nhầm mẹ | Mình [0 gửi tin nhắn] cho [1 bạn trai]. | Trong đó viết: "[0 Nhớ quá đi], [1 khoai lang] của em." | Rồi mình [0 nhìn lại] [1 cái tên], hóa ra là mẹ. | Mẹ [0 trả lời ngay]: "Mẹ cũng thế, [1 cà rốt] bé bỏng." | Giờ [1 cả nhà] đều [0 gọi mình là] Cà Rốt.
+
+@ msg-b02 | 초급 | 연락 | ko
+en | Are you awake | At 2 a.m., my [1 friend] sends, "[0 Are you awake]?" | I [0 get worried] and [1 call] her. | She [0 wants to know] the name of a [1 song]. | It [0 goes like] "la la [1 love]." | [0 All] songs go like that, so we [1 sing] until morning.
+ko | 자? | 새벽 두 시에 [1 친구]가 "[0 자?]" 하고 보내요. | 저는 [0 걱정돼서] [1 전화해요]. | 친구는 어떤 [1 노래] 제목을 [0 알고 싶어 해요]. | "라라 [1 사랑]" [0 이런 식인] 노래래요. | 노래가 [0 다] 그런 식이라 우리는 아침까지 [1 노래해요].
+ja | 起きてる？ | 夜中の二時に[1 友達]から「[0 起きてる？]」と届きます。 | 私は[0 心配になって][1 電話します]。 | 彼女はある[1 歌]の名前を[0 知りたいと言います]。 | 「ララ、[1 恋]」[0 みたいな]歌だそうです。 | 歌は[0 全部]そうなので、二人で朝まで[1 歌います]。
+zh | 睡了吗 | 凌晨两点，[1 朋友]发来一句：“[0 睡了吗]？” | 我[0 担心起来]，给她[1 打电话]。 | 她[0 想知道]一首[1 歌]的名字。 | 那首歌[0 是这样的]：“啦啦，[1 爱情]。” | 歌[0 全都]是这样，于是我们[1 唱]到天亮。
+es | ¿Estás despierta? | A las dos de la mañana, mi [1 amiga] escribe: «¿[0 Estás despierta]?». | [0 Me preocupo] y la [1 llamo]. | [0 Quiere saber] el nombre de una [1 canción]. | [0 Es la que dice] «la la, [1 amor]». | [0 Todas] dicen eso, así que [1 cantamos] hasta que amanece.
+id | Belum tidur? | Jam dua pagi, [1 teman] saya mengirim, "[0 Belum tidur?]" | Saya [0 jadi khawatir] lalu [1 meneleponnya]. | Dia [0 ingin tahu] judul sebuah [1 lagu]. | Lagunya [0 begini bunyinya], "la la [1 cinta]." | [0 Semua] lagu begitu, jadi kami [1 bernyanyi] sampai pagi.
+vi | Ngủ chưa | Hai giờ sáng, [1 bạn] mình nhắn: "[0 Ngủ chưa]?" | Mình [0 lo quá] nên [1 gọi] ngay. | Nó [0 muốn biết] tên một [1 bài hát]. | Bài [0 nghe như] "la la [1 tình yêu]". | Bài nào [0 chẳng] thế, nên hai đứa [1 hát] đến sáng.
+
+@ msg-b03 | 초급 | 연락 | all
+en | One percent | My phone [0 has only] one percent [1 battery]. | I [0 have to tell] [1 Dad] where I am. | I [0 begin to type] a long [1 message] with many [2 flowers]. | The screen [0 turns black] before the [1 address]. | Dad [0 only got] "Dad, I am [1 in]."
+ko | 배터리 1퍼센트 | 휴대폰 [1 배터리]가 [0 1퍼센트밖에 없어요]. | [1 아빠]한테 어디 있는지 [0 말해야 해요]. | [2 꽃] 그림을 잔뜩 넣어 긴 [1 문자]를 [0 쓰기 시작해요]. | [1 주소]를 쓰기 전에 화면이 [0 꺼져요]. | 아빠가 [0 받은 건] "아빠, 나 [1 안에]"뿐이에요.
+ja | 残り1パーセント | 携帯の[1 電池]が1パーセント[0 しかありません]。 | [1 父]に居場所を[0 伝えなければなりません]。 | [2 花]の絵文字をたくさん入れて、長い[1 メッセージ]を[0 打ち始めます]。 | [1 住所]の前で画面が[0 真っ暗になります]。 | 父に[0 届いたのは]、「お父さん、私は[1 中]」だけでした。
+zh | 只剩百分之一 | 我的手机[1 电量][0 只剩]百分之一了。 | 我[0 得告诉][1 爸爸]我在哪儿。 | 我[0 开始打]一条长长的[1 消息]，还加了很多[2 花]。 | 还没打到[1 地址]，屏幕就[0 黑了]。 | 爸爸[0 只收到]一句：“爸，我在[1 里]。”
+es | Un uno por ciento | A mi móvil [0 solo le queda] un uno por ciento de [1 batería]. | [0 Tengo que decirle] a mi [1 padre] dónde estoy. | [0 Empiezo a escribir] un [1 mensaje] largo con muchas [2 flores]. | La pantalla [0 se pone negra] antes de la [1 dirección]. | A mi padre [0 solo le llega] «Papá, estoy [1 dentro]».
+id | Tinggal satu persen | [1 Baterai] ponsel saya [0 tinggal] satu persen. | Saya [0 harus memberi tahu] [1 Ayah] di mana saya. | Saya [0 mulai mengetik] [1 pesan] panjang dengan banyak [2 bunga]. | Layarnya [0 jadi gelap] sebelum sampai ke [1 alamat]. | Ayah [0 cuma menerima] "Yah, aku di [1 dalam]."
+vi | Còn một phần trăm | Điện thoại mình [0 chỉ còn] một phần trăm [1 pin]. | Mình [0 phải báo] cho [1 bố] biết đang ở đâu. | Mình [0 bắt đầu gõ] một [1 tin nhắn] dài với rất nhiều [2 bông hoa]. | Chưa đến [1 địa chỉ] thì màn hình [0 tối đen]. | Bố [0 chỉ nhận được] câu: "Bố ơi, con đang [1 ở trong]."
+
+@ msg-b04 | 초급 | 연락 | ja
+en | A postcard from Grandma | I [0 get a postcard] from [1 Grandma]. | It [0 has a picture of] the [1 sea]. | She [0 writes that] she is [1 fine] and eating well. | The [1 date] on it is [0 three months ago]. | She [0 has been home] for a long time, sitting [1 next to] me.
+ko | 할머니의 엽서 | [1 할머니]한테서 [0 엽서가 와요]. | [1 바다] 사진이 [0 있어요]. | [1 잘 지내고] 밥도 잘 먹는다고 [0 써 있어요]. | 엽서의 [1 날짜]는 [0 석 달 전]이에요. | 할머니는 [0 벌써 오래전에 돌아와서] 제 [1 옆에] 앉아 계세요.
+ja | 祖母からの絵はがき | [1 おばあちゃん]から[0 はがきが届きます]。 | [1 海]の写真が[0 ついています]。 | [1 元気で]、よく食べていると[0 書いてあります]。 | はがきの[1 日付]は[0 三か月前]です。 | おばあちゃんは[0 とっくに帰っていて]、私の[1 隣に]座っています。
+zh | 奶奶的明信片 | 我[0 收到][1 奶奶]寄来的明信片。 | 上面[0 印着][1 大海]。 | 她[0 写道]，她[1 很好]，吃得也香。 | 上面的[1 日期]是[0 三个月前]。 | 她[0 早就回来了]，现在就坐在我[1 旁边]。
+es | La postal de la abuela | [0 Me llega una postal] de la [1 abuela]. | [0 Tiene una foto del] [1 mar]. | [0 Escribe que] está [1 bien] y que come mucho. | La [1 fecha] es de [0 hace tres meses]. | Ella [0 volvió hace mucho] y está sentada a mi [1 lado].
+id | Kartu pos dari Nenek | Saya [0 mendapat kartu pos] dari [1 Nenek]. | Ada [0 gambar] [1 laut] di situ. | Nenek [0 menulis bahwa] dia [1 sehat] dan makannya enak. | [1 Tanggalnya] [0 tiga bulan lalu]. | Nenek [0 sudah lama pulang] dan sedang duduk di [1 samping] saya.
+vi | Bưu thiếp của bà | Mình [0 nhận được bưu thiếp] của [1 bà]. | Trên đó [0 có ảnh] [1 biển]. | Bà [0 viết rằng] bà [1 khỏe] và ăn ngon. | [1 Ngày] ghi trên đó là [0 ba tháng trước]. | Bà [0 đã về từ lâu] và đang ngồi [1 bên cạnh] mình.
+
+@ msg-b05 | 초급 | 연락 | zh
+en | The family group chat | Grandpa [0 has just joined] our [1 family] chat. | He [0 sends] sixty [1 photos] of one flower. | Everyone [0 says it is] very [1 beautiful]. | So he [0 goes out] to [1 take more]. | My aunt quietly [0 turns off] the [1 sound].
+ko | 가족 단톡방 | 할아버지가 [1 가족] 단톡방에 [0 막 들어오셨어요]. | 꽃 한 송이 [1 사진]을 60장 [0 보내요]. | 다들 아주 [1 예쁘다고] [0 말해요]. | 그래서 할아버지는 [1 더 찍으러] [0 나가요]. | 고모는 조용히 [1 소리]를 [0 꺼요].
+ja | 家族のグループ | おじいちゃんが[1 家族]のグループに[0 入ったばかりです]。 | 一輪の花の[1 写真]を六十枚[0 送ってきます]。 | みんな、とても[1 きれいだ]と[0 言います]。 | それでおじいちゃんは[1 もっと撮りに][0 出かけます]。 | おばさんは静かに[1 音]を[0 切ります]。
+zh | 家人群 | 爷爷[0 刚进了][1 家人]群。 | 他给同一朵花[0 发了]六十张[1 照片]。 | 大家都[0 说]很[1 漂亮]。 | 于是他[0 出门][1 再去拍]。 | 姑姑默默地[0 关掉了][1 声音]。
+es | El chat de la familia | El abuelo [0 acaba de entrar] en el chat de la [1 familia]. | [0 Envía] sesenta [1 fotos] de una sola flor. | Todos [0 dicen que es] muy [1 bonita]. | Así que [0 sale] a [1 hacer más]. | Mi tía, en silencio, [0 quita] el [1 sonido].
+id | Grup keluarga | Kakek [0 baru saja masuk] grup [1 keluarga]. | Dia [0 mengirim] enam puluh [1 foto] satu bunga. | Semua [0 bilang] bunganya [1 cantik] sekali. | Jadi Kakek [0 keluar] untuk [1 memotret lagi]. | Tante diam-diam [0 mematikan] [1 suaranya].
+vi | Nhóm chat gia đình | Ông [0 vừa mới vào] nhóm [1 gia đình]. | Ông [0 gửi] sáu mươi [1 tấm ảnh] của một bông hoa. | Ai cũng [0 khen là] [1 đẹp] quá. | Thế là ông [0 ra ngoài] để [1 chụp thêm]. | Cô mình lặng lẽ [0 tắt] [1 âm thanh].
+
+@ msg-b06 | 초급 | 연락 | en
+en | Call me back | Mom [0 leaves a message]: "Call me, it is [1 important]." | My heart [0 beats] very [1 fast]. | I [0 call her back] three times, but she does not [1 answer]. | I [0 run all the way] to her [1 house]. | She [0 only wants to ask] how to make the letters [1 bigger].
+ko | 전화해 줘 | 엄마가 "[1 중요한] 일이야, 전화해" 하고 [0 메시지를 남겨요]. | 가슴이 아주 [1 빨리] [0 뛰어요]. | 세 번이나 [0 다시 전화하는데] 엄마는 [1 안 받아요]. | 엄마 [1 집]까지 [0 쉬지 않고 뛰어가요]. | 엄마는 글씨를 [1 크게] 하는 법을 [0 물어보고 싶었을 뿐이에요].
+ja | 電話して | 母が「[1 大事な]話だから電話して」と[0 伝言を残します]。 | 胸がとても[1 速く][0 打ちます]。 | 三回[0 かけ直しますが]、母は[1 出ません]。 | 母の[1 家]まで[0 走り続けます]。 | 母は文字を[1 大きく]する方法を[0 聞きたかっただけです]。
+zh | 给我回电话 | 妈妈[0 留言说]：“回个电话，事情很[1 重要]。” | 我的心[0 跳得]特别[1 快]。 | 我[0 回拨了]三次，她都没[1 接]。 | 我[0 一路跑到]她[1 家]。 | 她[0 只是想问]怎么把字调[1 大]一点。
+es | Llámame | Mi madre [0 deja un mensaje]: «Llámame, es [1 importante]». | El corazón [0 me late] muy [1 deprisa]. | [0 La llamo] tres veces, pero no [1 contesta]. | [0 Voy corriendo] hasta su [1 casa]. | [0 Solo quiere preguntar] cómo poner la letra más [1 grande].
+id | Telepon Ibu | Ibu [0 meninggalkan pesan], "Telepon Ibu, ini [1 penting]." | Jantung saya [0 berdetak] sangat [1 cepat]. | Saya [0 menelepon balik] tiga kali, tetapi Ibu tidak [1 mengangkat]. | Saya [0 berlari sampai] ke [1 rumahnya]. | Ibu [0 cuma mau bertanya] cara membuat hurufnya lebih [1 besar].
+vi | Gọi lại cho mẹ | Mẹ [0 để lại lời nhắn]: "Gọi mẹ, việc [1 quan trọng]." | Tim mình [0 đập] rất [1 nhanh]. | Mình [0 gọi lại] ba lần mà mẹ không [1 nghe máy]. | Mình [0 chạy một mạch] đến [1 nhà] mẹ. | Mẹ [0 chỉ muốn hỏi] cách chỉnh chữ cho [1 to] hơn.
+
+@ msg-b07 | 초급 | 연락 | es
+en | The new number | [0 A number I do not know] writes, "Hi, it is [1 me]!" | I [0 do not know] who "me" is, but I say [1 hello]. | We [0 talk about] the [1 weather] and food. | After an hour, he asks, "[0 How is] your [1 leg]?" | My leg is fine, but we [0 are still] [1 friends].
+ko | 모르는 번호 | [0 모르는 번호]로 "안녕, [1 나]야!"라고 와요. | "나"가 누군지 [0 모르지만] [1 인사는 해요]. | [1 날씨]랑 음식 [0 얘기를 해요]. | 한 시간 뒤에 그 사람이 "[1 다리]는 [0 좀 어때]?" 하고 물어요. | 제 다리는 멀쩡하지만, 우리는 [0 여전히] [1 친구]예요.
+ja | 知らない番号 | [0 知らない番号]から「やあ、[1 俺]だよ！」と来ます。 | 「俺」が誰か[0 分かりません]が、[1 あいさつ]は返します。 | [1 天気]や食べ物の[0 話をします]。 | 一時間後、彼は「[1 足]の[0 具合はどう]？」と聞きます。 | 私の足は元気ですが、二人は[0 今も][1 友達]です。
+zh | 陌生号码 | [0 一个不认识的号码]发来：“嗨，是[1 我]！” | 我[0 不知道]这个“我”是谁，还是[1 打了招呼]。 | 我们[0 聊][1 天气]，聊吃的。 | 一个小时后，他问：“你的[1 腿][0 怎么样了]？” | 我的腿好好的，不过我们[0 到现在还是][1 朋友]。
+es | El número desconocido | [0 Un número que no conozco] escribe: «¡Hola, soy [1 yo]!». | [0 No sé] quién es «yo», pero le [1 saludo]. | [0 Hablamos del] [1 tiempo] y de comida. | Al cabo de una hora pregunta: «¿[0 Qué tal] la [1 pierna]?». | Mi pierna está bien, pero [0 seguimos siendo] [1 amigos].
+id | Nomor tak dikenal | [0 Nomor yang tidak saya kenal] mengirim, "Hai, ini [1 aku]!" | Saya [0 tidak tahu] siapa "aku" itu, tetapi saya [1 menyapanya]. | Kami [0 mengobrol soal] [1 cuaca] dan makanan. | Sejam kemudian dia bertanya, "[1 Kakimu] [0 bagaimana]?" | Kaki saya baik-baik saja, tetapi kami [0 masih] [1 berteman].
+vi | Số lạ | [0 Một số lạ] nhắn: "Chào, [1 tớ] đây!" | Mình [0 không biết] "tớ" là ai, nhưng vẫn [1 chào lại]. | Hai đứa [0 nói chuyện về] [1 thời tiết] và đồ ăn. | Một tiếng sau, bạn ấy hỏi: "[1 Chân] cậu [0 sao rồi]?" | Chân mình chẳng sao, nhưng hai đứa [0 vẫn là] [1 bạn].
+
+@ msg-b08 | 초급 | 연락 | id
+en | The voice message | My [1 brother] sends me a [0 voice message] that is nine minutes [2 long]. | I [0 listen to] it while I [1 wash] the dishes. | He [0 talks about] his day, his [1 shoes] and a dog. | [0 At the very end], he says why he [1 called]. | "[0 Can you lend me] some [1 money]?"
+ko | 음성 메시지 | [1 동생]이 9분이나 되는 [2 긴] [0 음성 메시지]를 보내요. | [1 설거지하면서] [0 들어요]. | 하루 일과, [1 신발], 강아지 [0 얘기를 해요]. | [0 맨 끝에] 가서야 [1 연락한] 이유를 말해요. | "[1 돈] 좀 [0 빌려줄래]?"
+ja | ボイスメッセージ | [1 弟]が九分もある[2 長い][0 音声メッセージ]を送ってきます。 | 私は[1 皿を洗いながら][0 聞きます]。 | 一日のことや[1 靴]や犬の[0 話をしています]。 | [0 一番最後に]、[1 連絡した]理由を言います。 | 「[1 お金]を[0 貸してくれない]？」
+zh | 语音消息 | [1 弟弟]给我发来一条九分钟[2 长]的[0 语音]。 | 我一边[1 洗碗]一边[0 听]。 | 他[0 讲]他这一天，讲他的[1 鞋]，还讲到一条狗。 | [0 到了最后]，他才说为什么[1 找]我。 | “[0 能借我]点[1 钱]吗？”
+es | El audio | Mi [1 hermano] me manda un [0 audio] de nueve minutos de [2 largo]. | Lo [0 escucho] mientras [1 lavo] los platos. | [0 Habla de] su día, de sus [1 zapatos] y de un perro. | [0 Justo al final] dice por qué [1 llamaba]. | «¿[0 Me prestas] algo de [1 dinero]?».
+id | Pesan suara | [1 Adik] saya mengirim [0 pesan suara] sepanjang sembilan menit, [2 panjang] sekali. | Saya [0 mendengarkannya] sambil [1 mencuci] piring. | Dia [0 bercerita soal] harinya, [1 sepatunya], dan seekor anjing. | [0 Di paling akhir], baru dia bilang kenapa [1 menghubungi]. | "[0 Boleh pinjam] [1 uang], tidak?"
+vi | Tin nhắn thoại | [1 Em trai] gửi mình một [0 tin nhắn thoại] [2 dài] chín phút. | Mình [0 vừa nghe] vừa [1 rửa] bát. | Nó [0 kể về] một ngày của nó, về [1 đôi giày] và một con chó. | [0 Đến tận cuối], nó mới nói vì sao [1 liên lạc]. | "[0 Cho em vay] ít [1 tiền] được không?"
+
+@ msg-b09 | 초급 | 연락 | vi
+en | Seen at nine | I [0 ask my friend] to go to a [1 movie] with me. | She [0 reads it] at nine, but there is no [1 reply]. | I [0 start to think] she is [1 angry]. | At [1 midnight], she writes, "Sorry, I [0 fell asleep]!" | I [0 had already] deleted her [1 birthday] from my calendar.
+ko | 9시에 읽음 | 친구에게 [1 영화] 보러 가자고 [0 물어봐요]. | 친구는 9시에 [0 읽었는데] [1 답장]이 없어요. | 친구가 [1 화났다고] [0 생각하기 시작해요]. | [1 자정]에 답이 와요. "미안, [0 잠들었어]!" | 저는 [0 이미] 달력에서 친구 [1 생일]을 지웠어요.
+ja | 9時に既読 | 友達を[1 映画]に[0 誘います]。 | 九時に[0 読んだのに]、[1 返事]がありません。 | 彼女が[1 怒っている]と[0 思い始めます]。 | [1 夜中の十二時]に「ごめん、[0 寝ちゃった]！」と来ます。 | 私は[0 もう]カレンダーから彼女の[1 誕生日]を消していました。
+zh | 九点已读 | 我[0 约朋友]一起看[1 电影]。 | 她九点就[0 看了]，却没有[1 回复]。 | 我[0 开始觉得]她[1 生气]了。 | [1 半夜十二点]，她回：“抱歉，我[0 睡着了]！” | 而我[0 早就]把她的[1 生日]从日历里删了。
+es | Visto a las nueve | [0 Invito a mi amiga] a ver una [1 película]. | [0 Lo lee] a las nueve, pero no hay [1 respuesta]. | [0 Empiezo a pensar] que está [1 enfadada]. | A [1 medianoche] escribe: «Perdona, ¡[0 me quedé dormida]!». | Yo [0 ya había] borrado su [1 cumpleaños] de mi calendario.
+id | Dibaca jam sembilan | Saya [0 mengajak teman] nonton [1 film]. | Dia [0 membacanya] jam sembilan, tetapi tidak ada [1 balasan]. | Saya [0 mulai berpikir] dia [1 marah]. | [1 Tengah malam] dia menulis, "Maaf, aku [0 ketiduran]!" | Saya [0 sudah telanjur] menghapus [1 ulang tahunnya] dari kalender.
+vi | Đã xem lúc chín giờ | Mình [0 rủ bạn] đi xem [1 phim]. | Nó [0 xem rồi] lúc chín giờ mà không [1 trả lời]. | Mình [0 bắt đầu nghĩ] là nó [1 giận]. | [1 Nửa đêm], nó nhắn: "Xin lỗi, tớ [0 ngủ quên]!" | Mình thì [0 đã lỡ] xóa [1 sinh nhật] nó khỏi lịch rồi.
+
+@ msg-b10 | 초급 | 연락 | all
+en | Autocorrect | I want to write, "I will [0 bring] the [1 bread]." | My phone [0 changes it to] "I will bring the [1 bear]." | My friends [0 are very excited] about the [1 party]. | Some [0 ask if] the bear eats [1 meat]. | Now I [0 need to find] a bear [1 costume].
+ko | 자동 완성 | "[1 빵] [0 가져갈게]"라고 쓰려고 해요. | 그런데 휴대폰이 "[1 곰] 가져갈게"로 [0 바꿔요]. | 친구들은 [1 파티]에 [0 완전히 신이 났어요]. | 곰이 [1 고기]를 [0 먹느냐고 묻는] 친구도 있어요. | 이제 곰 [1 인형 옷]을 [0 구해야 해요].
+ja | 予測変換 | 「[1 パン]を[0 持っていくね]」と書こうとします。 | ところが携帯が「[1 くま]を持っていくね」[0 に変えます]。 | 友達は[1 パーティー]に[0 大喜びです]。 | くまは[1 肉]を食べるのかと[0 聞く]人もいます。 | おかげで、くまの[1 着ぐるみ]を[0 探さなければなりません]。
+zh | 输入法惹的祸 | 我想打“我[0 带][1 面包]过去”。 | 手机[0 给改成了]“我带[1 熊]过去”。 | 朋友们对这场[1 聚会][0 兴奋极了]。 | 还有人[0 问]那头熊吃不吃[1 肉]。 | 现在我[0 得去找]一套熊的[1 服装]。
+es | El corrector | Quiero escribir: «[0 Llevo] el [1 pan]». | El móvil [0 lo cambia por] «Llevo el [1 oso]». | Mis amigos [0 están encantados] con la [1 fiesta]. | Alguno [0 pregunta si] el oso come [1 carne]. | Ahora [0 tengo que buscar] un [1 disfraz] de oso.
+id | Koreksi otomatis | Saya mau menulis, "Aku [0 bawa] [1 roti], ya." | Ponsel saya [0 mengubahnya jadi] "Aku bawa [1 beruang], ya." | Teman-teman [0 sangat heboh] soal [1 pestanya]. | Ada yang [0 bertanya apakah] beruangnya makan [1 daging]. | Sekarang saya [0 harus mencari] [1 kostum] beruang.
+vi | Tự sửa chữ | Mình định viết: "Tớ sẽ [0 mang] [1 bánh mì]." | Điện thoại [0 đổi thành] "Tớ sẽ mang [1 gấu]." | Lũ bạn [0 háo hức vô cùng] về [1 bữa tiệc]. | Có đứa [0 hỏi xem] con gấu có ăn [1 thịt] không. | Giờ mình [0 phải đi tìm] bộ [1 đồ hóa trang] gấu.

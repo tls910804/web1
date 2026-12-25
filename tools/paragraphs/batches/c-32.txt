@@ -1,0 +1,89 @@
+@ home-m31 | 중급 | 집 | all
+en | The repair visit | You booked me [0 for] Tuesday [1 morning]. | I am afraid a [1 work] matter has [0 cropped up]. | Is there any [1 slot] [0 later in the week]? | [1 Friday] after three is [0 still open]. | That [0 works out] [1 nicely]. | Please [0 ring] the [1 bell] twice.
+ko | 수리 방문 | 화요일 [1 오전]으로 [0 잡아 주셨는데요]. | 죄송하지만 [1 회사] 일이 [0 생겼어요]. | [0 이번 주 후반]에 [1 시간] 있을까요? | [1 금요일] 세 시 이후는 [0 아직 비어 있어요]. | [1 딱] [0 좋네요]. | [1 초인종]은 두 번 [0 눌러 주세요].
+ja | 修理の訪問 | 火曜の[1 午前]で[0 予約していただきました]。 | 申し訳ないのですが、[1 仕事]の用が[0 入ってしまって]。 | [0 週の後半]に[1 空き]はありますか。 | [1 金曜]の３時以降は[0 まだ空いています]。 | それは[1 ちょうど][0 都合がいいです]。 | [1 呼び鈴]を２回[0 鳴らしてください]。
+zh | 上门维修 | 您给我[0 约的是]周二[1 上午]。 | 不好意思，[1 工作]上[0 临时有事]。 | [0 这周晚些时候]还有[1 时间]吗？ | [1 周五]三点后[0 还空着]。 | 那[1 正][0 合适]。 | 请[0 按]两下[1 门铃]。
+es | La visita del técnico | Me [0 citó para] el martes por la [1 mañana]. | Me temo que ha [0 surgido] algo del [1 trabajo]. | ¿Queda algún [1 hueco] [0 más adelante en la semana]? | El [1 viernes] a partir de las tres [0 sigue libre]. | Me [0 viene] [1 estupendo]. | [0 Toque] el [1 timbre] dos veces.
+id | Kunjungan servis | Anda [0 menjadwalkan saya] Selasa [1 pagi]. | Maaf, [0 mendadak ada] urusan [1 kantor]. | Ada [1 jadwal] [0 lebih akhir minggu ini]? | [1 Jumat] setelah jam tiga [0 masih kosong]. | Itu [0 pas] [1 sekali]. | Tolong [0 tekan] [1 bel] dua kali.
+vi | Lịch thợ đến sửa | Bên anh [0 hẹn tôi] [1 sáng] thứ ba. | Tiếc là tôi [0 vướng việc] [1 cơ quan]. | [0 Mấy hôm cuối tuần làm việc] còn [1 lịch] trống không? | Sau ba giờ [1 thứ sáu] [0 vẫn còn trống]. | Thế thì [1 quá] [0 ổn]. | Anh [0 bấm] [1 chuông] hai lần nhé.
+
+@ home-m32 | 중급 | 집 | ko
+en | Two floors | One company [0 quoted] less for [1 vinyl] flooring. | The other [0 recommended] [1 wood]. | Wood [0 looks] warmer, but it [1 scratches]. | With two dogs, that is [0 a real] [1 concern]. | We [0 weighed] beauty against [1 worry]. | In the end we [0 went with] the [1 cheaper] one.
+ko | 바닥재 고르기 | 한 업체는 [1 장판]을 [0 더 싸게 불렀어요]. | 다른 업체는 [1 마루]를 [0 권했어요]. | 마루는 [0 더 따뜻해 보이지만] [1 긁혀요]. | 개가 두 마리라 [0 진짜] [1 걱정거리]였어요. | 우리는 예쁨과 [1 걱정]을 [0 저울질했어요]. | 결국 [1 더 싼] [0 쪽으로 갔어요].
+ja | 床材選び | 一社は[1 ビニール]床を[0 安く見積もりました]。 | もう一社は[1 木]の床を[0 勧めました]。 | 木は[0 温かく見えますが]、[1 傷がつきます]。 | 犬が二匹いるので、[0 切実な][1 問題]です。 | 見た目と[1 心配]を[0 はかりにかけました]。 | 結局、[1 安い]ほう[0 にしました]。
+zh | 选地板 | 一家公司[1 塑胶]地板[0 报价]更低。 | 另一家[0 推荐][1 实木]。 | 实木[0 看着]更暖，可是容易[1 划伤]。 | 家里两条狗，这是[0 实打实的][1 顾虑]。 | 我们在好看和[1 担心]之间[0 掂量]。 | 最后[0 选了][1 便宜]的那个。
+es | Elegir el suelo | Una empresa [0 presupuestó] menos el suelo [1 vinílico]. | La otra [0 recomendó] [1 madera]. | La madera [0 se ve] más cálida, pero se [1 raya]. | Con dos perros, es [0 una verdadera] [1 pega]. | [0 Sopesamos] belleza y [1 preocupación]. | Al final [0 nos decantamos por] el [1 barato].
+id | Memilih lantai | Satu perusahaan [0 menawar] lebih murah untuk lantai [1 vinil]. | Yang lain [0 menyarankan] [1 kayu]. | Kayu [0 tampak] lebih hangat, tapi mudah [1 tergores]. | Dengan dua anjing, itu [0 benar-benar] [1 masalah]. | Kami [0 menimbang] keindahan dan [1 kekhawatiran]. | Akhirnya kami [0 pilih] yang lebih [1 murah].
+vi | Chọn sàn nhà | Một bên [0 báo giá] sàn [1 nhựa] rẻ hơn. | Bên kia [0 khuyên dùng] sàn [1 gỗ]. | Gỗ [0 trông] ấm cúng hơn, nhưng dễ [1 xước]. | Nhà hai con chó thì đó là [0 cả một] [1 nỗi lo]. | Hai vợ chồng [0 cân đo] giữa đẹp và [1 lo]. | Rốt cuộc [0 chốt] loại [1 rẻ] hơn.
+
+@ home-m33 | 중급 | 집 | ja
+en | Paint it again | The wall you painted [0 is already] [1 peeling]. | It has [0 barely] been two [1 weeks]. | I [0 paid] the full [1 amount] upfront. | I would like you to [0 put it right] at no [1 cost]. | We will [0 come round] to [1 inspect] it. | I [0 appreciate] that. Please [1 bring] the same colour.
+ko | 다시 칠해 주세요 | 칠해 주신 벽이 [1 벌써] [0 벗겨지고 있어요]. | 두 [1 주]도 [0 채 안 됐는데요]. | 저는 [1 금액]을 [0 미리 다 냈어요]. | [1 비용] 없이 [0 바로잡아 주셨으면 해요]. | [1 확인하러] [0 들를게요]. | [0 감사합니다]. 같은 색을 [1 가져와] 주세요.
+ja | 塗り直してください | 塗っていただいた壁が[1 もう][0 はがれてきています]。 | ２[1 週間]も[0 たっていません]。 | [1 代金]は[0 全額前払いしました]。 | [1 無料]で[0 直していただきたいです]。 | [1 確認し]に[0 伺います]。 | [0 助かります]。同じ色を[1 持ってきて]ください。
+zh | 请重新刷 | 您刷的墙[1 已经][0 在掉皮]了。 | [0 才]两个[1 星期]不到。 | [1 钱]我是[0 全款预付]的。 | 希望您[1 免费][0 返工]。 | 我们会[0 上门][1 查看]。 | [0 那就好]，请[1 带]同一个颜色。
+es | Vuelvan a pintar | La pared que pintaron [1 ya] [0 se está desconchando]. | [0 Apenas] han pasado dos [1 semanas]. | [0 Pagué por adelantado] el [1 importe] entero. | Quisiera que lo [0 arreglen] sin [1 coste]. | [0 Pasaremos] a [1 revisarlo]. | Lo [0 agradezco]. [1 Traigan] el mismo color.
+id | Cat ulang | Dinding yang Anda cat [1 sudah] [0 mengelupas]. | [0 Belum genap] dua [1 minggu]. | Saya [0 bayar penuh di muka] [1 ongkosnya]. | Saya minta [0 dibetulkan] tanpa [1 biaya]. | Kami akan [0 mampir] untuk [1 mengecek]. | [0 Terima kasih]. Tolong [1 bawa] warna yang sama.
+vi | Sơn lại giúp | Bức tường anh sơn [1 đã] [0 bong tróc]. | [0 Chưa đầy] hai [1 tuần]. | Tôi [0 trả trước đủ] [1 tiền] rồi. | Tôi mong anh [0 sửa lại] mà không tính [1 phí]. | Bên tôi sẽ [0 ghé] [1 kiểm tra]. | [0 Cảm ơn]. Nhớ [1 mang] đúng màu nhé.
+
+@ home-m34 | 중급 | 집 | zh
+en | A scratch on the floor | While [0 moving] the [1 sofa], I scratched the floor. | It is [0 about as long as] my [1 hand]. | I could have [0 kept quiet] and [1 hoped]. | But I would rather you [0 heard it] from [1 me]. | Please [0 take it out of] my [1 deposit] if you must. | The owner [0 thanked me for] being [1 upfront].
+ko | 바닥의 흠집 | [1 소파]를 [0 옮기다가] 바닥을 긁었어요. | 길이가 [1 손]바닥 [0 정도예요]. | [1 입 다물고] 넘어가길 [0 바랄 수도 있었죠]. | 하지만 [1 제] 입으로 [0 알려 드리고] 싶었어요. | 필요하면 [1 보증금]에서 [0 빼 주세요]. | 집주인은 [1 솔직해] [0 줘서 고맙다고] 했어요.
+ja | 床の傷 | [1 ソファ]を[0 動かしていて]、床を傷つけました。 | 長さは[1 手]の[0 ひらほどです]。 | [1 黙って]やり過ごすことも[0 できました]。 | でも[1 私の]口から[0 お伝えしたくて]。 | 必要なら[1 敷金]から[0 引いてください]。 | 大家さんは[1 正直]に[0 言ってくれたことに礼を言いました]。
+zh | 地板划痕 | [0 搬][1 沙发]时，我把地板划了。 | 大约[0 有][1 手掌]那么长。 | 我本可以[0 不吭声]，[1 盼着]没事。 | 但我宁愿您是[0 从][1 我]这儿知道的。 | 必要的话，请从[1 押金]里[0 扣]。 | 房东[0 谢谢我]这么[1 坦白]。
+es | Un arañazo | Al [0 mover] el [1 sofá], arañé el suelo. | Mide [0 más o menos como] mi [1 mano]. | Podría haberme [0 callado] y [1 confiado] en la suerte. | Pero prefiero que [0 se entere] por [1 mí]. | Si hace falta, [0 descuéntelo de] la [1 fianza]. | El dueño me [0 agradeció] la [1 franqueza].
+id | Goresan di lantai | Saat [0 menggeser] [1 sofa], saya menggores lantai. | Panjangnya [0 kira-kira sepanjang] [1 tangan] saya. | Saya bisa saja [0 diam saja] dan [1 berharap]. | Tapi saya mau Anda [0 dengar] dari [1 saya]. | Kalau perlu, [0 potong saja dari] [1 uang jaminan]. | Pemilik [0 berterima kasih] saya [1 terus terang].
+vi | Vết xước trên sàn | Lúc [0 dịch] [1 ghế sofa], cháu làm xước sàn. | Nó [0 dài cỡ] một [1 bàn tay]. | Cháu có thể [0 im lặng] mà [1 cầu may]. | Nhưng cháu muốn bác [0 nghe] từ chính [1 cháu]. | Nếu cần, bác cứ [0 trừ vào] [1 tiền cọc]. | Chủ nhà [0 cảm ơn] vì cháu [1 thật thà].
+
+@ home-m35 | 중급 | 집 | es
+en | A smell of gas | I [0 caught a whiff of] gas in the [1 kitchen]. | First I [0 turned off] the [1 main] valve. | I [0 flung open] every [1 window]. | I did not [0 so much as] touch a [1 switch]. | Then I [0 stepped outside] to [1 call]. | It is better to [0 look silly] than to be [1 sorry].
+ko | 가스 냄새 | [1 부엌]에서 가스 냄새가 [0 훅 끼쳤어요]. | 먼저 [1 주] 밸브를 [0 잠갔어요]. | [1 창문]을 모두 [0 활짝 열었어요]. | [1 스위치]는 [0 손도 대지 않았어요]. | 그러고는 [1 전화하러] [0 밖으로 나갔어요]. | [1 후회하는] 것보다 [0 유난스러운] 편이 나아요.
+ja | ガスのにおい | [1 台所]でガスの[0 においがしました]。 | まず[1 元栓]を[0 閉めました]。 | [1 窓]を全部[0 開け放ちました]。 | [1 スイッチ]には[0 指一本触れませんでした]。 | それから[1 電話し]に[0 外へ出ました]。 | [1 後悔する]より、[0 大げさに見える]ほうがいいです。
+zh | 煤气味 | 我在[1 厨房][0 闻到一股]煤气味。 | 我先[0 关掉]了[1 总]阀。 | 把[1 窗户]全部[0 敞开]。 | 连[1 开关][0 碰都没碰]。 | 然后[0 走到外面]去[1 打电话]。 | [0 显得小题大做]总好过[1 后悔]。
+es | Olor a gas | [0 Me llegó un tufo a] gas en la [1 cocina]. | Primero [0 cerré] la llave [1 general]. | [0 Abrí de par en par] todas las [1 ventanas]. | [0 Ni siquiera] toqué un [1 interruptor]. | Luego [0 salí fuera] a [1 llamar]. | Mejor [0 quedar como un exagerado] que [1 arrepentirse].
+id | Bau gas | Saya [0 mencium bau] gas di [1 dapur]. | Pertama saya [0 matikan] keran [1 utama]. | Semua [1 jendela] saya [0 buka lebar-lebar]. | [1 Sakelar] pun [0 tidak saya sentuh sama sekali]. | Lalu saya [0 keluar rumah] untuk [1 menelepon]. | Lebih baik [0 dikira berlebihan] daripada [1 menyesal].
+vi | Mùi ga | Tôi [0 ngửi thấy thoang thoảng] mùi ga trong [1 bếp]. | Trước tiên tôi [0 khóa] van [1 tổng]. | Rồi [0 mở toang] mọi [1 cửa sổ]. | Đến [1 công tắc] tôi cũng [0 không hề đụng]. | Sau đó [0 bước ra ngoài] để [1 gọi]. | Thà [0 bị cho là làm quá] còn hơn phải [1 hối].
+
+@ home-m36 | 중급 | 집 | id
+en | The guest who stays | Your friend has [0 slept over] four [1 nights] this week. | I have [0 nothing against] [1 him]. | But I [0 end up queuing] for my own [1 shower]. | Could we [0 set a limit] of two nights a [1 week]? | I didn't realise it was [0 getting to] [1 you]. | I will [0 have a word with] him [1 tonight].
+ko | 자고 가는 손님 | 네 친구가 이번 주에 네 [1 밤]이나 [0 자고 갔어]. | [1 그 사람]이 [0 싫은 건 아니야]. | 근데 [1 샤워]하려고 [0 줄 서게 돼]. | [1 일주일]에 이틀로 [0 정하면 안 될까]? | [1 네]가 [0 힘든 줄] 몰랐어. | [1 오늘 밤]에 [0 말해 둘게].
+ja | 泊まる客 | 君の友達、今週はもう４[1 泊][0 泊まってる]。 | [1 彼]が[0 嫌なわけじゃない]。 | でも[1 シャワー]で[0 順番待ちする羽目になる]。 | [1 週]に２泊[0 までにしない]？ | [1 君]が[0 困ってる]とは気づかなかった。 | [1 今夜][0 話しておくよ]。
+zh | 常来过夜的客人 | 你朋友这周已经[0 住了]四个[1 晚上]。 | 我对[1 他][0 没意见]。 | 可我[1 洗澡][0 都得排队]。 | 能不能[0 定个上限]，一[1 周]两晚？ | 我没想到[1 你]会[0 这么困扰]。 | 我[1 今晚][0 跟他说一声]。
+es | El invitado | Tu amigo [0 se ha quedado a dormir] cuatro [1 noches] esta semana. | [0 No tengo nada contra] [1 él]. | Pero [0 acabo haciendo cola] para mi [1 ducha]. | ¿Podemos [0 poner un tope] de dos noches por [1 semana]? | No sabía que [1 te] [0 estaba afectando]. | [1 Esta noche] [0 hablo con él].
+id | Tamu menginap | Temanmu [0 sudah menginap] empat [1 malam] minggu ini. | Aku [0 tidak ada masalah dengan] [1 dia]. | Tapi aku [0 jadi antre] untuk [1 mandi]. | Bisa kita [0 batasi] dua malam [1 seminggu]? | Aku tidak sadar [1 kamu] [0 sampai terganggu]. | [1 Malam ini] aku [0 bicara dengannya].
+vi | Vị khách ngủ lại | Tuần này bạn cậu [0 ngủ lại] bốn [1 đêm] rồi. | Mình [0 không ghét gì] [1 cậu ấy]. | Nhưng mình [0 toàn phải xếp hàng] chờ [1 tắm]. | Mình [0 giới hạn] hai đêm một [1 tuần] được không? | Mình không biết [1 cậu] [0 thấy phiền]. | [1 Tối nay] mình [0 nói với cậu ấy].
+
+@ home-m37 | 중급 | 집 | vi
+en | The loose tile | One of the bathroom [1 tiles] has [0 come loose]. | Water may be [0 getting in] [1 behind] it. | If we [0 leave it], the [1 mould] will spread. | My dad [0 showed me how to] fix [1 it]. | You [0 scrape off] the old [1 glue] first. | Then you [0 press] it [1 firmly] for a minute.
+ko | 들뜬 타일 | 화장실 [1 타일] 하나가 [0 들떴어요]. | [1 뒤]로 물이 [0 스며들고 있을지] 몰라요. | [0 그냥 두면] [1 곰팡이]가 번질 거예요. | 아빠가 [1 그걸] 고치는 [0 법을 알려 주셨어요]. | 먼저 묵은 [1 접착제]를 [0 긁어내요]. | 그다음 일 분간 [1 꾹] [0 눌러요].
+ja | 浮いたタイル | 風呂場の[1 タイル]が一枚[0 浮いています]。 | [1 裏]に水が[0 入っているかもしれません]。 | [0 放っておくと][1 カビ]が広がります。 | 父が[1 それ]の[0 直し方を教えてくれました]。 | まず古い[1 接着剤]を[0 削り取ります]。 | 次に一分間[1 しっかり][0 押さえます]。
+zh | 松动的瓷砖 | 卫生间一块[1 瓷砖][0 松了]。 | 水可能正[0 渗进][1 背面]。 | 要是[0 不管它]，[1 霉]就会蔓延。 | 爸爸[0 教过我怎么]修[1 它]。 | 先[0 刮掉]旧[1 胶]。 | 再[1 用力][0 按]一分钟。
+es | El azulejo suelto | Un [1 azulejo] del baño [0 se ha soltado]. | Puede que [0 se esté colando] agua por [1 detrás]. | Si [0 lo dejamos así], el [1 moho] se extenderá. | Mi padre [0 me enseñó a] arreglar[1 lo]. | Primero [0 se raspa] el [1 pegamento] viejo. | Luego se [0 aprieta] [1 con fuerza] un minuto.
+id | Keramik lepas | Satu [1 keramik] kamar mandi [0 mulai lepas]. | Air mungkin [0 merembes] ke [1 belakangnya]. | Kalau [0 dibiarkan], [1 jamur] akan menyebar. | Ayah [0 mengajari saya cara] memperbaiki [1 itu]. | Pertama [0 kerok] [1 lem] lamanya. | Lalu [0 tekan] [1 kuat-kuat] semenit.
+vi | Viên gạch bong | Một viên [1 gạch] nhà tắm [0 bị bong]. | Nước có thể đang [0 ngấm vào] phía [1 sau]. | Nếu [0 để mặc], [1 mốc] sẽ lan. | Bố [0 chỉ mình cách] sửa [1 nó]. | Trước hết [0 cạo sạch] lớp [1 keo] cũ. | Rồi [0 ấn] [1 thật chặt] một phút.
+
+@ home-m38 | 중급 | 집 | en
+en | Sound through the walls | I want to [0 explain why] you hear my [1 violin]. | These walls are [0 thinner than] they [1 look]. | I [0 practise] only before [1 eight]. | I could [0 hang] a thick [1 curtain] on our side. | Would that [0 make] any [1 difference]? | Honestly, I [0 rather enjoy] the [1 scales].
+ko | 벽 너머 소리 | 왜 제 [1 바이올린]이 들리는지 [0 설명드릴게요]. | 이 벽은 [1 보기]보다 [0 얇아요]. | 저는 [1 여덟] 시 전에만 [0 연습해요]. | 저희 쪽에 두꺼운 [1 커튼]을 [0 칠 수도 있어요]. | 그럼 [1 조금은] [0 달라질까요]? | 솔직히 저는 그 [1 음계] 연습을 [0 꽤 즐겨요].
+ja | 壁越しの音 | 私の[1 バイオリン]が聞こえる[0 訳を説明します]。 | この壁は[1 見た目]より[0 薄いんです]。 | [1 ８]時前にしか[0 練習しません]。 | こちら側に厚い[1 カーテン]を[0 かけることもできます]。 | それで少しは[1 違い]が[0 出るでしょうか]。 | 正直、あの[1 音階]は[0 けっこう好きです]。
+zh | 隔墙传声 | 我想[0 解释一下]您为什么听得到我的[1 小提琴]。 | 这墙[1 看着]厚，[0 其实很薄]。 | 我只在[1 八]点前[0 练]。 | 我可以在这边[0 挂]块厚[1 帘子]。 | 那样会[0 有]点[1 区别]吗？ | 说实话，我[0 还挺爱听][1 音阶]的。
+es | Sonido a través del muro | Quiero [0 explicarle por qué] oye mi [1 violín]. | Estas paredes son [0 más finas de lo que] [1 parecen]. | Solo [0 ensayo] antes de las [1 ocho]. | Podría [0 colgar] una [1 cortina] gruesa de este lado. | ¿[0 Serviría] de algo, se notaría la [1 diferencia]? | La verdad, [0 me gustan bastante] sus [1 escalas].
+id | Suara tembus dinding | Saya mau [0 jelaskan kenapa] [1 biola] saya terdengar. | Dinding ini [0 lebih tipis daripada] [1 kelihatannya]. | Saya [0 berlatih] hanya sebelum jam [1 delapan]. | Saya bisa [0 gantung] [1 tirai] tebal di sisi kami. | Apakah itu akan [0 membuat] [1 perbedaan]? | Jujur, saya [0 malah suka] [1 tangga nadanya].
+vi | Tiếng vọng qua tường | Em muốn [0 giải thích vì sao] chị nghe thấy tiếng [1 vĩ cầm]. | Tường này [0 mỏng hơn] [1 vẻ ngoài]. | Em chỉ [0 tập] trước [1 tám] giờ. | Em có thể [0 treo] tấm [1 rèm] dày bên em. | Thế có [0 tạo ra] chút [1 khác biệt] nào không ạ? | Thật ra chị [0 còn thấy thích] mấy bài [1 gam] ấy.
+
+@ home-m39 | 중급 | 집 | all
+en | Keeping your parcels | You want me to [0 take in] your [1 parcels] while you are away? | I would [0 love to help], but I work [1 late]. | They would [0 sit] on the step all [1 day]. | Why not [0 have them sent] to the [1 shop] on the corner? | It [0 holds them] for a [1 week]. | I had no idea that was [0 an] [1 option].
+ko | 택배 맡아 주기 | 집 비운 동안 [1 택배]를 [0 받아 달라고요]? | [0 돕고 싶지만] 저도 [1 늦게] 들어와요. | [1 하루] 종일 문 앞에 [0 놓여 있을 거예요]. | 모퉁이 [1 가게]로 [0 보내게 하면] 어때요? | [1 일주일] 동안 [0 맡아 줘요]. | 그런 [1 방법]이 [0 있는 줄] 몰랐네요.
+ja | 荷物の預かり | 留守中、[1 荷物]を[0 受け取ってほしい]んですか。 | [0 助けたいんですが]、帰りが[1 遅くて]。 | [1 一日]中玄関先に[0 置かれることになります]。 | 角の[1 店]に[0 送ってもらったら]どうですか。 | [1 一週間][0 預かってくれますよ]。 | そんな[1 手]が[0 あるとは]知りませんでした。
+zh | 代收快递 | 您不在时想让我[0 代收][1 快递]？ | 我[0 很想帮]，可我下班[1 晚]。 | 包裹会在门口[0 搁]一整[1 天]。 | 要不[0 寄到]街角的[1 小店]？ | 那儿能[0 代存][1 一周]。 | 我还不知道有这[1 办法][0 呢]。
+es | Recoger paquetes | ¿Quiere que [0 le recoja] los [1 paquetes] mientras no está? | [0 Me encantaría ayudar], pero vuelvo [1 tarde]. | [0 Se quedarían] todo el [1 día] en la puerta. | ¿Y si [0 los manda] a la [1 tienda] de la esquina? | [0 Los guarda] una [1 semana]. | No sabía que [0 existiera] esa [1 opción].
+id | Menitip paket | Anda mau saya [0 terimakan] [1 paket] selagi pergi? | [0 Ingin sekali bantu], tapi saya pulang [1 malam]. | Paketnya akan [0 tergeletak] di teras seharian [1 penuh]. | Bagaimana kalau [0 dikirim] ke [1 warung] di pojok? | Mereka [0 menyimpankan] selama [1 seminggu]. | Saya baru tahu ada [1 pilihan] [0 begitu].
+vi | Nhận hộ bưu kiện | Chị muốn em [0 nhận hộ] [1 bưu kiện] lúc đi vắng à? | Em [0 rất muốn giúp], nhưng em về [1 muộn]. | Hàng sẽ [0 nằm] trước cửa cả [1 ngày]. | Hay chị [0 cho gửi tới] [1 tiệm] đầu ngõ? | Ở đó [0 giữ giúp] cả [1 tuần]. | Chị đâu biết có [1 cách] [0 ấy].
+
+@ home-m40 | 중급 | 집 | all
+en | Cleaning the filter | The air conditioner [0 smells] a bit [1 musty]. | Before calling anyone, [0 check] the [1 filter]. | [0 Unplug] the unit and [1 lift] the front cover. | The filter should [0 slide] right [1 out]. | Rinse it and [0 let it] [1 dry] in the shade. | Never [0 put it back] while it is still [1 damp].
+ko | 필터 청소 | 에어컨에서 [1 꿉꿉한] [0 냄새가 나요]. | 사람을 부르기 전에 [1 필터]부터 [0 확인하세요]. | [0 플러그를 뽑고] 앞 덮개를 [1 들어 올리세요]. | 필터는 [1 쏙] [0 빠질 거예요]. | 헹군 뒤 그늘에서 [1 말려] [0 두세요]. | [1 축축할] 때는 절대 [0 다시 끼우지 마세요].
+ja | フィルター掃除 | エアコンが少し[1 カビ]の[0 においがします]。 | 業者を呼ぶ前に[1 フィルター]を[0 確認しましょう]。 | [0 プラグを抜き]、前のカバーを[1 持ち上げます]。 | フィルターは[1 すっと][0 抜けるはずです]。 | すすいで、日陰で[1 乾かして][0 おきます]。 | [1 湿った]まま[0 戻してはいけません]。
+zh | 清洗滤网 | 空调[0 有点][1 霉味]。 | 叫师傅前，先[0 看看][1 滤网]。 | [0 拔掉插头]，[1 掀起]前盖。 | 滤网应该能直接[1 抽][0 出来]。 | 冲净后放在阴处[0 让它][1 晾干]。 | 还[1 潮]时千万别[0 装回去]。
+es | Limpiar el filtro | El aire acondicionado [0 huele] un poco a [1 humedad]. | Antes de llamar, [0 revise] el [1 filtro]. | [0 Desenchufe] el aparato y [1 levante] la tapa. | El filtro debería [0 salir] [1 deslizándose]. | Enjuáguelo y [0 déjelo] [1 secar] a la sombra. | Nunca lo [0 vuelva a poner] aún [1 húmedo].
+id | Membersihkan filter | AC [0 berbau] agak [1 apak]. | Sebelum memanggil tukang, [0 periksa] [1 filternya]. | [0 Cabut colokan] lalu [1 angkat] penutup depan. | Filternya harusnya tinggal [1 ditarik] [0 keluar]. | Bilas dan [0 biarkan] [1 kering] di tempat teduh. | Jangan [0 pasang lagi] saat masih [1 lembap].
+vi | Vệ sinh lưới lọc | Máy lạnh [0 bốc mùi] hơi [1 ẩm mốc]. | Trước khi gọi thợ, hãy [0 xem] [1 lưới lọc]. | [0 Rút phích] rồi [1 nhấc] nắp trước lên. | Lưới lọc sẽ [0 trượt] [1 ra] dễ dàng. | Xả sạch rồi [0 để] cho [1 khô] trong bóng râm. | Đừng [0 lắp lại] khi còn [1 ẩm].

@@ -1,0 +1,89 @@
+@ home-b31 | 초급 | 집 | all
+en | The light bulb | The [1 light] in the hall [0 has gone out]. | Can you [0 change] the [1 bulb] for me? | [0 Sure]. Do we have a [1 new] one? | It is in the [1 drawer] [0 under the sink]. | [0 Hold] the [1 chair], please.
+ko | 전구 갈기 | 복도 [1 불]이 [0 나갔어]. | [1 전구] 좀 [0 갈아 줄래]? | [0 그래]. [1 새] 거 있어? | [0 싱크대 밑] [1 서랍]에 있어. | [1 의자] 좀 [0 잡아 줘].
+ja | 電球の交換 | 廊下の[1 明かり]が[0 切れた]。 | [1 電球]を[0 替えてくれる]？ | [0 いいよ]。[1 新しい]のはある？ | [0 流しの下の][1 引き出し]にあるよ。 | [1 いす]を[0 押さえて]ね。
+zh | 换灯泡 | 走廊的[1 灯][0 坏了]。 | 帮我[0 换]个[1 灯泡]好吗？ | [0 好]。有[1 新]的吗？ | 在[0 水槽下面的][1 抽屉]里。 | 请[0 扶住][1 椅子]。
+es | La bombilla | La [1 luz] del pasillo [0 se ha fundido]. | ¿Me [0 cambias] la [1 bombilla]? | [0 Claro]. ¿Hay una [1 nueva]? | Está en el [1 cajón] [0 bajo el fregadero]. | [0 Sujeta] la [1 silla], por favor.
+id | Ganti lampu | [1 Lampu] lorong [0 mati]. | Bisa [0 gantikan] [1 bohlamnya]? | [0 Bisa]. Ada yang [1 baru]? | Ada di [1 laci] [0 bawah wastafel]. | Tolong [0 pegang] [1 kursinya].
+vi | Thay bóng đèn | [1 Đèn] hành lang [0 cháy rồi]. | Bạn [0 thay] giúp mình cái [1 bóng đèn] nhé? | [0 Được thôi]. Có bóng [1 mới] không? | Trong [1 ngăn kéo] [0 dưới bồn rửa] ấy. | [0 Giữ] cái [1 ghế] giúp mình.
+
+@ home-b32 | 초급 | 집 | ko
+en | The door handle | The door [1 handle] [0 came off] in my hand. | Are you [0 stuck] in the [1 bathroom]? | Yes! I [0 can't get] [1 out]. | [0 Stay calm]. I will get a [1 screwdriver]. | Please [0 hurry]. It is [1 hot] in here.
+ko | 빠진 손잡이 | 문 [1 손잡이]가 [0 쏙 빠졌어]. | [1 화장실]에 [0 갇힌 거야]? | 응! [1 밖]으로 [0 못 나가]. | [0 침착해]. [1 드라이버] 가져올게. | [0 빨리 좀]. 여기 [1 더워].
+ja | 取れた取っ手 | ドアの[1 取っ手]が[0 取れちゃった]。 | [1 お風呂場]に[0 閉じ込められたの]？ | そう！[1 外]に[0 出られない]。 | [0 落ち着いて]。[1 ドライバー]を持ってくる。 | [0 急いで]。ここ[1 暑い]よ。
+zh | 掉下来的把手 | 门[1 把手][0 掉下来了]。 | 你[0 被困在][1 卫生间]了？ | 对！我[0 出不]去[1 外面]。 | [0 别慌]，我去拿[1 螺丝刀]。 | 请[0 快点]，里面好[1 热]。
+es | El pomo | El [1 pomo] de la puerta [0 se me ha quedado] en la mano. | ¿Estás [0 atrapado] en el [1 baño]? | ¡Sí! [0 No puedo] [1 salir]. | [0 Tranquilo]. Voy por un [1 destornillador]. | [0 Date prisa]. Aquí hace [1 calor].
+id | Gagang pintu | [1 Gagang] pintunya [0 copot] di tangan. | Kamu [0 terkurung] di [1 kamar mandi]? | Iya! Aku [0 tidak bisa] [1 keluar]. | [0 Tenang]. Aku ambil [1 obeng]. | Tolong [0 cepat]. Di sini [1 panas].
+vi | Tay nắm cửa | [1 Tay nắm] cửa [0 tuột ra] luôn rồi. | Bạn [0 bị kẹt] trong [1 nhà tắm] à? | Ừ! Mình [0 không ra được] [1 ngoài]. | [0 Bình tĩnh]. Để mình lấy [1 tua vít]. | [0 Nhanh lên] nhé. Trong này [1 nóng] lắm.
+
+@ home-b33 | 초급 | 집 | ja
+en | The stuck window | This [1 window] [0 won't close]. | Is [1 something] [0 in the way]? | I see a small [1 stone] in the [0 track]. | [0 Take it out] with a [1 stick]. | There! Now it [0 shuts] [1 tightly].
+ko | 뻑뻑한 창문 | 이 [1 창문]이 [0 안 닫혀]. | [1 뭐가] [0 걸렸어]? | [0 문틀 홈]에 작은 [1 돌]이 있네. | [1 막대기]로 [0 빼 봐]. | 됐다! 이제 [1 꽉] [0 닫혀].
+ja | 動かない窓 | この[1 窓]、[0 閉まらない]。 | [1 何か][0 挟まってる]？ | [0 溝]に小さい[1 石]がある。 | [1 棒]で[0 取り出して]。 | ほら！[1 ぴったり][0 閉まった]。
+zh | 卡住的窗户 | 这扇[1 窗][0 关不上]。 | 是不是有[1 东西][0 挡着]？ | [0 滑槽]里有颗小[1 石子]。 | 用[1 小棍][0 挑出来]。 | 好了！现在[0 关得][1 严严实实]。
+es | La ventana atascada | Esta [1 ventana] [0 no cierra]. | ¿Hay [1 algo] [0 estorbando]? | Veo una [1 piedrecita] en el [0 carril]. | [0 Sácala] con un [1 palito]. | ¡Ya! Ahora [0 cierra] [1 del todo].
+id | Jendela macet | [1 Jendela] ini [0 tidak mau menutup]. | Ada [1 sesuatu] yang [0 mengganjal]? | Ada [1 batu] kecil di [0 relnya]. | [0 Keluarkan] pakai [1 lidi]. | Nah! Sekarang [0 menutup] [1 rapat].
+vi | Cái cửa sổ bị kẹt | Cái [1 cửa sổ] này [0 đóng không được]. | Có [1 cái gì] [0 vướng] à? | Có viên [1 sỏi] nhỏ trong [0 rãnh trượt]. | Lấy [1 que] [0 khều ra] đi. | Rồi! Giờ [0 đóng] [1 kín] mít.
+
+@ home-b34 | 초급 | 집 | zh
+en | Cold shower | The [1 water] [0 never gets] hot. | Did you [0 turn on] the [1 heater]? | Yes, I [0 waited] ten [1 minutes]. | [0 Let me] check the [1 gas]. | Aha, someone [0 shut] the [1 valve].
+ko | 찬물 샤워 | [1 물]이 [0 도통 안] 뜨거워져. | [1 온수기] [0 켰어]? | 응, 십 [1 분]이나 [0 기다렸어]. | [1 가스] 좀 [0 내가] 볼게. | 아하, 누가 [1 밸브]를 [0 잠갔네].
+ja | 冷たいシャワー | [1 お湯]が[0 全然出てこない]。 | [1 給湯器]は[0 つけた]？ | うん、１０[1 分]も[0 待った]。 | [1 ガス]を[0 見てみるね]。 | あ、誰かが[1 元栓]を[0 閉めてる]。
+zh | 冷水澡 | [1 水][0 怎么也不]热。 | 你[0 开][1 热水器]了吗？ | 开了，我[0 等了]十[1 分钟]。 | [0 让我]看看[1 煤气]。 | 啊，有人把[1 阀门][0 关了]。
+es | Ducha fría | El [1 agua] [0 no acaba de] calentarse. | ¿Has [0 encendido] el [1 calentador]? | Sí, [0 he esperado] diez [1 minutos]. | [0 Déjame] mirar el [1 gas]. | Ajá, alguien [0 cerró] la [1 llave].
+id | Mandi air dingin | [1 Airnya] [0 tak kunjung] panas. | [1 Pemanasnya] sudah [0 dinyalakan]? | Sudah, aku [0 tunggu] sepuluh [1 menit]. | [0 Coba kulihat] [1 gasnya]. | Oh, ada yang [0 menutup] [1 kerannya].
+vi | Tắm nước lạnh | [1 Nước] [0 mãi chẳng] nóng. | Bạn [0 bật] [1 bình nóng lạnh] chưa? | Rồi, mình [0 chờ] mười [1 phút] rồi. | [0 Để mình] xem [1 ga]. | À, ai [0 khóa] mất [1 van] rồi.
+
+@ home-b35 | 초급 | 집 | es
+en | Too loud next door | Hi, I [0 live next] [1 door]. | Your [1 music] is [0 a bit loud]. | Oh, sorry! I [0 had no] [1 idea]. | My [1 child] is [0 trying to] sleep. | I will [0 turn it] [1 down] right away.
+ko | 옆집 소리 | 안녕하세요, [1 옆집]에 [0 사는 사람인데요]. | [1 음악]이 [0 조금 커서요]. | 앗, 죄송해요! [1 전혀] [0 몰랐어요]. | [1 아이]가 [0 자려고 해서요]. | 바로 [1 소리]를 [0 줄일게요].
+ja | 隣の音 | こんにちは、[1 隣]に[0 住んでいる者です]。 | [1 音楽]が[0 少し大きくて]。 | あ、ごめんなさい！[1 全然][0 気づきませんでした]。 | [1 子ども]が[0 寝ようとしていて]。 | すぐ[1 音]を[0 下げます]。
+zh | 隔壁的声音 | 您好，我[0 住在][1 隔壁]。 | 您的[1 音乐][0 有点大声]。 | 哎呀，对不起！我[1 完全][0 没注意]。 | 我[1 孩子][0 正要]睡觉。 | 我马上[0 把声音]调[1 小]。
+es | El ruido de al lado | Hola, [0 vivo en] la [1 puerta] de al lado. | Su [1 música] está [0 un poco alta]. | ¡Uy, perdón! [0 No tenía] ni [1 idea]. | Mi [1 niño] [0 intenta] dormir. | Ahora mismo la [0 pongo] más [1 baja].
+id | Suara dari sebelah | Halo, saya [0 tinggal di] [1 sebelah]. | [1 Musiknya] [0 agak keras]. | Aduh, maaf! Saya [0 sama sekali tidak] [1 sadar]. | [1 Anak] saya [0 sedang mau] tidur. | Langsung saya [0 kecilkan] [1 suaranya].
+vi | Tiếng ồn bên cạnh | Chào chị, em [0 ở ngay] [1 cạnh] nhà. | [1 Nhạc] bên chị [0 hơi to] ạ. | Ôi, xin lỗi! Chị [0 không hề] [1 biết]. | [1 Con] em [0 đang dỗ] ngủ ạ. | Chị [0 vặn] [1 nhỏ] ngay đây.
+
+@ home-b36 | 초급 | 집 | id
+en | A nail in the wall | Is it okay to [0 put] a [1 nail] here? | I want to [0 hang up] a [1 picture]. | Please [0 ask] the [1 landlord] first. | I [0 already did]. He said [1 yes]. | Then [0 be careful] of the [1 pipes].
+ko | 벽에 못 박기 | 여기 [1 못] [0 박아도 돼]? | [1 그림]을 [0 걸고 싶어]. | 먼저 [1 집주인]한테 [0 물어봐]. | [0 벌써 물어봤어]. [1 괜찮대]. | 그럼 [1 배관] [0 조심해].
+ja | 壁にくぎ | ここに[1 くぎ]を[0 打ってもいい]？ | [1 絵]を[0 飾りたいの]。 | まず[1 大家さん]に[0 聞いてね]。 | [0 もう聞いた]。[1 いい]って。 | じゃあ、[1 配管]に[0 気をつけて]。
+zh | 往墙上钉钉子 | 这里能[0 钉][1 钉子]吗？ | 我想[0 挂]一幅[1 画]。 | 先[0 问问][1 房东]。 | [0 早问过了]，他说[1 可以]。 | 那[0 小心][1 水管]。
+es | Un clavo | ¿Puedo [0 clavar] un [1 clavo] aquí? | Quiero [0 colgar] un [1 cuadro]. | [0 Pregunta] antes al [1 casero]. | [0 Ya lo hice]. Dijo que [1 sí]. | Pues [0 cuidado con] las [1 tuberías].
+id | Paku di dinding | Boleh [0 pasang] [1 paku] di sini? | Aku mau [0 menggantung] [1 lukisan]. | [0 Tanya] dulu ke [1 pemilik rumah]. | [0 Sudah kutanya]. Katanya [1 boleh]. | Kalau begitu [0 hati-hati] kena [1 pipa].
+vi | Đóng đinh | Mình [0 đóng] [1 đinh] vào đây được không? | Mình muốn [0 treo] bức [1 tranh]. | Nhớ [0 hỏi] [1 chủ nhà] trước. | Mình [0 hỏi rồi]. Bác ấy bảo [1 được]. | Vậy [0 coi chừng] [1 ống nước] nhé.
+
+@ home-b37 | 초급 | 집 | vi
+en | Out of soap | We [0 are out of] laundry [1 soap]. | I [0 used] the [1 last] of it. | Why [1 didn't] you [0 tell me]? | I am sorry. I [0 meant] to buy [1 more]. | [0 Go now], before the [1 shop] closes.
+ko | 세제가 떨어졌어 | 빨래 [1 세제]가 [0 다 떨어졌어]. | [1 마지막] 걸 내가 [0 썼어]. | 왜 [0 말] [1 안 했어]? | 미안. [1 더] [0 사려고 했는데]. | [1 가게] 닫기 전에 [0 지금 가].
+ja | 洗剤がない | 洗濯[1 洗剤]が[0 切れてる]。 | [1 最後]の分を私が[0 使った]。 | どうして[0 言って][1 くれなかったの]？ | ごめん。[1 もっと]買う[0 つもりだった]。 | [1 店]が閉まる前に[0 今行って]。
+zh | 洗衣液没了 | [1 洗衣液][0 用完了]。 | [1 最后]一点是我[0 用]的。 | 你怎么[1 不][0 告诉我]？ | 对不起，我[0 本想][1 再]买的。 | 趁[1 商店]没关门，[0 现在就去]。
+es | Sin detergente | Nos [0 hemos quedado sin] [1 detergente]. | Yo [0 gasté] lo [1 último]. | ¿Por qué [1 no] [0 me avisaste]? | Perdón. [0 Pensaba] comprar [1 más]. | [0 Ve ya], antes de que cierre la [1 tienda].
+id | Sabun cuci habis | [1 Deterjen] kita [0 sudah habis]. | Yang [1 terakhir] [0 kupakai]. | Kenapa [1 tidak] [0 bilang]? | Maaf. Aku [0 niatnya] beli [1 lagi]. | [0 Pergi sekarang], sebelum [1 toko] tutup.
+vi | Hết bột giặt | Nhà mình [0 hết sạch] [1 bột giặt] rồi. | Chỗ [1 cuối cùng] em [0 dùng] mất. | Sao em [1 không] [0 bảo anh]? | Em xin lỗi. Em [0 định] mua [1 thêm] mà. | [0 Đi ngay đi], kẻo [1 tiệm] đóng cửa.
+
+@ home-b38 | 초급 | 집 | en
+en | The broken mug | I [0 dropped] your [1 mug]. It is broken. | Which one? The [0 blue] [1 one]? | Yes. I [0 feel] so [1 bad]. | Are your [1 hands] [0 all right]? | I am fine. I will [0 get you] a [1 new] one.
+ko | 깨진 머그 | 네 [1 머그]를 [0 떨어뜨렸어]. | 어느 거? [0 파란] [1 거]? | 응. [1 너무] [0 미안해]. | [1 손]은 [0 괜찮아]? | 괜찮아. [1 새]로 [0 사 줄게].
+ja | 割れたマグ | 君の[1 マグ]を[0 落として]しまった。 | どれ？[0 青い][1 やつ]？ | うん。[1 本当に][0 申し訳ない]。 | [1 手]は[0 大丈夫]？ | 平気。[1 新しい]のを[0 買うね]。
+zh | 打碎的杯子 | 我把你的[1 杯子][0 摔]了。 | 哪个？[0 蓝色]那[1 个]？ | 对，我[1 真][0 过意不去]。 | 你的[1 手][0 没事]吧？ | 我没事。我给你[0 买]个[1 新]的。
+es | La taza rota | [0 Se me ha caído] tu [1 taza]. | ¿Cuál? ¿La [0 azul] [1 esa]? | Sí. [0 Me siento] [1 fatal]. | ¿Tienes las [1 manos] [0 bien]? | Estoy bien. [0 Te compraré] una [1 nueva].
+id | Cangkir pecah | Aku [0 menjatuhkan] [1 cangkirmu]. | Yang mana? [1 Yang] [0 biru]? | Iya. Aku [1 benar-benar] [0 tidak enak]. | [1 Tanganmu] [0 tidak apa-apa]? | Aman. Aku [0 belikan] yang [1 baru].
+vi | Cái cốc vỡ | Em [0 làm rơi] cái [1 cốc] của chị. | Cái nào? Cái [0 màu xanh] [1 ấy] à? | Vâng. Em [0 áy náy] [1 quá]. | [1 Tay] em [0 có sao không]? | Em ổn. Em sẽ [0 mua đền] cái [1 mới].
+
+@ home-b39 | 초급 | 집 | all
+en | Which room? | This room is [0 bigger], but it is [1 darker]. | That one [0 gets] more [1 sun]. | It is also [0 next to] the [1 kitchen]. | I [0 prefer] the [1 quiet] one. | [0 Fine]. I will take the [1 other].
+ko | 어느 방? | 이 방은 [0 더 크지만] [1 더 어두워]. | 저 방은 [1 햇볕]이 [0 더 잘 들어]. | [1 부엌] [0 바로 옆이기도] 해. | 난 [1 조용한] 쪽이 [0 더 좋아]. | [0 그래]. 내가 [1 다른] 방 쓸게.
+ja | どっちの部屋 | この部屋は[0 広いけど]、[1 暗い]。 | あっちは[1 日当たり]が[0 いい]。 | [1 台所]の[0 隣でもある]。 | 私は[1 静かな]ほうが[0 いい]。 | [0 わかった]。[1 もう一方]にする。
+zh | 选哪间房 | 这间[0 更大]，可是[1 更暗]。 | 那间[1 阳光][0 更足]。 | 它还[0 挨着][1 厨房]。 | 我[0 更喜欢][1 安静]的。 | [0 行]，那我要[1 另一]间。
+es | ¿Qué cuarto? | Este cuarto es [0 más grande], pero [1 más oscuro]. | A ese [0 le da] más el [1 sol]. | Además está [0 al lado de] la [1 cocina]. | [0 Prefiero] el [1 tranquilo]. | [0 Vale]. Me quedo el [1 otro].
+id | Kamar yang mana? | Kamar ini [0 lebih besar], tapi [1 lebih gelap]. | Yang itu [0 lebih banyak kena] [1 matahari]. | Juga [0 di sebelah] [1 dapur]. | Aku [0 lebih suka] yang [1 tenang]. | [0 Oke]. Aku ambil yang [1 satunya].
+vi | Phòng nào? | Phòng này [0 rộng hơn], nhưng [1 tối hơn]. | Phòng kia [0 đón] [1 nắng] nhiều hơn. | Nó còn [0 sát ngay] [1 bếp]. | Mình [0 thích] phòng [1 yên tĩnh] hơn. | [0 Được]. Mình lấy phòng [1 kia].
+
+@ home-b40 | 초급 | 집 | all
+en | The air is dry | My [1 throat] [0 feels sore] in the morning. | The [1 air] here is [0 too dry]. | Why not [0 hang] wet [1 towels]? | Or [0 put] a bowl of [1 water] by the bed. | I will [0 give it a try] [1 tonight].
+ko | 건조한 방 | 아침이면 [1 목]이 [0 따끔거려]. | 여기 [1 공기]가 [0 너무 건조해]. | 젖은 [1 수건]을 [0 널지 그래]? | 아니면 머리맡에 [1 물]을 [0 떠 놔]. | [1 오늘 밤]에 [0 해 볼게].
+ja | 乾いた部屋 | 朝、[1 のど]が[0 痛いんだ]。 | ここの[1 空気]は[0 乾きすぎ]。 | 濡れた[1 タオル]を[0 干したら]？ | それか枕元に[1 水]を[0 置いて]。 | [1 今夜][0 やってみる]。
+zh | 屋里太干 | 早上我[1 嗓子][0 发疼]。 | 这里[1 空气][0 太干]了。 | 要不[0 挂]几条湿[1 毛巾]？ | 或者床边[0 放]一碗[1 水]。 | 我[1 今晚][0 试试]。
+es | Aire seco | Por la mañana me [0 pica] la [1 garganta]. | El [1 aire] está [0 demasiado seco]. | ¿Y si [0 cuelgas] [1 toallas] mojadas? | O [0 pon] un bol con [1 agua] junto a la cama. | [1 Esta noche] [0 lo pruebo].
+id | Udara kering | Pagi-pagi [1 tenggorokanku] [0 terasa sakit]. | [1 Udaranya] [0 terlalu kering]. | Kenapa tidak [0 gantung] [1 handuk] basah? | Atau [0 taruh] semangkuk [1 air] di samping kasur. | [1 Malam ini] [0 kucoba].
+vi | Phòng khô | Sáng dậy [1 cổ họng] mình [0 rát]. | [1 Không khí] ở đây [0 khô quá]. | Sao không [0 phơi] [1 khăn] ướt? | Hoặc [0 để] bát [1 nước] cạnh giường. | [1 Tối nay] mình [0 thử xem].

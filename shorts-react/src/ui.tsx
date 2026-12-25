@@ -12,7 +12,7 @@ type Layer =
 
 interface Toast { id: number; msg: string; label?: string; fn?: () => void }
 
-export interface SpeakOpt { speed?: number; rate?: number; repeat?: number; quiet?: boolean }
+export interface SpeakOpt { speed?: number; rate?: number; repeat?: number; quiet?: boolean; /** 주면 기기 음성으로만 읽고, 끝나면 불러요 (say 참고) */ onEnd?: (ok: boolean) => void }
 
 interface Ui {
   screen: Screen;
@@ -118,7 +118,7 @@ export function UiProvider({ children }: { children: ReactNode }) {
     const sp = opt.speed ?? state.speed;
     const rate = opt.rate || 0.9 * sp;
     // 미리 만들어 둔 음성이 있으면 그걸 쓰고, 없을 때만 브라우저 기본 음성으로 읽는다
-    if (playAudio(text, code, opt.rate ? (opt.rate < 0.8 ? 0.75 : 1) : sp, opt.repeat)) {
+    if (!opt.onEnd && playAudio(text, code, opt.rate ? (opt.rate < 0.8 ? 0.75 : 1) : sp, opt.repeat)) {
       if (speechOk()) speechSynthesis.cancel();
       return;
     }
@@ -131,7 +131,7 @@ export function UiProvider({ children }: { children: ReactNode }) {
       const l = lang(code);
       openDialog(tt('이 기기에 {l} 음성이 없어요', { l: tt(l.ko) }), tt('기기 설정의 \'텍스트 음성 변환\'에서 {l} 음성을 내려받으면 정확한 발음으로 들을 수 있어요. 지금은 기본 음성으로 읽어요.', { l: tt(l.ko) }), [{ label: tt('확인'), kind: 'dark' }]);
     }
-    say(text, code, rate, opt.repeat);
+    say(text, code, rate, opt.repeat, opt.onEnd);
   }, [openDialog, state.speed]);
 
   const value = useMemo<Ui>(() => ({

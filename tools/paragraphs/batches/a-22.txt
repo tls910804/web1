@@ -1,0 +1,89 @@
+@ trip-b21 | 초급 | 여행 | all
+en | One Way or Return | "[0 One ticket] to [1 Nara], please," I said. | "[0 One way] or [1 return]?" asked the man. | I [0 did not know] the word "[1 return]." | I [0 bought] one [1 way] to be safe. | [0 That night], I [1 walked] a very long way.
+ko | 편도예요 왕복이에요 | "[1 나라] 가는 [0 표 한 장 주세요]." | "[0 편도예요], [1 왕복이에요]?" 남자가 물었어요. | 저는 "[1 왕복]"이라는 말을 [0 몰랐어요]. | 안전하게 [1 편도]를 [0 샀어요]. | [0 그날 밤] 저는 아주 먼 길을 [1 걸었어요].
+ja | 片道か往復か | 「[1 奈良]まで[0 一枚ください]。」 | 「[0 片道ですか]、[1 往復ですか]」と聞かれました。 | 「[1 往復]」という言葉を[0 知りませんでした]。 | 念のため[1 片道]を[0 買いました]。 | [0 その夜]、とても長い道を[1 歩きました]。
+zh | 单程还是往返 | 我说：“去[1 奈良]，[0 一张票]。” | 对方问：“[0 单程还是][1 往返]？” | 我[0 不认识]“[1 往返]”这个词。 | 保险起见，我[0 买了][1 单程]。 | [0 那天晚上]，我[1 走了]很长的路。
+es | Ida o ida y vuelta | «[0 Un billete] a [1 Nara], por favor», dije. | «¿[0 Solo ida] o [1 ida y vuelta]?», preguntó el hombre. | [0 No conocía] la palabra «[1 vuelta]». | [0 Compré] solo [1 ida], por si acaso. | [0 Esa noche] [1 caminé] muchísimo.
+id | Sekali Jalan atau PP | "[0 Satu tiket] ke [1 Nara]," kata saya. | "[0 Sekali jalan] atau [1 pulang pergi]?" tanya petugasnya. | Saya [0 tidak tahu] arti "[1 pulang pergi]". | Biar aman, saya [0 beli] yang [1 sekali jalan]. | [0 Malam itu] saya [1 berjalan kaki] jauh sekali.
+vi | Một chiều hay khứ hồi | Mình bảo: "Cho [0 một vé] đi [1 Nara] ạ." | Chú bán vé hỏi: "[0 Một chiều] hay [1 khứ hồi]?" | Mình [0 không biết] chữ "[1 khứ hồi]". | Cho chắc, mình [0 mua] vé [1 một chiều]. | [0 Tối hôm đó] mình [1 đi bộ] một quãng rất xa.
+
+@ trip-b22 | 초급 | 여행 | ko
+en | Where Is the Toilet? | I [0 learned] one [1 sentence] before the trip. | It was "[0 Where is] the [1 toilet]?" | I [0 said it] [1 perfectly]. | The woman [0 answered] very [1 fast]. | I [0 nodded], and walked the [1 wrong way].
+ko | 화장실이 어디예요 | 여행 전에 [1 문장] 하나를 [0 외웠어요]. | "[1 화장실]이 [0 어디예요]?"였어요. | 저는 [1 완벽하게] [0 말했어요]. | 아주머니는 아주 [1 빨리] [0 대답했어요]. | 저는 [0 고개를 끄덕이고] [1 반대쪽]으로 걸어갔어요.
+ja | トイレはどこ | 旅行の前に[1 一文]を[0 覚えました]。 | 「[1 トイレ]は[0 どこですか]」です。 | 私は[1 完璧に][0 言えました]。 | 女の人はとても[1 早口で][0 答えました]。 | 私は[0 うなずいて]、[1 反対のほう]へ歩きました。
+zh | 厕所在哪儿 | 出发前我[0 学了]一[1 句话]。 | 就是“[1 厕所][0 在哪儿]？” | 我[0 说得][1 很标准]。 | 那位阿姨[0 回答得]特别[1 快]。 | 我[0 点点头]，朝[1 相反方向]走了。
+es | ¿Dónde está el baño? | [0 Aprendí] una [1 frase] antes del viaje. | Era «¿[0 Dónde está] el [1 baño]?». | [0 La dije] [1 perfectamente]. | La mujer [0 contestó] muy [1 rápido]. | [0 Asentí] y me fui [1 al lado contrario].
+id | Toilet di Mana | Sebelum berangkat saya [0 menghafal] satu [1 kalimat]. | Bunyinya "[1 Toilet] [0 di mana]?" | Saya [0 mengucapkannya] dengan [1 sempurna]. | Ibu itu [0 menjawab] sangat [1 cepat]. | Saya [0 mengangguk] lalu berjalan ke [1 arah yang salah].
+vi | Nhà vệ sinh ở đâu | Trước chuyến đi mình [0 học thuộc] một [1 câu]. | Đó là "[1 Nhà vệ sinh] [0 ở đâu] ạ?" | Mình [0 nói câu đó] [1 chuẩn không chê được]. | Cô ấy [0 trả lời] rất [1 nhanh]. | Mình [0 gật đầu] rồi đi [1 ngược hướng].
+
+@ trip-b23 | 초급 | 여행 | ja
+en | Turn Left | "[0 Go straight] and turn [1 left] at the bank," he said. | I [0 walked for] ten [1 minutes]. | There [0 were three] [1 banks]. | I [0 asked] a [1 child] with a school bag. | She [0 pointed] at my [1 phone].
+ko | 왼쪽으로 도세요 | "[0 쭉 가다가] 은행에서 [1 왼쪽]으로 도세요." | 저는 십 [1 분] 동안 [0 걸었어요]. | [1 은행]이 [0 세 개나 있었어요]. | 책가방을 멘 [1 아이]에게 [0 물었어요]. | 아이는 제 [1 휴대폰]을 [0 가리켰어요].
+ja | 左に曲がって | 「[0 まっすぐ行って]、銀行で[1 左]に曲がってください。」 | 私は十[1 分][0 歩きました]。 | [1 銀行]が[0 三つありました]。 | ランドセルの[1 子ども]に[0 聞きました]。 | その子は私の[1 携帯]を[0 指さしました]。
+zh | 往左拐 | 他说：“[0 一直走]，到银行往[1 左]拐。” | 我[0 走了]十[1 分钟]。 | 那儿[0 有三家][1 银行]。 | 我[0 问]一个背书包的[1 小孩]。 | 她[0 指了指]我的[1 手机]。
+es | Gira a la izquierda | «[0 Siga recto] y gire a la [1 izquierda] en el banco», dijo. | [0 Caminé durante] diez [1 minutos]. | [0 Había tres] [1 bancos]. | [0 Pregunté] a una [1 niña] con mochila. | [0 Señaló] mi [1 móvil].
+id | Belok Kiri | "[0 Lurus saja], belok [1 kiri] di bank," katanya. | Saya [0 berjalan selama] sepuluh [1 menit]. | Ternyata [0 ada tiga] [1 bank]. | Saya [0 bertanya] pada [1 anak] bertas sekolah. | Ia [0 menunjuk] [1 ponsel] saya.
+vi | Rẽ trái nhé | Chú bảo: "[0 Đi thẳng] rồi rẽ [1 trái] ở ngân hàng." | Mình [0 đi bộ suốt] mười [1 phút]. | Ở đó [0 có tận ba] cái [1 ngân hàng]. | Mình [0 hỏi] một [1 em bé] đeo cặp. | Em ấy [0 chỉ vào] [1 điện thoại] của mình.
+
+@ trip-b24 | 초급 | 여행 | all
+en | Early Check-in | Our plane [0 landed] at six in the [1 morning]. | Check-in [0 was at] three in the [1 afternoon]. | I asked, "[0 Can we check in] [1 early]?" | "[0 Sorry], the room is not [1 ready]." | So we [0 slept] on the [1 lobby] sofa.
+ko | 일찍 들어갈 수 있나요 | 비행기는 [1 아침] 여섯 시에 [0 도착했어요]. | 체크인은 [1 오후] [0 세 시였어요]. | "[1 일찍] [0 체크인할 수 있나요]?" 하고 물었어요. | "[0 죄송해요], 방이 아직 [1 준비]가 안 됐어요." | 그래서 우리는 [1 로비] 소파에서 [0 잤어요].
+ja | 早めのチェックイン | 飛行機は[1 朝]六時に[0 着きました]。 | チェックインは[1 午後]の[0 三時からでした]。 | 「[1 早めに][0 入れますか]」と聞きました。 | 「[0 申し訳ありません]、お部屋の[1 準備]がまだです。」 | それで私たちは[1 ロビー]のソファで[0 寝ました]。
+zh | 能早点入住吗 | 飞机[1 早上]六点就[0 落地了]。 | 入住时间[0 是][1 下午]三点。 | 我问：“能[1 提前][0 办入住吗]？” | “[0 抱歉]，房间还没[1 准备好]。” | 于是我们在[1 大堂]沙发上[0 睡了]。
+es | Entrada anticipada | El avión [0 aterrizó] a las seis de la [1 mañana]. | La entrada [0 era a] las tres de la [1 tarde]. | Pregunté: «¿[0 Podemos entrar] [1 antes]?». | «[0 Lo siento], la habitación no está [1 lista]». | Así que [0 dormimos] en el sofá del [1 vestíbulo].
+id | Check-in Lebih Awal | Pesawat kami [0 mendarat] pukul enam [1 pagi]. | Check-in baru [0 bisa] pukul tiga [1 sore]. | Saya tanya, "[0 Boleh check-in] [1 lebih awal]?" | "[0 Maaf], kamarnya belum [1 siap]." | Jadi kami [0 tidur] di sofa [1 lobi].
+vi | Nhận phòng sớm | Máy bay [0 hạ cánh] lúc sáu giờ [1 sáng]. | Giờ nhận phòng [0 lại là] ba giờ [1 chiều]. | Mình hỏi: "Cho tụi em [0 nhận phòng] [1 sớm] được không?" | "[0 Xin lỗi], phòng chưa [1 dọn xong]." | Thế là cả bọn [0 ngủ] trên ghế sofa ở [1 sảnh].
+
+@ trip-b25 | 초급 | 여행 | zh
+en | Leaving Our Bags | We [0 had five hours] before our [1 train]. | "[0 Can you keep] our [1 bags]?" I asked. | The hotel man [0 gave us] a [1 number]. | We [0 walked] without [1 heavy] things. | We [0 lost] the number but found a great [1 bakery].
+ko | 짐 맡기기 | [1 기차] 시간까지 [0 다섯 시간이 남았어요]. | "[1 짐] [0 맡아 주실 수 있나요]?" 하고 물었어요. | 호텔 직원이 [1 번호표]를 [0 주었어요]. | 우리는 [1 무거운] 것 없이 [0 걸어 다녔어요]. | 번호표는 [0 잃어버렸지만] 멋진 [1 빵집]을 발견했어요.
+ja | 荷物を預ける | [1 電車]まで[0 五時間ありました]。 | 「[1 荷物]を[0 預かってもらえますか]」と聞きました。 | ホテルの人は[1 番号札]を[0 くれました]。 | 私たちは[1 重い]物なしで[0 歩きました]。 | 番号札は[0 なくしましたが]、すてきな[1 パン屋]を見つけました。
+zh | 寄存行李 | 离[1 火车]开车[0 还有五个小时]。 | 我问：“能帮我们[0 存一下][1 行李]吗？” | 酒店的人[0 给了我们]一个[1 号码牌]。 | 我们没带[1 重]东西，[0 逛了起来]。 | 号码牌[0 丢了]，却发现一家很棒的[1 面包店]。
+es | Dejar las maletas | [0 Teníamos cinco horas] antes del [1 tren]. | «¿[0 Pueden guardarnos] las [1 maletas]?», pregunté. | El hombre del hotel [0 nos dio] un [1 número]. | [0 Paseamos] sin cosas [1 pesadas]. | [0 Perdimos] el número, pero hallamos una gran [1 panadería].
+id | Titip Tas | Kami [0 punya waktu lima jam] sebelum [1 kereta]. | Saya tanya, "[0 Bisa titip] [1 tas]?" | Petugas hotel [0 memberi kami] sebuah [1 nomor]. | Kami [0 jalan-jalan] tanpa barang [1 berat]. | Nomornya [0 hilang], tapi kami menemukan [1 toko roti] yang enak.
+vi | Gửi hành lý | Còn [0 những năm tiếng] mới đến giờ [1 tàu]. | Mình hỏi: "[0 Gửi giúp] tụi em [1 hành lý] được không?" | Anh ở khách sạn [0 đưa cho] một cái [1 thẻ số]. | Tụi mình [0 đi dạo] mà không phải xách đồ [1 nặng]. | Thẻ số thì [0 làm mất], nhưng tìm được một [1 tiệm bánh] tuyệt vời.
+
+@ trip-b26 | 초급 | 여행 | es
+en | My Stop | I [0 showed the driver] the name of my [1 hotel]. | "[0 Please tell me] [1 when to] get off." | He [0 said yes] and turned on the [1 radio]. | We drove [0 to the very] [1 last stop]. | He had [0 forgotten me], so he drove me back [1 for free].
+ko | 내릴 곳 알려 주세요 | 기사님께 [1 호텔] 이름을 [0 보여 드렸어요]. | "[1 언제] 내릴지 [0 알려 주세요]." | 기사님은 [0 그러겠다고 하고] [1 라디오]를 켰어요. | 버스는 [1 종점]까지 [0 가 버렸어요]. | 저를 [0 깜빡하신] 거라서 [1 공짜로] 다시 태워다 주셨어요.
+ja | 降りる所を教えて | 運転手さんに[1 ホテル]の名前を[0 見せました]。 | 「[1 いつ]降りるか[0 教えてください]。」 | 運転手さんは[0 わかったと言って]、[1 ラジオ]をつけました。 | バスは[1 終点]まで[0 行ってしまいました]。 | 私を[0 忘れていた]ので、[1 ただで]戻ってくれました。
+zh | 到站请叫我 | 我把[1 酒店]名字[0 拿给司机看]。 | 我说：“[1 该下车时][0 请告诉我]。” | 他[0 答应了]，然后打开了[1 收音机]。 | 车一直开到了[0 最后的][1 终点站]。 | 他[0 把我忘了]，于是[1 免费]把我送回去。
+es | Avíseme en mi parada | [0 Le enseñé al conductor] el nombre de mi [1 hotel]. | «Por favor, [0 avíseme] [1 cuándo] bajar». | Él [0 dijo que sí] y puso la [1 radio]. | Llegamos [0 hasta la mismísima] [1 última parada]. | [0 Se había olvidado de mí] y me llevó de vuelta [1 gratis].
+id | Kasih Tahu Halte Saya | Saya [0 menunjukkan pada sopir] nama [1 hotel] saya. | "Tolong [0 beri tahu] [1 kapan] harus turun." | Ia [0 bilang iya] lalu menyalakan [1 radio]. | Kami melaju [0 sampai ke] [1 halte terakhir]. | Ia [0 lupa pada saya], jadi mengantar saya balik [1 gratis].
+vi | Đến bến nhớ gọi | Mình [0 đưa bác tài xem] tên [1 khách sạn]. | "Đến [1 lúc xuống] bác [0 nhắc cháu] nhé." | Bác [0 gật đầu] rồi bật [1 đài]. | Xe chạy [0 đến tận] [1 bến cuối]. | Bác [0 quên mất mình], nên chở mình quay lại [1 miễn phí].
+
+@ trip-b27 | 초급 | 여행 | id
+en | At the Pharmacy | My [1 head] [0 hurt badly] in Seoul. | I [0 did not know] the Korean [1 word]. | I [0 pointed at] my head and made a [1 sad face]. | The pharmacist [0 made the same] [1 face] back. | Then she [0 handed me] exactly the right [1 medicine].
+ko | 약국에서 | 서울에서 [1 머리]가 [0 심하게 아팠어요]. | 한국어 [1 단어]를 [0 몰랐어요]. | 머리를 [0 가리키며] [1 울상]을 지었어요. | 약사님도 [0 똑같은] [1 표정]을 지었어요. | 그러고는 딱 맞는 [1 약]을 [0 건네줬어요].
+ja | 薬局で | ソウルで[1 頭]が[0 ひどく痛くなりました]。 | 韓国語の[1 単語]を[0 知りませんでした]。 | 頭を[0 指さして]、[1 つらい顔]をしました。 | 薬剤師さんも[0 同じ][1 顔]をしました。 | それから、ぴったりの[1 薬]を[0 渡してくれました]。
+zh | 在药店 | 我在首尔[1 头][0 疼得厉害]。 | 韩语[1 单词]我[0 不会说]。 | 我[0 指着]脑袋，做了个[1 苦脸]。 | 药剂师也[0 回了我一个一样的][1 表情]。 | 然后她[0 递给我]正对症的[1 药]。
+es | En la farmacia | En Seúl [0 me dolía mucho] la [1 cabeza]. | [0 No sabía] la [1 palabra] en coreano. | [0 Me señalé] la cabeza y puse [1 cara triste]. | La farmacéutica [0 me devolvió la misma] [1 cara]. | Luego [0 me dio] justo la [1 medicina] correcta.
+id | Di Apotek | Di Seoul [1 kepala] saya [0 sakit sekali]. | Saya [0 tidak tahu] [1 katanya] dalam bahasa Korea. | Saya [0 menunjuk] kepala sambil pasang [1 muka sedih]. | Apotekernya [0 membalas dengan] [1 muka] yang sama. | Lalu ia [0 menyodorkan] [1 obat] yang tepat.
+vi | Ở hiệu thuốc | Ở Seoul, mình bị [1 đầu] [0 đau dữ dội]. | Mình [0 không biết] [1 từ đó] trong tiếng Hàn. | Mình [0 chỉ vào] đầu và làm [1 mặt khổ sở]. | Chị dược sĩ [0 đáp lại bằng] đúng [1 vẻ mặt] ấy. | Rồi chị [0 đưa đúng] [1 loại thuốc] mình cần.
+
+@ trip-b28 | 초급 | 여행 | vi
+en | Student Ticket | The museum [0 costs less] for [1 students]. | I [0 showed] my old [1 student card]. | The man [0 looked at] the photo and then [1 at me]. | "[0 Is this] your [1 son]?" he asked. | I [0 paid the full] [1 price] in silence.
+ko | 학생 할인 | 박물관은 [1 학생]이면 [0 더 싸요]. | 저는 옛날 [1 학생증]을 [0 내밀었어요]. | 직원은 사진을 [0 보고] 다시 [1 저를] 봤어요. | "[1 아드님]이 [0 맞나요]?" 하고 물었어요. | 저는 말없이 [1 정가]를 [0 냈어요].
+ja | 学生割引 | 博物館は[1 学生]なら[0 安くなります]。 | 私は昔の[1 学生証]を[0 見せました]。 | 係の人は写真を[0 見て]、それから[1 私を]見ました。 | 「[0 こちらは][1 息子さん]ですか」と聞かれました。 | 私は黙って[1 全額]を[0 払いました]。
+zh | 学生票 | 博物馆对[1 学生][0 更便宜]。 | 我[0 出示了]以前的[1 学生证]。 | 工作人员[0 看看]照片，又看看[1 我]。 | 他问：“这[0 是]您[1 儿子]？” | 我默默地[0 付了][1 全价]。
+es | Entrada de estudiante | El museo [0 cuesta menos] para los [1 estudiantes]. | [0 Enseñé] mi viejo [1 carné]. | El hombre [0 miró] la foto y luego [1 a mí]. | «¿[0 Es] su [1 hijo]?», preguntó. | [0 Pagué el precio] [1 entero] en silencio.
+id | Tiket Pelajar | Tiket museum [0 lebih murah] untuk [1 pelajar]. | Saya [0 menunjukkan] [1 kartu pelajar] lama. | Petugasnya [0 melihat] foto itu lalu [1 melihat saya]. | "[0 Ini] [1 anak] Ibu?" tanyanya. | Saya [0 membayar] [1 harga penuh] tanpa bicara.
+vi | Vé sinh viên | Bảo tàng [0 bán rẻ hơn] cho [1 sinh viên]. | Mình [0 chìa ra] [1 thẻ sinh viên] ngày xưa. | Chú soát vé [0 nhìn] tấm ảnh rồi [1 nhìn mình]. | Chú hỏi: "Đây [0 là] [1 con trai] chị à?" | Mình lặng lẽ [0 trả] [1 nguyên giá].
+
+@ trip-b29 | 초급 | 여행 | all
+en | Two More Towels | I [0 called] the front [1 desk] at night. | "[0 May I have] two more [1 towels]?" | "[0 Of course]. Room [1 number], please?" | I [0 gave] my room number from [1 last week]. | Somewhere, a stranger [0 received] two lovely [1 towels].
+ko | 수건 두 장 더 | 밤에 [1 프런트]에 [0 전화했어요]. | "[1 수건] 두 장 [0 더 주시겠어요]?" | "[0 그럼요]. [1 방 번호]가 어떻게 되세요?" | 저는 [1 지난주] 방 번호를 [0 말했어요]. | 어딘가의 낯선 사람이 고운 [1 수건] 두 장을 [0 받았어요].
+ja | タオルをもう二枚 | 夜、[1 フロント]に[0 電話しました]。 | 「[1 タオル]を[0 もう二枚いただけますか]。」 | 「[0 もちろんです]。[1 お部屋番号]は？」 | 私は[1 先週]の部屋番号を[0 言いました]。 | どこかの知らない人が、すてきな[1 タオル]を二枚[0 受け取りました]。
+zh | 再来两条毛巾 | 晚上我给[1 前台][0 打电话]。 | “能[0 再给我]两条[1 毛巾]吗？” | “[0 当然可以]。请问[1 房号]？” | 我[0 报了][1 上星期]的房号。 | 某处一位陌生人[0 收到了]两条漂亮的[1 毛巾]。
+es | Dos toallas más | Por la noche [0 llamé] a la [1 recepción]. | «¿[0 Me trae] dos [1 toallas] más?». | «[0 Claro]. ¿Su [1 número] de habitación?». | [0 Di] el número de [1 la semana pasada]. | En algún sitio, un desconocido [0 recibió] dos preciosas [1 toallas].
+id | Tambah Dua Handuk | Malam itu saya [0 menelepon] [1 resepsionis]. | "[0 Boleh minta] tambahan dua [1 handuk]?" | "[0 Tentu]. [1 Nomor] kamarnya?" | Saya [0 menyebut] nomor kamar [1 minggu lalu]. | Di suatu tempat, seorang asing [0 menerima] dua [1 handuk] bagus.
+vi | Xin thêm hai khăn | Tối đó mình [0 gọi xuống] [1 lễ tân]. | "[0 Cho em xin thêm] hai cái [1 khăn] được không?" | "[0 Dĩ nhiên rồi]. [1 Số phòng] mình là gì ạ?" | Mình [0 đọc] số phòng của [1 tuần trước]. | Ở đâu đó, một người lạ [0 nhận được] hai chiếc [1 khăn] thơm tho.
+
+@ trip-b30 | 초급 | 여행 | all
+en | Gate Change | We [0 were sitting] at [1 gate] twelve. | The board [0 said] our flight was [1 on time]. | A voice [0 said something] about gate [1 forty]. | Everyone around us [0 stood up] and [1 ran]. | We [0 ran too], without knowing a [1 word].
+ko | 탑승구가 바뀌었어요 | 우리는 12번 [1 탑승구]에 [0 앉아 있었어요]. | 전광판에는 비행기가 [1 정시]라고 [0 나와 있었어요]. | 방송에서 [1 사십] 번 탑승구 [0 얘기가 나왔어요]. | 주위 사람들이 모두 [0 일어나서] [1 뛰었어요]. | 우리도 한 [1 마디]도 모른 채 [0 따라 뛰었어요].
+ja | 搭乗口の変更 | 私たちは十二番[1 搭乗口]に[0 座っていました]。 | 案内板には[1 定刻]と[0 出ていました]。 | 放送が[1 四十]番搭乗口の[0 話をしました]。 | 周りの人が皆[0 立ち上がって][1 走りました]。 | 私たちも[1 一言]もわからないまま[0 走りました]。
+zh | 登机口改了 | 我们正[0 坐在]12号[1 登机口]。 | 屏幕上[0 显示]航班[1 准点]。 | 广播[0 说了些]关于[1 四十]号登机口的话。 | 周围的人全[0 站起来][1 跑了]。 | 我们一[1 个字]没听懂，也[0 跟着跑]。
+es | Cambio de puerta | [0 Estábamos sentados] en la [1 puerta] doce. | El panel [0 decía] que el vuelo iba [1 puntual]. | Una voz [0 dijo algo] de la puerta [1 cuarenta]. | Todos a nuestro alrededor [0 se levantaron] y [1 corrieron]. | [0 Corrimos también], sin entender una [1 palabra].
+id | Pindah Gerbang | Kami [0 sedang duduk] di [1 gerbang] dua belas. | Papan [0 menunjukkan] penerbangan [1 tepat waktu]. | Pengumuman [0 menyebut sesuatu] soal gerbang [1 empat puluh]. | Semua orang di sekitar [0 berdiri] lalu [1 berlari]. | Kami [0 ikut berlari], tanpa paham sepatah [1 kata] pun.
+vi | Đổi cửa ra máy bay | Tụi mình [0 đang ngồi] ở [1 cửa] số mười hai. | Bảng điện [0 ghi] chuyến bay [1 đúng giờ]. | Loa [0 nói gì đó] về cửa số [1 bốn mươi]. | Mọi người xung quanh [0 đứng bật dậy] và [1 chạy]. | Tụi mình [0 cũng chạy theo], chẳng hiểu một [1 chữ].

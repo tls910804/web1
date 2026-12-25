@@ -1,0 +1,89 @@
+@ day-b01 | 초급 | 일상 | all
+en | A very early Sunday | My [1 alarm] [0 went off] at six today. | I [1 washed my face] and got dressed [0 in a hurry]. | The [1 bus stop] was [0 strangely] quiet. | Then I [1 checked my phone] and [0 found out] it was Sunday. | Now I am [0 wide awake], and my [1 bed] is cold.
+ko | 아주 이른 일요일 | 오늘 [1 알람]이 여섯 시에 [0 울렸어요]. | [0 급하게] [1 세수하고] 옷을 입었어요. | [1 버스 정류장]이 [0 이상하게] 조용했어요. | 그때 [1 휴대폰을 보고] 일요일이라는 걸 [0 알게 됐어요]. | 이제 [0 잠이 다 깼는데] [1 침대]는 차가워요.
+ja | 早すぎる日曜日 | 今日は６時に[1 目覚まし]が[0 鳴りました]。 | [0 急いで][1 顔を洗って]、服を着ました。 | [1 バス停]は[0 不思議なほど]静かでした。 | そこで[1 スマホを見て]、日曜日だと[0 気がつきました]。 | もう[0 すっかり目が覚めた]のに、[1 ベッド]は冷たいです。
+zh | 太早的星期天 | 今天[1 闹钟]六点就[0 响了]。 | 我[0 急急忙忙地][1 洗了脸]，穿好衣服。 | [1 公交车站][0 安静得很奇怪]。 | 我[1 看了看手机]，才[0 发现]今天是星期天。 | 现在我[0 一点儿也不困了]，[1 床]却凉了。
+es | Un domingo muy temprano | Hoy mi [1 despertador] [0 sonó] a las seis. | [1 Me lavé la cara] y me vestí [0 a toda prisa]. | La [1 parada de autobús] estaba [0 extrañamente] tranquila. | Entonces [1 miré el móvil] y [0 me di cuenta de que] era domingo. | Ahora estoy [0 totalmente despierto] y mi [1 cama] está fría.
+id | Minggu yang terlalu pagi | [1 Alarm] saya [0 berbunyi] pukul enam hari ini. | Saya [1 cuci muka] dan berpakaian [0 dengan terburu-buru]. | [1 Halte bus] [0 anehnya] sangat sepi. | Lalu saya [1 melihat ponsel] dan [0 baru sadar] ini hari Minggu. | Sekarang saya [0 sudah tidak mengantuk], padahal [1 kasur] sudah dingin.
+vi | Chủ nhật quá sớm | Sáng nay [1 đồng hồ báo thức] của mình [0 reo lên] lúc sáu giờ. | Mình [0 vội vàng] [1 rửa mặt] rồi mặc quần áo. | [1 Trạm xe buýt] yên tĩnh [0 một cách kỳ lạ]. | Rồi mình [1 xem điện thoại] và [0 mới biết] hôm nay là chủ nhật. | Giờ mình [0 tỉnh hẳn rồi], còn [1 cái giường] thì nguội mất.
+
+@ day-b02 | 초급 | 일상 | ko
+en | The wrong bus | This morning I [0 got on] the [1 wrong] bus. | I was reading a [1 comic] and [0 did not notice]. | [0 After an hour], I saw the [1 sea]. | I was [1 late] for work, so I [0 called my boss]. | But I [0 took a picture] first because it was so [1 beautiful].
+ko | 잘못 탄 버스 | 오늘 아침에 버스를 [1 잘못] [0 탔어요]. | [1 만화]를 보느라 [0 전혀 몰랐어요]. | [0 한 시간 뒤에] [1 바다]가 보였어요. | 회사에 [1 늦어서] [0 팀장님께 전화했어요]. | 그래도 너무 [1 예뻐서] 먼저 [0 사진을 찍었어요].
+ja | 乗り間違えたバス | 今朝、[1 違う]バスに[0 乗りました]。 | [1 漫画]を読んでいて、[0 全然気がつきませんでした]。 | [0 １時間後]、[1 海]が見えました。 | 会社に[1 遅れる]ので、[0 上司に電話しました]。 | でも、とても[1 きれいだった]ので、先に[0 写真を撮りました]。
+zh | 坐错车了 | 今天早上我[0 上了][1 错误的]公交车。 | 我在看[1 漫画]，[0 一点儿也没发现]。 | [0 一个小时以后]，我看见了[1 大海]。 | 上班要[1 迟到]了，我就[0 给领导打了电话]。 | 可是风景太[1 美]了，我先[0 拍了一张照片]。
+es | El autobús equivocado | Esta mañana [0 me subí a] un autobús [1 equivocado]. | Iba leyendo un [1 cómic] y [0 no me di cuenta]. | [0 Una hora después], vi el [1 mar]. | Iba a llegar [1 tarde] al trabajo, así que [0 llamé a mi jefe]. | Pero primero [0 hice una foto] porque era muy [1 bonito].
+id | Salah naik bus | Tadi pagi saya [0 naik] bus yang [1 salah]. | Saya sedang membaca [1 komik] dan [0 tidak sadar sama sekali]. | [0 Satu jam kemudian], saya melihat [1 laut]. | Saya [1 terlambat] ke kantor, jadi saya [0 menelepon atasan]. | Tapi saya [0 memotret] dulu karena pemandangannya [1 indah] sekali.
+vi | Đi nhầm xe buýt | Sáng nay mình [0 lên] [1 nhầm] xe buýt. | Mình mải đọc [1 truyện tranh] nên [0 chẳng để ý gì]. | [0 Một tiếng sau], mình nhìn thấy [1 biển]. | Mình bị [1 muộn] làm nên [0 gọi điện cho sếp]. | Nhưng biển [1 đẹp] quá nên mình [0 chụp ảnh] trước đã.
+
+@ day-b03 | 초급 | 일상 | en
+en | My fifth umbrella | It [1 rains] a lot in my town, but I [0 always forget] my umbrella. | [0 So far] this year, I have bought four [1 umbrellas]. | Today I [0 bought a new one], a bright [1 yellow] one. | I [0 took good care of it] on the [1 train]. | [0 As soon as] I got off, the [1 sun] came out.
+ko | 다섯 번째 우산 | 우리 동네는 [1 비가 자주 오는데] 저는 [0 맨날 깜빡해요]. | 올해 [0 지금까지] [1 우산]을 네 개 샀어요. | 오늘 [1 샛노란] 걸로 [0 새로 하나 샀어요]. | [1 기차]에서는 우산을 [0 소중히 챙겼어요]. | [0 내리자마자] [1 해]가 났어요.
+ja | ５本目の傘 | 私の町はよく[1 雨が降る]のに、私は[0 いつも忘れます]。 | 今年は[0 今までに]、[1 傘]を４本買いました。 | 今日は明るい[1 黄色]のを[0 新しく買いました]。 | [1 電車]の中では、[0 大事に持っていました]。 | [0 降りたとたん]、[1 太陽]が出ました。
+zh | 第五把伞 | 我们这儿常常[1 下雨]，可我[0 总是忘记]带伞。 | 今年[0 到现在]，我已经买了四把[1 雨伞]。 | 今天我又[0 买了一把新的]，是[1 黄色]的。 | 在[1 火车]上，我[0 一直好好地拿着它]。 | [0 刚一]下车，[1 太阳]就出来了。
+es | Mi quinto paraguas | En mi pueblo [1 llueve] mucho, pero yo [0 siempre me olvido] del paraguas. | [0 En lo que va] de año, he comprado cuatro [1 paraguas]. | Hoy [0 me he comprado uno nuevo], de color [1 amarillo]. | En el [1 tren] [0 lo he cuidado muy bien]. | [0 Nada más] bajar, ha salido el [1 sol].
+id | Payung kelima | Di kota saya sering [1 hujan], tapi saya [0 selalu lupa] membawa payung. | [0 Sejauh ini] tahun ini, saya sudah membeli empat [1 payung]. | Hari ini saya [0 beli yang baru], warnanya [1 kuning] terang. | Di [1 kereta], saya [0 menjaganya baik-baik]. | [0 Begitu] saya turun, [1 matahari] muncul.
+vi | Chiếc ô thứ năm | Chỗ mình hay [1 mưa], vậy mà mình [0 lúc nào cũng quên] mang ô. | [0 Từ đầu năm đến giờ], mình đã mua bốn cái [1 ô]. | Hôm nay mình [0 mua một cái mới], màu [1 vàng] tươi. | Trên [1 tàu], mình [0 giữ nó rất cẩn thận]. | [0 Vừa] xuống tàu thì [1 trời] hửng nắng.
+
+@ day-b04 | 초급 | 일상 | ja
+en | Lost and found | Yesterday I [0 left] my [1 lunch box] on the train. | I [0 gave up] because it had a [1 fried egg] inside. | [0 This evening], the [1 station] called me. | The box was [1 clean], and there was [0 nothing inside]. | A short [1 note] said, “[0 Thank you], it was good.”
+ko | 돌아온 도시락통 | 어제 전철에 [1 도시락]을 [0 두고 내렸어요]. | 안에 [1 달걀말이]가 있어서 [0 포기했어요]. | [0 오늘 저녁에] [1 역]에서 전화가 왔어요. | 통은 [1 깨끗]했고 [0 안에는 아무것도 없었어요]. | 작은 [1 쪽지]에 “[0 잘 먹었습니다]”라고 쓰여 있었어요.
+ja | 戻ってきた弁当箱 | きのう、電車に[1 お弁当]を[0 忘れました]。 | 中に[1 卵焼き]があったので、[0 あきらめました]。 | [0 今日の夕方]、[1 駅]から電話が来ました。 | 箱は[1 きれい]で、[0 中は空っぽでした]。 | 小さい[1 メモ]に「[0 ごちそうさまでした]」と書いてありました。
+zh | 找回来的饭盒 | 昨天我把[1 盒饭][0 忘在了]电车上。 | 里面有[1 鸡蛋卷]，我就[0 放弃了]。 | [0 今天傍晚]，[1 车站]给我打来了电话。 | 饭盒很[1 干净]，[0 里面什么也没有]。 | 一张小[1 纸条]上写着：“[0 谢谢款待]。”
+es | La fiambrera perdida | Ayer [0 me dejé] la [1 fiambrera] en el tren. | Dentro había [1 tortilla], así que [0 me rendí]. | [0 Esta tarde], me han llamado de la [1 estación]. | La fiambrera estaba [1 limpia] y [0 no quedaba nada dentro]. | Una [1 nota] pequeña decía: «[0 Gracias], estaba muy buena».
+id | Kotak bekal yang kembali | Kemarin [1 bekal] saya [0 tertinggal] di kereta. | Di dalamnya ada [1 telur gulung], jadi saya [0 pasrah saja]. | [0 Sore ini], pihak [1 stasiun] menelepon saya. | Kotaknya [1 bersih] dan [0 tidak ada isinya]. | Di [1 catatan] kecil tertulis, “[0 Terima kasih], enak sekali.”
+vi | Hộp cơm quay về | Hôm qua mình [0 để quên] [1 hộp cơm] trên tàu điện. | Trong đó có [1 trứng cuộn] nên mình [0 đành bỏ luôn]. | [0 Chiều nay], [1 nhà ga] gọi điện cho mình. | Cái hộp [1 sạch bong], [0 bên trong chẳng còn gì]. | Một mảnh [1 giấy] nhỏ ghi: “[0 Cảm ơn], ngon lắm.”
+
+@ day-b05 | 초급 | 일상 | zh
+en | Morning in the park | I [0 decided to] exercise in the [1 park] every morning. | A [1 grandmother] there [0 asked me to] join her dance group. | The steps looked [1 easy], so I [0 gave it a try]. | [0 Ten minutes later], my [1 legs] were shaking. | She is eighty, and she [0 told me to] [1 rest] on the bench.
+ko | 공원의 아침 | 매일 아침 [1 공원]에서 [0 운동하기로 했어요]. | 거기서 한 [1 할머니]가 같이 [0 춤추자고 하셨어요]. | 동작이 [1 쉬워] 보여서 [0 한번 해 봤어요]. | [0 십 분 뒤에] [1 다리]가 후들거렸어요. | 여든 살 할머니가 저한테 벤치에서 [1 쉬라고] [0 하셨어요].
+ja | 公園の朝 | 毎朝[1 公園]で[0 運動することにしました]。 | そこで[1 おばあさん]が、一緒に[0 踊ろうと誘ってくれました]。 | 動きが[1 簡単]そうだったので、[0 やってみました]。 | [0 １０分後には]、[1 足]が震えていました。 | ８０歳のおばあさんに、ベンチで[1 休むように][0 言われました]。
+zh | 公园的早晨 | 我[0 决定]每天早上去[1 公园]锻炼。 | 那儿的一位[1 老奶奶][0 邀请我]一起跳舞。 | 动作看起来很[1 简单]，我就[0 试了试]。 | [0 十分钟以后]，我的[1 腿]开始发抖。 | 八十岁的奶奶[0 让我]去长椅上[1 休息]。
+es | Mañana en el parque | [0 He decidido] hacer ejercicio en el [1 parque] cada mañana. | Allí una [1 abuela] [0 me invitó a] bailar con su grupo. | Los pasos parecían [1 fáciles], así que [0 lo intenté]. | [0 Diez minutos después], me temblaban las [1 piernas]. | Ella tiene ochenta años y [0 me mandó] a [1 descansar] al banco.
+id | Pagi di taman | Saya [0 memutuskan untuk] berolahraga di [1 taman] setiap pagi. | Di sana seorang [1 nenek] [0 mengajak saya] ikut menari. | Gerakannya terlihat [1 mudah], jadi saya [0 coba saja]. | [0 Sepuluh menit kemudian], [1 kaki] saya gemetar. | Nenek umur delapan puluh itu [0 menyuruh saya] [1 istirahat] di bangku.
+vi | Buổi sáng ở công viên | Mình [0 quyết định] sáng nào cũng ra [1 công viên] tập thể dục. | Ở đó có một [1 bà cụ] [0 rủ mình] nhảy cùng. | Động tác trông [1 dễ] nên mình [0 thử luôn]. | [0 Mười phút sau], [1 chân] mình run lẩy bẩy. | Bà cụ tám mươi tuổi [0 bảo mình] ra ghế đá [1 ngồi nghỉ].
+
+@ day-b06 | 초급 | 일상 | all
+en | The cat on the wall | A [1 cat] sits on the [2 wall] [0 on my way home]. | I [0 say hello to] it every [1 evening]. | It never [1 answers], but I [0 keep trying]. | Today I [0 walked past] without a [1 word] because I was tired. | The cat [1 meowed] loudly and [0 followed me] home.
+ko | 담벼락 고양이 | [0 집에 가는 길에] [2 담] 위에 [1 고양이]가 앉아 있어요. | 저는 [1 저녁]마다 고양이에게 [0 인사해요]. | 한 번도 [1 대답]은 없지만 [0 계속 말을 걸어요]. | 오늘은 피곤해서 [1 말] 한마디 없이 [0 그냥 지나갔어요]. | 고양이가 크게 [1 야옹] 하더니 집까지 [0 따라왔어요].
+ja | 塀の上の猫 | [0 帰り道の]、[2 塀]の上に[1 猫]が座っています。 | 私は[1 毎晩]、猫に[0 あいさつします]。 | 一度も[1 返事]はないけれど、[0 続けています]。 | 今日は疲れていたので、[1 何も言わず]に[0 通り過ぎました]。 | 猫は大きな声で[1 鳴いて]、家まで[0 ついて来ました]。
+zh | 墙上的猫 | [0 回家的路上]，有只[1 猫]坐在[2 墙]上。 | 每天[1 晚上]我都[0 跟它打招呼]。 | 它从来不[1 回答]，可我还是[0 坚持打招呼]。 | 今天我太累了，[1 一句话]也没说就[0 走过去了]。 | 猫大声[1 叫]了起来，还[0 跟着我]回了家。
+es | El gato del muro | [0 De camino a casa], hay un [1 gato] sentado en un [2 muro]. | Cada [1 tarde] [0 lo saludo]. | Nunca [1 contesta], pero yo [0 sigo intentándolo]. | Hoy estaba cansado y [0 pasé de largo] sin decir [1 nada]. | El gato [1 maulló] muy fuerte y [0 me siguió] hasta casa.
+id | Kucing di tembok | [0 Di jalan pulang], ada [1 kucing] yang duduk di atas [2 tembok]. | Setiap [1 sore] saya [0 menyapanya]. | Dia tidak pernah [1 menjawab], tapi saya [0 terus mencoba]. | Hari ini saya capek, jadi saya [0 lewat begitu saja] tanpa [1 sepatah kata]. | Kucing itu [1 mengeong] keras dan [0 mengikuti saya] sampai rumah.
+vi | Con mèo trên tường | [0 Trên đường về nhà], có một con [1 mèo] ngồi trên [2 bờ tường]. | [1 Tối] nào mình cũng [0 chào nó]. | Nó chẳng bao giờ [1 trả lời], nhưng mình [0 vẫn cứ chào]. | Hôm nay mệt quá, mình [0 đi thẳng qua], không nói [1 một lời]. | Con mèo [1 kêu] thật to rồi [0 đi theo mình] về tận nhà.
+
+@ day-b07 | 초급 | 일상 | es
+en | Just ten minutes | [0 After lunch], I wanted a short [1 nap]. | I [0 set an alarm] for ten [1 minutes]. | The [1 sofa] was so [2 soft] that I [0 fell asleep] at once. | [0 When I woke up], it was [1 dark] outside. | My mother asked, “[0 Do you want] [1 breakfast]?”
+ko | 딱 십 분만 | [0 점심을 먹고 나서] 잠깐 [1 낮잠]을 자고 싶었어요. | 십 [1 분] 뒤로 [0 알람을 맞췄어요]. | [1 소파]가 너무 [2 푹신해서] 바로 [0 잠들었어요]. | [0 일어나 보니] 밖이 [1 깜깜했어요]. | 엄마가 물었어요. “[1 아침밥] [0 먹을래]?”
+ja | 10分だけ | [0 昼ご飯のあと]、少し[1 昼寝]がしたくなりました。 | １０[1 分]後に[0 アラームをかけました]。 | [1 ソファ]がとても[2 やわらかくて]、すぐ[0 寝てしまいました]。 | [0 起きてみると]、外は[1 真っ暗]でした。 | 母が「[1 朝ご飯]、[0 食べる]？」と聞きました。
+zh | 就睡十分钟 | [0 吃完午饭以后]，我想[1 睡个午觉]。 | 我[0 定了一个]十[1 分钟]的闹钟。 | [1 沙发]太[2 软]了，我一下子就[0 睡着了]。 | [0 醒来一看]，外面已经[1 天黑]了。 | 妈妈问我：“[0 要不要吃][1 早饭]？”
+es | Solo diez minutos | [0 Después de comer], quise echarme una [1 siesta] corta. | [0 Puse la alarma] para diez [1 minutos] más tarde. | El [1 sofá] era tan [2 blando] que [0 me quedé dormido] enseguida. | [0 Cuando me desperté], fuera estaba [1 oscuro]. | Mi madre preguntó: «¿[0 Quieres] [1 desayunar]?».
+id | Sepuluh menit saja | [0 Sehabis makan siang], saya ingin [1 tidur siang] sebentar. | Saya [0 pasang alarm] sepuluh [1 menit]. | [1 Sofanya] sangat [2 empuk], jadi saya langsung [0 ketiduran]. | [0 Waktu bangun], di luar sudah [1 gelap]. | Ibu bertanya, “[0 Mau] [1 sarapan]?”
+vi | Chỉ mười phút thôi | [0 Ăn trưa xong], mình muốn [1 ngủ trưa] một lát. | Mình [0 đặt báo thức] mười [1 phút]. | [1 Ghế sofa] [2 êm] quá nên mình [0 ngủ thiếp đi] ngay. | [0 Lúc tỉnh dậy], bên ngoài đã [1 tối om]. | Mẹ hỏi: “Con [0 có muốn] [1 ăn sáng] không?”
+
+@ day-b08 | 초급 | 일상 | id
+en | One big raincoat | [0 On the way] to the market, the sky turned [1 black]. | My brother had only one [1 raincoat] for [0 both of us]. | I sat behind him on the [1 motorbike] and [0 hid under] the plastic. | I [0 could not see] the [1 road] at all. | [0 When we stopped], we were at our [1 aunt's] house, not the market.
+ko | 하나뿐인 우비 | 시장에 [0 가는 길에] 하늘이 [1 새까매졌어요]. | 형한테는 [0 둘이 쓸] [1 우비]가 하나뿐이었어요. | 저는 [1 오토바이] 뒤에 앉아서 비닐 [0 속에 숨었어요]. | [1 길]이 하나도 [0 안 보였어요]. | [0 멈추고 보니] 시장이 아니라 [1 이모] 집이었어요.
+ja | 一枚だけのカッパ | 市場へ[0 行く途中]、空が[1 真っ黒]になりました。 | 兄は[1 雨ガッパ]を[0 二人で一枚]しか持っていませんでした。 | 私は[1 バイク]の後ろに座って、ビニールの[0 中に隠れました]。 | [1 道]は全然[0 見えませんでした]。 | [0 止まってみると]、市場ではなく[1 おば]の家でした。
+zh | 只有一件雨衣 | [0 去市场的路上]，天突然[1 黑]了。 | 哥哥只有一件[1 雨衣]，[0 我们两个人用]。 | 我坐在[1 摩托车]后面，[0 躲在]塑料布里。 | [1 路]我一点儿也[0 看不见]。 | [0 停下来一看]，不是市场，是[1 姨妈]家。
+es | Un solo chubasquero | [0 De camino] al mercado, el cielo se puso [1 negro]. | Mi hermano solo tenía un [1 chubasquero] para [0 los dos]. | Me senté detrás en la [1 moto] y [0 me escondí debajo] del plástico. | [0 No podía ver] la [1 carretera] para nada. | [0 Cuando paramos], no estábamos en el mercado, sino en casa de mi [1 tía].
+id | Jas hujan cuma satu | [0 Di perjalanan] ke pasar, langit jadi [1 gelap]. | Kakak cuma punya satu [1 jas hujan] untuk [0 kami berdua]. | Saya duduk di belakang [1 motor] dan [0 bersembunyi di bawah] plastik. | Saya sama sekali [0 tidak bisa melihat] [1 jalan]. | [0 Waktu berhenti], ternyata kami di rumah [1 tante], bukan di pasar.
+vi | Chỉ có một áo mưa | [0 Trên đường] ra chợ, trời bỗng [1 tối sầm]. | Anh mình chỉ có một chiếc [1 áo mưa] cho [0 cả hai đứa]. | Mình ngồi sau [1 xe máy] và [0 chui vào trong] áo mưa. | Mình [0 chẳng nhìn thấy] [1 đường] sá gì cả. | [0 Đến lúc xe dừng], hóa ra không phải chợ mà là nhà [1 dì].
+
+@ day-b09 | 초급 | 일상 | all
+en | Just a little | I [0 asked for] a small [1 haircut] today. | Then I [0 closed my eyes] and [1 relaxed]. | The [1 scissors] [0 did not stop] for a long time. | Now my [1 ears] are [0 completely] cold. | [0 At least] I can save money on [1 shampoo].
+ko | 조금만 잘라 주세요 | 오늘 [1 머리]를 조금만 [0 잘라 달라고 했어요]. | 그리고 [0 눈을 감고] [1 편하게 쉬었어요]. | [1 가위] 소리가 오랫동안 [0 멈추지 않았어요]. | 지금 [1 귀]가 [0 너무] 시려요. | [0 그래도] [1 샴푸] 값은 아낄 수 있어요.
+ja | 少しだけ | 今日は[1 髪]を少しだけ[0 切ってほしいと頼みました]。 | それから[0 目を閉じて]、[1 のんびりしていました]。 | [1 はさみ]の音は、長い間[0 止まりませんでした]。 | 今は[1 耳]が[0 すごく]寒いです。 | [0 少なくとも]、[1 シャンプー]代は節約できます。
+zh | 稍微剪一点儿 | 今天我[0 让理发师]把[1 头发]稍微剪一点儿。 | 然后我[0 闭上眼睛]，[1 放松]了一下。 | [1 剪刀]的声音很久都[0 没有停]。 | 现在我的[1 耳朵][0 特别]冷。 | [0 至少]我可以省[1 洗发水]了。
+es | Solo un poquito | Hoy [0 he pedido] un [1 corte de pelo] muy pequeño. | Luego [0 he cerrado los ojos] y [1 me he relajado]. | Las [1 tijeras] [0 no paraban] nunca. | Ahora tengo las [1 orejas] [0 completamente] frías. | [0 Por lo menos] voy a gastar menos en [1 champú].
+id | Sedikit saja | Hari ini saya [0 minta] [1 potong rambut] sedikit saja. | Lalu saya [0 memejamkan mata] dan [1 bersantai]. | Suara [1 gunting] [0 tidak berhenti] lama sekali. | Sekarang [1 telinga] saya terasa dingin [0 sekali]. | [0 Setidaknya] saya bisa hemat [1 sampo].
+vi | Cắt một chút thôi | Hôm nay mình [0 nhờ thợ] [1 cắt tóc] một chút thôi. | Rồi mình [0 nhắm mắt lại] và [1 thư giãn]. | Tiếng [1 kéo] mãi [0 không chịu dừng]. | Giờ hai [1 tai] mình lạnh [0 buốt]. | [0 Ít ra] mình cũng đỡ tốn [1 dầu gội].
+
+@ day-b10 | 초급 | 일상 | vi
+en | The small blue stool | Every morning, I [0 drink coffee] on the [1 sidewalk]. | The [1 seller] [0 knows what I like]. | I sit on a tiny [1 stool] and [0 watch] the [2 traffic]. | I [0 plan to] stay only five minutes [1 before work]. | But the [1 neighbors] have so much [2 news] that I [0 stay for] an hour.
+ko | 작은 파란 의자 | 아침마다 [1 길가]에서 [0 커피를 마셔요]. | [1 사장님]은 [0 제 취향을 알아요]. | 조그만 [1 목욕탕 의자]에 앉아 [2 오가는 차]를 [0 구경해요]. | [1 출근 전에] 딱 오 분만 [0 있으려고 해요]. | 그런데 [1 이웃들] [2 소식]이 너무 많아서 한 시간을 [0 앉아 있어요].
+ja | 小さな青いいす | 毎朝、[1 歩道]で[0 コーヒーを飲みます]。 | [1 店の人]は[0 私の好みを知っています]。 | 小さな[1 腰かけ]に座って、[2 車の流れ]を[0 眺めます]。 | [1 仕事の前に]、５分だけ[0 いるつもりです]。 | でも[1 近所の人]の[2 ニュース]が多すぎて、１時間も[0 いてしまいます]。
+zh | 蓝色小凳子 | 每天早上，我都在[1 人行道]上[0 喝咖啡]。 | [1 老板][0 知道我喜欢什么]。 | 我坐在小[1 凳子]上，[0 看]来往的[2 车辆]。 | 我[0 打算][1 上班前]只坐五分钟。 | 可是[1 邻居们]的[2 新闻]太多，我一[0 坐就是]一个小时。
+es | El taburete azul | Cada mañana [0 me tomo un café] en la [1 acera]. | La [1 vendedora] [0 sabe lo que me gusta]. | Me siento en un [1 taburete] diminuto y [0 miro] el [2 tráfico]. | [0 Pienso] quedarme solo cinco minutos [1 antes de trabajar]. | Pero los [1 vecinos] tienen tantas [2 noticias] que [0 me quedo] una hora.
+id | Bangku biru kecil | Setiap pagi saya [0 minum kopi] di [1 trotoar]. | [1 Penjualnya] [0 tahu selera saya]. | Saya duduk di [1 bangku] mungil dan [0 memperhatikan] [2 lalu lintas]. | Saya [0 berniat] duduk lima menit saja [1 sebelum kerja]. | Tapi [1 tetangga] punya banyak sekali [2 berita], jadi saya [0 betah] satu jam.
+vi | Chiếc ghế xanh nhỏ | Sáng nào mình cũng [0 uống cà phê] trên [1 vỉa hè]. | [1 Cô chủ quán] [0 biết mình thích gì]. | Mình ngồi trên chiếc [1 ghế nhựa] bé xíu, [0 ngắm] [2 xe cộ] qua lại. | Mình [0 định] ngồi năm phút [1 trước khi đi làm]. | Nhưng [1 hàng xóm] lắm [2 chuyện] quá nên mình [0 ngồi luôn] một tiếng.

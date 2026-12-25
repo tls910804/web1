@@ -1,0 +1,89 @@
+@ shop-b01 | 초급 | 쇼핑 | all
+en | Just Milk | I [0 went out] to buy [1 milk]. | I [0 found] cheap [1 strawberries] near the door. | I [0 also picked up] a new [1 frying pan]. | I [0 paid] a lot and carried two heavy [1 bags]. | At home, I [0 opened] the [1 fridge] and remembered the milk.
+ko | 우유만 | [1 우유]를 사러 [0 나갔어요]. | 문 옆에서 싼 [1 딸기]를 [0 발견했어요]. | 새 [1 프라이팬]도 [0 같이 담았어요]. | 돈을 많이 [0 내고] 무거운 [1 봉투] 두 개를 들었어요. | 집에서 [1 냉장고]를 [0 열고] 우유가 생각났어요.
+ja | 牛乳だけ | [1 牛乳]を買いに[0 出かけました]。 | 入り口の近くで安い[1 いちご]を[0 見つけました]。 | 新しい[1 フライパン]も[0 一緒に買いました]。 | たくさん[0 払って]、重い[1 袋]を二つ持ちました。 | 家で[1 冷蔵庫]を[0 開けて]、牛乳を思い出しました。
+zh | 只买牛奶 | 我[0 出门]去买[1 牛奶]。 | 我在门口[0 发现了]便宜的[1 草莓]。 | 我[0 顺手拿了]一个新[1 平底锅]。 | 我[0 花了]很多钱，提着两个很重的[1 袋子]。 | 回到家[0 打开][1 冰箱]，我才想起牛奶。
+es | Solo leche | [0 Salí] a comprar [1 leche]. | Junto a la puerta [0 encontré] [1 fresas] baratas. | [0 También cogí] una [1 sartén] nueva. | [0 Pagué] mucho y cargué dos [1 bolsas] pesadas. | En casa [0 abrí] la [1 nevera] y me acordé de la leche.
+id | Cuma Susu | Saya [0 keluar] untuk membeli [1 susu]. | Saya [0 menemukan] [1 stroberi] murah di dekat pintu. | Saya [0 sekalian mengambil] [1 wajan] baru. | Saya [0 membayar] banyak dan membawa dua [1 kantong] berat. | Di rumah, saya [0 membuka] [1 kulkas] dan teringat susunya.
+vi | Chỉ mua sữa | Mình [0 ra ngoài] để mua [1 sữa]. | Mình [0 thấy] [1 dâu tây] rẻ ngay gần cửa. | Mình [0 tiện tay lấy] thêm một cái [1 chảo] mới. | Mình [0 trả] nhiều tiền và xách hai [1 túi] nặng. | Về nhà, mình [0 mở] [1 tủ lạnh] ra mới nhớ đến sữa.
+
+@ shop-b02 | 초급 | 쇼핑 | ko
+en | One Plus One | In Korea, this [1 drink] [0 was buy one, get one free]. | I [0 took] two to the [1 counter]. | The worker said, "[0 You can have] one [1 more]." | So I [0 came back] with [1 four]. | Now my [1 stomach] [0 is full of] peach juice.
+ko | 원 플러스 원 | 한국에서 이 [1 음료]는 [0 하나 사면 하나가 공짜였어요]. | 두 개를 [1 계산대]에 [0 가져갔어요]. | 직원이 "하나 [1 더] [0 가져오셔도 돼요]"라고 했어요. | 그래서 [1 네] 개를 들고 [0 돌아왔어요]. | 지금 제 [1 배]는 복숭아 주스로 [0 가득해요].
+ja | 一つ買うと一つ | 韓国で、この[1 飲み物]は[0 一つ買うと一つ無料でした]。 | 二本を[1 レジ]に[0 持っていきました]。 | 店員さんが「[1 もう]一本[0 持ってきていいですよ]」と言いました。 | だから[1 四]本持って[0 戻りました]。 | 今、私の[1 おなか]は桃ジュースで[0 いっぱいです]。
+zh | 买一送一 | 在韩国，这种[1 饮料][0 买一送一]。 | 我[0 拿了]两瓶去[1 收银台]。 | 店员说：“你[0 还可以]再拿[1 一瓶]。” | 于是我抱着[1 四]瓶[0 回来了]。 | 现在我[1 肚子]里[0 全是]桃子汁。
+es | Dos por uno | En Corea, esta [1 bebida] [0 estaba al dos por uno]. | [0 Llevé] dos a la [1 caja]. | El empleado dijo: «[0 Puedes coger] una [1 más]». | Así que [0 volví] con [1 cuatro]. | Ahora mi [1 barriga] [0 está llena de] zumo de melocotón.
+id | Beli Satu Gratis Satu | Di Korea, [1 minuman] ini [0 beli satu gratis satu]. | Saya [0 membawa] dua botol ke [1 kasir]. | Pegawainya bilang, "[0 Boleh ambil] satu [1 lagi]." | Jadi saya [0 kembali] dengan [1 empat] botol. | Sekarang [1 perut] saya [0 penuh dengan] jus persik.
+vi | Mua một tặng một | Ở Hàn Quốc, loại [1 nước uống] này [0 đang mua một tặng một]. | Mình [0 mang] hai chai ra [1 quầy]. | Bạn nhân viên bảo: "Chị [0 được lấy] [1 thêm] một chai." | Thế là mình [0 quay lại] với [1 bốn] chai. | Giờ [1 bụng] mình [0 toàn là] nước đào.
+
+@ shop-b03 | 초급 | 쇼핑 | all
+en | The Fitting Room | I [0 tried on] a yellow [1 coat] in a small shop. | I [0 liked] it a lot in the [1 mirror]. | A woman said it [0 looked great] on me and asked the [1 price]. | I [0 told her] to ask the [1 staff]. | She [0 thought] I was a [1 mannequin] that could talk.
+ko | 탈의실 | 작은 가게에서 노란 [1 코트]를 [0 입어 봤어요]. | [1 거울]로 보니 정말 [0 마음에 들었어요]. | 어떤 아주머니가 [0 잘 어울린다고] 하며 [1 가격]을 물었어요. | 저는 [1 직원]에게 [0 물어보라고 했어요]. | 아주머니는 제가 말하는 [1 마네킹]인 줄 [0 알았대요].
+ja | 試着室 | 小さな店で黄色い[1 コート]を[0 着てみました]。 | [1 鏡]で見て、とても[0 気に入りました]。 | 女の人が[0 よく似合う]と言って、[1 値段]を聞きました。 | 私は[1 店員]さんに[0 聞いてくださいと言いました]。 | その人は私を話せる[1 マネキン]だと[0 思ったそうです]。
+zh | 试衣间 | 我在一家小店[0 试了]一件黄色[1 外套]。 | [1 镜子]里的样子我很[0 喜欢]。 | 一位阿姨说我穿着[0 很好看]，问我[1 价钱]。 | 我[0 让她去问][1 店员]。 | 她[0 还以为]我是会说话的[1 假人模特]。
+es | El probador | [0 Me probé] un [1 abrigo] amarillo en una tienda pequeña. | [0 Me gustó] mucho en el [1 espejo]. | Una señora dijo que [0 me quedaba genial] y preguntó el [1 precio]. | [0 Le dije que] preguntara a la [1 dependienta]. | [0 Creyó] que yo era un [1 maniquí] que hablaba.
+id | Ruang Ganti | Saya [0 mencoba] [1 mantel] kuning di sebuah toko kecil. | Saya sangat [0 suka] melihatnya di [1 cermin]. | Seorang ibu bilang itu [0 cocok sekali] untuk saya dan bertanya [1 harganya]. | Saya [0 menyuruhnya] bertanya kepada [1 pegawai]. | Dia [0 mengira] saya [1 manekin] yang bisa bicara.
+vi | Phòng thử đồ | Mình [0 mặc thử] một chiếc [1 áo khoác] vàng ở tiệm nhỏ. | Soi [1 gương] mình [0 thích] lắm. | Một cô bảo mình mặc [0 đẹp lắm] rồi hỏi [1 giá]. | Mình [0 bảo cô] hỏi [1 nhân viên]. | Cô ấy [0 tưởng] mình là [1 ma-nơ-canh] biết nói.
+
+@ shop-b04 | 초급 | 쇼핑 | ja
+en | The Discount Sticker | At eight o'clock, a worker [0 put] a red [1 sticker] on the sushi. | Five people [0 were waiting] behind a [1 shelf]. | They [0 pretended to] look at [1 eggs]. | I [0 reached out] for the last [1 box]. | An old man [0 was faster than] me, and he did not even [1 smile].
+ko | 할인 스티커 | 여덟 시에 직원이 초밥에 빨간 [1 스티커]를 [0 붙였어요]. | [1 진열대] 뒤에서 다섯 명이 [0 기다리고 있었어요]. | 다들 [1 계란]을 [0 보는 척했어요]. | 저는 마지막 [1 상자]에 [0 손을 뻗었어요]. | 할아버지가 [0 저보다 빨랐고], [1 웃지도] 않았어요.
+ja | 値引きシール | 八時に、店員さんがすしに赤い[1 シール]を[0 貼りました]。 | [1 棚]の後ろで五人が[0 待っていました]。 | みんな[1 卵]を見る[0 ふりをしていました]。 | 私は最後の[1 パック]に[0 手を伸ばしました]。 | おじいさんのほうが[0 私より速くて]、[1 笑いも]しませんでした。
+zh | 打折标签 | 八点钟，店员给寿司[0 贴上]红色[1 标签]。 | 五个人[1 货架]后面[0 等着]。 | 他们[0 假装]在看[1 鸡蛋]。 | 我[0 伸手去拿]最后一[1 盒]。 | 一位老爷爷[0 比我快]，连[1 笑]都没笑。
+es | La pegatina de rebaja | A las ocho, un empleado [0 puso] una [1 pegatina] roja en el sushi. | Cinco personas [0 esperaban] detrás de un [1 estante]. | [0 Fingían] mirar los [1 huevos]. | [0 Alargué la mano] hacia la última [1 bandeja]. | Un anciano [0 fue más rápido que] yo y ni siquiera [1 sonrió].
+id | Stiker Diskon | Pukul delapan, pegawai [0 menempelkan] [1 stiker] merah pada sushi. | Lima orang [0 sedang menunggu] di balik [1 rak]. | Mereka [0 pura-pura] melihat [1 telur]. | Saya [0 mengulurkan tangan] ke [1 kotak] terakhir. | Seorang kakek [0 lebih cepat daripada] saya dan [1 tersenyum] pun tidak.
+vi | Tem giảm giá | Tám giờ, nhân viên [0 dán] một cái [1 tem] đỏ lên sushi. | Năm người [0 đang chờ sẵn] sau một cái [1 kệ]. | Họ [0 giả vờ] xem [1 trứng]. | Mình [0 với tay] lấy [1 hộp] cuối cùng. | Một ông cụ [0 nhanh hơn] mình, mà còn chẳng thèm [1 cười].
+
+@ shop-b05 | 초급 | 쇼핑 | all
+en | The Gift | Dad [0 wanted to buy] Mom a [1 present]. | He [0 asked me] to keep it a [1 secret]. | We [0 chose] a blue [1 scarf] together. | He [0 hid] it in the [1 washing machine]. | Now the scarf [0 is small enough] for our [1 cat].
+ko | 선물 | 아빠는 엄마에게 [1 선물]을 [0 사 주고 싶어 했어요]. | 저에게 [1 비밀]로 [0 해 달라고 했어요]. | 우리는 함께 파란 [1 목도리]를 [0 골랐어요]. | 아빠는 그걸 [1 세탁기]에 [0 숨겼어요]. | 이제 목도리는 우리 [1 고양이]에게 [0 맞을 만큼 작아요].
+ja | プレゼント | 父は母に[1 プレゼント]を[0 買いたがっていました]。 | 私に[1 秘密]にして[0 ほしいと頼みました]。 | 二人で青い[1 マフラー]を[0 選びました]。 | 父はそれを[1 洗濯機]に[0 隠しました]。 | 今、マフラーはうちの[1 猫]に[0 ちょうどいい小ささです]。
+zh | 礼物 | 爸爸[0 想给]妈妈买个[1 礼物]。 | 他[0 让我]保守[1 秘密]。 | 我们一起[0 挑了]一条蓝色[1 围巾]。 | 他把围巾[0 藏进了][1 洗衣机]。 | 现在围巾[0 小得正好]给我家的[1 猫]用。
+es | El regalo | Papá [0 quería comprarle] un [1 regalo] a mamá. | [0 Me pidió] que guardara el [1 secreto]. | Juntos [0 elegimos] una [1 bufanda] azul. | Él la [0 escondió] en la [1 lavadora]. | Ahora la bufanda [0 es tan pequeña que vale] para el [1 gato].
+id | Hadiah | Ayah [0 ingin membelikan] Ibu sebuah [1 hadiah]. | Ayah [0 meminta saya] menjaga [1 rahasia]. | Kami [0 memilih] [1 syal] biru bersama. | Ayah [0 menyembunyikannya] di dalam [1 mesin cuci]. | Sekarang syal itu [0 cukup kecil] untuk [1 kucing] kami.
+vi | Món quà | Bố [0 muốn mua] tặng mẹ một món [1 quà]. | Bố [0 nhờ mình] giữ [1 bí mật]. | Hai bố con cùng [0 chọn] một chiếc [1 khăn] xanh. | Bố [0 giấu] nó trong [1 máy giặt]. | Giờ cái khăn [0 bé vừa đủ] cho [1 con mèo] nhà mình.
+
+@ shop-b06 | 초급 | 쇼핑 | zh
+en | Half the Price | I [0 saw] a nice [1 fan] at a market in Guangzhou. | The seller said it [0 cost] two hundred [1 yuan]. | My [1 friend] told me to [0 say half]. | I was shy and [0 said] "one hundred and [1 ninety]." | The seller was so happy that he [0 gave me] tea and a [1 chair].
+ko | 반값 | 광저우 시장에서 예쁜 [1 부채]를 [0 봤어요]. | 상인은 이백 [1 위안]이라고 [0 했어요]. | [1 친구]가 [0 반값을 부르라고] 했어요. | 저는 부끄러워서 "백[1 구십]"이라고 [0 말했어요]. | 상인은 너무 기뻐서 저에게 차와 [1 의자]를 [0 내줬어요].
+ja | 半額 | 広州の市場ですてきな[1 扇子]を[0 見ました]。 | お店の人は二百[1 元]だと[0 言いました]。 | [1 友だち]は[0 半分で言えと]言いました。 | 私は恥ずかしくて「百[1 九十]」と[0 言いました]。 | お店の人は大喜びで、お茶と[1 いす]を[0 出してくれました]。
+zh | 对半砍 | 我在广州的市场[0 看到]一把漂亮的[1 扇子]。 | 老板说[0 要]两百[1 块]。 | [1 朋友]让我[0 对半砍]。 | 我不好意思，[0 开口说]“一百[1 九]”。 | 老板高兴得[0 给我]倒茶，还搬来一把[1 椅子]。
+es | A mitad de precio | [0 Vi] un bonito [1 abanico] en un mercado de Cantón. | El vendedor dijo que [0 costaba] doscientos [1 yuanes]. | Mi [1 amiga] me dijo que [0 ofreciera la mitad]. | Me dio vergüenza y [0 dije] «ciento [1 noventa]». | El vendedor se alegró tanto que [0 me dio] té y una [1 silla].
+id | Separuh Harga | Saya [0 melihat] [1 kipas] yang cantik di pasar Guangzhou. | Penjualnya bilang [0 harganya] dua ratus [1 yuan]. | [1 Teman] saya menyuruh saya [0 menawar setengah]. | Saya malu dan [0 bilang] "seratus [1 sembilan puluh]." | Penjualnya begitu senang sampai [0 memberi saya] teh dan [1 kursi].
+vi | Trả nửa giá | Mình [0 thấy] một cái [1 quạt] đẹp ở chợ Quảng Châu. | Ông chủ bảo nó [0 giá] hai trăm [1 tệ]. | [1 Bạn] mình bảo cứ [0 trả một nửa]. | Mình ngại quá nên [0 nói] "một trăm [1 chín]". | Ông chủ mừng đến mức [0 mời mình] trà và kéo cho cái [1 ghế].
+
+@ shop-b07 | 초급 | 쇼핑 | all
+en | The Plant | I [0 bought] a small [1 plant] on Monday. | The man said it [0 did not need] much [1 water]. | I [0 talked to] it every [1 morning]. | It [0 did not grow] at all for a [1 month]. | Yesterday I [0 found out] it was [1 plastic].
+ko | 화분 | 월요일에 작은 [1 화분]을 [0 샀어요]. | 아저씨는 [1 물]이 많이 [0 필요 없다고] 했어요. | 저는 [1 아침]마다 [0 말을 걸었어요]. | 한 [1 달] 동안 [0 전혀 자라지 않았어요]. | 어제 [1 플라스틱]이라는 걸 [0 알게 됐어요].
+ja | 鉢植え | 月曜日に小さい[1 鉢植え]を[0 買いました]。 | 店の人は[1 水]はあまり[0 いらないと]言いました。 | 私は毎[1 朝]、[0 話しかけました]。 | 一[1 か月]たっても[0 全然大きくなりません]でした。 | 昨日、[1 プラスチック]だと[0 わかりました]。
+zh | 盆栽 | 我星期一[0 买了]一盆小[1 植物]。 | 老板说它[0 不需要]太多[1 水]。 | 我每天[1 早上]都[0 跟它说话]。 | 一个[1 月]了，它[0 一点也没长]。 | 昨天我[0 才发现]它是[1 塑料]的。
+es | La planta | El lunes [0 compré] una [1 planta] pequeña. | El señor dijo que [0 no necesitaba] mucha [1 agua]. | [0 Le hablaba] cada [1 mañana]. | En un [1 mes] [0 no creció nada]. | Ayer [0 descubrí] que era de [1 plástico].
+id | Tanaman | Hari Senin saya [0 membeli] sebuah [1 tanaman] kecil. | Penjualnya bilang tanaman itu [0 tidak butuh] banyak [1 air]. | Saya [0 mengajaknya bicara] setiap [1 pagi]. | Sebulan [1 penuh] ia [0 tidak tumbuh sama sekali]. | Kemarin saya [0 baru tahu] bahwa ia [1 plastik].
+vi | Chậu cây | Thứ Hai, mình [0 mua] một chậu [1 cây] nhỏ. | Chú bán hàng bảo nó [0 không cần] nhiều [1 nước]. | [1 Sáng] nào mình cũng [0 trò chuyện với] nó. | Cả [1 tháng] nó [0 chẳng lớn tí nào]. | Hôm qua mình [0 mới biết] nó bằng [1 nhựa].
+
+@ shop-b08 | 초급 | 쇼핑 | es
+en | The Queue at the Bakery | In the [1 bakery], everyone [0 asked] "Who is [2 last]?" | I [0 did not understand] and stood [1 quietly] by the door. | Ten [1 people] [0 went in front of] me. | A kind [1 lady] [0 explained] the rule to me. | Now I ask it so loudly that people [0 turn around] in the [1 street].
+ko | 빵집 줄 | [1 빵집]에서 다들 "누가 [2 마지막]이에요?" 하고 [0 물었어요]. | 저는 [0 못 알아듣고] 문 옆에 [1 조용히] 서 있었어요. | [1 열] 명이 [0 저보다 먼저 들어갔어요]. | 친절한 [1 아주머니]가 규칙을 [0 설명해 줬어요]. | 이제 저는 하도 크게 물어서 [1 길거리] 사람들이 [0 돌아봐요].
+ja | パン屋の順番 | [1 パン屋]で、みんな「[2 最後]は誰ですか」と[0 聞いていました]。 | 私は[0 意味がわからず]、ドアのそばで[1 静かに]立っていました。 | [1 十]人が[0 私より先に入りました]。 | 親切な[1 おばさん]がルールを[0 教えてくれました]。 | 今では大声で聞くので、[1 通り]の人が[0 振り向きます]。
+zh | 面包店排队 | 在[1 面包店]，大家都[0 问]“谁是[2 最后]一个？” | 我[0 听不懂]，[1 安静地]站在门口。 | [1 十]个人[0 排到了我前面]。 | 一位热心的[1 阿姨]给我[0 讲了]这个规矩。 | 现在我问得太大声，[1 街]上的人都[0 回头看]。
+es | La cola del pan | En la [1 panadería] todos [0 preguntaban]: «¿Quién es el [2 último]?». | [0 No entendí nada] y me quedé [1 callado] junto a la puerta. | Diez [1 personas] [0 pasaron delante de] mí. | Una [1 señora] amable me [0 explicó] la norma. | Ahora lo pregunto tan alto que la gente de la [1 calle] [0 se gira].
+id | Antrean di Toko Roti | Di [1 toko roti], semua orang [0 bertanya], "Siapa yang [2 terakhir]?" | Saya [0 tidak mengerti] dan berdiri [1 diam] di dekat pintu. | Sepuluh [1 orang] [0 masuk mendahului] saya. | Seorang [1 ibu] baik hati [0 menjelaskan] aturannya. | Sekarang saya bertanya begitu keras sampai orang di [1 jalan] [0 menoleh].
+vi | Xếp hàng mua bánh | Ở [1 tiệm bánh], ai cũng [0 hỏi]: "Ai là người [2 cuối]?" | Mình [0 chẳng hiểu gì], đứng [1 im] bên cửa. | Mười [1 người] [0 vào trước] mình. | Một [1 bà] tốt bụng [0 giải thích] luật cho mình. | Giờ mình hỏi to đến mức người ngoài [1 phố] cũng [0 quay lại].
+
+@ shop-b09 | 초급 | 쇼핑 | all
+en | The Shoes | The new [1 shoes] [0 felt] a little [2 small]. | The seller said they [0 would get] [1 bigger]. | I [0 believed] him and [1 wore] them to a wedding. | [0 After an hour], I could not [1 dance]. | I [0 went home] in my [1 socks].
+ko | 새 신발 | 새 [1 신발]이 조금 [2 작게] [0 느껴졌어요]. | 점원은 신다 보면 [1 늘어날] 거라고 [0 했어요]. | 저는 그 말을 [0 믿고] 결혼식에 [1 신고] 갔어요. | [0 한 시간 뒤에는] [1 춤]을 출 수 없었어요. | 저는 [1 양말] 바람으로 [0 집에 갔어요].
+ja | 新しい靴 | 新しい[1 靴]は少し[2 小さく][0 感じました]。 | 店員さんは、はけば[1 伸びる]だろうと[0 言いました]。 | 私はそれを[0 信じて]、結婚式に[1 はいて]いきました。 | [0 一時間後には]、[1 踊れ]なくなりました。 | 私は[1 靴下]のまま[0 帰りました]。
+zh | 新鞋 | 新[1 鞋][0 感觉]有点[2 小]。 | 店员说穿着穿着[0 就会]变[1 大]。 | 我[0 信了]，[1 穿着]它去参加婚礼。 | [0 一个小时后]，我就没法[1 跳舞]了。 | 最后我只穿着[1 袜子][0 回了家]。
+es | Los zapatos | Los [1 zapatos] nuevos me [0 quedaban] un poco [2 pequeños]. | El vendedor dijo que [0 se irían] [1 agrandando]. | Le [0 creí] y me los [1 puse] para una boda. | [0 Al cabo de una hora] no podía [1 bailar]. | [0 Volví a casa] en [1 calcetines].
+id | Sepatu Baru | [1 Sepatu] baru itu [0 terasa] agak [2 sempit]. | Penjualnya bilang lama-lama [0 akan jadi] [1 longgar]. | Saya [0 percaya] dan [1 memakainya] ke pesta nikah. | [0 Setelah satu jam], saya tidak bisa [1 menari]. | Saya [0 pulang] hanya memakai [1 kaus kaki].
+vi | Đôi giày mới | Đôi [1 giày] mới [0 đi thấy] hơi [2 chật]. | Người bán bảo đi một thời gian [0 sẽ] [1 rộng ra]. | Mình [0 tin] và [1 mang] nó đi ăn cưới. | [0 Sau một tiếng], mình không [1 nhảy] nổi nữa. | Mình [0 về nhà] chỉ với đôi [1 tất].
+
+@ shop-b10 | 초급 | 쇼핑 | all
+en | The List | My [1 son] [0 wrote] the shopping list today. | It [0 started with] eggs and [1 bread]. | Then there was a [1 robot] in [0 very small] letters. | [0 Under it] were three kinds of [1 candy]. | At the bottom, he [0 signed] my [1 name].
+ko | 장보기 목록 | 오늘은 [1 아들]이 장보기 목록을 [0 썼어요]. | 계란과 [1 빵]으로 [0 시작했어요]. | 그다음에 [0 아주 작은] 글씨로 [1 로봇]이 있었어요. | [0 그 아래에는] [1 사탕]이 세 종류였어요. | 맨 끝에는 제 [1 이름]으로 [0 서명했어요].
+ja | 買い物メモ | 今日は[1 息子]が買い物メモを[0 書きました]。 | 卵と[1 パン]で[0 始まりました]。 | 次に[0 とても小さい]字で[1 ロボット]とありました。 | [0 その下には][1 あめ]が三種類ありました。 | 一番下には、私の[1 名前]が[0 サインしてありました]。
+zh | 购物清单 | 今天的购物清单是[1 儿子][0 写的]。 | [0 开头是]鸡蛋和[1 面包]。 | 接着是[0 很小很小的]字：[1 机器人]。 | [0 下面是]三种[1 糖果]。 | 最后他[0 签上了]我的[1 名字]。
+es | La lista | Hoy mi [1 hijo] [0 escribió] la lista de la compra. | [0 Empezaba con] huevos y [1 pan]. | Luego ponía [1 robot] en letra [0 muy pequeña]. | [0 Debajo] había tres tipos de [1 caramelos]. | Al final [0 había firmado] con mi [1 nombre].
+id | Daftar Belanja | Hari ini [1 anak] saya yang [0 menulis] daftar belanja. | Daftarnya [0 diawali dengan] telur dan [1 roti]. | Lalu ada [1 robot] dalam huruf [0 kecil sekali]. | [0 Di bawahnya] ada tiga jenis [1 permen]. | Paling bawah, dia [0 menandatanganinya] dengan [1 nama] saya.
+vi | Danh sách đi chợ | Hôm nay [1 con trai] [0 viết] danh sách đi chợ. | [0 Mở đầu là] trứng và [1 bánh mì]. | Rồi đến chữ [0 bé xíu]: [1 rô-bốt]. | [0 Bên dưới] là ba loại [1 kẹo]. | Cuối cùng, thằng bé [0 ký] luôn [1 tên] mình.

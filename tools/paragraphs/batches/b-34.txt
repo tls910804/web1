@@ -1,0 +1,89 @@
+@ msg-b31 | 초급 | 연락 | all
+en | Opening hours | "[0 What time] do you [1 close] today?" | "We [0 are open] until [1 eight]." | "[0 Do you open] on [1 Sunday] too?" | "Only [0 in the] [1 morning]." | "[0 Thank you], I will come [1 soon]."
+ko | 영업시간 문의 | "오늘 [0 몇 시에] [1 닫아요]?" | "[1 여덟 시]까지 [0 열어요]." | "[1 일요일]에도 [0 문 여나요]?" | "[1 오전]에만 [0 해요]." | "[0 감사합니다]. [1 곧] 갈게요."
+ja | 営業時間の問い合わせ | 「今日は[0 何時に][1 閉まりますか]。」 | 「[1 八時]まで[0 開いています]。」 | 「[1 日曜]も[0 開いていますか]。」 | 「[1 午前]中[0 だけです]。」 | 「[0 ありがとうございます]。[1 すぐ]行きます。」
+zh | 询问营业时间 | “你们今天[0 几点][1 关门]？” | “[0 开到]晚上[1 八点]。” | “[1 周日]也[0 开门吗]？” | “[0 只开][1 上午]。” | “[0 谢谢]，我[1 马上]来。”
+es | Preguntar el horario | «¿[0 A qué hora] [1 cierran] hoy?». | «[0 Abrimos hasta] las [1 ocho]». | «¿[0 Abren] también el [1 domingo]?». | «Solo [0 por la] [1 mañana]». | «[0 Gracias], iré [1 pronto]».
+id | Tanya jam buka | "Hari ini [1 tutup] [0 jam berapa]?" | "Kami [0 buka sampai] jam [1 delapan]." | "Hari [1 Minggu] juga [0 buka]?" | "[0 Hanya] [1 pagi]." | "[0 Terima kasih], saya [1 segera] datang."
+vi | Hỏi giờ mở cửa | "Hôm nay quán [1 đóng cửa] [0 lúc mấy giờ]?" | "Bên mình [0 mở đến] [1 tám giờ]." | "[1 Chủ nhật] cũng [0 mở cửa chứ]?" | "[0 Chỉ] mở buổi [1 sáng] thôi." | "[0 Cảm ơn], tôi đến [1 ngay]."
+
+@ msg-b32 | 초급 | 연락 | ko
+en | The food has not come | "I [0 ordered food] an [1 hour] ago." | "I am so sorry. [0 What is your] [1 name]?" | "It is Kim. [0 It still has not] [1 arrived]." | "The [1 driver] is [0 on the way] now." | "[0 How much] [1 longer] will it be?"
+ko | 음식이 안 와요 | "한 [1 시간] 전에 [0 음식 시켰는데요]." | "정말 죄송합니다. [1 성함]이 [0 어떻게 되세요]?" | "김이에요. [0 아직도] [1 안 왔어요]." | "[1 기사]님이 지금 [0 가는 중이에요]." | "[1 얼마나] 더 [0 걸려요]?"
+ja | 料理が来ない | 「一[1 時間]前に[0 注文したんですが]。」 | 「申し訳ありません。[1 お名前]を[0 お願いします]。」 | 「キムです。[0 まだ][1 届きません]。」 | 「[1 配達員]が今[0 向かっています]。」 | 「あと[1 どのくらい][0 かかりますか]。」
+zh | 外卖还没到 | “我一个[1 小时]前[0 点了餐]。” | “非常抱歉。[0 请问]您[1 贵姓]？” | “姓金。[0 到现在还][1 没到]。” | “[1 骑手]已经[0 在路上]了。” | “还[0 要等][1 多久]？”
+es | La comida no llega | «[0 Pedí comida] hace una [1 hora]». | «Lo siento mucho. ¿[0 Su] [1 nombre]?». | «Kim. [0 Todavía no ha] [1 llegado]». | «El [1 repartidor] ya [0 va de camino]». | «¿[0 Cuánto] [1 más] va a tardar?».
+id | Makanannya belum datang | "Saya [0 pesan makanan] satu [1 jam] lalu." | "Mohon maaf. [0 Atas] [1 nama] siapa?" | "Kim. [0 Sampai sekarang belum] [1 sampai]." | "[1 Kurirnya] sekarang [0 sedang di jalan]." | "[0 Berapa] [1 lama] lagi?"
+vi | Đồ ăn chưa tới | "Tôi [0 đặt đồ ăn] cả [1 tiếng] rồi." | "Xin lỗi anh. [1 Tên] anh [0 là gì ạ]?" | "Kim. [0 Vẫn chưa] thấy [1 tới]." | "[1 Tài xế] giờ [0 đang trên đường]." | "Còn [1 bao lâu] [0 nữa]?"
+
+@ msg-b33 | 초급 | 연락 | all
+en | Send me a photo | "[0 Can you send] me a [1 photo] of the chair?" | "Sure. [0 Just a] [1 second]." | "Is that a [0 scratch on] the [1 leg]?" | "Yes, but it is [0 very] [1 small]." | "OK. [0 I will take] [1 it]."
+ko | 사진 보내 주세요 | "의자 [1 사진] [0 보내 주실 수 있어요]?" | "네. [1 잠깐]만 [0 기다려 주세요]." | "[1 다리]에 그거 [0 긁힌 자국이에요]?" | "네, 근데 [0 아주] [1 작아요]." | "네. [1 그거] [0 살게요]."
+ja | 写真を送ってください | 「椅子の[1 写真]を[0 送ってもらえますか]。」 | 「はい。[1 少々][0 お待ちください]。」 | 「[1 脚]のそれは[0 傷ですか]。」 | 「ええ、でも[0 とても][1 小さいです]。」 | 「分かりました。[1 それ]を[0 買います]。」
+zh | 发张照片 | “[0 能发]张椅子的[1 照片]给我吗？” | “好，[0 稍等]一[1 下]。” | “[1 腿]上那是[0 划痕吗]？” | “是，不过[0 很][1 小]。” | “行，[0 我要]了，就[1 它]吧。”
+es | Mándame una foto | «¿[0 Puede mandarme] una [1 foto] de la silla?». | «Claro. [0 Un] [1 segundo]». | «¿Eso de la [1 pata] es un [0 arañazo]?». | «Sí, pero es [0 muy] [1 pequeño]». | «Vale. [0 Me la] [1 quedo]».
+id | Kirim fotonya | "[0 Bisa kirim] [1 foto] kursinya?" | "Bisa. [0 Tunggu] [1 sebentar]." | "Itu di [1 kakinya] [0 goresan]?" | "Ya, tapi [0 sangat] [1 kecil]." | "Oke. [0 Saya ambil] [1 itu]."
+vi | Gửi ảnh giúp mình | "Bạn [0 gửi giúp] mình tấm [1 ảnh] cái ghế được không?" | "Được. [0 Đợi] một [1 chút] nhé." | "Ở [1 chân ghế] đó là [0 vết xước] à?" | "Ừ, nhưng [0 rất] [1 nhỏ]." | "Ok. [0 Mình lấy] [1 nó]."
+
+@ msg-b34 | 초급 | 연락 | ja
+en | Which bus | "[0 How do I get] to the [1 museum]?" | "[0 Take bus] [1 nine] from the station." | "[0 Where should] I [1 get off]?" | "At the [1 fifth] stop, [0 next to] the bank." | "Thanks. [0 That helps] a [1 lot]."
+ko | 몇 번 버스 타요 | "[1 박물관]에 [0 어떻게 가요]?" | "역에서 [1 9번] [0 버스를 타]." | "[0 어디서] [1 내려요]?" | "[1 다섯 번째] 정류장, 은행 [0 바로 옆이야]." | "고마워. [1 정말] [0 도움이 됐어]."
+ja | 何番のバス | 「[1 博物館]へは[0 どう行きますか]。」 | 「駅から[1 九番]の[0 バスに乗って]。」 | 「[0 どこで][1 降りますか]。」 | 「[1 五つ目]の停留所、銀行の[0 すぐ隣だよ]。」 | 「ありがとう。[1 とても][0 助かりました]。」
+zh | 坐几路车 | “去[1 博物馆][0 怎么走]？” | “在车站[0 坐][1 九路]车。” | “[0 在哪儿][1 下车]？” | “[1 第五]站，[0 就在]银行旁边。” | “谢谢，[0 帮了]我[1 大忙]。”
+es | Qué autobús tomo | «¿[0 Cómo llego] al [1 museo]?». | «[0 Coge el autobús] [1 nueve] en la estación». | «¿[0 Dónde me] [1 bajo]?». | «En la [1 quinta] parada, [0 al lado del] banco». | «Gracias. [0 Me ayuda] [1 mucho]».
+id | Naik bus yang mana | "[0 Bagaimana cara ke] [1 museum]?" | "[0 Naik bus] nomor [1 sembilan] dari stasiun." | "[0 Di mana] saya [1 turun]?" | "Di halte [1 kelima], [0 di sebelah] bank." | "Makasih. [0 Sangat] [1 membantu]."
+vi | Đi xe buýt số mấy | "Đến [1 bảo tàng] [0 đi thế nào]?" | "Từ ga [0 đi xe buýt] số [1 chín]." | "Mình [1 xuống] [0 ở đâu]?" | "Trạm [1 thứ năm], [0 ngay cạnh] ngân hàng." | "Cảm ơn. [0 Giúp] mình [1 nhiều lắm]."
+
+@ msg-b35 | 초급 | 연락 | zh
+en | I cannot make it | "[0 I am afraid] I cannot [1 come] tonight." | "Oh no. [0 Is everything] [1 all right]?" | "I [0 caught a] [1 cold]." | "[0 Get some] [1 rest], then." | "[0 I owe you] a [1 cake]."
+ko | 못 갈 것 같아 | "[0 아무래도] 오늘 밤엔 못 [1 갈 것 같아]." | "저런. [1 괜찮은] [0 거야]?" | "[1 감기]에 [0 걸렸어]." | "그럼 [1 푹] [0 쉬어]." | "[1 케이크] [0 빚졌다]."
+ja | 行けそうにない | 「[0 残念だけど]、今夜は[1 行けない]。」 | 「えっ。[1 大丈夫][0 なの]？」 | 「[1 風邪]を[0 ひいたんだ]。」 | 「じゃあ[1 ゆっくり][0 休んで]。」 | 「[1 ケーキ]の[0 借りができたね]。」
+zh | 去不了了 | “[0 恐怕]今晚我[1 去]不了了。” | “啊。你[0 没什么][1 事]吧？” | “我[0 得了][1 感冒]。” | “那就[1 好好][0 休息]。” | “[0 欠你]一个[1 蛋糕]。”
+es | No voy a llegar | «[0 Me temo que] no puedo [1 ir] esta noche». | «Vaya. ¿[0 Va todo] [1 bien]?». | «[0 He cogido un] [1 resfriado]». | «Pues [0 haz] [1 reposo]». | «[0 Te debo] una [1 tarta]».
+id | Sepertinya tidak bisa | "[0 Sepertinya] malam ini aku tidak bisa [1 datang]." | "Waduh. Kamu [0 tidak apa-apa] [1 kan]?" | "Aku [0 kena] [1 flu]." | "Kalau begitu [0 istirahat] yang [1 cukup]." | "[0 Aku utang] satu [1 kue]."
+vi | Chắc không đi được | "[0 E là] tối nay tớ không [1 đến] được." | "Ôi. Cậu [0 có sao] [1 không]?" | "Tớ [0 bị] [1 cảm] rồi." | "Thế thì [0 nghỉ ngơi] [1 đi]." | "[0 Tớ nợ cậu] cái [1 bánh]."
+
+@ msg-b36 | 초급 | 연락 | es
+en | The internet is down | "Our [1 internet] [0 is not working]." | "Is the [1 light] on the box [0 green or red]?" | "It is [1 red] and [0 keeps blinking]." | "[0 Turn it off] for one [1 minute]." | "It is [0 back to] [1 normal]. Thank you."
+ko | 인터넷이 안 돼요 | "저희 [1 인터넷]이 [0 안 돼요]." | "기계 [1 불빛]이 [0 초록색이에요, 빨간색이에요]?" | "[1 빨간색]이고 [0 계속 깜빡여요]." | "[1 1분] 동안 [0 꺼 두세요]." | "[1 정상]으로 [0 돌아왔어요]. 감사합니다."
+ja | ネットがつながらない | 「うちの[1 ネット]が[0 使えません]。」 | 「機器の[1 ランプ]は[0 緑ですか、赤ですか]。」 | 「[1 赤]で、[0 点滅し続けています]。」 | 「[1 一分]間、[0 電源を切ってください]。」 | 「[1 普通]に[0 戻りました]。ありがとうございます。」
+zh | 网断了 | “我们家[1 网络][0 用不了]了。” | “盒子上的[1 灯][0 是绿的还是红的]？” | “是[1 红]的，还[0 一直闪]。” | “[0 把它关掉]一[1 分钟]。” | “[0 恢复][1 正常]了，谢谢。”
+es | Sin internet | «Nuestro [1 internet] [0 no funciona]». | «¿La [1 luz] del aparato está [0 verde o roja]?». | «Está en [1 rojo] y [0 no deja de parpadear]». | «[0 Apáguelo] un [1 minuto]». | «Ha [0 vuelto a la] [1 normalidad]. Gracias».
+id | Internetnya mati | "[1 Internet] kami [0 tidak jalan]." | "[1 Lampu] di kotaknya [0 hijau atau merah]?" | "[1 Merah] dan [0 kedip terus]." | "[0 Matikan dulu] satu [1 menit]." | "Sudah [0 kembali] [1 normal]. Terima kasih."
+vi | Mạng bị mất | "[1 Mạng] nhà tôi [0 không vào được]." | "[1 Đèn] trên hộp [0 màu xanh hay đỏ]?" | "Màu [1 đỏ] và [0 cứ nhấp nháy]." | "[0 Tắt đi] một [1 phút] nhé." | "[0 Trở lại] [1 bình thường] rồi. Cảm ơn."
+
+@ msg-b37 | 초급 | 연락 | id
+en | The bus is slow | "Where [1 are you]? [0 I am waiting]." | "[0 Sorry], the bus is [1 slow]." | "[0 How many] [1 stops] are left?" | "Three. [0 Go in] and [1 order] first." | "Fine. [0 Do you want] [1 tea]?"
+ko | 버스가 느려 | "[1 어디야]? [0 기다리는 중이야]." | "[0 미안], 버스가 [1 느려]." | "[1 정류장] [0 몇 개] 남았어?" | "세 개. 먼저 [0 들어가서] [1 시켜]." | "알았어. [1 차] [0 마실래]?"
+ja | バスが遅い | 「[1 どこ]？[0 待ってるよ]。」 | 「[0 ごめん]、バスが[1 遅くて]。」 | 「[1 停留所]はあと[0 いくつ]？」 | 「三つ。先に[0 入って][1 注文して]。」 | 「分かった。[1 お茶]で[0 いい]？」
+zh | 公交太慢 | “你在[1 哪儿]？[0 我等着呢]。” | “[0 抱歉]，公交车很[1 慢]。” | “还有[0 几][1 站]？” | “三站。你先[0 进去][1 点单]。” | “好。你[0 要不要][1 茶]？”
+es | El bus va lento | «¿[1 Dónde estás]? [0 Te estoy esperando]». | «[0 Perdona], el autobús va [1 lento]». | «¿[0 Cuántas] [1 paradas] quedan?». | «Tres. [0 Entra] y [1 pide] primero». | «Vale. ¿[0 Quieres] [1 té]?».
+id | Busnya lambat | "Kamu di [1 mana]? [0 Aku menunggu]." | "[0 Maaf], busnya [1 lambat]." | "Tinggal [0 berapa] [1 halte]?" | "Tiga. [0 Masuk] dan [1 pesan] duluan." | "Oke. [0 Mau] [1 teh]?"
+vi | Xe buýt chậm quá | "Cậu [1 đâu rồi]? [0 Tớ đang đợi]." | "[0 Xin lỗi], xe buýt [1 chậm] quá." | "Còn [0 mấy] [1 trạm] nữa?" | "Ba. Cậu cứ [0 vào] [1 gọi món] trước." | "Ừ. Cậu [0 muốn uống] [1 trà] không?"
+
+@ msg-b38 | 초급 | 연락 | vi
+en | A table for four | "[0 Do you have] a [1 table] for tonight?" | "[0 For how many] [1 people]?" | "Four, and one is a [1 baby] [0 in a buggy]." | "We [0 have room] by the [1 door]." | "[0 That will do]. See you at [1 seven]."
+ko | 네 명 자리 예약 | "오늘 저녁에 [1 자리] [0 있어요]?" | "[1 몇 분][0 이세요]?" | "넷이고, 한 명은 [0 유모차 탄] [1 아기]예요." | "[1 문] 옆에 [0 자리가 있어요]." | "[0 그거면 돼요]. [1 일곱 시]에 봬요."
+ja | 四人分の予約 | 「今夜、[1 席]は[0 ありますか]。」 | 「[1 何名][0 様ですか]。」 | 「四人で、一人は[0 ベビーカーの][1 赤ちゃん]です。」 | 「[1 入口]の横に[0 空きがあります]。」 | 「[0 それで大丈夫です]。[1 七時]に伺います。」
+zh | 订四人桌 | “今晚[0 还有][1 位子]吗？” | “[0 请问几][1 位]？” | “四个，其中一个是[0 坐推车的][1 宝宝]。” | “[1 门]边[0 有地方]。” | “[0 那就可以]。[1 七点]见。”
+es | Reserva para cuatro | «¿[0 Tienen] [1 mesa] para esta noche?». | «¿[0 Para cuántas] [1 personas]?». | «Cuatro, y una es un [1 bebé] [0 en carrito]». | «[0 Tenemos sitio] junto a la [1 puerta]». | «[0 Nos vale]. Hasta las [1 siete]».
+id | Pesan tempat empat orang | "[0 Ada] [1 meja] untuk malam ini?" | "[0 Untuk berapa] [1 orang]?" | "Empat, satunya [1 bayi] [0 di kereta dorong]." | "[0 Ada tempat] di dekat [1 pintu]." | "[0 Itu cukup]. Sampai jam [1 tujuh]."
+vi | Đặt bàn bốn người | "Tối nay quán [0 còn] [1 bàn] không?" | "Anh đi [0 mấy] [1 người] ạ?" | "Bốn, có một [1 em bé] [0 nằm xe đẩy]." | "Cạnh [1 cửa] [0 còn chỗ] ạ." | "[0 Thế được rồi]. [1 Bảy giờ] gặp nhé."
+
+@ msg-b39 | 초급 | 연락 | all
+en | Where to meet | "I am at the [1 station]. [0 Which way] are you?" | "[0 Come out of] [1 exit] two." | "[0 I can see] a big [1 clock]." | "I am right [1 under] it, [0 wearing a] hat." | "[0 Found you]. [1 Wave]!"
+ko | 어디서 만나 | "[1 역]이야. 너는 [0 어느 쪽]이야?" | "2번 [1 출구]로 [0 나와]." | "커다란 [1 시계]가 [0 보여]." | "바로 그 [1 밑]에 있어. 모자 [0 쓰고 있어]." | "[0 찾았다]. 손 [1 흔들어]!"
+ja | どこで会う | 「[1 駅]に着いた。[0 どっち]にいる？」 | 「二番[1 出口]から[0 出て]。」 | 「大きな[1 時計]が[0 見える]。」 | 「その[1 真下]で、帽子を[0 かぶってる]。」 | 「[0 見つけた]。手を[1 振って]！」
+zh | 在哪儿碰头 | “我到[1 车站]了。你[0 在哪边]？” | “从二号[1 出口][0 出来]。” | “[0 我看到]一个大[1 钟]了。” | “我就在[1 下面]，[0 戴着]帽子。” | “[0 找到你了]。[1 挥手]！”
+es | Dónde quedamos | «Estoy en la [1 estación]. ¿[0 Por dónde] andas?». | «[0 Sal por la] [1 salida] dos». | «[0 Veo] un [1 reloj] grande». | «Estoy justo [1 debajo], [0 llevo] sombrero». | «[0 Te encontré]. ¡[1 Saluda]!».
+id | Ketemu di mana | "Aku di [1 stasiun]. Kamu [0 di sebelah mana]?" | "[0 Keluar lewat] [1 pintu] dua." | "[0 Aku lihat] [1 jam] besar." | "Aku tepat di [1 bawahnya], [0 pakai] topi." | "[0 Ketemu]. [1 Lambaikan] tangan!"
+vi | Hẹn chỗ nào | "Tớ tới [1 ga] rồi. Cậu [0 ở phía nào]?" | "[0 Đi ra] [1 cửa] số hai." | "[0 Tớ thấy] cái [1 đồng hồ] to." | "Tớ ở ngay [1 dưới] đó, [0 đang đội] mũ." | "[0 Thấy rồi]. [1 Vẫy tay] đi!"
+
+@ msg-b40 | 초급 | 연락 | ko
+en | Sorry I missed your day | "[0 I am sorry] I [1 missed] your party." | "[0 No worries]. You were [1 busy]." | "I still [0 got you] a [1 present]." | "[0 You did not] [1 have to]." | "[0 Are you free] on [1 Sunday]?"
+ko | 생일 파티 못 가서 미안해 | "파티 [1 못 가서] [0 미안해]." | "[0 괜찮아]. [1 바빴잖아]." | "그래도 [1 선물]은 [0 준비했어]." | "[1 안] [0 그래도 되는데]." | "[1 일요일]에 [0 시간 돼]?"
+ja | お祝いに行けなくて | 「パーティーに[1 行けなくて][0 ごめんね]。」 | 「[0 気にしないで]。[1 忙しかった]でしょ。」 | 「でも[1 プレゼント]は[0 用意したよ]。」 | 「[1 わざわざ][0 よかったのに]。」 | 「[1 日曜]は[0 空いてる]？」
+zh | 没去成聚会 | “[0 对不起]，你的聚会我[1 没去]成。” | “[0 没事]，你[1 忙]嘛。” | “不过我还是[0 给你买了][1 礼物]。” | “[0 你不用]这么[1 客气]的。” | “[1 周日][0 你有空]吗？”
+es | Perdón por faltar | «[0 Siento] haberme [1 perdido] tu fiesta». | «[0 No pasa nada]. Estabas [1 liada]». | «Aun así [0 te he comprado] un [1 regalo]». | «[0 No hacía] [1 falta]». | «¿[0 Estás libre] el [1 domingo]?».
+id | Maaf tidak datang | "[0 Maaf] aku [1 tidak datang] ke pestamu." | "[0 Santai saja]. Kamu [1 sibuk]." | "Aku tetap [0 bawakan kamu] [1 kado]." | "Kamu [0 tidak] [1 perlu] repot." | "Hari [1 Minggu] kamu [0 luang]?"
+vi | Xin lỗi vì lỡ tiệc | "[0 Xin lỗi] vì tớ [1 lỡ] bữa tiệc." | "[0 Không sao]. Cậu [1 bận] mà." | "Tớ vẫn [0 mua cho cậu] một món [1 quà]." | "Cậu [0 đâu cần] [1 thế]." | "[1 Chủ nhật] cậu [0 rảnh không]?"

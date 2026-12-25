@@ -1,0 +1,89 @@
+@ day-b21 | 초급 | 일상 | all
+en | At the post office | I [0 want to send] this [1 box] to my friend. | The clerk asks, "What is [0 inside] the [1 box]?" | "Just a [1 sweater]," I [0 answer]. | "[0 How fast] should it [1 arrive]?" | "The [0 cheapest way] is [1 fine]."
+ko | 우체국에서 | 이 [1 상자]를 친구에게 [0 보내고 싶어요]. | 직원이 물어요. “[1 상자] [0 안에] 뭐가 있어요?” | “[1 스웨터]뿐이에요.” 제가 [0 대답해요]. | “[0 얼마나 빨리] [1 도착해야] 해요?” | “[0 제일 싼 걸로] [1 괜찮아요].”
+ja | 郵便局で | この[1 箱]を友達に[0 送りたいです]。 | 係の人が聞きます。「[1 箱]の[0 中]は何ですか」 | 「[1 セーター]だけです」と[0 答えます]。 | 「[0 どのくらい早く][1 届けば]いいですか」 | 「[0 いちばん安いの]で[1 大丈夫です]」
+zh | 在邮局 | 我[0 想把]这个[1 箱子]寄给朋友。 | 职员问：“[1 箱子][0 里面]是什么？” | “只是一件[1 毛衣]。”我[0 回答]。 | “要[0 多快][1 寄到]？” | “[0 最便宜的]就[1 可以]。”
+es | En correos | [0 Quiero enviar] esta [1 caja] a mi amiga. | El empleado pregunta: «¿Qué hay [0 dentro] de la [1 caja]?». | «Solo un [1 jersey]», [0 contesto]. | «¿[0 Con qué rapidez] tiene que [1 llegar]?». | «[0 Lo más barato] me [1 vale]».
+id | Di kantor pos | Aku [0 mau mengirim] [1 kotak] ini ke temanku. | Petugas bertanya, “Apa yang ada [0 di dalam] [1 kotak] ini?” | “Cuma [1 sweter],” [0 jawabku]. | “Harus [1 sampai] [0 secepat apa]?” | “[0 Yang paling murah] saja, [1 tidak apa-apa].”
+vi | Ở bưu điện | Mình [0 muốn gửi] cái [1 hộp] này cho bạn. | Nhân viên hỏi: “[0 Bên trong] [1 hộp] là gì?” | “Chỉ là một cái [1 áo len],” mình [0 trả lời]. | “Cần [1 đến nơi] [0 nhanh cỡ nào]?” | “[0 Loại rẻ nhất] là [1 được] rồi.”
+
+@ day-b22 | 초급 | 일상 | ko
+en | At the hair salon | "[0 How would you like] your [1 hair]?" she asks. | "Just a [1 trim], [0 please]." | "[0 Should I cut] the [1 front] too?" | "A [1 little], but [0 not too short]." | When it is done, I [0 check] the [1 mirror] and smile.
+ko | 미용실에서 | “[1 머리] [0 어떻게 해 드릴까요]?” 선생님이 물어요. | “[1 끝]만 다듬어 [0 주세요].” | “[1 앞머리]도 [0 자를까요]?” | “[1 조금요]. 근데 [0 너무 짧지 않게요].” | 다 끝나고 [1 거울]을 [0 확인하고] 웃어요.
+ja | 美容院で | 「[1 髪]は[0 どうしますか]」と聞かれます。 | 「[1 毛先]を整えて[0 ください]」 | 「[1 前髪]も[0 切りますか]」 | 「[1 少し]。でも[0 短すぎないように]」 | 終わって[1 鏡]を[0 確認して]、にっこりします。
+zh | 在理发店 | “[1 头发][0 想怎么剪]？”她问。 | “[0 请]稍微[1 修一下]。” | “[1 刘海]也[0 要剪吗]？” | “[1 一点点]，但[0 别太短]。” | 剪完后，我[0 照照][1 镜子]，笑了。
+es | En la peluquería | «¿[0 Cómo quieres] el [1 pelo]?», pregunta. | «Solo las [1 puntas], [0 por favor]». | «¿[0 Corto] también el [1 flequillo]?». | «Un [1 poco], pero [0 no demasiado]». | Al terminar, [0 me miro] en el [1 espejo] y sonrío.
+id | Di salon | “[1 Rambutnya] [0 mau diapakan]?” tanyanya. | “[1 Rapikan] ujungnya saja, [0 ya].” | “[1 Poninya] juga [0 dipotong]?” | “[1 Sedikit], tapi [0 jangan terlalu pendek].” | Setelah selesai, aku [0 mengecek] [1 cermin] dan tersenyum.
+vi | Ở tiệm tóc | “[1 Tóc] [0 muốn làm sao đây]?” chị hỏi. | “Chị [1 tỉa] ngọn [0 giúp em] thôi.” | “Có [0 cắt luôn] [1 mái] không?” | “[1 Một chút], nhưng [0 đừng ngắn quá] ạ.” | Xong xuôi, mình [0 soi] [1 gương] rồi mỉm cười.
+
+@ day-b23 | 초급 | 일상 | ja
+en | No money on the card | The [1 gate] [0 does not open] for me. | The screen says my [1 card] [0 is empty]. | I [0 go to] the [1 machine] by the wall. | I [0 put in] a ten thousand [1 won] note. | Now the gate opens, and I [0 catch] my [1 train].
+ko | 카드 잔액 부족 | [1 개찰구]가 [0 안 열려요]. | 화면에 [1 카드]가 [0 비었다고] 나와요. | 벽 옆 [1 기계]로 [0 가요]. | 만 [1 원]짜리를 [0 넣어요]. | 이제 문이 열리고, 저는 [1 전철]을 [0 잡아타요].
+ja | 残高不足 | [1 改札]が[0 開きません]。 | 画面に[1 カード]が[0 空だと]出ます。 | 壁ぎわの[1 機械]に[0 行きます]。 | １万[1 ウォン]札を[0 入れます]。 | これで改札が開き、[1 電車]に[0 間に合います]。
+zh | 卡里没钱了 | [1 闸机][0 不开]。 | 屏幕显示我的[1 卡][0 没钱了]。 | 我[0 走到]墙边的[1 机器]前。 | 我[0 放进]一张一万[1 韩元]的钞票。 | 现在闸门开了，我[0 赶上了][1 地铁]。
+es | Sin saldo en la tarjeta | El [1 torno] [0 no se abre]. | La pantalla dice que mi [1 tarjeta] [0 está vacía]. | [0 Voy a] la [1 máquina] junto a la pared. | [0 Meto] un billete de diez mil [1 wones]. | Ahora el torno se abre y [0 alcanzo] mi [1 tren].
+id | Saldo kartu habis | [1 Palang pintunya] [0 tidak mau terbuka]. | Di layar tertulis [1 kartuku] [0 sudah kosong]. | Aku [0 pergi ke] [1 mesin] di dekat dinding. | Aku [0 memasukkan] uang sepuluh ribu [1 won]. | Sekarang pintunya terbuka, dan aku [0 sempat naik] [1 kereta].
+vi | Thẻ hết tiền | [1 Cửa soát vé] [0 không chịu mở]. | Màn hình báo [1 thẻ] của mình [0 hết tiền]. | Mình [0 đi đến] cái [1 máy] cạnh tường. | Mình [0 nhét vào] tờ mười nghìn [1 won]. | Giờ thì cửa mở và mình [0 kịp lên] [1 tàu].
+
+@ day-b24 | 초급 | 일상 | zh
+en | My tyre went flat | My [1 bike] [0 has a flat] tyre. | I [0 push it] to the [1 repair shop]. | The man finds a small [1 nail] and [0 takes it out]. | "It will [0 take] ten [1 minutes]," he says. | I [0 pay him] and ride [1 home].
+ko | 바퀴에 바람이 빠졌어요 | 제 [1 자전거] 타이어가 [0 펑크 났어요]. | [1 수리점]까지 [0 끌고 가요]. | 아저씨가 작은 [1 못]을 찾아 [0 뽑아요]. | “십 [1 분] [0 걸려요].” 아저씨가 말해요. | [0 돈을 내고] 타고 [1 집]에 가요.
+ja | タイヤの空気が抜けた | [1 自転車]のタイヤが[0 パンクしました]。 | [1 修理屋]まで[0 押して行きます]。 | おじさんが小さな[1 くぎ]を見つけて[0 抜きます]。 | 「１０[1 分][0 かかります]」と言います。 | [0 お金を払って]、乗って[1 家]に帰ります。
+zh | 车胎没气了 | 我的[1 自行车]车胎[0 扎破了]。 | 我[0 推着车]去[1 修车铺]。 | 师傅找到一颗小[1 钉子]，[0 拔了出来]。 | 他说：“[0 要]十[1 分钟]。” | 我[0 付了钱]，骑车[1 回家]。
+es | Se me ha pinchado la rueda | Mi [1 bici] [0 tiene una rueda pinchada]. | [0 La empujo] hasta el [1 taller]. | El señor encuentra un [1 clavo] pequeño y [0 lo saca]. | «[0 Tardará] diez [1 minutos]», dice. | [0 Le pago] y vuelvo a [1 casa] en bici.
+id | Ban saya bocor | Ban [1 sepedaku] [0 bocor]. | Aku [0 menuntunnya] ke [1 bengkel]. | Bapak itu menemukan [1 paku] kecil dan [0 mencabutnya]. | “[0 Butuh] sepuluh [1 menit],” katanya. | Aku [0 membayarnya] lalu bersepeda [1 pulang].
+vi | Xe mình xẹp lốp | [1 Xe đạp] của mình [0 bị thủng lốp]. | Mình [0 dắt xe] đến [1 tiệm sửa]. | Chú thợ tìm thấy một cái [1 đinh] nhỏ rồi [0 nhổ ra]. | “[0 Mất] mười [1 phút],” chú nói. | Mình [0 trả tiền] rồi đạp xe [1 về nhà].
+
+@ day-b25 | 초급 | 일상 | es
+en | At the print shop | I [0 need to print] my [1 report]. | The file is on my [1 phone], so I [0 email it] to the shop. | "[0 Black and white] or [1 colour]?" the man asks. | I want two [1 copies], [0 on both sides]. | He [0 hands me] the warm [1 pages].
+ko | 인쇄소에서 | [1 보고서]를 [0 뽑아야 해요]. | 파일이 [1 휴대폰]에 있어서 가게에 [0 메일로 보내요]. | “[0 흑백이요], [1 컬러요]?” 아저씨가 물어요. | [0 양면으로] 두 [1 부] 주세요. | 아저씨가 따뜻한 [1 종이]를 [0 건네줘요].
+ja | 印刷屋で | [1 レポート]を[0 印刷しないといけません]。 | ファイルは[1 携帯]にあるので、店に[0 メールします]。 | 「[0 白黒]ですか、[1 カラー]ですか」と聞かれます。 | [0 両面で]２[1 部]お願いします。 | おじさんが温かい[1 紙]を[0 渡してくれます]。
+zh | 在打印店 | 我[0 得打印]我的[1 报告]。 | 文件在[1 手机]里，所以我[0 发邮件]给店家。 | 老板问：“[0 黑白]还是[1 彩色]？” | 我要两[1 份]，[0 双面的]。 | 他把热乎乎的[1 纸][0 递给我]。
+es | En la copistería | [0 Tengo que imprimir] mi [1 informe]. | El archivo está en el [1 móvil], así que [0 lo envío por correo] a la tienda. | «¿[0 En blanco y negro] o en [1 color]?», pregunta el señor. | Quiero dos [1 copias] [0 a doble cara]. | Él [0 me entrega] las [1 hojas] calientes.
+id | Di tempat cetak | Aku [0 harus mencetak] [1 laporanku]. | Filenya ada di [1 ponsel], jadi aku [0 mengirimnya lewat email] ke toko. | “[0 Hitam putih] atau [1 berwarna]?” tanya abangnya. | Aku minta dua [1 rangkap], [0 bolak-balik]. | Dia [0 menyerahkan] [1 kertas] yang masih hangat.
+vi | Ở tiệm in | Mình [0 cần in] bản [1 báo cáo]. | Tệp nằm trong [1 điện thoại] nên mình [0 gửi email] cho tiệm. | Chú hỏi: “[0 Đen trắng] hay in [1 màu]?” | Mình lấy hai [1 bản], [0 in hai mặt]. | Chú [0 đưa cho mình] xấp [1 giấy] còn ấm.
+
+@ day-b26 | 초급 | 일상 | id
+en | First day at the gym | I [0 sign up] at the [1 gym] near my office. | A trainer [0 shows me] the [1 lockers]. | "[0 Wipe down] the [1 machine] after you use it." | I [0 try] the running [1 machine] first. | After five [1 minutes], I [0 am already tired].
+ko | 헬스장 첫날 | 회사 근처 [1 헬스장]에 [0 등록해요]. | 트레이너가 [1 사물함]을 [0 알려 줘요]. | “[1 기구]는 쓰고 나서 [0 닦아 주세요].” | 먼저 [1 러닝머신]을 [0 해 봐요]. | 오 [1 분] 만에 [0 벌써 지쳐요].
+ja | ジム初日 | 会社の近くの[1 ジム]に[0 入会します]。 | トレーナーが[1 ロッカー]を[0 案内してくれます]。 | 「[1 器具]は使ったあと[0 拭いてください]」 | まず[1 ランニングマシン]を[0 試します]。 | ５[1 分]で[0 もう疲れます]。
+zh | 健身房第一天 | 我在公司附近的[1 健身房][0 报了名]。 | 教练[0 带我看][1 储物柜]。 | “[1 器械]用完请[0 擦干净]。” | 我先[0 试试][1 跑步机]。 | 才五[1 分钟]，我[0 就累了]。
+es | Primer día en el gimnasio | [0 Me apunto] al [1 gimnasio] cerca de la oficina. | Un monitor [0 me enseña] las [1 taquillas]. | «[0 Limpia] la [1 máquina] después de usarla». | Primero [0 pruebo] la [1 cinta] de correr. | A los cinco [1 minutos] [0 ya estoy cansado].
+id | Hari pertama di gym | Aku [0 mendaftar] di [1 gym] dekat kantor. | Seorang pelatih [0 menunjukkan] [1 loker] kepadaku. | “[0 Lap] [1 alatnya] setelah dipakai.” | Pertama aku [0 mencoba] [1 treadmill]. | Baru lima [1 menit], aku [0 sudah capek].
+vi | Ngày đầu đi tập | Mình [0 đăng ký] ở [1 phòng tập] gần công ty. | Huấn luyện viên [0 chỉ cho mình] [1 tủ đồ]. | “Dùng [1 máy] xong nhớ [0 lau sạch] nhé.” | Trước tiên mình [0 thử] [1 máy chạy bộ]. | Mới năm [1 phút] mà mình [0 đã mệt].
+
+@ day-b27 | 초급 | 일상 | vi
+en | At the laundromat | My [1 washer] at home [0 is broken]. | So I [0 take my clothes] to the [1 laundromat]. | I [0 choose] warm [1 water] and press start. | A woman tells me the [1 dryer] [0 takes coins]. | While I [0 wait], I read a [1 comic book].
+ko | 빨래방에서 | 집 [1 세탁기]가 [0 고장 났어요]. | 그래서 [1 빨래방]에 [0 옷을 가져가요]. | 따뜻한 [1 물]을 [0 고르고] 시작을 눌러요. | 어떤 분이 [1 건조기]는 [0 동전을 넣는다고] 알려 줘요. | [0 기다리는] 동안 [1 만화책]을 읽어요.
+ja | コインランドリーで | 家の[1 洗濯機]が[0 壊れました]。 | それで[1 コインランドリー]に[0 服を持っていきます]。 | 温かい[1 お湯]を[0 選んで]スタートを押します。 | ある人が[1 乾燥機]は[0 小銭を使う]と教えてくれます。 | [0 待つ]間、[1 漫画]を読みます。
+zh | 在洗衣店 | 家里的[1 洗衣机][0 坏了]。 | 于是我[0 把衣服拿]去[1 自助洗衣店]。 | 我[0 选了]温[1 水]，按下开始。 | 一位阿姨告诉我[1 烘干机][0 要投硬币]。 | [0 等的时候]，我看[1 漫画]。
+es | En la lavandería | La [1 lavadora] de casa [0 está rota]. | Así que [0 llevo la ropa] a la [1 lavandería]. | [0 Elijo] [1 agua] templada y pulso el botón. | Una señora me dice que la [1 secadora] [0 va con monedas]. | Mientras [0 espero], leo un [1 cómic].
+id | Di penatu koin | [1 Mesin cuci] di rumah [0 rusak]. | Jadi aku [0 membawa bajuku] ke [1 penatu koin]. | Aku [0 memilih] [1 air] hangat lalu menekan tombol mulai. | Seorang ibu memberi tahu bahwa [1 pengeringnya] [0 pakai koin]. | Sambil [0 menunggu], aku membaca [1 komik].
+vi | Ở tiệm giặt tự động | [1 Máy giặt] ở nhà [0 bị hỏng]. | Thế là mình [0 mang quần áo] ra [1 tiệm giặt]. | Mình [0 chọn] [1 nước] ấm rồi bấm nút bắt đầu. | Một cô bảo [1 máy sấy] [0 dùng xu]. | Trong lúc [0 chờ], mình đọc [1 truyện tranh].
+
+@ day-b28 | 초급 | 일상 | en
+en | The ATM kept my card | The [1 machine] [0 keeps my card]. | I [0 press] every [1 button], but nothing happens. | I [0 call the number] on the [1 screen]. | "[0 Stay there]. A [1 worker] is coming." | She opens it and [0 gives back] my [1 card].
+ko | 카드를 삼킨 기계 | [1 기계]가 [0 제 카드를 안 내놔요]. | 모든 [1 버튼]을 [0 눌러도] 소용없어요. | [1 화면]에 있는 [0 번호로 전화해요]. | “[0 거기 계세요]. [1 직원]이 갑니다.” | 직원이 열고 제 [1 카드]를 [0 돌려줘요].
+ja | 出てこないカード | [1 機械]から[0 カードが出てきません]。 | どの[1 ボタン]を[0 押しても]だめです。 | [1 画面]の[0 番号に電話します]。 | 「[0 そこでお待ちください]。[1 係員]が行きます」 | 係の人が開けて、[1 カード]を[0 返してくれます]。
+zh | 被吞掉的卡 | [1 机器][0 吞了我的卡]。 | 我把每个[1 按钮]都[0 按了]，还是没用。 | 我[0 打了]那个[1 屏幕]上的电话。 | “[0 请在原地等]，[1 工作人员]马上到。” | 她打开机器，把[1 卡][0 还给了我]。
+es | El cajero se quedó mi tarjeta | El [1 cajero] [0 se queda con mi tarjeta]. | [0 Pulso] todos los [1 botones], pero no pasa nada. | [0 Llamo al número] de la [1 pantalla]. | «[0 Quédese ahí]. Ya va un [1 empleado]». | Ella lo abre y [0 me devuelve] la [1 tarjeta].
+id | Kartu tertelan ATM | [1 Mesinnya] [0 menahan kartuku]. | Aku [0 memencet] semua [1 tombol], tetapi tidak terjadi apa-apa. | Aku [0 menelepon nomor] di [1 layar]. | “[0 Tunggu di situ]. [1 Petugas] segera datang.” | Dia membukanya dan [0 mengembalikan] [1 kartuku].
+vi | Máy nuốt thẻ | [1 Máy] [0 giữ luôn thẻ của mình]. | Mình [0 bấm] đủ mọi [1 nút] mà chẳng ăn thua. | Mình [0 gọi số] ghi trên [1 màn hình]. | “[0 Chị đứng đợi đó]. [1 Nhân viên] đang tới.” | Cô ấy mở máy rồi [0 trả lại] [1 thẻ] cho mình.
+
+@ day-b29 | 초급 | 일상 | all
+en | A library card | I [0 would like to] borrow some [1 books]. | "Do you have a [1 card]?" [0 Not yet]. | I [0 fill out] a short [1 form]. | You can take five books [0 for two] [1 weeks]. | I [0 walk out] with a heavy [1 bag].
+ko | 도서관 카드 | [1 책]을 좀 [0 빌리고 싶어요]. | “[1 카드] 있으세요?” “[0 아직 없어요].” | 짧은 [1 신청서]를 [0 작성해요]. | 다섯 권을 두 [1 주] [0 동안] 빌릴 수 있어요. | 무거운 [1 가방]을 들고 [0 걸어 나와요].
+ja | 図書館カード | [1 本]を[0 借りたいです]。 | 「[1 カード]はお持ちですか」「[0 まだです]」 | 短い[1 申込書]に[0 記入します]。 | ５冊を２[1 週間][0 借りられます]。 | 重い[1 かばん]を持って[0 出ます]。
+zh | 借书证 | 我[0 想借]几本[1 书]。 | “您有[1 证]吗？”“[0 还没有]。” | 我[0 填了]一张短短的[1 表]。 | 可以借五本，[0 借期]两[1 周]。 | 我拎着沉甸甸的[1 包][0 走了出去]。
+es | El carné de la biblioteca | [0 Me gustaría] sacar unos [1 libros]. | «¿Tiene [1 carné]?». «[0 Todavía no]». | [0 Relleno] un [1 impreso] corto. | Se pueden sacar cinco libros [0 durante] dos [1 semanas]. | [0 Salgo] con la [1 bolsa] muy pesada.
+id | Kartu perpustakaan | Aku [0 ingin] meminjam beberapa [1 buku]. | “Sudah punya [1 kartu]?” “[0 Belum].” | Aku [0 mengisi] [1 formulir] singkat. | Boleh pinjam lima buku [0 selama] dua [1 minggu]. | Aku [0 berjalan keluar] membawa [1 tas] yang berat.
+vi | Thẻ thư viện | Mình [0 muốn] mượn vài cuốn [1 sách]. | “Bạn có [1 thẻ] chưa?” “[0 Chưa ạ].” | Mình [0 điền] một tờ [1 phiếu] ngắn. | Được mượn năm cuốn [0 trong] hai [1 tuần]. | Mình [0 bước ra] với cái [1 túi] nặng trĩu.
+
+@ day-b30 | 초급 | 일상 | all
+en | Which bus stop? | [0 Excuse me], does this bus go to the [1 market]? | The [1 driver] says, "Yes, [0 get on]." | "[0 Please tell me] when to [1 get off]." | "It is the [0 fifth] [1 stop]." | He calls out, and I [0 press] the [1 bell].
+ko | 어느 정류장? | [0 실례합니다], 이 버스 [1 시장] 가요? | [1 기사님]이 말해요. “네, [0 타세요].” | “[1 내릴] 때 [0 알려 주세요].” | “[0 다섯 번째] [1 정류장]이에요.” | 기사님이 알려 주고, 저는 [1 벨]을 [0 눌러요].
+ja | どのバス停？ | [0 すみません]、このバスは[1 市場]に行きますか。 | [1 運転手]さんが「はい、[0 乗ってください]」と言います。 | 「[1 降りる]ところを[0 教えてください]」 | 「[0 五つ目の][1 停留所]です」 | 声をかけてもらい、[1 ブザー]を[0 押します]。
+zh | 哪一站下？ | [0 请问]，这车去[1 市场]吗？ | [1 司机]说：“去，[0 上来吧]。” | “到了该[1 下车]时[0 请告诉我]。” | “是[0 第五][1 站]。” | 他喊了一声，我[0 按下][1 铃]。
+es | ¿En qué parada? | [0 Perdone], ¿este autobús va al [1 mercado]? | El [1 conductor] dice: «Sí, [0 suba]». | «[0 Avíseme] cuándo tengo que [1 bajar]». | «Es la [0 quinta] [1 parada]». | Él me avisa y yo [0 toco] el [1 timbre].
+id | Turun di mana? | [0 Permisi], bus ini ke [1 pasar] tidak? | [1 Sopirnya] bilang, “Iya, [0 naik saja].” | “[0 Tolong beri tahu saya] kapan harus [1 turun].” | “Di [1 halte] [0 kelima].” | Dia memanggil, dan aku [0 memencet] [1 bel].
+vi | Xuống trạm nào? | [0 Cho hỏi], xe này có đi [1 chợ] không ạ? | [1 Bác tài] bảo: “Có, [0 lên đi].” | “Tới chỗ [1 xuống] bác [0 nhắc cháu] nhé.” | “[1 Trạm] [0 thứ năm].” | Bác gọi một tiếng, mình [0 bấm] [1 chuông].

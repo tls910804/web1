@@ -1,0 +1,89 @@
+@ feel-b11 | 초급 | 감정 | all
+en | Note on the fridge | Dear [1 roommate], [0 I am sorry] about last night. | [0 I was in a bad mood] because of [1 work]. | I [1 said] [0 something mean] about your guitar. | [0 The truth is], you play [1 quite well]. | There is [1 cake] inside, [0 so please forgive me].
+ko | 냉장고에 붙인 쪽지 | [1 룸메이트]에게, 어젯밤 일은 [0 미안해]. | [1 회사] 일 때문에 [0 기분이 안 좋았어]. | 네 기타에 대해 [0 심한 말]을 [1 해 버렸어]. | [0 사실은] 너 [1 꽤 잘] 쳐. | 안에 [1 케이크] 있으니까 [0 제발 용서해 줘].
+ja | 冷蔵庫のメモ | [1 ルームメイト]へ、ゆうべは[0 ごめんなさい]。 | [1 仕事]のせいで[0 機嫌が悪かった]んです。 | あなたのギターに[0 ひどいこと]を[1 言いました]。 | [0 本当は]、[1 なかなか上手]です。 | 中に[1 ケーキ]があるので、[0 どうか許してください]。
+zh | 冰箱上的字条 | [1 室友]，昨晚的事[0 对不起]。 | 我因为[1 工作][0 心情不好]。 | 我对你的吉他[1 说]了[0 难听的话]。 | [0 其实]你弹得[1 挺好的]。 | 里面有[1 蛋糕]，[0 请原谅我吧]。
+es | Nota en la nevera | Querida [1 compañera de piso]: [0 siento mucho] lo de anoche. | [0 Estaba de mal humor] por culpa del [1 trabajo]. | [1 Dije] [0 una cosa muy fea] sobre tu guitarra. | [0 La verdad es que] tocas [1 bastante bien]. | Dentro hay [1 tarta], [0 así que perdóname].
+id | Pesan di kulkas | Untuk [1 teman sekamarku], [0 maaf ya] soal tadi malam. | [0 Suasana hatiku buruk] gara-gara [1 pekerjaan]. | Aku [1 mengatakan] [0 hal yang jahat] tentang gitarmu. | [0 Sebenarnya] mainmu [1 cukup bagus]. | Di dalam ada [1 kue], [0 jadi tolong maafkan aku].
+vi | Mảnh giấy trên tủ lạnh | Gửi [1 bạn cùng phòng], tối qua [0 cho mình xin lỗi]. | [0 Mình đang bực bội] vì [1 công việc]. | Mình đã [1 nói] [0 lời khó nghe] về cây đàn của bạn. | [0 Thật ra] bạn chơi [1 khá hay]. | Trong tủ có [1 bánh kem], [0 tha cho mình nhé].
+
+@ feel-b12 | 초급 | 감정 | en
+en | Did you miss me | “I'm [1 home]! [0 Did you miss me]?” | “Me? [0 Not at all]. I was [1 busy].” | “Then why is my [1 sweater] [0 on your pillow]?” | “It was [1 cold], [0 that's all].” | “[0 I missed you too],” she said and [1 hugged] the dog.
+ko | 보고 싶었어? | “나 [1 왔어]! [0 나 보고 싶었어]?” | “내가? [0 전혀]. 나 [1 바빴어].” | “그럼 내 [1 스웨터]가 왜 [0 네 베개 위에] 있어?” | “[1 추웠어], [0 그냥 그거야].” | 그녀는 “[0 나도 보고 싶었어]”라며 강아지를 [1 안았어요].
+ja | 会いたかった？ | 「[1 ただいま]！[0 会いたかった]？」 | 「私が？[0 全然]。[1 忙しかった]し」 | 「じゃあ、どうして私の[1 セーター]が[0 枕の上にあるの]？」 | 「[1 寒かった]の。[0 それだけ]」 | 「[0 私も会いたかったよ]」と彼女は犬を[1 抱きしめました]。
+zh | 想我了吗 | “我[1 回来]啦！[0 想我了吗]？” | “我？[0 一点也没有]。我很[1 忙]。” | “那我的[1 毛衣]怎么[0 在你枕头上]？” | “天[1 冷]，[0 仅此而已]。” | “[0 我也想你]。”她说着[1 抱住]了小狗。
+es | ¿Me echaste de menos? | «¡Ya estoy en [1 casa]! ¿[0 Me has echado de menos]?». | «¿Yo? [0 Para nada]. He estado [1 liada]». | «¿Y por qué está mi [1 jersey] [0 en tu almohada]?». | «Hacía [1 frío], [0 eso es todo]». | «[0 Yo también te he echado de menos]», dijo, y [1 abrazó] al perro.
+id | Kangen tidak? | “Aku [1 pulang]! [0 Kamu kangen aku tidak]?” | “Aku? [0 Sama sekali tidak]. Aku [1 sibuk].” | “Terus kenapa [1 sweterku] ada [0 di atas bantalmu]?” | “[1 Dingin], [0 cuma itu].” | “[0 Aku juga kangen],” katanya sambil [1 memeluk] anjing.
+vi | Có nhớ mình không? | “Mình [1 về] rồi! [0 Có nhớ mình không]?” | “Mình á? [0 Chẳng nhớ tí nào]. Mình [1 bận] lắm.” | “Thế sao [1 áo len] của mình lại [0 nằm trên gối bạn]?” | “Trời [1 lạnh], [0 chỉ thế thôi].” | “[0 Mình cũng nhớ bạn],” cô ấy nói rồi [1 ôm] con chó.
+
+@ feel-b13 | 초급 | 감정 | ja
+en | Five stars | [0 Review of] a small [1 public bath] near my house. | I came here [0 feeling very] [1 tired] of everything. | The water was [1 hot] and [0 nobody talked to me]. | [0 I almost] fell [1 asleep] like a baby. | Five stars, but [0 please don't tell] [1 anyone].
+ko | 별점 다섯 개 | 우리 집 근처 작은 [1 목욕탕] [0 이용 후기]입니다. | 모든 게 [1 지긋지긋한] [0 기분으로 왔어요]. | 물은 [1 뜨겁고] [0 아무도 말을 안 걸었어요]. | 아기처럼 [1 잠들] [0 뻔했어요]. | 별 다섯 개, 하지만 [1 아무한테도] [0 말하지 마세요].
+ja | 星五つ | 家の近くの小さな[1 銭湯]の[0 感想です]。 | 何もかもに[1 疲れた][0 気分で来ました]。 | お湯は[1 熱く]て、[0 だれも話しかけてきません]。 | 赤ちゃんみたいに[1 眠って][0 しまいそうでした]。 | 星五つ。でも[1 だれにも][0 言わないでください]。
+zh | 五星好评 | [0 这是一条关于]我家附近小[1 澡堂]的评价。 | 我来的时候[0 对什么都]很[1 厌倦]。 | 水很[1 烫]，而且[0 没人跟我说话]。 | 我[0 差点]像婴儿一样[1 睡着]。 | 给五星，但[0 请别告诉][1 任何人]。
+es | Cinco estrellas | [0 Reseña de] unos pequeños [1 baños públicos] cerca de mi casa. | Llegué [0 sintiéndome muy] [1 harta] de todo. | El agua estaba [1 caliente] y [0 nadie me habló]. | [0 Casi] me quedo [1 dormida] como un bebé. | Cinco estrellas, pero [0 por favor, no se lo digas] [1 a nadie].
+id | Bintang lima | [0 Ulasan tentang] [1 pemandian umum] kecil dekat rumahku. | Aku datang [0 dengan perasaan sangat] [1 jenuh] pada semuanya. | Airnya [1 panas] dan [0 tak ada yang mengajakku bicara]. | Aku [0 hampir] [1 tertidur] seperti bayi. | Bintang lima, tapi [0 tolong jangan beri tahu] [1 siapa pun].
+vi | Năm sao | [0 Đánh giá về] một [1 nhà tắm công cộng] nhỏ gần nhà. | Mình đến đây [0 trong tâm trạng vô cùng] [1 chán] mọi thứ. | Nước [1 nóng] và [0 chẳng ai bắt chuyện với mình]. | Mình [0 suýt nữa] [1 ngủ quên] như em bé. | Năm sao, nhưng [0 xin đừng nói cho] [1 ai biết].
+
+@ feel-b14 | 초급 | 감정 | es
+en | The barking dog | A big [1 dog] lives [0 on the corner]. | Every day [0 I was afraid to] [1 pass] that gate. | Today the gate [0 was wide] [1 open]. | The dog ran to me and [0 lay on its] [1 back]. | [0 All he wanted was] a belly [1 rub].
+ko | 짖는 개 | [0 골목 모퉁이에] 큰 [1 개]가 살아요. | 저는 날마다 그 대문 앞을 [1 지나가기가] [0 무서웠어요]. | 오늘은 대문이 [0 활짝] [1 열려 있었어요]. | 개가 달려오더니 [1 배]를 보이며 [0 발랑 누웠어요]. | [0 녀석이 바란 건] 배를 [1 긁어 주는] 것뿐이었어요.
+ja | ほえる犬 | [0 通りの角に]大きな[1 犬]がいます。 | 毎日、その門の前を[1 通る]のが[0 怖かったです]。 | 今日は門が[0 大きく][1 開いていました]。 | 犬は走ってきて、[0 ごろんと][1 あおむけになりました]。 | [0 その子の望みは]、おなかを[1 なでて]もらうことだけでした。
+zh | 爱叫的狗 | [0 街角那家]养着一条大[1 狗]。 | 每天[1 经过]那扇门，我[0 都很害怕]。 | 今天大门[0 敞开着][1 没关]。 | 狗朝我跑来，然后[0 四脚朝天][1 躺下]了。 | [0 它只不过想要]有人给它[1 挠挠]肚子。
+es | El perro que ladra | [0 En la esquina] vive un [1 perro] enorme. | Cada día [0 me daba miedo] [1 pasar] por esa verja. | Hoy la verja [0 estaba de par en] [1 par]. | El perro corrió hacia mí y [0 se puso panza] [1 arriba]. | [0 Solo quería que] le [1 rascaran] la barriga.
+id | Anjing yang menggonggong | [0 Di pojok jalan] tinggal seekor [1 anjing] besar. | Setiap hari [0 aku takut] [1 melewati] pagar itu. | Hari ini pagarnya [0 terbuka] [1 lebar]. | Anjing itu berlari ke arahku lalu [0 berbaring] [1 telentang]. | [0 Dia cuma ingin] perutnya [1 digaruk].
+vi | Con chó hay sủa | [0 Ở góc phố] có một con [1 chó] to. | Ngày nào [0 mình cũng sợ] khi [1 đi ngang] cái cổng ấy. | Hôm nay cổng [0 lại mở] [1 toang]. | Con chó chạy đến rồi [0 nằm ngửa] [1 phơi bụng]. | [0 Nó chỉ muốn] được [1 gãi] bụng thôi.
+
+@ feel-b15 | 초급 | 감정 | all
+en | A letter to my bed | Dear bed, [0 I miss you] [1 very much]. | I am at [1 work] and [0 it is only] two o'clock. | This morning I left you [0 without saying] [1 goodbye]. | You are [1 warm], and my chair is [0 nothing like you]. | [0 Wait for me]; I will be [1 early].
+ko | 침대에게 쓰는 편지 | 침대야, [1 너무] [0 보고 싶어]. | 나는 [1 회사]에 있는데 [0 이제 겨우] 두 시야. | 오늘 아침엔 [1 작별 인사]도 [0 못 하고] 나왔어. | 너는 [1 따뜻한데] 내 의자는 [0 너랑 완전 달라]. | [0 기다려 줘], [1 일찍] 갈게.
+ja | ベッドへの手紙 | ベッドへ、[1 とても][0 会いたいです]。 | 私は[1 会社]にいて、[0 まだやっと]二時です。 | 今朝は[1 さよなら]も[0 言わずに]出てきました。 | あなたは[1 あたたかい]のに、椅子は[0 あなたとは大違いです]。 | [0 待っていてね]、[1 早く]帰ります。
+zh | 写给我的床 | 亲爱的床，我[1 非常][0 想你]。 | 我在[1 公司]，现在[0 才刚到]两点。 | 今天早上我[0 没说]一声[1 再见]就走了。 | 你那么[1 暖和]，我的椅子[0 跟你根本没法比]。 | [0 等着我]，我会[1 早点]回去。
+es | Carta a mi cama | Querida cama: [0 te echo de menos] [1 muchísimo]. | Estoy en el [1 trabajo] y [0 solo son] las dos. | Esta mañana me fui [0 sin decirte] [1 adiós]. | Tú eres [1 calentita] y mi silla [0 no se te parece en nada]. | [0 Espérame]; llegaré [1 pronto].
+id | Surat untuk kasurku | Kasurku sayang, [0 aku kangen kamu] [1 sekali]. | Aku di [1 kantor] dan [0 baru juga] jam dua. | Tadi pagi aku pergi [0 tanpa bilang] [1 selamat tinggal]. | Kamu [1 hangat], sedangkan kursiku [0 beda jauh denganmu]. | [0 Tunggu aku ya]; aku akan pulang [1 cepat].
+vi | Thư gửi chiếc giường | Giường yêu dấu, mình [0 nhớ bạn] [1 lắm]. | Mình đang ở [1 công ty] mà [0 mới có] hai giờ. | Sáng nay mình đi mà [0 không kịp nói] lời [1 tạm biệt]. | Bạn thì [1 ấm], còn cái ghế của mình [0 chẳng giống bạn tí nào]. | [0 Đợi mình nhé], mình sẽ về [1 sớm].
+
+@ feel-b16 | 초급 | 감정 | id
+en | The blackout party | [0 The lights went out] in the whole [1 building]. | [0 I was a little] [1 scared] in my dark room. | Then I [1 heard] people [0 laughing in the hall]. | Someone brought [1 candles], and someone [0 brought out snacks]. | When the lights came back, [0 we all felt] [1 sorry].
+ko | 정전 파티 | [1 건물] 전체에 [0 불이 나갔어요]. | 깜깜한 방에서 [0 조금] [1 무서웠어요]. | 그런데 [0 복도에서 웃는] 소리가 [1 들렸어요]. | 누구는 [1 초]를 가져오고 누구는 [0 과자를 꺼냈어요]. | 불이 다시 들어오자 [0 우리 모두] [1 아쉬워했어요].
+ja | 停電パーティー | [1 建物]じゅうの[0 電気が消えました]。 | 暗い部屋で[0 少し][1 怖かったです]。 | すると[0 廊下で笑う]声が[1 聞こえました]。 | だれかが[1 ろうそく]を持ってきて、だれかが[0 お菓子を出しました]。 | 電気が戻ると、[0 みんな]ちょっと[1 残念がりました]。
+zh | 停电派对 | 整栋[1 楼]都[0 停电了]。 | 在黑漆漆的房间里，我[0 有点][1 害怕]。 | 这时我[1 听见][0 楼道里有人在笑]。 | 有人拿来了[1 蜡烛]，有人[0 拿出了零食]。 | 灯一亮，[0 我们大家都]觉得[1 可惜]。
+es | La fiesta del apagón | [0 Se fue la luz] en todo el [1 edificio]. | Me dio [0 un poco de] [1 miedo] en mi cuarto a oscuras. | Entonces [1 oí] a gente [0 riéndose en el pasillo]. | Alguien trajo [1 velas] y alguien [0 sacó algo de picar]. | Cuando volvió la luz, [0 a todos nos dio] [1 pena].
+id | Pesta mati lampu | [0 Listrik padam] di seluruh [1 gedung]. | Di kamar yang gelap, [0 aku agak] [1 takut]. | Lalu aku [1 mendengar] orang-orang [0 tertawa di lorong]. | Ada yang membawa [1 lilin], ada yang [0 mengeluarkan camilan]. | Saat lampu menyala lagi, [0 kami semua merasa] [1 sayang sekali].
+vi | Bữa tiệc mất điện | Cả [1 tòa nhà] [0 bị mất điện]. | Trong căn phòng tối, [0 mình hơi] [1 sợ]. | Rồi mình [1 nghe thấy] tiếng người [0 cười ngoài hành lang]. | Người thì mang [1 nến], người thì [0 đem đồ ăn vặt ra]. | Lúc có điện lại, [0 ai cũng thấy] [1 tiếc].
+
+@ feel-b17 | 초급 | 감정 | zh
+en | Notice from a proud father | [0 Dear neighbors], my [1 daughter] can now ride a [2 bicycle]. | [0 She did it] yesterday at [1 five]. | [0 I am not] [1 crying]; it is the wind. | Please [0 watch out for] her near the [1 gate]. | She [1 knows how to] go, [0 but not how to stop].
+ko | 자랑스러운 아빠의 알림 | [0 이웃 여러분], 우리 [1 딸]이 이제 [2 자전거]를 탑니다. | 어제 [1 5시]에 [0 드디어 해냈어요]. | 저 [1 우는] 거 [0 아닙니다], 바람 때문이에요. | [1 대문] 근처에서는 [0 조심해 주세요]. | 아이는 [1 가는] 법은 알지만 [0 멈추는 법은 몰라요].
+ja | 親ばかからのお知らせ | [0 ご近所の皆さん]、うちの[1 娘]が[2 自転車]に乗れるようになりました。 | きのうの[1 五時]に[0 ついにできました]。 | [1 泣いて]いる[0 わけではありません]、風のせいです。 | [1 門]の近くでは[0 気をつけてください]。 | [1 進み方]は知っていますが、[0 止まり方は知りません]。
+zh | 一位骄傲爸爸的通知 | [0 各位邻居]，我[1 女儿]会骑[2 自行车]了。 | 昨天[1 五点]，[0 她终于做到了]。 | 我[0 不是在][1 哭]，是风吹的。 | 在[1 大门]附近请[0 多留神]。 | 她[1 会]往前骑，[0 可是还不会停]。
+es | Aviso de un padre orgulloso | [0 Queridos vecinos]: mi [1 hija] ya monta en [2 bici]. | [0 Lo consiguió] ayer a las [1 cinco]. | [0 No estoy] [1 llorando]; es el viento. | Por favor, [0 tengan cuidado] cerca del [1 portón]. | Ella [1 sabe] avanzar, [0 pero todavía no frenar].
+id | Pengumuman dari ayah yang bangga | [0 Para tetangga sekalian], [1 putri] saya sekarang bisa naik [2 sepeda]. | [0 Dia berhasil] kemarin jam [1 lima]. | Saya [0 bukan sedang] [1 menangis], ini gara-gara angin. | Mohon [0 berhati-hati] di dekat [1 gerbang]. | Dia [1 tahu cara] jalan, [0 tapi belum tahu cara berhenti].
+vi | Thông báo của ông bố tự hào | [0 Kính gửi bà con hàng xóm], [1 con gái] tôi đã biết đi [2 xe đạp]. | [0 Cháu làm được rồi] vào lúc [1 năm giờ] hôm qua. | Tôi [0 không phải đang] [1 khóc], tại gió đấy. | Đi gần [1 cổng] xin [0 để ý giúp]. | Cháu [1 biết] chạy, [0 nhưng chưa biết dừng].
+
+@ feel-b18 | 초급 | 감정 | vi
+en | My mother's messages | Mom: [0 Have you eaten]? [1 Answer] me. | Me: [0 Yes, I have]. I had [1 bread]. | Mom: Bread [0 is not a] [1 meal]. | Me: [0 I'm fine], [1 really]. | Mom: I'm at your door with [1 soup]. [0 Open up].
+ko | 엄마의 메시지 | 엄마: [0 밥 먹었니]? [1 대답해]. | 나: [0 응, 먹었어]. [1 빵] 먹었어. | 엄마: 빵은 [1 끼니]가 [0 아니야]. | 나: [1 진짜] [0 괜찮아]. | 엄마: [1 국] 들고 문 앞이다. [0 문 열어].
+ja | 母からのメッセージ | 母「[0 ご飯は食べた]？[1 返事して]」 | 私「[0 うん、食べた]。[1 パン]をね」 | 母「パンは[1 食事]じゃ[0 ありません]」 | 私「[1 本当に][0 大丈夫だから]」 | 母「[1 スープ]を持ってドアの前にいます。[0 開けて]」
+zh | 妈妈发来的消息 | 妈妈：[0 吃饭了吗]？[1 回话]。 | 我：[0 吃过了]，吃的[1 面包]。 | 妈妈：面包[0 不算][1 一顿饭]。 | 我：[1 真的][0 没事啦]。 | 妈妈：我端着[1 汤]在你门口，[0 快开门]。
+es | Los mensajes de mamá | Mamá: ¿[0 Has comido ya]? [1 Contesta]. | Yo: [0 Sí, he comido]. He tomado [1 pan]. | Mamá: El pan [0 no es una] [1 comida]. | Yo: [0 Estoy bien], [1 de verdad]. | Mamá: Estoy en tu puerta con [1 sopa]. [0 Abre].
+id | Pesan dari Ibu | Ibu: [0 Sudah makan belum]? [1 Jawab]. | Aku: [0 Sudah, Bu]. Makan [1 roti]. | Ibu: Roti itu [0 bukan] [1 makan] namanya. | Aku: [1 Sungguh], [0 aku baik-baik saja]. | Ibu: Ibu di depan pintu bawa [1 sup]. [0 Buka].
+vi | Tin nhắn của mẹ | Mẹ: [0 Con ăn cơm chưa]? [1 Trả lời] mẹ. | Mình: [0 Con ăn rồi]. Con ăn [1 bánh mì]. | Mẹ: Bánh mì [0 không tính là] [1 bữa cơm]. | Mình: Con [0 ổn mà], [1 thật đấy]. | Mẹ: Mẹ đang ở trước cửa, mang [1 canh]. [0 Mở ra].
+
+@ feel-b19 | 초급 | 감정 | all
+en | I hate Mondays | [0 I really hate] Mondays, and [1 today] is one. | My [1 sock] [0 has a hole in it]. | The train [0 was late], and it [1 rained]. | Then a child on the train [0 waved at me] [1 shyly]. | Fine, this [1 Monday] [0 is not so bad].
+ko | 월요일은 싫어 | 저는 월요일이 [0 정말 싫은데] [1 오늘]이 그날이에요. | [1 양말]에 [0 구멍이 났어요]. | 전철은 [0 늦게 왔고] 비까지 [1 왔어요]. | 그런데 전철에서 어떤 아이가 [1 수줍게] [0 손을 흔들었어요]. | 좋아요, 이번 [1 월요일]은 [0 그렇게 나쁘진 않네요].
+ja | 月曜日は苦手 | 月曜日が[0 大嫌いなのに]、[1 今日]は月曜日です。 | [1 靴下]に[0 穴があいています]。 | 電車は[0 遅れるし]、[1 雨]まで降りました。 | すると電車で、小さな子が[1 恥ずかしそうに][0 手を振ってくれました]。 | まあ、今週の[1 月曜日]は[0 そんなに悪くないです]。
+zh | 讨厌的星期一 | 我[0 最讨厌]星期一了，[1 今天]偏偏就是。 | 我的[1 袜子][0 破了个洞]。 | 地铁[0 晚点了]，还[1 下雨]。 | 后来车上一个小朋友[1 害羞地][0 朝我挥手]。 | 好吧，这个[1 星期一][0 还不算太糟]。
+es | Odio los lunes | [0 Odio con toda mi alma] los lunes, y [1 hoy] es uno. | Mi [1 calcetín] [0 tiene un agujero]. | El tren [0 llegó tarde] y encima [1 llovió]. | Entonces un niño del tren [0 me saludó con la mano] [1 tímidamente]. | Vale, este [1 lunes] [0 no está tan mal].
+id | Benci hari Senin | [0 Aku benci sekali] hari Senin, dan [1 hari ini] hari Senin. | [1 Kaus kakiku] [0 bolong]. | Keretanya [0 datang terlambat], [1 hujan] pula. | Lalu seorang anak di kereta [0 melambaikan tangan kepadaku] [1 malu-malu]. | Baiklah, [1 Senin] kali ini [0 tidak terlalu buruk].
+vi | Ghét thứ Hai | Mình [0 ghét cay ghét đắng] thứ Hai, mà [1 hôm nay] đúng thứ Hai. | [1 Tất] của mình [0 bị thủng một lỗ]. | Tàu [0 đến muộn], trời lại [1 mưa]. | Thế rồi một em bé trên tàu [1 bẽn lẽn] [0 vẫy tay chào mình]. | Thôi được, [1 thứ Hai] này [0 cũng không tệ lắm].
+
+@ feel-b20 | 초급 | 감정 | ko
+en | The last day of summer | [0 This is the] last [1 warm] evening. | [0 We sit] by the river and eat [1 watermelon]. | My friend [0 moves away] [1 tomorrow]. | [0 Neither of us] [1 talks] about it. | We just [1 count] the lights [0 one by one].
+ko | 여름의 마지막 날 | [1 따뜻한] 저녁은 [0 오늘이 마지막이에요]. | 우리는 강가에 [0 앉아서] [1 수박]을 먹어요. | 친구는 [1 내일] [0 멀리 이사 가요]. | [0 둘 다] 그 얘기는 [1 하지 않아요]. | 그냥 불빛만 [0 하나씩] [1 세요].
+ja | 夏の最後の日 | [1 あたたかい]夕方は[0 これが最後です]。 | 川辺に[0 座って][1 すいか]を食べます。 | 友だちは[1 明日][0 引っ越します]。 | [0 二人とも]その話は[1 しません]。 | ただ、明かりを[0 一つずつ][1 数えます]。
+zh | 夏天的最后一天 | [0 这是今年最后一个][1 暖和的]傍晚。 | 我们[0 坐在]河边吃[1 西瓜]。 | 朋友[1 明天]就要[0 搬走了]。 | [0 我们俩谁也]不[1 提]这件事。 | 只是[0 一盏一盏地][1 数]灯。
+es | El último día del verano | [0 Esta es la] última tarde [1 cálida]. | [0 Nos sentamos] junto al río a comer [1 sandía]. | Mi amigo [0 se muda lejos] [1 mañana]. | [0 Ninguno de los dos] [1 habla] del tema. | Solo [1 contamos] las luces [0 una por una].
+id | Hari terakhir musim panas | [0 Ini] sore [1 hangat] yang terakhir. | Kami [0 duduk] di tepi sungai sambil makan [1 semangka]. | Temanku [0 pindah jauh] [1 besok]. | [0 Kami berdua tidak ada yang] [1 membahasnya]. | Kami hanya [1 menghitung] lampu [0 satu per satu].
+vi | Ngày cuối mùa hè | [0 Đây là] buổi chiều [1 ấm áp] cuối cùng. | Hai đứa [0 ngồi] bên sông ăn [1 dưa hấu]. | [1 Ngày mai] bạn mình [0 chuyển đi xa]. | [0 Không đứa nào] [1 nhắc] chuyện đó. | Bọn mình chỉ [1 đếm] đèn [0 từng cái một].

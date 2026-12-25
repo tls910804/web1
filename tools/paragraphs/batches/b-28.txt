@@ -1,0 +1,89 @@
+@ work-b31 | 초급 | 회사 | all
+en | Help with a table | "Sumi, can you [0 help me with] this [1 table]?" | "Sure. [0 What is] the [1 problem]?" | "The [1 numbers] do not [0 add up]." | "You [0 missed out] one [1 line] here." | "Oh, now it works. [0 You saved] my [1 day]."
+ko | 표 도와주기 | "수미 씨, 이 [1 표] [0 좀 도와줄래요]?" | "그럼요. [1 문제]가 [0 뭐예요]?" | "[1 숫자] 합이 [0 안 맞아요]." | "여기 [1 한 줄]을 [0 빠뜨렸어요]." | "아, 이제 되네요. [1 오늘] [0 덕분에 살았어요]."
+ja | 表を手伝う | 「スミさん、この[1 表]を[0 手伝ってくれますか]。」 | 「いいですよ。[1 問題]は[0 何ですか]。」 | 「[1 数字]の合計が[0 合いません]。」 | 「ここの[1 一行]が[0 抜けています]。」 | 「直りました。[1 今日]は[0 助かりました]。」
+zh | 帮忙看表格 | “秀美，能[0 帮我看看]这张[1 表]吗？” | “好啊。[1 问题][0 是什么]？” | “[1 数字]加起来[0 对不上]。” | “你这里[0 漏了]一[1 行]。” | “啊，对了。[0 多亏了你]，帮了我[1 大忙]。”
+es | Ayuda con la tabla | «Sumi, ¿me [0 ayudas con] esta [1 tabla]?». | «Claro. ¿[0 Cuál es] el [1 problema]?». | «Los [1 números] no [0 cuadran]». | «Aquí te has [0 saltado] una [1 línea]». | «Ahora sí. Me has [0 salvado] el [1 día]».
+id | Bantuan soal tabel | "Sumi, bisa [0 bantu saya] soal [1 tabel] ini?" | "Bisa. [0 Apa] [1 masalahnya]?" | "[1 Angkanya] [0 tidak cocok]." | "Kamu [0 melewatkan] satu [1 baris] di sini." | "Oh, sudah benar. Kamu [0 menyelamatkan] [1 hariku]."
+vi | Giúp xem bảng tính | "Sumi ơi, [0 giúp mình] cái [1 bảng] này với." | "Được chứ. [1 Vấn đề] [0 là gì] thế?" | "[1 Con số] cộng lại [0 không khớp]." | "Chỗ này bạn [0 bỏ sót] một [1 dòng]." | "A, đúng rồi. Bạn [0 cứu] mình cả [1 ngày] đấy."
+
+@ work-b32 | 초급 | 회사 | ko
+en | Not right now | "Do you [0 have a minute] [1 now]?" | "[0 Not really]. I have a [1 call]." | "[0 What about] after [1 lunch]?" | "That [0 works for] me. [1 Two] o'clock?" | "Perfect. I will [0 bring the] [1 file]."
+ko | 지금은 어려워요 | "[1 지금] [0 잠깐 시간 돼요]?" | "[0 좀 어려워요]. [1 통화]가 있어요." | "그럼 [1 점심] 후는 [0 어때요]?" | "저는 [0 괜찮아요]. [1 두] 시요?" | "좋아요. [1 파일] [0 가져갈게요]."
+ja | 今はちょっと | 「[1 今]、[0 少しいいですか]。」 | 「[0 ちょっと難しいです]。[1 電話]があるので。」 | 「では[1 昼食]の後は[0 どうですか]。」 | 「[0 大丈夫です]。[1 二]時ですか。」 | 「はい。[1 ファイル]を[0 持っていきます]。」
+zh | 现在不行 | “你[1 现在][0 有空吗]？” | “[0 不太行]，我有个[1 电话]。” | “那[1 午饭]后[0 怎么样]？” | “我[0 可以]。[1 两]点？” | “好，我[0 带上][1 文件]。”
+es | Ahora no puedo | «¿[0 Tienes un minuto] [1 ahora]?». | «[0 La verdad es que no]. Tengo una [1 llamada]». | «¿[0 Qué tal] después de [1 comer]?». | «A mí [0 me viene bien]. ¿A las [1 dos]?». | «Perfecto. [0 Llevaré el] [1 archivo]».
+id | Sekarang belum bisa | "[0 Ada waktu sebentar] [1 sekarang]?" | "[0 Belum bisa]. Saya ada [1 telepon]." | "[0 Bagaimana kalau] setelah [1 makan siang]?" | "[0 Cocok] buat saya. Jam [1 dua]?" | "Sip. Saya [0 bawa] [1 berkasnya]."
+vi | Giờ thì chưa được | "[1 Bây giờ] bạn [0 rảnh một chút không]?" | "[0 Chưa được rồi]. Mình có [1 cuộc gọi]." | "Thế sau [1 bữa trưa] [0 thì sao]?" | "Mình [0 được]. [1 Hai] giờ nhé?" | "Ừ. Mình sẽ [0 mang] [1 tài liệu] theo."
+
+@ work-b33 | 초급 | 회사 | all
+en | A black screen | "My [1 screen] [0 will not turn on]." | "Did you [0 check the] [1 cable]?" | "Yes, it is [0 plugged in] [1 properly]." | "Then [0 try pressing] this [1 button]." | "Oh, it was [0 only] [1 switched off]."
+ko | 까만 화면 | "제 [1 화면]이 [0 안 켜져요]." | "[1 선]은 [0 확인해 봤어요]?" | "네, [1 제대로] [0 꽂혀 있어요]." | "그럼 이 [1 버튼]을 [0 눌러 보세요]." | "아, [1 전원]이 [0 꺼진 거였네요]."
+ja | 真っ暗な画面 | 「[1 画面]が[0 つきません]。」 | 「[1 ケーブル]は[0 確認しましたか]。」 | 「はい、[1 ちゃんと][0 差さっています]。」 | 「では、この[1 ボタン]を[0 押してみてください]。」 | 「あ、[1 電源]が[0 切れていただけです]。」
+zh | 黑屏 | “我的[1 屏幕][0 打不开]。” | “[1 线]你[0 检查了吗]？” | “检查了，[0 插得][1 好好的]。” | “那[0 按一下]这个[1 按钮]试试。” | “啊，[0 原来只是][1 没开机]。”
+es | Pantalla en negro | «Mi [1 pantalla] [0 no se enciende]». | «¿Has [0 mirado el] [1 cable]?». | «Sí, está [1 bien] [0 enchufado]». | «Entonces [0 prueba a pulsar] este [1 botón]». | «Ah, [0 solo estaba] [1 apagada]».
+id | Layar gelap | "[1 Layar] saya [0 tidak mau menyala]." | "Sudah [0 cek] [1 kabelnya]?" | "Sudah, [0 tercolok] dengan [1 benar]." | "Kalau begitu [0 coba tekan] [1 tombol] ini." | "Oh, [0 ternyata cuma] [1 mati]."
+vi | Màn hình tối đen | "[1 Màn hình] của mình [0 không bật lên]." | "Bạn [0 kiểm tra] [1 dây] chưa?" | "Rồi, [0 cắm] [1 đàng hoàng] cả." | "Thế [0 thử bấm] [1 nút] này xem." | "Ôi, [0 hóa ra chỉ là] [1 chưa bật]."
+
+@ work-b34 | 초급 | 회사 | ja
+en | Sorry I am late | [0 I am sorry] for being [1 late]. | The [1 train] [0 stopped for] a while. | [0 Have you] already [1 started]? | [0 Not yet]. We are waiting for the [1 boss]. | Good. [0 For once], I am not the [1 last].
+ko | 늦어서 죄송해요 | [1 늦어서] [0 죄송합니다]. | [1 전철]이 한동안 [0 멈춰 있었어요]. | [0 벌써] [1 시작했나요]? | [0 아직요]. [1 팀장님]을 기다려요. | 다행이다. [0 이번만은] 제가 [1 꼴찌]가 아니네요.
+ja | 遅れてすみません | [1 遅れて][0 すみません]。 | [1 電車]がしばらく[0 止まっていました]。 | [0 もう][1 始まりましたか]。 | [0 まだです]。[1 部長]を待っています。 | よかった。[0 今回だけは]、私が[1 最後]じゃないです。
+zh | 抱歉迟到了 | [0 不好意思]，我[1 迟到]了。 | [1 地铁][0 停了]好一会儿。 | [0 已经][1 开始]了吗？ | [0 还没呢]，在等[1 领导]。 | 太好了，[0 总算有一次]我不是[1 最后一个]。
+es | Perdón por el retraso | [0 Siento] llegar [1 tarde]. | El [1 tren] [0 estuvo parado] un rato. | ¿[0 Ya habéis] [1 empezado]? | [0 Todavía no]. Esperamos al [1 jefe]. | Bien. [0 Por una vez], no soy el [1 último].
+id | Maaf terlambat | [0 Maaf] saya [1 terlambat]. | [1 Kereta] [0 sempat berhenti] cukup lama. | [0 Apakah sudah] [1 mulai]? | [0 Belum]. Kami menunggu [1 atasan]. | Syukurlah. [0 Sekali ini], saya bukan yang [1 terakhir].
+vi | Xin lỗi đến muộn | [0 Xin lỗi] vì em đến [1 muộn]. | [1 Tàu điện] [0 dừng mất] một lúc. | Mọi người [1 bắt đầu] [0 chưa ạ]? | [0 Chưa đâu], đang đợi [1 sếp]. | May quá. [0 Ít ra lần này] em không phải người [1 cuối].
+
+@ work-b35 | 초급 | 회사 | zh
+en | Using the copier | "[0 How do I] copy both [1 sides]?" | "[0 First], put the [1 paper] here." | "Then [0 choose this] [1 menu]." | "[0 Is that] [1 all]?" | "Yes. [0 Just press] the green [1 key]."
+ko | 복사기 쓰는 법 | "[1 양면] 복사는 [0 어떻게 해요]?" | "[0 먼저] [1 종이]를 여기에 넣어요." | "그다음 [1 메뉴]에서 [0 이걸 골라요]." | "[0 그게] [1 끝이에요]?" | "네. 초록 [1 버튼]만 [0 누르면 돼요]."
+ja | コピー機の使い方 | 「[1 両面]コピーは[0 どうやりますか]。」 | 「[0 まず]、[1 紙]をここに置きます。」 | 「次に[1 メニュー]で[0 これを選びます]。」 | 「[0 それで][1 全部]ですか。」 | 「はい。緑の[1 ボタン]を[0 押すだけです]。」
+zh | 复印机怎么用 | “[1 双面]复印[0 怎么弄]？” | “[0 首先]，把[1 纸]放这里。” | “然后在[1 菜单]里[0 选这个]。” | “[0 这就][1 完了]？” | “对，[0 按一下]绿色[1 按钮]就行。”
+es | Usar la fotocopiadora | «¿[0 Cómo se] copia por las dos [1 caras]?». | «[0 Primero], pon el [1 papel] aquí». | «Luego [0 elige esto] en el [1 menú]». | «¿[0 Y ya] [1 está]?». | «Sí. [0 Solo pulsa] el [1 botón] verde».
+id | Cara pakai fotokopi | "[0 Bagaimana cara] menyalin dua [1 sisi]?" | "[0 Pertama], taruh [1 kertas] di sini." | "Lalu [0 pilih ini] di [1 menu]." | "[0 Itu] [1 saja]?" | "Ya. [0 Tinggal tekan] [1 tombol] hijau."
+vi | Dùng máy photocopy | "Photo hai [1 mặt] thì [0 làm thế nào]?" | "[0 Trước tiên], đặt [1 giấy] vào đây." | "Rồi [0 chọn cái này] trong [1 bảng chọn]." | "[0 Thế là] [1 xong] à?" | "Ừ. [0 Chỉ cần bấm] [1 nút] xanh."
+
+@ work-b36 | 초급 | 회사 | es
+en | Which is cheaper | "This [1 shop] is [0 cheaper than] that one." | "But the [1 delivery] [0 takes longer]." | "[0 How much] is the [1 difference]?" | "[0 Only about] one [1 dollar]." | "Then [0 let us choose] the [1 fast] one."
+ko | 어디가 더 쌀까 | "이 [1 가게]가 저기보다 [0 더 싸요]." | "그런데 [1 배송]이 [0 더 오래 걸려요]." | "[1 차이]가 [0 얼마예요]?" | "[1 천 원] [0 정도밖에 안 돼요]." | "그럼 [1 빠른] 쪽으로 [0 고릅시다]."
+ja | どちらが安い | 「この[1 店]はあちら[0 より安いです]。」 | 「でも[1 配送]に[0 もっと時間がかかります]。」 | 「[1 差]は[0 いくらですか]。」 | 「[1 百円][0 くらいだけです]。」 | 「では[1 早い]ほうに[0 しましょう]。」
+zh | 哪家更便宜 | “这家[1 店]比那家[0 更便宜]。” | “可是[1 配送][0 要更久]。” | “[1 差价][0 多少]？” | “[0 才差]几[1 块钱]。” | “那就[0 选]那家[1 快]的吧。”
+es | Cuál es más barato | «Esta [1 tienda] es [0 más barata que] aquella». | «Pero el [1 envío] [0 tarda más]». | «¿[0 Cuánta] es la [1 diferencia]?». | «[0 Solo un] [1 euro] más o menos». | «Entonces [0 elijamos] la [1 rápida]».
+id | Mana lebih murah | "[1 Toko] ini [0 lebih murah daripada] yang itu." | "Tapi [1 pengirimannya] [0 lebih lama]." | "[0 Berapa] [1 selisihnya]?" | "[0 Cuma sekitar] seribu [1 rupiah]." | "Kalau begitu [0 kita pilih] yang [1 cepat]."
+vi | Chỗ nào rẻ hơn | "[1 Cửa hàng] này [0 rẻ hơn] chỗ kia." | "Nhưng [1 giao hàng] [0 lâu hơn]." | "[1 Chênh lệch] [0 bao nhiêu]?" | "[0 Chỉ chừng] mười [1 nghìn]." | "Thế thì [0 chọn] chỗ [1 nhanh] đi."
+
+@ work-b37 | 초급 | 회사 | id
+en | Picking a day off | "[0 When would you] like your [1 holiday]?" | "The first [1 week] of May, [0 if I can]." | "Jin [0 is away] on [1 Friday]." | "Then [0 I can] stay [1 until Friday]." | "Great. [0 Put it on] the [1 calendar]."
+ko | 휴가 날짜 정하기 | "[1 휴가]는 [0 언제가 좋아요]?" | "[0 가능하면] 5월 첫 [1 주]요." | "[1 금요일]에는 진 씨가 [0 자리에 없어요]." | "그럼 [1 금요일까지]는 [0 있을 수 있어요]." | "좋아요. [1 달력]에 [0 적어 두세요]."
+ja | 休みの日を決める | 「[1 休暇]は[0 いつがいいですか]。」 | 「[0 できれば]五月の第一[1 週]で。」 | 「[1 金曜日]はジンさんが[0 不在です]。」 | 「では[1 金曜日まで]は[0 いられます]。」 | 「よかった。[1 カレンダー]に[0 入れてください]。」
+zh | 定休假日期 | “你[1 假期][0 想什么时候]休？” | “[0 可以的话]，五月第一[1 周]。” | “[1 周五]小金[0 不在]。” | “那我[0 可以]待[1 到周五]。” | “好，[0 记到][1 日历]上。”
+es | Elegir los días libres | «¿[0 Cuándo quieres] tus [1 vacaciones]?». | «La primera [1 semana] de mayo, [0 si puede ser]». | «Jin [0 no está] el [1 viernes]». | «Entonces [0 puedo] quedarme [1 hasta el viernes]». | «Genial. [0 Apúntalo en] el [1 calendario]».
+id | Memilih hari cuti | "[1 Cutinya] [0 mau kapan]?" | "[1 Minggu] pertama Mei, [0 kalau boleh]." | "Jin [0 tidak ada] hari [1 Jumat]." | "Kalau begitu saya [0 bisa] di sini [1 sampai Jumat]." | "Bagus. [0 Tulis di] [1 kalender]."
+vi | Chọn ngày nghỉ | "Bạn [0 muốn nghỉ] [1 phép] khi nào?" | "[1 Tuần] đầu tháng Năm, [0 nếu được]." | "[1 Thứ Sáu] Jin [0 đi vắng]." | "Vậy mình [0 có thể] ở lại [1 đến thứ Sáu]." | "Tốt. [0 Ghi vào] [1 lịch] nhé."
+
+@ work-b38 | 초급 | 회사 | vi
+en | Too cold in here | "It is [0 too cold] by my [1 desk]." | "The [1 air conditioner] is [0 right above] you." | "Could we [0 turn it] [1 down]?" | "Lee [0 feels hot] over [1 there]." | "Then [0 let us swap] [1 seats]."
+ko | 여긴 너무 추워요 | "제 [1 자리]는 [0 너무 추워요]." | "[1 에어컨]이 [0 바로 위에] 있네요." | "[1 조금] [0 줄여도 될까요]?" | "[1 저쪽] 이 씨는 [0 덥대요]." | "그럼 [1 자리]를 [0 바꿉시다]."
+ja | ここは寒すぎる | 「私の[1 席]は[0 寒すぎます]。」 | 「[1 エアコン]が[0 真上]にありますね。」 | 「[1 少し][0 弱めてもいいですか]。」 | 「[1 あちら]のイさんは[0 暑いそうです]。」 | 「では[1 席]を[0 交換しましょう]。」
+zh | 这里太冷了 | “我[1 座位]这儿[0 太冷了]。” | “[1 空调][0 就在]你头顶。” | “能[0 调]小[1 一点]吗？” | “[1 那边]的小李[0 嫌热]呢。” | “那我们[0 换个][1 座位]吧。”
+es | Aquí hace frío | «En mi [1 mesa] hace [0 demasiado frío]». | «Tienes el [1 aire] [0 justo encima]». | «¿Podemos [0 bajarlo] un [1 poco]?». | «Lee [0 tiene calor] [1 allí]». | «Pues [0 cambiemos de] [1 sitio]».
+id | Di sini terlalu dingin | "Di [1 meja] saya [0 terlalu dingin]." | "[1 AC] [0 tepat di atas] kamu." | "Bisa [0 dikecilkan] [1 sedikit]?" | "Lee [0 kepanasan] di [1 sana]." | "Kalau begitu [0 kita tukar] [1 tempat duduk]."
+vi | Ở đây lạnh quá | "Chỗ [1 bàn] em [0 lạnh quá]." | "[1 Máy lạnh] [0 ngay trên đầu] em mà." | "Mình [0 giảm] [1 bớt] được không ạ?" | "Anh Lee ở [1 đằng kia] [0 kêu nóng]." | "Thế thì [0 đổi] [1 chỗ] nhé."
+
+@ work-b39 | 초급 | 회사 | all
+en | Where is the file | "[0 I cannot find] the [1 price] list." | "[0 Look in] the shared [1 folder]." | "There are [0 so many] [1 files] here." | "[0 Search for] the word [1 April]." | "Got it. It was [0 named] [1 wrong]."
+ko | 파일이 어디 있지 | "[1 가격]표를 [0 못 찾겠어요]." | "공유 [1 폴더]를 [0 찾아보세요]." | "여기 [1 파일]이 [0 너무 많아요]." | "[1 4월]이라고 [0 검색해 보세요]." | "찾았다. [1 이름]이 [0 잘못돼 있었네요]."
+ja | ファイルはどこ | 「[1 価格]表が[0 見つかりません]。」 | 「共有[1 フォルダー]を[0 見てください]。」 | 「[1 ファイル]が[0 多すぎます]。」 | 「[1 四月]で[0 検索してください]。」 | 「ありました。[1 名前]が[0 間違っていました]。」
+zh | 文件在哪儿 | “[1 价格]表我[0 找不到]了。” | “[0 去]共享[1 文件夹]里看看。” | “这里[1 文件][0 太多了]。” | “[0 搜一下]‘[1 四月]’。” | “找到了，[1 名字][0 起错了]。”
+es | Dónde está el archivo | «[0 No encuentro] la lista de [1 precios]». | «[0 Mira en] la [1 carpeta] compartida». | «Hay [0 demasiados] [1 archivos]». | «[0 Busca] la palabra [1 abril]». | «Ya está. Tenía [0 mal puesto] el [1 nombre]».
+id | Berkasnya di mana | "Daftar [1 harga] [0 tidak ketemu]." | "[0 Lihat di] [1 folder] bersama." | "[1 Berkasnya] [0 banyak sekali]." | "[0 Cari] kata [1 April]." | "Ketemu. [1 Namanya] [0 salah]."
+vi | Tệp ở đâu nhỉ | "Mình [0 không tìm thấy] bảng [1 giá]." | "[0 Xem trong] [1 thư mục] chung đi." | "Ở đây [0 nhiều] [1 tệp] quá." | "[0 Tìm] chữ [1 tháng Tư] xem." | "Thấy rồi. [1 Tên] tệp [0 đặt sai]."
+
+@ work-b40 | 초급 | 회사 | ko
+en | Say it again | "Sorry, [0 could you say] that [1 again]?" | "The [1 meeting] [0 moved to] four." | "[0 Do you mean] four [1 today]?" | "No, [0 I mean] [1 tomorrow]." | "OK. [0 I will write] it [1 down]."
+ko | 다시 말해 주세요 | "죄송한데 [1 다시] [0 말씀해 주실래요]?" | "[1 회의]가 4시로 [0 바뀌었어요]." | "[1 오늘] 4시 [0 말이에요]?" | "아니요, [1 내일] [0 말이에요]." | "네. [1 적어] [0 둘게요]."
+ja | もう一度お願いします | 「すみません、[1 もう一度][0 言っていただけますか]。」 | 「[1 会議]が四時に[0 変わりました]。」 | 「[1 今日]の四時[0 ということですか]。」 | 「いいえ、[1 明日]の[0 ことです]。」 | 「分かりました。[1 書き][0 留めます]。」
+zh | 请再说一遍 | “不好意思，能[1 再][0 说一遍]吗？” | “[1 会议][0 改到]四点了。” | “[0 你是说][1 今天]四点？” | “不，[0 我是说][1 明天]。” | “好，我[0 记][1 下来]。”
+es | Repítelo, por favor | «Perdona, ¿[0 puedes decirlo] [1 otra vez]?». | «La [1 reunión] [0 pasa a] las cuatro». | «¿[0 Quieres decir] [1 hoy] a las cuatro?». | «No, [0 digo] [1 mañana]». | «Vale. [0 Lo voy a] [1 apuntar]».
+id | Tolong ulangi | "Maaf, [0 bisa diulang] [1 sekali lagi]?" | "[1 Rapatnya] [0 pindah ke] jam empat." | "[0 Maksudnya] jam empat [1 hari ini]?" | "Bukan, [0 maksud saya] [1 besok]." | "Oke. [0 Saya akan] [1 catat]."
+vi | Nói lại giúp em | "Xin lỗi, anh [0 nói lại] [1 lần nữa] được không?" | "[1 Cuộc họp] [0 dời sang] bốn giờ." | "[0 Ý anh là] bốn giờ [1 hôm nay]?" | "Không, [0 ý anh là] [1 ngày mai]." | "Vâng, em [0 sẽ ghi] [1 lại]."

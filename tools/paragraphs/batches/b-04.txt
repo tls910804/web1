@@ -1,0 +1,89 @@
+@ school-b01 | 초급 | 학교 | all
+en | The wrong classroom | I [0 sit down] in the [1 front row] on my first day. | The teacher [0 starts to talk] about [1 blood] and bones. | I [0 want to study] [1 history], not medicine. | I [0 am too shy] to [1 leave]. | Now I [0 know a lot about] the [1 heart].
+ko | 잘못 들어간 교실 | 첫날 [1 맨 앞줄]에 [0 앉아요]. | 선생님이 [1 피]와 뼈 얘기를 [0 하기 시작해요]. | 저는 의학이 아니라 [1 역사]를 [0 공부하고 싶어요]. | [1 나가기]에는 [0 너무 부끄러워요]. | 이제 저는 [1 심장]에 대해 [0 아는 게 많아요].
+ja | 教室を間違えた | 初日、[1 一番前の席]に[0 座ります]。 | 先生は[1 血]と骨の話を[0 始めます]。 | 私は医学ではなく[1 歴史]が[0 勉強したいです]。 | [1 出ていく]のは[0 恥ずかしすぎます]。 | おかげで[1 心臓]に[0 ずいぶん詳しくなりました]。
+zh | 走错教室 | 开学第一天，我[0 坐在][1 第一排]。 | 老师[0 开始讲][1 血液]和骨头。 | 我[0 想学]的是[1 历史]，不是医学。 | 可我[0 不好意思][1 离开]。 | 现在我[0 很懂][1 心脏]了。
+es | El aula equivocada | El primer día [0 me siento] en la [1 primera fila]. | El profesor [0 empieza a hablar] de [1 sangre] y huesos. | Yo [0 quiero estudiar] [1 historia], no medicina. | [0 Me da vergüenza] [1 salir]. | Ahora [0 sé mucho sobre] el [1 corazón].
+id | Salah masuk kelas | Di hari pertama saya [0 duduk] di [1 baris depan]. | Dosen [0 mulai bicara] tentang [1 darah] dan tulang. | Saya [0 ingin belajar] [1 sejarah], bukan kedokteran. | Saya [0 terlalu malu] untuk [1 keluar]. | Sekarang saya [0 tahu banyak soal] [1 jantung].
+vi | Vào nhầm lớp | Ngày đầu, mình [0 ngồi xuống] ở [1 bàn đầu]. | Thầy [0 bắt đầu nói] về [1 máu] và xương. | Mình [0 muốn học] [1 lịch sử], không phải y. | Mình [0 ngại quá] không dám [1 đi ra]. | Giờ mình [0 biết rất nhiều về] [1 quả tim].
+
+@ school-b02 | 초급 | 학교 | ko
+en | The school lunch menu | [0 Before class], I always read the [1 lunch menu]. | On Wednesday there is [1 fried chicken], so I [0 am very happy]. | I [0 run to] the [1 cafeteria] at twelve. | But the line [0 is as long as] the [1 playground]. | When [1 my turn] comes, [0 only the sauce is left].
+ko | 급식표 | [0 수업 전에] 늘 [1 급식표]를 읽어요. | 수요일은 [1 치킨]이라서 [0 너무 행복해요]. | 열두 시에 [1 급식실]로 [0 뛰어가요]. | 그런데 줄이 [1 운동장]만큼 [0 길어요]. | [1 제 차례]가 되니까 [0 소스만 남았어요].
+ja | 給食の献立 | [0 授業の前に]いつも[1 献立表]を読みます。 | 水曜日は[1 から揚げ]なので、[0 とてもうれしいです]。 | 十二時に[1 食堂]へ[0 走っていきます]。 | でも、列は[1 校庭]と[0 同じくらい長いです]。 | [1 私の番]が来ると、[0 ソースしか残っていません]。
+zh | 午餐菜单 | [0 上课前]，我总要看看[1 午餐菜单]。 | 星期三有[1 炸鸡]，我[0 开心极了]。 | 十二点一到，我[0 跑向][1 食堂]。 | 可是队伍[0 长得像][1 操场]一样。 | 轮到[1 我]的时候，[0 只剩下酱汁了]。
+es | El menú del comedor | [0 Antes de clase] siempre leo el [1 menú]. | El miércoles hay [1 pollo frito], así que [0 estoy feliz]. | A las doce [0 voy corriendo al] [1 comedor]. | Pero la cola [0 es tan larga como] el [1 patio]. | Cuando llega [1 mi turno], [0 solo queda la salsa].
+id | Menu makan siang sekolah | [0 Sebelum pelajaran], saya selalu membaca [1 daftar menu]. | Hari Rabu ada [1 ayam goreng], jadi saya [0 senang sekali]. | Jam dua belas saya [0 berlari ke] [1 kantin]. | Tetapi antreannya [0 sepanjang] [1 lapangan]. | Saat [1 giliran saya] tiba, [0 tinggal sausnya saja].
+vi | Thực đơn bữa trưa | [0 Trước giờ học], mình luôn đọc [1 thực đơn]. | Thứ Tư có [1 gà rán] nên mình [0 vui lắm]. | Mười hai giờ, mình [0 chạy đến] [1 nhà ăn]. | Nhưng hàng người [0 dài bằng] cả [1 sân trường]. | Đến [1 lượt mình] thì [0 chỉ còn nước sốt].
+
+@ school-b03 | 초급 | 학교 | ja
+en | The indoor shoes | At school we [0 have to change] our [1 shoes]. | Today I [0 forgot to bring] my [1 indoor shoes]. | The teacher [0 lends me] big green [1 slippers]. | They [0 make a loud noise] on the [1 stairs]. | Everyone [0 knows where] I am all [1 day].
+ko | 실내화 | 학교에서는 [1 신발]을 [0 갈아 신어야 해요]. | 오늘은 [1 실내화]를 [0 안 가져왔어요]. | 선생님이 커다란 초록색 [1 슬리퍼]를 [0 빌려주세요]. | [1 계단]에서 [0 큰 소리가 나요]. | [1 하루] 종일 모두가 제가 [0 어디 있는지 알아요].
+ja | 上履き | 学校では[1 靴]を[0 履き替えなければなりません]。 | 今日は[1 上履き]を[0 持ってくるのを忘れました]。 | 先生が大きい緑の[1 スリッパ]を[0 貸してくれます]。 | [1 階段]で[0 大きい音がします]。 | 一[1 日]中、みんな私が[0 どこにいるか分かります]。
+zh | 室内鞋 | 在学校里，我们[0 得换][1 鞋]。 | 今天我[0 忘了带][1 室内鞋]。 | 老师[0 借给我]一双绿色的大[1 拖鞋]。 | 走[1 楼梯]时，它[0 响得很大声]。 | 这一整[1 天]，大家都[0 知道我在哪儿]。
+es | Las zapatillas de interior | En el colegio [0 tenemos que cambiarnos] de [1 zapatos]. | Hoy [0 se me han olvidado] las [1 zapatillas] de interior. | La profesora [0 me presta] unas [1 chanclas] verdes enormes. | [0 Hacen mucho ruido] en la [1 escalera]. | Todo el [1 día] la gente [0 sabe dónde] estoy.
+id | Sepatu dalam ruangan | Di sekolah kami [0 harus ganti] [1 sepatu]. | Hari ini saya [0 lupa membawa] [1 sepatu dalam]. | Bu guru [0 meminjami saya] [1 sandal] hijau yang besar. | Sandal itu [0 berbunyi keras] di [1 tangga]. | Sepanjang [1 hari] semua orang [0 tahu di mana] saya.
+vi | Đôi dép đi trong trường | Ở trường, bọn mình [0 phải thay] [1 giày]. | Hôm nay mình [0 quên mang] [1 giày đi trong lớp]. | Cô [0 cho mình mượn] đôi [1 dép] xanh to đùng. | Đi [1 cầu thang], nó [0 kêu rất to]. | Cả [1 ngày], ai cũng [0 biết mình ở đâu].
+
+@ school-b04 | 초급 | 학교 | all
+en | My dog did it | I [0 finish my homework] at [1 midnight]. | In the morning, my [1 dog] [0 is eating] it. | I [0 tell the truth] to my [1 teacher]. | She laughs and says, "[0 Not that] [1 old story]!" | So I [0 show her] half a [1 page] and a very happy dog photo.
+ko | 개가 먹었어요 | [1 한밤중]에 [0 숙제를 끝내요]. | 아침에 우리 [1 개]가 그걸 [0 먹고 있어요]. | [1 선생님]께 [0 사실대로 말해요]. | 선생님은 웃으며 "[1 그 옛날 얘기]는 [0 이제 그만]!" 하세요. | 그래서 반 [1 장]과 아주 행복한 개 사진을 [0 보여 드려요].
+ja | 犬が食べました | [1 夜中]に[0 宿題を終えます]。 | 朝、うちの[1 犬]がそれを[0 食べています]。 | [1 先生]に[0 本当のことを言います]。 | 先生は笑って、「その[1 使い古しの言い訳]は[0 やめてよ]」と言います。 | それで半[1 ページ]と、とても幸せそうな犬の写真を[0 見せます]。
+zh | 狗吃了我的作业 | 我到[1 半夜]才[0 写完作业]。 | 早上，我的[1 狗]正[0 在吃]它。 | 我向[1 老师][0 说了实话]。 | 她笑着说：“[0 别又是]这种[1 老掉牙的借口]！” | 于是我[0 给她看]剩下的半[1 页]和一张狗狗开心的照片。
+es | Mi perro se lo comió | [0 Termino los deberes] a [1 medianoche]. | Por la mañana, mi [1 perro] [0 se los está comiendo]. | Le [0 digo la verdad] a mi [1 profesora]. | Ella se ríe y dice: «¡[0 Otra vez no], ese [1 cuento]!». | Así que [0 le enseño] media [1 página] y una foto de mi perro feliz.
+id | Dimakan anjing | Saya [0 menyelesaikan PR] pada [1 tengah malam]. | Paginya [1 anjing] saya [0 sedang memakannya]. | Saya [0 berkata jujur] kepada [1 guru]. | Bu guru tertawa, "[0 Jangan lagi] [1 cerita lama] itu!" | Jadi saya [0 menunjukkan] separuh [1 halaman] dan foto anjing yang bahagia.
+vi | Chó ăn mất bài | Mình [0 làm xong bài tập] lúc [1 nửa đêm]. | Sáng ra, con [1 chó] nhà mình [0 đang ăn] nó. | Mình [0 nói thật] với [1 cô giáo]. | Cô cười: "[0 Đừng có] kể [1 chuyện cũ rích] đó!" | Thế là mình [0 đưa cô xem] nửa [1 trang] và tấm ảnh con chó đang rất vui.
+
+@ school-b05 | 초급 | 학교 | en
+en | The school bus seat | Jake [0 always sits] next to the [1 window] on the bus. | Today a [1 new girl] [0 is sitting] in his seat. | He [0 stands there] with a [1 red face]. | She [0 moves over] and gives him a [1 cookie]. | Tomorrow he [0 is going to get on] the bus [1 early].
+ko | 스쿨버스 자리 | 제이크는 버스에서 늘 [1 창가]에 [0 앉아요]. | 그런데 오늘은 [1 새로 온 여자애]가 그 자리에 [0 앉아 있어요]. | 제이크는 [1 빨개진 얼굴]로 [0 가만히 서 있어요]. | 여자애가 [0 옆으로 비켜 앉고] [1 쿠키]를 줘요. | 내일 제이크는 버스를 [1 일찍] [0 탈 거예요].
+ja | スクールバスの席 | ジェイクはバスでいつも[1 窓側]に[0 座ります]。 | 今日は[1 転校生の女の子]がその席に[0 座っています]。 | 彼は[1 赤い顔]で[0 立ったままです]。 | 女の子は[0 席をつめて]、[1 クッキー]をくれます。 | 明日、彼は[1 早い時間の]バスに[0 乗るつもりです]。
+zh | 校车上的座位 | 杰克坐校车[0 总是坐]在[1 窗边]。 | 今天一个[1 新来的女生][0 坐着]他的位子。 | 他[1 红着脸][0 站在那儿]。 | 女生[0 往里挪了挪]，还给他一块[1 饼干]。 | 明天他[0 打算][1 早点]上车。
+es | El asiento del autobús | Jake [0 siempre se sienta] junto a la [1 ventanilla] del autobús. | Hoy una [1 chica nueva] [0 está sentada] en su sitio. | Él [0 se queda de pie] con la [1 cara roja]. | Ella [0 se hace a un lado] y le da una [1 galleta]. | Mañana [0 va a coger] el autobús [1 temprano].
+id | Kursi bus sekolah | Jake [0 selalu duduk] di dekat [1 jendela] bus. | Hari ini seorang [1 murid baru] [0 sedang duduk] di kursinya. | Dia [0 berdiri saja] dengan [1 muka merah]. | Gadis itu [0 bergeser] dan memberinya [1 kue kering]. | Besok dia [0 akan naik] bus lebih [1 pagi].
+vi | Chỗ ngồi trên xe buýt | Jake [0 lúc nào cũng ngồi] cạnh [1 cửa sổ] xe buýt. | Hôm nay một [1 bạn nữ mới] [0 đang ngồi] chỗ cậu ấy. | Cậu [0 cứ đứng đó], [1 mặt đỏ bừng]. | Bạn ấy [0 nhích sang bên] và đưa cậu một cái [1 bánh quy]. | Mai cậu [0 định lên] xe thật [1 sớm].
+
+@ school-b06 | 초급 | 학교 | zh
+en | The morning exercise | Every day at ten, we [0 go outside] for [1 exercise]. | The music [0 is very] [1 loud]. | I am [0 half asleep], so I turn [1 left] when others turn right. | I [0 come face to face with] the [1 head teacher]. | He [0 is also] turning the wrong [1 way].
+ko | 아침 체조 | 매일 열 시에 [1 체조]하러 [0 밖에 나가요]. | 음악 소리가 [0 아주] [1 커요]. | 저는 [0 잠이 덜 깨서] 다들 오른쪽으로 돌 때 [1 왼쪽]으로 돌아요. | [1 교장 선생님]과 [0 딱 마주쳐요]. | 교장 선생님도 [0 똑같이] [1 방향]을 틀리셨어요.
+ja | 朝の体操 | 毎日十時に、[1 体操]をしに[0 外へ出ます]。 | 音楽は[0 とても][1 大きい]です。 | 私は[0 半分寝ている]ので、みんなが右を向く時に[1 左]を向きます。 | [1 校長先生]と[0 顔が合います]。 | 校長先生も[0 やはり][1 向き]を間違えています。
+zh | 课间操 | 每天十点，我们[0 到外面][1 做操]。 | 音乐声[0 特别][1 大]。 | 我[0 还没睡醒]，别人向右转，我向[1 左]转。 | 结果我和[1 校长][0 面对面]了。 | 他[0 也]转错了[1 方向]。
+es | La gimnasia de la mañana | Cada día a las diez [0 salimos] a hacer [1 ejercicio]. | La música [0 está muy] [1 alta]. | Estoy [0 medio dormido] y giro a la [1 izquierda] cuando todos giran a la derecha. | [0 Me quedo cara a cara con] el [1 director]. | Él [0 también] se ha equivocado de [1 lado].
+id | Senam pagi | Setiap jam sepuluh kami [0 keluar] untuk [1 senam]. | Musiknya [0 sangat] [1 keras]. | Saya [0 masih setengah tidur], jadi saya belok [1 kiri] saat yang lain ke kanan. | Saya [0 berhadapan muka dengan] [1 kepala sekolah]. | Beliau [0 juga] salah [1 arah].
+vi | Giờ thể dục buổi sáng | Ngày nào mười giờ bọn mình cũng [0 ra sân] tập [1 thể dục]. | Nhạc [0 rất là] [1 to]. | Mình [0 còn ngái ngủ] nên quay [1 trái] khi mọi người quay phải. | Mình [0 đụng mặt] thầy [1 hiệu trưởng]. | Thầy [0 cũng] quay nhầm [1 hướng].
+
+@ school-b07 | 초급 | 학교 | es
+en | Show and tell | Today we [0 bring] something from home to [1 class]. | Lucía [0 opens] a small [1 box]. | A [1 frog] [0 jumps out] onto the teacher's desk. | The teacher [0 climbs on] her [1 chair]. | Lucía says, "[0 Don't worry], he only [1 bites] on Mondays."
+ko | 집에서 가져온 것 | 오늘은 집에서 뭔가를 [1 교실]에 [0 가져오는 날이에요]. | 루시아가 작은 [1 상자]를 [0 열어요]. | [1 개구리] 한 마리가 선생님 책상으로 [0 튀어나와요]. | 선생님은 [1 의자] 위로 [0 올라가요]. | 루시아가 말해요. "[0 걱정 마세요], 얘는 월요일에만 [1 물어요]."
+ja | 宝物の発表 | 今日は家から何かを[1 教室]に[0 持ってきます]。 | ルシアが小さい[1 箱]を[0 開けます]。 | [1 カエル]が先生の机に[0 飛び出します]。 | 先生は[1 いす]の上に[0 のぼります]。 | ルシアは言います。「[0 大丈夫です]。月曜日しか[1 かみません]」
+zh | 带一样东西来 | 今天我们要从家里[0 带]一样东西到[1 教室]。 | 露西亚[0 打开]一个小[1 盒子]。 | 一只[1 青蛙][0 跳到]了老师的桌上。 | 老师[0 爬上了][1 椅子]。 | 露西亚说：“[0 别担心]，它只有星期一才[1 咬人]。”
+es | Trae algo de casa | Hoy [0 traemos] algo de casa a [1 clase]. | Lucía [0 abre] una [1 caja] pequeña. | Una [1 rana] [0 salta] a la mesa de la profe. | La profe [0 se sube a] su [1 silla]. | Lucía dice: «[0 Tranquila], solo [1 muerde] los lunes».
+id | Membawa benda dari rumah | Hari ini kami [0 membawa] sesuatu dari rumah ke [1 kelas]. | Lucía [0 membuka] sebuah [1 kotak] kecil. | Seekor [1 katak] [0 melompat] ke meja guru. | Bu guru [0 naik ke atas] [1 kursinya]. | Lucía berkata, "[0 Tenang saja], dia cuma [1 menggigit] hari Senin."
+vi | Mang đồ ở nhà đến lớp | Hôm nay bọn mình [0 mang] một món đồ ở nhà đến [1 lớp]. | Lucía [0 mở] một cái [1 hộp] nhỏ. | Một con [1 ếch] [0 nhảy phóc] lên bàn cô. | Cô [0 trèo lên] [1 ghế]. | Lucía bảo: "[0 Cô đừng lo], nó chỉ [1 cắn] vào thứ Hai."
+
+@ school-b08 | 초급 | 학교 | id
+en | The red flag morning | On Monday, we [0 stand in line] in the [1 hot sun]. | The [1 speech] [0 goes on and on]. | My [1 legs] [0 begin to hurt]. | Budi [0 pretends to] feel [1 dizzy]. | Then I [0 see him] running to buy [1 iced tea].
+ko | 월요일 조회 | 월요일에는 [1 뜨거운 햇볕] 아래 [0 줄을 서요]. | [1 훈화 말씀]이 [0 끝없이 이어져요]. | [1 다리]가 [0 아프기 시작해요]. | 부디가 [1 어지러운] [0 척해요]. | 그런데 부디가 [1 아이스티] 사러 뛰어가는 [0 게 보여요].
+ja | 月曜の朝礼 | 月曜日は[1 暑い日差し]の中で[0 並びます]。 | [1 お話]が[0 いつまでも続きます]。 | [1 足]が[0 痛くなってきます]。 | ブディは[1 めまい]がする[0 ふりをします]。 | その後、彼が[1 アイスティー]を買いに走るのが[0 見えます]。
+zh | 周一的升旗仪式 | 星期一，我们在[1 大太阳]底下[0 排队站着]。 | [1 讲话][0 没完没了]。 | 我的[1 腿][0 开始疼了]。 | 布迪[0 假装]自己[1 头晕]。 | 过了一会儿，我[0 看见他]跑去买[1 冰茶]。
+es | El acto de los lunes | Los lunes [0 hacemos fila] a [1 pleno sol]. | El [1 discurso] [0 no se acaba nunca]. | [0 Me empiezan a doler] las [1 piernas]. | Budi [0 finge que] está [1 mareado]. | Luego [0 lo veo] corriendo a comprar un [1 té frío].
+id | Upacara hari Senin | Setiap Senin kami [0 berbaris] di bawah [1 terik matahari]. | [1 Amanat] pembina upacara [0 tidak habis-habis]. | [1 Kaki] saya [0 mulai pegal]. | Budi [0 pura-pura] [1 pusing]. | Lalu saya [0 melihat dia] berlari membeli [1 es teh].
+vi | Sáng thứ Hai chào cờ | Thứ Hai, bọn mình [0 xếp hàng] giữa [1 trời nắng gắt]. | Bài [1 phát biểu] [0 dài mãi không dứt]. | [1 Chân] mình [0 bắt đầu mỏi]. | Budi [0 giả vờ] bị [1 chóng mặt]. | Lát sau mình [0 thấy cậu ấy] chạy đi mua [1 trà đá].
+
+@ school-b09 | 초급 | 학교 | vi
+en | The class president | We [0 are choosing] a new class [1 president] today. | I [0 do not want to] do this [1 job]. | So I [0 vote for] my best [1 friend]. | He [0 gets angry] and votes for [1 me]. | Now I [0 have to clean] the [1 blackboard] every day.
+ko | 반장 선거 | 오늘 새 [1 반장]을 [0 뽑아요]. | 저는 그 [1 일]을 [0 하고 싶지 않아요]. | 그래서 제일 친한 [1 친구]를 [0 찍어요]. | 친구는 [0 화가 나서] [1 저]를 찍어요. | 이제 저는 매일 [1 칠판]을 [0 닦아야 해요].
+ja | 学級委員の選挙 | 今日は新しい[1 学級委員]を[0 選びます]。 | 私はその[1 仕事]を[0 やりたくありません]。 | それで、一番の[1 親友]に[0 投票します]。 | 彼は[0 怒って]、[1 私]に入れます。 | 今、私は毎日[1 黒板]を[0 ふかなければなりません]。
+zh | 选班长 | 今天我们[0 要选]新[1 班长]。 | 我[0 不想做]这个[1 差事]。 | 于是我[0 投给了]最好的[1 朋友]。 | 他[0 生气了]，反手投给了[1 我]。 | 现在我每天都[0 得擦][1 黑板]。
+es | Delegado de clase | Hoy [0 elegimos] al nuevo [1 delegado]. | [0 No quiero hacer] ese [1 trabajo]. | Así que [0 voto por] mi mejor [1 amigo]. | Él [0 se enfada] y vota por [1 mí]. | Ahora [0 tengo que limpiar] la [1 pizarra] cada día.
+id | Pemilihan ketua kelas | Hari ini kami [0 memilih] [1 ketua kelas] baru. | Saya [0 tidak mau melakukan] [1 tugas] itu. | Jadi saya [0 memilih] [1 sahabat] saya. | Dia [0 jadi marah] dan memilih [1 saya]. | Sekarang saya [0 harus membersihkan] [1 papan tulis] setiap hari.
+vi | Bầu lớp trưởng | Hôm nay lớp mình [0 bầu] [1 lớp trưởng] mới. | Mình [0 không muốn làm] cái [1 việc] đó. | Nên mình [0 bỏ phiếu cho] đứa [1 bạn thân]. | Nó [0 nổi cáu] và bầu cho [1 mình]. | Giờ ngày nào mình cũng [0 phải lau] [1 bảng].
+
+@ school-b10 | 초급 | 학교 | all
+en | Art class | Our teacher says, "[0 Draw] your [1 family]." | I [0 draw] my mom, my dad and our [1 goldfish]. | The fish [0 is bigger than] my [1 father]. | My teacher [0 wants to know] the [1 reason]. | "[0 Because] he [1 is at home] more," I say.
+ko | 미술 시간 | 선생님이 "[1 가족]을 [0 그려 보세요]"라고 하세요. | 저는 엄마, 아빠, 우리 [1 금붕어]를 [0 그려요]. | 금붕어가 [1 아빠]보다 [0 커요]. | 선생님이 [1 이유]를 [0 물어보세요]. | "금붕어가 [1 집]에 [0 더 오래 있으니까요]." 제가 말해요.
+ja | 図工の時間 | 先生が「[1 家族]を[0 描いてください]」と言います。 | 私は母と父と[1 金魚]を[0 描きます]。 | 金魚は[1 父][0 より大きいです]。 | 先生は[1 理由]を[0 聞きます]。 | 「金魚のほうが[1 家]にいる時間が[0 長いからです]」と私は言います。
+zh | 美术课 | 老师说：“[0 画一画]你的[1 家人]。” | 我[0 画了]妈妈、爸爸和我们的[1 金鱼]。 | 金鱼[0 画得比][1 爸爸]还大。 | 老师[0 问我][1 为什么]。 | 我说：“[0 因为]它[1 在家]的时间多。”
+es | Clase de dibujo | La profe dice: «[0 Dibujad] a vuestra [1 familia]». | [0 Dibujo] a mi madre, a mi padre y a nuestro [1 pez] de colores. | El pez [0 es más grande que] mi [1 padre]. | La profe [0 quiere saber] el [1 motivo]. | «[0 Porque] él [1 está en casa] más tiempo», le digo.
+id | Pelajaran menggambar | Bu guru berkata, "[0 Gambarlah] [1 keluargamu]." | Saya [0 menggambar] ibu, ayah, dan [1 ikan mas] kami. | Ikannya [0 lebih besar daripada] [1 ayah]. | Bu guru [0 bertanya kepada saya] [1 kenapa]. | "[0 Soalnya] dia lebih sering [1 ada di rumah]," jawab saya.
+vi | Giờ vẽ | Cô bảo: "Các con [0 hãy vẽ] [1 gia đình] mình." | Mình [0 vẽ] mẹ, bố và con [1 cá vàng]. | Con cá [0 to hơn] cả [1 bố]. | Cô [0 hỏi mình] [1 tại sao]. | Mình đáp: "[0 Vì] nó [1 ở nhà] nhiều hơn ạ."

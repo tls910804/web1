@@ -1,0 +1,89 @@
+@ msg-b11 | 초급 | 연락 | all
+en | The last one percent | My phone [0 only has] one percent [1 battery]. | I [0 have to tell] Mom something [1 important]. | I [0 type very fast] with my [1 thumbs]. | The message says, "[0 Do not forget] the [1 chicken]." | Then the [1 screen] [0 goes black].
+ko | 마지막 일 퍼센트 | 제 휴대폰 [1 배터리]가 [0 일 퍼센트밖에 없어요]. | 엄마에게 [1 중요한] 말을 [0 해야 해요]. | [1 엄지손가락]으로 [0 아주 빨리 쳐요]. | 메시지는 "[1 치킨] [0 잊지 마]"예요. | 그리고 [1 화면]이 [0 까맣게 꺼져요].
+ja | 残り一パーセント | 携帯の[1 電池]が一パーセント[0 しかありません]。 | 母に[1 大事な]ことを[0 伝えなければなりません]。 | [1 親指]で[0 ものすごく速く打ちます]。 | メッセージは「[1 チキン]を[0 忘れないで]」です。 | そして[1 画面]が[0 真っ暗になります]。
+zh | 最后百分之一 | 我的手机[0 只剩]百分之一的[1 电量]了。 | 我[0 得告诉]妈妈一件[1 重要的]事。 | 我用[1 大拇指][0 飞快地打字]。 | 消息写着：“[0 别忘了][1 炸鸡]。” | 然后[1 屏幕][0 黑了]。
+es | El último uno por ciento | A mi móvil [0 solo le queda] un uno por ciento de [1 batería]. | [0 Tengo que decirle] a mamá algo [1 importante]. | [0 Escribo rapidísimo] con los [1 pulgares]. | El mensaje dice: «[0 No te olvides] del [1 pollo]». | Entonces la [1 pantalla] [0 se queda en negro].
+id | Sisa satu persen | [1 Baterai] ponsel saya [0 tinggal] satu persen. | Saya [0 harus memberi tahu] Ibu hal yang [1 penting]. | Saya [0 mengetik sangat cepat] dengan [1 jempol]. | Pesannya, "[0 Jangan lupa] [1 ayamnya]." | Lalu [1 layarnya] [0 jadi gelap].
+vi | Một phần trăm cuối cùng | Điện thoại mình [0 chỉ còn] một phần trăm [1 pin]. | Mình [0 phải nói với] mẹ một chuyện [1 quan trọng]. | Mình [0 gõ cực nhanh] bằng hai [1 ngón cái]. | Tin nhắn là: "[0 Đừng quên] [1 gà rán] nhé." | Rồi [1 màn hình] [0 tối đen].
+
+@ msg-b12 | 초급 | 연락 | ko
+en | A note about soup | Sumin, I [0 made some] [1 soup] for you. | It is [0 in the] big [1 pot]. | Please [0 warm it up] before you [1 eat]. | [0 Do not add] any more [1 salt]. | Dad already [0 added it] three [1 times].
+ko | 국에 대한 쪽지 | 수민아, [1 국] [0 끓여 놨어]. | 큰 [1 냄비] [0 안에 있어]. | [1 먹기] 전에 [0 꼭 데워]. | [1 소금]은 더 [0 넣지 마]. | 아빠가 벌써 세 [1 번]이나 [0 넣었어].
+ja | スープのメモ | スミン、[1 スープ]を[0 作っておいたよ]。 | 大きい[1 鍋][0 の中にあるよ]。 | [1 食べる]前に[0 温めてね]。 | [1 塩]はもう[0 入れないで]。 | お父さんがもう三[1 回]も[0 入れたから]。
+zh | 关于汤的字条 | 秀敏，我给你[0 做了]点[1 汤]。 | [0 就在]那个大[1 锅]里。 | [1 喝]之前[0 热一下]。 | [0 别再放][1 盐]了。 | 爸爸已经[0 放了]三[1 次]了。
+es | Nota sobre la sopa | Sumin, te [0 he hecho] un poco de [1 sopa]. | Está [0 dentro de] la [1 olla] grande. | [0 Caliéntala] antes de [1 comer]. | [0 No le eches] más [1 sal]. | Papá ya [0 le ha echado] tres [1 veces].
+id | Catatan soal sup | Sumin, Ibu [0 sudah membuatkan] [1 sup]. | Ada [0 di dalam] [1 panci] besar. | [0 Hangatkan dulu] sebelum [1 makan]. | [0 Jangan tambah] [1 garam] lagi. | Ayah sudah [0 menambahkannya] tiga [1 kali].
+vi | Mảnh giấy về nồi canh | Sumin ơi, mẹ [0 nấu sẵn] [1 canh] cho con rồi. | Canh [0 ở trong] cái [1 nồi] to. | Nhớ [0 hâm nóng] trước khi [1 ăn]. | [0 Đừng nêm] thêm [1 muối] nữa. | Bố [0 đã nêm] ba [1 lần] rồi.
+
+@ msg-b13 | 초급 | 연락 | all
+en | Where are you | "[0 Where are you] [1 now]?" | "I am [0 on my way]. I will be there [1 soon]." | "Really? [0 What can you] [1 see]?" | "I can see a [1 bus] and some [0 very tall] trees." | "That is strange. I [0 can hear your] [1 shower]."
+ko | 어디야 | "[1 지금] [0 어디야]?" | "[0 가는 중이야]. [1 곧] 도착해." | "정말? [0 뭐가] [1 보여]?" | "[1 버스]랑 [0 아주 큰] 나무들이 보여." | "이상하다. 네 [1 샤워] [0 소리가 들리는데]."
+ja | どこにいるの | 「[1 今][0 どこにいるの]？」 | 「[0 向かっているところ]。[1 もうすぐ]着くよ。」 | 「本当？[0 何が][1 見える]？」 | 「[1 バス]と[0 すごく高い]木が見えるよ。」 | 「変だね。あなたの[1 シャワー]の[0 音が聞こえるんだけど]。」
+zh | 你在哪儿 | “你[1 现在][0 在哪儿]？” | “[0 在路上了]，[1 马上]就到。” | “真的？[0 你能][1 看见]什么？” | “看得见一辆[1 公交车]和几棵[0 很高的]树。” | “奇怪了，我[0 听得见你的][1 淋浴]声。”
+es | Dónde estás | «¿[0 Dónde estás] [1 ahora]?». | «[0 Estoy de camino]. Llego [1 enseguida]». | «¿En serio? ¿[0 Qué puedes] [1 ver]?». | «Veo un [1 autobús] y unos árboles [0 muy altos]». | «Qué raro. [0 Se oye tu] [1 ducha]».
+id | Kamu di mana | "Kamu [0 di mana] [1 sekarang]?" | "Aku [0 sedang di jalan]. [1 Sebentar lagi] sampai." | "Masa? [0 Apa yang kamu] [1 lihat]?" | "Aku lihat [1 bus] dan pohon yang [0 tinggi sekali]." | "Aneh. Aku [0 bisa mendengar suara] [1 pancuran]-mu."
+vi | Cậu đang ở đâu | "[1 Giờ] cậu [0 đang ở đâu]?" | "Tớ [0 đang trên đường], [1 sắp] tới rồi." | "Thật á? [0 Cậu đang] [1 thấy] gì?" | "Tớ thấy một chiếc [1 xe buýt] với mấy cái cây [0 cao ơi là cao]." | "Lạ nhỉ. Tớ [0 nghe rõ tiếng] [1 vòi sen] của cậu đấy."
+
+@ msg-b14 | 초급 | 연락 | en
+en | The lift notice | [0 Please note] that the [1 lift] is broken. | A man will [0 come to fix] it on [1 Monday]. | Until then, [0 please use] the [1 stairs]. | We are [0 sorry for] the [1 trouble]. | [0 Especially to] the man on the [1 twelfth floor].
+ko | 승강기 안내 | [1 승강기]가 고장 났음을 [0 알려 드립니다]. | 기사님이 [1 월요일]에 [0 고치러 옵니다]. | 그때까지 [1 계단]을 [0 이용해 주세요]. | [1 불편]을 드려 [0 죄송합니다]. | [0 특히] [1 12층] 아저씨께요.
+ja | エレベーターのお知らせ | [1 エレベーター]が故障中であることを[0 お知らせします]。 | [1 月曜日]に係の人が[0 直しに来ます]。 | それまでは[1 階段]を[0 お使いください]。 | [1 ご不便]をおかけして[0 申し訳ありません]。 | [0 特に][1 十二階]のおじさんには。
+zh | 电梯通知 | [0 特此告知]，[1 电梯]坏了。 | [1 周一]会有师傅[0 来修]。 | 在那之前[0 请走][1 楼梯]。 | 给您[0 添][1 麻烦]了。 | [0 尤其是][1 十二楼]的大叔。
+es | Aviso del ascensor | [0 Les informamos de que] el [1 ascensor] está roto. | Un técnico [0 vendrá a arreglarlo] el [1 lunes]. | Hasta entonces, [0 usen, por favor,] las [1 escaleras]. | [0 Lamentamos] las [1 molestias]. | [0 En especial] al señor del [1 piso doce].
+id | Pengumuman lift | [0 Dengan ini diberitahukan] bahwa [1 lift] rusak. | Teknisi akan [0 datang memperbaikinya] hari [1 Senin]. | Sampai saat itu, [0 silakan gunakan] [1 tangga]. | Kami [0 mohon maaf atas] [1 gangguannya]. | [0 Terutama kepada] bapak di [1 lantai dua belas].
+vi | Thông báo thang máy | [0 Xin thông báo] [1 thang máy] đang hỏng. | [1 Thứ Hai] sẽ có thợ [0 đến sửa]. | Từ giờ đến đó, [0 xin vui lòng đi] [1 thang bộ]. | Chúng tôi [0 xin lỗi vì] sự [1 bất tiện]. | [0 Nhất là với] bác ở [1 tầng mười hai].
+
+@ msg-b15 | 초급 | 연락 | ja
+en | Grandpa and stickers | My grandpa [0 learned to send] [1 stickers] last week. | Now he sends [0 more than] fifty [1 a day]. | A [1 cat] says hello [0 every morning]. | A [1 bear] cries [0 when I am late]. | Today he [0 sent only] [1 words], and I got worried.
+ko | 할아버지와 이모티콘 | 할아버지가 지난주에 [1 이모티콘] [0 보내는 법을 배우셨어요]. | 이제 [1 하루에] 쉰 개 [0 넘게] 보내세요. | [0 아침마다] [1 고양이]가 인사해요. | [0 제가 늦으면] [1 곰]이 울어요. | 오늘은 [1 글자]만 [0 보내셔서] 걱정됐어요.
+ja | おじいちゃんとスタンプ | 祖父は先週、[1 スタンプ]の[0 送り方を覚えました]。 | 今では[1 一日に]五十個[0 以上]送ってきます。 | [0 毎朝][1 猫]があいさつします。 | [0 私が遅れると][1 熊]が泣きます。 | 今日は[1 文字]だけ[0 送ってきたので]、心配になりました。
+zh | 爷爷和表情包 | 爷爷上周[0 学会了发][1 表情包]。 | 现在他[1 一天]要发五十个[0 还多]。 | [0 每天早上]都有一只[1 猫]问好。 | [0 我一晚归]，就有一只[1 熊]大哭。 | 今天他[0 只发了][1 文字]，我担心起来。
+es | El abuelo y los stickers | Mi abuelo [0 aprendió a mandar] [1 stickers] la semana pasada. | Ahora manda [0 más de] cincuenta [1 al día]. | Un [1 gato] saluda [0 cada mañana]. | Un [1 oso] llora [0 cuando llego tarde]. | Hoy [0 solo ha mandado] [1 palabras] y me he preocupado.
+id | Kakek dan stiker | Kakek saya [0 belajar mengirim] [1 stiker] minggu lalu. | Sekarang ia mengirim [0 lebih dari] lima puluh [1 sehari]. | Seekor [1 kucing] menyapa [0 setiap pagi]. | Seekor [1 beruang] menangis [0 kalau saya terlambat]. | Hari ini ia [0 cuma mengirim] [1 tulisan], dan saya jadi cemas.
+vi | Ông và nhãn dán | Tuần trước ông mình [0 học được cách gửi] [1 nhãn dán]. | Giờ [1 mỗi ngày] ông gửi [0 hơn] năm mươi cái. | [0 Sáng nào] cũng có một chú [1 mèo] chào. | [0 Mình về muộn là] một chú [1 gấu] khóc. | Hôm nay ông [0 chỉ gửi] [1 chữ], làm mình lo quá.
+
+@ msg-b16 | 초급 | 연락 | zh
+en | The shopping message | "Please [0 buy some] [1 eggs] on the way home." | "OK. [0 How many] do you [1 need]?" | "Ten. If they have [1 milk], [0 get one]." | "[0 Here you are]. I bought one [1 egg]." | "Oh no. They [0 had] [1 milk], right?"
+ko | 장보기 문자 | "집에 오는 길에 [1 계란] [0 좀 사 와]." | "알았어. [0 몇 개] [1 필요해]?" | "열 개. [1 우유] 있으면 [0 하나 사 와]." | "[0 여기 있어]. [1 계란] 한 개 사 왔어." | "아이고. [1 우유]가 [0 있었구나]?"
+ja | 買い物メッセージ | 「帰りに[1 卵]を[0 買ってきて]。」 | 「わかった。[0 何個][1 いるの]？」 | 「十個。[1 牛乳]があったら[0 一つ買って]。」 | 「[0 はい、どうぞ]。[1 卵]を一個買ったよ。」 | 「ああ。[1 牛乳]が[0 あったのね]？」
+zh | 买菜短信 | “回来路上[0 买点][1 鸡蛋]。” | “好。[0 要几个]才[1 够]？” | “十个。要是有[1 牛奶]，就[0 买一个]。” | “[0 给你]。我买了一个[1 鸡蛋]。” | “哎呀，[0 原来有][1 牛奶]啊？”
+es | El mensaje de la compra | «[0 Compra unos] [1 huevos] de camino a casa». | «Vale. ¿[0 Cuántos] [1 necesitas]?». | «Diez. Si hay [1 leche], [0 coge uno]». | «[0 Aquí tienes]. He comprado un [1 huevo]». | «Ay, no. Entonces [0 había] [1 leche], ¿verdad?».
+id | Pesan belanja | "[0 Tolong belikan] [1 telur] saat pulang." | "Oke. [0 Berapa butir] yang [1 perlu]?" | "Sepuluh. Kalau ada [1 susu], [0 ambil satu]." | "[0 Ini dia]. Aku beli satu [1 telur]." | "Aduh. Berarti [0 ada] [1 susu], ya?"
+vi | Tin nhắn đi chợ | "Trên đường về [0 mua giúp] mẹ ít [1 trứng]." | "Vâng. Mẹ [1 cần] [0 mấy quả] ạ?" | "Mười. Nếu có [1 sữa] thì [0 lấy một]." | "[0 Của mẹ đây]. Con mua một quả [1 trứng]." | "Ôi trời. Thế là [0 có] [1 sữa] hả con?"
+
+@ msg-b17 | 초급 | 연락 | es
+en | Grandma's voice message | My grandma [0 left me a] voice [1 message]. | It is [0 three minutes] [1 long]. | First she [0 asks if] I have [1 eaten]. | Then she talks [0 about her] [1 knee]. | At the end she says, "[0 Is this thing] [1 on]?"
+ko | 할머니의 음성 메시지 | 할머니가 음성 [1 메시지]를 [0 남기셨어요]. | [1 길이]가 [0 삼 분이에요]. | 먼저 [1 밥 먹었냐고] [0 물어보세요]. | 그다음에는 [1 무릎] [0 이야기를 하세요]. | 마지막에 "[0 이거] [1 켜진] 거니?" 하세요.
+ja | おばあちゃんの音声 | 祖母が音声[1 メッセージ]を[0 残してくれました]。 | [1 長さ]は[0 三分です]。 | まず[1 ご飯]を食べたか[0 聞きます]。 | 次に[1 ひざ]の[0 話をします]。 | 最後に「[0 これ]、[1 ついてるの]？」と言います。
+zh | 奶奶的语音 | 奶奶[0 给我留了]一条语音[1 消息]。 | 足足[0 三分钟]那么[1 长]。 | 她先[0 问我][1 吃饭]了没有。 | 然后[0 说起]她的[1 膝盖]。 | 最后她说：“[0 这玩意儿][1 开着]吗？”
+es | El audio de la abuela | Mi abuela [0 me ha dejado] un [1 audio]. | Dura [0 tres minutos] de [1 largo]. | Primero [0 pregunta si] he [1 comido]. | Luego habla [0 sobre su] [1 rodilla]. | Al final dice: «¿[0 Este chisme] está [1 encendido]?».
+id | Pesan suara nenek | Nenek [0 meninggalkan] [1 pesan] suara untuk saya. | [1 Panjangnya] [0 tiga menit]. | Pertama ia [0 bertanya apakah] saya sudah [1 makan]. | Lalu ia bicara [0 soal] [1 lututnya]. | Di akhir ia berkata, "[0 Ini sudah] [1 menyala] belum?"
+vi | Tin nhắn thoại của bà | Bà [0 để lại cho mình] một [1 tin nhắn] thoại. | Nó [1 dài] [0 ba phút]. | Đầu tiên bà [0 hỏi xem] mình [1 ăn] chưa. | Sau đó bà kể [0 chuyện cái] [1 đầu gối]. | Cuối cùng bà bảo: "[0 Cái này] đã [1 bật] chưa nhỉ?"
+
+@ msg-b18 | 초급 | 연락 | id
+en | The umbrella note | I [0 borrowed your] [1 umbrella]. | It [0 started to rain] [1 suddenly]. | I will [0 give it back] [1 tonight]. | [0 By the way], it has a [1 hole]. | Now I am [0 completely] [1 wet].
+ko | 우산 쪽지 | 네 [1 우산] [0 빌렸어]. | [1 갑자기] [0 비가 오기 시작했거든]. | [1 오늘 밤]에 [0 돌려줄게]. | [0 그런데] [1 구멍]이 났더라. | 지금 나는 [0 완전히] [1 젖었어].
+ja | 傘のメモ | あなたの[1 傘]を[0 借りました]。 | [1 急に][0 雨が降り始めたんです]。 | [1 今夜][0 返します]。 | [0 ところで]、[1 穴]があいています。 | 今、私は[0 すっかり][1 ぬれています]。
+zh | 雨伞字条 | 我[0 借了]你的[1 伞]。 | [1 突然][0 下起雨来了]。 | [1 今晚][0 还给你]。 | [0 对了]，伞上有个[1 洞]。 | 现在我[0 全身都][1 湿]了。
+es | La nota del paraguas | [0 He cogido prestado] tu [1 paraguas]. | [1 De repente] [0 se ha puesto a llover]. | [1 Esta noche] [0 te lo devuelvo]. | [0 Por cierto], tiene un [1 agujero]. | Ahora estoy [0 completamente] [1 empapado].
+id | Catatan soal payung | Aku [0 meminjam] [1 payungmu]. | [1 Tiba-tiba] [0 turun hujan]. | [1 Nanti malam] [0 kukembalikan]. | [0 Ngomong-ngomong], ada [1 lubangnya]. | Sekarang aku [0 benar-benar] [1 basah].
+vi | Mảnh giấy về cái ô | Tớ [0 mượn] cái [1 ô] của cậu. | [1 Tự nhiên] [0 trời đổ mưa]. | [1 Tối nay] tớ [0 trả lại]. | [0 Mà này], ô bị [1 thủng] đấy. | Giờ tớ [0 ướt] [1 nhẹp] rồi.
+
+@ msg-b19 | 초급 | 연락 | vi
+en | The new password | Brother, I [0 changed the] home [1 internet] password. | The new one is a [0 very easy] [1 question]. | It is [0 the day of] my [1 birthday]. | "[0 I am not] [1 sure]. Is it in May?" | "Now you [0 have no] internet and no [1 cake]."
+ko | 새 비밀번호 | 오빠, 집 [1 인터넷] 비밀번호 [0 바꿨어]. | 새 비밀번호는 [0 아주 쉬운] [1 문제]야. | 내 [1 생일] [0 날짜]야. | "[1 확실히는] [0 모르겠는데]. 오월이야?" | "이제 오빠는 인터넷도 [1 케이크]도 [0 없어]."
+ja | 新しいパスワード | お兄ちゃん、家の[1 ネット]のパスワードを[0 変えたよ]。 | 新しいのは[0 とても簡単な][1 問題]だよ。 | 私の[1 誕生日]の[0 日付]だよ。 | 「[1 自信]が[0 ないけど]。五月かな？」 | 「これでお兄ちゃんはネットも[1 ケーキ]も[0 なし]ね。」
+zh | 新密码 | 哥，我[0 改了]家里的[1 网络]密码。 | 新密码是道[0 很简单的][1 题]。 | 就是我[1 生日]的[0 日期]。 | “我[0 不太][1 确定]。是五月吗？” | “现在你[0 没有]网了，也没[1 蛋糕]吃了。”
+es | La nueva contraseña | Hermano, [0 he cambiado la] clave del [1 internet] de casa. | La nueva es una [1 pregunta] [0 muy fácil]. | Es [0 el día de] mi [1 cumpleaños]. | «[0 No estoy] [1 seguro]. ¿Es en mayo?». | «Pues [0 te quedas sin] internet y sin [1 tarta]».
+id | Kata sandi baru | Kak, aku [0 sudah mengganti] sandi [1 internet] rumah. | Yang baru itu [1 soal] yang [0 gampang sekali]. | [0 Tanggalnya] [1 ulang tahun]-ku. | "Aku [0 tidak] [1 yakin]. Bulan Mei, ya?" | "Sekarang Kakak [0 tidak dapat] internet dan tidak dapat [1 kue]."
+vi | Mật khẩu mới | Anh ơi, em [0 đổi] mật khẩu [1 mạng] nhà rồi. | Mật khẩu mới là một [1 câu hỏi] [0 siêu dễ]. | Đó là [0 ngày] [1 sinh nhật] của em. | "Anh [0 không] [1 chắc] lắm. Tháng Năm à?" | "Thế thì anh [0 nhịn] mạng và nhịn luôn [1 bánh kem]."
+
+@ msg-b20 | 초급 | 연락 | all
+en | Waiting at the station | "I am [0 waiting at] the [1 station] exit." | "[0 Which one]? There are [1 eight]." | "The one [0 next to] the [1 bakery]." | "Every exit [0 here has] a [1 bakery]." | "Then [0 just follow] the smell of [1 bread]."
+ko | 역에서 기다리기 | "[1 역] 출구에서 [0 기다리고 있어]." | "[0 어느 출구]? [1 여덟] 개나 있어." | "[1 빵집] [0 옆에 있는] 데." | "[0 여기는] 출구마다 [1 빵집]이 있어." | "그럼 [1 빵] 냄새를 [0 따라와]."
+ja | 駅で待ち合わせ | 「[1 駅]の出口で[0 待っているよ]。」 | 「[0 どの出口]？[1 八つ]もあるよ。」 | 「[1 パン屋]の[0 隣のところ]。」 | 「[0 ここは]どの出口にも[1 パン屋]があるよ。」 | 「じゃあ[1 パン]の匂いを[0 たどって]。」
+zh | 车站等人 | “我在[1 车站]出口[0 等着呢]。” | “[0 哪个口]？有[1 八个]呢。” | “[1 面包店][0 旁边]那个。” | “[0 这儿]每个出口都有[1 面包店]。” | “那你就[0 跟着][1 面包]香味走。”
+es | Esperando en la estación | «[0 Te estoy esperando en] la salida de la [1 estación]». | «¿[0 En cuál]? Hay [1 ocho]». | «La que está [0 al lado de] la [1 panadería]». | «[0 Aquí] todas las salidas tienen [1 panadería]». | «Pues [0 sigue] el olor a [1 pan]».
+id | Menunggu di stasiun | "Aku [0 sedang menunggu] di pintu keluar [1 stasiun]." | "[0 Yang mana]? Ada [1 delapan]." | "Yang [0 di sebelah] [1 toko roti]." | "[0 Di sini] setiap pintu ada [1 toko rotinya]." | "Kalau begitu [0 ikuti saja] bau [1 roti]."
+vi | Chờ ở nhà ga | "Tớ đang [0 đợi ở] cửa ra nhà [1 ga]." | "[0 Cửa nào]? Có tận [1 tám] cửa." | "Cửa [0 bên cạnh] [1 tiệm bánh]." | "[0 Ở đây] cửa nào cũng có [1 tiệm bánh]." | "Thế thì [0 cứ đi theo] mùi [1 bánh mì]."

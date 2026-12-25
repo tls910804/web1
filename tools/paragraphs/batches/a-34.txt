@@ -1,0 +1,89 @@
+@ shop-b31 | 초급 | 쇼핑 | all
+en | Where Is the Salt? | "[0 Where is] the [1 salt]?" | "Aisle three, [0 next to] the [1 sugar]." | I [0 found the sugar] in [1 aisle seven]. | The salt [0 was hiding] behind the [1 noodles]. | I [0 bought noodles] [1 too].
+ko | 소금은 어디 있어요? | "[1 소금]은 [0 어디 있어요]?" | "3번 줄, [1 설탕] [0 옆이에요]." | [1 7번 줄]에서 [0 설탕을 찾았어요]. | 소금은 [1 국수] 뒤에 [0 숨어 있었어요]. | [1 덩달아] 국수도 [0 샀어요].
+ja | 塩はどこ | 「[1 塩]は[0 どこですか]。」 | 「三番通路、[1 砂糖]の[0 隣です]。」 | 砂糖は[1 七番通路]で[0 見つけました]。 | 塩は[1 麺]の後ろに[0 隠れていました]。 | [1 ついでに]麺も[0 買いました]。
+zh | 盐在哪儿 | “[1 盐][0 在哪儿]？” | “三号货架，[1 糖][0 旁边]。” | 我在[1 七号货架][0 找到了糖]。 | 盐[0 藏在][1 面条]后面。 | 面条我[1 也][0 买了]。
+es | ¿Dónde está la sal? | «¿[0 Dónde está] la [1 sal]?». | «Pasillo tres, [0 al lado del] [1 azúcar]». | [0 Encontré el azúcar] en el [1 pasillo siete]. | La sal [0 se escondía] tras los [1 fideos]. | [0 Compré fideos] [1 también].
+id | Garamnya di Mana? | "[1 Garam] [0 di mana]?" | "Lorong tiga, [0 di sebelah] [1 gula]." | Saya [0 menemukan gula] di [1 lorong tujuh]. | Garamnya [0 bersembunyi] di balik [1 mi]. | Saya [0 beli mi] [1 juga].
+vi | Muối ở đâu | "[1 Muối] [0 ở đâu] ạ?" | "Dãy ba, [0 cạnh] [1 đường]." | Mình [0 tìm thấy đường] ở [1 dãy bảy]. | Muối thì [0 trốn] sau [1 mấy gói mì]. | Mình [0 mua mì] [1 luôn].
+
+@ shop-b32 | 초급 | 쇼핑 | ko
+en | What Is the Difference? | "[0 What is different] about these [1 two towels]?" | "This one [0 is soft]. That one [1 is cheap]." | I [0 touched them both] [1 slowly]. | My hand [0 liked] the [1 soft one]. | My wallet [0 won] the [1 argument].
+ko | 뭐가 달라요? | "[1 이 수건 두 개]는 [0 뭐가 달라요]?" | "이건 [0 부드럽고] 저건 [1 싸요]." | 둘 다 [1 천천히] [0 만져 봤어요]. | 손은 [1 부드러운 쪽]이 [0 좋다고 했어요]. | [1 말싸움]은 지갑이 [0 이겼어요].
+ja | 何が違うの | 「[1 この二枚のタオル]は[0 何が違いますか]。」 | 「こちらは[0 柔らかくて]、そちらは[1 安いです]。」 | 両方[1 ゆっくり][0 触りました]。 | 手は[1 柔らかいほう]が[0 好きでした]。 | [1 言い争い]は財布が[0 勝ちました]。
+zh | 有什么区别 | “[1 这两条毛巾][0 有什么区别]？” | “这条[0 软]，那条[1 便宜]。” | 我两条都[1 慢慢][0 摸了摸]。 | 手[0 喜欢][1 软的那条]。 | 这场[1 争论]，钱包[0 赢了]。
+es | ¿Qué diferencia hay? | «¿[0 En qué se diferencian] estas [1 dos toallas]?». | «Esta [0 es suave]; esa [1 es barata]». | [0 Toqué las dos] [1 despacio]. | A mi mano [0 le gustó] la [1 suave]. | Mi cartera [0 ganó] la [1 discusión].
+id | Apa Bedanya? | "[1 Dua handuk ini] [0 bedanya apa]?" | "Yang ini [0 lembut], yang itu [1 murah]." | Saya [0 meraba keduanya] [1 pelan-pelan]. | Tangan saya [0 suka] [1 yang lembut]. | Dompet saya [0 memenangkan] [1 perdebatan].
+vi | Khác nhau chỗ nào | "[1 Hai cái khăn này] [0 khác gì nhau] ạ?" | "Cái này [0 mềm], cái kia [1 rẻ]." | Mình [0 sờ cả hai] [1 thật chậm]. | Tay mình [0 thích] [1 cái mềm]. | Cái ví thì [0 thắng] [1 cuộc cãi].
+
+@ shop-b33 | 초급 | 쇼핑 | ja
+en | May I Try It On? | "[0 May I try] this [1 coat] on?" | "[0 Of course]. It is [1 the last one]." | It [0 was very] [1 long]. | I [0 looked like] a [1 sleeping bag]. | It [0 was so warm] that I [1 bought it].
+ko | 입어 봐도 돼요? | "이 [1 코트] [0 입어 봐도 돼요]?" | "[0 그럼요]. [1 마지막 하나예요]." | [1 길이]가 [0 아주 길었어요]. | 저는 [1 침낭] [0 같았어요]. | [0 너무 따뜻해서] [1 사 버렸어요].
+ja | 着てみてもいいですか | 「この[1 コート]、[0 着てみてもいいですか]。」 | 「[0 もちろんです]。[1 最後の一着ですよ]。」 | [0 とても][1 長かったです]。 | 私は[1 寝袋]のように[0 見えました]。 | [0 とても暖かくて]、[1 買いました]。
+zh | 能试一下吗 | “这件[1 大衣][0 能试一下]吗？” | “[0 当然]，[1 就剩这一件]了。” | 它[0 非常][1 长]。 | 我[0 看着像]个[1 睡袋]。 | 它[0 实在太暖和]，我就[1 买下了]。
+es | ¿Me lo puedo probar? | «¿[0 Puedo probarme] este [1 abrigo]?». | «[0 Claro]. Es [1 el último]». | [0 Era muy] [1 largo]. | [0 Parecía] un [1 saco de dormir]. | [0 Abrigaba tanto] que [1 lo compré].
+id | Boleh Dicoba? | "[0 Boleh coba] [1 mantel] ini?" | "[0 Tentu]. Ini [1 yang terakhir]." | Mantelnya [0 sangat] [1 panjang]. | Saya [0 mirip] [1 kantong tidur]. | [0 Saking hangatnya], saya [1 membelinya].
+vi | Cho em mặc thử | "[0 Cho em thử] cái [1 áo khoác] này được không ạ?" | "[0 Được chứ], [1 còn mỗi cái cuối] đấy." | Áo [0 rất là] [1 dài]. | Mình [0 trông như] cái [1 túi ngủ]. | [0 Ấm quá trời] nên mình [1 mua luôn].
+
+@ shop-b34 | 초급 | 쇼핑 | zh
+en | Something Cheaper | "This [1 umbrella] [0 is a little expensive]." | "[0 Do you have] a [1 cheaper one]?" | The seller [0 showed me] a [1 small one]. | It [0 covered only] my [1 head]. | I [0 took] the [1 first one].
+ko | 더 싼 거 있어요? | "이 [1 우산]은 [0 좀 비싸네요]." | "[1 더 싼 거] [0 있어요]?" | 아저씨는 [1 작은 것]을 [0 보여 줬어요]. | [1 머리]만 [0 가려졌어요]. | 저는 [1 처음 것]을 [0 샀어요].
+ja | もっと安いのは | 「この[1 傘]は[0 少し高いですね]。」 | 「[1 もっと安いの]は[0 ありますか]。」 | 店の人は[1 小さいの]を[0 見せてくれました]。 | [1 頭]しか[0 隠れませんでした]。 | 私は[1 最初の]を[0 買いました]。
+zh | 有便宜点的吗 | “这把[1 伞][0 有点贵]。” | “[0 有没有][1 便宜点]的？” | 老板[0 给我看了]一把[1 小的]。 | 它[0 只遮得住][1 脑袋]。 | 我还是[0 拿了][1 第一把]。
+es | Algo más barato | «Este [1 paraguas] [0 es un poco caro]». | «¿[0 Tiene] uno [1 más barato]?». | El vendedor [0 me enseñó] uno [1 pequeño]. | [0 Solo tapaba] mi [1 cabeza]. | [0 Me quedé con] el [1 primero].
+id | Ada yang Lebih Murah? | "[1 Payung] ini [0 agak mahal]." | "[0 Ada] yang [1 lebih murah]?" | Penjual [0 menunjukkan] [1 yang kecil]. | Cuma [0 menutupi] [1 kepala saya]. | Saya [0 ambil] [1 yang pertama].
+vi | Có cái nào rẻ hơn | "Cái [1 ô] này [0 hơi đắt] ạ." | "[0 Có] cái nào [1 rẻ hơn] không?" | Chú bán hàng [0 đưa ra] [1 một cái nhỏ]. | Nó [0 che được mỗi] [1 cái đầu]. | Mình [0 lấy] [1 cái đầu tiên].
+
+@ shop-b35 | 초급 | 쇼핑 | es
+en | The Price Is Wrong | "[0 I think] this [1 total] is wrong." | The clerk [0 checked] the [1 receipt]. | I [0 had paid for] two [1 watermelons]. | I [0 had only] [1 one]. | "[0 Sorry], here is your [1 money]."
+ko | 계산이 틀렸어요 | "[0 제 생각엔] [1 합계]가 틀렸어요." | 점원이 [1 영수증]을 [0 확인했어요]. | [1 수박] 두 통 값을 [0 냈더라고요]. | 제 손에는 [1 한 통]밖에 [0 없었어요]. | "[0 죄송합니다], [1 돈] 여기 있어요."
+ja | 計算が違います | 「この[1 合計]、違うと[0 思います]。」 | 店員さんは[1 レシート]を[0 確かめました]。 | [1 すいか]二個分を[0 払っていました]。 | 私は[1 一個]しか[0 持っていませんでした]。 | 「[0 すみません]、[1 お金]をお返しします。」
+zh | 价钱算错了 | “[0 我觉得]这个[1 总价]不对。” | 店员[0 核对了][1 小票]。 | 我[0 付了]两个[1 西瓜]的钱。 | 我手上[0 只有][1 一个]。 | “[0 对不起]，这是退您的[1 钱]。”
+es | La cuenta está mal | «[0 Creo que] el [1 total] está mal». | La cajera [0 revisó] el [1 tique]. | [0 Había pagado] dos [1 sandías]. | [0 Solo tenía] [1 una]. | «[0 Perdón], aquí tiene su [1 dinero]».
+id | Hitungannya Salah | "[0 Sepertinya] [1 totalnya] salah." | Kasir [0 memeriksa] [1 struk]. | Saya [0 sudah membayar] dua [1 semangka]. | Saya [0 cuma punya] [1 satu]. | "[0 Maaf], ini [1 uangnya]."
+vi | Tính sai rồi | "[0 Em nghĩ] [1 tổng tiền] bị sai ạ." | Chị thu ngân [0 xem lại] [1 hóa đơn]. | Mình [0 đã trả tiền] hai quả [1 dưa hấu]. | Mình [0 chỉ có] [1 một quả]. | "[0 Xin lỗi em], gửi lại em [1 tiền] này."
+
+@ shop-b36 | 초급 | 쇼핑 | id
+en | I Was in Line | A man [0 stepped in front of] [1 me]. | "[0 Excuse me], I was [1 in line]." | He [0 pointed at] the [1 floor]. | The line [0 started] on the [1 other side]. | I [0 had been waiting] for [1 nothing].
+ko | 줄 서 있었어요 | 어떤 아저씨가 [1 제] [0 앞에 끼어들었어요]. | "[0 저기요], 제가 [1 줄 서 있었어요]." | 아저씨는 [1 바닥]을 [0 가리켰어요]. | 줄은 [1 반대쪽]에서 [0 시작이었어요]. | 저는 [1 괜히] [0 기다린 거였어요].
+ja | 並んでいました | 男性が[1 私]の[0 前に入りました]。 | 「[0 すみません]、[1 並んでいたんですが]。」 | 彼は[1 床]を[0 指さしました]。 | 列は[1 反対側]から[0 始まっていました]。 | 私は[1 無駄に][0 待っていたのです]。
+zh | 我在排队 | 一个大叔[0 插到了][1 我]前面。 | “[0 不好意思]，我[1 在排队]。” | 他[0 指了指][1 地上]。 | 队伍是从[1 另一边][0 开始的]。 | 我[1 白白][0 等了半天]。
+es | Estaba en la cola | Un señor [0 se puso delante de] [1 mí]. | «[0 Perdone], estaba [1 en la cola]». | Él [0 señaló] el [1 suelo]. | La cola [0 empezaba] por el [1 otro lado]. | [0 Había esperado] para [1 nada].
+id | Saya Sedang Antre | Seorang bapak [0 menyelak di depan] [1 saya]. | "[0 Permisi], saya [1 sedang antre]." | Ia [0 menunjuk] [1 lantai]. | Antreannya [0 mulai] dari [1 sisi lain]. | Saya [0 sudah menunggu] [1 sia-sia].
+vi | Em xếp hàng rồi | Một chú [0 chen lên trước] [1 mình]. | "[0 Chú ơi], cháu [1 đang xếp hàng] ạ." | Chú [0 chỉ xuống] [1 sàn]. | Hàng [0 bắt đầu] từ [1 phía bên kia]. | Mình [0 đứng đợi] [1 công cốc].
+
+@ shop-b37 | 초급 | 쇼핑 | vi
+en | When Do You Close? | "[0 What time] do you [1 close]?" | "[0 At nine]," said the [1 flower seller]. | It [0 was] one [1 minute to nine]. | I [0 bought] the [1 first flowers] I saw. | They [0 were] [1 plastic].
+ko | 몇 시에 닫아요? | "[1 몇 시]에 [0 닫아요]?" | [1 꽃집 주인]이 "[0 아홉 시요]"라고 했어요. | 그때는 아홉 시 [1 일 분] [0 전이었어요]. | 저는 [1 눈에 띄는 첫 꽃]을 [0 샀어요]. | [0 알고 보니] [1 조화]였어요.
+ja | 何時まで | 「[1 何時]に[0 閉まりますか]。」 | [1 花屋さん]は「[0 九時です]」と言いました。 | その時は九時[1 一分][0 前でした]。 | 私は[1 最初に見た花]を[0 買いました]。 | [0 それは][1 造花]でした。
+zh | 几点关门 | “你们[1 几点][0 关门]？” | [1 花店老板]说：“[0 九点]。” | 当时[0 差][1 一分钟]九点。 | 我[0 买了][1 第一眼看到的花]。 | 那[0 是][1 假花]。
+es | ¿A qué hora cierran? | «¿[0 A qué hora] [1 cierran]?». | «[0 A las nueve]», dijo la [1 florista]. | [0 Faltaba] un [1 minuto para las nueve]. | [0 Compré] las [1 primeras flores] que vi. | [0 Eran] de [1 plástico].
+id | Tutup Jam Berapa? | "[1 Jam berapa] [0 tutupnya]?" | "[0 Jam sembilan]," kata [1 penjual bunga]. | Waktu itu [0 kurang] [1 satu menit] dari jam sembilan. | Saya [0 membeli] [1 bunga pertama] yang terlihat. | Ternyata [0 itu] bunga [1 plastik].
+vi | Mấy giờ đóng cửa | "[1 Mấy giờ] [0 quán đóng] ạ?" | [1 Cô bán hoa] bảo: "[0 Chín giờ]." | Lúc ấy [0 còn] [1 một phút] là chín giờ. | Mình [0 mua ngay] [1 bó đầu tiên] nhìn thấy. | Hóa ra [0 đó là] hoa [1 nhựa].
+
+@ shop-b38 | 초급 | 쇼핑 | all
+en | Write a Name | "[0 Can you write] a [1 name] on it?" | "[0 What name]?" asked the [1 baker]. | "[0 Min]," I said [1 on the phone]. | The cake [0 said] "Happy Birthday, [1 Mean]." | My sister [0 laughed] for a [1 week].
+ko | 이름 써 주세요 | "위에 [1 이름] [0 써 주실 수 있어요]?" | [1 빵집 사장님]이 "[0 무슨 이름이요]?" 하고 물었어요. | [1 전화]로 "[0 민지요]"라고 했어요. | 케이크에는 "생일 축하해, [1 먼지]"라고 [0 적혀 있었어요]. | 언니는 [1 일주일] 동안 [0 웃었어요].
+ja | 名前を入れて | 「[1 名前]を[0 書いてもらえますか]。」 | [1 店主]が「[0 お名前は]？」と聞きました。 | [1 電話]で「[0 ゆきです]」と言いました。 | ケーキには「お誕生日おめでとう、[1 ゆげ]」と[0 ありました]。 | 姉は[1 一週間][0 笑いました]。
+zh | 帮我写个名字 | “[0 能在上面写][1 名字]吗？” | [1 店主]问：“[0 写什么名字]？” | 我在[1 电话]里说：“[0 小美]。” | 蛋糕上[0 写着]“生日快乐，[1 小霉]”。 | 我姐[0 笑了][1 一个星期]。
+es | Ponga un nombre | «¿[0 Puede escribir] un [1 nombre]?». | «¿[0 Qué nombre]?», preguntó el [1 pastelero]. | «[0 Pepa]», dije [1 por teléfono]. | La tarta [0 decía] «Feliz cumpleaños, [1 Pipa]». | Mi hermana [0 se rió] una [1 semana].
+id | Tulis Namanya | "[0 Bisa tulis] [1 nama] di atasnya?" | "[0 Nama siapa]?" tanya [1 pembuat kue]. | "[0 Tini]," kata saya [1 di telepon]. | Di kuenya [0 tertulis] "Selamat ulang tahun, [1 Tikus]". | Kakak saya [0 tertawa] [1 seminggu].
+vi | Ghi tên giúp em | "[0 Chị ghi giúp] [1 cái tên] được không ạ?" | [1 Chị thợ bánh] hỏi: "[0 Tên gì] em?" | Mình nói [1 qua điện thoại]: "[0 Lan ạ]." | Trên bánh [0 ghi] "Chúc mừng sinh nhật [1 Lợn]". | Chị mình [0 cười] suốt [1 một tuần].
+
+@ shop-b39 | 초급 | 쇼핑 | all
+en | Keep It Until Tomorrow | I [0 left my card] at [1 home]. | "[0 Can you keep] this [1 bread] for me?" | "Until [0 what time]?" the [1 woman asked]. | "[0 Until tomorrow] [1 morning]." | "Then [0 I will bake] you a [1 new one]."
+ko | 내일까지 맡아 주세요 | 카드를 [1 집]에 [0 두고 왔어요]. | "이 [1 빵] [0 좀 맡아 주실래요]?" | [1 아주머니]가 "[0 언제까지요]?" 하고 물었어요. | "[0 내일] [1 아침]까지요." | "그럼 [1 새로] [0 구워 놓을게요]."
+ja | 明日まで取り置き | カードを[1 家]に[0 忘れました]。 | 「この[1 パン]、[0 取っておいてもらえますか]。」 | [1 おばさん]が「[0 いつまで]？」と聞きました。 | 「[0 明日]の[1 朝]までです。」 | 「じゃあ[1 新しいの]を[0 焼いておくね]。」
+zh | 能留到明天吗 | 我把卡[0 忘在][1 家里]了。 | “这个[1 面包][0 能帮我留着]吗？” | [1 阿姨]问：“[0 留到什么时候]？” | “[0 留到][1 明天早上]。” | “那我[0 给你烤][1 个新的]。”
+es | Guárdemelo | [0 Olvidé la tarjeta] en [1 casa]. | «¿[0 Me puede guardar] este [1 pan]?». | «¿[0 Hasta cuándo]?», preguntó la [1 señora]. | «[0 Hasta] mañana por la [1 mañana]». | «Entonces [0 te horneo] uno [1 nuevo]».
+id | Simpankan Dulu | [0 Kartu saya tertinggal] di [1 rumah]. | "[0 Bisa simpankan] [1 roti] ini?" | "[0 Sampai kapan]?" tanya [1 ibu itu]. | "[0 Sampai] [1 besok pagi]." | "Kalau begitu [0 saya panggangkan] [1 yang baru]."
+vi | Giữ giúp đến mai | Mình [0 để quên thẻ] ở [1 nhà]. | "[0 Cô giữ giúp cháu] [1 cái bánh] này được không ạ?" | [1 Cô bán bánh] hỏi: "[0 Đến bao giờ]?" | "[0 Đến] [1 sáng mai] ạ." | "Thế cô [0 nướng cho] [1 cái mới]."
+
+@ shop-b40 | 초급 | 쇼핑 | all
+en | Not Today, Thank You | A man [0 offered me] a [1 magic mop]. | "[0 No, thank you]. I [1 have one]." | "[0 Not like] [1 this one]!" | He [0 cleaned] the floor [1 for ten minutes]. | I [0 thanked him] and left with [1 clean shoes].
+ko | 오늘은 괜찮아요 | 아저씨가 [1 마법 걸레]를 [0 권했어요]. | "[0 괜찮습니다]. [1 집에 있어요]." | "[1 이런 건] [0 없을걸요]!" | 아저씨는 [1 십 분 동안] 바닥을 [0 닦았어요]. | 저는 [0 감사 인사를 하고] [1 깨끗한 신발]로 나왔어요.
+ja | 今日はけっこうです | 男性が[1 魔法のモップ]を[0 勧めてきました]。 | 「[0 けっこうです]。[1 持っています]。」 | 「[1 これは]そこらのとは[0 違いますよ]！」 | 彼は[1 十分間]も床を[0 磨きました]。 | 私は[0 お礼を言って]、[1 きれいな靴]で出ました。
+zh | 今天不买了 | 一位大叔[0 向我推销][1 神奇拖把]。 | “[0 不用了，谢谢]，[1 我有]。” | “[0 可没有][1 这样的]！” | 他[0 拖地]拖了[1 十分钟]。 | 我[0 谢过他]，踩着[1 干净的鞋]走了。
+es | Hoy no, gracias | Un señor [0 me ofreció] una [1 fregona mágica]. | «[0 No, gracias]. [1 Ya tengo]». | «¡[0 No como] [1 esta]!». | [0 Fregó] el suelo [1 diez minutos]. | [0 Le di las gracias] y salí con los [1 zapatos limpios].
+id | Tidak Dulu, Pak | Seorang bapak [0 menawari saya] [1 pel ajaib]. | "[0 Tidak, terima kasih]. [1 Sudah punya]." | "[0 Tidak seperti] [1 yang ini]!" | Ia [0 mengepel] lantai [1 sepuluh menit]. | Saya [0 berterima kasih] dan pergi dengan [1 sepatu bersih].
+vi | Thôi, cảm ơn chú | Một chú [0 mời mua] [1 cây lau nhà thần kỳ]. | "[0 Dạ thôi ạ], [1 nhà cháu có rồi]." | "[0 Không giống] [1 cái này] đâu!" | Chú [0 lau sàn] suốt [1 mười phút]. | Mình [0 cảm ơn chú] rồi đi ra với [1 đôi giày sạch].

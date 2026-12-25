@@ -1,0 +1,89 @@
+@ work-b21 | 초급 | 회사 | all
+en | Moving the meeting | "[0 Can we move] the [1 meeting] to three?" | "Sorry, I [0 have another] [1 call] at three." | "[0 How about] four [1 o'clock]?" | "Four [0 works for me]. Which [1 room]?" | "Room two. I will [0 send you] a new [1 invite]."
+ko | 회의 시간 바꾸기 | "[1 회의]를 세 시로 [0 옮길 수 있을까요]?" | "미안해요, 세 시에는 [0 다른] [1 통화]가 있어요." | "네 [1 시]는 [0 어때요]?" | "네 시 [0 좋아요]. 어느 [1 회의실]이에요?" | "2번 방이에요. 새 [1 초대장]을 [0 보내 드릴게요]."
+ja | 会議の時間変更 | 「[1 会議]を三時に[0 変えてもいいですか]。」 | 「すみません、三時は[0 別の][1 電話]があります。」 | 「四[1 時]は[0 どうですか]。」 | 「四時で[0 大丈夫です]。どの[1 部屋]ですか。」 | 「二番の部屋です。新しい[1 招待]を[0 お送りします]。」
+zh | 改会议时间 | “[1 会议][0 能改到]三点吗？” | “抱歉，我三点[0 还有个][1 电话]。” | “四[1 点][0 怎么样]？” | “四点我[0 可以]。哪个[1 房间]？” | “二号房间。我[0 发给你]一个新的[1 邀请]。”
+es | Cambiar la reunión | «¿[0 Podemos pasar] la [1 reunión] a las tres?». | «Lo siento, a las tres [0 tengo otra] [1 llamada]». | «¿[0 Qué tal] a las cuatro en [1 punto]?». | «A las cuatro [0 me viene bien]. ¿En qué [1 sala]?». | «En la dos. [0 Te mando] una nueva [1 invitación]».
+id | Menggeser rapat | "[0 Bisakah kita pindahkan] [1 rapat] ke jam tiga?" | "Maaf, jam tiga saya [0 ada] [1 telepon] lain." | "[0 Bagaimana kalau] [1 jam] empat?" | "Jam empat [0 saya bisa]. [1 Ruang] yang mana?" | "Ruang dua. Saya [0 kirimkan] [1 undangan] baru."
+vi | Đổi giờ họp | "[0 Mình dời] [1 cuộc họp] sang ba giờ được không?" | "Xin lỗi, ba giờ tôi [0 có một] [1 cuộc gọi] khác." | "Bốn [1 giờ] [0 thì sao]?" | "Bốn giờ [0 tôi được]. [1 Phòng] nào?" | "Phòng hai. Tôi [0 gửi cho bạn] [1 lời mời] mới."
+
+@ work-b22 | 초급 | 회사 | ko
+en | Leaving early | Boss, [0 may I] leave [1 early] today? | My child [0 has a] high [1 fever]. | I [0 finished the] [1 report] this morning. | Ms Han [0 will take] my [1 calls]. | I will [0 check my] [1 email] tonight.
+ko | 조퇴 부탁 | 팀장님, 오늘 [1 일찍] [0 퇴근해도 될까요]? | 아이가 [1 열]이 [0 많이 나요]. | [1 보고서]는 오전에 [0 다 끝냈어요]. | 제 [1 전화]는 한 대리님이 [0 받아 주실 거예요]. | [1 메일]은 밤에 [0 확인할게요].
+ja | 早退のお願い | 課長、今日は[1 早く][0 帰ってもいいですか]。 | 子どもが高い[1 熱]を[0 出しています]。 | [1 報告書]は午前中に[0 終わらせました]。 | 私の[1 電話]はハンさんが[0 受けてくれます]。 | [1 メール]は夜に[0 確認します]。
+zh | 请假早退 | 经理，今天我[0 可以][1 早点]走吗？ | 孩子[1 发烧][0 烧得很厉害]。 | [1 报告]我上午就[0 做完了]。 | 我的[1 电话]韩姐[0 会帮忙接]。 | [1 邮件]我晚上[0 会查看]。
+es | Salir antes | Jefa, ¿[0 puedo] irme [1 antes] hoy? | Mi hijo [0 tiene mucha] [1 fiebre]. | [0 He terminado] el [1 informe] esta mañana. | La señora Han [0 atenderá] mis [1 llamadas]. | Esta noche [0 miraré] el [1 correo].
+id | Izin pulang cepat | Bu, [0 bolehkah saya] pulang [1 lebih awal] hari ini? | Anak saya [0 sedang] [1 demam] tinggi. | [1 Laporan] sudah saya [0 selesaikan] tadi pagi. | Bu Han [0 akan menerima] [1 telepon] saya. | Nanti malam saya [0 akan cek] [1 surel].
+vi | Xin về sớm | Sếp ơi, hôm nay em [0 xin phép] về [1 sớm] được không ạ? | Con em [0 đang bị] [1 sốt] cao. | [1 Báo cáo] em [0 làm xong] từ sáng rồi. | Chị Hân [0 sẽ nghe] [1 điện thoại] giúp em. | Tối em [0 sẽ xem] [1 thư].
+
+@ work-b23 | 초급 | 회사 | all
+en | A phone memo | Mr Kim, a woman [0 called for] you at [1 eleven]. | [0 Her name is] Sara, from the [1 print shop]. | Your posters [0 are ready] to [1 collect]. | The shop [0 closes at] [1 six]. | Please [0 call her back] on this [1 number].
+ko | 전화 메모 | 김 과장님, [1 열한 시]에 어떤 여자분 [0 전화가 왔어요]. | [0 성함은] 사라 씨고 [1 인쇄소]에서 일하신대요. | 포스터가 [0 다 됐으니] [1 찾아가시래요]. | 가게는 [1 여섯 시]에 [0 문을 닫아요]. | 이 [1 번호]로 [0 다시 전화해 주세요].
+ja | 電話メモ | キムさん、[1 十一時]に女の人から[0 お電話がありました]。 | [0 お名前は]サラさんで、[1 印刷屋]の方です。 | ポスターが[0 できあがった]ので[1 取りに来て]ほしいそうです。 | お店は[1 六時]に[0 閉まります]。 | この[1 番号]に[0 かけ直してください]。
+zh | 电话留言 | 金经理，[1 十一点]有位女士[0 打电话找您]。 | 她[0 名叫]萨拉，在[1 打印店]工作。 | 您的海报[0 做好了]，可以去[1 取]了。 | 店里[1 六点][0 关门]。 | 请打这个[1 号码][0 给她回电话]。
+es | Nota de una llamada | Señor Kim, una mujer [0 ha llamado preguntando por] usted a las [1 once]. | [0 Se llama] Sara y es de la [1 imprenta]. | Sus carteles [0 ya están listos] para [1 recoger]. | La tienda [0 cierra a] las [1 seis]. | Por favor, [0 devuélvale la llamada] a este [1 número].
+id | Catatan telepon | Pak Kim, ada ibu [0 menelepon mencari] Bapak jam [1 sebelas]. | [0 Namanya] Sara, dari [1 percetakan]. | Poster Bapak [0 sudah jadi] dan bisa [1 diambil]. | Tokonya [0 tutup jam] [1 enam]. | Tolong [0 telepon balik] ke [1 nomor] ini.
+vi | Giấy nhắn điện thoại | Anh Kim, lúc [1 mười một giờ] có một chị [0 gọi tìm anh]. | [0 Chị ấy tên] Sara, bên [1 tiệm in]. | Áp phích của anh [0 xong rồi], anh đến [1 lấy] nhé. | Tiệm [0 đóng cửa lúc] [1 sáu giờ]. | Anh [0 gọi lại cho chị ấy] theo [1 số] này.
+
+@ work-b24 | 초급 | 회사 | ja
+en | The office Wi-Fi | "Excuse me, I [0 cannot connect to] the [1 Wi-Fi]." | "Did you [0 type in] the [1 password]?" | "Yes, but it [0 says it is] [1 wrong]." | "Oh, we [0 changed it] on [1 Friday]." | "The new one is [0 written on] the [1 whiteboard]."
+ko | 사무실 와이파이 | "저기요, [1 와이파이]에 [0 연결이 안 돼요]." | "[1 비밀번호]는 [0 입력하셨어요]?" | "네, 그런데 [1 틀렸다고] [0 나와요]." | "아, [1 금요일]에 [0 바꿨어요]." | "새 비밀번호는 [1 화이트보드]에 [0 적혀 있어요]."
+ja | 会社のWi-Fi | 「すみません、[1 Wi-Fi]に[0 つながりません]。」 | 「[1 パスワード]は[0 入力しましたか]。」 | 「はい、でも[1 違う]と[0 出ます]。」 | 「あ、[1 金曜日]に[0 変えたんです]。」 | 「新しいのは[1 ホワイトボード]に[0 書いてあります]。」
+zh | 公司的无线网 | “不好意思，[1 无线网][0 我连不上]。” | “[1 密码]你[0 输了吗]？” | “输了，可是[0 显示]密码[1 错误]。” | “哦，我们[1 周五][0 改过了]。” | “新密码[0 写在][1 白板]上。”
+es | El wifi de la oficina | «Perdona, [0 no puedo conectarme al] [1 wifi]». | «¿[0 Has metido] la [1 contraseña]?». | «Sí, pero [0 dice que] está [1 mal]». | «Ah, [0 la cambiamos] el [1 viernes]». | «La nueva está [0 escrita en] la [1 pizarra]».
+id | Wi-Fi kantor | "Permisi, saya [0 tidak bisa tersambung ke] [1 Wi-Fi]." | "Sudah [0 memasukkan] [1 kata sandinya]?" | "Sudah, tapi [0 katanya] [1 salah]." | "Oh, [1 Jumat] lalu [0 kami ganti]." | "Yang baru [0 ditulis di] [1 papan tulis]."
+vi | Wi-Fi công ty | "Xin lỗi, tôi [0 không vào được] [1 Wi-Fi]." | "Bạn [0 nhập] [1 mật khẩu] chưa?" | "Rồi, nhưng nó [0 báo là] [1 sai]." | "À, [1 thứ Sáu] vừa rồi [0 đổi rồi]." | "Mật khẩu mới [0 ghi trên] [1 bảng trắng]."
+
+@ work-b25 | 초급 | 회사 | zh
+en | Stuck on the way | Team, I am [0 running late] this [1 morning]. | The [1 subway] has [0 stopped between] two stations. | I [0 will be there] by [1 ten]. | Can someone [0 start the] meeting [1 without me]? | The [1 file] is [0 in the shared] folder.
+ko | 가는 길에 늦어요 | 여러분, 오늘 [1 아침]에 [0 좀 늦어요]. | [1 지하철]이 역과 역 [0 사이에 멈췄어요]. | [1 열 시]까지는 [0 도착할게요]. | [1 저 없이] 회의 [0 먼저 시작해 주실래요]? | [1 파일]은 [0 공유 폴더에] 있어요.
+ja | 途中で足止め | みなさん、今日の[1 朝]は[0 少し遅れます]。 | [1 地下鉄]が駅と駅の[0 間で止まりました]。 | [1 十時]までには[0 着きます]。 | [1 私抜き]で会議を[0 先に始めてもらえますか]。 | [1 ファイル]は[0 共有フォルダに]あります。
+zh | 路上耽搁了 | 各位，今天[1 早上]我[0 要晚到一会儿]。 | [1 地铁][0 停在了]两站之间。 | 我[1 十点]前[0 能到]。 | 谁能[1 不等我][0 先开会]？ | [1 文件][0 在共享]文件夹里。
+es | Voy con retraso | Equipo, esta [1 mañana] [0 voy con retraso]. | El [1 metro] [0 se ha parado entre] dos estaciones. | [0 Estaré allí] antes de las [1 diez]. | ¿Alguien puede [0 empezar la] reunión [1 sin mí]? | El [1 archivo] está [0 en la carpeta] compartida.
+id | Tertahan di jalan | Teman-teman, [1 pagi] ini saya [0 agak terlambat]. | [1 Kereta bawah tanah] [0 berhenti di antara] dua stasiun. | Saya [0 akan sampai] sebelum jam [1 sepuluh]. | Bisa ada yang [0 mulai] rapat [1 tanpa saya]? | [1 Berkasnya] ada [0 di folder bersama].
+vi | Kẹt trên đường | Cả nhóm ơi, [1 sáng] nay mình [0 đến hơi muộn]. | [1 Tàu điện ngầm] [0 dừng giữa] hai ga. | Trước [1 mười giờ] mình [0 sẽ tới]. | Ai [0 bắt đầu] họp trước, [1 không cần đợi mình], được không? | [1 Tệp] ở [0 trong thư mục chung].
+
+@ work-b26 | 초급 | 회사 | es
+en | The meeting room | I [0 would like to] book a [1 room] on Friday. | [0 For how many] [1 people]? | Six, and we [0 need a] [1 screen]. | The big room is [0 free until] [1 noon]. | [0 That is perfect], put my [1 name] down.
+ko | 회의실 예약 | 금요일에 [1 회의실]을 [0 예약하고 싶어요]. | [1 인원]이 [0 몇 명인가요]? | 여섯 명이고 [1 화면]이 [0 필요해요]. | 큰 방은 [1 정오]까지 [0 비어 있어요]. | [0 딱 좋네요], 제 [1 이름]으로 해 주세요.
+ja | 会議室の予約 | 金曜日に[1 会議室]を[0 予約したいです]。 | [1 人数]は[0 何人ですか]。 | 六人で、[1 画面]が[0 必要です]。 | 大きい部屋は[1 正午]まで[0 空いています]。 | [0 ちょうどいいです]、私の[1 名前]でお願いします。
+zh | 订会议室 | 我[0 想订]周五的[1 会议室]。 | [0 一共几个][1 人]？ | 六个，我们[0 需要一块][1 屏幕]。 | 大房间[1 中午]前都[0 空着]。 | [0 太好了]，写我的[1 名字]吧。
+es | Reservar sala | [0 Quisiera] reservar una [1 sala] el viernes. | ¿[0 Para cuántas] [1 personas]? | Seis, y [0 necesitamos una] [1 pantalla]. | La sala grande está [0 libre hasta] el [1 mediodía]. | [0 Perfecto], ponga mi [1 nombre].
+id | Pesan ruang rapat | Saya [0 ingin memesan] [1 ruang] rapat hari Jumat. | [0 Untuk berapa] [1 orang]? | Enam, dan kami [0 perlu] [1 layar]. | Ruang besar [0 kosong sampai] [1 tengah hari]. | [0 Pas sekali], pakai [1 nama] saya.
+vi | Đặt phòng họp | Tôi [0 muốn đặt] [1 phòng] họp vào thứ Sáu. | [0 Cho bao nhiêu] [1 người] ạ? | Sáu người, và chúng tôi [0 cần một] [1 màn hình]. | Phòng lớn [0 trống đến] [1 trưa]. | [0 Tốt quá], ghi [1 tên] tôi nhé.
+
+@ work-b27 | 초급 | 회사 | id
+en | A note about lunch | I am [0 out for] [1 lunch] until one. | If it is [0 urgent], [1 call] me. | The [1 signed] papers are [0 on your desk]. | Please [0 do not move] the blue [1 folder]. | I will [0 be back] with [1 coffee] for you.
+ko | 점심 자리 비움 | 한 시까지 [1 점심] [0 먹으러 나가요]. | [0 급한 일이면] [1 전화] 주세요. | [1 서명한] 서류는 [0 책상 위에] 뒀어요. | 파란 [1 서류철]은 [0 옮기지 말아 주세요]. | [1 커피] 사서 [0 돌아올게요].
+ja | 昼休みのメモ | 一時まで[1 昼食]に[0 出ています]。 | [0 急ぎなら][1 電話]してください。 | [1 署名した]書類は[0 机の上に]置きました。 | 青い[1 ファイル]は[0 動かさないでください]。 | [1 コーヒー]を買って[0 戻ります]。
+zh | 午饭留言 | 我[0 出去吃][1 午饭]了，一点回来。 | [0 有急事]就[1 打电话]。 | [1 签好字的]文件[0 在你桌上]。 | 蓝色[1 文件夹][0 请不要动]。 | 我[0 回来时]给你带[1 咖啡]。
+es | Nota del almuerzo | [0 He salido a] [1 comer] hasta la una. | Si es [0 urgente], [1 llámame]. | Los papeles [1 firmados] están [0 en tu mesa]. | Por favor, [0 no muevas] la [1 carpeta] azul. | [0 Volveré] con un [1 café] para ti.
+id | Catatan makan siang | Saya [0 keluar] [1 makan siang] sampai jam satu. | Kalau [0 mendesak], [1 telepon] saya. | Berkas yang sudah [1 ditandatangani] ada [0 di mejamu]. | Tolong [0 jangan pindahkan] [1 map] biru. | Saya akan [0 kembali] membawa [1 kopi] untukmu.
+vi | Giấy nhắn giờ trưa | Mình [0 ra ngoài] ăn [1 trưa] đến một giờ. | Nếu [0 gấp] thì [1 gọi] mình nhé. | Giấy tờ đã [1 ký] để [0 trên bàn bạn]. | [0 Xin đừng chuyển] [1 tập hồ sơ] xanh. | Lúc [0 quay lại] mình mang [1 cà phê] cho bạn.
+
+@ work-b28 | 초급 | 회사 | vi
+en | Printing in a hurry | "Could you [0 print this] for me? I need ten [1 copies]." | "Sure. [0 Colour or] [1 black and white]?" | "Colour, on [0 both sides], with a [1 staple]." | "The printer is [0 out of] [1 paper]." | "I will [0 go and get] some from the [1 cupboard]."
+ko | 급한 인쇄 | "이것 좀 [0 뽑아 주실래요]? 열 [1 부]가 필요해요." | "네. [1 컬러]예요, [0 흑백이에요]?" | "컬러로 [0 양면] 인쇄해서 [1 스테이플러]로 찍어 주세요." | "프린터에 [1 종이]가 [0 다 떨어졌어요]." | "제가 [1 창고]에서 [0 가져올게요]."
+ja | 急ぎの印刷 | 「これを[0 印刷してもらえますか]。十[1 部]必要です。」 | 「はい。[1 カラー]ですか、[0 白黒ですか]。」 | 「カラーで[0 両面]、[1 ホチキス]でお願いします。」 | 「プリンターの[1 紙]が[0 切れています]。」 | 「[1 倉庫]から[0 取ってきます]。」
+zh | 赶着打印 | “能[0 帮我打印]一下吗？要十[1 份]。” | “好的。[1 彩色]的[0 还是黑白的]？” | “彩色，[0 双面]，用[1 订书钉]订好。” | “打印机[1 纸][0 用完了]。” | “我去[1 柜子]里[0 拿一些]。”
+es | Imprimir con prisa | «¿Me [0 imprimes esto]? Necesito diez [1 copias]». | «Claro. ¿En [1 color] [0 o en blanco y negro]?». | «En color, [0 a doble cara] y con una [1 grapa]». | «La impresora [0 se ha quedado sin] [1 papel]». | «[0 Voy a por] más al [1 armario]».
+id | Mencetak buru-buru | "Bisa [0 cetakkan ini]? Saya perlu sepuluh [1 rangkap]." | "Bisa. [1 Warna] [0 atau hitam putih]?" | "Warna, [0 bolak-balik], pakai [1 staples]." | "Printernya [0 kehabisan] [1 kertas]." | "Saya [0 ambilkan] dari [1 lemari]."
+vi | In gấp | "Bạn [0 in giúp mình] cái này được không? Mình cần mười [1 bản]." | "Được. In [1 màu] [0 hay đen trắng]?" | "In màu, [0 hai mặt], bấm một [1 ghim]." | "Máy in [0 hết] [1 giấy] rồi." | "Mình [0 đi lấy] thêm ở [1 tủ]."
+
+@ work-b29 | 초급 | 회사 | all
+en | My first mistake | I am [0 really sorry], I sent the [1 wrong] file. | It was [0 last month's] price [1 list]. | [0 Do not worry], nobody has [1 opened] it yet. | I will [0 send a] new one [1 right now]. | Next time I will [0 check the] [1 date] first.
+ko | 첫 실수 | [0 정말 죄송해요], [1 잘못된] 파일을 보냈어요. | [0 지난달] [1 가격표]였어요. | [0 걱정 마세요], 아직 아무도 [1 안 열었어요]. | [1 지금 바로] 새 파일을 [0 보낼게요]. | 다음에는 [1 날짜]부터 [0 확인할게요].
+ja | 初めてのミス | [0 本当にすみません]、[1 間違った]ファイルを送りました。 | [0 先月の]価格[1 表]でした。 | [0 心配しないで]、まだ誰も[1 開いていません]。 | [1 今すぐ]新しいのを[0 送ります]。 | 次は[1 日付]を先に[0 確認します]。
+zh | 第一次出错 | [0 实在对不起]，我发[1 错]文件了。 | 那是[0 上个月的]价格[1 表]。 | [0 别担心]，还没有人[1 打开]。 | 我[1 现在][0 就发]一个新的。 | 下次我先[0 核对][1 日期]。
+es | Mi primer error | [0 Lo siento mucho], he mandado el archivo [1 equivocado]. | Era la [1 lista] de precios [0 del mes pasado]. | [0 No te preocupes], nadie lo ha [1 abierto] aún. | [0 Envío] el nuevo [1 ahora mismo]. | La próxima vez [0 comprobaré] la [1 fecha] primero.
+id | Kesalahan pertama | [0 Maaf sekali], saya mengirim berkas yang [1 salah]. | Itu [1 daftar] harga [0 bulan lalu]. | [0 Jangan khawatir], belum ada yang [1 membukanya]. | Saya [0 kirim] yang baru [1 sekarang juga]. | Lain kali saya akan [0 cek] [1 tanggalnya] dulu.
+vi | Lỗi đầu tiên | Em [0 thật sự xin lỗi], em gửi [1 nhầm] tệp rồi. | Đó là [1 bảng] giá [0 tháng trước]. | [0 Đừng lo], chưa ai [1 mở] cả. | Em [0 gửi] bản mới [1 ngay bây giờ]. | Lần sau em sẽ [0 kiểm tra] [1 ngày] trước.
+
+@ work-b30 | 초급 | 회사 | ko
+en | The door card | "I [0 forgot my] [1 card] today. Can you let me in?" | "[0 May I see] your [1 ID]?" | "Here. I [0 work on] the [1 fourth floor]." | "Please [0 wear this] visitor [1 pass]." | "[0 Give it back] when you [1 go home]."
+ko | 출입증 | "오늘 [1 출입증]을 [0 깜빡했어요]. 들여보내 주실 수 있어요?" | "[1 신분증]을 [0 보여 주시겠어요]?" | "여기요. [1 4층]에서 [0 일해요]." | "이 [1 방문증]을 [0 착용해 주세요]." | "[1 퇴근할] 때 [0 돌려주세요]."
+ja | 社員証 | 「今日、[1 社員証]を[0 忘れました]。入れてもらえますか。」 | 「[1 身分証]を[0 見せていただけますか]。」 | 「どうぞ。[1 四階]で[0 働いています]。」 | 「この来客[1 証]を[0 つけてください]。」 | 「[1 お帰り]の時に[0 返してください]。」
+zh | 门禁卡 | “我今天[0 忘带][1 门卡]了。能让我进去吗？” | “[0 可以看一下]您的[1 证件]吗？” | “给您。我在[1 四楼][0 上班]。” | “请[0 戴上]这张访客[1 证]。” | “[1 下班]时[0 请还回来]。”
+es | La tarjeta de acceso | «Hoy [0 he olvidado mi] [1 tarjeta]. ¿Me deja entrar?». | «¿[0 Me enseña] su [1 carné]?». | «Tenga. [0 Trabajo en] la [1 cuarta planta]». | «[0 Póngase este] [1 pase] de visitante». | «[0 Devuélvalo] cuando [1 se vaya]».
+id | Kartu akses | "Hari ini saya [0 lupa bawa] [1 kartu]. Bisa bukakan pintu?" | "[0 Boleh saya lihat] [1 identitas] Anda?" | "Ini. Saya [0 kerja di] [1 lantai empat]." | "Silakan [0 pakai] [1 kartu tamu] ini." | "[0 Kembalikan] saat [1 pulang]."
+vi | Thẻ ra vào | "Hôm nay tôi [0 quên mang] [1 thẻ]. Cho tôi vào được không?" | "[0 Cho tôi xem] [1 giấy tờ] được không?" | "Đây ạ. Tôi [0 làm ở] [1 tầng bốn]." | "Anh [0 đeo] [1 thẻ khách] này nhé." | "Lúc [1 ra về] anh [0 trả lại] nhé."

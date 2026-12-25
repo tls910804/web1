@@ -1,0 +1,89 @@
+@ plan-b21 | 초급 | 약속 | all
+en | Booking a table | Hello, I [0 would like to book] a [1 table]. | For [0 how many] [1 people]? | Four, this [1 Friday], [0 if possible]. | We [0 are full] at six, but [1 eight] is fine. | Great. [0 Put it under] the [1 name] Kim.
+ko | 자리 예약 | 여보세요, [1 자리] [0 예약하고 싶은데요]. | [0 몇 분] [1 이세요]? | [0 가능하면] 이번 [1 금요일], 네 명이요. | 여섯 시는 [0 다 찼는데] [1 여덟] 시는 괜찮아요. | 좋아요. 김이라는 [1 이름]으로 [0 해 주세요].
+ja | 席の予約 | もしもし、[1 席]を[0 予約したいのですが]。 | [0 何名][1 様]ですか。 | [0 できれば]今週の[1 金曜日]、４人です。 | ６時は[0 満席ですが]、[1 ８]時なら大丈夫です。 | よかった。キムの[1 名前]で[0 お願いします]。
+zh | 订位 | 您好，我[0 想订]一张[1 桌子]。 | [0 几位][1 客人]？ | [0 可以的话]这周[1 五]，四个人。 | 六点[0 订满了]，[1 八]点可以。 | 太好了。请[0 记在]金这个[1 名字]下。
+es | Reservar mesa | Hola, [0 quería reservar] una [1 mesa]. | ¿Para [0 cuántas] [1 personas]? | Cuatro, este [1 viernes], [0 si puede ser]. | A las seis [0 está lleno], pero a las [1 ocho] sí. | Genial. [0 Póngala a] [1 nombre] de Kim.
+id | Pesan meja | Halo, saya [0 mau pesan] [1 meja]. | Untuk [0 berapa] [1 orang]? | Empat, hari [1 Jumat] ini, [0 kalau bisa]. | Jam enam [0 sudah penuh], tapi jam [1 delapan] bisa. | Bagus. [0 Atas] [1 nama] Kim, ya.
+vi | Đặt bàn | Alô, mình [0 muốn đặt] một [1 bàn]. | Cho [0 mấy] [1 người] ạ? | Bốn người, [1 thứ sáu] này, [0 nếu được]. | Sáu giờ [0 kín rồi], nhưng [1 tám] giờ thì được. | Tuyệt. [0 Ghi giúp] [1 tên] Kim nhé.
+
+@ plan-b22 | 초급 | 약속 | ko
+en | A walk after dinner | [0 How about] a short [1 walk] tonight? | Sure. [0 Where shall] we [1 meet]? | [0 In front of] the [1 flower shop] at eight. | Should I [0 bring] a [1 jacket]? | Yes, it [0 gets] [1 chilly] by the river.
+ko | 저녁 산책 | 오늘 밤 [1 산책] 잠깐 [0 어때]? | 좋아. [0 어디서] [1 만날까]? | 여덟 시에 [1 꽃집] [0 앞에서]. | [1 겉옷] [0 가져갈까]? | 응, 강가는 [0 점점] [1 쌀쌀해지거든].
+ja | 夕食後の散歩 | 今夜、少し[1 散歩]は[0 どう]？ | いいよ。[0 どこで][1 会う]？ | ８時に[1 花屋]の[0 前で]。 | [1 上着]を[0 持っていこうか]。 | うん、川沿いは[1 肌寒く][0 なるよ]。
+zh | 饭后散步 | 今晚去[1 散散步][0 怎么样]？ | 好啊。[0 在哪儿][1 见]？ | 八点在[1 花店][0 门口]。 | 要[0 带]件[1 外套]吗？ | 要，河边会[0 变][1 凉]。
+es | Paseo después de cenar | ¿[0 Qué tal] un [1 paseo] corto esta noche? | Vale. ¿[0 Dónde] nos [1 vemos]? | [0 Delante de] la [1 floristería] a las ocho. | ¿[0 Llevo] una [1 chaqueta]? | Sí, junto al río [0 se pone] [1 fresquito].
+id | Jalan sehabis makan | [0 Bagaimana kalau] [1 jalan-jalan] sebentar malam ini? | Boleh. Kita [1 ketemu] [0 di mana]? | [0 Di depan] [1 toko bunga] jam delapan. | Perlu [0 bawa] [1 jaket]? | Iya, di tepi sungai [0 jadi] [1 dingin].
+vi | Đi dạo sau bữa tối | Tối nay đi [1 dạo] một lát [0 thì sao]? | Được. [1 Gặp] [0 ở đâu]? | Tám giờ [0 trước] [1 tiệm hoa] nhé. | Có nên [0 mang] [1 áo khoác] không? | Có, ra bờ sông [0 sẽ] [1 se lạnh].
+
+@ plan-b23 | 초급 | 약속 | ja
+en | Study time | [0 Let's study] English on [1 Monday]. | [0 What time] do you [1 finish] work? | I am [0 free] after [1 seven]. | [0 My place] or a [1 café]? | A café. I [0 cannot focus] at [1 home].
+ko | 공부 약속 | [1 월요일]에 영어 [0 공부하자]. | 일은 [0 몇 시에] [1 끝나]? | [1 일곱] 시 이후엔 [0 한가해]. | [0 우리 집], 아니면 [1 카페]? | 카페. [1 집]에선 [0 집중이 안 돼].
+ja | 勉強の約束 | [1 月曜日]に英語を[0 勉強しよう]。 | 仕事は[0 何時に][1 終わる]？ | [1 ７]時以降は[0 空いてる]。 | [0 うち]にする？[1 カフェ]にする？ | カフェ。[1 家]だと[0 集中できないんだ]。
+zh | 约学习 | [1 星期一][0 一起学]英语吧。 | 你[0 几点][1 下班]？ | [1 七]点以后我[0 有空]。 | [0 来我家]还是去[1 咖啡店]？ | 咖啡店吧。在[1 家]我[0 集中不了]。
+es | Quedar para estudiar | El [1 lunes] [0 estudiamos] inglés. | ¿[0 A qué hora] [1 sales] del trabajo? | [0 Estoy libre] a partir de las [1 siete]. | ¿[0 En mi casa] o en una [1 cafetería]? | Cafetería. En [1 casa] [0 no me concentro].
+id | Janji belajar | [0 Ayo belajar] bahasa Inggris hari [1 Senin]. | Kamu [1 selesai] kerja [0 jam berapa]? | Aku [0 senggang] setelah jam [1 tujuh]. | [0 Di rumahku] atau di [1 kafe]? | Kafe saja. Di [1 rumah] aku [0 tidak bisa fokus].
+vi | Hẹn học chung | [1 Thứ hai] mình [0 học] tiếng Anh nhé. | [0 Mấy giờ] bạn [1 tan làm]? | Sau [1 bảy] giờ mình [0 rảnh]. | [0 Qua nhà mình] hay ra [1 quán cà phê]? | Ra quán đi. Ở [1 nhà] mình [0 không tập trung được].
+
+@ plan-b24 | 초급 | 약속 | zh
+en | Sharing a ride | Are you [0 driving] to the [1 wedding] on Sunday? | Yes. [0 Do you need] a [1 lift]? | That would [0 help a lot]. What about [1 petrol]? | [0 Don't worry]. Just buy me a [1 coffee]. | Deal. [0 Pick me up] at the [1 station].
+ko | 차 같이 타기 | 일요일 [1 결혼식]에 [0 차 몰고 가]? | 응. [1 태워] 줄 [0 필요 있어]? | 그럼 [0 정말 고맙지]. [1 기름값]은? | [0 걱정 마]. [1 커피]나 한 잔 사. | 좋아. [1 역]에서 [0 태워 줘].
+ja | 車に乗せて | 日曜の[1 結婚式]、[0 車で行く]？ | うん。[1 乗せて]いく[0 必要ある]？ | [0 すごく助かる]。[1 ガソリン代]は？ | [0 気にしないで]。[1 コーヒー]をおごって。 | 決まり。[1 駅]で[0 拾ってね]。
+zh | 搭个车 | 星期天的[1 婚礼]，你[0 开车去]吗？ | 开。[0 你需要][1 搭车]吗？ | 那可[0 帮大忙了]。[1 油钱]呢？ | [0 别担心]，请我喝杯[1 咖啡]就行。 | 一言为定。到[1 车站][0 接我]。
+es | Ir en coche juntos | ¿[0 Vas en coche] a la [1 boda] el domingo? | Sí. ¿[0 Necesitas] que te [1 lleve]? | [0 Me vendría genial]. ¿Y la [1 gasolina]? | [0 No te preocupes]. Invítame a un [1 café]. | Trato hecho. [0 Recógeme] en la [1 estación].
+id | Nebeng | Kamu [0 bawa mobil] ke [1 pernikahan] hari Minggu? | Iya. [0 Kamu perlu] [1 tumpangan]? | Itu [0 sangat membantu]. [1 Bensinnya] bagaimana? | [0 Tenang saja]. Traktir [1 kopi] saja. | Sepakat. [0 Jemput aku] di [1 stasiun].
+vi | Đi nhờ xe | Chủ nhật bạn [0 lái xe] đi [1 đám cưới] à? | Ừ. [0 Bạn cần] [1 đi nhờ] không? | Vậy thì [0 đỡ quá]. Còn tiền [1 xăng]? | [0 Đừng lo]. Mời mình ly [1 cà phê] là được. | Chốt. [0 Đón mình] ở [1 nhà ga] nhé.
+
+@ plan-b25 | 초급 | 약속 | es
+en | Turning thirty | I [0 am turning] thirty on [1 Saturday]. | [0 Would you like to] come to my [1 party]? | I'd love to. [0 What should] I [1 bring]? | [0 Just yourself]. There is lots of [1 food]. | Then I will [0 bring] some [1 flowers].
+ko | 서른 살 생일 | [1 토요일]에 나 서른 [0 살이 돼]. | 내 [1 파티]에 [0 올래]? | 좋지. [0 뭘] [1 가져갈까]? | [0 몸만 와]. [1 음식]은 많아. | 그럼 [1 꽃]을 [0 가져갈게].
+ja | ３０歳の誕生日 | [1 土曜日]で３０歳[0 になります]。 | [1 パーティー]に[0 来ませんか]。 | ぜひ。[0 何を][1 持っていこう]？ | [0 手ぶらで来て]。[1 料理]はたくさんあるから。 | じゃあ[1 お花]を[0 持っていくね]。
+zh | 三十岁生日 | [1 星期六]我就三十岁[0 了]。 | [0 要不要]来我的[1 派对]？ | 太好了。我该[1 带][0 什么]？ | [0 人来就行]，[1 吃的]多着呢。 | 那我[0 带]束[1 花]。
+es | Cumplo treinta | El [1 sábado] [0 cumplo] treinta. | ¿[0 Te apetece] venir a mi [1 fiesta]? | Encantado. ¿[0 Qué] [1 llevo]? | [0 Solo ven tú]. Habrá mucha [1 comida]. | Entonces [0 llevaré] unas [1 flores].
+id | Ulang tahun ke-30 | Hari [1 Sabtu] aku [0 genap] tiga puluh. | [0 Mau tidak] datang ke [1 pestaku]? | Mau dong. Aku [1 bawa] [0 apa]? | [0 Datang saja]. [1 Makanan] banyak. | Kalau begitu aku [0 bawakan] [1 bunga].
+vi | Sinh nhật ba mươi | [1 Thứ bảy] này mình [0 tròn] ba mươi. | Bạn [0 đến dự] [1 tiệc] của mình nhé? | Thích quá. Mình nên [1 mang] [0 gì]? | [0 Đến người thôi]. [1 Đồ ăn] nhiều lắm. | Vậy mình [0 mang] bó [1 hoa].
+
+@ plan-b26 | 초급 | 약속 | id
+en | I have a cold | I am sorry. I [0 can't make it] [1 tonight]. | I [0 caught a] bad [1 cold]. | [0 Get some] [1 rest]. Do you need anything? | Just [0 lots of] warm [1 water]. | Let's [0 try again] next [1 week].
+ko | 감기 걸렸어 | 미안해. [1 오늘 밤]은 [0 못 가겠어]. | 심한 [1 감기]에 [0 걸렸거든]. | [1 푹] [0 쉬어]. 뭐 필요한 거 있어? | 따뜻한 [1 물]이나 [0 많이 마시면 돼]. | 다음 [1 주]에 [0 다시 잡자].
+ja | 風邪をひいた | ごめん。[1 今夜]は[0 行けない]。 | ひどい[1 風邪]を[0 ひいたの]。 | [0 ゆっくり][1 休んで]ね。何かいる？ | 温かい[1 お湯]を[0 たくさん飲むだけ]。 | 来[1 週][0 また予定しよう]。
+zh | 我感冒了 | 对不起，[1 今晚]我[0 去不了]了。 | 我[0 得了]重[1 感冒]。 | [0 好好][1 休息]吧。需要什么吗？ | [0 多喝]点热[1 水]就好。 | 下[1 周][0 再约]吧。
+es | Estoy resfriado | Lo siento. [1 Esta noche] [0 no puedo ir]. | [0 He pillado] un buen [1 resfriado]. | [0 Descansa] [1 mucho]. ¿Necesitas algo? | Solo [0 beber bastante] [1 agua] caliente. | [0 Lo intentamos otra vez] la [1 semana] que viene.
+id | Aku pilek | Maaf, [1 malam ini] aku [0 tidak bisa datang]. | Aku [0 kena] [1 pilek] berat. | [0 Banyak-banyak] [1 istirahat]. Perlu sesuatu? | Cuma perlu [0 banyak minum] [1 air] hangat. | Kita [0 coba lagi] [1 minggu] depan.
+vi | Mình bị cảm | Xin lỗi, [1 tối nay] mình [0 không đi được]. | Mình [0 bị] [1 cảm] nặng. | Nhớ [1 nghỉ ngơi] [0 cho khỏe]. Có cần gì không? | Chỉ cần [0 uống nhiều] [1 nước] ấm thôi. | [1 Tuần] sau mình [0 hẹn lại] nhé.
+
+@ plan-b27 | 초급 | 약속 | vi
+en | What should I bring? | The [1 dinner] is [0 at my] place. | [0 Should I bring] a [1 dessert]? | We [0 already have] a [1 cake]. | Then [0 how about] some [1 juice]? | Perfect. [0 Come by] around [1 seven].
+ko | 뭘 가져갈까 | [1 저녁] 식사는 우리 [0 집에서 해]. | [1 후식] [0 사 갈까]? | [1 케이크]는 [0 벌써 있어]. | 그럼 [1 주스] 좀 [0 어때]? | 딱 좋아. [1 일곱] 시쯤 [0 들러].
+ja | 何を持っていく？ | [1 夕食]は[0 うちで]やるよ。 | [1 デザート]を[0 持っていこうか]。 | [1 ケーキ]は[0 もうあるの]。 | じゃあ[1 ジュース]は[0 どう]？ | 完璧。[1 ７]時ごろ[0 来てね]。
+zh | 带点什么 | [1 晚饭][0 在我]家吃。 | [0 要我带]个[1 甜点]吗？ | [1 蛋糕][0 已经有]了。 | 那带点[1 果汁][0 怎么样]？ | 好极了。[1 七]点左右[0 过来]。
+es | ¿Qué llevo? | La [1 cena] es [0 en mi] casa. | ¿[0 Llevo] un [1 postre]? | [0 Ya tenemos] una [1 tarta]. | Entonces, ¿[0 qué tal] un poco de [1 zumo]? | Perfecto. [0 Pásate] sobre las [1 siete].
+id | Bawa apa? | [1 Makan malamnya] [0 di rumahku]. | Perlu [0 aku bawa] [1 pencuci mulut]? | [1 Kue] [0 sudah ada]. | Kalau begitu [1 jus] [0 bagaimana]? | Pas. [0 Mampir] sekitar jam [1 tujuh].
+vi | Mang gì đây? | [1 Bữa tối] làm [0 ở nhà mình]. | Mình [0 mua] [1 món tráng miệng] nhé? | [1 Bánh kem] [0 có sẵn rồi]. | Vậy ít [1 nước ép] [0 được không]? | Quá chuẩn. Tầm [1 bảy] giờ [0 ghé nhé].
+
+@ plan-b28 | 초급 | 약속 | en
+en | At the bus stop | I [0 am at] the bus [1 stop]. | I [0 can't see] you. What are you [1 wearing]? | A [0 bright yellow] [1 raincoat]. | Oh, you are [0 across] the [1 street]! | [0 Stay there]. I will wait for the green [1 light].
+ko | 버스 정류장에서 | 나 버스 [1 정류장]에 [0 와 있어]. | 네가 [0 안 보여]. 뭐 [1 입었어]? | [0 샛노란] [1 비옷]. | 아, [1 길] [0 건너편]이구나! | [0 거기 있어]. 초록 [1 불] 기다릴게.
+ja | バス停で | バス[1 停]に[0 着いたよ]。 | [0 見えないな]。何を[1 着てる]？ | [0 真っ黄色の][1 レインコート]。 | あ、[1 道]の[0 向こう側]だ！ | [0 そこにいて]。青[1 信号]を待つから。
+zh | 在公交站 | 我[0 在]公交[1 站]了。 | 我[0 看不见]你。你[1 穿]什么？ | 一件[0 亮黄色的][1 雨衣]。 | 哦，你在[1 马路][0 对面]！ | [0 别动]，我等绿[1 灯]。
+es | En la parada | [0 Estoy en] la [1 parada] del autobús. | [0 No te veo]. ¿Qué [1 llevas puesto]? | Un [1 chubasquero] [0 amarillo chillón]. | ¡Ah, estás [0 al otro lado] de la [1 calle]! | [0 Quédate ahí]. Espero el [1 semáforo] en verde.
+id | Di halte | Aku [0 sudah di] [1 halte] bus. | Aku [0 tidak melihatmu]. Kamu [1 pakai] apa? | [1 Jas hujan] [0 kuning terang]. | Oh, kamu [0 di seberang] [1 jalan]! | [0 Tunggu di situ]. Aku tunggu [1 lampu] hijau.
+vi | Ở trạm xe buýt | Mình [0 đang ở] [1 trạm] xe buýt. | Mình [0 không thấy] bạn. Bạn [1 mặc] gì? | Cái [1 áo mưa] [0 vàng chóe]. | A, bạn ở [0 bên kia] [1 đường]! | [0 Đứng yên đó]. Mình đợi [1 đèn] xanh.
+
+@ plan-b29 | 초급 | 약속 | all
+en | Swimming together | Do you [0 want to] go [1 swimming] on Sunday? | I [0 am not] very [1 good] at it. | [0 No problem]. We can stay in the [1 shallow] end. | What time does the [1 pool] [0 open]? | At nine. [0 Don't forget] your [1 towel].
+ko | 같이 수영 | 일요일에 [1 수영] [0 갈래]? | 나 그거 [1 잘] [0 못해]. | [0 괜찮아]. [1 얕은] 데 있으면 돼. | [1 수영장]은 몇 시에 [0 열어]? | 아홉 시. [1 수건] [0 잊지 마].
+ja | 一緒に泳ごう | 日曜日、[1 泳ぎ]に[0 行かない]？ | あまり[1 得意]じゃ[0 ないんだ]。 | [0 大丈夫]。[1 浅い]ところにいればいいよ。 | [1 プール]は何時に[0 開くの]？ | ９時。[1 タオル]を[0 忘れないで]。
+zh | 一起游泳 | 星期天[0 想不想]去[1 游泳]？ | 我游得[0 不太][1 好]。 | [0 没关系]，我们就在[1 浅水]区。 | [1 泳池]几点[0 开门]？ | 九点。[0 别忘了]带[1 毛巾]。
+es | Ir a nadar | ¿[0 Quieres] ir a [1 nadar] el domingo? | [0 No se me da] muy [1 bien]. | [0 No pasa nada]. Nos quedamos en la parte [1 poco honda]. | ¿A qué hora [0 abre] la [1 piscina]? | A las nueve. [0 No olvides] la [1 toalla].
+id | Berenang bareng | [0 Mau tidak] pergi [1 berenang] hari Minggu? | Aku [0 kurang] [1 pandai]. | [0 Tidak masalah]. Kita di bagian [1 dangkal] saja. | [1 Kolamnya] [0 buka] jam berapa? | Jam sembilan. [0 Jangan lupa] [1 handukmu].
+vi | Đi bơi chung | Chủ nhật [0 muốn đi] [1 bơi] không? | Mình bơi [0 không] [1 giỏi] lắm. | [0 Không sao]. Mình đứng chỗ [1 nông] thôi. | [1 Bể bơi] mấy giờ [0 mở cửa]? | Chín giờ. [0 Đừng quên] [1 khăn tắm].
+
+@ plan-b30 | 초급 | 약속 | all
+en | Moving the lesson | Can we [0 change] the [1 time] of our lesson? | Sure. [0 What works] for [1 you]? | [0 Would] Thursday at [1 five] work? | I have [0 another student] [1 then]. | [0 Then how about] [1 six]?
+ko | 수업 시간 바꾸기 | 수업 [1 시간]을 [0 바꿀 수 있을까요]? | 그럼요. [1 언제가] [0 좋으세요]? | 목요일 [1 다섯] 시는 [0 어때요]? | [1 그때는] [0 다른 학생이 있어요]. | [0 그럼] [1 여섯] 시는요?
+ja | 授業の時間変更 | レッスンの[1 時間]を[0 変えられますか]。 | もちろん。[1 ご都合の][0 いい]のは？ | 木曜の[1 ５時]は[0 いかがですか]。 | [1 その時間]は[0 別の生徒がいます]。 | [0 では][1 ６]時はどうでしょう。
+zh | 改上课时间 | 我们的课能[0 换]个[1 时间]吗？ | 可以。[1 你]什么时候[0 方便]？ | 周四[1 五]点[0 行吗]？ | [1 那个时间]我[0 有别的学生]。 | [0 那么][1 六]点呢？
+es | Cambiar la clase | ¿Podemos [0 cambiar] la [1 hora] de la clase? | Claro. ¿Qué [0 te viene bien] a [1 ti]? | ¿[0 Podría ser] el jueves a las [1 cinco]? | [1 A esa hora] [0 tengo otro alumno]. | ¿[0 Y entonces] a las [1 seis]?
+id | Ganti jam les | Bisa [0 ganti] [1 jam] les kita? | Bisa. Yang [0 cocok] untuk [1 Anda]? | Kamis jam [1 lima] [0 bagaimana]? | [1 Jam segitu] saya [0 ada murid lain]. | [0 Kalau begitu] jam [1 enam]?
+vi | Đổi giờ học | Mình [0 đổi] [1 giờ] học được không ạ? | Được chứ. [1 Bạn] thấy lúc nào [0 tiện]? | Thứ năm lúc [1 năm] giờ [0 được không ạ]? | [1 Giờ đó] mình [0 có học sinh khác]. | [0 Vậy thì] [1 sáu] giờ nhé?

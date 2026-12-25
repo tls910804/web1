@@ -1,0 +1,89 @@
+@ feel-b21 | 초급 | 감정 | all
+en | First day nerves | [0 I am a little] [1 nervous] today. | [0 It is my first day] at a new [1 gym]. | [0 I don't know] where the [1 lockers] are. | A man asks, “[0 Do you need] any [1 help]?” | [0 I feel much] [1 better] now.
+ko | 첫날의 긴장 | 오늘은 [0 조금] [1 긴장돼요]. | 새 [1 헬스장]에 [0 처음 가는 날이에요]. | [1 사물함]이 [0 어디 있는지 모르겠어요]. | 어떤 아저씨가 “[1 도움] [0 필요하세요]?” 하고 물어요. | 이제 [0 훨씬] [1 나아졌어요].
+ja | 初日の緊張 | 今日は[0 少し][1 緊張しています]。 | 新しい[1 ジム]に[0 初めて行く日です]。 | [1 ロッカー]が[0 どこにあるか分かりません]。 | 男の人が「[1 お手伝い][0 しましょうか]」と聞きます。 | もう[0 ずっと][1 楽になりました]。
+zh | 第一天的紧张 | 今天我[0 有点][1 紧张]。 | 这是我[0 第一天]去新的[1 健身房]。 | 我[0 不知道][1 储物柜]在哪儿。 | 一位大哥问：“[0 需要][1 帮忙]吗？” | 现在我[0 感觉][1 好多了]。
+es | Nervios del primer día | Hoy estoy [0 un poco] [1 nervioso]. | Es mi [0 primer día] en un [1 gimnasio] nuevo. | [0 No sé dónde] están las [1 taquillas]. | Un señor pregunta: «¿[0 Necesitas] [1 ayuda]?». | Ahora me siento [0 mucho] [1 mejor].
+id | Gugup hari pertama | Hari ini aku [0 agak] [1 gugup]. | Ini [0 hari pertamaku] di [1 pusat kebugaran] baru. | Aku [0 tidak tahu di mana] [1 lokernya]. | Seorang bapak bertanya, “[0 Perlu] [1 bantuan]?” | Sekarang aku merasa [0 jauh] lebih [1 lega].
+vi | Hồi hộp ngày đầu | Hôm nay mình [0 hơi] [1 run]. | Đây là [0 ngày đầu tiên] mình đến [1 phòng tập] mới. | Mình [0 không biết] [1 tủ đồ] ở đâu. | Một chú hỏi: “[0 Cháu có cần] [1 giúp] không?” | Giờ mình thấy [0 đỡ hơn] [1 nhiều].
+
+@ feel-b22 | 초급 | 감정 | ko
+en | I'd rather rest | My friend [0 wants to] go [1 dancing]. | [0 To be honest], I am very [1 tired]. | I say, “[0 Maybe next] [1 time].” | She says, “[0 No] [1 problem]!” | [0 Why was I] so [1 worried]?
+ko | 오늘은 쉬고 싶어 | 친구가 [1 춤추러] [0 가고 싶어 해요]. | [0 솔직히] 저는 너무 [1 피곤해요]. | 저는 “[1 다음에] [0 가자]”라고 말해요. | 친구는 “[1 괜찮아], [0 문제없어]!”라고 해요. | [0 왜 그렇게] [1 걱정했을까요]?
+ja | 今日は休みたい | 友達が[1 踊りに][0 行きたがっています]。 | [0 正直に言うと]、とても[1 疲れています]。 | 「[0 また][1 今度]ね」と言います。 | 友達は「[0 全然][1 大丈夫]！」と言います。 | [0 どうしてあんなに][1 心配したのでしょう]。
+zh | 今天想休息 | 朋友[0 想去][1 跳舞]。 | [0 说实话]，我很[1 累]。 | 我说：“[0 下][1 次]吧。” | 她说：“[0 没][1 问题]！” | 我[0 之前为什么]那么[1 担心]呢？
+es | Prefiero descansar | Mi amiga [0 quiere ir a] [1 bailar]. | [0 La verdad], estoy muy [1 cansado]. | Le digo: «[0 Mejor otro] [1 día]». | Ella dice: «¡[0 Sin] [1 problema]!». | ¿[0 Por qué estaba] tan [1 preocupado]?
+id | Aku ingin istirahat | Temanku [0 ingin pergi] [1 berdansa]. | [0 Jujur saja], aku sangat [1 capek]. | Aku bilang, “[0 Lain] [1 kali] saja.” | Dia bilang, “[0 Tidak] [1 masalah]!” | [0 Kenapa tadi aku] begitu [1 khawatir]?
+vi | Mình muốn nghỉ | Bạn mình [0 muốn đi] [1 nhảy]. | [0 Thật lòng thì] mình [1 mệt] lắm. | Mình bảo: “[0 Để] [1 khi khác] nhé.” | Bạn bảo: “[0 Không] [1 sao] đâu!” | [0 Sao lúc nãy] mình [1 lo] thế nhỉ?
+
+@ feel-b23 | 초급 | 감정 | all
+en | I made this | [0 I made] dinner [1 by myself] tonight. | The rice is [0 a bit] [1 hard]. | The soup is [0 too] [1 salty]. | But I am [0 really] [1 proud]. | [0 Would you like] some [1 more]?
+ko | 내가 만든 저녁 | 오늘 저녁은 [1 혼자서] [0 만들었어요]. | 밥은 [0 좀] [1 딱딱해요]. | 국은 [0 너무] [1 짜요]. | 그래도 [0 정말] [1 뿌듯해요]. | [1 더] [0 드실래요]?
+ja | 私が作った夕食 | 今夜の夕食は[1 一人で][0 作りました]。 | ご飯は[0 ちょっと][1 かたいです]。 | スープは[0 しょっぱ][1 すぎます]。 | でも[0 本当に][1 誇らしいです]。 | [1 もっと][0 いかがですか]。
+zh | 我做的晚饭 | 今晚的饭是我[1 自己][0 做的]。 | 米饭[0 有点][1 硬]。 | 汤[0 太][1 咸]了。 | 可我[0 真的]很[1 得意]。 | [0 要不要][1 再]来点？
+es | La cena que hice | Esta noche [0 he hecho] la cena [1 yo solo]. | El arroz está [0 un poco] [1 duro]. | La sopa está [0 demasiado] [1 salada]. | Pero estoy [0 muy] [1 orgulloso]. | ¿[0 Quieres] un poco [1 más]?
+id | Makan malam buatanku | Malam ini aku [0 memasak] [1 sendiri]. | Nasinya [0 agak] [1 keras]. | Supnya [0 terlalu] [1 asin]. | Tapi aku [0 benar-benar] [1 bangga]. | [0 Mau] [1 tambah] lagi?
+vi | Bữa tối mình nấu | Tối nay mình [1 tự] [0 nấu cơm]. | Cơm thì [0 hơi] [1 cứng]. | Canh thì [0 quá] [1 mặn]. | Nhưng mình [0 thật sự] [1 tự hào]. | [0 Ăn] [1 thêm] không?
+
+@ feel-b24 | 초급 | 감정 | en
+en | I'm so sorry I'm late | [0 I am so sorry] I am [1 late]. | The [1 bus] [0 never came]. | [0 I should have] [1 called] you. | [0 Were you] waiting [1 long]? | [0 Let me] buy you a [1 drink].
+ko | 늦어서 미안해 | [1 늦어서] [0 정말 미안해]. | [1 버스]가 [0 끝내 안 왔어]. | [1 전화]를 [0 했어야 했는데]. | [1 오래] [0 기다렸어]? | 내가 [1 음료] [0 살게].
+ja | 遅れてごめん | [1 遅れて][0 本当にごめん]。 | [1 バス]が[0 全然来なかったの]。 | [1 電話]を[0 するべきだった]。 | [1 長く][0 待った]？ | [1 飲み物]を[0 おごらせて]。
+zh | 对不起我迟到了 | [0 真对不起]，我[1 迟到]了。 | [1 公交车][0 一直没来]。 | 我[0 本该]给你打个[1 电话]。 | 你[0 等了]很[1 久]吗？ | [0 让我]请你喝杯[1 饮料]吧。
+es | Perdona el retraso | [0 Perdona mucho] por llegar [1 tarde]. | El [1 autobús] [0 no venía nunca]. | [0 Tenía que haberte] [1 llamado]. | ¿[0 Llevas] [1 mucho] esperando? | [0 Déjame] invitarte a una [1 bebida].
+id | Maaf aku telat | [0 Maaf sekali] aku [1 terlambat]. | [1 Busnya] [0 tak kunjung datang]. | [0 Seharusnya aku] [1 menelepon]. | [0 Sudah] menunggu [1 lama]? | [0 Biar aku] traktir [1 minum].
+vi | Xin lỗi mình đến muộn | [0 Mình xin lỗi nhiều] vì đến [1 muộn]. | [1 Xe buýt] [0 mãi không đến]. | [0 Đáng lẽ mình phải] [1 gọi] cho bạn. | [0 Bạn đợi] có [1 lâu] không? | [0 Để mình] mời bạn [1 nước] nhé.
+
+@ feel-b25 | 초급 | 감정 | es
+en | A lonely holiday | [0 Everyone has] gone [1 home] for the holiday. | The street is [0 very] [1 quiet]. | [0 I miss] my [1 family] today. | I [1 call] my mom [0 right away]. | Her voice [0 makes me] [1 happy].
+ko | 외로운 명절 | [0 다들] 명절이라 [1 고향]에 갔어요. | 거리가 [0 아주] [1 조용해요]. | 오늘은 [1 가족]이 [0 보고 싶어요]. | [0 바로] 엄마한테 [1 전화해요]. | 엄마 목소리에 [1 기분]이 [0 좋아져요].
+ja | さびしい連休 | [0 みんな]連休で[1 実家]に帰りました。 | 通りは[0 とても][1 静かです]。 | 今日は[1 家族]が[0 恋しいです]。 | [0 すぐに]母に[1 電話します]。 | 母の声で[1 うれしく][0 なります]。
+zh | 冷清的假期 | [0 大家都]回[1 老家]过节了。 | 街上[0 特别][1 安静]。 | 今天我[0 想][1 家人]了。 | 我[0 马上]给妈妈[1 打电话]。 | 她的声音[0 让我][1 开心]起来。
+es | Un festivo solitario | [0 Todos se han] ido a [1 casa] por las fiestas. | La calle está [0 muy] [1 tranquila]. | Hoy [0 echo de menos] a mi [1 familia]. | [0 Enseguida] [1 llamo] a mamá. | Su voz [0 me pone] [1 contento].
+id | Libur yang sepi | [0 Semua orang] pulang [1 kampung] saat libur. | Jalanan [0 sangat] [1 sepi]. | Hari ini aku [0 kangen] [1 keluarga]. | Aku [0 langsung] [1 menelepon] Ibu. | Suaranya [0 membuatku] [1 senang].
+vi | Ngày lễ vắng vẻ | [0 Ai cũng đã] về [1 quê] nghỉ lễ. | Phố [0 vắng] [1 lặng]. | Hôm nay mình [0 nhớ] [1 nhà] quá. | Mình [1 gọi] cho mẹ [0 ngay]. | Giọng mẹ [0 làm mình] [1 vui] hẳn.
+
+@ feel-b26 | 초급 | 감정 | all
+en | On the wrong bus | [0 I think] I took the wrong [1 bus]. | [0 Nothing looks] [1 familiar] outside. | I ask the [1 driver], “[0 Where are we]?” | He says, “[0 Get off] [1 here].” | I am [0 so] [1 relieved].
+ko | 엉뚱한 버스 | [1 버스]를 [0 잘못 탄 것 같아요]. | 창밖에 [1 낯익은] 게 [0 하나도 없어요]. | [1 기사님]께 “[0 여기가 어디예요]?” 하고 물어요. | 기사님은 “[1 여기서] [0 내리세요]”라고 해요. | [0 정말] [1 다행이에요].
+ja | 違うバスに乗った | [1 バス]を[0 間違えたみたいです]。 | 外に[1 見慣れた]ものが[0 何もありません]。 | [1 運転手]さんに「[0 ここはどこですか]」と聞きます。 | 「[1 ここで][0 降りてください]」と言われます。 | [0 本当に][1 ほっとします]。
+zh | 上错公交车 | 我[0 好像]坐错[1 车]了。 | 窗外[0 没有一处][1 眼熟]的。 | 我问[1 司机]：“[0 这是哪儿]？” | 他说：“在[1 这儿][0 下车]吧。” | 我[0 总算][1 放心]了。
+es | En el autobús que no era | [0 Creo que] me he equivocado de [1 autobús]. | [0 Nada me resulta] [1 familiar] fuera. | Pregunto al [1 conductor]: «¿[0 Dónde estamos]?». | Él dice: «[0 Bájese] [1 aquí]». | Qué [1 alivio], [0 de verdad].
+id | Naik bus yang keliru | [0 Sepertinya] aku salah naik [1 bus]. | [0 Tak ada yang] [1 kukenal] di luar. | Aku bertanya pada [1 sopir], “[0 Ini di mana]?” | Katanya, “[0 Turun] di [1 sini].” | Aku [0 sangat] [1 lega].
+vi | Nhầm tuyến xe | [0 Hình như] mình lên nhầm [1 xe]. | Bên ngoài [0 chẳng có gì] [1 quen] cả. | Mình hỏi [1 bác tài]: “[0 Đây là đâu] ạ?” | Bác bảo: “[0 Xuống] ở [1 đây] đi.” | Mình [0 thật là] [1 nhẹ nhõm].
+
+@ feel-b27 | 초급 | 감정 | zh
+en | Too noisy to study | [0 I can't] [1 focus] in this room. | My brother is [0 playing games] [1 loudly]. | [0 I am getting] [1 annoyed]. | “[0 Could you] be [1 quieter]?” | He [0 puts on] his [1 headphones].
+ko | 시끄러워서 못 하겠어 | 이 방에서는 [1 집중]이 [0 안 돼요]. | 동생이 [1 시끄럽게] [0 게임을 해요]. | [0 점점] [1 짜증이 나요]. | “[1 조용히] [0 해 줄래]?” | 동생은 [1 헤드폰]을 [0 써요].
+ja | うるさくて無理 | この部屋では[1 集中][0 できません]。 | 弟が[1 大きな音で][0 ゲームをしています]。 | [0 だんだん][1 いらいらしてきます]。 | 「[1 静かに][0 してくれる]？」 | 弟は[1 ヘッドホン]を[0 つけます]。
+zh | 太吵了学不了 | 在这屋里我[0 没法][1 专心]。 | 弟弟[1 大声地][0 打游戏]。 | 我[0 越来越][1 烦]了。 | “[0 能不能][1 小点声]？” | 他[0 戴上了][1 耳机]。
+es | Demasiado ruido | [0 No consigo] [1 concentrarme] en esta habitación. | Mi hermano [0 juega] muy [1 alto]. | [0 Me estoy] [1 enfadando]. | «¿[0 Puedes] bajar el [1 volumen]?». | Él [0 se pone] los [1 cascos].
+id | Terlalu berisik | Aku [0 tidak bisa] [1 fokus] di kamar ini. | Adikku [0 main game] dengan [1 keras]. | Aku [0 mulai] [1 kesal]. | “[0 Bisa] agak [1 pelan]?” | Dia [0 memakai] [1 headset].
+vi | Ồn quá không học được | Trong phòng này mình [0 không thể] [1 tập trung]. | Em trai mình [0 chơi game] [1 ầm ĩ]. | Mình [0 bắt đầu] thấy [1 bực]. | “Em [0 có thể] [1 nhỏ tiếng] được không?” | Nó [0 đeo] [1 tai nghe] vào.
+
+@ feel-b28 | 초급 | 감정 | all
+en | I can't decide | [0 There are] so many [1 flavors]. | [0 I can't] [1 choose] one. | The line [0 behind me] is [1 long]. | “[0 What do you] [1 recommend]?” | [0 I'll take] the [1 mango], please.
+ko | 못 고르겠어 | [1 맛]이 [0 너무 많아요]. | 하나를 [1 고를] [0 수가 없어요]. | [0 뒤에] 줄이 [1 길어요]. | “[0 어떤 걸] [1 추천하세요]?” | [1 망고]로 [0 주세요].
+ja | 決められない | [1 味]が[0 たくさんあります]。 | 一つに[1 決めること]が[0 できません]。 | [0 後ろの]列が[1 長いです]。 | 「[1 おすすめ]は[0 何ですか]」 | [1 マンゴー]を[0 ください]。
+zh | 选不出来 | [1 口味][0 实在太多]了。 | 我[0 没法][1 选]出一个。 | [0 我后面]排了[1 长]队。 | “你[1 推荐][0 哪个]？” | [0 请给我][1 芒果]的。
+es | No me decido | [0 Hay] muchísimos [1 sabores]. | [0 No puedo] [1 elegir] uno. | La cola [0 detrás de mí] es [1 larga]. | «¿[0 Cuál me] [1 recomiendas]?». | [0 Me llevo] el de [1 mango].
+id | Susah memilih | [0 Ada] banyak sekali [1 rasa]. | Aku [0 tidak bisa] [1 memilih] satu. | Antrean [0 di belakangku] [1 panjang]. | “[0 Yang mana yang] Anda [1 sarankan]?” | [0 Saya mau] yang [1 mangga].
+vi | Khó chọn quá | [0 Có] nhiều [1 vị] quá. | Mình [0 không thể] [1 chọn] nổi một cái. | Hàng [0 phía sau] dài [1 ngoằng]. | “Bạn [1 gợi ý] [0 vị nào]?” | [0 Cho mình] vị [1 xoài].
+
+@ feel-b29 | 초급 | 감정 | ja
+en | Good news | [0 Guess what] happened [1 today]! | I [0 passed] my driving [1 test]. | [0 I can't] [1 believe] it. | I [0 failed] it [1 twice] before. | [0 Let's] [1 celebrate] tonight!
+ko | 좋은 소식 | [1 오늘] [0 무슨 일 있었게]! | 운전면허 [1 시험]에 [0 붙었어]. | [1 믿을] [0 수가 없어]. | 전에는 [1 두 번]이나 [0 떨어졌거든]. | 오늘 밤에 [1 축하]하러 [0 가자]!
+ja | いい知らせ | [1 今日][0 何があったと思う]？ | 運転の[1 試験]に[0 受かったの]。 | [1 信じ][0 られない]。 | 前は[1 二回]も[0 落ちたんだ]。 | 今夜は[1 お祝い][0 しよう]！
+zh | 好消息 | [0 你猜][1 今天]发生了什么！ | 我驾照[1 考试][0 通过了]。 | 我[0 简直不敢][1 相信]。 | 以前我[0 考砸过][1 两次]。 | 今晚[0 咱们][1 庆祝]一下！
+es | Buenas noticias | ¡[0 A que no sabes] qué ha pasado [1 hoy]! | [0 He aprobado] el [1 examen] de conducir. | [0 No me lo] [1 creo]. | Antes [0 había suspendido] [1 dos veces]. | ¡Esta noche [0 vamos a] [1 celebrarlo]!
+id | Kabar baik | [0 Coba tebak] apa yang terjadi [1 hari ini]! | Aku [0 lulus] [1 ujian] mengemudi. | Aku [0 tidak bisa] [1 percaya]. | Sebelumnya aku [0 gagal] [1 dua kali]. | Malam ini [0 ayo] kita [1 rayakan]!
+vi | Tin vui | [0 Đố bạn] [1 hôm nay] có chuyện gì! | Mình [0 đỗ] [1 kỳ thi] lái xe rồi. | Mình [0 không thể] [1 tin] nổi. | Trước đó mình [0 trượt] tận [1 hai lần]. | Tối nay [0 mình đi] [1 ăn mừng] nhé!
+
+@ feel-b30 | 초급 | 감정 | vi
+en | A small mistake | [0 I sent] the message to the wrong [1 person]. | My face [0 turns] [1 red]. | [0 It was] about my [1 boss]. | Luckily, [0 I can] still [1 delete] it. | [0 That was] [1 close]!
+ko | 작은 실수 | 문자를 엉뚱한 [1 사람]한테 [0 보냈어요]. | 얼굴이 [1 빨개]지기 [0 시작해요]. | [1 팀장님] [0 얘기였거든요]. | 다행히 [0 아직] [1 지울] 수 있어요. | [1 큰일 날] [0 뻔했어요]!
+ja | 小さな失敗 | メッセージを違う[1 人]に[0 送ってしまいました]。 | 顔が[1 赤く][0 なります]。 | [1 上司]の[0 話だったのです]。 | 幸い、[0 まだ][1 消せます]。 | [1 危ない][0 ところでした]！
+zh | 一个小失误 | 我把消息[0 发给了]错的[1 人]。 | 我的脸[0 一下子][1 红]了。 | 内容[0 是关于]我[1 老板]的。 | 幸好[0 还能][1 删掉]。 | [1 好][0 险]啊！
+es | Un pequeño error | [0 He enviado] el mensaje a la [1 persona] equivocada. | [0 Me pongo] [1 rojo]. | [0 Hablaba de] mi [1 jefe]. | Por suerte, [0 todavía puedo] [1 borrarlo]. | ¡[0 Por los] [1 pelos]!
+id | Kesalahan kecil | Aku [0 mengirim] pesan ke [1 orang] yang salah. | Mukaku [0 jadi] [1 merah]. | Isinya [0 soal] [1 bosku]. | Untung [0 masih bisa] ku[1 hapus]. | [0 Hampir] saja [1 celaka]!
+vi | Một lỗi nhỏ | Mình [0 gửi] tin nhắn nhầm [1 người]. | Mặt mình [0 bắt đầu] [1 đỏ] lên. | Tin đó [0 nói về] [1 sếp] mình. | May là [0 vẫn còn] [1 xóa] được. | [0 Suýt] [1 nguy]!

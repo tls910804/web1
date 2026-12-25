@@ -1,0 +1,89 @@
+@ feel-b01 | 초급 | 감정 | all
+en | The last dumpling | [0 There is only] [1 one dumpling] left. | [0 I really want] to [1 eat] it. | But my sister [0 is looking at] the [1 plate] too. | I [0 give it to] her with a [1 smile]. | Then she says, “[0 I don't like] [1 cold] dumplings.”
+ko | 마지막 만두 | [1 만두 하나]밖에 [0 안 남았어요]. | 정말 [1 먹고] [0 싶어요]. | 그런데 언니도 [1 접시]를 [0 보고 있어요]. | 저는 [1 웃으면서] 언니한테 [0 양보해요]. | 그러자 언니가 “[1 식은] 만두는 [0 안 좋아해]”라고 해요.
+ja | 最後の餃子 | [1 餃子一個]しか[0 残っていません]。 | 本当は[0 すごく][1 食べたい]です。 | でも、姉も[1 お皿]を[0 見ています]。 | 私は[1 笑顔]で姉に[0 ゆずります]。 | すると姉は「[1 冷めた]餃子は[0 好きじゃない]」と言います。
+zh | 最后一个饺子 | [0 只剩下][1 一个饺子]了。 | 我[0 真的很想][1 吃]。 | 可是姐姐也[0 在看着]那个[1 盘子]。 | 我[1 笑着][0 让给]她。 | 结果她说：“我[0 不喜欢]吃[1 凉]饺子。”
+es | La última empanadilla | [0 Solo queda] [1 una empanadilla]. | [0 Me muero de ganas] de [1 comérmela]. | Pero mi hermana también [0 está mirando] el [1 plato]. | Se la [0 dejo a] ella con una [1 sonrisa]. | Y entonces dice: «[0 No me gustan] las empanadillas [1 frías]».
+id | Pangsit terakhir | [0 Tinggal] [1 satu pangsit] saja. | Aku [0 ingin sekali] [1 memakannya]. | Tapi kakak perempuanku juga [0 sedang melihat] ke [1 piring]. | Sambil [1 tersenyum], aku [0 memberikannya kepada] Kakak. | Lalu dia bilang, “Aku [0 tidak suka] pangsit [1 dingin].”
+vi | Chiếc há cảo cuối cùng | [0 Chỉ còn lại] [1 một cái há cảo]. | Mình [0 thèm] được [1 ăn] nó lắm. | Nhưng chị mình cũng [0 đang nhìn] cái [1 đĩa]. | Mình [1 mỉm cười] rồi [0 nhường cho] chị. | Thế mà chị bảo: “Chị [0 không thích] há cảo [1 nguội].”
+
+@ feel-b02 | 초급 | 감정 | ko
+en | First snow | This morning, [0 I open] the [1 curtains]. | [0 Everything is] [1 white] outside. | I am so [1 happy] that [0 I call] my mom. | She says, “[0 Don't forget] your [1 gloves].” | I am thirty, but [0 it feels] [1 nice].
+ko | 첫눈 | 오늘 아침에 [1 커튼]을 [0 열었어요]. | 밖이 [0 온통] [1 하얘요]. | 너무 [1 신나서] 엄마한테 [0 전화해요]. | 엄마는 “[1 장갑] [0 잊지 마]”라고 해요. | 저는 서른 살인데 [1 기분]이 [0 나쁘지 않아요].
+ja | 初雪 | 今朝、[1 カーテン]を[0 開けてみました]。 | 外は[0 一面][1 真っ白]です。 | [1 うれしく]て、母に[0 電話をかけます]。 | 母は「[1 手袋]を[0 忘れないでね]」と言います。 | 私は三十歳ですが、[1 ちょっと]うれしい[0 気持ちになります]。
+zh | 初雪 | 今天早上，我[0 拉开]了[1 窗帘]。 | 外面[0 到处都是][1 白]的。 | 我太[1 开心]了，就[0 给妈妈打了电话]。 | 妈妈说：“[0 别忘了]戴[1 手套]。” | 我都三十岁了，可是[0 心里]很[1 暖]。
+es | La primera nevada | Esta mañana [0 abro] las [1 cortinas]. | Fuera [0 todo está] [1 blanco]. | Estoy tan [1 contenta] que [0 llamo] a mi madre. | Me dice: «[0 No te olvides] de los [1 guantes]». | Tengo treinta años, pero [0 me sienta] [1 bien].
+id | Salju pertama | Pagi ini aku [0 membuka] [1 gorden]. | Di luar [0 semuanya] [1 putih]. | Aku begitu [1 senang] sampai [0 menelepon] Ibu. | Kata Ibu, “[0 Jangan lupa] pakai [1 sarung tangan].” | Umurku tiga puluh, tapi [0 rasanya] [1 hangat].
+vi | Tuyết đầu mùa | Sáng nay mình [0 kéo] [1 rèm] ra. | Bên ngoài [0 đâu đâu cũng] [1 trắng xóa]. | Mình [1 vui] quá nên [0 gọi điện cho] mẹ. | Mẹ bảo: “[0 Đừng quên] đeo [1 găng tay] nhé.” | Mình ba mươi tuổi rồi, mà nghe vậy [0 vẫn thấy] [1 ấm lòng].
+
+@ feel-b03 | 초급 | 감정 | all
+en | A noise at night | Last night, [0 I heard] a [1 strange] noise. | [0 I was too scared] to [1 move]. | It [0 came from] the [1 kitchen]. | I [0 picked up] my [1 slipper] and went in. | [0 It was only] my [1 robot vacuum].
+ko | 한밤중의 소리 | 어젯밤에 [1 이상한] [0 소리가 났어요]. | 너무 [1 무서워서] [0 꼼짝도 못 했어요]. | 소리는 [1 부엌]에서 [0 났어요]. | 저는 [1 슬리퍼]를 [0 들고] 들어갔어요. | 범인은 [1 로봇 청소기] [0 였어요].
+ja | 夜の物音 | ゆうべ、[1 変な][0 音がしました]。 | [1 怖くて][0 動けませんでした]。 | 音は[1 台所]から[0 聞こえました]。 | 私は[1 スリッパ]を[0 持って]入りました。 | 犯人は[1 ロボット掃除機][0 でした]。
+zh | 半夜的声音 | 昨天晚上，我[0 听见]一个[1 奇怪的]声音。 | 我[1 怕]得[0 一动也不敢动]。 | 声音是[0 从][1 厨房]传来的。 | 我[0 拿起]一只[1 拖鞋]走了进去。 | [0 原来只是]我的[1 扫地机器人]。
+es | Un ruido en la noche | Anoche [0 oí] un ruido [1 raro]. | Tenía tanto [1 miedo] que [0 no podía] moverme. | [0 Venía de] la [1 cocina]. | [0 Cogí] una [1 zapatilla] y entré. | [0 Solo era] mi [1 robot aspirador].
+id | Suara di tengah malam | Tadi malam [0 aku mendengar] suara [1 aneh]. | Aku terlalu [1 takut] sampai [0 tidak bisa] bergerak. | Suaranya [0 datang dari] [1 dapur]. | Aku [0 mengambil] [1 sandal] lalu masuk. | [0 Ternyata cuma] [1 robot penyedot debu] milikku.
+vi | Tiếng động lúc nửa đêm | Đêm qua [0 mình nghe thấy] một tiếng [1 lạ]. | Mình [1 sợ] đến mức [0 không dám] nhúc nhích. | Tiếng ấy [0 phát ra từ] [1 bếp]. | Mình [0 cầm] chiếc [1 dép] rồi bước vào. | [0 Hóa ra chỉ là] con [1 robot hút bụi].
+
+@ feel-b04 | 초급 | 감정 | es
+en | Grandpa's new phone | My grandpa [0 has a new] [1 phone]. | Today he [0 sent me] a [1 photo]. | It is only his [1 thumb], but [0 it's very big]. | [0 I can't stop] [1 laughing] on the bus. | I [1 save] it because [0 I miss him].
+ko | 할아버지의 새 휴대폰 | 할아버지께 새 [1 휴대폰]이 [0 생겼어요]. | 오늘 할아버지가 [1 사진]을 [0 보내 주셨어요]. | [1 엄지손가락]만 [0 아주 크게] 찍혀 있어요. | 버스에서 [1 웃음]이 [0 멈추지 않아요]. | 할아버지가 [0 보고 싶어서] 그 사진을 [1 저장해요].
+ja | おじいちゃんの新しいスマホ | 祖父が新しい[1 スマホ]を[0 持ち始めました]。 | 今日、祖父が[1 写真]を[0 送ってくれました]。 | 写っているのは[0 大きな][1 親指]だけです。 | バスの中で[1 笑い]が[0 止まりません]。 | 祖父に[0 会いたくなって]、その写真を[1 保存します]。
+zh | 爷爷的新手机 | 爷爷[0 有了]一部新[1 手机]。 | 今天他[0 给我发]了一张[1 照片]。 | 照片上只有他的[1 大拇指]，而且[0 特别大]。 | 我在公交车上[1 笑]得[0 停不下来]。 | [0 我想他了]，就把照片[1 保存]了下来。
+es | El móvil nuevo del abuelo | Mi abuelo [0 tiene un] [1 móvil] nuevo. | Hoy [0 me ha mandado] una [1 foto]. | Solo se ve su [1 pulgar], [0 enorme]. | [0 No puedo parar] de [1 reírme] en el autobús. | La [1 guardo] porque [0 le echo de menos].
+id | Ponsel baru Kakek | Kakekku [0 punya] [1 ponsel] baru. | Hari ini Kakek [0 mengirimiku] sebuah [1 foto]. | Isinya cuma [1 jempol] Kakek, [0 besar sekali]. | Di bus aku [0 tidak bisa berhenti] [1 tertawa]. | Foto itu aku [1 simpan] karena [0 aku kangen] Kakek.
+vi | Điện thoại mới của ông | Ông mình [0 mới có] [1 điện thoại]. | Hôm nay ông [0 gửi cho mình] một tấm [1 ảnh]. | Trong ảnh chỉ có [1 ngón cái] của ông, [0 to đùng]. | Ngồi trên xe buýt mà mình [1 cười] [0 không ngừng được]. | Mình [1 lưu] lại vì [0 nhớ ông].
+
+@ feel-b05 | 초급 | 감정 | all
+en | Waiting for a reply | [0 I sent] my friend a long [1 message]. | [0 Two hours later], there is no [1 answer]. | [0 Is she] [1 angry] with me? | [0 I read] my message [1 again and again]. | Then she writes, “[0 I was] [1 sleeping]!”
+ko | 답장 기다리기 | 친구한테 긴 [1 메시지]를 [0 보냈어요]. | [0 두 시간이 지나도] [1 답]이 없어요. | 나한테 [1 화가] [0 난 걸까요]? | 제 메시지를 [1 몇 번이나] [0 다시 읽어요]. | 그때 답이 와요. “[1 자고] [0 있었어]!”
+ja | 返事を待つ時間 | 友だちに長い[1 メッセージ]を[0 送りました]。 | [0 二時間たっても][1 返事]がありません。 | 私に[1 怒っている][0 のでしょうか]。 | 自分のメッセージを[1 何度も][0 読み返します]。 | すると返事が来ます。「[1 寝て][0 たよ]！」
+zh | 等回复 | 我给朋友[0 发了]一条很长的[1 消息]。 | [0 过了两个小时]，还是没有[1 回复]。 | 她[0 是不是][1 生]我的气了？ | 我把自己的消息[1 一遍又一遍地][0 看]。 | 这时她回了：“我[0 刚才在][1 睡觉]！”
+es | Esperando respuesta | [0 Le he mandado] a mi amiga un [1 mensaje] largo. | [0 Dos horas después], no hay [1 respuesta]. | ¿[0 Estará] [1 enfadada] conmigo? | [0 Releo] mi mensaje [1 una y otra vez]. | Entonces escribe: «¡[0 Estaba] [1 durmiendo]!».
+id | Menunggu balasan | [0 Aku mengirim] [1 pesan] panjang kepada temanku. | [0 Sudah dua jam], belum ada [1 jawaban]. | [0 Apa dia] [1 marah] kepadaku? | Pesanku sendiri [0 aku baca] [1 berkali-kali]. | Lalu dia menulis, “[0 Aku tadi] [1 ketiduran]!”
+vi | Chờ tin trả lời | [0 Mình gửi cho] bạn một [1 tin nhắn] dài. | [0 Hai tiếng rồi] mà chưa thấy [1 trả lời]. | [0 Hay là] bạn ấy [1 giận] mình? | Mình [0 đọc lại] tin của mình [1 hết lần này đến lần khác]. | Rồi bạn ấy nhắn: “[0 Tớ vừa] [1 ngủ quên]!”
+
+@ feel-b06 | 초급 | 감정 | vi
+en | Too hot to be angry | It was very [1 hot], and [0 I was in a bad mood]. | A man [1 pushed] me [0 by mistake]. | [0 I wanted to] [1 shout] at him. | But he [0 bought me] a glass of [1 sugarcane juice]. | [0 By the last sip], we were [1 friends].
+ko | 화내기엔 너무 더워 | 날씨가 너무 [1 더워서] [0 기분이 안 좋았어요]. | 어떤 아저씨가 [0 실수로] 저를 [1 밀었어요]. | [1 소리를 지르고] [0 싶었어요]. | 그런데 아저씨가 [1 사탕수수 주스] 한 잔을 [0 사 줬어요]. | [0 마지막 한 모금에] 우리는 [1 친구]가 됐어요.
+ja | 怒るには暑すぎる | とても[1 暑くて]、[0 機嫌が悪かった]です。 | 知らない男の人が[0 うっかり]私を[1 押しました]。 | [1 怒鳴り][0 たくなりました]。 | でも、その人は[1 サトウキビジュース]を一杯[0 おごってくれました]。 | [0 最後の一口で]、私たちは[1 友だち]になりました。
+zh | 热得没力气生气 | 天气太[1 热]了，我[0 心情很差]。 | 一位大叔[0 不小心][1 撞]了我一下。 | 我[0 真想]冲他[1 大喊]。 | 可是他[0 请我喝]了一杯[1 甘蔗汁]。 | [0 喝到最后一口]，我们已经是[1 朋友]了。
+es | Demasiado calor para enfadarse | Hacía mucho [1 calor] y yo [0 estaba de mal humor]. | Un señor me [1 empujó] [0 sin querer]. | [0 Me entraron ganas de] [1 gritarle]. | Pero él [0 me invitó a] un vaso de [1 zumo de caña]. | [0 Al último sorbo], ya éramos [1 amigos].
+id | Terlalu panas untuk marah | Udaranya [1 panas] sekali dan [0 suasana hatiku buruk]. | Seorang bapak [0 tidak sengaja] [1 mendorongku]. | [0 Rasanya ingin] aku [1 membentaknya]. | Tapi bapak itu [0 mentraktirku] segelas [1 air tebu]. | [0 Di tegukan terakhir], kami sudah jadi [1 teman].
+vi | Nóng quá, giận không nổi | Trời [1 nóng] quá nên mình [0 đang bực trong người]. | Một chú [0 lỡ] [1 xô] phải mình. | Mình [0 chỉ muốn] [1 quát] cho một trận. | Thế mà chú ấy [0 mời mình] một ly [1 nước mía]. | [0 Đến ngụm cuối cùng], hai chú cháu đã thành [1 bạn].
+
+@ feel-b07 | 초급 | 감정 | all
+en | A very proud morning | Today I [0 made breakfast] for the [1 first time]. | The eggs were [1 a little] [0 burnt]. | My dad [1 ate] [0 every bite]. | “[0 It's the best],” he said with [1 watery] eyes. | I think he [0 needed some] [1 water].
+ko | 아주 뿌듯한 아침 | 오늘 [1 처음으로] [0 아침을 차렸어요]. | 달걀이 [1 조금] [0 탔어요]. | 아빠는 [0 하나도 안 남기고] [1 드셨어요]. | 아빠는 [1 눈물이 맺힌] 채 “[0 최고야]”라고 했어요. | 제 생각에 아빠는 [1 물]이 [0 필요했던 것 같아요].
+ja | 誇らしい朝 | 今日、[1 初めて][0 朝ご飯を作りました]。 | 卵は[1 少し][0 こげていました]。 | 父は[0 全部残さず][1 食べました]。 | 父は[1 涙目]で「[0 最高だ]」と言いました。 | たぶん、[1 お水]が[0 欲しかった]のだと思います。
+zh | 骄傲的早晨 | 今天我[1 第一次][0 做早饭]。 | 鸡蛋[1 有点][0 煎糊了]。 | 爸爸[0 一口不剩地][1 吃]完了。 | 他[1 含着泪]说：“[0 太好吃了]。” | 我想他[0 只是需要]喝点[1 水]。
+es | Una mañana de orgullo | Hoy [0 he hecho el desayuno] por [1 primera vez]. | Los huevos estaban [1 un poco] [0 quemados]. | Mi padre [0 no dejó ni una miga]; se lo [1 comió] todo. | «[0 Está buenísimo]», dijo con los ojos [1 llorosos]. | Creo que [0 le hacía falta] [1 agua].
+id | Pagi yang membanggakan | Hari ini aku [0 membuat sarapan] untuk [1 pertama kalinya]. | Telurnya [1 agak] [0 gosong]. | Ayah [1 memakannya] [0 sampai habis]. | “[0 Ini enak sekali],” kata Ayah dengan mata [1 berkaca-kaca]. | Kurasa Ayah [0 sebenarnya butuh] [1 air].
+vi | Buổi sáng đầy tự hào | Hôm nay [1 lần đầu tiên] mình [0 nấu bữa sáng]. | Trứng [0 bị cháy] [1 một chút]. | Bố [1 ăn] [0 sạch không chừa miếng nào]. | Bố [1 rưng rưng] nước mắt bảo: “[0 Ngon nhất đấy].” | Mình nghĩ [0 chắc là] bố cần [1 nước].
+
+@ feel-b08 | 초급 | 감정 | en
+en | The empty room | My [1 roommate] [0 moved out] on Sunday. | [0 At last], the bathroom is [1 all mine]. | [0 I can] sing as [1 loudly] as I want. | But nobody [1 says] “[0 Good night]” now. | [0 I think] I will [1 text] her.
+ko | 빈방 | 일요일에 [1 룸메이트]가 [0 이사 갔어요]. | [0 드디어] 화장실이 [1 다 내 거]예요. | 노래도 [1 크게] 부를 [0 수 있어요]. | 그런데 이제 “[0 잘 자]”라고 [1 말해 주는] 사람이 없어요. | [1 문자]를 보내 [0 봐야겠어요].
+ja | 空っぽの部屋 | 日曜日に[1 ルームメイト]が[0 引っ越しました]。 | [0 やっと]お風呂が[1 独り占め]です。 | [1 大きな声]で歌う[0 こともできます]。 | でも、もう「[0 おやすみ]」と[1 言って]くれる人はいません。 | [1 メッセージ]を送って[0 みようかな]。
+zh | 空房间 | 星期天，我的[1 室友][0 搬走了]。 | 卫生间[0 终于][1 归我一个人]了。 | 唱歌想多[1 大声]就[0 可以]多大声。 | 可是现在没有人[0 跟我][1 说]晚安了。 | [0 我想]还是给她[1 发个信息]吧。
+es | La habitación vacía | Mi [1 compañera de piso] [0 se mudó] el domingo. | [0 Por fin] el baño es [1 solo mío]. | [0 Puedo] cantar tan [1 alto] como quiera. | Pero ya nadie me [1 dice] «[0 buenas noches]». | [0 Creo que] le voy a [1 escribir].
+id | Kamar kosong | Hari Minggu [1 teman sekamarku] [0 pindah]. | [0 Akhirnya] kamar mandi jadi [1 milikku sendiri]. | Aku [0 bisa] bernyanyi sekeras dan [1 sepuas] hati. | Tapi sekarang tak ada yang [1 bilang] “[0 selamat tidur]”. | [0 Sepertinya] aku mau [1 mengirim pesan] kepadanya.
+vi | Căn phòng trống | Chủ nhật vừa rồi [1 bạn cùng phòng] [0 chuyển đi]. | [0 Cuối cùng] thì phòng tắm [1 là của riêng mình]. | Mình [0 có thể] hát [1 to] bao nhiêu tùy thích. | Nhưng giờ chẳng ai [1 nói] “[0 ngủ ngon]” nữa. | [0 Chắc là] mình sẽ [1 nhắn tin] cho bạn ấy.
+
+@ feel-b09 | 초급 | 감정 | id
+en | My first scooter ride | I was [1 nervous] [0 before the] first ride. | [0 My hands] were [1 cold] in the hot sun. | I [1 drove] [0 very slowly] around the block. | An old [1 bicycle] [0 passed me]. | Still, [0 I felt like] a [1 champion].
+ko | 첫 스쿠터 운전 | 처음 [1 타기] [0 전에] 너무 긴장했어요. | 햇볕은 뜨거운데 [0 손]이 [1 차가웠어요]. | 동네를 [0 아주 천천히] [1 운전했어요]. | 낡은 [1 자전거]가 저를 [0 앞질러 갔어요]. | 그래도 [1 챔피언]이 된 [0 기분이었어요].
+ja | 初めてのスクーター | [1 運転]する[0 前は]、とても緊張しました。 | 暑いのに[0 手]が[1 冷たく]なりました。 | 近所を[0 ゆっくりと][1 走りました]。 | 古い[1 自転車]に[0 追い抜かれました]。 | それでも、[1 チャンピオン]になった[0 気分でした]。
+zh | 第一次骑摩托车 | 第一次[1 骑车][0 之前]，我很紧张。 | 大太阳下，我的[0 手]却是[1 凉]的。 | 我[0 慢慢地]绕着小区[1 骑]了一圈。 | 一辆旧[1 自行车][0 超过了我]。 | 可我还是[0 觉得自己]像个[1 冠军]。
+es | Mi primera vez en moto | Estaba [1 nerviosa] [0 antes de] arrancar la primera vez. | [0 Tenía las manos] [1 heladas] a pleno sol. | [1 Conduje] [0 muy despacio] alrededor de la manzana. | Una [1 bicicleta] vieja [0 me adelantó]. | Aun así, [0 me sentí como] una [1 campeona].
+id | Pertama kali naik motor | Aku [1 gugup] [0 sebelum] mencoba untuk pertama kali. | [0 Tanganku] [1 dingin] padahal matahari terik. | Aku [1 berkendara] [0 pelan sekali] keliling kompleks. | Sebuah [1 sepeda] tua [0 menyalipku]. | Meski begitu, [0 aku merasa seperti] [1 juara].
+vi | Lần đầu đi xe máy | Mình [1 hồi hộp] [0 trước khi] chạy lần đầu. | [0 Tay mình] [1 lạnh ngắt] giữa trời nắng. | Mình [1 chạy] [0 thật chậm] quanh khu phố. | Một chiếc [1 xe đạp] cũ [0 vượt qua mình]. | Vậy mà [0 mình vẫn thấy như] [1 nhà vô địch].
+
+@ feel-b10 | 초급 | 감정 | zh
+en | A balloon for one | [0 On my way] home, I bought a red [1 balloon]. | [0 I don't know why]; I just [1 wanted] it. | People on the [1 subway] [0 looked at] me. | A tired man [1 smiled] [0 for a moment]. | [0 That was worth] five [1 yuan].
+ko | 나를 위한 풍선 | 집에 [0 가는 길에] 빨간 [1 풍선]을 샀어요. | [0 왜인지 모르겠지만] 그냥 [1 갖고 싶었어요]. | [1 지하철] 사람들이 저를 [0 쳐다봤어요]. | 피곤해 보이는 아저씨가 [0 잠깐] [1 웃었어요]. | [1 5위안] 치 [0 값은 했어요].
+ja | 自分のための風船 | [0 帰り道で]、赤い[1 風船]を買いました。 | [0 なぜか分かりませんが]、ただ[1 欲しかった]んです。 | [1 地下鉄]の人たちが私を[0 じろじろ見ました]。 | 疲れた顔の男性が[0 一瞬]だけ[1 笑いました]。 | [1 五元]の[0 価値はありました]。
+zh | 送给自己的气球 | [0 在回家的路上]，我买了一个红[1 气球]。 | [0 说不清为什么]，就是[1 想要]。 | [1 地铁]上的人都[0 盯着]我看。 | 一位很累的大叔[0 忽然][1 笑]了一下。 | 这[1 五块钱]花得[0 很值]。
+es | Un globo para mí | [0 De camino] a casa, me compré un [1 globo] rojo. | [0 No sé por qué]; simplemente lo [1 quería]. | La gente del [1 metro] [0 se me quedaba mirando]. | Un señor cansado [1 sonrió] [0 por un momento]. | [0 Valió la pena] gastar cinco [1 yuanes].
+id | Balon untuk diri sendiri | [0 Dalam perjalanan] pulang, aku membeli [1 balon] merah. | [0 Entah kenapa], aku cuma [1 ingin] punya. | Orang-orang di [1 kereta bawah tanah] [0 memandangiku]. | Seorang bapak yang lelah [1 tersenyum] [0 sebentar]. | Lima [1 yuan] itu [0 tidak sia-sia].
+vi | Quả bóng bay cho riêng mình | [0 Trên đường] về, mình mua một quả [1 bóng bay] đỏ. | [0 Chẳng hiểu sao], mình cứ [1 muốn] có nó. | Người trên [1 tàu điện ngầm] [0 cứ nhìn] mình. | Một chú trông mệt mỏi [0 bỗng] [1 mỉm cười]. | Năm [1 tệ] ấy thật [0 đáng tiền].

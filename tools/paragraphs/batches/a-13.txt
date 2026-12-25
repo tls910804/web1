@@ -1,0 +1,89 @@
+@ trip-b11 | 초급 | 여행 | all
+en | Hotel Review | The [1 room] [0 was very clean]. | The [1 window] [0 faced] a wall. | A [1 bird] [0 woke me up] at five. | It [0 sat] on my [1 bed]. | [0 I want to meet] the [1 manager].
+ko | 호텔 후기 | [1 방]은 [0 아주 깨끗했어요]. | [1 창문]은 벽을 [0 보고 있었어요]. | 다섯 시에 [1 새]가 [0 저를 깨웠어요]. | 새는 제 [1 침대]에 [0 앉아 있었어요]. | [1 지배인]을 [0 만나고 싶어요].
+ja | ホテルの口コミ | [1 部屋]は[0 とてもきれいでした]。 | [1 窓]は壁に[0 向いていました]。 | 五時に[1 鳥]が[0 私を起こしました]。 | 鳥は私の[1 ベッド]に[0 座っていました]。 | [1 支配人]に[0 会いたいです]。
+zh | 酒店点评 | [1 房间][0 非常干净]。 | [1 窗户][0 正对着]一堵墙。 | 五点钟，一只[1 鸟][0 把我叫醒了]。 | 它就[0 坐在]我[1 床]上。 | [0 我想见]一下[1 经理]。
+es | Opinión del hotel | La [1 habitación] [0 estaba muy limpia]. | La [1 ventana] [0 daba a] una pared. | A las cinco [0 me despertó] un [1 pájaro]. | [0 Estaba posado] en mi [1 cama]. | [0 Quiero conocer] al [1 gerente].
+id | Ulasan Hotel | [1 Kamarnya] [0 bersih sekali]. | [1 Jendelanya] [0 menghadap] tembok. | Pukul lima seekor [1 burung] [0 membangunkan saya]. | Ia [0 bertengger] di [1 tempat tidur] saya. | [0 Saya mau bertemu] [1 manajernya].
+vi | Đánh giá khách sạn | [1 Phòng] [0 rất sạch sẽ]. | [1 Cửa sổ] [0 nhìn ra] bức tường. | Năm giờ, một con [1 chim] [0 đánh thức mình]. | Nó [0 đậu ngay] trên [1 giường] mình. | [0 Mình muốn gặp] ông [1 quản lý].
+
+@ trip-b12 | 초급 | 여행 | ko
+en | Chicken Signs | "[0 I got off] at the [1 station]." | "[0 What can you see] from [1 there]?" | "I [0 can see] a big [1 chicken] sign." | "There are [0 more than ten] chicken [1 shops] here." | "[0 Then wait], I will [1 eat] something."
+ko | 치킨 간판 | "[1 역]에서 [0 내렸어]." | "[1 거기]서 [0 뭐가 보여]?" | "큰 [1 치킨] 간판이 [0 보여]." | "여기 [1 치킨집]만 [0 열 곳이 넘어]." | "[0 그럼 기다려], 나 뭐 좀 [1 먹고] 있을게."
+ja | チキンの看板 | 「[1 駅]で[0 降りたよ]。」 | 「[1 そこ]から[0 何が見える]？」 | 「大きい[1 チキン]の看板が[0 見えるよ]。」 | 「ここは[1 チキン屋]だけで[0 十軒以上あるよ]。」 | 「[0 じゃあ待ってて]、何か[1 食べて]るね。」
+zh | 炸鸡招牌 | “我在[1 车站][0 下车了]。” | “从[1 那儿][0 能看见什么]？” | “[0 能看见]一个大大的[1 炸鸡]招牌。” | “这儿光炸鸡[1 店]就[0 不下十家]。” | “[0 那你等着]，我先[1 吃]点东西。”
+es | Carteles de pollo | «[0 Me he bajado] en la [1 estación]». | «¿[0 Qué ves] desde [1 ahí]?». | «[0 Veo] un cartel enorme de [1 pollo]». | «Aquí hay [0 más de diez] [1 locales] de pollo». | «[0 Pues espera], que voy a [1 comer] algo».
+id | Papan Ayam Goreng | "Aku [0 sudah turun] di [1 stasiun]." | "[0 Apa yang kelihatan] dari [1 situ]?" | "[0 Kelihatan] papan [1 ayam] yang besar." | "Di sini [1 kedai] ayam saja [0 lebih dari sepuluh]." | "[0 Tunggu saja], aku mau [1 makan] sesuatu."
+vi | Biển hiệu gà | "Mình [0 xuống] ở [1 ga] rồi." | "Đứng [1 đó] [0 nhìn thấy gì]?" | "Mình [0 thấy] cái biển [1 gà] to đùng." | "Ở đây riêng [1 quán] gà đã [0 hơn mười cái]." | "[0 Thế thì đợi đi], mình [1 ăn] chút gì đã."
+
+@ trip-b13 | 초급 | 여행 | all
+en | Too Much Luggage | The [1 bag] [0 was too heavy] at the airport. | I [0 put on] three [1 sweaters]. | It [0 was summer] in [1 Bangkok]. | The [1 staff] [0 gave me] a long look. | I [0 sweated] all the way, but I [1 saved] money.
+ko | 짐이 너무 많아 | 공항에서 [1 가방]이 [0 너무 무거웠어요]. | 저는 [1 스웨터]를 세 벌 [0 껴입었어요]. | [1 방콕]은 [0 여름이었어요]. | [1 직원]이 저를 [0 한참 쳐다봤어요]. | 가는 내내 [0 땀을 흘렸지만], 돈은 [1 아꼈어요].
+ja | 荷物が多すぎる | 空港で[1 かばん]が[0 重すぎました]。 | 私は[1 セーター]を三枚[0 着込みました]。 | [1 バンコク]は[0 夏でした]。 | [1 係員]は私を[0 じっと見ました]。 | ずっと[0 汗をかきました]が、お金は[1 節約できました]。
+zh | 行李超重 | 在机场，[1 包][0 太重了]。 | 我[0 套上了]三件[1 毛衣]。 | [1 曼谷]当时[0 正是夏天]。 | [1 工作人员][0 盯着我看了半天]。 | 我一路[0 冒汗]，不过[1 省]了钱。
+es | Demasiado equipaje | En el aeropuerto la [1 bolsa] [0 pesaba demasiado]. | [0 Me puse] tres [1 jerséis]. | En [1 Bangkok] [0 era verano]. | El [1 empleado] [0 me miró largo rato]. | [0 Sudé] todo el camino, pero [1 ahorré] dinero.
+id | Bagasi Kebanyakan | Di bandara, [1 tas] saya [0 terlalu berat]. | Saya [0 memakai] tiga [1 sweter] sekaligus. | Di [1 Bangkok] [0 sedang musim panas]. | [1 Petugasnya] [0 menatap saya lama]. | Saya [0 berkeringat] sepanjang jalan, tapi [1 hemat] uang.
+vi | Hành lý quá cân | Ở sân bay, cái [1 túi] [0 nặng quá mức]. | Mình [0 mặc chồng] ba chiếc [1 áo len]. | Lúc đó [1 Bangkok] [0 đang là mùa hè]. | [1 Nhân viên] [0 nhìn mình mãi]. | Mình [0 toát mồ hôi] suốt đường, nhưng [1 tiết kiệm] được tiền.
+
+@ trip-b14 | 초급 | 여행 | ja
+en | A Memo for Guests | Please [0 take off] your [1 shoes] here. | Dinner [0 is served] at [1 six]. | The [1 deer] outside [0 are not ours]. | Do not [0 give them] your [1 map]. | They [0 will eat] your [1 ticket] too.
+ko | 손님 안내 메모 | 여기서 [1 신발]을 [0 벗어 주세요]. | 저녁 식사는 [1 여섯] 시에 [0 나옵니다]. | 밖의 [1 사슴]은 [0 저희 것이 아닙니다]. | 사슴에게 [1 지도]를 [0 주지 마세요]. | [1 표]도 [0 먹어 버립니다].
+ja | お客様へのメモ | ここで[1 靴]を[0 脱いでください]。 | 夕食は[1 六]時に[0 お出しします]。 | 外の[1 鹿]は[0 うちのではありません]。 | 鹿に[1 地図]を[0 あげないでください]。 | [1 切符]も[0 食べてしまいます]。
+zh | 给住客的便条 | 请在这里[0 脱掉][1 鞋子]。 | 晚饭[1 六]点[0 开饭]。 | 外面的[1 鹿][0 不是我们家的]。 | 请不要把[1 地图][0 喂给它们]。 | 它们连[1 车票]也[0 会吃掉]。
+es | Nota para los huéspedes | [0 Quítense] los [1 zapatos] aquí, por favor. | La cena [0 se sirve] a las [1 seis]. | Los [1 ciervos] de fuera [0 no son nuestros]. | No [0 les den] el [1 mapa]. | También [0 se comerán] su [1 billete].
+id | Pesan untuk Tamu | Silakan [0 lepas] [1 sepatu] di sini. | Makan malam [0 disajikan] pukul [1 enam]. | [1 Rusa] di luar [0 bukan milik kami]. | Jangan [0 beri mereka] [1 peta] Anda. | [1 Tiket] Anda pun [0 akan dimakan].
+vi | Lời nhắn cho khách | Xin [0 cởi] [1 giày] ở đây. | Bữa tối [0 được dọn] lúc [1 sáu] giờ. | Mấy con [1 hươu] ngoài kia [0 không phải của quán]. | Đừng [0 cho chúng] [1 bản đồ] nhé. | Đến [1 vé] chúng cũng [0 ăn luôn].
+
+@ trip-b15 | 초급 | 여행 | all
+en | The Umbrella | It [0 did not rain] for [1 five] days. | I [0 carried] a big [1 umbrella] every day. | My [1 arm] [0 got tired]. | On day six, I [0 left it] at the [1 hotel]. | [0 Guess] what fell from the [1 sky].
+ko | 우산 | [1 닷새] 동안 [0 비가 안 왔어요]. | 저는 날마다 큰 [1 우산]을 [0 들고 다녔어요]. | [1 팔]이 [0 아팠어요]. | 엿새째에는 우산을 [1 호텔]에 [0 두고 나왔어요]. | [1 하늘]에서 뭐가 내렸는지 [0 맞혀 보세요].
+ja | 傘 | [1 五日]間、[0 雨は降りませんでした]。 | 毎日大きい[1 傘]を[0 持ち歩きました]。 | [1 腕]が[0 疲れました]。 | 六日目、傘を[1 ホテル]に[0 置いてきました]。 | [1 空]から何が降ったか[0 当ててみてください]。
+zh | 雨伞 | 一连[1 五天][0 没下雨]。 | 我每天[0 带着]一把大[1 伞]。 | [1 胳膊][0 都酸了]。 | 第六天，我把伞[0 留在了][1 酒店]。 | [0 你猜][1 天上]掉下了什么。
+es | El paraguas | [0 No llovió] en [1 cinco] días. | [0 Cargué] cada día con un [1 paraguas] enorme. | [0 Se me cansó] el [1 brazo]. | El sexto día [0 lo dejé] en el [1 hotel]. | [0 Adivina] qué cayó del [1 cielo].
+id | Payung | [1 Lima] hari [0 tidak turun hujan]. | Setiap hari saya [0 membawa-bawa] [1 payung] besar. | [1 Lengan] saya [0 jadi pegal]. | Hari keenam, saya [0 meninggalkannya] di [1 hotel]. | [0 Coba tebak] apa yang turun dari [1 langit].
+vi | Cái ô | Suốt [1 năm] ngày trời [0 không mưa]. | Ngày nào mình cũng [0 vác theo] cái [1 ô] to. | [1 Cánh tay] [0 mỏi nhừ]. | Ngày thứ sáu, mình [0 để nó lại] ở [1 khách sạn]. | [0 Đoán xem] thứ gì rơi từ trên [1 trời] xuống.
+
+@ trip-b16 | 초급 | 여행 | zh
+en | The Tour Guide | "[0 Follow] the yellow [1 flag]," the guide said. | I [0 followed] it very [1 carefully]. | We [0 visited] a [1 temple]. | Lunch [0 was delicious], with [1 duck]. | Then I [0 learned] it was another [1 group].
+ko | 여행 가이드 | 가이드가 "노란 [1 깃발]을 [0 따라오세요]"라고 했어요. | 저는 아주 [1 열심히] [0 따라갔어요]. | 우리는 [1 절]을 [0 구경했어요]. | [1 오리]고기가 나온 점심은 [0 맛있었어요]. | 그러고 나서 다른 [1 팀]이라는 걸 [0 알게 됐어요].
+ja | ツアーガイド | ガイドさんは「黄色い[1 旗]に[0 ついてきてください]」と言いました。 | 私はとても[1 注意深く][0 ついていきました]。 | 私たちは[1 お寺]を[0 見学しました]。 | [1 鴨]の出る昼ご飯は[0 おいしかったです]。 | そのあと、別の[1 団体]だと[0 知りました]。
+zh | 导游 | 导游说：“[0 跟着]黄色的[1 旗子]走。” | 我[0 跟得]非常[1 认真]。 | 我们[0 参观了]一座[1 寺庙]。 | 午饭有[1 鸭子]，[0 很好吃]。 | 后来我[0 才知道]那是别的[1 团]。
+es | El guía turístico | «[0 Sigan] la [1 bandera] amarilla», dijo el guía. | [0 La seguí] con mucho [1 cuidado]. | [0 Visitamos] un [1 templo]. | La comida, con [1 pato], [0 estaba riquísima]. | Luego [0 me enteré] de que era otro [1 grupo].
+id | Pemandu Wisata | "[0 Ikuti] [1 bendera] kuning," kata pemandu. | Saya [0 mengikutinya] dengan sangat [1 teliti]. | Kami [0 mengunjungi] sebuah [1 kuil]. | Makan siangnya, dengan [1 bebek], [0 enak sekali]. | Lalu saya [0 baru tahu] itu [1 rombongan] lain.
+vi | Hướng dẫn viên | Anh hướng dẫn bảo: "[0 Đi theo] lá [1 cờ] vàng nhé." | Mình [0 bám theo] rất [1 cẩn thận]. | Cả đoàn [0 tham quan] một ngôi [1 chùa]. | Bữa trưa có [1 vịt], [0 ngon tuyệt]. | Rồi mình [0 mới biết] đó là [1 đoàn] khác.
+
+@ trip-b17 | 초급 | 여행 | all
+en | A Letter from the Sea | Dear Mom, the [1 sea] here [0 is very blue]. | I [0 swim] every [1 morning]. | A [1 crab] [0 took] my sock. | I [0 let him keep it] because he looked [1 serious]. | [0 Please send] more [1 socks].
+ko | 바다에서 보낸 편지 | 엄마, 여기 [1 바다]는 [0 아주 파래요]. | 저는 [1 아침]마다 [0 헤엄쳐요]. | [1 게] 한 마리가 제 양말을 [0 가져갔어요]. | 게가 [1 진지해] 보여서 [0 그냥 가지라고 했어요]. | [1 양말] 좀 더 [0 보내 주세요].
+ja | 海からの手紙 | お母さん、ここの[1 海]は[0 とても青いです]。 | 毎[1 朝][0 泳いでいます]。 | [1 かに]が私の靴下を[0 持っていきました]。 | かには[1 真剣な]顔だったので、[0 あげることにしました]。 | [1 靴下]をもっと[0 送ってください]。
+zh | 海边来信 | 妈妈，这里的[1 海][0 特别蓝]。 | 我每天[1 早上]都[0 游泳]。 | 一只[1 螃蟹][0 拿走了]我的袜子。 | 看它一脸[1 严肃]，我就[0 让给它了]。 | [0 请再寄]几双[1 袜子]来。
+es | Carta desde el mar | Mamá, aquí el [1 mar] [0 es muy azul]. | [0 Nado] todas las [1 mañanas]. | Un [1 cangrejo] [0 se llevó] mi calcetín. | [0 Se lo dejé] porque parecía muy [1 serio]. | [0 Manda] más [1 calcetines], por favor.
+id | Surat dari Pantai | Bu, [1 laut] di sini [0 biru sekali]. | Setiap [1 pagi] saya [0 berenang]. | Seekor [1 kepiting] [0 mengambil] kaus kaki saya. | [0 Saya relakan saja] karena wajahnya [1 serius]. | [0 Tolong kirim] [1 kaus kaki] lagi.
+vi | Thư gửi từ biển | Mẹ ơi, [1 biển] ở đây [0 xanh lắm]. | [1 Sáng] nào con cũng [0 đi bơi]. | Một con [1 cua] [0 lấy mất] chiếc tất của con. | Trông nó [1 nghiêm túc] quá nên con [0 cho nó luôn]. | Mẹ [0 gửi thêm] mấy đôi [1 tất] nhé.
+
+@ trip-b18 | 초급 | 여행 | es
+en | The Taxi | I [0 took] a [1 taxi] to the [2 cathedral]. | The [1 driver] [0 sang] the whole way. | We [0 drove for] thirty [1 minutes]. | At the end, he [0 asked for] my [1 opinion]. | The [1 cathedral] [0 was behind] my hotel.
+ko | 택시 | [2 대성당]까지 [1 택시]를 [0 탔어요]. | [1 기사님]은 가는 내내 [0 노래를 불렀어요]. | 우리는 삼십 [1 분] 동안 [0 달렸어요]. | 마지막에 기사님은 제 [1 소감]을 [0 물었어요]. | [1 대성당]은 호텔 [0 바로 뒤에 있었어요].
+ja | タクシー | [2 大聖堂]まで[1 タクシー]に[0 乗りました]。 | [1 運転手]さんはずっと[0 歌っていました]。 | 私たちは三十[1 分][0 走りました]。 | 最後に[1 感想]を[0 聞かれました]。 | [1 大聖堂]はホテルの[0 すぐ裏にありました]。
+zh | 出租车 | 我[0 坐][1 出租车]去[2 大教堂]。 | [1 司机]一路都在[0 唱歌]。 | 我们[0 开了]三十[1 分钟]。 | 最后他[0 问我]有什么[1 感想]。 | [1 大教堂][0 就在]我酒店后面。
+es | El taxi | [0 Cogí] un [1 taxi] para ir a la [2 catedral]. | El [1 conductor] [0 cantó] todo el camino. | [0 Circulamos] treinta [1 minutos]. | Al final [0 me pidió] mi [1 opinión]. | La [1 catedral] [0 estaba detrás de] mi hotel.
+id | Taksi | Saya [0 naik] [1 taksi] ke [2 katedral]. | [1 Sopirnya] [0 bernyanyi] sepanjang jalan. | Kami [0 berkendara] tiga puluh [1 menit]. | Di akhir, dia [0 meminta] [1 pendapat] saya. | [1 Katedral] itu [0 ada di belakang] hotel saya.
+vi | Chuyến taxi | Mình [0 bắt] [1 taxi] đến [2 nhà thờ lớn]. | [1 Bác tài] [0 hát] suốt đường. | Xe [0 chạy mất] ba mươi [1 phút]. | Đến nơi, bác [0 hỏi xin] [1 ý kiến] của mình. | [1 Nhà thờ] [0 nằm ngay sau] khách sạn mình.
+
+@ trip-b19 | 초급 | 여행 | id
+en | The Ferry | The [1 ferry] to Bali [0 moved] up and down. | My [1 friend] [0 felt sick]. | I [0 gave her] some [1 ginger] candy. | She [0 felt better] and [1 fell asleep]. | Then I [0 felt sick], and the candy was [1 gone].
+ko | 연락선 | 발리로 가는 [1 배]가 위아래로 [0 흔들렸어요]. | [1 친구]가 [0 멀미를 했어요]. | 저는 친구에게 [1 생강] 사탕을 [0 줬어요]. | 친구는 [0 나아져서] [1 잠들었어요]. | 그다음 제가 [0 멀미가 났는데], 사탕은 [1 없었어요].
+ja | 連絡船 | バリ行きの[1 船]は上下に[0 揺れました]。 | [1 友だち]が[0 船酔いしました]。 | 私は[1 しょうが]のあめを[0 あげました]。 | 友だちは[0 よくなって]、[1 眠りました]。 | 次に私が[0 酔いましたが]、あめは[1 もうありませんでした]。
+zh | 渡轮 | 开往巴厘岛的[1 船]上下[0 颠簸]。 | 我[1 朋友][0 晕船了]。 | 我[0 给了她]几颗[1 姜]糖。 | 她[0 舒服些了]，就[1 睡着了]。 | 接着我[0 也晕了]，可糖[1 没了]。
+es | El ferri | El [1 ferri] a Bali [0 subía y bajaba]. | Mi [1 amiga] [0 se mareó]. | [0 Le di] caramelos de [1 jengibre]. | [0 Se sintió mejor] y [1 se durmió]. | Luego [0 me mareé yo], y los caramelos [1 se habían acabado].
+id | Kapal Feri | [1 Feri] ke Bali [0 naik turun]. | [1 Teman] saya [0 mabuk laut]. | Saya [0 memberinya] permen [1 jahe]. | Dia [0 merasa lebih baik] lalu [1 tertidur]. | Giliran saya [0 yang mabuk], dan permennya sudah [1 habis].
+vi | Chuyến phà | Chiếc [1 phà] đi Bali [0 lắc lên lắc xuống]. | [1 Bạn] mình [0 bị say sóng]. | Mình [0 đưa bạn ấy] mấy viên kẹo [1 gừng]. | Bạn ấy [0 đỡ hơn] rồi [1 ngủ thiếp đi]. | Đến lượt mình [0 bị say], mà kẹo đã [1 hết].
+
+@ trip-b20 | 초급 | 여행 | vi
+en | The Sleeper Bus | The [1 bus] to Da Lat [0 had beds]. | I [0 lay down] under a small [1 blanket]. | A [1 man] [0 was snoring] above me. | [0 In the morning], he offered me [1 bread]. | He said, "[0 You snore] very [1 loudly]."
+ko | 침대 버스 | 달랏행 [1 버스]에는 [0 침대가 있었어요]. | 저는 작은 [1 담요]를 덮고 [0 누웠어요]. | 위에서 어떤 [1 아저씨]가 [0 코를 골고 있었어요]. | [0 아침에] 아저씨가 [1 빵]을 건넸어요. | 아저씨는 "[1 크게] [0 코 골더라]"라고 했어요.
+ja | 寝台バス | ダラット行きの[1 バス]には[0 ベッドがありました]。 | 小さな[1 毛布]をかけて[0 横になりました]。 | 上で[1 おじさん]が[0 いびきをかいていました]。 | [0 朝になると]、おじさんは[1 パン]をくれました。 | 「すごく[1 大きな][0 いびきだったね]」と言われました。
+zh | 卧铺大巴 | 去大叻的[1 大巴][0 有床铺]。 | 我盖着小[1 毯子][0 躺下了]。 | 上铺一位[1 大叔][0 在打呼噜]。 | [0 到了早上]，他递给我[1 面包]。 | 他说：“你[0 打呼噜]可真[1 响]。”
+es | El autobús cama | El [1 autobús] a Da Lat [0 tenía camas]. | [0 Me tumbé] bajo una [1 manta] pequeña. | Arriba un [1 señor] [0 estaba roncando]. | [0 Por la mañana] me ofreció [1 pan]. | Me dijo: «[0 Roncas] muy [1 fuerte]».
+id | Bus Tidur | [1 Bus] ke Da Lat [0 punya tempat tidur]. | Saya [0 berbaring] di bawah [1 selimut] kecil. | Di atas saya seorang [1 bapak] [0 sedang mendengkur]. | [0 Paginya], dia menawari saya [1 roti]. | Katanya, "[0 Dengkuranmu] [1 keras] sekali."
+vi | Xe giường nằm | Chiếc [1 xe] đi Đà Lạt [0 có giường nằm]. | Mình [0 nằm xuống] dưới tấm [1 chăn] nhỏ. | Giường trên, một [1 chú] [0 đang ngáy]. | [0 Sáng ra], chú mời mình ổ [1 bánh mì]. | Chú bảo: "Cháu [0 ngáy] [1 to] thật."

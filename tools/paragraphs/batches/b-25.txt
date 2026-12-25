@@ -1,0 +1,89 @@
+@ msg-b21 | 초급 | 연락 | all
+en | Booking a haircut | "Hello, I [0 would like to] book a [1 haircut]." | "[0 What day] is [1 good] for you?" | "Saturday [1 morning], [0 if possible]." | "We [0 have a space] at [1 ten]." | "Great. [0 My name] is [1 Yuna]."
+ko | 미용실 예약 | "여보세요, [1 커트] [0 예약하고 싶어요]." | "[0 무슨 요일]이 [1 좋으세요]?" | "[0 가능하면] 토요일 [1 오전]이요." | "[1 열 시]에 [0 자리가 있어요]." | "좋아요. [0 제 이름은] [1 유나]예요."
+ja | 美容院の予約 | 「もしもし、[1 カット]を[0 予約したいのですが]。」 | 「[0 何曜日]が[1 よろしいですか]。」 | 「[0 できれば]土曜の[1 午前]で。」 | 「[1 十時]に[0 空きがあります]。」 | 「よかった。[0 名前は][1 ユナ]です。」
+zh | 预约理发 | “你好，我[0 想预约][1 剪发]。” | “您[0 哪天][1 方便]？” | “[0 可以的话]，周六[1 上午]。” | “[1 十点][0 有空位]。” | “太好了。[0 我叫][1 尤娜]。”
+es | Pedir hora | «Hola, [0 quería] pedir hora para un [1 corte]». | «¿[0 Qué día] le viene [1 bien]?». | «El sábado por la [1 mañana], [0 si puede ser]». | «[0 Tenemos un hueco] a las [1 diez]». | «Genial. [0 Me llamo] [1 Yuna]».
+id | Janji potong rambut | "Halo, saya [0 ingin] booking [1 potong rambut]." | "[0 Hari apa] yang [1 cocok]?" | "Sabtu [1 pagi], [0 kalau bisa]." | "[0 Ada tempat] jam [1 sepuluh]." | "Bagus. [0 Nama saya] [1 Yuna]."
+vi | Đặt lịch cắt tóc | "Alô, em [0 muốn] đặt lịch [1 cắt tóc]." | "Em [1 tiện] [0 ngày nào]?" | "[0 Nếu được] thì [1 sáng] thứ Bảy ạ." | "[1 Mười giờ] [0 còn chỗ] nhé." | "Tốt quá. [0 Em tên là] [1 Yuna]."
+
+@ msg-b22 | 초급 | 연락 | ko
+en | Ordering dinner by phone | "Can I [0 order for] [1 delivery]?" | "Sure. [0 What would] you [1 like]?" | "Two [1 noodles], [0 not too] spicy, please." | "[0 What is your] [1 address]?" | "[0 It will take] about thirty [1 minutes]."
+ko | 전화 주문 | "[1 배달] [0 주문돼요]?" | "네. [0 뭘로] [1 하시겠어요]?" | "[1 국수] 두 개, [0 너무] 맵지 않게요." | "[1 주소]가 [0 어떻게 되세요]?" | "삼십 [1 분]쯤 [0 걸려요]."
+ja | 電話で注文 | 「[1 出前]を[0 お願いできますか]。」 | 「はい。[0 何に][1 なさいますか]。」 | 「[1 麺]を二つ、辛さは[0 控えめで]。」 | 「[1 ご住所]を[0 お願いします]。」 | 「三十[1 分]ほど[0 かかります]。」
+zh | 电话订餐 | “可以[0 点][1 外卖]吗？” | “可以。您[0 想要点][1 什么]？” | “两碗[1 面]，[0 不要太]辣。” | “您的[1 地址][0 是哪里]？” | “大概[0 要]三十[1 分钟]。”
+es | Pedir por teléfono | «¿Puedo [0 pedir a] [1 domicilio]?». | «Claro. ¿[0 Qué va a] [1 querer]?». | «Dos de [1 fideos], [0 no muy] picantes». | «¿[0 Me dice su] [1 dirección]?». | «[0 Tardará] unos treinta [1 minutos]».
+id | Pesan lewat telepon | "Bisa [0 pesan] [1 antar]?" | "Bisa. [0 Mau] [1 pesan] apa?" | "[1 Mi] dua, [0 jangan terlalu] pedas." | "[0 Boleh tahu] [1 alamatnya]?" | "[0 Kira-kira butuh] tiga puluh [1 menit]."
+vi | Gọi đồ ăn | "Quán có [0 nhận đặt] [1 giao hàng] không ạ?" | "Có. Bạn [0 muốn] [1 gọi] gì?" | "Hai tô [1 mì], [0 đừng quá] cay nhé." | "[0 Cho xin] [1 địa chỉ] nào?" | "[0 Mất khoảng] ba mươi [1 phút] nhé."
+
+@ msg-b23 | 초급 | 연락 | all
+en | The lost wallet | "[0 I think I] left my [1 wallet] at your shop." | "[0 What colour] is [1 it]?" | "It is [1 brown], with a [0 small zip]." | "Yes, we [0 have it] behind the [1 counter]." | "[0 Thank goodness]. I will come [1 at six]."
+ko | 지갑을 두고 왔어요 | "가게에 [1 지갑]을 [0 두고 온 것 같아요]." | "[1 지갑]이 [0 무슨 색이에요]?" | "[1 갈색]이고 [0 작은 지퍼]가 있어요." | "네, [1 계산대] 뒤에 [0 보관 중이에요]." | "[0 다행이다]. [1 여섯 시]에 갈게요."
+ja | 財布の忘れ物 | 「お店に[1 財布]を[0 忘れたようです]。」 | 「[1 お財布]は[0 何色ですか]。」 | 「[1 茶色]で、[0 小さいファスナー]があります。」 | 「はい、[1 レジ]の奥で[0 預かっています]。」 | 「[0 よかった]。[1 六時]に伺います。」
+zh | 钱包落下了 | “我[1 钱包][0 好像落在]你们店了。” | “[1 钱包][0 是什么颜色的]？” | “[1 棕色]，带个[0 小拉链]。” | “有，[0 收在][1 柜台]后面呢。” | “[0 太好了]。我[1 六点]过去。”
+es | La cartera olvidada | «[0 Creo que] me dejé la [1 cartera] en su tienda». | «¿[0 De qué color] es la [1 cartera]?». | «Es [1 marrón], con una [0 cremallera pequeña]». | «Sí, la [0 tenemos] detrás del [1 mostrador]». | «[0 Menos mal]. Iré a las [1 seis]».
+id | Dompet tertinggal | "[0 Sepertinya] [1 dompet] saya tertinggal di toko Anda." | "[0 Warna apa] [1 dompetnya]?" | "[1 Cokelat], ada [0 ritsleting kecil]." | "Ada, kami [0 simpan] di belakang [1 kasir]." | "[0 Syukurlah]. Saya datang jam [1 enam]."
+vi | Để quên ví | "[0 Hình như] tôi để quên [1 ví] ở tiệm." | "[1 Ví] [0 màu gì] ạ?" | "Màu [1 nâu], có [0 khóa kéo nhỏ]." | "Có, bên mình [0 đang giữ] sau [1 quầy]." | "[0 May quá]. [1 Sáu giờ] tôi đến."
+
+@ msg-b24 | 초급 | 연락 | ja
+en | Changing the time | Ken, can we [0 meet later] [1 today]? | My [0 class runs] until [1 five]. | [0 Is six] [1 okay] for you? | [0 Same place], in front of the [1 cinema]. | [0 Send me] a quick [1 reply].
+ko | 약속 시간 바꾸기 | 켄, [1 오늘] [0 좀 늦게 만날 수 있어]? | [0 수업]이 [1 다섯 시]까지야. | [0 여섯 시] [1 괜찮아]? | [0 장소는 그대로], [1 영화관] 앞이야. | 짧게 [1 답장] [0 보내 줘].
+ja | 時間の変更 | ケン、[1 今日]は[0 少し遅くに会える]？ | [0 授業]が[1 五時]まであるんだ。 | [0 六時]で[1 大丈夫]？ | [0 場所は同じ]、[1 映画館]の前ね。 | 簡単に[1 返事]を[0 送って]。
+zh | 改时间 | 小健，[1 今天][0 能晚点见]吗？ | 我[0 要上课]到[1 五点]。 | [0 六点][1 可以]吗？ | [0 老地方]，[1 电影院]门口。 | 简单[1 回]一下[0 我]。
+es | Cambiar la hora | Ken, ¿podemos [0 quedar más tarde] [1 hoy]? | Tengo [0 clase hasta] las [1 cinco]. | ¿[0 A las seis] te va [1 bien]? | [0 Mismo sitio], delante del [1 cine]. | [0 Mándame] una [1 respuesta] rápida.
+id | Ganti jam | Ken, [1 hari ini] bisa [0 ketemu agak sore]? | [0 Kelasku sampai] jam [1 lima]. | [0 Jam enam] [1 oke] buat kamu? | [0 Tempat sama], di depan [1 bioskop]. | [0 Kirim] [1 balasan] singkat, ya.
+vi | Đổi giờ hẹn | Ken ơi, [1 hôm nay] mình [0 gặp muộn hơn] được không? | Tớ [0 học đến] [1 năm giờ]. | [0 Sáu giờ] có [1 được] không? | [0 Chỗ cũ], trước [1 rạp phim]. | [0 Nhắn lại] tớ một [1 câu] nhé.
+
+@ msg-b25 | 초급 | 연락 | zh
+en | A thank you message | [0 Thank you for] the [1 dinner] last night. | The soup was [0 really] [1 delicious]. | I [0 got home] [1 safely]. | [0 Please thank] your [1 parents] too. | Next time, it is [0 my] [1 turn].
+ko | 감사 문자 | 어젯밤 [1 저녁] [0 고마웠어]. | 국이 [0 정말] [1 맛있었어]. | 집에 [1 잘] [0 들어왔어]. | [1 부모님]께도 [0 감사하다고 전해 줘]. | 다음에는 [0 내] [1 차례]야.
+ja | お礼のメッセージ | 昨日の[1 夕食]、[0 ありがとう]。 | スープが[0 本当に][1 おいしかった]。 | [1 無事に][0 家に着いたよ]。 | [1 ご両親]にも[0 お礼を伝えてね]。 | 次は[0 私の][1 番]だよ。
+zh | 道谢短信 | [0 谢谢你]昨晚的[1 晚饭]。 | 汤[0 真的很][1 好喝]。 | 我[1 平安][0 到家了]。 | 也请[0 替我谢谢]你[1 爸妈]。 | 下次[0 轮到][1 我]了。
+es | Mensaje de gracias | [0 Gracias por] la [1 cena] de anoche. | La sopa estaba [0 muy] [1 rica]. | [0 Llegué a casa] [1 sin problemas]. | [0 Da las gracias] a tus [1 padres] también. | La próxima vez me [0 toca] a [1 mí].
+id | Pesan terima kasih | [0 Terima kasih atas] [1 makan malam] tadi malam. | Supnya [0 benar-benar] [1 enak]. | Aku [0 sampai rumah] dengan [1 selamat]. | [0 Sampaikan terima kasih] ke [1 orang tuamu] juga. | Lain kali [0 giliran] [1 aku].
+vi | Tin nhắn cảm ơn | [0 Cảm ơn vì] [1 bữa tối] hôm qua. | Canh [1 ngon] [0 thật sự]. | Tớ [0 về đến nhà] [1 an toàn] rồi. | [0 Cho tớ cảm ơn] [1 bố mẹ] cậu nữa. | Lần sau [0 đến lượt] [1 tớ] nhé.
+
+@ msg-b26 | 초급 | 연락 | es
+en | Calling a taxi | "Hello, [0 I need a] [1 taxi], please." | "[0 Where are] you [1 now]?" | "In front of the [1 station], [0 near the] flower shop." | "A car will be there in [0 five] [1 minutes]." | "[0 How much] is it to the [1 airport]?"
+ko | 택시 부르기 | "여보세요, [1 택시] [0 한 대 부탁해요]." | "[1 지금] [0 어디세요]?" | "[1 역] 앞, 꽃집 [0 근처예요]." | "[0 오] [1 분] 뒤에 차가 갈 거예요." | "[1 공항]까지 [0 얼마예요]?"
+ja | タクシーを呼ぶ | 「もしもし、[1 タクシー]を[0 お願いします]。」 | 「[1 今][0 どちらですか]。」 | 「[1 駅]前の、花屋の[0 近くです]。」 | 「[0 五][1 分]で車が参ります。」 | 「[1 空港]まで[0 いくらですか]。」
+zh | 叫出租车 | “你好，[0 我要叫]一辆[1 出租车]。” | “您[1 现在][0 在哪儿]？” | “[1 车站]前面，花店[0 附近]。” | “车[0 五][1 分钟]后到。” | “到[1 机场][0 多少钱]？”
+es | Pedir un taxi | «Hola, [0 necesito un] [1 taxi], por favor». | «¿[0 Dónde está] [1 ahora]?». | «Delante de la [1 estación], [0 cerca de] la floristería». | «Un coche llegará en [0 cinco] [1 minutos]». | «¿[0 Cuánto es] hasta el [1 aeropuerto]?».
+id | Memanggil taksi | "Halo, [0 saya butuh] [1 taksi]." | "Anda [1 sekarang] [0 di mana]?" | "Di depan [1 stasiun], [0 dekat] toko bunga." | "Mobil tiba [0 lima] [1 menit] lagi." | "[0 Berapa ongkos] ke [1 bandara]?"
+vi | Gọi taxi | "Alô, [0 cho tôi gọi] một chiếc [1 taxi]." | "[1 Giờ] anh [0 đang ở đâu]?" | "Trước [1 nhà ga], [0 gần] tiệm hoa." | "Xe sẽ đến sau [0 năm] [1 phút]." | "Ra [1 sân bay] [0 hết bao nhiêu]?"
+
+@ msg-b27 | 초급 | 연락 | id
+en | A note to the neighbour | Hello, [0 I live] [1 downstairs]. | Your [1 washing] has [0 fallen onto] my balcony. | It is a [0 red] [1 sock]. | I [0 put it] by your [1 door]. | [0 Have a nice] [1 day].
+ko | 이웃집 쪽지 | 안녕하세요, [1 아래층]에 [0 사는 사람이에요]. | [1 빨래]가 저희 베란다에 [0 떨어졌어요]. | [0 빨간] [1 양말] 한 짝이에요. | [1 문] 앞에 [0 놓아뒀어요]. | [0 좋은] [1 하루] 보내세요.
+ja | お隣へのメモ | こんにちは、[1 下の階]に[0 住んでいる者です]。 | [1 洗濯物]がうちのベランダに[0 落ちていました]。 | [0 赤い][1 靴下]です。 | [1 ドア]の前に[0 置いておきます]。 | [0 よい][1 一日]を。
+zh | 给邻居的字条 | 您好，[0 我住在][1 楼下]。 | 您家[1 洗的衣服][0 掉到]我阳台上了。 | 是一只[0 红色的][1 袜子]。 | 我[0 放在]您[1 门]口了。 | 祝您[1 一天][0 愉快]。
+es | Nota al vecino | Hola, [0 vivo en el piso de] [1 abajo]. | Se ha [0 caído a] mi balcón una prenda de su [1 colada]. | Es un [1 calcetín] [0 rojo]. | Lo [0 he dejado] junto a su [1 puerta]. | [0 Que tenga un buen] [1 día].
+id | Catatan untuk tetangga | Halo, [0 saya tinggal] di [1 bawah]. | [1 Cucian] Anda [0 jatuh ke] balkon saya. | Sebuah [1 kaus kaki] [0 merah]. | Saya [0 taruh] di dekat [1 pintu] Anda. | [0 Selamat menjalani] [1 hari].
+vi | Giấy nhắn hàng xóm | Chào chị, [0 em ở] [1 tầng dưới]. | [1 Đồ giặt] của chị [0 rơi xuống] ban công nhà em. | Là một chiếc [1 tất] [0 màu đỏ]. | Em [0 để ở] cạnh [1 cửa] nhà chị. | [0 Chúc chị một] [1 ngày] vui.
+
+@ msg-b28 | 초급 | 연락 | vi
+en | Forgot the keys | Mum, I [0 forgot my] [1 keys]. | [0 What time] will you [1 be home]? | [0 Not until] [1 seven], sorry. | The spare one is [0 under the] flower [1 pot]. | [0 Found it]. You are a [1 star].
+ko | 열쇠를 깜빡했어 | 엄마, [1 열쇠] [0 깜빡했어요]. | [0 몇 시]에 [1 집에 와요]? | 미안, [1 일곱 시]는 [0 돼야 해]. | 여분은 [1 화분] [0 밑에 있어]. | [0 찾았어요]. 엄마 [1 최고]!
+ja | 鍵を忘れた | お母さん、[1 鍵]を[0 忘れちゃった]。 | [0 何時]に[1 帰ってくる]？ | ごめん、[1 七時]に[0 ならないと無理]。 | 予備は[1 植木鉢]の[0 下にあるよ]。 | [0 あった]。お母さん[1 最高]！
+zh | 忘带钥匙 | 妈，我[0 忘带][1 钥匙]了。 | 你[0 几点][1 到家]？ | 抱歉，[0 要到][1 七点]。 | 备用的在[1 花盆][0 底下]。 | [0 找到了]。妈你[1 最棒]！
+es | Sin llaves | Mamá, [0 me he olvidado las] [1 llaves]. | ¿[0 A qué hora] vas a [1 estar en casa]? | [0 No antes de las] [1 siete], lo siento. | La de repuesto está [0 debajo de la] [1 maceta]. | [0 La encontré]. Eres un [1 sol].
+id | Lupa kunci | Bu, aku [0 lupa bawa] [1 kunci]. | Ibu [0 jam berapa] [1 pulang]? | Maaf, [0 baru bisa] jam [1 tujuh]. | Yang cadangan ada [0 di bawah] [1 pot]. | [0 Ketemu]. Ibu [1 hebat]!
+vi | Quên chìa khóa | Mẹ ơi, con [0 quên mang] [1 chìa khóa]. | [0 Mấy giờ] mẹ [1 về]? | [0 Phải đến] [1 bảy giờ] cơ, xin lỗi con. | Chìa dự phòng ở [0 dưới] [1 chậu hoa]. | [0 Thấy rồi ạ]. Mẹ [1 tuyệt nhất]!
+
+@ msg-b29 | 초급 | 연락 | all
+en | An invitation | I am [0 having a] small [1 party] on Saturday. | It [0 starts at] [1 seven]. | [0 You do not need to] bring a [1 present]. | Just [0 bring a] [1 friend] if you like. | [0 Let me know] by [1 Thursday].
+ko | 초대 메시지 | 토요일에 작은 [1 파티]를 [0 열어요]. | [1 일곱 시]에 [0 시작해요]. | [1 선물]은 [0 안 가져와도 돼요]. | 원하면 [1 친구]를 [0 데려와요]. | [1 목요일]까지 [0 알려 줘요].
+ja | お誘い | 土曜日に小さな[1 パーティー]を[0 開きます]。 | [1 七時]に[0 始まります]。 | [1 プレゼント]は[0 持ってこなくて大丈夫です]。 | よかったら[1 友達]を[0 連れてきて]。 | [1 木曜日]までに[0 知らせてね]。
+zh | 邀请 | 周六我[0 办个]小[1 聚会]。 | [1 七点][0 开始]。 | [0 不用带][1 礼物]。 | 愿意的话[0 带个][1 朋友]来。 | [1 周四]前[0 告诉我]。
+es | Invitación | El sábado [0 doy una] pequeña [1 fiesta]. | [0 Empieza a] las [1 siete]. | [0 No hace falta que] traigas [1 regalo]. | Si quieres, [0 trae a un] [1 amigo]. | [0 Avísame] antes del [1 jueves].
+id | Undangan | Sabtu aku [0 mengadakan] [1 pesta] kecil. | [0 Mulai jam] [1 tujuh]. | [0 Tidak perlu] bawa [1 kado]. | [0 Ajak] [1 teman] kalau mau. | [0 Kabari aku] sebelum [1 Kamis].
+vi | Lời mời | Thứ Bảy mình [0 tổ chức] một [1 bữa tiệc] nhỏ. | [0 Bắt đầu lúc] [1 bảy giờ]. | [0 Không cần] mang [1 quà] đâu. | Thích thì [0 rủ thêm] một [1 người bạn]. | [0 Báo mình] trước [1 thứ Năm] nhé.
+
+@ msg-b30 | 초급 | 연락 | ko
+en | A wrong delivery | "Hello, I [0 received a] [1 box] that is not mine." | "[0 Whose name] is [1 on it]?" | "It says [1 Park], [0 room three] hundred and two." | "[0 We are very] [1 sorry] about that." | "[0 Someone will] pick it up [1 this afternoon]."
+ko | 잘못 온 택배 | "여보세요, 제 것이 아닌 [1 상자]를 [0 받았어요]." | "[1 상자에] [0 누구 이름이 있나요]?" | "[1 박] 씨, [0 302호라고] 적혀 있어요." | "[0 정말] [1 죄송합니다]." | "[1 오늘 오후]에 [0 가지러 가겠습니다]."
+ja | 誤配達 | 「もしもし、私のではない[1 箱]を[0 受け取りました]。」 | 「[1 箱]には[0 どなたのお名前がありますか]。」 | 「[1 パク]さん、[0 三百二号室と]あります。」 | 「[0 大変][1 申し訳ございません]。」 | 「[1 今日の午後]に[0 引き取りに伺います]。」
+zh | 送错的包裹 | “你好，我[0 收到一个]不是我的[1 箱子]。” | “[1 上面][0 写的是谁的名字]？” | “写着[1 朴]，[0 三零二室]。” | “[0 实在][1 抱歉]。” | “[1 今天下午][0 有人去取]。”
+es | Paquete equivocado | «Hola, [0 he recibido una] [1 caja] que no es mía». | «¿[0 Qué nombre] pone [1 en ella]?». | «Pone [1 Park], [0 habitación] trescientos dos». | «[0 Lo sentimos] [1 mucho]». | «[0 Pasarán a] recogerla [1 esta tarde]».
+id | Paket salah kirim | "Halo, saya [0 menerima] [1 kotak] yang bukan milik saya." | "[0 Nama siapa] yang tertera di [1 situ]?" | "Tertulis [1 Park], [0 kamar] tiga ratus dua." | "Kami [0 mohon] [1 maaf] sekali." | "[0 Akan ada yang] mengambilnya [1 sore ini]."
+vi | Giao nhầm hàng | "Alô, tôi [0 nhận được] một [1 hộp] không phải của mình." | "[1 Trên đó] [0 ghi tên ai] ạ?" | "Ghi [1 Park], [0 phòng] ba trăm linh hai." | "Chúng tôi [0 thành thật] [1 xin lỗi]." | "[1 Chiều nay] [0 sẽ có người đến lấy]."

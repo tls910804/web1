@@ -1,0 +1,89 @@
+@ day-b11 | 초급 | 일상 | all
+en | A note on my bike | I [0 found] a [1 note] on my bicycle today. | “Your [1 light] [0 was still on], so I turned it off.” | There was no [1 name], only a [0 small drawing] of a frog. | I [0 wrote back], “Thank you, Frog,” and left a [1 candy]. | The next day, the candy [0 was gone] and I had two [1 frogs].
+ko | 자전거에 붙은 쪽지 | 오늘 자전거에서 [1 쪽지]를 [0 발견했어요]. | “[1 불]이 [0 켜져 있어서] 제가 껐어요.” | [1 이름]은 없고 개구리 [0 작은 그림]만 있었어요. | 저는 “고마워요, 개구리님”이라고 [0 답장을 쓰고] [1 사탕]을 두었어요. | 다음 날 사탕은 [0 없어졌고] [1 개구리]가 두 마리가 됐어요.
+ja | 自転車のメモ | 今日、自転車に[1 メモ]が付いているのを[0 見つけました]。 | 「[1 ライト]が[0 ついたままだった]ので、消しました」 | [1 名前]はなく、カエルの[0 小さな絵]だけがありました。 | 私は「カエルさん、ありがとう」と[0 返事を書いて]、[1 あめ]を置きました。 | 次の日、あめは[0 なくなっていて]、[1 カエル]が２匹になりました。
+zh | 自行车上的纸条 | 今天我在自行车上[0 发现了]一张[1 纸条]。 | “你的[1 车灯][0 还亮着]，我帮你关了。” | 上面没有[1 名字]，只有一只青蛙的[0 小画]。 | 我[0 回了一句]“谢谢你，青蛙”，还放了一颗[1 糖]。 | 第二天，糖[0 不见了]，纸上有了两只[1 青蛙]。
+es | Una nota en la bici | Hoy [0 he encontrado] una [1 nota] en mi bicicleta. | «La [1 luz] [0 seguía encendida], así que la he apagado». | No había [1 nombre], solo un [0 pequeño dibujo] de una rana. | [0 Contesté] «Gracias, Rana» y dejé un [1 caramelo]. | Al día siguiente el caramelo [0 había desaparecido] y yo tenía dos [1 ranas].
+id | Catatan di sepeda | Hari ini aku [0 menemukan] [1 secarik kertas] di sepedaku. | “[1 Lampumu] [0 masih menyala], jadi aku matikan.” | Tidak ada [1 nama], hanya [0 gambar kecil] seekor katak. | Aku [0 menulis balasan], “Terima kasih, Katak,” dan meninggalkan [1 permen]. | Besoknya permen itu [0 sudah hilang] dan gambar [1 kataknya] jadi dua.
+vi | Mảnh giấy trên xe đạp | Hôm nay mình [0 phát hiện] một [1 mảnh giấy] trên xe đạp. | “[1 Đèn xe] [0 còn đang sáng] nên mình tắt giúp.” | Không có [1 tên], chỉ có [0 hình vẽ nhỏ] một con ếch. | Mình [0 viết trả lời] “Cảm ơn Ếch nhé” và để lại một viên [1 kẹo]. | Hôm sau viên kẹo [0 đã biến mất], còn mình có thêm hai chú [1 ếch].
+
+@ day-b12 | 초급 | 일상 | en
+en | Counting red cars | “Let's [0 play a game],” said my [1 little] sister. | “We count [1 red] cars, and the winner [0 gets to] choose dinner.” | I [0 agreed] because the [1 street] was usually empty. | Then a [0 long line of] [1 fire engines] drove past. | Now we are eating [1 ice cream] for dinner, [0 as she wished].
+ko | 빨간 차 세기 | “우리 [0 게임하자].” [1 어린] 동생이 말했어요. | “[1 빨간] 차를 세서 이긴 사람이 저녁 메뉴를 [0 고를 수 있어].” | [1 길]에는 보통 차가 없어서 저는 [0 좋다고 했어요]. | 그런데 [1 소방차]가 [0 줄줄이] 지나갔어요. | 지금 우리는 [0 동생 소원대로] 저녁으로 [1 아이스크림]을 먹어요.
+ja | 赤い車を数える | 「[0 ゲームしよう]」と[1 小さい]妹が言いました。 | 「[1 赤い]車を数えて、勝った人が夕食を[0 選べるの]」 | いつも[1 通り]には車がいないので、私は[0 賛成しました]。 | すると[1 消防車]が[0 ずらりと]通りました。 | 今、私たちは[0 妹の希望どおり]、夕食に[1 アイス]を食べています。
+zh | 数红色的车 | [1 小]妹妹说：“我们[0 玩个游戏]吧。” | “数[1 红色]的车，赢的人[0 可以]决定晚饭吃什么。” | [1 街上]平时没什么车，所以我[0 答应了]。 | 结果[0 一长串][1 消防车]开了过去。 | 现在我们[0 照她的意思]，拿[1 冰淇淋]当晚饭。
+es | Contar coches rojos | «Vamos a [0 jugar a algo]», dijo mi hermana [1 pequeña]. | «Contamos coches [1 rojos] y quien gane [0 podrá] elegir la cena». | [0 Acepté] porque la [1 calle] solía estar vacía. | Entonces pasó una [0 larga fila de] [1 camiones de bomberos]. | Ahora estamos cenando [1 helado], [0 como ella quería].
+id | Menghitung mobil merah | “Ayo [0 main tebakan],” kata adik [1 kecilku]. | “Kita hitung mobil [1 merah], yang menang [0 boleh] memilih makan malam.” | Aku [0 setuju] karena [1 jalan] itu biasanya kosong. | Lalu lewat [0 iring-iringan panjang] [1 mobil pemadam]. | Sekarang kami makan [1 es krim] untuk makan malam, [0 sesuai maunya].
+vi | Đếm ô tô đỏ | Em gái [1 út] bảo: “Mình [0 chơi trò này] đi.” | “Đếm ô tô [1 đỏ], ai thắng [0 được quyền] chọn bữa tối.” | [1 Đường] này thường vắng nên mình [0 đồng ý]. | Thế rồi một [0 đoàn dài] [1 xe cứu hỏa] chạy qua. | Giờ hai chị em đang ăn tối bằng [1 kem], [0 đúng ý nó].
+
+@ day-b13 | 초급 | 일상 | all
+en | Bench review: five stars | This [1 bench] [0 is located] next to the pond. | The [1 wood] is warm [0 in the afternoon]. | [1 Ducks] [0 come to visit] every few minutes. | One duck tried to [1 steal] my sandwich, so [0 be careful]. | [0 All in all], it is better than my [1 sofa].
+ko | 벤치 후기: 별 다섯 개 | 이 [1 벤치]는 연못 [0 옆에 있어요]. | [0 오후에는] [1 나무]가 따뜻해요. | 몇 분마다 [1 오리]가 [0 놀러 와요]. | 오리 한 마리가 제 샌드위치를 [1 훔치려고] 했으니 [0 조심하세요]. | [0 전체적으로] 우리 집 [1 소파]보다 좋아요.
+ja | ベンチの感想：星五つ | この[1 ベンチ]は[0 池のそばにあります]。 | [0 午後になると]、[1 木]が温かいです。 | 数分ごとに[1 カモ]が[0 遊びに来ます]。 | 一羽がサンドイッチを[1 盗もう]としたので、[0 気をつけてください]。 | [0 全体的に]、うちの[1 ソファ]よりいいです。
+zh | 长椅评价：五星 | 这张[1 长椅][0 位于]池塘边。 | [0 到了下午]，[1 木板]暖暖的。 | 每隔几分钟就有[1 鸭子][0 来做客]。 | 有一只想[1 偷]我的三明治，大家要[0 小心]。 | [0 总的来说]，它比我家[1 沙发]还好。
+es | Reseña de un banco: 5 estrellas | Este [1 banco] [0 está situado] junto al estanque. | La [1 madera] está calentita [0 por la tarde]. | Los [1 patos] [0 vienen de visita] cada pocos minutos. | Uno intentó [1 robarme] el bocadillo, así que [0 tened cuidado]. | [0 En general], es mejor que mi [1 sofá].
+id | Ulasan bangku: bintang lima | [1 Bangku] ini [0 terletak] di samping kolam. | [1 Kayunya] terasa hangat [0 di sore hari]. | [1 Bebek] [0 datang berkunjung] setiap beberapa menit. | Satu bebek mencoba [1 mencuri] roti lapisku, jadi [0 hati-hati]. | [0 Secara keseluruhan], lebih enak daripada [1 sofaku].
+vi | Đánh giá ghế đá: năm sao | Chiếc [1 ghế đá] này [0 nằm ở] cạnh hồ. | [1 Mặt ghế] ấm sực [0 vào buổi chiều]. | Vài phút lại có [1 vịt] [0 đến thăm]. | Một chú định [1 cướp] bánh mì của mình, nên [0 cẩn thận nhé]. | [0 Nói chung], nó êm hơn [1 ghế sofa] nhà mình.
+
+@ day-b14 | 초급 | 일상 | ja
+en | Ten yen | I [0 picked up] a [1 coin] in front of my house. | It was only ten yen, but I [0 took it] to the [1 police] box. | The officer [0 took out] a very long [1 form]. | We [0 spent] twenty minutes [1 writing] it together. | At last he said, “[0 Good job],” and we both [1 bowed].
+ko | 십 엔 | 집 앞에서 [1 동전]을 [0 주웠어요]. | 겨우 십 엔이었지만 [1 파출소]에 [0 가져갔어요]. | 경찰 아저씨가 아주 긴 [1 서류]를 [0 꺼냈어요]. | 둘이서 그걸 [1 쓰는] 데 이십 분이 [0 걸렸어요]. | 드디어 아저씨가 “[0 수고했어요]”라고 했고, 우리는 같이 [1 인사했어요].
+ja | 十円玉 | 家の前で[1 硬貨]を[0 拾いました]。 | たった１０円でしたが、[1 交番]に[0 届けました]。 | お巡りさんは、とても長い[1 書類]を[0 取り出しました]。 | 二人でそれを[1 書く]のに、２０分[0 かかりました]。 | 最後にお巡りさんが「[0 お疲れさま]」と言って、二人で[1 おじぎしました]。
+zh | 十日元 | 我在家门口[0 捡到]一枚[1 硬币]。 | 虽然只有十日元，我还是[0 交给了][1 派出所]。 | 警察叔叔[0 拿出了]一张很长的[1 表格]。 | 我们两个人[1 填]它[0 花了]二十分钟。 | 最后他说了声“[0 辛苦了]”，我们互相[1 鞠了一躬]。
+es | Diez yenes | [0 Recogí] una [1 moneda] delante de mi casa. | Eran solo diez yenes, pero [0 los llevé] a la caseta de [1 policía]. | El agente [0 sacó] un [1 formulario] larguísimo. | [0 Tardamos] veinte minutos en [1 rellenarlo] juntos. | Al final dijo «[0 buen trabajo]» y los dos nos [1 inclinamos].
+id | Sepuluh yen | Aku [0 memungut] sebuah [1 koin] di depan rumah. | Cuma sepuluh yen, tapi aku [0 membawanya] ke pos [1 polisi]. | Pak polisi [0 mengeluarkan] [1 formulir] yang panjang sekali. | Kami [0 butuh] dua puluh menit untuk [1 mengisinya] bersama. | Akhirnya dia berkata, “[0 Kerja bagus],” lalu kami sama-sama [1 membungkuk].
+vi | Mười yên | Mình [0 nhặt được] một [1 đồng xu] trước cửa nhà. | Chỉ có mười yên, nhưng mình vẫn [0 đem nộp] ở bốt [1 cảnh sát]. | Chú cảnh sát [0 lấy ra] một tờ [1 biên bản] dài ngoằng. | Hai chú cháu [0 mất] hai mươi phút mới [1 điền] xong. | Cuối cùng chú bảo “[0 Làm tốt lắm]”, rồi cả hai cùng [1 cúi chào].
+
+@ day-b15 | 초급 | 일상 | zh
+en | The kite in the tree | My [1 kite] [0 got stuck] in a tall tree. | An old man [0 tried to help] with a long [1 pole]. | Then the pole got stuck [1 too], and we [0 looked at each other]. | Three [1 neighbors] came and [0 gave advice]. | [0 In the end], the [1 wind] did the job for free.
+ko | 나무에 걸린 연 | 제 [1 연]이 높은 나무에 [0 걸렸어요]. | 할아버지가 긴 [1 장대]로 [0 도와주려고 했어요]. | 그런데 [1 장대까지] 걸려서 우리는 [0 서로 쳐다봤어요]. | [1 이웃] 세 명이 와서 [0 이래라저래라 했어요]. | [0 결국] [1 바람]이 공짜로 해결해 줬어요.
+ja | 木に引っかかった凧 | 私の[1 凧]が高い木に[0 引っかかりました]。 | おじいさんが長い[1 さお]で[0 手伝おうとしました]。 | するとさお[1 まで]引っかかって、二人で[0 顔を見合わせました]。 | [1 ご近所さん]が３人来て、[0 あれこれ助言しました]。 | [0 結局]、[1 風]がただで解決してくれました。
+zh | 挂在树上的风筝 | 我的[1 风筝][0 挂在了]一棵高树上。 | 一位老爷爷拿长[1 竿子][0 想帮忙]。 | 结果竿子[1 也]挂住了，我们俩[0 你看看我，我看看你]。 | 来了三个[1 邻居]，七嘴八舌地[0 出主意]。 | [0 最后]，还是[1 风]免费帮我们解决了。
+es | La cometa en el árbol | Mi [1 cometa] [0 se quedó enganchada] en un árbol alto. | Un anciano [0 intentó ayudar] con un [1 palo] largo. | El palo [1 también] se enganchó y [0 nos miramos]. | Vinieron tres [1 vecinos] y [0 dieron consejos]. | [0 Al final], el [1 viento] hizo el trabajo gratis.
+id | Layang-layang di pohon | [1 Layang-layangku] [0 tersangkut] di pohon tinggi. | Seorang kakek [0 mencoba membantu] dengan [1 galah] panjang. | Lalu galahnya [1 juga] tersangkut, dan kami [0 saling berpandangan]. | Tiga [1 tetangga] datang dan [0 memberi saran]. | [0 Akhirnya], [1 angin] yang membereskannya, gratis.
+vi | Cánh diều trên cây | [1 Diều] của mình [0 bị mắc] trên một cái cây cao. | Một ông cụ cầm [1 sào] dài [0 định giúp]. | Rồi cái sào [1 cũng] mắc nốt, hai ông cháu [0 nhìn nhau]. | Ba [1 người hàng xóm] ra [0 góp ý]. | [0 Cuối cùng] chính [1 gió] giải quyết hộ, không mất đồng nào.
+
+@ day-b16 | 초급 | 일상 | all
+en | Happy early birthday | [0 Happy birthday], Nina! I hope your day is [1 wonderful]! | Thank you, but [0 that is] [1 next month]. | Oh no, I already [1 bought] a cake with your name [0 on it]. | [0 Is it] [1 chocolate]? | [0 In that case], today is my [1 practice] birthday.
+ko | 너무 이른 생일 축하 | 니나, [0 생일 축하해]! [1 멋진] 하루 보내! | 고마워. 근데 [0 그건] [1 다음 달]이야. | 어떡해, 벌써 네 [0 이름이 적힌] 케이크를 [1 샀어]. | 혹시 [1 초콜릿] [0 케이크야]? | [0 그렇다면] 오늘은 생일 [1 연습] 날로 하자.
+ja | 早すぎるお祝い | ニナ、[0 お誕生日おめでとう]！[1 すてきな]一日をね！ | ありがとう。でも[0 それは][1 来月]だよ。 | どうしよう、もう[0 名前入りの]ケーキを[1 買っちゃった]。 | それって[1 チョコ][0 ケーキなの]？ | [0 それなら]、今日は誕生日の[1 練習]の日にしよう。
+zh | 早到的生日祝福 | 妮娜，[0 生日快乐]！祝你今天过得[1 开心]！ | 谢谢，不过[0 那是][1 下个月]。 | 糟了，我已经[1 买]了一个[0 写着]你名字的蛋糕。 | [0 是不是][1 巧克力]的？ | [0 既然这样]，今天就当生日[1 彩排]吧。
+es | Felicitación adelantada | ¡[0 Feliz cumpleaños], Nina! ¡Que tengas un día [1 estupendo]! | Gracias, pero [0 eso es] el [1 mes que viene]. | Ay, no, ya he [1 comprado] una tarta [0 con tu nombre]. | ¿[0 Es de] [1 chocolate]? | [0 En ese caso], hoy es mi cumpleaños de [1 prueba].
+id | Ucapan kepagian | [0 Selamat ulang tahun], Nina! Semoga harimu [1 menyenangkan]! | Makasih, tapi [0 itu masih] [1 bulan depan]. | Aduh, aku sudah [1 membeli] kue [0 bertuliskan] namamu. | [0 Apakah itu] kue [1 cokelat]? | [0 Kalau begitu], hari ini hari ulang tahun [1 latihan].
+vi | Chúc mừng sớm quá | Nina, [0 chúc mừng sinh nhật]! Chúc cậu một ngày [1 tuyệt vời]! | Cảm ơn, nhưng [0 đó là] [1 tháng sau] cơ. | Chết rồi, tớ [1 mua] mất cái bánh [0 có ghi] tên cậu. | [0 Có phải] bánh [1 sô-cô-la] không? | [0 Thế thì] hôm nay là sinh nhật [1 tập dượt].
+
+@ day-b17 | 초급 | 일상 | es
+en | The snail race | [0 After the rain], the garden was full of [1 snails]. | My grandpa said, “[0 Choose] your [1 champion].” | We [0 put them] on a [1 line] and waited. | His snail [1 slept], and mine went [0 the wrong way]. | The [1 race] is [0 not over] yet, three hours later.
+ko | 달팽이 경주 | [0 비가 온 뒤에] 마당이 [1 달팽이]로 가득했어요. | 할아버지가 말했어요. “네 [1 대표 선수]를 [0 골라라].” | 둘을 [1 선] 위에 [0 올려놓고] 기다렸어요. | 할아버지 달팽이는 [1 잤고] 제 건 [0 반대로] 갔어요. | 세 시간이 지났는데 [1 경주]는 아직 [0 안 끝났어요].
+ja | かたつむりレース | [0 雨上がりの]庭は、[1 かたつむり]でいっぱいでした。 | 祖父が「自分の[1 代表選手]を[0 選びなさい]」と言いました。 | 二匹を[1 線]の上に[0 置いて]、待ちました。 | 祖父のは[1 寝てしまい]、私のは[0 逆方向へ]行きました。 | ３時間たっても、[1 レース]はまだ[0 終わりません]。
+zh | 蜗牛比赛 | [0 雨后的]院子里到处是[1 蜗牛]。 | 爷爷说：“[0 挑]一个你的[1 选手]吧。” | 我们把它们[0 放在][1 起跑线]上等着。 | 爷爷的蜗牛[1 睡着了]，我的[0 走反了]。 | 三个小时了，[1 比赛]还[0 没结束]。
+es | Carrera de caracoles | [0 Después de la lluvia], el jardín se llenó de [1 caracoles]. | Mi abuelo dijo: «[0 Elige] a tu [1 campeón]». | [0 Los pusimos] sobre una [1 línea] y esperamos. | El suyo [1 se durmió] y el mío fue [0 al revés]. | Tres horas después, la [1 carrera] [0 no ha terminado].
+id | Balapan siput | [0 Setelah hujan], halaman penuh dengan [1 siput]. | Kakek berkata, “[0 Pilih] [1 jagoanmu].” | Kami [0 menaruhnya] di sebuah [1 garis] dan menunggu. | Siput Kakek [1 tidur], dan punyaku jalan [0 ke arah sebaliknya]. | Tiga jam berlalu, [1 balapannya] [0 belum selesai].
+vi | Đua ốc sên | [0 Sau cơn mưa], vườn đầy [1 ốc sên]. | Ông bảo: “Cháu [0 chọn] [1 tuyển thủ] của mình đi.” | Hai ông cháu [0 đặt chúng] lên một [1 vạch kẻ] rồi chờ. | Con của ông [1 ngủ mất], con của mình bò [0 ngược hướng]. | Ba tiếng rồi mà [1 cuộc đua] vẫn [0 chưa xong].
+
+@ day-b18 | 초급 | 일상 | id
+en | The singing driver | My [1 motorbike taxi] driver [0 likes to] sing. | He sang [0 loudly] at every red [1 light]. | People [0 turned to look] at [1 us]. | I hid my [1 face], but the song was [0 really catchy]. | [0 By the end], we were singing [1 together].
+ko | 노래하는 기사님 | 제가 탄 [1 오토바이 택시] 기사님은 [0 노래를 좋아해요]. | 빨간 [1 신호등]마다 [0 큰 소리로] 불렀어요. | 사람들이 [1 우리]를 [0 돌아봤어요]. | 저는 [1 얼굴]을 가렸지만 노래가 [0 정말 중독적이었어요]. | [0 도착할 때쯤엔] 둘이 [1 같이] 부르고 있었어요.
+ja | 歌う運転手さん | 私が乗った[1 バイクタクシー]の運転手さんは、[0 歌うのが好きです]。 | [1 赤信号]のたびに、[0 大声で]歌いました。 | 周りの人が[1 私たち]を[0 振り返りました]。 | 私は[1 顔]を隠しましたが、その歌は[0 本当に耳に残ります]。 | [0 着くころには]、二人で[1 一緒に]歌っていました。
+zh | 爱唱歌的司机 | 载我的[1 摩的]司机[0 很喜欢]唱歌。 | 每个红[1 灯]前他都[0 大声]唱。 | 路人纷纷[0 回头看][1 我们]。 | 我把[1 脸]藏起来，可那首歌[0 实在太洗脑了]。 | [0 快到的时候]，我们已经在[1 一起]唱了。
+es | El conductor cantarín | A mi conductor de [1 mototaxi] [0 le encanta] cantar. | Cantaba [0 a voz en grito] en cada [1 semáforo] en rojo. | La gente [0 se giraba a mirar] [1 nos]. | Me tapé la [1 cara], pero la canción era [0 muy pegadiza]. | [0 Al final del trayecto], cantábamos [1 juntos].
+id | Abang ojek penyanyi | Abang [1 ojek] yang kunaiki [0 suka sekali] menyanyi. | Dia menyanyi [0 keras-keras] di setiap [1 lampu] merah. | Orang-orang [0 menoleh] ke arah [1 kami]. | Aku menutupi [1 wajah], tapi lagunya [0 enak sekali]. | [0 Menjelang sampai], kami sudah bernyanyi [1 bersama].
+vi | Bác xe ôm thích hát | Bác [1 xe ôm] chở mình [0 rất thích] hát. | Cứ đến [1 đèn] đỏ là bác hát [0 thật to]. | Người đi đường [0 ngoái lại nhìn] [1 hai bác cháu]. | Mình che [1 mặt], nhưng bài hát [0 đúng là dễ thuộc]. | [0 Đến cuối đường], hai bác cháu đã hát [1 cùng nhau].
+
+@ day-b19 | 초급 | 일상 | vi
+en | The confused rooster | Our neighbor's [1 rooster] [0 cannot tell] the time. | It [0 starts] singing at three in the [1 morning]. | [0 Then] all the other [1 roosters] answer. | My father [0 is thinking of] buying it an [1 alarm clock]. | The rooster sleeps all [1 afternoon], [0 by the way].
+ko | 시간 모르는 수탉 | 옆집 [1 수탉]은 시간을 [0 볼 줄 몰라요]. | [1 새벽] 세 시에 울기 [0 시작해요]. | [0 그러면] 다른 [1 수탉]들이 다 대답해요. | 아빠는 그 닭한테 [1 알람 시계]를 사 줄까 [0 고민 중이에요]. | [0 참고로] 그 닭은 [1 오후] 내내 자요.
+ja | 時間を知らないニワトリ | 隣の[1 おんどり]は、時間が[0 わかりません]。 | [1 朝]の３時に[0 鳴き始めます]。 | [0 すると]、ほかの[1 おんどり]がみんな返事をします。 | 父は、その鳥に[1 目覚まし時計]を買おうか[0 と考えています]。 | [0 ちなみに]、その鳥は[1 午後]はずっと寝ています。
+zh | 不会看时间的公鸡 | 邻居家的[1 公鸡][0 不会看]时间。 | 它[1 凌晨]三点就[0 开始]叫。 | [0 然后]其他[1 公鸡]全都跟着应。 | 爸爸[0 正在考虑]给它买个[1 闹钟]。 | [0 顺便说一句]，它整个[1 下午]都在睡觉。
+es | El gallo despistado | El [1 gallo] del vecino [0 no sabe] qué hora es. | [0 Empieza] a cantar a las tres de la [1 madrugada]. | [0 Entonces] todos los demás [1 gallos] le contestan. | Mi padre [0 está pensando en] regalarle un [1 despertador]. | [0 Por cierto], el gallo duerme toda la [1 tarde].
+id | Ayam jago bingung | [1 Ayam jago] tetangga kami [0 tidak bisa membaca] waktu. | Dia [0 mulai] berkokok pukul tiga [1 pagi]. | [0 Lalu] semua [1 ayam] lain menyahut. | Ayah [0 sedang berpikir untuk] membelikannya [1 jam weker]. | [0 Omong-omong], ayam itu tidur sepanjang [1 siang].
+vi | Con gà trống lẫn giờ | [1 Con gà trống] nhà bên [0 không biết xem] giờ. | Ba giờ [1 sáng] nó đã [0 bắt đầu] gáy. | [0 Thế là] mấy con [1 gà] khác gáy theo. | Bố [0 đang tính] mua tặng nó cái [1 đồng hồ báo thức]. | [0 Nhân tiện], nó ngủ suốt cả buổi [1 chiều].
+
+@ day-b20 | 초급 | 일상 | ko
+en | Looking for a glove | [0 Notice]: one red [1 glove] is missing. | It [0 was last seen] on bus number [1 five]. | It is [0 very] [1 lonely] without its partner. | If you find it, please [0 give it] to the [1 driver]. | [0 As a reward], I will [1 knit] you a very small scarf.
+ko | 장갑을 찾습니다 | [0 알립니다]. 빨간 [1 장갑] 한 짝이 없어졌어요. | [1 5]번 버스에서 [0 마지막으로 목격됐어요]. | 짝이 없어서 [0 몹시] [1 외로워하고] 있어요. | 발견하시면 [1 기사님]께 [0 맡겨 주세요]. | [0 사례로] 아주 작은 목도리를 [1 떠] 드릴게요.
+ja | 手袋を探しています | [0 お知らせ]：赤い[1 手袋]が片方なくなりました。 | [1 ５]番のバスで[0 最後に目撃されました]。 | 相方がいなくて、[0 とても][1 寂しがって]います。 | 見つけた方は、[1 運転手さん]に[0 預けてください]。 | [0 お礼に]、とても小さいマフラーを[1 編みます]。
+zh | 寻手套启事 | [0 启事]：红[1 手套]丢了一只。 | [0 最后一次出现]是在[1 五]路公交车上。 | 没了另一半，它[0 非常][1 孤单]。 | 捡到的人请[0 交给][1 司机]。 | [0 作为答谢]，我给您[1 织]一条特别小的围巾。
+es | Se busca un guante | [0 Aviso]: se ha perdido un [1 guante] rojo. | [0 Fue visto por última vez] en el autobús número [1 cinco]. | Se siente [0 muy] [1 solo] sin su pareja. | Si lo encuentras, [0 entrégaselo] al [1 conductor]. | [0 Como recompensa], te [1 tejeré] una bufanda muy pequeña.
+id | Dicari: sarung tangan | [0 Pengumuman]: sebelah [1 sarung tangan] merah hilang. | [0 Terakhir terlihat] di bus nomor [1 lima]. | Dia [0 sangat] [1 kesepian] tanpa pasangannya. | Kalau menemukannya, tolong [0 titipkan] ke [1 sopir]. | [0 Sebagai imbalan], aku akan [1 merajutkan] syal yang kecil sekali.
+vi | Tìm găng tay | [0 Thông báo]: thất lạc một chiếc [1 găng tay] đỏ. | [0 Được thấy lần cuối] trên xe buýt số [1 năm]. | Thiếu đôi nên nó [0 vô cùng] [1 cô đơn]. | Ai nhặt được xin [0 gửi lại] [1 bác tài]. | [0 Để hậu tạ], mình sẽ [1 đan] tặng bạn chiếc khăn bé xíu.

@@ -1,0 +1,89 @@
+@ love-b09 | 초급 | 연애 | all
+en | A list for Saturday | [0 Things to do before] our [1 date]. | [0 Wash my] [1 hair] and cut my nails. | [0 Think of] three funny [1 stories]. | [0 Do not talk about] my stamp [1 collection]. | [0 If she asks], talk about it for two [1 hours].
+ko | 토요일 준비 목록 | [1 데이트] [0 전에 할 일]. | [1 머리] [0 감고] 손톱 깎기. | 웃긴 [1 이야기] 세 개 [0 생각해 두기]. | 우표 [1 수집] [0 얘기는 하지 않기]. | [0 만약 물어보면] 두 [1 시간] 동안 얘기하기.
+ja | 土曜日の準備リスト | [1 デート]の[0 前にやること]。 | [1 髪]を[0 洗って]、つめを切る。 | おもしろい[1 話]を三つ[0 考えておく]。 | 切手の[1 コレクション]の[0 話はしない]。 | [0 もし聞かれたら]、二[1 時間]話す。
+zh | 星期六准备清单 | [1 约会][0 之前要做的事]。 | [0 洗好][1 头发]，剪指甲。 | [0 想好]三个好笑的[1 故事]。 | [0 绝对不提]我的邮票[1 收藏]。 | [0 她要是问起]，就讲两个[1 小时]。
+es | Lista para el sábado | [0 Cosas que hacer antes de] la [1 cita]. | [0 Lavarme el] [1 pelo] y cortarme las uñas. | [0 Pensar en] tres [1 anécdotas] graciosas. | [0 No hablar de] mi [1 colección] de sellos. | [0 Si me pregunta], hablar de ella dos [1 horas].
+id | Daftar untuk hari Sabtu | [0 Yang harus dilakukan sebelum] [1 kencan]. | [0 Cuci] [1 rambut] dan potong kuku. | [0 Siapkan] tiga [1 cerita] lucu. | [0 Jangan bahas] [1 koleksi] perangkoku. | [0 Kalau dia bertanya], bahas selama dua [1 jam].
+vi | Danh sách cho thứ Bảy | [0 Việc cần làm trước] buổi [1 hẹn hò]. | [0 Gội] [1 đầu] và cắt móng tay. | [0 Nghĩ sẵn] ba [1 chuyện] cười. | [0 Không được nhắc đến] [1 bộ sưu tập] tem. | [0 Nếu cô ấy hỏi], cứ nói hai [1 tiếng].
+
+@ love-b10 | 초급 | 연애 | ko
+en | Are you busy | “[0 Are you busy] this [1 weekend]?” | “[0 It depends]. [1 Why]?” | “I have two [1 tickets], and [0 one is extra].” | “[0 Did you buy] two [1 on purpose]?” | “...[0 Is that] a [1 yes]?”
+ko | 주말에 바빠? | “이번 [1 주말]에 [0 바빠]?” | “[0 상황 봐서]. [1 왜]?” | “[1 표]가 두 장인데 [0 한 장이 남아].” | “[1 일부러] 두 장 [0 산 거야]?” | “…그거 [1 좋다는] [0 뜻이야]?”
+ja | 週末は忙しい？ | 「今[1 週末]、[0 忙しい]？」 | 「[0 場合による]。[1 どうして]？」 | 「[1 チケット]が二枚あって、[0 一枚余ってる]の」 | 「[1 わざと]二枚[0 買ったの]？」 | 「……それは[1 オッケー][0 ってこと]？」
+zh | 周末忙吗 | “这个[1 周末][0 你忙吗]？” | “[0 看情况]。[1 怎么了]？” | “我有两张[1 票]，[0 多出来一张]。” | “你是[1 故意][0 买了]两张吧？” | “……那你[0 这算是][1 答应]了？”
+es | ¿Estás ocupada? | «¿[0 Estás ocupada] este [1 finde]?». | «[0 Depende]. ¿[1 Por qué]?». | «Tengo dos [1 entradas] y [0 me sobra una]». | «¿[0 Has comprado] dos [1 a propósito]?». | «…¿[0 Eso es] un [1 sí]?».
+id | Sibuk tidak? | “[1 Akhir pekan] ini [0 kamu sibuk tidak]?” | “[0 Tergantung]. [1 Kenapa]?” | “Aku punya dua [1 tiket], dan [0 lebih satu].” | “Kamu [1 sengaja] [0 beli] dua, ya?” | “…[0 Itu artinya] [1 mau]?”
+vi | Bận không? | “[1 Cuối tuần] này [0 cậu có bận không]?” | “[0 Còn tùy]. [1 Sao] thế?” | “Tớ có hai [1 vé], mà [0 dư một vé].” | “Cậu [1 cố tình] [0 mua] hai vé đúng không?” | “…[0 Thế nghĩa là] cậu [1 đồng ý]?”
+
+@ love-b11 | 초급 | 연애 | ja
+en | The bento | My wife [0 made me] a [1 lunch box] today. | I [0 opened it] in front of my [1 coworkers]. | [0 There was] a big [1 heart] made of egg. | [0 I quickly] [1 closed] the lid. | Then I [0 opened it again] and [1 showed] everyone.
+ko | 도시락 | 오늘 아내가 [1 도시락]을 [0 싸 줬어요]. | [1 직장 동료들] 앞에서 [0 열었어요]. | 달걀로 만든 커다란 [1 하트]가 [0 있었어요]. | 저는 [0 얼른] 뚜껑을 [1 닫았어요]. | 그러고는 [0 다시 열어서] 모두에게 [1 보여 줬어요].
+ja | お弁当 | 今日は妻が[1 お弁当]を[0 作ってくれました]。 | [1 同僚]の前で[0 開けました]。 | 卵でできた大きな[1 ハート]が[0 ありました]。 | [0 あわてて]ふたを[1 閉めました]。 | それから[0 もう一度開けて]、みんなに[1 見せました]。
+zh | 爱妻便当 | 今天我老婆[0 给我做了]一盒[1 便当]。 | 我当着[1 同事]的面[0 打开了它]。 | 里面[0 有]一个用鸡蛋做的大[1 爱心]。 | 我[0 赶紧]把盖子[1 盖上]。 | 然后我[0 又打开了]，[1 拿给]大家看。
+es | La fiambrera | Hoy mi mujer [0 me ha preparado] la [1 fiambrera]. | [0 La abrí] delante de mis [1 compañeros]. | [0 Había] un [1 corazón] enorme hecho de huevo. | [1 Cerré] la tapa [0 a toda prisa]. | Luego [0 la volví a abrir] y se lo [1 enseñé] a todos.
+id | Bekal | Hari ini istriku [0 membuatkanku] [1 bekal]. | [0 Aku membukanya] di depan [1 rekan kerja]. | [0 Ada] [1 hati] besar dari telur. | Aku [0 cepat-cepat] [1 menutup] tutupnya. | Lalu [0 kubuka lagi] dan ku[1 perlihatkan] ke semua orang.
+vi | Hộp cơm trưa | Hôm nay vợ [0 chuẩn bị cho mình] [1 hộp cơm]. | [0 Mình mở ra] trước mặt [1 đồng nghiệp]. | Bên trong [0 có] một [1 trái tim] to làm bằng trứng. | Mình [0 vội vàng] [1 đậy] nắp lại. | Rồi [0 mình lại mở ra] và [1 khoe] với mọi người.
+
+@ love-b12 | 초급 | 연애 | en
+en | Two stars for my boyfriend | [0 Product review]: one boyfriend, used for six [1 months]. | [0 He is good at] [1 opening] jars. | [0 He takes] too long in the [1 shower]. | [0 When I am sick], he brings me [1 porridge]. | Two stars, [0 but I will not] [1 return] him.
+ko | 남자친구 별점 | [0 상품 후기]: 남자친구 한 명, 사용 기간 6[1 개월]. | 병뚜껑을 [1 여는] [0 건 잘해요]. | [1 샤워]가 너무 오래 [0 걸려요]. | [0 제가 아프면] [1 죽]을 가져다줘요. | 별 두 개, [0 하지만] [1 반품]은 안 할 거예요.
+ja | 彼氏の星評価 | [0 商品レビュー]：彼氏一人、使用期間六か[1 月]。 | びんのふたを[1 開ける][0 のは得意です]。 | [1 シャワー]が長[0 すぎます]。 | [0 私が病気だと]、[1 おかゆ]を持ってきてくれます。 | 星二つ。[0 でも][1 返品]はしません。
+zh | 给男朋友打分 | [0 商品评价]：男朋友一位，已使用六个[1 月]。 | [1 开]瓶盖[0 很拿手]。 | [1 洗澡][0 花的时间太长]。 | [0 我一生病]，他就端来[1 粥]。 | 两颗星，[0 但我不会][1 退货]。
+es | Dos estrellas para mi novio | [0 Reseña del producto]: un novio, seis [1 meses] de uso. | [0 Se le da bien] [1 abrir] tarros. | [0 Tarda] demasiado en la [1 ducha]. | [0 Cuando estoy mala], me trae [1 gachas]. | Dos estrellas, [0 pero no pienso] [1 devolverlo].
+id | Dua bintang untuk pacarku | [0 Ulasan produk]: satu pacar, dipakai enam [1 bulan]. | [0 Dia jago] [1 membuka] tutup stoples. | [0 Dia terlalu lama] saat [1 mandi]. | [0 Kalau aku sakit], dia membawakan [1 bubur]. | Dua bintang, [0 tapi tidak akan] ku[1 kembalikan].
+vi | Chấm bạn trai hai sao | [0 Đánh giá sản phẩm]: một bạn trai, đã dùng sáu [1 tháng]. | [0 Anh ấy giỏi] [1 mở] nắp lọ. | [1 Tắm] thì [0 lâu quá]. | [0 Khi mình ốm], anh mang [1 cháo] đến. | Hai sao, [0 nhưng mình sẽ không] [1 trả hàng].
+
+@ love-b13 | 초급 | 연애 | es
+en | Dancing lesson | [0 I signed up for] a [1 dance] class with my husband. | He [0 keeps stepping on] my [1 feet]. | The teacher says, “[0 Feel the] [1 music].” | He says, “[0 I am trying to] [1 count].” | We go home [1 limping] and [0 very happy].
+ko | 춤 수업 | 남편이랑 [1 춤] 수업에 [0 등록했어요]. | 남편은 자꾸 제 [1 발]을 [0 밟아요]. | 선생님은 “[1 음악]을 [0 느껴 보세요]”라고 해요. | 남편은 “[1 박자 세는] [0 중이에요]”라고 해요. | 우리는 [1 절뚝거리며] [0 아주 신나서] 집에 가요.
+ja | ダンス教室 | 夫と[1 ダンス]教室に[0 申し込みました]。 | 夫は何度も私の[1 足]を[0 踏みます]。 | 先生は「[1 音楽]を[0 感じて]」と言います。 | 夫は「[1 数えて][0 いるんです]」と言います。 | 二人は[1 足を引きずりながら]、[0 とても楽しく]帰ります。
+zh | 舞蹈课 | 我和老公[0 报了]一个[1 舞蹈]班。 | 他[0 老是踩]我的[1 脚]。 | 老师说：“[0 去感受][1 音乐]。” | 他说：“我[0 正忙着][1 数拍子]呢。” | 我们[1 一瘸一拐]地回家，[0 开心得很]。
+es | Clase de baile | [0 Me he apuntado a] una clase de [1 baile] con mi marido. | Él [0 no para de pisarme] los [1 pies]. | La profesora dice: «[0 Sientan la] [1 música]». | Él dice: «[0 Estoy intentando] [1 contar]». | Volvemos a casa [1 cojeando] y [0 muy contentos].
+id | Les dansa | [0 Aku mendaftar] les [1 dansa] bersama suamiku. | Dia [0 terus-terusan menginjak] [1 kakiku]. | Gurunya bilang, “[0 Rasakan] [1 musiknya].” | Suamiku bilang, “[0 Saya sedang] [1 menghitung].” | Kami pulang [1 terpincang-pincang] dan [0 senang sekali].
+vi | Lớp học nhảy | [0 Mình đăng ký] lớp [1 nhảy] cùng chồng. | Anh ấy [0 cứ giẫm lên] [1 chân] mình. | Cô giáo bảo: “[0 Hãy cảm nhận] [1 âm nhạc].” | Anh bảo: “[0 Em đang cố] [1 đếm] ạ.” | Hai đứa [1 cà nhắc] về nhà mà [0 vui lắm].
+
+@ love-b14 | 초급 | 연애 | zh
+en | A letter in the drawer | Grandma [0 showed me] an old [1 letter]. | “[0 Who is it from]?” I asked, very [1 curious]. | “From a boy [0 with beautiful] [1 handwriting].” | “[0 Was it] Grandpa?” “No, he writes [1 terribly].” | Grandpa [0 shouted from the kitchen], “I [1 heard] that!”
+ko | 서랍 속 편지 | 할머니가 오래된 [1 편지]를 [0 보여 주셨어요]. | 저는 너무 [1 궁금해서] “[0 누가 보낸 거예요]?” 하고 물었어요. | “[1 글씨]가 [0 참 예쁜] 남자애가.” | “할아버지[0 였어요]?” “아니, 그 양반 글씨는 [1 엉망이야].” | 할아버지가 [0 부엌에서 소리쳤어요]. “다 [1 들린다]!”
+ja | 引き出しの手紙 | 祖母が古い[1 手紙]を[0 見せてくれました]。 | 私は[1 興味しんしん]で「[0 だれから]？」と聞きました。 | 「[1 字]が[0 とてもきれいな]男の子からよ」 | 「おじいちゃん[0 だったの]？」「いいえ、あの人の字は[1 ひどいもの]」 | 祖父が[0 台所から叫びました]。「[1 聞こえて]るぞ！」
+zh | 抽屉里的信 | 奶奶[0 给我看了]一封旧[1 信]。 | 我很[1 好奇]，问：“[0 是谁写的]？” | “一个[1 字][0 写得很漂亮]的男孩。” | “[0 是]爷爷吗？”“不是，他的字[1 难看死了]。” | 爷爷[0 在厨房里喊]：“我可[1 听见]了！”
+es | La carta del cajón | La abuela [0 me enseñó] una [1 carta] antigua. | «¿[0 De quién es]?», pregunté, muy [1 curiosa]. | «De un chico [0 con una preciosa] [1 letra]». | «¿[0 Era] el abuelo?». «No, él escribe [1 fatal]». | El abuelo [0 gritó desde la cocina]: «¡Te he [1 oído]!».
+id | Surat di laci | Nenek [0 memperlihatkan kepadaku] sepucuk [1 surat] lama. | “[0 Dari siapa]?” tanyaku sangat [1 penasaran]. | “Dari pemuda yang [1 tulisannya] [0 indah sekali].” | “[0 Apakah itu] Kakek?” “Bukan, tulisan dia [1 jelek sekali].” | Kakek [0 berteriak dari dapur], “Aku [1 dengar] itu!”
+vi | Lá thư trong ngăn kéo | Bà [0 cho mình xem] một lá [1 thư] cũ. | Mình [1 tò mò] quá, hỏi: “[0 Thư của ai thế bà]?” | “Của một cậu [1 chữ viết] [0 rất đẹp].” | “[0 Có phải] ông không ạ?” “Không, chữ ông [1 xấu tệ].” | Ông [0 hét từ trong bếp ra]: “Tôi [1 nghe thấy] đấy nhé!”
+
+@ love-b15 | 초급 | 연애 | id
+en | Braver than me | [0 I have liked him] for a [1 year]. | [0 I never] [1 told] him. | Today his [1 dog] [0 ran up to me]. | He said, “She [1 likes] you. [0 So do I].” | [0 I guess] dogs are [1 braver] than us.
+ko | 나보다 용감한 개 | [1 1년] 동안 [0 그 사람을 좋아했어요]. | [0 한 번도] [1 말한] 적은 없어요. | 오늘 그 사람 [1 강아지]가 [0 저한테 달려왔어요]. | 그가 말했어요. “얘가 너 [1 좋아하나 봐]. [0 나도 그래].” | 개가 사람보다 [1 용감한] [0 것 같아요].
+ja | 私より勇敢な犬 | [1 一年]間[0 ずっと彼が好きでした]。 | [0 一度も][1 言った]ことはありません。 | 今日、彼の[1 犬]が[0 私に駆け寄ってきました]。 | 彼が「この子、君が[1 好き]みたい。[0 僕もだけど]」と言いました。 | 犬は人間より[1 勇敢な][0 ようです]。
+zh | 比我勇敢 | [0 我喜欢他]已经[1 一年]了。 | 可是我[0 从来没]跟他[1 说]过。 | 今天他的[1 狗][0 朝我跑了过来]。 | 他说：“它[1 喜欢]你。[0 我也是]。” | [0 看来]狗比人[1 勇敢]。
+es | Más valiente que yo | [0 Me gusta] desde hace un [1 año]. | [0 Nunca] se lo he [1 dicho]. | Hoy su [1 perra] [0 ha venido corriendo hacia mí]. | Él dijo: «Le [1 gustas]. [0 A mí también]». | [0 Parece que] los perros son más [1 valientes] que nosotros.
+id | Lebih berani dariku | [0 Aku sudah suka dia] selama [1 setahun]. | [0 Tak pernah] sekali pun ku[1 katakan]. | Hari ini [1 anjingnya] [0 berlari ke arahku]. | Dia bilang, “Dia [1 suka] kamu. [0 Aku juga].” | [0 Sepertinya] anjing lebih [1 berani] daripada kita.
+vi | Dũng cảm hơn mình | [0 Mình thích anh ấy] được [1 một năm] rồi. | [0 Mình chưa từng] [1 nói] ra. | Hôm nay [1 con chó] của anh [0 chạy ào đến chỗ mình]. | Anh bảo: “Nó [1 thích] em đấy. [0 Anh cũng vậy].” | [0 Chắc là] chó [1 dũng cảm] hơn người.
+
+@ love-b16 | 초급 | 연애 | vi
+en | Notice: lost heart | [0 Lost]: one heart, near the [1 library]. | [0 Last seen] on Monday, [1 following] a girl with short hair. | It is [0 not very] [1 smart]. | [0 If you find it], please do not [1 laugh]. | Reward: one [1 coffee], [0 or a whole life].
+ko | 분실 신고 | [0 잃어버림]: [1 도서관] 근처에서 마음 하나. | [0 마지막 목격]: 월요일, 단발머리 여학생을 [1 따라감]. | [0 그다지] [1 똑똑하지는] 않음. | [0 발견하시면] [1 웃지] 말아 주세요. | 사례: [1 커피] 한 잔, [0 아니면 평생].
+ja | 落とし物のお知らせ | [0 紛失]：[1 図書館]の近くで心を一つ。 | [0 最後に目撃されたのは]月曜日、短い髪の女の子を[1 追いかけて]いました。 | [0 あまり][1 賢く]はありません。 | [0 見つけた方は]、どうか[1 笑わ]ないでください。 | お礼は[1 コーヒー]一杯、[0 または一生]。
+zh | 寻物启事 | [0 遗失]：心一颗，在[1 图书馆]附近。 | [0 最后一次看见]是星期一，它正[1 跟着]一个短头发的女生。 | 它[0 不太][1 聪明]。 | [0 如有拾到]，请不要[1 笑]它。 | 酬谢：[1 咖啡]一杯，[0 或者一辈子]。
+es | Aviso de pérdida | [0 Perdido]: un corazón, cerca de la [1 biblioteca]. | [0 Visto por última vez] el lunes, [1 siguiendo] a una chica de pelo corto. | [0 No es muy] [1 listo] que digamos. | [0 Si lo encuentra], por favor, no se [1 ría]. | Recompensa: un [1 café], [0 o toda una vida].
+id | Pengumuman kehilangan | [0 Hilang]: satu hati, di dekat [1 perpustakaan]. | [0 Terakhir terlihat] hari Senin, sedang [1 mengikuti] gadis berambut pendek. | Hati ini [0 tidak terlalu] [1 pintar]. | [0 Jika menemukannya], mohon jangan [1 tertawa]. | Imbalan: secangkir [1 kopi], [0 atau seumur hidup].
+vi | Thông báo mất đồ | [0 Đánh rơi]: một trái tim, gần [1 thư viện]. | [0 Lần cuối được thấy] là thứ Hai, đang [1 đi theo] một cô gái tóc ngắn. | Nó [0 không được] [1 khôn] cho lắm. | [0 Ai nhặt được] xin đừng [1 cười]. | Hậu tạ: một ly [1 cà phê], [0 hoặc cả đời].
+
+@ love-m09 | 중급 | 연애 | all
+en | House rules for couples | [0 Rule one]: whoever cooks does not have to wash the [1 dishes]. | [0 Rule two]: no serious talks when either of us is [1 hungry]. | Rule three: [0 if you finish] the milk, you must [1 confess]. | Rule four: saying “[0 do whatever you want]” is [1 forbidden]. | Rule five was about socks, but we [0 gave up on] [1 it]. | [0 Signed] by both of us, with one [1 objection].
+ko | 커플 생활 수칙 | [0 제1조]: 요리한 사람은 [1 설거지]를 안 해도 된다. | [0 제2조]: 한쪽이 [1 배고플] 때는 진지한 얘기 금지. | 제3조: 우유를 [0 다 마시면] 반드시 [1 자백해야] 한다. | 제4조: “[0 네 마음대로 해]”라는 말은 [1 금지]. | 제5조는 양말에 관한 거였는데 [1 그건] [0 포기했다]. | [1 이의] 하나를 달고 둘이 [0 서명함].
+ja | カップル生活のルール | [0 第一条]：料理した人は[1 皿洗い]をしなくてよい。 | [0 第二条]：どちらかが[1 空腹の]ときは、まじめな話はしない。 | 第三条：牛乳を[0 飲み切ったら]、必ず[1 白状する]こと。 | 第四条：「[0 好きにすれば]」と言うのは[1 禁止]。 | 第五条は靴下の話でしたが、[1 それは][0 あきらめました]。 | [1 異議]一件を付けて、二人で[0 署名]。
+zh | 情侣生活公约 | [0 第一条]：做饭的人不用[1 洗碗]。 | [0 第二条]：任何一方[1 饿]着的时候，不谈正事。 | 第三条：[0 喝光]牛奶的人必须[1 自首]。 | 第四条：[1 禁止]说“[0 随便你]”。 | 第五条是关于袜子的，不过[1 那一条]我们[0 放弃了]。 | 两人[0 签字]，附一条[1 异议]。
+es | Normas de convivencia | [0 Norma uno]: quien cocina no tiene que fregar los [1 platos]. | [0 Norma dos]: nada de conversaciones serias si alguno tiene [1 hambre]. | Norma tres: [0 quien se acabe] la leche deberá [1 confesarlo]. | Norma cuatro: queda [1 prohibido] decir «[0 haz lo que quieras]». | La norma cinco iba de calcetines, pero [0 la dimos] [1 por imposible]. | [0 Firmado] por ambos, con una [1 objeción].
+id | Peraturan rumah berdua | [0 Pasal satu]: yang memasak tidak wajib mencuci [1 piring]. | [0 Pasal dua]: dilarang bicara serius kalau salah satu sedang [1 lapar]. | Pasal tiga: [0 siapa yang menghabiskan] susu wajib [1 mengaku]. | Pasal empat: [1 dilarang] bilang “[0 terserah kamu]”. | Pasal lima soal kaus kaki, tapi [1 itu] sudah [0 kami relakan]. | [0 Ditandatangani] berdua, dengan satu [1 keberatan].
+vi | Nội quy đôi lứa | [0 Điều một]: ai nấu thì không phải rửa [1 bát]. | [0 Điều hai]: không nói chuyện nghiêm túc khi một trong hai đang [1 đói]. | Điều ba: [0 ai uống nốt] sữa thì phải [1 tự thú]. | Điều bốn: [1 cấm] nói câu “[0 muốn làm gì thì làm]”. | Điều năm bàn về tất, nhưng [1 khoản đó] tụi mình [0 đành bỏ]. | Cả hai [0 đã ký], kèm một [1 ý kiến phản đối].
+
+@ love-m10 | 중급 | 연애 | ko
+en | The matching shirts | My girlfriend ordered [1 matching] shirts and [0 looked so excited] that I said nothing. | They were [1 bright] pink, with a [0 cartoon rabbit on the front]. | I [0 planned to wear mine] under a thick [1 jacket]. | Unfortunately, it was the [1 hottest] day [0 of the year]. | Halfway through the park, I [1 gave up] and [0 took off the jacket]. | A stranger said we [0 looked good together], and now I wear it [1 weekly].
+ko | 커플티 | 여자친구가 [1 커플] 티를 주문하고 [0 너무 신나 보여서] 아무 말도 못 했어요. | [1 쨍한] 분홍색에 [0 앞에는 토끼 그림이 있었어요]. | 저는 두꺼운 [1 겉옷] 안에 [0 입을 작정이었어요]. | 하필 [0 1년 중] [1 제일 더운] 날이었어요. | 공원 중간쯤에서 [1 포기하고] [0 겉옷을 벗었어요]. | 모르는 사람이 [0 잘 어울린다고] 해서, 이제 [1 매주] 입어요.
+ja | おそろいのシャツ | 彼女が[1 おそろいの]シャツを注文して、[0 とてもうれしそうだったので]何も言えませんでした。 | [1 派手な]ピンクで、[0 胸にはうさぎの絵]がありました。 | 私は厚い[1 上着]の下に[0 着るつもりでした]。 | あいにく、[0 その年で][1 一番暑い]日でした。 | 公園の途中で[1 降参して]、[0 上着を脱ぎました]。 | 知らない人に[0 お似合いですね]と言われ、今では[1 毎週]着ています。
+zh | 情侣衫 | 女朋友订了[1 情侣]衫，[0 一脸兴奋]，我什么也没敢说。 | 衣服是[1 亮]粉色的，[0 胸前印着一只卡通兔子]。 | 我[0 打算把它穿在]厚[1 外套]里面。 | 偏偏那天是[0 全年][1 最热]的一天。 | 公园走到一半，我[1 投降]了，[0 把外套脱了]。 | 路人说我们[0 很般配]，现在我[1 每周]都穿。
+es | Las camisetas a juego | Mi novia encargó camisetas [1 a juego] y [0 se la veía tan ilusionada] que no dije nada. | Eran de un rosa [1 chillón], con [0 un conejo dibujado delante]. | [0 Pensaba llevar la mía] debajo de una [1 chaqueta] gruesa. | Por desgracia, fue el día [1 más caluroso] [0 de todo el año]. | A mitad del parque [1 me rendí] y [0 me quité la chaqueta]. | Un desconocido dijo que [0 hacíamos buena pareja], y ahora me la pongo [1 cada semana].
+id | Kaus kembaran | Pacarku memesan kaus [1 kembaran] dan [0 tampak begitu bersemangat] sampai aku diam saja. | Warnanya merah muda [1 menyala], dengan [0 gambar kelinci di depannya]. | [0 Rencananya kupakai] di dalam [1 jaket] tebal. | Sialnya, itu hari [1 terpanas] [0 sepanjang tahun]. | Di tengah taman aku [1 menyerah] dan [0 melepas jaket]. | Seorang asing bilang kami [0 serasi], dan sekarang kaus itu kupakai [1 tiap minggu].
+vi | Áo đôi | Bạn gái đặt áo [1 đôi] và [0 trông háo hức đến mức] mình chẳng dám nói gì. | Áo màu hồng [1 chói], [0 trước ngực in con thỏ hoạt hình]. | Mình [0 định mặc nó] bên trong [1 áo khoác] dày. | Xui thay, đó lại là ngày [1 nóng nhất] [0 cả năm]. | Đi đến giữa công viên, mình [1 đầu hàng] và [0 cởi áo khoác ra]. | Một người lạ khen tụi mình [0 đẹp đôi], giờ thì [1 tuần nào] mình cũng mặc.

@@ -1,0 +1,89 @@
+@ love-b01 | 초급 | 연애 | ko
+en | One umbrella | [0 It started to] rain after our [1 class]. | He [0 had a big] [1 umbrella]. | [0 We walked] very [1 slowly] to the station. | His [1 left shoulder] [0 got completely wet]. | I have an umbrella [0 in my] [1 bag], but I say nothing.
+ko | 우산 하나 | [1 수업] 끝나고 비가 [0 오기 시작했어요]. | 그 사람한테 큰 [1 우산]이 [0 있었어요]. | 우리는 역까지 아주 [1 천천히] [0 걸어갔어요]. | 그 사람 [1 왼쪽 어깨]가 [0 다 젖었어요]. | 제 [1 가방] [0 속에도] 우산이 있지만 말 안 해요.
+ja | ひとつの傘 | [1 授業]のあと、雨が[0 降り始めました]。 | 彼は大きな[1 傘]を[0 持っていました]。 | 二人で駅まで[1 ゆっくり][0 歩きました]。 | 彼の[1 左の肩]は[0 びしょぬれになりました]。 | 私の[1 かばん]の[0 中にも]傘がありますが、言いません。
+zh | 一把伞 | [1 下课]以后，[0 下起了]雨。 | 他[0 带着一把]很大的[1 伞]。 | 我们[1 慢慢地][0 走]到车站。 | 他的[1 左肩膀][0 全湿了]。 | 我的[1 包][0 里]也有伞，可是我没说。
+es | Un solo paraguas | [0 Empezó a] llover después de [1 clase]. | Él [0 tenía un] [1 paraguas] grande. | [0 Fuimos andando] muy [1 despacio] a la estación. | Su [1 hombro izquierdo] [0 acabó empapado]. | Yo llevo un paraguas [0 dentro del] [1 bolso], pero no digo nada.
+id | Satu payung | Hujan [0 mulai turun] setelah [1 kelas]. | Dia [0 punya] [1 payung] besar. | [0 Kami berjalan] sangat [1 pelan] ke stasiun. | [1 Bahu kirinya] [0 basah kuyup]. | [0 Di dalam] [1 tasku] ada payung, tapi aku diam saja.
+vi | Chung một chiếc ô | [1 Tan học], trời [0 bắt đầu] mưa. | Anh ấy [0 có một cái] [1 ô] to. | [0 Tụi mình đi bộ] ra ga thật [1 chậm]. | [1 Vai trái] anh ấy [0 ướt sũng]. | [0 Trong] [1 túi] mình cũng có ô, nhưng mình không nói.
+
+@ love-b02 | 초급 | 연애 | all
+en | His cooking | My boyfriend [0 cooks for me] [1 every Friday]. | Tonight the soup is [0 very] [1 salty]. | He asks, “[0 How is it]?” with [1 bright] eyes. | I say it's great and [1 drink] [0 three glasses of water]. | Then he tries it and [0 orders a] [1 pizza].
+ko | 남자친구의 요리 | 남자친구는 [1 금요일마다] [0 요리를 해 줘요]. | 오늘 국은 [0 너무] [1 짜요]. | 그가 [1 반짝이는] 눈으로 “[0 맛이 어때]?”라고 물어요. | 저는 맛있다면서 [0 물을 세 잔] [1 마셔요]. | 그러자 그가 맛을 보더니 [1 피자]를 [0 시켜요].
+ja | 彼の手料理 | 彼は[1 毎週金曜日]に[0 料理を作ってくれます]。 | 今夜のスープは[0 とても][1 しょっぱい]です。 | 彼は[1 きらきらした]目で「[0 どう]？」と聞きます。 | 私は「おいしい」と言って、[0 水を三杯][1 飲みます]。 | すると彼は一口食べて、[1 ピザ]を[0 頼みます]。
+zh | 男朋友的手艺 | 我男朋友[1 每个星期五]都[0 给我做饭]。 | 今晚的汤[0 特别][1 咸]。 | 他眼睛[1 亮亮地]问：“[0 怎么样]？” | 我说好喝，然后[1 喝]了[0 三杯水]。 | 后来他自己尝了一口，马上[0 点了]一个[1 比萨]。
+es | Su comida | Mi novio [0 cocina para mí] [1 todos los viernes]. | Esta noche la sopa está [0 muy] [1 salada]. | Me pregunta «¿[0 Qué tal está]?» con ojos [1 brillantes]. | Digo que genial y me [1 bebo] [0 tres vasos de agua]. | Entonces él la prueba y [0 pide una] [1 pizza].
+id | Masakan pacarku | Pacarku [0 memasak untukku] [1 setiap Jumat]. | Malam ini supnya [0 terlalu] [1 asin]. | Dengan mata [1 berbinar] dia bertanya, “[0 Bagaimana rasanya]?” | Kubilang enak, lalu aku [1 minum] [0 tiga gelas air]. | Kemudian dia mencicipinya dan [0 memesan] [1 piza].
+vi | Món bạn trai nấu | [1 Thứ Sáu nào] bạn trai cũng [0 nấu cho mình ăn]. | Tối nay canh [0 rất] [1 mặn]. | Anh ấy hỏi: “[0 Ngon không]?”, mắt [1 sáng rực]. | Mình khen ngon rồi [1 uống] [0 ba cốc nước]. | Thế rồi anh nếm thử và [0 gọi] luôn một cái [1 pizza].
+
+@ love-b03 | 초급 | 연애 | en
+en | A note on the bus | [0 Every morning] a quiet [1 boy] takes my bus. | Today he [0 gave me] a small [1 note]. | My [1 heart] [0 was beating fast]. | [0 I opened it] with [1 shaking] fingers. | It said, “Your [0 backpack is] [1 open].”
+ko | 버스에서 받은 쪽지 | [0 아침마다] 조용한 [1 남학생]이 같은 버스를 타요. | 오늘 그 애가 작은 [1 쪽지]를 [0 줬어요]. | [1 가슴]이 [0 두근두근했어요]. | [1 떨리는] 손으로 [0 펼쳐 봤어요]. | 거기엔 “[0 가방] [1 열렸어요]”라고 써 있었어요.
+ja | バスで渡されたメモ | [0 毎朝]、静かな[1 男の子]が同じバスに乗ります。 | 今日、その子が小さな[1 メモ]を[0 くれました]。 | [1 胸]が[0 どきどきしました]。 | [1 震える]指で[0 開いてみました]。 | そこには「[0 リュックが][1 開いています]」と書いてありました。
+zh | 公交车上的纸条 | [0 每天早上]，有个安静的[1 男生]跟我坐同一班车。 | 今天他[0 递给我]一张小[1 纸条]。 | 我的[1 心][0 跳得很快]。 | 我用[1 发抖的]手指[0 打开了它]。 | 上面写着：“你的[0 书包没][1 拉上]。”
+es | Una nota en el autobús | [0 Cada mañana] un [1 chico] callado coge mi autobús. | Hoy [0 me ha dado] una [1 notita]. | El [1 corazón] [0 me latía a mil]. | [0 La abrí] con dedos [1 temblorosos]. | Decía: «Llevas la [0 mochila] [1 abierta]».
+id | Kertas kecil di bus | [0 Setiap pagi] ada [1 cowok] pendiam naik bus yang sama. | Hari ini dia [0 memberiku] secarik [1 kertas]. | [1 Jantungku] [0 berdegup kencang]. | [0 Kubuka] dengan jari [1 gemetar]. | Isinya, “[0 Ranselmu] [1 terbuka].”
+vi | Mảnh giấy trên xe buýt | [0 Sáng nào] cũng có một [1 cậu bạn] ít nói đi chung xe buýt. | Hôm nay cậu ấy [0 đưa cho mình] một mảnh [1 giấy] nhỏ. | [1 Tim] mình [0 đập thình thịch]. | Mình [0 mở ra] bằng những ngón tay [1 run run]. | Trên đó ghi: “[0 Ba lô của bạn] [1 chưa kéo khóa].”
+
+@ love-b04 | 초급 | 연애 | ja
+en | The same present | [0 Today is] our first [1 anniversary]. | I [0 bought him] blue [1 socks]. | He [0 hands me] a small [1 box]. | Inside, there are [0 exactly the same] [1 socks]. | [0 We laugh] so much that our [1 tea] gets cold.
+ko | 똑같은 선물 | [0 오늘은] 우리 [1 1주년]이에요. | 저는 파란 [1 양말]을 [0 샀어요]. | 그 사람이 작은 [1 상자]를 [0 건네요]. | 안에는 [0 똑같은] [1 양말]이 들어 있어요. | 한참 [0 웃다 보니] [1 차]가 다 식었어요.
+ja | 同じプレゼント | [0 今日は]付き合って一年の[1 記念日]です。 | 私は彼に青い[1 靴下]を[0 買いました]。 | 彼は小さな[1 箱]を[0 差し出します]。 | 中には[0 まったく同じ][1 靴下]が入っています。 | [0 笑いすぎて]、[1 お茶]が冷めてしまいます。
+zh | 一样的礼物 | [0 今天是]我们在一起一周年的[1 纪念日]。 | 我[0 给他买了]蓝色的[1 袜子]。 | 他[0 递给我]一个小[1 盒子]。 | 里面是[0 一模一样的][1 袜子]。 | 我们[0 笑得]太久，[1 茶]都凉了。
+es | El mismo regalo | [0 Hoy es] nuestro primer [1 aniversario]. | Le [0 he comprado] unos [1 calcetines] azules. | Él me [0 entrega] una [1 cajita]. | Dentro hay [0 exactamente los mismos] [1 calcetines]. | [0 Nos reímos] tanto que se nos enfría el [1 té].
+id | Hadiah yang sama | [0 Hari ini] [1 ulang tahun] pertama hubungan kami. | Aku [0 membelikannya] [1 kaus kaki] biru. | Dia [0 menyodorkan] sebuah [1 kotak] kecil. | Isinya [1 kaus kaki] yang [0 sama persis]. | [0 Kami tertawa] sampai [1 teh] kami dingin.
+vi | Món quà giống nhau | [0 Hôm nay là] [1 kỷ niệm] một năm yêu nhau. | Mình [0 mua tặng anh] đôi [1 tất] xanh. | Anh [0 đưa cho mình] một chiếc [1 hộp] nhỏ. | Bên trong là đôi [1 tất] [0 y hệt]. | [0 Hai đứa cười] nhiều đến mức [1 trà] nguội hết.
+
+@ love-b05 | 초급 | 연애 | all
+en | Asking him out | [0 I want to] ask Sam to see a [1 movie]. | I [0 practice in front of] the [1 mirror]. | At lunch, my [1 voice] [0 becomes very small]. | He [0 can't hear me] and says, “Sure, take my [1 ketchup].” | Well, [0 it's a] [1 start].
+ko | 데이트 신청 | 샘한테 [1 영화] 보러 가자고 [0 하고 싶어요]. | [1 거울] [0 앞에서 연습해요]. | 점심때 [1 목소리]가 [0 아주 작아져요]. | 그는 [0 못 알아듣고] “그래, [1 케첩] 가져가”라고 해요. | 뭐, [1 시작]은 [0 한 셈이에요].
+ja | デートの誘い | サムを[1 映画]に[0 誘いたいです]。 | [1 鏡]の[0 前で練習します]。 | 昼ご飯のとき、[1 声]が[0 とても小さくなります]。 | 彼は[0 聞き取れなくて]、「いいよ、[1 ケチャップ]使って」と言います。 | まあ、[0 これも][1 第一歩]です。
+zh | 约他 | 我[0 想]约山姆看[1 电影]。 | 我[0 对着][1 镜子]练习。 | 到了午饭时，我的[1 声音][0 变得很小]。 | 他[0 没听清]，说：“好啊，[1 番茄酱]给你。” | 好吧，[0 总算是个][1 开始]。
+es | Invitarle a salir | [0 Quiero] invitar a Sam al [1 cine]. | [0 Ensayo delante del] [1 espejo]. | En la comida, la [1 voz] [0 se me queda pequeñísima]. | Él [0 no me oye] y dice: «Claro, toma el [1 kétchup]». | Bueno, [0 es un] [1 comienzo].
+id | Mengajaknya kencan | Aku [0 ingin] mengajak Sam nonton [1 film]. | Aku [0 berlatih di depan] [1 cermin]. | Saat makan siang, [1 suaraku] [0 jadi kecil sekali]. | Dia [0 tidak dengar] dan bilang, “Boleh, ambil saja [1 saus tomatku].” | Yah, [0 ini sebuah] [1 permulaan].
+vi | Ngỏ lời rủ đi chơi | Mình [0 muốn] rủ Sam đi xem [1 phim]. | Mình [0 tập trước] [1 gương]. | Đến bữa trưa, [1 giọng] mình [0 bỗng bé xíu]. | Cậu ấy [0 nghe không rõ], bảo: “Ừ, lấy [1 tương cà] của tớ đi.” | Thôi thì, [0 cũng coi là] một [1 khởi đầu].
+
+@ love-b06 | 초급 | 연애 | zh
+en | Holding hands | We [0 are walking] at the [1 night market]. | It is [0 so crowded that] I [1 lose] him. | I [0 grab a] warm [1 hand] and hold it. | “[0 Excuse me],” says a [1 strange] man. | My boyfriend [0 is laughing] behind a [1 tofu stall].
+ko | 손잡기 | 우리는 [1 야시장]을 [0 걷고 있어요]. | 사람이 [0 너무 많아서] 그를 [1 놓쳐요]. | 저는 따뜻한 [1 손]을 [0 꼭 잡아요]. | [1 낯선] 아저씨가 “[0 저기요]”라고 해요. | 남자친구는 [1 두부 가게] 뒤에서 [0 웃고 있어요].
+ja | 手をつなぐ | 二人で[1 夜市]を[0 歩いています]。 | [0 すごく混んでいて]、彼と[1 はぐれます]。 | 私は温かい[1 手]を[0 ぎゅっと握ります]。 | 「[0 あの、すみません]」と[1 知らない]おじさんが言います。 | 彼は[1 豆腐屋台]の後ろで[0 笑っています]。
+zh | 牵手 | 我们[0 正在]逛[1 夜市]。 | [0 人太多了]，我跟他[1 走散]了。 | 我[0 一把抓住]一只温暖的[1 手]。 | “[0 不好意思]。”一位[1 陌生]大叔说。 | 我男朋友正躲在[1 豆腐摊]后面[0 笑]。
+es | De la mano | [0 Estamos paseando] por el [1 mercado nocturno]. | Hay [0 tanta gente que] lo [1 pierdo]. | [0 Agarro una] [1 mano] calentita. | «[0 Perdona]», dice un señor [1 desconocido]. | Mi novio [0 se está riendo] detrás de un [1 puesto de tofu].
+id | Bergandengan tangan | Kami [0 sedang berjalan] di [1 pasar malam]. | [0 Saking ramainya], aku [1 kehilangan] dia. | Aku [0 menggenggam] [1 tangan] yang hangat. | “[0 Permisi],” kata seorang bapak [1 asing]. | Pacarku [0 sedang tertawa] di belakang [1 lapak tahu].
+vi | Nắm tay | Hai đứa [0 đang đi dạo] ở [1 chợ đêm]. | [0 Đông quá nên] mình [1 lạc] mất anh. | Mình [0 chộp lấy] một [1 bàn tay] ấm áp. | “[0 Xin lỗi cháu],” một bác [1 lạ] lên tiếng. | Bạn trai [0 đang cười] sau [1 hàng đậu phụ].
+
+@ love-b07 | 초급 | 연애 | all
+en | Grandma and Grandpa | My [1 grandparents] [0 have been married] for fifty years. | Every day they [1 argue] [0 about the] TV. | Grandma says Grandpa [1 snores] [0 like a train]. | But she cannot sleep [0 without that] [1 sound]. | He [0 pretends not to] hear, and [1 smiles].
+ko | 할머니와 할아버지 | [1 할머니 할아버지]는 [0 결혼한 지] 50년이에요. | 두 분은 매일 텔레비전 [0 때문에] [1 다퉈요]. | 할머니는 할아버지가 [0 기차처럼] [1 코를 곤대요]. | 그런데 그 [1 소리] [0 없이는] 잠을 못 주무세요. | 할아버지는 못 [0 들은 척하면서] [1 웃어요].
+ja | 祖母と祖父 | [1 祖父母]は[0 結婚して]五十年です。 | 二人は毎日、テレビの[0 ことで][1 けんかします]。 | 祖母は、祖父の[1 いびき]は[0 電車みたいだ]と言います。 | でも、その[1 音][0 がないと]眠れません。 | 祖父は[0 聞こえないふりをして]、[1 にこにこします]。
+zh | 奶奶和爷爷 | [1 爷爷奶奶][0 结婚]五十年了。 | 他们天天[0 为了]电视[1 拌嘴]。 | 奶奶说爷爷[1 打呼噜][0 像开火车]。 | 可是[0 没有]那个[1 声音]，她就睡不着。 | 爷爷[0 假装没]听见，偷偷[1 笑]。
+es | La abuela y el abuelo | Mis [1 abuelos] [0 llevan casados] cincuenta años. | Cada día [1 discuten] [0 por la] tele. | La abuela dice que él [1 ronca] [0 como un tren]. | Pero [0 sin ese] [1 ruido] ella no puede dormir. | Él [0 hace como que no] oye y [1 sonríe].
+id | Nenek dan Kakek | [1 Kakek dan nenekku] [0 sudah menikah] lima puluh tahun. | Tiap hari mereka [1 bertengkar] [0 soal] televisi. | Kata Nenek, Kakek [1 mendengkur] [0 seperti kereta]. | Tapi Nenek tidak bisa tidur [0 tanpa] [1 suara] itu. | Kakek [0 pura-pura tidak] dengar dan [1 tersenyum].
+vi | Ông và bà | [1 Ông bà mình] [0 đã cưới nhau] năm mươi năm. | Ngày nào hai người cũng [1 cãi nhau] [0 vì] cái tivi. | Bà bảo ông [1 ngáy] [0 to như tàu hỏa]. | Nhưng [0 thiếu] [1 tiếng] ấy thì bà không ngủ được. | Ông [0 giả vờ không] nghe thấy rồi [1 tủm tỉm].
+
+@ love-b08 | 초급 | 연애 | id
+en | A long-distance call | My [1 girlfriend] [0 lives far away]. | [0 At night], we eat [1 together] on video. | I [1 have] noodles, and she [0 has breakfast]. | Sometimes the screen [1 freezes] [0 at a funny moment]. | I [0 keep a] [1 picture] of every funny face.
+ko | 장거리 연애 | 제 [1 여자친구]는 [0 멀리 살아요]. | [0 밤마다] 우리는 영상 통화로 [1 같이] 밥을 먹어요. | 저는 국수를 [1 먹고], 여자친구는 [0 아침을 먹어요]. | 가끔 화면이 [0 웃긴 순간에] [1 멈춰요]. | 저는 웃긴 표정 [1 사진]을 다 [0 모아 둬요].
+ja | 遠距離恋愛 | [1 彼女]は[0 遠くに住んでいます]。 | [0 夜になると]、ビデオ通話で[1 一緒に]ご飯を食べます。 | 私は麺を[1 食べ]、彼女は[0 朝ご飯を食べます]。 | ときどき画面が[0 おもしろい瞬間に][1 止まります]。 | 変な顔の[1 写真]は全部[0 とってあります]。
+zh | 异地恋 | 我[1 女朋友][0 住得很远]。 | [0 到了晚上]，我们开着视频[1 一起]吃饭。 | 我[1 吃]面条，她[0 吃早饭]。 | 有时画面会[0 在好笑的时候][1 卡住]。 | 每张搞怪表情的[1 照片]我都[0 留着]。
+es | Amor a distancia | Mi [1 novia] [0 vive muy lejos]. | [0 Por la noche] comemos [1 juntos] por videollamada. | Yo [1 ceno] fideos y ella [0 desayuna]. | A veces la pantalla [1 se congela] [0 en el momento más gracioso]. | [0 Guardo una] [1 foto] de cada cara rara.
+id | Hubungan jarak jauh | [1 Pacarku] [0 tinggal jauh]. | [0 Setiap malam], kami makan [1 bersama] lewat video. | Aku [1 makan] mi, dan dia [0 sarapan]. | Kadang layarnya [1 macet] [0 pada saat lucu]. | Aku [0 menyimpan] [1 foto] setiap wajah konyolnya.
+vi | Yêu xa | [1 Bạn gái] mình [0 sống ở rất xa]. | [0 Tối nào] tụi mình cũng ăn [1 cùng nhau] qua video. | Mình [1 ăn] mì, còn cô ấy [0 ăn sáng]. | Thỉnh thoảng màn hình [1 đứng hình] [0 đúng lúc buồn cười]. | Mình [0 giữ lại] [1 ảnh] mọi khuôn mặt ngộ nghĩnh.
+
+@ love-m01 | 중급 | 연애 | es
+en | The ex's sweater | While we were packing, my girlfriend [1 discovered] a sweater [0 that didn't belong to] either of us. | [0 I could have] lied, but I am a [1 terrible] liar. | I explained that it was my ex's and that I [0 kept forgetting to] [1 throw it out]. | She [1 nodded] calmly and [0 put it on]. | “It's warm,” she said, “so [0 from now on] it has a [1 new] history.” | I have never been so [1 scared] and so in love [0 at once].
+ko | 전 애인의 스웨터 | 짐을 싸다가 여자친구가 우리 둘 [0 누구 것도 아닌] 스웨터를 [1 발견했어요]. | 거짓말을 [0 할 수도 있었지만], 저는 거짓말에 [1 소질이 없어요]. | 전 애인 건데 [1 버려야지] 하면서 [0 자꾸 깜빡했다고] 설명했어요. | 여자친구는 담담하게 [1 고개를 끄덕이더니] 그걸 [0 입었어요]. | “따뜻하네, [0 이제부터] 이 옷의 역사는 [1 새로] 시작이야.” | 그렇게 [1 무서우면서] [0 동시에] 설렌 건 처음이에요.
+ja | 元恋人のセーター | 荷造り中、彼女が、二人の[0 どちらのものでもない]セーターを[1 見つけました]。 | うそを[0 つくこともできましたが]、私はうそが[1 下手]です。 | 元恋人の物で、[1 捨てよう]と思いながら[0 忘れ続けていたと]説明しました。 | 彼女は落ち着いて[1 うなずくと]、それを[0 着ました]。 | 「あったかいね。[0 今日から]この服には[1 新しい]歴史が始まるの」 | あんなに[1 怖くて]、[0 同時に]ほれ直したのは初めてです。
+zh | 前任的毛衣 | 收拾行李时，女朋友[1 发现]了一件[0 不属于]我们俩任何一个人的毛衣。 | 我[0 本可以]撒个谎，可我撒谎[1 很差劲]。 | 我解释说那是前任的，我一直说要[1 扔]，[0 却老是忘]。 | 她平静地[1 点了点头]，然后[0 把它穿上了]。 | “挺暖和的，[0 从今天起]它有[1 新]历史了。” | 我从没这么[1 害怕]过，[0 同时]又这么心动。
+es | El jersey de la ex | Haciendo las maletas, mi novia [1 descubrió] un jersey [0 que no era de] ninguno de los dos. | [0 Podría haber] mentido, pero miento [1 fatal]. | Le expliqué que era de mi ex y que siempre [0 se me olvidaba] [1 tirarlo]. | Ella [1 asintió] tranquila y [0 se lo puso]. | «Abriga mucho», dijo, «así que [0 a partir de ahora] tiene una historia [1 nueva]». | Nunca había pasado tanto [1 miedo] ni estado tan enamorado [0 a la vez].
+id | Sweter mantan | Saat berkemas, pacarku [1 menemukan] sweter [0 yang bukan milik] kami berdua. | Aku [0 bisa saja] bohong, tapi aku pembohong yang [1 payah]. | Kujelaskan bahwa itu punya mantan dan aku [0 selalu lupa] [1 membuangnya]. | Dia [1 mengangguk] tenang lalu [0 memakainya]. | “Hangat,” katanya, “jadi [0 mulai sekarang] sweter ini punya sejarah [1 baru].” | Belum pernah aku sebegitu [1 takut] dan jatuh cinta [0 sekaligus].
+vi | Áo len của người cũ | Đang dọn đồ thì bạn gái [1 phát hiện] một chiếc áo len [0 không phải của] đứa nào trong hai đứa. | Mình [0 đã có thể] nói dối, nhưng mình nói dối [1 rất tệ]. | Mình giải thích đó là đồ người yêu cũ, định [1 vứt] mà [0 cứ quên hoài]. | Cô ấy bình thản [1 gật đầu] rồi [0 mặc luôn vào]. | “Ấm đấy,” cô ấy bảo, “nên [0 từ giờ] nó có lịch sử [1 mới].” | Chưa bao giờ mình [1 sợ] và yêu [0 cùng một lúc] đến thế.
+
+@ love-m02 | 중급 | 연애 | all
+en | A very honest list | On our third date, he showed me a [1 list] of his [0 bad habits]. | He said he [0 would rather] [1 warn] me now than surprise me later. | He [0 talks in his sleep], loses keys, and cries at [1 commercials]. | I [0 was about to] laugh when I saw how [1 nervous] he looked. | So I took a pen and [0 added my own] underneath, which was twice as [1 long]. | We [0 signed it] like a [1 contract] and ordered dessert.
+ko | 아주 솔직한 목록 | 세 번째 데이트 때 그가 자기 [0 나쁜 버릇] [1 목록]을 보여 줬어요. | [0 나중에 놀라게 하느니] 지금 [1 경고]하는 게 낫대요. | [0 잠꼬대를 하고], 열쇠를 잘 잃어버리고, [1 광고]를 보고 운대요. | [0 웃으려다가] 그가 얼마나 [1 긴장한] 얼굴인지 봤어요. | 그래서 펜을 들고 밑에 [0 제 것도 적었는데], 두 배는 [1 길었어요]. | 우리는 [1 계약서]처럼 [0 서명하고] 디저트를 시켰어요.
+ja | 正直すぎるリスト | 三回目のデートで、彼が自分の[0 悪いくせ]の[1 一覧]を見せてくれました。 | あとで[0 驚かせるくらいなら]、今[1 忠告して]おきたいそうです。 | [0 寝言を言い]、鍵をなくし、[1 コマーシャル]で泣くとのことです。 | [0 笑いそうになったとき]、彼がとても[1 緊張して]いるのに気づきました。 | それでペンを取って下に[0 私のも書き足したら]、倍の[1 長さ]になりました。 | 二人は[1 契約書]みたいに[0 サインして]、デザートを頼みました。
+zh | 一份很诚实的清单 | 第三次约会时，他给我看了一份自己[0 坏毛病]的[1 清单]。 | 他说[0 与其]以后吓到我，不如现在就[1 提醒]我。 | 他[0 说梦话]、爱丢钥匙，看[1 广告]会哭。 | 我[0 刚想]笑，就发现他一脸[1 紧张]。 | 于是我拿起笔在下面[0 添上了我的]，比他的[1 长]一倍。 | 我们像签[1 合同]一样[0 签了名]，然后点了甜品。
+es | Una lista muy sincera | En la tercera cita me enseñó una [1 lista] de sus [0 manías]. | Dijo que [0 prefería] [1 avisarme] ahora antes que darme sorpresas. | [0 Habla en sueños], pierde las llaves y llora con los [1 anuncios]. | [0 Estaba a punto de] reírme cuando vi lo [1 nervioso] que estaba. | Así que cogí un boli y [0 añadí las mías] debajo, el doble de [1 largas]. | [0 Lo firmamos] como un [1 contrato] y pedimos postre.
+id | Daftar yang sangat jujur | Di kencan ketiga, dia menunjukkan [1 daftar] [0 kebiasaan buruknya]. | Katanya dia [0 lebih baik] [1 memperingatkanku] sekarang daripada mengagetkanku nanti. | Dia [0 mengigau], sering kehilangan kunci, dan menangis saat nonton [1 iklan]. | Aku [0 baru mau] tertawa saat kulihat dia begitu [1 gugup]. | Jadi kuambil pena dan [0 kutambahkan punyaku] di bawahnya, dua kali lebih [1 panjang]. | Kami [0 menandatanganinya] seperti [1 kontrak] lalu memesan pencuci mulut.
+vi | Bản danh sách rất thật thà | Buổi hẹn thứ ba, anh đưa mình xem [1 danh sách] những [0 tật xấu] của anh. | Anh bảo [0 thà] [1 cảnh báo] bây giờ còn hơn để mình bất ngờ sau này. | Anh [0 nói mớ], hay làm mất chìa khóa và xem [1 quảng cáo] cũng khóc. | Mình [0 đang định] cười thì thấy anh [1 căng thẳng] thế nào. | Thế là mình cầm bút [0 viết thêm tật của mình] bên dưới, [1 dài] gấp đôi. | Hai đứa [0 ký tên] như ký [1 hợp đồng] rồi gọi món tráng miệng.

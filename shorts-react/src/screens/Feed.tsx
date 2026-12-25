@@ -11,6 +11,8 @@ import { WordChips } from '../components/WordChips';
 import { romanOf } from '../lib/romanCard';
 import { cardsStatus } from '../lib/cards';
 import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
+import { PARAS } from '../data/paragraph';
+import { countParas } from '../lib/paraOrder';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
 import { ding, KoLine } from './Exercise';
 import { LEVELS } from '../constants';
@@ -269,7 +271,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const modeSw = (
     <div className="mode-tabs">
       <button className={onlyVideo ? '' : 'on'} onClick={() => ui.go('feed')}><Icon name="copy" />{tt('문장')}<small>{textCards.length}</small></button>
-      <button onClick={() => ui.go('para')}><Icon name="book" />{tt('문단')}<small>1</small></button>
+      <button onClick={() => ui.go('para')}><Icon name="book" />{tt('문단')}<small>{countParas(PARAS, state.learn, state.level)}</small></button>
       <button hidden className={onlyVideo ? 'on sh' : ''} onClick={() => ui.go('shorts')}> {/* 쇼츠 탭은 당분간 숨김 */}<Icon name="play" />{tt('쇼츠')}<small>{vidCards.length}</small></button>
     </div>
   );
@@ -456,7 +458,7 @@ function QuizCard({ item, picked, native, onPick }: { item: Item; picked?: strin
 }
 
 // 카드 헤더 언어 표시 (국기는 작게 그리면 알아보기 어려워서 글자로)
-const LANG_ABBR: Record<string, string> = { en: 'EN', ko: 'KO', ja: 'JP', zh: 'CN', es: 'ES', id: 'ID' };
+export const LANG_ABBR: Record<string, string> = { en: 'EN', ko: 'KO', ja: 'JP', zh: 'CN', es: 'ES', id: 'ID' };
 const EMOJI: Record<string, string> = { 전체: '🌐', 일상: '🏠', 슬랭: '😎', '일·업무': '💼', 여행: '✈️', 연애: '💕', '드라마·영화': '🎬', 감정: '💛', '카페·식당': '☕', 회사: '🏢', 병원: '🏥', 쇼핑: '🛍️', 약속: '📅', 연락: '📞', 집: '🛋️', 학교: '🎒', '내 문장': '✏️' };
 const LV_HINT: Record<string, string> = { 전체: '모든 난이도', 초급: '짧고 자주 쓰는 말', 중급: '관용 표현', 고급: '긴 문장과 뉘앙스' };
 

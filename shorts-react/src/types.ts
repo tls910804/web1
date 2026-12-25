@@ -93,6 +93,9 @@ export interface AppState {
   vocabRun: { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[]; knewIt?: number[]; newly?: number[] };
   /** 문장 묶음 공부를 멈춘 곳: 다음에 할 카드와 지금까지 한 문장 수. id가 ''이면 없음 */
   studyAt: { id: string; n: number };
+  /** 마지막에 본 문단과 다 들은 문단들 (lib/paraOrder.ts paraKey) */
+  paraAt: string;
+  paraDone: string[];
   /** 카드별 퀴즈·공부 결과 (lib/quiz.ts) */
   quiz: Record<string, { ok: number; no: number; t: number; last: 0 | 1 }>;
 }

@@ -1,0 +1,89 @@
+@ cafe-b21 | 초급 | 카페·식당 | all
+en | Is This Seat Free? | "[0 Is anyone sitting] [1 here]?" I asked. | The man said, "No, [0 go ahead]," and moved his [1 bag]. | Then he asked, "[0 Can I use] that [1 outlet]?" | I said, "Sure, if you [0 watch] my [1 coffee]." | We now [0 meet here] every [1 Tuesday].
+ko | 이 자리 비었나요 | "[1 여기] [0 누구 있나요]?" 하고 물었어요. | 남자는 "아니요, [0 앉으세요]" 하며 [1 가방]을 치웠어요. | 그러더니 "그 [1 콘센트] [0 써도 될까요]?" 하고 물었어요. | 저는 "그럼요, 제 [1 커피]만 [0 봐 주시면요]"라고 했어요. | 이제 우리는 [1 화요일]마다 [0 여기서 만나요].
+ja | この席、空いてますか | 「[1 ここ]、[0 誰かいますか]」と聞きました。 | 男の人は「いいえ、[0 どうぞ]」と言って[1 かばん]をどけました。 | それから「その[1 コンセント]、[0 使ってもいいですか]」と聞かれました。 | 「ええ、[1 コーヒー]を[0 見ていてくれるなら]」と答えました。 | 今では毎週[1 火曜日]に[0 ここで会います]。
+zh | 这儿有人吗 | 我问：“[1 这儿][0 有人坐吗]？” | 那人说“没有，[0 请坐]”，把[1 包]挪开了。 | 然后他问：“那个[1 插座]我[0 能用吗]？” | 我说：“行啊，只要你[0 帮我看着][1 咖啡]。” | 现在我们每[1 周二][0 在这儿碰面]。
+es | ¿Está libre? | «¿[0 Hay alguien sentado] [1 aquí]?», pregunté. | El hombre dijo «No, [0 adelante]» y apartó su [1 mochila]. | Luego preguntó: «¿[0 Puedo usar] ese [1 enchufe]?». | Le dije: «Claro, si me [0 vigilas] el [1 café]». | Ahora [0 quedamos aquí] todos los [1 martes].
+id | Kursinya Kosong? | "[1 Di sini] [0 ada orangnya]?" tanya saya. | Pria itu menjawab, "Tidak, [0 silakan]," lalu menggeser [1 tasnya]. | Lalu ia bertanya, "[0 Boleh saya pakai] [1 colokan] itu?" | Saya bilang, "Boleh, asal Anda [0 jagakan] [1 kopi] saya." | Sekarang kami [0 bertemu di sini] tiap [1 Selasa].
+vi | Ghế này có ai không | Mình hỏi: "[1 Chỗ này] [0 có ai ngồi không] ạ?" | Anh ấy bảo "Không, [0 bạn cứ ngồi]" rồi dời cái [1 túi]. | Rồi anh hỏi: "Cái [1 ổ cắm] kia tôi [0 dùng được không]?" | Mình đáp: "Được, miễn anh [0 trông giúp] ly [1 cà phê]." | Giờ [1 thứ Ba] nào tụi mình cũng [0 gặp nhau ở đây].
+
+@ cafe-b22 | 초급 | 카페·식당 | ko
+en | For Here or To Go | "[0 For here or] [1 to go]?" asked the clerk. | I [0 did not understand] the [1 question]. | I said "[0 Yes]" with a big [1 smile]. | She [0 asked again], very [1 slowly]. | Now I always [0 answer first]: "[1 To go], please."
+ko | 드시고 가세요 | 점원이 "[0 드시고 가세요], [1 포장이세요]?" 하고 물었어요. | 저는 그 [1 질문]을 [0 못 알아들었어요]. | 그래서 활짝 [1 웃으며] "[0 네]"라고 했어요. | 점원은 아주 [1 천천히] [0 다시 물었어요]. | 이제 저는 늘 [0 먼저 말해요], "[1 포장이요]."
+ja | 店内かお持ち帰りか | 店員さんに「[0 店内ですか]、[1 お持ち帰りですか]」と聞かれました。 | その[1 質問]が[0 わかりませんでした]。 | 私は[1 笑顔]で「[0 はい]」と答えました。 | 店員さんは[1 ゆっくり][0 もう一度聞きました]。 | 今はいつも[0 先に言います]。「[1 持ち帰りで]。」
+zh | 堂食还是打包 | 店员问：“[0 堂食还是][1 打包]？” | 我[0 没听懂]这个[1 问题]。 | 我[1 笑着]说：“[0 是的]。” | 她又[1 慢慢地][0 问了一遍]。 | 现在我总是[0 先开口]：“[1 打包]，谢谢。”
+es | ¿Para aquí o para llevar? | «¿[0 Para tomar aquí o] [1 para llevar]?», preguntó la dependienta. | [0 No entendí] la [1 pregunta]. | Dije «[0 Sí]» con una gran [1 sonrisa]. | Ella [0 volvió a preguntar], muy [1 despacio]. | Ahora siempre [0 contesto antes]: «[1 Para llevar], por favor».
+id | Makan Sini atau Bungkus | "[0 Makan di sini atau] [1 dibungkus]?" tanya pelayannya. | Saya [0 tidak paham] [1 pertanyaannya]. | Saya jawab "[0 Iya]" sambil [1 tersenyum] lebar. | Ia [0 bertanya lagi], sangat [1 pelan]. | Sekarang saya selalu [0 bilang duluan], "[1 Dibungkus], ya."
+vi | Uống đây hay mang đi | Chị nhân viên hỏi: "Em [0 dùng tại đây hay] [1 mang đi]?" | Mình [0 không hiểu] [1 câu hỏi]. | Mình [1 cười] thật tươi và đáp "[0 Dạ]". | Chị [0 hỏi lại], rất [1 chậm]. | Giờ mình luôn [0 nói trước]: "[1 Mang đi] ạ."
+
+@ cafe-b23 | 초급 | 카페·식당 | ja
+en | No Peanuts | I [0 cannot eat] [1 peanuts]. | I [0 wrote it] on a small [1 card]. | I [0 show the card] at every [1 restaurant]. | One cook [0 read it] and hid the whole [1 jar]. | I [0 felt very] [1 safe] there.
+ko | 땅콩은 빼 주세요 | 저는 [1 땅콩]을 [0 못 먹어요]. | 그래서 작은 [1 카드]에 [0 적어 두었어요]. | [1 식당]에 갈 때마다 [0 카드를 보여 줘요]. | 어느 요리사는 [0 그걸 읽더니] [1 땅콩 통]을 통째로 숨겼어요. | 거기서는 [0 정말] [1 안심이 됐어요].
+ja | 落花生は抜きで | 私は[1 落花生]が[0 食べられません]。 | 小さな[1 カード]に[0 書いておきました]。 | どの[1 店]でも[0 そのカードを見せます]。 | ある料理人は[0 それを読むと]、[1 びん]ごと隠しました。 | その店では[0 とても][1 安心しました]。
+zh | 请别放花生 | 我[0 不能吃][1 花生]。 | 我把这事[0 写在]一张小[1 卡片]上。 | 每到一家[1 餐馆]，我都[0 出示卡片]。 | 有位厨师[0 看完]，把整个[1 花生罐]藏了起来。 | 在那儿我[0 特别][1 放心]。
+es | Sin cacahuetes | [0 No puedo comer] [1 cacahuetes]. | [0 Lo apunté] en una [1 tarjeta] pequeña. | [0 Enseño la tarjeta] en cada [1 restaurante]. | Un cocinero [0 la leyó] y escondió el [1 bote] entero. | Allí [0 me sentí muy] [1 seguro].
+id | Tanpa Kacang | Saya [0 tidak bisa makan] [1 kacang]. | Saya [0 menulisnya] di [1 kartu] kecil. | Saya [0 tunjukkan kartu itu] di tiap [1 restoran]. | Seorang koki [0 membacanya] lalu menyembunyikan seluruh [1 stoples]. | Di sana saya [0 merasa sangat] [1 aman].
+vi | Đừng cho lạc | Mình [0 không ăn được] [1 lạc]. | Mình [0 ghi điều đó] vào một tấm [1 thẻ] nhỏ. | Vào [1 quán] nào mình cũng [0 chìa thẻ ra]. | Một bác đầu bếp [0 đọc xong] liền giấu luôn cả [1 hũ lạc]. | Ở đó mình [0 thấy rất] [1 yên tâm].
+
+@ cafe-b24 | 초급 | 카페·식당 | all
+en | The Wi-Fi Password | "[0 What is] the Wi-Fi [1 password]?" I asked. | "It [0 is on] your [1 receipt]," said the barista. | I [0 had thrown it] in the [1 trash]. | I [0 did not want] to [1 ask again]. | So I [0 bought another] [1 cookie].
+ko | 영수증 속 암호 | "와이파이 [1 비밀번호]가 [0 뭐예요]?" 하고 물었어요. | 바리스타는 "[1 영수증]에 [0 있어요]"라고 했어요. | 저는 영수증을 이미 [1 쓰레기통]에 [0 버렸어요]. | [1 또 묻기]는 [0 싫었어요]. | 그래서 [1 쿠키]를 [0 하나 더 샀어요].
+ja | レシートのパスワード | 「Wi-Fiの[1 パスワード]は[0 何ですか]」と聞きました。 | 「[1 レシート]に[0 書いてあります]」と店員さんは言いました。 | レシートはもう[1 ごみ箱]に[0 捨てていました]。 | [1 もう一度聞く]のは[0 いやでした]。 | それで[1 クッキー]を[0 もう一枚買いました]。
+zh | 小票上的密码 | 我问：“无线网[1 密码][0 是什么]？” | 咖啡师说：“[1 小票]上[0 有]。” | 小票早被我[0 扔进][1 垃圾桶]了。 | 我[0 不好意思][1 再问]。 | 于是我[0 又买了]一块[1 饼干]。
+es | La clave del tique | «¿[0 Cuál es] la [1 clave] del wifi?», pregunté. | «[0 Está en] el [1 tique]», dijo el camarero. | Yo ya [0 lo había tirado] a la [1 basura]. | [0 No quería] [1 preguntar otra vez]. | Así que [0 compré otra] [1 galleta].
+id | Sandi di Struk | "[1 Kata sandi] wifinya [0 apa]?" tanya saya. | "[0 Ada di] [1 struk]," kata baristanya. | Struk itu sudah [0 saya buang] ke [1 tempat sampah]. | Saya [0 tidak mau] [1 bertanya lagi]. | Jadi saya [0 beli lagi] sepotong [1 kue kering].
+vi | Mật khẩu trên hóa đơn | Mình hỏi: "[1 Mật khẩu] wifi [0 là gì] ạ?" | Bạn pha chế đáp: "[0 Có trên] [1 hóa đơn] đó ạ." | Mà mình đã [0 vứt nó] vào [1 thùng rác]. | Mình [0 ngại] [1 hỏi lại]. | Thế là [0 mua thêm] một cái [1 bánh quy].
+
+@ cafe-b25 | 초급 | 카페·식당 | es
+en | Separate Checks | Six of us [0 finished] [1 dinner]. | We asked, "[0 Can we pay] [1 separately]?" | The waiter said yes and [0 took a deep] [1 breath]. | Ana [0 had only] a [1 salad]. | Leo [0 had eaten] half of [1 everything].
+ko | 각자 계산 | 우리 여섯 명은 [1 저녁 식사]를 [0 마쳤어요]. | 우리는 "[1 따로] [0 계산해도 되나요]?" 하고 물었어요. | 종업원은 된다고 하고는 [1 숨]을 [0 크게 들이쉬었어요]. | 아나는 [1 샐러드]만 [0 먹었어요]. | 레오는 [1 모든 것]의 절반을 [0 먹어 치웠어요].
+ja | 別々の会計 | 私たち六人は[1 夕食]を[0 終えました]。 | 「[1 別々に][0 払えますか]」と聞きました。 | 店員さんは大丈夫だと言って、[1 息]を[0 深く吸いました]。 | アナは[1 サラダ]しか[0 食べていません]。 | レオは[1 全部]の半分を[0 食べていました]。
+zh | 分开结账 | 我们六个人[0 吃完了][1 晚饭]。 | 我们问：“能[1 分开][0 结账吗]？” | 服务员说可以，然后[0 深吸了一口][1 气]。 | 安娜[0 只吃了]一份[1 沙拉]。 | 里奥把[1 每样]都[0 吃掉了一半]。
+es | Cuentas separadas | Éramos seis y [0 terminamos] la [1 cena]. | Preguntamos: «¿[0 Podemos pagar] por [1 separado]?». | El camarero dijo que sí y [0 tomó mucho] [1 aire]. | Ana [0 solo había tomado] una [1 ensalada]. | Leo [0 se había comido] la mitad de [1 todo].
+id | Bayar Masing-masing | Kami berenam [0 selesai] [1 makan malam]. | Kami bertanya, "[0 Bisa bayar] [1 sendiri-sendiri]?" | Pelayan bilang bisa, lalu [0 menarik] [1 napas] panjang. | Ana [0 cuma makan] [1 salad]. | Leo [0 sudah menghabiskan] separuh [1 semuanya].
+vi | Tính riêng từng người | Sáu đứa mình [0 ăn xong] [1 bữa tối]. | Cả bọn hỏi: "Cho tụi em [0 trả] [1 riêng] được không?" | Anh phục vụ bảo được rồi [0 hít một] [1 hơi] thật sâu. | Ana [0 chỉ ăn] đĩa [1 rau trộn]. | Còn Leo đã [0 xơi mất] nửa phần [1 mọi món].
+
+@ cafe-b26 | 초급 | 카페·식당 | zh
+en | Not My Order | I [0 ordered] a hot [1 noodle soup]. | The waiter [0 brought] a cold [1 salad]. | I said, "[0 Excuse me], this is not [1 mine]." | A woman [0 was holding] my [1 soup]. | We [0 looked at each other] and [1 swapped].
+ko | 제 게 아니에요 | 저는 따뜻한 [1 국수]를 [0 주문했어요]. | 종업원은 차가운 [1 샐러드]를 [0 가져왔어요]. | 저는 "[0 저기요], 이건 [1 제 것]이 아니에요"라고 했어요. | 어떤 여자분이 제 [1 국수]를 [0 들고 있었어요]. | 우리는 [0 서로 쳐다보다가] [1 바꿨어요].
+ja | 私の注文じゃない | 温かい[1 麺]を[0 注文しました]。 | 店員さんは冷たい[1 サラダ]を[0 持ってきました]。 | 「[0 すみません]、これは[1 私の]ではありません」と言いました。 | ある女性が私の[1 麺]を[0 持っていました]。 | 二人で[0 顔を見合わせて]、[1 交換しました]。
+zh | 这不是我点的 | 我[0 点了]一碗热[1 汤面]。 | 服务员[0 端来]一盘凉[1 沙拉]。 | 我说：“[0 不好意思]，这不是[1 我的]。” | 一位女士[0 正端着]我的[1 面]。 | 我们[0 对看一眼]，[1 换了过来]。
+es | No es lo mío | [0 Pedí] una [1 sopa de fideos] caliente. | El camarero [0 trajo] una [1 ensalada] fría. | Dije: «[0 Perdone], esto no es [1 mío]». | Una mujer [0 tenía] mi [1 sopa]. | [0 Nos miramos] y las [1 cambiamos].
+id | Bukan Pesanan Saya | Saya [0 memesan] [1 mi kuah] panas. | Pelayan [0 membawakan] [1 salad] dingin. | Saya bilang, "[0 Permisi], ini bukan [1 punya saya]." | Seorang perempuan [0 sedang memegang] [1 mi] saya. | Kami [0 saling pandang] lalu [1 bertukar].
+vi | Không phải món của mình | Mình [0 gọi] một tô [1 mì nước] nóng. | Anh phục vụ [0 bưng ra] đĩa [1 rau trộn] lạnh. | Mình bảo: "[0 Anh ơi], cái này không phải [1 của em]." | Một chị [0 đang cầm] tô [1 mì] của mình. | Hai người [0 nhìn nhau] rồi [1 đổi].
+
+@ cafe-b27 | 초급 | 카페·식당 | id
+en | Free Refills | The sign [0 says], "[1 Free refills]." | I [0 drank] my [1 tea] quickly. | I [0 filled it] four [1 times]. | Then I [0 needed] the [1 restroom]. | It [0 was on] the third [1 floor].
+ko | 무료 리필 | 안내판에 "[1 무료 리필]"이라고 [0 쓰여 있어요]. | 저는 [1 차]를 빨리 [0 마셨어요]. | 그리고 네 [1 번]이나 [0 다시 채웠어요]. | 그랬더니 [1 화장실]이 [0 급해졌어요]. | 화장실은 3[1 층]에 [0 있었어요].
+ja | おかわり自由 | 看板には「[1 おかわり自由]」と[0 書いてあります]。 | 私は[1 お茶]をすぐ[0 飲みました]。 | 四[1 回]も[0 入れ直しました]。 | すると[1 トイレ]に[0 行きたくなりました]。 | トイレは三[1 階]に[0 ありました]。
+zh | 免费续杯 | 牌子上[0 写着]“[1 免费续杯]”。 | 我很快[0 喝完了][1 茶]。 | 我[0 续了]四[1 次]。 | 然后我[0 急着找][1 厕所]。 | 厕所[0 在]三[1 楼]。
+es | Relleno gratis | El cartel [0 dice]: «[1 Relleno gratis]». | [0 Me bebí] el [1 té] deprisa. | [0 Lo rellené] cuatro [1 veces]. | Luego [0 necesité] el [1 baño]. | [0 Estaba en] el tercer [1 piso].
+id | Isi Ulang Gratis | Papannya [0 bertuliskan] "[1 Isi ulang gratis]." | Saya [0 meminum] [1 teh] dengan cepat. | Saya [0 mengisinya] empat [1 kali]. | Lalu saya [0 perlu] ke [1 toilet]. | Toiletnya [0 ada di] [1 lantai] tiga.
+vi | Rót thêm miễn phí | Tấm biển [0 ghi] "[1 Rót thêm miễn phí]". | Mình [0 uống] ly [1 trà] thật nhanh. | Mình [0 rót thêm] bốn [1 lần]. | Thế rồi [0 cần] đi [1 vệ sinh]. | Nhà vệ sinh [0 ở tận] [1 tầng] ba.
+
+@ cafe-b28 | 초급 | 카페·식당 | all
+en | Table for Tonight | I [0 called] to book a [1 table]. | "[0 How many] [1 people]?" the man asked. | "Two," I said, "[0 at seven] [1 tonight]." | "[0 May I have] your [1 name]?" | I [0 spelled it] three times, and he wrote "[1 Bob]."
+ko | 전화 예약 | [1 자리]를 예약하려고 [0 전화했어요]. | 남자가 "[0 몇] [1 분이세요]?" 하고 물었어요. | 저는 "두 명이요, [1 오늘 저녁] [0 일곱 시요]"라고 했어요. | "[1 성함]을 [0 알려 주시겠어요]?" | 저는 이름 철자를 세 번 [0 불러 줬는데], 그는 "[1 밥]"이라고 적었어요.
+ja | 電話で予約 | [1 席]を予約しようと[0 電話しました]。 | 「[0 何][1 名様]ですか」と聞かれました。 | 「二人で、[1 今夜][0 七時に]」と言いました。 | 「[1 お名前]を[0 伺えますか]」 | 三回も[0 つづりを言いました]が、書かれたのは「[1 ボブ]」でした。
+zh | 电话订位 | 我[0 打电话]订[1 位子]。 | 对方问：“[0 几][1 位]？” | 我说：“两位，[1 今晚][0 七点]。” | “[0 请问您][1 贵姓]？” | 我把名字[0 拼了三遍]，他写的是“[1 鲍勃]”。
+es | Mesa para hoy | [0 Llamé] para reservar una [1 mesa]. | «¿[0 Cuántas] [1 personas]?», preguntó él. | «Dos», dije, «[1 esta noche] [0 a las siete]». | «¿[0 Me dice] su [1 nombre]?». | [0 Lo deletreé] tres veces y apuntó «[1 Bob]».
+id | Meja untuk Malam Ini | Saya [0 menelepon] untuk memesan [1 meja]. | "[0 Berapa] [1 orang]?" tanya pria itu. | "Dua," jawab saya, "[1 malam ini] [0 jam tujuh]." | "[0 Boleh tahu] [1 nama] Anda?" | Saya [0 mengejanya] tiga kali, dan ia menulis "[1 Bob]".
+vi | Gọi điện đặt bàn | Mình [0 gọi điện] đặt [1 bàn]. | Anh ấy hỏi: "[0 Mấy] [1 người] ạ?" | Mình đáp: "Hai, [0 bảy giờ] [1 tối nay]." | "[0 Cho em xin] [1 tên] ạ?" | Mình [0 đánh vần] ba lần, anh ấy ghi là "[1 Bob]".
+
+@ cafe-b29 | 초급 | 카페·식당 | vi
+en | Sold Out | I [0 wanted] the [1 cheesecake]. | "[0 Sorry], it is [1 sold out]." | "Then [0 what do you] [1 recommend]?" | "The [1 carrot cake]. [0 I made it]." | I [0 could not say] [1 no] after that.
+ko | 다 팔렸대요 | 저는 [1 치즈케이크]를 [0 먹고 싶었어요]. | "[0 죄송해요], [1 다 팔렸어요]." | "그럼 [0 뭘] [1 추천하세요]?" | "[1 당근 케이크]요. [0 제가 만들었어요]." | 그 말을 듣고는 [1 싫다고] [0 할 수가 없었어요].
+ja | 売り切れです | 私は[1 チーズケーキ]が[0 食べたかったです]。 | 「[0 すみません]、[1 売り切れです]。」 | 「では、[1 おすすめ]は[0 何ですか]。」 | 「[1 にんじんケーキ]です。[0 私が作りました]。」 | そう言われると[1 いやとは][0 言えませんでした]。
+zh | 卖完了 | 我本来[0 想吃][1 芝士蛋糕]。 | “[0 抱歉]，[1 卖完了]。” | “那你[1 推荐][0 什么]？” | “[1 胡萝卜蛋糕]，[0 我做的]。” | 这话一出，我就[0 说不出][1 不]字了。
+es | Agotado | [0 Quería] la [1 tarta de queso]. | «[0 Lo siento], está [1 agotada]». | «Entonces, ¿[0 qué me] [1 recomienda]?». | «La [1 tarta de zanahoria]. [0 La hice yo]». | Después de eso [0 no pude decir] que [1 no].
+id | Sudah Habis | Saya [0 ingin] [1 kue keju]. | "[0 Maaf], sudah [1 habis]." | "Kalau begitu, [0 apa yang] Anda [1 sarankan]?" | "[1 Kue wortel]. [0 Saya yang buat]." | Setelah itu saya [0 tidak bisa bilang] [1 tidak].
+vi | Hết mất rồi | Mình [0 muốn ăn] [1 bánh phô mai]. | "[0 Xin lỗi] em, [1 hết rồi]." | "Thế chị [1 gợi ý] [0 món nào]?" | "[1 Bánh cà rốt]. [0 Chị tự làm] đó." | Nghe vậy thì [0 không thể nói] [1 không].
+
+@ cafe-b30 | 초급 | 카페·식당 | all
+en | Less Ice, Please | "[0 Less ice], [1 please]," I said. | The new [1 worker] [0 gave me] no ice. | I [0 asked for] a little [1 more]. | Now the [1 cup] [0 was full of] ice. | On Friday he [0 got it right], and we [1 cheered].
+ko | 얼음은 조금만 | 저는 "[1 얼음] [0 적게 넣어 주세요]"라고 했어요. | 새로 온 [1 직원]은 얼음을 [0 하나도 안 넣었어요]. | 저는 조금만 [1 더] [0 달라고 했어요]. | 이번에는 [1 컵]이 얼음으로 [0 가득 찼어요]. | 금요일에 그가 [0 딱 맞췄고], 우리는 [1 환호했어요].
+ja | 氷は少なめで | 「[1 氷]は[0 少なめで]」と言いました。 | 新人の[1 店員さん]は氷を[0 全然入れませんでした]。 | [1 もう少し]と[0 お願いしました]。 | 今度は[1 コップ]が氷で[0 いっぱいでした]。 | 金曜日、彼は[0 ぴったりに作り]、二人で[1 喜びました]。
+zh | 少冰，谢谢 | 我说：“[0 少放点][1 冰]。” | 新来的[1 店员][0 一块都没放]。 | 我[0 请他]再加[1 一点]。 | 这回[1 杯子]里[0 全是]冰。 | 周五他[0 做对了]，我们俩都[1 欢呼了]。
+es | Poco hielo | «[0 Con poco] [1 hielo], por favor», dije. | El [1 empleado] nuevo [0 no me puso] nada. | [0 Le pedí] un poco [1 más]. | Ahora el [1 vaso] [0 estaba lleno de] hielo. | El viernes [0 lo clavó] y [1 lo celebramos].
+id | Esnya Sedikit | "[1 Esnya] [0 sedikit saja]," kata saya. | [1 Karyawan] baru itu [0 tidak memberi] es sama sekali. | Saya [0 minta] [1 tambah] sedikit. | Sekarang [1 gelasnya] [0 penuh dengan] es. | Hari Jumat ia [0 pas membuatnya], dan kami [1 bersorak].
+vi | Ít đá thôi | Mình bảo: "[0 Cho ít] [1 đá] thôi ạ." | Bạn [1 nhân viên] mới [0 không bỏ] viên nào. | Mình [0 xin thêm] một [1 chút]. | Lần này [1 ly] [0 toàn là] đá. | Đến thứ Sáu bạn ấy [0 làm đúng], cả hai [1 reo lên].
