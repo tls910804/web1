@@ -235,8 +235,8 @@ function seo(s){
   document.title=s?`${n} ${t('d.cap')}${r?' · '+WR(rk[s]):''} | ${t('title')}`:t('title')+' | Langshorts MarketCap';
   meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t('d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
   // 상위 회사는 검색용 정적 페이지(/marketcap/<언어>/<slug>/)가 원본이에요. 1000위 근처는 매일 바뀌어 900위까지만
-  const c=s?'?'+new URLSearchParams({c:s,lang:LANG}):'';
-  meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:SITE+c;
+  const c=s?'?'+new URLSearchParams({c:s,lang:LANG}):'',ci=cx.findIndex(x=>x.symbol===s);
+  meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:ci>=0&&ci<150?`${SITE}${LANG}/crypto/${CSLUG(cx[ci])}/`:SITE+c;
 }
 sheet.addEventListener('close',()=>{dSym=null;seo(null)});
 const RG=[['1mo','r.1mo'],['1y','r.1y'],['5y','r.5y']],CRG=[['1d','r.1d'],['7d','r.7d'],...RG];

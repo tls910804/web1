@@ -1,19 +1,5 @@
 // 코인 탭: 한눈 숫자 · 순위표 · 급등락 · 지도 · 지표 · 뉴스 · 김프 · 환산. 글자는 i18n.js의 COIN_TEXT, 공통 도구(t, money, spark…)는 app.js
-const TICK={'USD136148-USD':'USD1','USD0-USD':'USD0','38590-USD':'币安人生'};
-const tick=x=>TICK[x.symbol]||x.symbol.replace(/\d*-USD$/,'');
 const cname=x=>(COIN_NAMES[LANG]||{})[tick(x)]||x.name;
-const SET=s=>new Set(s.split(' '));
-// 갈래는 직접 골랐어요. shortcut: 새로 뜬 코인은 갈래가 없을 수 있어요, 반년에 한 번쯤 순위표를 보고 더하기
-const CCAT={
-  l1:SET('BTC ETH BNB XRP SOL TRX HYPE ADA XLM BCH LTC CC NEAR AVAX SUI GRAM HBAR ALGO DOT ICP ETC KAS XDC ATOM INJ DASH VET FLR APT BSV SEI TIA MON XTZ KAIA CFX RUNE IOTA S THETA XMR ZEC DCR QNT PI NIGHT'),
-  l2:SET('ARB MNT POL STRK OP STX BLAST IMX'),
-  defi:SET('LINK UNI AAVE ENA MORPHO SKY ONDO JUP CAKE ETHFI RAY PYTH AERO DRV CRV LDO PENDLE JST SUN ASTER LIT KMNO ZRO'),
-  meme:SET('DOGE SHIB PEPE M TRUMP SPX BONK FLOKI PENGU WIF USELESS PUMP APEPE MOW TIBBIR 币安人生'),
-  ai:SET('TAO RENDER NEAR WLD FET VIRTUAL VVV ICP AKT GRT SENT KITE Q TRAC UB DGAI'),
-  exch:SET('BNB LEO OKB CRO BGB GT KCS HTX MX CET BTSE'),
-  priv:SET('XMR ZEC DASH DCR BDX NIGHT'),
-};
-const isStable=x=>/USD|^DAI$|^GHO$|^EUR|^U$/.test(tick(x))&&x.price>.9&&x.price<1.3;
 const inCat=(x,c)=>c==='all'||(c==='fav'?stars.has(x.symbol):c==='stable'?isStable(x):CCAT[c].has(tick(x)));
 const clogo=x=>logo({name:tick(x),symbol:x.symbol.replace(/\d*-USD$/,'USD')});
 const cpx=x=>sw(x.price,px(x.price));
