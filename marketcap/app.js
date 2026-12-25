@@ -239,6 +239,17 @@ function seo(s){
   meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:ci>=0&&ci<150?`${SITE}${LANG}/crypto/${CSLUG(cx[ci])}/`:SITE+c;
 }
 sheet.addEventListener('close',()=>{dSym=null;seo(null)});
+// 폰: 맨 위에서(또는 머리 부분을 잡고) 아래로 쓸어내리면 손가락을 따라 내려가며 닫혀요
+const phone=matchMedia('(max-width:600px)'),slide=(y,ms)=>{sheet.style.transition=ms?`transform ${ms}ms cubic-bezier(.2,.8,.2,1)`:'none';sheet.style.transform=y};
+const shut=()=>{if(!phone.matches||matchMedia('(prefers-reduced-motion:reduce)').matches)return sheet.close();if(sheet.classList.contains('bye'))return;sheet.classList.add('bye');slide('translateY(100%)',260);setTimeout(()=>{sheet.close();sheet.style.cssText='';sheet.classList.remove('bye')},250)};
+let drag=null;
+sheet.addEventListener('touchstart',e=>{const p=e.touches[0];drag=phone.matches&&e.touches.length===1&&e.target!==sheet&&!sheet.classList.contains('bye')&&(sheet.scrollTop<=0||e.target.closest('.sh-h'))?{x:p.clientX,y:p.clientY,t:e.timeStamp,d:0,on:false}:null},{passive:true});
+sheet.addEventListener('touchmove',e=>{if(!drag)return;const p=e.touches[0],dy=p.clientY-drag.y;
+  if(!drag.on){if(dy<=0||Math.abs(p.clientX-drag.x)>dy){drag=null;return}drag.on=true}
+  if(e.cancelable)e.preventDefault();drag.d=Math.max(0,dy);slide(`translateY(${drag.d}px)`,0)},{passive:false});
+const drop=e=>{if(!drag)return;const g=drag;drag=null;if(!g.on)return;
+  if(e.type==='touchend'&&(g.d>120||g.d>30&&g.d/(e.timeStamp-g.t)>.5))shut();else slide('translateY(0)',240)};
+sheet.addEventListener('touchend',drop);sheet.addEventListener('touchcancel',drop);
 const RG=[['1mo','r.1mo'],['1y','r.1y'],['5y','r.5y']],CRG=[['1d','r.1d'],['7d','r.7d'],...RG];
 let dSym=null,dRange='1y',dChart=null;
 async function openDetail(s){
@@ -284,7 +295,7 @@ function calc(){
 }
 document.addEventListener('click',e=>{const el=e.target.closest('[data-d]');if(el&&!e.target.closest('button,a,input,select'))openDetail(el.dataset.d)});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches?.('[data-d]'))openDetail(e.target.dataset.d)});
-sheet.addEventListener('click',e=>{if(e.target===sheet)return sheet.close();const x0=e.target.closest('.st[data-s]');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();const on=stars.has(x);x0.classList.toggle('on',on);x0.innerHTML=on?STAR:STARO;x0.setAttribute('aria-pressed',on);draw();drawMine();drawMy()});
+sheet.addEventListener('click',e=>{if(e.target===sheet)return shut();const x0=e.target.closest('.st[data-s]');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();const on=stars.has(x);x0.classList.toggle('on',on);x0.innerHTML=on?STAR:STARO;x0.setAttribute('aria-pressed',on);draw();drawMine();drawMy()});
 
 function drawCal(){
   const now=Date.now()/1000,top=rows.slice(0,300);
