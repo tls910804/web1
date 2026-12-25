@@ -63,6 +63,8 @@ const lp=usd=>{const r=rate();if(!FX||!r||usd==null)return'';const v=usd*r;
   return LANG==='ko'&&CUR==='KRW'?num(v,v<10?2:0)+'원':new Intl.NumberFormat(L,{style:'currency',currency:CUR,maximumFractionDigits:v<10?2:0}).format(v)};
 // 내 화폐를 크게, 달러를 작게
 const sw=(usd,usdStr)=>{const s=lp(usd);return s?`${s} <small class="lc">${usdStr}</small>`:usdStr};
+// 보는 사람 나라 돈으로 거래되면 코드(KRW) 대신 원·¥·€로
+const own=r=>FX&&r.currency===CUR?(LANG==='ko'?num(r.price,2)+'원':new Intl.NumberFormat(L,{style:'currency',currency:CUR,minimumFractionDigits:0,maximumFractionDigits:2}).format(r.price)):`${r.price?.toLocaleString(L)} ${r.currency}`;
 const capD=usd=>rate()&&FX?`${capTxt(usd)} <small class="lc">${fmt(usd)}</small>`:capTxt(usd);
 const capTxt=usd=>{const r=rate();return r?money(usd*r):fmt(usd)};
 const usdTxt=v=>LANG==='ko'?(v>=1e12?v/1e12+'조 달러':num(v/1e8)+'억 달러'):new Intl.NumberFormat(L,{style:'currency',currency:'USD',notation:'compact'}).format(v);
@@ -120,8 +122,8 @@ function drawKr(){
   const fav=C.fav.filter(s=>by[s]).map(s=>by[s]).sort((a,b)=>(b.change_pct||0)-(a.change_pct||0));
   const home=rows.filter(isHome);
   const list=home.filter(r=>hSeg==='all'||r.symbol.endsWith('.'+hSeg));
-  const kitem=(r,i)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):r.price.toLocaleString(L)+' '+r.currency}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div><span class="ks">${spark(r.spark)}</span>${chg(r.change_pct)}</li>`;
-  const item=r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):r.price.toLocaleString(L)+' '+r.currency}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div>${chg(r.change_pct)}</li>`;
+  const kitem=(r,i)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div><span class="ks">${spark(r.spark)}</span>${chg(r.change_pct)}</li>`;
+  const item=r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div>${chg(r.change_pct)}</li>`;
   const top100=home.filter(r=>rk[r.symbol]<=100).length,sum=home.reduce((a,r)=>a+r.cap_usd,0);
   // 상장 시장으로 묶은 나라별 합계
   const tot={};rows.forEach(r=>{const c=mkt(r.symbol);if(c)tot[c]=(tot[c]||0)+r.cap_usd});
@@ -257,7 +259,7 @@ async function openDetail(s){
   sheet.innerHTML=`<div class="sh-h">${r?logo(r):k?clogo(k):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(k?tick(k):s)}</span></div>${k?star(s):''}
     ${r?`<button class="st${stars.has(s)?' on':''}" data-s="${s}" aria-pressed="${stars.has(s)}" aria-label="${t('tag.fav')}">${stars.has(s)?STAR:STARO}</button>`:''}<button class="x" aria-label="${t('close')}">✕</button></div>
   <div class="sh-n">${r?`<div><span>${t('d.rank')}</span><b>${R(rk[s])}${move(s)}</b></div><div><span>${t('d.cap')}</span><b>${capD(r.cap_usd)}</b></div>`:k?`<div><span>${t('c.rank.d')}</span><b>${R(cx.indexOf(k)+1)}</b></div><div><span>${t('d.cap')}</span><b>${capD(k.cap_usd)}</b></div>`:''}
-    <div><span>${t(k?'c.price':'d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):`${r.price?.toLocaleString(L)} ${r.currency}`):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
+    <div><span>${t(k?'c.price':'d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
   <div class="seg" role="group" aria-label="${t('period')}">${(k?CRG:RG).map(([k,l])=>`<button data-r="${k}" aria-pressed="${k===dRange}">${t(l)}</button>`).join('')}</div>
   <div id="dch" class="dch"><p class="muted">${t('loading')}</p></div>
   <div class="calc"><h3>${t('calc.h')}</h3><label>${t('calc.l',`<input id="amt" type="number" inputmode="numeric" min="1" value="${C.amt[1]}">`,'<span id="ago"></span>',C.amt[2]||CUR)}</label><p id="calc" class="muted">-</p></div>
@@ -523,7 +525,7 @@ function draw(){
   info.textContent=t('pageinfo',page+1,pages,num(hit.length));prev.disabled=page==0;next.disabled=page>=pages-1;
   b.innerHTML=hit.slice(page*SIZE,(page+1)*SIZE).map(({r,i})=>{
     const c=r.change_pct,on=stars.has(r.symbol);
-    return `<tr data-d="${r.symbol}" tabindex="0"><td><button class="st${on?' on':''}" data-s="${r.symbol}" aria-pressed="${on}" aria-label="${esc(r.name)} ${t('tag.fav')}">${on?STAR:STARO}</button></td><td>${i+1}${move(r.symbol,1)}</td><td><div class="co">${logo(r)}<div>${nm(r)}<br><span class="sym">${NAMES[r.symbol]?esc(r.name)+' · ':''}${r.symbol}</span></div></div></td><td>${FX&&rate()?`${capTxt(r.cap_usd)}<br><small class="lc">${fmt(r.cap_usd)}</small>`:fmt(r.cap_usd)}</td><td>${r.currency==='USD'&&lp(r.price)?`${lp(r.price)}<br><small class="lc">${r.price.toLocaleString(L)} USD</small>`:`${r.price?.toLocaleString(L)} ${r.currency}`}</td><td class="${c>=0?'up':'dn'}">${pct(c)}</td><td>${spark(r.spark)}</td><td class="nat">${nat(r.country)}</td></tr>`}).join('');
+    return `<tr data-d="${r.symbol}" tabindex="0"><td><button class="st${on?' on':''}" data-s="${r.symbol}" aria-pressed="${on}" aria-label="${esc(r.name)} ${t('tag.fav')}">${on?STAR:STARO}</button></td><td>${i+1}${move(r.symbol,1)}</td><td><div class="co">${logo(r)}<div>${nm(r)}<br><span class="sym">${NAMES[r.symbol]?esc(r.name)+' · ':''}${r.symbol}</span></div></div></td><td>${FX&&rate()?`${capTxt(r.cap_usd)}<br><small class="lc">${fmt(r.cap_usd)}</small>`:fmt(r.cap_usd)}</td><td>${r.currency==='USD'&&lp(r.price)?`${lp(r.price)}<br><small class="lc">${r.price.toLocaleString(L)} USD</small>`:own(r)}</td><td class="${c>=0?'up':'dn'}">${pct(c)}</td><td>${spark(r.spark)}</td><td class="nat">${nat(r.country)}</td></tr>`}).join('');
 }
 // 데이터 주소: 자동 갱신이 올리는 GitHub 파일 → 예전 Worker(110개) → 같은 폴더 파일. 미리보기는 MC_SRC로 바꿔요
 const SRC=window.MC_SRC||['https://raw.githubusercontent.com/tls910804/web1/marketcap-data/data.json','https://marketcap-proto.ai-call-worker.workers.dev/','data_all.json'];

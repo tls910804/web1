@@ -71,17 +71,17 @@ h1{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.28;margin:
 .card li[data-d]:hover,.dsub li[data-d]:hover{background:#fafbfc}
 .h3{font-size:13px;font-weight:700;color:var(--sub);margin:14px 0 4px}#cal h2+.h3{margin-top:0}
 #cal li,#wk li{align-items:center;gap:10px}
-.sheet{border:0;padding:0;width:min(560px,100%);max-height:92vh;border-radius:20px;background:var(--card);color:var(--ink);box-shadow:0 20px 60px -10px rgba(26,31,51,.35);overflow:auto}
+.sheet{border:0;padding:0;width:min(560px,100%);max-height:92vh;border-radius:20px;background:var(--card);color:var(--ink);clip-path:inset(0 round 20px);overflow:auto}/* clip-path: 스크롤바가 둥근 모서리를 덮지 않게 */
 .sheet::backdrop{background:rgba(0,0,0,.45)}
 .sheet{max-height:92dvh;overscroll-behavior:contain}
 @media(pointer:coarse),(max-width:600px){html:has(.sheet[open]){overflow:hidden}}
-@media(max-width:600px){.sheet{margin:auto 0 0;width:100%;max-width:100%;border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom)}.sheet input{font-size:16px!important}}
+@media(max-width:600px){.sheet{margin:auto 0 0;width:100%;max-width:100%;border-radius:20px 20px 0 0;clip-path:inset(0 round 20px 20px 0 0);padding-bottom:env(safe-area-inset-bottom)}.sheet input{font-size:16px!important}}
 .sheet::backdrop{transition:background .24s}.sheet.bye::backdrop{background:transparent}
 .sheet[open]{animation:up .28s cubic-bezier(.2,.8,.2,1)}@keyframes up{from{transform:translateY(24px);opacity:0}}
 .sh-h{display:flex;align-items:center;gap:12px;padding:16px 20px 10px;position:sticky;top:0;z-index:2;background:var(--card)}.sh-h .logo{width:44px;height:44px;border-radius:12px}.sh-h .wn>b{font-size:19px;font-weight:800}
 @media(max-width:600px){.sh-h{padding-top:24px}.sh-h::before{content:"";position:absolute;top:8px;left:50%;width:40px;height:5px;margin-left:-20px;border-radius:9px;background:#d4d4d8}.sh-h .x:not(:focus-visible){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}}
 .x{width:36px;height:36px;border:0;border-radius:999px;background:var(--chip);cursor:pointer;font-size:14px;color:var(--sub)}
-.sh-n{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px 20px 16px}.sh-n div{background:var(--ground);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;min-width:0}.sh-n span{font-size:11.5px;color:var(--muted);font-weight:600}.sh-n b{font-size:14.5px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sh-n{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px 20px 16px}.sh-n div{background:var(--ground);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;min-width:0}.sh-n span{font-size:11.5px;color:var(--muted);font-weight:600}.sh-n b{font-size:14.5px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 @media(max-width:600px){.sh-n{grid-template-columns:1fr 1fr}}
 .seg{display:inline-flex;gap:2px;margin:0 20px;padding:3px;background:var(--ground);border-radius:10px}.seg button{border:0;background:none;padding:6px 14px;border-radius:8px;font-weight:700;font-size:13px;color:var(--sub);cursor:pointer}.seg button[aria-pressed=true]{background:var(--mist);color:var(--blue)}
 .dch{padding:10px 20px 4px}.dch svg{width:100%;height:180px;display:block}.dch-t{font-size:14px;margin-bottom:6px}.dch-t b{font-size:18px}.dch-x{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
@@ -207,5 +207,5 @@ main>h1+.sub{font-size:14px;color:#71717a;margin:8px 0 24px}
 </div>
 <dialog id="sheet" class="sheet" data-ia="detail"></dialog>
 </main>
-<script src="names.js?v=1"></script><script src="i18n.js?v=20"></script><script src="app.js?v=33"></script><script src="coins.js?v=2"></script><script type="module" src="auth.js?v=5"></script>
+<script src="names.js?v=1"></script><script src="i18n.js?v=20"></script><script src="app.js?v=34"></script><script src="coins.js?v=2"></script><script type="module" src="auth.js?v=5"></script>
 </body></html>
