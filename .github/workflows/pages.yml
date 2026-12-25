@@ -70,3 +70,7 @@ jobs:
         run: sleep 30
       - id: deployment
         uses: actions/deploy-pages@v4
+      # 네이버·빙 등에 바뀐 순위 페이지를 알려요(IndexNow). 하루 한 번 자동 배포 때만, 직접 실행하면 회사·코인 페이지까지 전부. 실패해도 배포는 그대로예요
+      - name: Notify search engines
+        if: github.event_name != 'push'
+        run: node tools/marketcap/indexnow.mjs _site ${{ github.event_name == 'workflow_dispatch' && 'all' || '' }} || echo "::warning::IndexNow failed"
