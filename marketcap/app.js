@@ -128,9 +128,9 @@ function drawKr(){
   const ctry=Object.entries(tot).sort((a,b)=>b[1]-a[1]),hr=ctry.findIndex(x=>x[0]===C.home[0])+1;
   const show=ctry.slice(0,10);if(hr>10)show.push(ctry[hr-1]);const max=ctry[0][1];
   const vs=(a,b,la,lb)=>{const w=a.cap_usd/(a.cap_usd+b.cap_usd)*100,na=la||nm(a),nb=lb||nm(b),big=a.cap_usd>=b.cap_usd;
-    return `<li class="vs"><div class="vh"><div>${logo(a)}<span>${na}</span></div><div>${logo(b)}<span>${nb}</span></div></div>
+    return `<li class="vs"><div class="vn"><div>${logo(a)}<span>${na}</span></div><div>${logo(b)}<span>${nb}</span></div></div>
     <div class="vb" role="img" aria-label="${na} ${w.toFixed(0)}%, ${nb} ${(100-w).toFixed(0)}%"><i style="width:${w}%"></i><i style="flex:1"></i></div>
-    <div class="vt"><span><b>${capD(a.cap_usd)}</b>${rk[a.symbol]?' · '+WR(rk[a.symbol]):''}</span><span>${rk[b.symbol]?WR(rk[b.symbol])+' · ':''}<b>${capD(b.cap_usd)}</b></span></div>
+    <div class="vt"><span><b>${capD(a.cap_usd)}</b>${rk[a.symbol]?`<em>${WR(rk[a.symbol])}</em>`:''}</span><span><b>${capD(b.cap_usd)}</b>${rk[b.symbol]?`<em>${WR(rk[b.symbol])}</em>`:''}</span></div>
     <div class="vt"><span>${t('vs.big',big?na:nb,(Math.max(a.cap_usd,b.cap_usd)/Math.min(a.cap_usd,b.cap_usd)).toFixed(2))}</span></div></li>`};
   const rivals=C.rival.filter(([a,b])=>by[a]&&by[b]).map(([a,b])=>vs(by[a],by[b]));
   if(C.home[0]!=='US'&&by.AAPL)rivals.push(vs({symbol:'_H',name:DN.of(C.home[0]),cap_usd:sum},by.AAPL,t('vs.total',DN.of(C.home[0]),num(home.length)),t('vs.apple')));
@@ -253,7 +253,7 @@ async function openDetail(s){
   ${k?coinInfo(k):''}${r?.hd!=null?`<div class="dinfo"><dl><div><dt>${t('d.hd')}</dt><dd class="${r.hd>-.02?'up':'dn'}">${hdTxt(r.hd)}</dd></div></dl></div>`:''}
   <div id="dinfo" class="dinfo"></div><div id="dnews"></div>
   ${simList(r).length?`<div class="dsub"><h3>${t('sim.h')} <small>${t('sim.s')}</small></h3><ul class="kl">${simList(r).map(x=>krow(x,rk[x.symbol]-1,chg(x.change_pct))).join('')}</ul></div>`:''}`;
-  if(!sheet.open)sheet.showModal();
+  if(!sheet.open)sheet.showModal();sheet.scrollTop=0;
   seo(s);
   sheet.querySelector('.x').onclick=()=>sheet.close();
   sheet.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{dRange=b.dataset.r;sheet.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));chart()});
