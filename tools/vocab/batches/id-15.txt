@@ -1,0 +1,224 @@
+@ id-bipa | koper | 여행·교통
+ex | [Koper] saya terlalu berat.
+en | suitcase | My [suitcase] is too heavy.
+ko | 여행 가방 | 제 [여행 가방]이 너무 무거워요.
+ja | スーツケース | 私の[スーツケース]は重すぎます。
+zh | 行李箱 | 我的[行李箱]太重了。
+es | maleta | Mi [maleta] pesa demasiado.
+vi | va li | [Va li] của mình nặng quá.
+
+@ id-bipa | peta | 여행·교통
+ex | Lihat [peta] supaya tidak tersesat.
+en | map | Check the [map] so you don't get lost.
+ko | 지도 | 길을 잃지 않게 [지도]를 보세요.
+ja | 地図 | 迷わないように[地図]を見てください。
+zh | 地图 | 看看[地图]，别迷路了。
+es | mapa | Mira el [mapa] para no perderte.
+vi | bản đồ | Xem [bản đồ] kẻo lạc.
+
+@ id-bipa | jadwal | 시간·약속
+ex | [Jadwal] saya minggu ini padat.
+en | schedule | My [schedule] is full this week.
+ko | 일정 | 이번 주 제 [일정]은 빡빡해요.
+ja | スケジュール | 今週は[予定]が詰まっています。
+zh | 日程 | 我这周[日程]很满。
+es | agenda, horario | Esta semana tengo la [agenda] llena.
+vi | lịch trình | Tuần này [lịch] của mình kín.
+
+@ id-bipa | sakit | 건강
+ex | Hari ini saya [sakit].
+en | sick, hurt | I'm [sick] today.
+ko | 아프다 | 오늘은 [아파요].
+ja | 病気だ, 痛い | 今日は[具合が悪いです]。
+zh | 生病, 疼 | 我今天[病]了。
+es | enfermo | Hoy estoy [enfermo].
+vi | ốm, đau | Hôm nay mình bị [ốm].
+
+@ id-bipa | sehat | 건강
+ex | Semoga Anda selalu [sehat].
+en | healthy | I hope you stay [healthy].
+ko | 건강하다 | 늘 [건강하세요].
+ja | 健康だ, 元気だ | いつも[お元気で]いてください。
+zh | 健康 | 祝您身体一直[健康]。
+es | sano | Espero que siempre esté [sano].
+vi | khỏe mạnh | Chúc bạn luôn [khỏe mạnh].
+
+@ id-bipa | demam | 건강
+ex | Adik saya [demam] sejak semalam.
+en | fever | My little brother has had a [fever] since last night.
+ko | 열이 나다 | 동생이 어젯밤부터 [열이 나요].
+ja | 熱がある | 弟は昨夜から[熱があります]。
+zh | 发烧 | 弟弟从昨晚开始[发烧]。
+es | fiebre | Mi hermanito tiene [fiebre] desde anoche.
+vi | sốt | Em mình bị [sốt] từ tối qua.
+
+@ id-bipa | batuk | 건강
+ex | Saya [batuk] terus sejak kemarin.
+en | cough | I've been [coughing] since yesterday.
+ko | 기침하다 | 어제부터 계속 [기침이 나요].
+ja | 咳 | 昨日から[咳]が止まりません。
+zh | 咳嗽 | 我从昨天起一直[咳嗽]。
+es | tos, toser | Llevo [tosiendo] desde ayer.
+vi | ho | Mình [ho] suốt từ hôm qua.
+
+@ id-bipa | pilek | 건강
+ex | Saya agak [pilek] hari ini.
+en | cold, runny nose | I have a bit of a [cold] today.
+ko | 감기, 콧물 | 오늘 [코감기] 기운이 있어요.
+ja | 鼻風邪 | 今日は少し[鼻風邪]です。
+zh | 感冒, 流鼻涕 | 我今天有点[感冒]。
+es | resfriado | Hoy estoy un poco [resfriado].
+vi | sổ mũi | Hôm nay mình hơi [sổ mũi].
+
+@ id-bipa | pusing | 건강
+ex | Kepala saya [pusing].
+en | dizzy, headache | My head feels [dizzy].
+ko | 어지럽다 | 머리가 [어지러워요].
+ja | めまいがする | 頭が[くらくらします]。
+zh | 头晕 | 我头有点[晕]。
+es | mareado | Tengo la cabeza [mareada].
+vi | chóng mặt | Mình bị [chóng mặt].
+
+@ id-bipa | kepala | 건강
+ex | [Kepala] saya terasa berat.
+en | head | My [head] feels heavy.
+ko | 머리 | [머리]가 무거워요.
+ja | 頭 | [頭]が重いです。
+zh | 头 | 我[头]很沉。
+es | cabeza | Siento la [cabeza] pesada.
+vi | đầu | [Đầu] mình thấy nặng.
+
+@ id-bipa | perut | 건강
+ex | [Perut] saya sakit setelah makan.
+en | stomach | My [stomach] hurts after eating.
+ko | 배 (몸) | 먹고 나니 [배]가 아파요.
+ja | お腹 | 食べた後で[お腹]が痛いです。
+zh | 肚子 | 吃完饭我[肚子]疼。
+es | estómago, barriga | Me duele el [estómago] después de comer.
+vi | bụng | Ăn xong mình đau [bụng].
+
+@ id-bipa | gigi | 건강
+ex | Saya sakit [gigi].
+en | tooth | I have a [toothache].
+ko | 이, 치아 | [이]가 아파요.
+ja | 歯 | [歯]が痛いです。
+zh | 牙 | 我[牙]疼。
+es | diente, muela | Me duele una [muela].
+vi | răng | Mình đau [răng].
+
+@ id-bipa | hidung | 건강
+ex | [Hidung] saya tersumbat.
+en | nose | My [nose] is stuffed up.
+ko | 코 | [코]가 막혔어요.
+ja | 鼻 | [鼻]が詰まっています。
+zh | 鼻子 | 我[鼻子]塞住了。
+es | nariz | Tengo la [nariz] tapada.
+vi | mũi | [Mũi] mình bị nghẹt.
+
+@ id-bipa | telinga | 건강
+ex | [Telinga] saya berdenging.
+en | ear | My [ears] are ringing.
+ko | 귀 | [귀]에서 소리가 나요.
+ja | 耳 | [耳]鳴りがします。
+zh | 耳朵 | 我[耳朵]嗡嗡响。
+es | oído, oreja | Me zumban los [oídos].
+vi | tai | [Tai] mình bị ù.
+
+@ id-bipa | rambut | 사람
+ex | Saya baru memotong [rambut].
+en | hair | I just had my [hair] cut.
+ko | 머리카락 | 방금 [머리카락]을 잘랐어요.
+ja | 髪 | [髪]を切ったばかりです。
+zh | 头发 | 我刚剪了[头发]。
+es | pelo | Acabo de cortarme el [pelo].
+vi | tóc | Mình vừa cắt [tóc].
+
+@ id-bipa | badan | 건강
+ex | [Badan] saya pegal semua.
+en | body | My whole [body] aches.
+ko | 몸 | 온[몸]이 뻐근해요.
+ja | 体 | [体]中がこっています。
+zh | 身体, 浑身 | 我[浑身]酸痛。
+es | cuerpo | Me duele todo el [cuerpo].
+vi | cơ thể | Cả [người] mình ê ẩm.
+
+@ id-bipa | resep | 건강
+ex | Dokter memberi saya [resep] obat.
+en | prescription, recipe | The doctor gave me a [prescription].
+ko | 처방전, 조리법 | 의사 선생님이 [처방전]을 주셨어요.
+ja | 処方箋 | 医者が[処方箋]をくれました。
+zh | 处方 | 医生给我开了[处方]。
+es | receta | El médico me dio una [receta].
+vi | đơn thuốc | Bác sĩ kê cho mình [đơn thuốc].
+
+@ id-bipa | memeriksa | 건강
+ex | Dokter akan [memeriksa] Anda.
+en | examine, check | The doctor will [examine] you.
+ko | 진찰하다, 검사하다 | 의사 선생님이 [진찰해] 드릴 거예요.
+ja | 診察する, 調べる | 先生が[診察します]。
+zh | 检查 | 医生会给您[检查]。
+es | examinar, revisar | El médico le va a [examinar].
+vi | khám, kiểm tra | Bác sĩ sẽ [khám] cho bạn.
+
+@ id-bipa | olahraga | 취미·일
+ex | Saya [olahraga] setiap pagi.
+en | exercise, sports | I [exercise] every morning.
+ko | 운동하다 | 매일 아침 [운동해요].
+ja | 運動する | 毎朝[運動しています]。
+zh | 运动 | 我每天早上[运动]。
+es | hacer deporte | Hago [deporte] todas las mañanas.
+vi | tập thể dục | Sáng nào mình cũng [tập thể dục].
+
+@ id-bipa | berenang | 취미·일
+ex | Kami suka [berenang] di laut.
+en | swim | We like to [swim] in the sea.
+ko | 수영하다 | 우리는 바다에서 [수영하는] 걸 좋아해요.
+ja | 泳ぐ | 私たちは海で[泳ぐ]のが好きです。
+zh | 游泳 | 我们喜欢在海里[游泳]。
+es | nadar | Nos gusta [nadar] en el mar.
+vi | bơi | Chúng mình thích [bơi] ở biển.
+
+@ id-bipa | sepak bola | 취미·일
+ex | Anak-anak bermain [sepak bola].
+en | soccer, football | The children are playing [soccer].
+ko | 축구 | 아이들이 [축구]를 해요.
+ja | サッカー | 子どもたちは[サッカー]をしています。
+zh | 足球 | 孩子们在踢[足球]。
+es | fútbol | Los niños juegan al [fútbol].
+vi | bóng đá | Bọn trẻ đang chơi [bóng đá].
+
+@ id-bipa | bulu tangkis | 취미·일
+ex | [Bulu tangkis] sangat populer di Indonesia.
+en | badminton | [Badminton] is very popular in Indonesia.
+ko | 배드민턴 | [배드민턴]은 인도네시아에서 인기가 많아요.
+ja | バドミントン | [バドミントン]はインドネシアでとても人気です。
+zh | 羽毛球 | [羽毛球]在印尼很受欢迎。
+es | bádminton | El [bádminton] es muy popular en Indonesia.
+vi | cầu lông | [Cầu lông] rất phổ biến ở Indonesia.
+
+@ id-bipa | hobi | 취미·일
+ex | [Hobi] saya memancing.
+en | hobby | My [hobby] is fishing.
+ko | 취미 | 제 [취미]는 낚시예요.
+ja | 趣味 | 私の[趣味]は釣りです。
+zh | 爱好 | 我的[爱好]是钓鱼。
+es | afición | Mi [afición] es la pesca.
+vi | sở thích | [Sở thích] của mình là câu cá.
+
+@ id-bipa | membaca | 취미·일
+ex | Saya suka [membaca] sebelum tidur.
+en | read | I like to [read] before bed.
+ko | 읽다 | 저는 자기 전에 [읽는] 걸 좋아해요.
+ja | 読む | 寝る前に[読む]のが好きです。
+zh | 阅读 | 我喜欢睡前[阅读]。
+es | leer | Me gusta [leer] antes de dormir.
+vi | đọc | Mình thích [đọc] trước khi ngủ.
+
+@ id-bipa | menonton | 취미·일
+ex | Kami [menonton] televisi bersama.
+en | watch | We [watch] television together.
+ko | 보다, 시청하다 | 우리는 같이 텔레비전을 [봐요].
+ja | 見る | 一緒にテレビを[見ます]。
+zh | 观看 | 我们一起[观看]电视节目。
+es | ver | [Vemos] la televisión juntos.
+vi | xem | Chúng mình [xem] tivi cùng nhau.

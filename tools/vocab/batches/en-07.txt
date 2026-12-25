@@ -1,0 +1,224 @@
+@ en | transfer | 여행·교통
+ex | Please [transfer] at Seoul Station.
+ko | 갈아타다 | 서울역에서 [갈아타세요].
+ja | 乗り換える | ソウル駅で[乗り換えて]ください。
+zh | 换乘 | 请在首尔站[换乘]。
+es | hacer transbordo | Haga [transbordo] en la estación de Seúl.
+id | pindah (kereta) | Silakan [pindah] kereta di Stasiun Seoul.
+vi | chuyển tuyến | Hãy [chuyển tuyến] ở ga Seoul.
+
+@ en | hang | 기본 동사·형용사
+ex | I [hung] a picture on the wall.
+ko | 걸다 | 벽에 그림을 [걸었어요].
+ja | 掛ける | 壁に絵を[掛けました]。
+zh | 挂 | 我把画[挂]在了墙上。
+es | colgar | [Colgué] un cuadro en la pared.
+id | menggantung | Saya [menggantung] lukisan di dinding.
+vi | treo | Tôi đã [treo] bức tranh lên tường.
+
+@ en | wash | 건강
+ex | I [wash] my hands before eating.
+ko | 씻다 | 밥 먹기 전에 손을 [씻어요].
+ja | 洗う | 食事の前に手を[洗います]。
+zh | 洗 | 我饭前[洗]手。
+es | lavar | Me [lavo] las manos antes de comer.
+id | mencuci | Saya [mencuci] tangan sebelum makan.
+vi | rửa | Tôi [rửa] tay trước khi ăn.
+
+@ en | wear | 쇼핑·돈
+ex | I [wear] a coat today.
+ko | 입다 | 오늘은 코트를 [입어요].
+ja | 着る | 今日はコートを[着ます]。
+zh | 穿 | 我今天[穿]大衣。
+es | llevar puesto | Hoy [llevo] un abrigo.
+id | memakai | Hari ini saya [memakai] mantel.
+vi | mặc | Hôm nay tôi [mặc] áo khoác.
+
+@ en | take off | 기본 동사·형용사
+ex | Please [take off] your shoes.
+ko | 벗다 | 신발을 [벗어] 주세요.
+ja | 脱ぐ | 靴を[脱いで]ください。
+zh | 脱 | 请[脱]鞋。
+es | quitarse | [Quítese] los zapatos, por favor.
+id | melepas | Tolong [lepas] sepatu Anda.
+vi | cởi, tháo | Vui lòng [cởi] giày.
+
+@ en | write | 회사·공부
+ex | Please [write] your name here.
+ko | (글씨를) 쓰다 | 이름을 여기에 [써] 주세요.
+ja | 書く | ここに名前を[書いて]ください。
+zh | 写 | 请在这里[写]上名字。
+es | escribir | [Escriba] su nombre aquí.
+id | menulis | Silakan [tulis] nama Anda di sini.
+vi | viết | Hãy [viết] tên vào đây.
+
+@ en | draw | 취미·일
+ex | He [draws] pictures.
+ko | 그리다 | 그는 그림을 [그려요].
+ja | (絵を)描く | 彼は絵を[描きます]。
+zh | 画 | 他[画]画。
+es | dibujar | Él [dibuja] cuadros.
+id | menggambar | Dia [menggambar].
+vi | vẽ | Anh ấy [vẽ] tranh.
+
+@ en | sing | 취미·일
+ex | She [sings] a song.
+ko | 부르다 | 그녀는 노래를 [불러요].
+ja | 歌う | 彼女は歌を[歌います]。
+zh | 唱 | 她[唱]歌。
+es | cantar | Ella [canta] una canción.
+id | menyanyi | Dia [menyanyikan] sebuah lagu.
+vi | hát | Cô ấy [hát] một bài.
+
+@ en | dance | 취미·일
+ex | We [dance] together.
+ko | 춤추다 | 우리는 같이 [춤춰요].
+ja | 踊る | 私たちは一緒に[踊ります]。
+zh | 跳舞 | 我们一起[跳舞]。
+es | bailar | [Bailamos] juntos.
+id | menari | Kami [menari] bersama.
+vi | nhảy múa | Chúng tôi cùng [nhảy].
+
+@ en | laugh | 감정·생각
+ex | He [laughs] often.
+ko | 웃다 | 그는 자주 [웃어요].
+ja | 笑う | 彼はよく[笑います]。
+zh | 笑 | 他经常[笑]。
+es | reír | Él [se ríe] a menudo.
+id | tertawa | Dia sering [tertawa].
+vi | cười | Anh ấy hay [cười].
+
+@ en | cry | 감정·생각
+ex | The baby is [crying].
+ko | 울다 | 아기가 [울어요].
+ja | 泣く | 赤ちゃんが[泣いて]います。
+zh | 哭 | 宝宝在[哭]。
+es | llorar | El bebé está [llorando].
+id | menangis | Bayinya [menangis].
+vi | khóc | Em bé đang [khóc].
+
+@ en | play | 취미·일
+ex | The children are [playing] outside.
+ko | 놀다 | 아이들이 밖에서 [놀아요].
+ja | 遊ぶ | 子どもたちが外で[遊んで]います。
+zh | 玩耍 | 孩子们在外面[玩]。
+es | jugar | Los niños están [jugando] fuera.
+id | bermain | Anak-anak sedang [bermain] di luar.
+vi | chơi | Bọn trẻ đang [chơi] ngoài sân.
+
+@ en | rest | 건강
+ex | I want to [rest] at home today.
+ko | 쉬다 | 오늘은 집에서 [쉬고] 싶어요.
+ja | 休む | 今日は家で[休み]たいです。
+zh | 休息 | 今天我想在家[休息]。
+es | descansar | Hoy quiero [descansar] en casa.
+id | beristirahat | Hari ini saya ingin [beristirahat] di rumah.
+vi | nghỉ ngơi | Hôm nay tôi muốn [nghỉ] ở nhà.
+
+@ en | drive | 여행·교통
+ex | I [drive] a car every day.
+ko | 운전하다 | 저는 매일 차를 [운전해요].
+ja | 運転する | 私は毎日車を[運転します]。
+zh | 开车 | 我每天[开]车。
+es | conducir | [Conduzco] todos los días.
+id | menyetir | Saya [menyetir] mobil setiap hari.
+vi | lái xe | Ngày nào tôi cũng [lái] ô tô.
+
+@ en | cook | 음식
+ex | I [cook] dinner.
+ko | 요리하다 | 저는 저녁을 [요리해요].
+ja | 料理する | 私は夕食を[料理します]。
+zh | 做饭 | 我[做]晚饭。
+es | cocinar | [Cocino] la cena.
+id | memasak | Saya [memasak] makan malam.
+vi | nấu ăn | Tôi [nấu] bữa tối.
+
+@ en | clean | 건강
+ex | I [clean] my room on weekends.
+ko | 청소하다 | 주말에 방을 [청소해요].
+ja | 掃除する | 週末に部屋を[掃除します]。
+zh | 打扫 | 周末我[打扫]房间。
+es | limpiar | [Limpio] mi habitación los fines de semana.
+id | membersihkan | Saya [membersihkan] kamar tiap akhir pekan.
+vi | dọn dẹp | Cuối tuần tôi [dọn] phòng.
+
+@ en | send | 회사·공부
+ex | I [sent] a message to my friend.
+ko | 보내다 | 친구에게 메시지를 [보냈어요].
+ja | 送る | 友達にメッセージを[送りました]。
+zh | 发送, 寄 | 我给朋友[发]了消息。
+es | enviar | Le [envié] un mensaje a mi amigo.
+id | mengirim | Saya [mengirim] pesan ke teman.
+vi | gửi | Tôi đã [gửi] tin nhắn cho bạn.
+
+@ en | receive | 기본 동사·형용사
+ex | I [received] a gift today.
+ko | 받다 | 오늘 선물을 [받았어요].
+ja | 受け取る | 今日プレゼントを[受け取りました]。
+zh | 收到 | 我今天[收到]了一份礼物。
+es | recibir | Hoy [recibí] un regalo.
+id | menerima | Hari ini saya [menerima] hadiah.
+vi | nhận được | Hôm nay tôi [nhận] được quà.
+
+@ en | change | 일상·약속
+ex | I [changed] my plan.
+ko | 바꾸다 | 계획을 [바꿨어요].
+ja | 変える | 計画を[変えました]。
+zh | 改变 | 我[改]了计划。
+es | cambiar de | [Cambié] de plan.
+id | mengubah | Saya [mengubah] rencana.
+vi | thay đổi | Tôi đã [đổi] kế hoạch.
+
+@ en | choose | 감정·생각
+ex | I [choose] the one I like.
+ko | 고르다 | 마음에 드는 것을 [골라요].
+ja | 選ぶ | 気に入ったものを[選びます]。
+zh | 挑选 | 我[挑]喜欢的那个。
+es | elegir | [Elijo] el que me gusta.
+id | memilih | Saya [memilih] yang saya suka.
+vi | chọn | Tôi [chọn] cái mình thích.
+
+@ en | make | 음식
+ex | I [make] a cake.
+ko | 만들다 | 저는 케이크를 [만들어요].
+ja | 作る | 私はケーキを[作ります]。
+zh | 做, 制作 | 我[做]蛋糕。
+es | hacer, preparar | [Hago] un pastel.
+id | membuat | Saya [membuat] kue.
+vi | làm (ra) | Tôi [làm] bánh kem.
+
+@ en | fix | 회사·공부
+ex | I [fixed] the watch.
+ko | 고치다 | 시계를 [고쳤어요].
+ja | 直す | 時計を[直しました]。
+zh | 修好 | 我把表[修好]了。
+es | arreglar | [Arreglé] el reloj.
+id | membetulkan | Saya [membetulkan] jam itu.
+vi | sửa lại | Tôi đã [sửa] đồng hồ.
+
+@ en | put | 기본 동사·형용사
+ex | Please [put] the bag here.
+ko | 놓다 | 가방을 여기에 [놓으세요].
+ja | 置く | かばんをここに[置いて]ください。
+zh | 放 | 请把包[放]在这里。
+es | poner | [Ponga] la bolsa aquí.
+id | meletakkan | Silakan [letakkan] tas di sini.
+vi | đặt, để | Hãy [để] túi ở đây.
+
+@ en | carry | 기본 동사·형용사
+ex | Please [carry] this box.
+ko | 들다 | 이 상자를 [들어] 주세요.
+ja | 運ぶ | この箱を[運んで]ください。
+zh | 搬, 拿 | 请帮我[搬]这个箱子。
+es | llevar, transportar | Por favor, [lleva] esta caja.
+id | membawa | Tolong [bawakan] kotak ini.
+vi | bê, xách | Làm ơn [bê] cái thùng này.
+
+@ en | throw | 기본 동사·형용사
+ex | I [throw] the ball.
+ko | 던지다 | 공을 [던져요].
+ja | 投げる | ボールを[投げます]。
+zh | 扔 | 我[扔]球。
+es | lanzar | [Lanzo] la pelota.
+id | melempar | Saya [melempar] bola.
+vi | ném | Tôi [ném] bóng.

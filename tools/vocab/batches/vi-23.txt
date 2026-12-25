@@ -1,0 +1,224 @@
+@ vi | của | 자주 쓰는 표현
+ex | Quyển vở này [của] ai?
+en | of, belonging to | [Whose] is this notebook?
+ko | ~의, ~것 | 이 공책은 누구 [거]예요?
+ja | 〜の | このノートは誰[の]ですか。
+zh | 的 | 这个本子是谁[的]？
+es | de | ¿[De] quién es este cuaderno?
+id | milik | Buku tulis ini [punya] siapa?
+
+@ vi | ở | 장소
+ex | Tôi [ở] quận Ba Đình.
+en | to live at, in | I [live] in Ba Dinh district.
+ko | 살다, ~에서 | 저는 바딘 구에 [살아요].
+ja | 住む、〜にいる | 私はバーディン区に[住んで]います。
+zh | 住，在 | 我[住]在巴亭郡。
+es | vivir en, estar en | [Vivo] en el distrito de Ba Dinh.
+id | tinggal, berada di | Saya [tinggal] di distrik Ba Dinh.
+
+@ vi | sống | 일상·약속
+ex | Ông bà tôi [sống] rất vui vẻ.
+en | to live | My grandparents [live] very happily.
+ko | 살아가다, 생활하다 | 우리 조부모님은 아주 즐겁게 [사세요].
+ja | 生きる、暮らす | 祖父母はとても楽しく[暮らして]います。
+zh | 生活，活 | 我爷爷奶奶[生活]得很开心。
+es | vivir (la vida) | Mis abuelos [viven] muy felices.
+id | hidup | Kakek nenek saya [hidup] dengan bahagia.
+
+@ vi | ra | 기본 동사·형용사
+ex | Anh [ra] ngoài hút chút gió đi.
+en | to go out | Go [out] and get some fresh air.
+ko | 나가다, 나오다 | [나가서] 바람 좀 쐬세요.
+ja | 出る | 外に[出て]風に当たってきてください。
+zh | 出 | 你[出]去吹吹风吧。
+es | salir | [Sal] a tomar un poco el aire.
+id | keluar | [Keluar] sana cari angin.
+
+@ vi | vào | 기본 동사·형용사
+ex | Mời bác [vào] nhà ạ.
+en | to enter | Please [come in].
+ko | 들어가다, 들어오다 | 어서 [들어오세요].
+ja | 入る | どうぞお[入り]ください。
+zh | 进 | 伯伯，请[进]屋。
+es | entrar, pasar | [Pase], por favor.
+id | masuk | Silakan [masuk], Pak.
+
+@ vi | lên | 기본 동사·형용사
+ex | Mình [lên] tầng ba nhé.
+en | to go up | Let's [go up] to the third floor.
+ko | 올라가다 | 3층으로 [올라가요].
+ja | 上がる、上る | 三階に[上がりましょう]。
+zh | 上 | 我们[上]三楼吧。
+es | subir (arriba) | [Subamos] a la tercera planta.
+id | naik ke atas | Ayo [naik] ke lantai tiga.
+
+@ vi | xuống | 기본 동사·형용사
+ex | Đến bến sau tôi [xuống].
+en | to get down, get off | I'm [getting off] at the next stop.
+ko | 내려가다, 내리다 | 다음 정류장에서 [내려요].
+ja | 降りる、下りる | 次の停留所で[降り]ます。
+zh | 下（车） | 我下一站[下]车。
+es | bajar | Me [bajo] en la próxima parada.
+id | turun | Saya [turun] di halte berikutnya.
+
+@ vi | qua | 기본 동사·형용사
+ex | Tối [qua] nhà mình ăn cơm nhé.
+en | to come over, to cross | [Come over] for dinner tonight.
+ko | 건너가다, 들르다 | 저녁에 우리 집에 [건너와서] 밥 먹어요.
+ja | 渡る、寄る | 晩ご飯を食べに[寄って]ください。
+zh | 过（来） | 晚上[过]来我家吃饭吧。
+es | pasarse, cruzar | [Pásate] por casa a cenar esta noche.
+id | mampir, menyeberang | Nanti malam [mampir] makan di rumah, ya.
+
+@ vi | làm ơn | 자주 쓰는 표현
+ex | [Làm ơn] chỉ đường giúp tôi.
+en | please (asking a favor) | [Please] show me the way.
+ko | 부디, 실례지만 부탁해요 | [실례지만] 길 좀 알려 주세요.
+ja | お願いですから | [すみませんが]道を教えてください。
+zh | 劳驾 | [劳驾]，帮我指一下路。
+es | haga el favor | [Por favor], indíqueme el camino.
+id | tolong | [Tolong] tunjukkan jalannya.
+
+@ vi | không sao | 자주 쓰는 표현
+ex | [Không sao], tôi chờ được.
+en | it's okay, no problem | [It's okay], I can wait.
+ko | 괜찮아요 | [괜찮아요], 기다릴 수 있어요.
+ja | 大丈夫、構わない | [大丈夫]です、待てますよ。
+zh | 没事 | [没事]，我可以等。
+es | no pasa nada | [No pasa nada], puedo esperar.
+id | tidak apa-apa | [Tidak apa-apa], saya bisa menunggu.
+
+@ vi | không có gì | 자주 쓰는 표현
+ex | [Không có gì], chuyện nhỏ mà.
+en | you're welcome | [You're welcome]; it was nothing.
+ko | 천만에요, 별거 아니에요 | [별말씀을요], 작은 일인걸요.
+ja | どういたしまして | [どういたしまして]、大したことじゃないです。
+zh | 不客气 | [不客气]，小事一桩。
+es | de nada | [De nada], no ha sido nada.
+id | sama-sama | [Sama-sama], cuma hal kecil.
+
+@ vi | hẹn gặp lại | 자주 쓰는 표현
+ex | Cảm ơn quý khách, [hẹn gặp lại].
+en | see you again | Thank you, and [see you again].
+ko | 또 만나요, 또 오세요 | 감사합니다, 손님. [또 오세요].
+ja | またお会いしましょう | ありがとうございました。[またのお越しを]。
+zh | 下次见 | 谢谢光临，[欢迎下次再来]。
+es | hasta la próxima | Gracias, señores, [hasta la vista].
+id | sampai jumpa | Terima kasih, [sampai jumpa lagi].
+
+@ vi | được chứ | 자주 쓰는 표현
+ex | Tôi ngồi đây [được chứ]?
+en | is that all right? | I'll sit here, [all right]?
+ko | 괜찮죠? | 여기 앉아도 [괜찮죠]?
+ja | いいですよね | ここに座っても[いいですか]？
+zh | 行吧，可以吧 | 我坐这儿[可以吧]？
+es | ¿vale? | Me siento aquí, ¿[vale]?
+id | boleh, kan? | Saya duduk di sini, [boleh, kan]?
+
+@ vi | chúc mừng | 자주 쓰는 표현
+ex | [Chúc mừng] bạn đã đỗ đại học!
+en | congratulations | [Congratulations] on getting into college!
+ko | 축하해요 | 대학 합격 [축하해요]!
+ja | おめでとう | 大学合格[おめでとう]ございます！
+zh | 恭喜 | [恭喜]你考上大学！
+es | enhorabuena | ¡[Enhorabuena] por entrar en la universidad!
+id | selamat (ucapan) | [Selamat] sudah diterima kuliah!
+
+@ vi | thôi | 자주 쓰는 표현
+ex | Muộn rồi, về [thôi].
+en | let's (just), that's all | It's late; [let's] head home.
+ko | 이제 ~자, 그만 | 늦었으니 [이제] 가요.
+ja | さあ〜しよう | 遅いから[もう]帰りましょう。
+zh | 吧，算了 | 不早了，回去[吧]。
+es | venga, ya | Es tarde, [venga], vámonos.
+id | yuk, saja | Sudah malam, pulang [yuk].
+
+@ vi | nhé | 자주 쓰는 표현
+ex | Đi đường cẩn thận [nhé].
+en | okay? (softening particle) | Take care on the way, [okay]?
+ko | ~해요(부드러운 끝말) | 조심해서 가[요].
+ja | 〜ね | 気をつけて帰ってください[ね]。
+zh | 哦，啊（语气） | 路上小心[哦]。
+es | ¿eh? (partícula amable) | Ve con cuidado, ¿[eh]?
+id | ya (partikel) | Hati-hati di jalan, [ya].
+
+@ vi | à | 자주 쓰는 표현
+ex | Anh mới đến [à]?
+en | oh, are you? (question particle) | [Oh], did you just arrive?
+ko | ~예요? (확인) | 방금 온 거[예요]?
+ja | 〜の？ | 今来たところな[の]ですか。
+zh | 啊（疑问语气） | 你刚到[啊]？
+es | ¿ah, sí? (partícula) | [Ah], ¿acabas de llegar?
+id | toh (partikel tanya) | Baru datang [toh]?
+
+@ vi | ơi | 자주 쓰는 표현
+ex | Em [ơi], cho chị tính tiền.
+en | hey (calling someone) | [Excuse me], can I get the bill?
+ko | 저기요(부르는 말) | [저기요], 계산할게요.
+ja | ねえ、すみません（呼びかけ） | [すみません]、お会計お願いします。
+zh | 喂，哎（叫人） | [哎]，服务员，结账。
+es | oye, perdona (para llamar) | [Perdona], ¿me cobras?
+id | hai, mas/mbak (panggilan) | [Mbak], saya mau bayar.
+
+@ vi | ạ | 자주 쓰는 표현
+ex | Cháu chào ông [ạ].
+en | (polite ending) | Good morning, [sir].
+ko | ~요/습니다(공손한 끝말) | 할아버지, 안녕하세[요].
+ja | 〜です（丁寧な語尾） | おじいさん、お元気[です]か。
+zh | （敬语语气词） | 爷爷[您]好。
+es | (final de cortesía) | Buenos días, [señor].
+id | (akhiran sopan) | Selamat pagi, [Kek].
+
+@ vi | ừ | 자주 쓰는 표현
+ex | [Ừ], để tao xem.
+en | yeah (casual) | [Yeah], let me see.
+ko | 응 | [응], 제가 볼게요.
+ja | うん | [うん]、見てみます。
+zh | 嗯 | [嗯]，我看看。
+es | ajá | [Ajá], a ver.
+id | iya, he-eh | [Iya], coba aku lihat.
+
+@ vi | ôi | 감정·생각
+ex | [Ôi], cảnh đẹp quá!
+en | oh, wow | [Wow], what a view!
+ko | 와, 어머 | [와], 경치 정말 좋아요!
+ja | わあ | [わあ]、いい景色ですね！
+zh | 哇，哎呀 | [哇]，风景真美！
+es | ¡oh!, ¡hala! | ¡[Hala], qué vista!
+id | wah | [Wah], pemandangannya indah!
+
+@ vi | chào | 자주 쓰는 표현
+ex | Con [chào] bác đi.
+en | to greet | [Say hello] to the gentleman, dear.
+ko | 인사하다 | 아저씨께 [인사해야죠].
+ja | 挨拶する | おじさんに[ご挨拶し]てください。
+zh | 打招呼，问好 | 快向伯伯[问好]。
+es | saludar | [Saluda] al señor, anda.
+id | memberi salam | Ayo [beri salam] ke Pakde.
+
+@ vi | khoảng | 시간·약속
+ex | Đi mất [khoảng] hai tiếng.
+en | about, approximately | It takes [about] two hours.
+ko | 약, ~쯤 | 두 시간[쯤] 걸려요.
+ja | 約、〜くらい | 二時間[くらい]かかります。
+zh | 大约 | 路上要[大约]两个小时。
+es | aproximadamente | Se tarda [unas] dos horas.
+id | kira-kira | Perjalanannya [sekitar] dua jam.
+
+@ vi | tiếng | 시간·약속
+ex | Phòng này thuê mỗi [tiếng] một trăm nghìn.
+en | hour (duration), sound | The room costs a hundred thousand an [hour].
+ko | 시간(동안), 소리 | 이 방은 한 [시간]에 10만 동이에요.
+ja | 時間（の長さ）、声 | この部屋は一[時間]十万ドンです。
+zh | 钟头，声音 | 这房间一个[钟头]十万盾。
+es | hora (duración), voz | La sala cuesta cien mil la [hora].
+id | jam (durasi), suara | Sewa ruang ini seratus ribu per [jam].
+
+@ vi | cái gì đó | 자주 쓰는 표현
+ex | Tôi muốn ăn [cái gì đó] nóng.
+en | something | I want to eat [something] hot.
+ko | 뭔가 | [뭔가] 따뜻한 걸 먹고 싶어요.
+ja | 何か | [何か]温かいものが食べたいです。
+zh | 某样东西，点儿什么 | 我想吃[点儿]热的。
+es | algo | Quiero comer [algo] caliente.
+id | sesuatu | Saya ingin makan [sesuatu] yang hangat.

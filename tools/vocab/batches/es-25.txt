@@ -1,0 +1,224 @@
+@ es | hola | 자주 쓰는 표현
+ex | ¡[Hola]! ¿Cómo estás?
+en | hello | [Hi]! How are you?
+ko | 안녕, 안녕하세요 | [안녕하세요]! 잘 지내요?
+ja | こんにちは | [こんにちは]！元気ですか。
+zh | 你好 | [你好]！最近怎么样？
+id | halo | [Halo]! Apa kabar?
+vi | xin chào | [Chào]! Bạn khỏe không?
+
+@ es | adiós | 자주 쓰는 표현
+ex | [Adiós], hasta la semana que viene.
+en | goodbye | [Goodbye], see you next week.
+ko | 안녕히 (헤어질 때) | [잘 가요], 다음 주에 봐요.
+ja | さようなら | [さようなら]、また来週。
+zh | 再见 | [再见]，下周见。
+id | selamat tinggal | [Dadah], sampai minggu depan.
+vi | tạm biệt | [Tạm biệt], tuần sau gặp.
+
+@ es | gracias | 자주 쓰는 표현
+ex | Muchas [gracias] por todo.
+en | thank you | [Thank you] so much for everything.
+ko | 고맙습니다 | 여러모로 정말 [고마워요].
+ja | ありがとう | いろいろ本当に[ありがとうございます]。
+zh | 谢谢 | 非常[感谢]你的一切帮助。
+id | terima kasih | [Terima kasih] banyak atas semuanya.
+vi | cảm ơn | [Cảm ơn] bạn rất nhiều vì tất cả.
+
+@ es | de nada | 자주 쓰는 표현
+ex | [De nada], ha sido un placer.
+en | you're welcome | [You're welcome], it was a pleasure.
+ko | 천만에요 | [별말씀을요], 저도 좋았어요.
+ja | どういたしまして | [どういたしまして]、喜んで。
+zh | 不客气 | [不客气]，很乐意。
+id | sama-sama | [Sama-sama], dengan senang hati.
+vi | không có chi | [Không có gì], rất hân hạnh.
+
+@ es | por favor | 자주 쓰는 표현
+ex | La cuenta, [por favor].
+en | please | The bill, [please].
+ko | 부탁합니다 | 계산서 [부탁해요].
+ja | お願いします | お会計を[お願いします]。
+zh | 请，麻烦 | [麻烦]结一下账。
+id | tolong | [Tolong] minta tagihannya.
+vi | làm ơn | [Làm ơn] tính tiền.
+
+@ es | perdón | 자주 쓰는 표현
+ex | [Perdón], ¿puede repetirlo?
+en | excuse me, pardon | [Excuse me], could you repeat that?
+ko | 실례합니다 | [저기요], 다시 말해 주실래요?
+ja | すみません | [すみません]、もう一度お願いします。
+zh | 不好意思 | [不好意思]，能再说一遍吗？
+id | permisi | [Permisi], bisa diulang?
+vi | xin lỗi (hỏi lại) | [Xin lỗi], bạn nhắc lại được không?
+
+@ es | lo siento | 자주 쓰는 표현
+ex | [Lo siento], ha sido culpa mía.
+en | I'm sorry | [I'm sorry], it was my fault.
+ko | 미안합니다 | [미안해요], 제 잘못이에요.
+ja | ごめんなさい | [ごめんなさい]、私のせいです。
+zh | 对不起 | [对不起]，是我的错。
+id | maaf | [Maaf], itu salah saya.
+vi | mình xin lỗi | [Mình xin lỗi], là lỗi của mình.
+
+@ es | buenos días | 자주 쓰는 표현
+ex | [Buenos días], ¿qué tal ha dormido?
+en | good morning | [Good morning], did you sleep well?
+ko | 좋은 아침 | [좋은 아침]이에요, 잘 주무셨어요?
+ja | おはようございます | [おはようございます]、よく眠れましたか。
+zh | 早上好 | [早上好]，睡得好吗？
+id | selamat pagi | [Selamat pagi], tidurnya nyenyak?
+vi | chào buổi sáng | [Chào buổi sáng], bạn ngủ ngon không?
+
+@ es | buenas noches | 자주 쓰는 표현
+ex | [Buenas noches], que descanses.
+en | good night | [Good night], sleep well.
+ko | 잘 자요 | [안녕히 주무세요], 푹 쉬세요.
+ja | おやすみなさい | [おやすみなさい]、ゆっくり休んでください。
+zh | 晚安 | [晚安]，好好休息。
+id | selamat malam | [Selamat malam], istirahat ya.
+vi | chúc ngủ ngon | [Chúc ngủ ngon] nhé.
+
+@ es | hasta luego | 자주 쓰는 표현
+ex | Me voy, [hasta luego].
+en | see you later | I'm off, [see you later].
+ko | 나중에 봐요 | 저 갈게요, [나중에 봐요].
+ja | またね | 行きますね、[また後で]。
+zh | 回头见 | 我走了，[回头见]。
+id | sampai nanti | Saya pergi dulu, [sampai nanti].
+vi | hẹn gặp lại | Mình đi đây, [hẹn gặp lại].
+
+@ es | sí | 자주 쓰는 표현
+ex | [Sí], tengo una reserva.
+en | yes | [Yes], I have a reservation.
+ko | 네 | [네], 예약했어요.
+ja | はい | [はい]、予約しています。
+zh | 是的，对 | [对]，我订过了。
+id | ya | [Ya], saya sudah reservasi.
+vi | vâng, có | [Vâng], tôi có đặt trước.
+
+@ es | no | 자주 쓰는 표현
+ex | [No], gracias, estoy lleno.
+en | no | [No], thank you, I'm full.
+ko | 아니요 | [아니요], 괜찮아요, 배불러요.
+ja | いいえ | [いいえ]、結構です。お腹いっぱいです。
+zh | 不 | [不]了，谢谢，我饱了。
+id | tidak | [Tidak], terima kasih, saya kenyang.
+vi | không | [Không], cảm ơn, mình no rồi.
+
+@ es | vale | 자주 쓰는 표현
+ex | [Vale], quedamos a las cinco.
+en | okay | [Okay], let's meet at five.
+ko | 좋아, 알았어요 | [알았어요], 다섯 시에 만나요.
+ja | いいよ、分かった | [分かりました]、五時に会いましょう。
+zh | 好的 | [好的]，我们五点见。
+id | oke | [Oke], kita ketemu jam lima.
+vi | được rồi | [Được rồi], năm giờ gặp nhé.
+
+@ es | claro | 자주 쓰는 표현
+ex | [Claro], pasa sin problema.
+en | sure | [Sure], come right in.
+ko | 그럼, 물론 | [그럼], 편하게 들어오세요.
+ja | もちろん | [もちろん]、どうぞ入ってください。
+zh | 当然 | [当然]，请进吧。
+id | tentu | [Tentu], silakan masuk.
+vi | tất nhiên | [Được chứ], cứ vào đi.
+
+@ es | genial | 자주 쓰는 표현
+ex | ¡[Genial]! Nos vemos el sábado.
+en | great | [Great]! See you on Saturday.
+ko | 아주 좋다, 잘됐다 | [잘됐네요]! 토요일에 만나요.
+ja | 最高、いいね | [いいですね]！土曜日に会いましょう。
+zh | 太好了 | [太好了]！周六见。
+id | asyik, keren | [Asyik]! Sampai ketemu hari Sabtu.
+vi | tuyệt quá | [Tuyệt quá]! Thứ Bảy gặp nhé.
+
+@ es | encantado | 자주 쓰는 표현
+ex | [Encantado] de conocerle.
+en | pleased to meet you | [Pleased] to meet you.
+ko | 반갑습니다 | 만나서 [반갑습니다].
+ja | はじめまして、うれしく思う | お会いできて[光栄です]。
+zh | 很高兴认识 | [很高兴]认识您。
+id | senang berkenalan | [Senang] berkenalan dengan Anda.
+vi | rất hân hạnh | [Rất vui] được gặp anh.
+
+@ es | bienvenido | 자주 쓰는 표현
+ex | [Bienvenido] a nuestra casa.
+en | welcome | [Welcome] to our home.
+ko | 환영합니다 | 우리 집에 온 걸 [환영해요].
+ja | ようこそ | 我が家へ[ようこそ]。
+zh | 欢迎 | [欢迎]来我们家。
+id | selamat datang | [Selamat datang] di rumah kami.
+vi | chào mừng | [Chào mừng] đến nhà chúng mình.
+
+@ es | felicidades | 자주 쓰는 표현
+ex | ¡[Felicidades] por tu nuevo trabajo!
+en | congratulations | [Congratulations] on your new job!
+ko | 축하해요 | 새 직장 [축하해요]!
+ja | おめでとう | 就職[おめでとうございます]！
+zh | 恭喜 | [恭喜]你找到新工作！
+id | selamat (ucapan) | [Selamat] atas pekerjaan barumu!
+vi | chúc mừng nhé | [Chúc mừng] bạn có việc mới!
+
+@ es | buen provecho | 음식
+ex | La comida está lista, [buen provecho].
+en | enjoy your meal | The food is ready, [enjoy your meal].
+ko | 맛있게 드세요 | 음식 나왔어요, [맛있게 드세요].
+ja | 召し上がれ | ご飯ができました、[どうぞ召し上がれ]。
+zh | 请慢用 | 饭好了，[请慢用]。
+id | selamat makan | Makanannya siap, [selamat makan].
+vi | chúc ngon miệng | Cơm xong rồi, [chúc ngon miệng].
+
+@ es | no pasa nada | 자주 쓰는 표현
+ex | Tranquilo, [no pasa nada].
+en | it's all right | Don't worry, [it's all right].
+ko | 괜찮아요 | 걱정 마세요, [괜찮아요].
+ja | 大丈夫 | 心配しないでください、[大丈夫です]。
+zh | 没关系 | 别担心，[没事的]。
+id | tidak apa-apa | Tenang, [tidak apa-apa].
+vi | không sao đâu | Yên tâm, [không sao đâu].
+
+@ es | en serio | 자주 쓰는 표현
+ex | ¿Lo dices [en serio]?
+en | seriously | Are you [serious]?
+ko | 진심으로 | 그거 [진심]이에요?
+ja | 本気で | それ、[本気で]言ってるんですか。
+zh | 认真地 | 你这话是[认真]的吗？
+id | serius | Kamu [serius]?
+vi | nghiêm túc | Bạn nói [thật] à?
+
+@ es | ojalá | 감정·생각
+ex | [Ojalá] mañana haga buen tiempo.
+en | I hope, hopefully | [I hope] the weather is nice tomorrow.
+ko | …면 좋겠다 | 내일 날씨가 좋[았으면 좋겠어요].
+ja | 〜だといいな | 明日は晴れる[といいですね]。
+zh | 但愿 | [但愿]明天天气好。
+id | semoga | [Semoga] besok cuacanya bagus.
+vi | mong sao | [Mong] mai trời đẹp.
+
+@ es | con permiso | 자주 쓰는 표현
+ex | [Con permiso], voy a pasar.
+en | excuse me (passing by) | [Excuse me], I'm coming through.
+ko | 잠시만요 (지나갈 때) | [잠시만요], 지나갈게요.
+ja | 失礼します | [失礼します]、通ります。
+zh | 借过 | [借过]一下。
+id | numpang lewat | [Permisi], saya mau lewat.
+vi | xin phép | [Xin phép] cho mình đi qua.
+
+@ es | buen viaje | 여행·교통
+ex | [Buen viaje] y escríbeme.
+en | have a good trip | [Have a good trip] and write to me.
+ko | 잘 다녀오세요 | [잘 다녀오세요], 연락하세요.
+ja | よい旅を | [よい旅を]。連絡してくださいね。
+zh | 一路顺风 | [一路顺风]，记得联系我。
+id | selamat jalan | [Selamat jalan], kabari saya ya.
+vi | thượng lộ bình an | [Đi vui vẻ] nhé, nhớ nhắn mình.
+
+@ es | qué tal | 자주 쓰는 표현
+ex | ¿[Qué tal] el fin de semana?
+en | how is, how was | [How was] your weekend?
+ko | 어때 | 주말 [어땠어요]?
+ja | どうだった | 週末は[どうでした]か。
+zh | 怎么样 | 周末过得[怎么样]？
+id | bagaimana kabarnya | [Gimana] akhir pekanmu?
+vi | thế nào | Cuối tuần của bạn [thế nào]?

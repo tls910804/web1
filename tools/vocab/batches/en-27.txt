@@ -1,0 +1,224 @@
+@ en | fridge | 음식
+ex | The milk is in the [fridge].
+ko | 냉장고 | 우유는 [냉장고]에 있어요.
+ja | 冷蔵庫 | 牛乳は[冷蔵庫]にあります。
+zh | 冰箱 | 牛奶在[冰箱]里。
+es | nevera | La leche está en la [nevera].
+id | kulkas | Susunya ada di [kulkas].
+vi | tủ lạnh | Sữa ở trong [tủ lạnh].
+
+@ en | bread | 음식
+ex | I bought fresh [bread].
+ko | 빵 | 갓 구운 [빵]을 샀어요.
+ja | パン | 焼きたての[パン]を買いました。
+zh | 面包 | 我买了新鲜[面包]。
+es | pan | Compré [pan] recién hecho.
+id | roti | Saya membeli [roti] segar.
+vi | bánh mì | Mình mua [bánh mì] mới ra lò.
+
+@ en | rice | 음식
+ex | Would you like more [rice]?
+ko | 밥, 쌀 | [밥] 더 드실래요?
+ja | ご飯, 米 | [ご飯]のおかわりはいかがですか。
+zh | 米饭 | 再来点[米饭]吗？
+es | arroz | ¿Quieres más [arroz]?
+id | nasi | Mau tambah [nasi]?
+vi | cơm | Bạn ăn thêm [cơm] không?
+
+@ en | meat | 음식
+ex | I don't eat much [meat].
+ko | 고기 | 저는 [고기]를 많이 안 먹어요.
+ja | 肉 | [肉]はあまり食べません。
+zh | 肉 | 我不怎么吃[肉]。
+es | carne | No como mucha [carne].
+id | daging | Saya tidak banyak makan [daging].
+vi | thịt | Mình không ăn [thịt] nhiều.
+
+@ en | vegetable | 음식
+ex | Eat your [vegetables].
+ko | 채소 | [채소] 먹어야지요.
+ja | 野菜 | [野菜]も食べなさい。
+zh | 蔬菜 | 多吃点[蔬菜]。
+es | verdura | Cómete las [verduras].
+id | sayur | Makan [sayurmu].
+vi | rau | Ăn [rau] đi.
+
+@ en | fruit | 음식
+ex | I have [fruit] for breakfast.
+ko | 과일 | 저는 아침으로 [과일]을 먹어요.
+ja | 果物 | 朝食に[果物]を食べます。
+zh | 水果 | 我早餐吃[水果]。
+es | fruta | Desayuno [fruta].
+id | buah | Saya sarapan [buah].
+vi | trái cây | Bữa sáng mình ăn [trái cây].
+
+@ en | egg | 음식
+ex | How do you want your [egg]?
+ko | 달걀 | [달걀]은 어떻게 해 드릴까요?
+ja | 卵 | [卵]はどう調理しますか。
+zh | 鸡蛋 | [鸡蛋]你想怎么做？
+es | huevo | ¿Cómo quieres el [huevo]?
+id | telur | [Telurnya] mau dimasak bagaimana?
+vi | trứng | Bạn muốn [trứng] làm thế nào?
+
+@ en | salt | 음식
+ex | This needs a bit more [salt].
+ko | 소금 | [소금]을 조금 더 넣어야겠어요.
+ja | 塩 | もう少し[塩]が必要です。
+zh | 盐 | 还得再加点[盐]。
+es | sal | Le falta un poco de [sal].
+id | garam | Ini perlu sedikit [garam] lagi.
+vi | muối | Món này cần thêm chút [muối].
+
+@ en | sweet | 음식
+ex | This cake is too [sweet].
+ko | 달콤한, 단 | 이 케이크는 너무 [달아요].
+ja | 甘い | このケーキは[甘]すぎます。
+zh | 甜 | 这个蛋糕太[甜]了。
+es | dulce | Esta tarta está demasiado [dulce].
+id | manis | Kue ini terlalu [manis].
+vi | ngọt | Bánh này [ngọt] quá.
+
+@ en | salty | 음식
+ex | The soup is a little [salty].
+ko | 짠 | 국이 좀 [짜요].
+ja | しょっぱい | スープが少し[しょっぱい]です。
+zh | 咸 | 汤有点[咸]。
+es | salado | La sopa está un poco [salada].
+id | asin | Supnya agak [asin].
+vi | mặn | Canh hơi [mặn].
+
+@ en | sour | 음식
+ex | These oranges are really [sour].
+ko | 신 | 이 오렌지는 정말 [셔요].
+ja | 酸っぱい | このオレンジは本当に[酸っぱい]です。
+zh | 酸 | 这些橙子真[酸]。
+es | ácido | Estas naranjas están muy [ácidas].
+id | asam | Jeruk ini [asam] sekali.
+vi | chua | Cam này [chua] thật.
+
+@ en | bitter | 음식
+ex | Black coffee tastes [bitter].
+ko | 쓴 | 블랙커피는 [써요].
+ja | 苦い | ブラックコーヒーは[苦い]です。
+zh | 苦 | 黑咖啡很[苦]。
+es | amargo | El café solo sabe [amargo].
+id | pahit | Kopi hitam rasanya [pahit].
+vi | đắng | Cà phê đen có vị [đắng].
+
+@ en | snack | 음식
+ex | Let's get a [snack] first.
+ko | 간식 | 먼저 [간식] 좀 먹어요.
+ja | おやつ, 軽食 | 先に[おやつ]を食べましょう。
+zh | 零食, 小吃 | 我们先吃点[零食]吧。
+es | tentempié | Vamos a tomar un [tentempié] primero.
+id | camilan | Ayo beli [camilan] dulu.
+vi | đồ ăn vặt | Mình ăn [đồ ăn vặt] trước đã.
+
+@ en | meal | 음식
+ex | Thank you for the lovely [meal].
+ko | 식사 | 맛있는 [식사] 고마워요.
+ja | 食事 | 素敵な[食事]をありがとう。
+zh | 一顿饭 | 谢谢你这顿丰盛的[饭]。
+es | comida | Gracias por la [comida], estaba riquísima.
+id | hidangan | Terima kasih atas [hidangannya].
+vi | bữa ăn | Cảm ơn vì [bữa ăn] ngon.
+
+@ en | taste | 음식
+ex | Can I [taste] the sauce?
+ko | 맛보다 | 소스 [맛봐도] 돼요?
+ja | 味見する | ソースを[味見して]もいいですか。
+zh | 尝 | 我能[尝]一下酱汁吗？
+es | probar | ¿Puedo [probar] la salsa?
+id | mencicipi | Boleh saya [cicipi] sausnya?
+vi | nếm | Mình [nếm] nước sốt được không?
+
+@ en | boil | 음식
+ex | [Boil] the eggs for ten minutes.
+ko | 삶다, 끓이다 | 달걀을 10분 [삶으세요].
+ja | ゆでる | 卵を10分[ゆでて]ください。
+zh | 煮 | 鸡蛋[煮]十分钟。
+es | hervir | [Hierve] los huevos diez minutos.
+id | merebus | [Rebus] telurnya sepuluh menit.
+vi | luộc | [Luộc] trứng mười phút.
+
+@ en | bake | 음식
+ex | We [bake] cookies every Christmas.
+ko | (오븐에) 굽다 | 우리는 크리스마스마다 쿠키를 [구워요].
+ja | (オーブンで)焼く | 毎年クリスマスにクッキーを[焼きます]。
+zh | 烤 | 每年圣诞节我们都[烤]饼干。
+es | hornear | [Horneamos] galletas cada Navidad.
+id | memanggang | Kami [memanggang] kue kering tiap Natal.
+vi | nướng bánh | Giáng sinh nào nhà mình cũng [nướng] bánh quy.
+
+@ en | fry | 음식
+ex | [Fry] the onions until soft.
+ko | 볶다, 튀기다 | 양파를 부드러워질 때까지 [볶으세요].
+ja | 炒める | 玉ねぎがしんなりするまで[炒めて]ください。
+zh | 炒, 煎 | 把洋葱[炒]软。
+es | freír | [Fríe] la cebolla hasta que esté blanda.
+id | menumis | [Tumis] bawang sampai layu.
+vi | chiên, xào | [Xào] hành cho mềm.
+
+@ en | peel | 음식
+ex | Can you [peel] the potatoes?
+ko | 껍질을 벗기다 | 감자 [껍질 좀 벗겨] 줄래요?
+ja | 皮をむく | じゃがいもの[皮をむいて]くれる？
+zh | 削皮, 剥皮 | 你能帮忙给土豆[削皮]吗？
+es | pelar | ¿Puedes [pelar] las patatas?
+id | mengupas | Bisa tolong [kupas] kentangnya?
+vi | gọt vỏ | Bạn [gọt vỏ] khoai giúp nhé?
+
+@ en | pour | 음식
+ex | Let me [pour] you some water.
+ko | 따르다, 붓다 | 물 [따라] 드릴게요.
+ja | 注ぐ | お水を[おつぎ]しますね。
+zh | 倒(水) | 我给你[倒]点水。
+es | servir (líquido) | Déjame [servirte] un poco de agua.
+id | menuangkan | Saya [tuangkan] air untukmu.
+vi | rót | Để mình [rót] nước cho bạn.
+
+@ en | bite | 음식
+ex | Do you want a [bite]?
+ko | 한 입 | [한 입] 먹을래요?
+ja | 一口 | [一口]食べますか。
+zh | 一口 | 要不要来[一口]？
+es | bocado | ¿Quieres un [bocado]?
+id | gigitan | Mau satu [gigitan]?
+vi | miếng cắn | Ăn thử một [miếng] không?
+
+@ en | chew | 건강
+ex | [Chew] your food slowly.
+ko | 씹다 | 음식은 천천히 [씹으세요].
+ja | かむ | 食べ物はゆっくり[かんで]ください。
+zh | 嚼 | 吃东西要细[嚼]慢咽。
+es | masticar | [Mastica] la comida despacio.
+id | mengunyah | [Kunyah] makananmu pelan-pelan.
+vi | nhai | [Nhai] chậm thôi.
+
+@ en | swallow | 건강
+ex | It hurts when I [swallow].
+ko | 삼키다 | [삼킬] 때 아파요.
+ja | 飲み込む | [飲み込む]と痛いです。
+zh | 吞咽 | 我一[咽]东西就疼。
+es | tragar | Me duele al [tragar].
+id | menelan | Sakit saat saya [menelan].
+vi | nuốt | Mình [nuốt] thì đau.
+
+@ en | cough | 건강
+ex | I've had a [cough] all week.
+ko | 기침 | 일주일 내내 [기침]이 나요.
+ja | せき | 一週間ずっと[せき]が出ます。
+zh | 咳嗽 | 我[咳嗽]了一个星期。
+es | tos | Llevo toda la semana con [tos].
+id | batuk | Saya [batuk] sepanjang minggu.
+vi | cơn ho | Cả tuần nay mình bị [ho].
+
+@ en | sneeze | 건강
+ex | Cover your mouth when you [sneeze].
+ko | 재채기하다 | [재채기할] 때는 입을 가리세요.
+ja | くしゃみをする | [くしゃみをする]ときは口を覆ってください。
+zh | 打喷嚏 | [打喷嚏]时要捂住嘴。
+es | estornudar | Tápate la boca al [estornudar].
+id | bersin | Tutup mulut saat [bersin].
+vi | hắt hơi | Che miệng khi [hắt hơi].

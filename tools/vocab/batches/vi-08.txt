@@ -1,0 +1,224 @@
+@ vi | xa | 여행·교통
+ex | Nhà tôi [xa] công ty lắm.
+en | far | My home is very [far] from work.
+ko | 멀다 | 우리 집은 회사에서 아주 [멀어요].
+ja | 遠い | 家は会社からとても[遠い]です。
+zh | 远 | 我家离公司很[远]。
+es | lejos | Mi casa está muy [lejos] del trabajo.
+id | jauh | Rumah saya [jauh] sekali dari kantor.
+
+@ vi | gần | 여행·교통
+ex | Bưu điện ở [gần] đây thôi.
+en | near, close | The post office is [near] here.
+ko | 가깝다 | 우체국은 여기서 [가까워요].
+ja | 近い | 郵便局はここから[近い]です。
+zh | 近 | 邮局就在[附近]。
+es | cerca | Correos está [cerca] de aquí.
+id | dekat | Kantor pos [dekat] dari sini.
+
+@ vi | trái | 여행·교통
+ex | Đến ngã tư thì rẽ [trái].
+en | left | Turn [left] at the crossroads.
+ko | 왼쪽 | 사거리에서 [왼쪽]으로 도세요.
+ja | 左 | 交差点で[左]に曲がってください。
+zh | 左 | 到十字路口往[左]拐。
+es | izquierda | En el cruce, gira a la [izquierda].
+id | kiri | Di perempatan belok [kiri].
+
+@ vi | phải không | 자주 쓰는 표현
+ex | Bạn là người Nhật, [phải không]?
+en | right? (tag question) | You're Japanese, [right]?
+ko | 맞죠?, 그렇죠? | 일본 분[이시죠]?
+ja | 〜ですよね | 日本の方[ですよね]？
+zh | 对吧 | 你是日本人，[对吧]？
+es | ¿verdad? | Eres japonés, ¿[verdad]?
+id | bukan? benar kan? | Kamu orang Jepang, [kan]?
+
+@ vi | rẽ | 여행·교통
+ex | Qua cầu rồi [rẽ] phải.
+en | to turn (direction) | Cross the bridge, then [turn] right.
+ko | (방향을) 꺾다, 돌다 | 다리를 건너서 오른쪽으로 [도세요].
+ja | 曲がる | 橋を渡ったら右に[曲がって]ください。
+zh | 拐弯 | 过了桥往右[拐]。
+es | girar, doblar | Pasa el puente y [gira] a la derecha.
+id | belok | Lewat jembatan lalu [belok] kanan.
+
+@ vi | thẳng | 여행·교통
+ex | Cứ đi [thẳng] khoảng trăm mét.
+en | straight | Keep going [straight] for about a hundred meters.
+ko | 곧장, 똑바로 | 100미터쯤 [쭉] 가세요.
+ja | まっすぐ | 百メートルほど[まっすぐ]行ってください。
+zh | 直（走） | 一直往前[直]走大约一百米。
+es | recto | Siga todo [recto] unos cien metros.
+id | lurus | Jalan [lurus] saja sekitar seratus meter.
+
+@ vi | dừng | 여행·교통
+ex | Anh [dừng] ở đây cho tôi.
+en | to stop | Please [stop] here for me.
+ko | 멈추다, 세우다 | 여기서 [세워] 주세요.
+ja | 止まる、止める | ここで[止めて]ください。
+zh | 停 | 请在这儿[停]一下。
+es | parar | [Pare] aquí, por favor.
+id | berhenti | Tolong [berhenti] di sini.
+
+@ vi | đi bộ | 건강
+ex | Ăn tối xong tôi hay [đi bộ].
+en | to walk | I often take a [walk] after dinner.
+ko | 걷다, 산책하다 | 저녁 먹고 자주 [걸어요].
+ja | 歩く、散歩する | 夕食後はよく[散歩し]ます。
+zh | 走路，散步 | 晚饭后我常去[散步]。
+es | caminar | Después de cenar suelo salir a [caminar].
+id | jalan kaki | Habis makan malam saya sering [jalan kaki].
+
+@ vi | bơi | 취미·일
+ex | Mùa hè tôi đi [bơi] mỗi tuần.
+en | to swim | In summer I go [swimming] every week.
+ko | 수영하다 | 여름엔 매주 [수영]하러 가요.
+ja | 泳ぐ | 夏は毎週[泳ぎ]に行きます。
+zh | 游泳 | 夏天我每周去[游泳]。
+es | nadar | En verano voy a [nadar] cada semana.
+id | berenang | Kalau musim panas saya [berenang] tiap minggu.
+
+@ vi | hát | 취미·일
+ex | Bạn tôi [hát] hay như ca sĩ.
+en | to sing | My friend [sings] like a pro.
+ko | 노래하다 | 내 친구는 가수처럼 [노래]를 잘해요.
+ja | 歌う | 友達は歌手のように上手に[歌い]ます。
+zh | 唱歌 | 我朋友[唱]得像歌手一样好。
+es | cantar | Mi amigo [canta] como un profesional.
+id | menyanyi | Teman saya [menyanyi] seperti penyanyi.
+
+@ vi | nhạc | 취미·일
+ex | Tôi vừa làm vừa nghe [nhạc].
+en | music | I listen to [music] while I work.
+ko | 음악 | 저는 [음악]을 들으면서 일해요.
+ja | 音楽 | [音楽]を聞きながら仕事をします。
+zh | 音乐 | 我一边工作一边听[音乐]。
+es | música | Trabajo escuchando [música].
+id | musik | Saya bekerja sambil dengar [musik].
+
+@ vi | phim | 취미·일
+ex | Tối nay có [phim] mới ở rạp.
+en | movie | There's a new [movie] at the theater tonight.
+ko | 영화 | 오늘 밤 극장에 새 [영화]가 있어요.
+ja | 映画 | 今晩、映画館で新しい[映画]があります。
+zh | 电影 | 今晚影院有新[电影]。
+es | película | Esta noche hay una [película] nueva en el cine.
+id | film | Malam ini ada [film] baru di bioskop.
+
+@ vi | ảnh | 취미·일
+ex | Chụp giúp tôi một tấm [ảnh] nhé.
+en | photo | Could you take a [photo] for me?
+ko | 사진 | [사진] 한 장 찍어 주세요.
+ja | 写真 | [写真]を一枚撮ってもらえますか。
+zh | 照片 | 帮我拍张[照片]吧。
+es | foto | ¿Me sacas una [foto]?
+id | foto | Tolong ambilkan satu [foto], ya.
+
+@ vi | du lịch | 여행·교통
+ex | Năm sau tôi muốn đi [du lịch] Nhật.
+en | travel, trip | Next year I want to [travel] to Japan.
+ko | 여행 | 내년엔 일본 [여행]을 가고 싶어요.
+ja | 旅行 | 来年は日本へ[旅行]に行きたいです。
+zh | 旅游 | 明年我想去日本[旅游]。
+es | viaje, turismo | El año que viene quiero ir de [viaje] a Japón.
+id | wisata, jalan-jalan | Tahun depan saya ingin [wisata] ke Jepang.
+
+@ vi | biển | 장소
+ex | Hè này cả nhà đi [biển].
+en | sea, beach | The family is going to the [beach] this summer.
+ko | 바다 | 이번 여름엔 온 가족이 [바다]에 가요.
+ja | 海 | この夏は家族で[海]へ行きます。
+zh | 海，海边 | 今年夏天全家去[海边]。
+es | mar, playa | Este verano vamos toda la familia a la [playa].
+id | laut, pantai | Musim panas ini sekeluarga ke [pantai].
+
+@ vi | núi | 장소
+ex | Trên [núi] không khí rất trong lành.
+en | mountain | The air is very fresh in the [mountains].
+ko | 산 | [산]에는 공기가 아주 맑아요.
+ja | 山 | [山]の上は空気がとてもきれいです。
+zh | 山 | [山]上空气很清新。
+es | montaña | En la [montaña] el aire es muy puro.
+id | gunung | Udara di [gunung] sangat segar.
+
+@ vi | sông | 장소
+ex | Cạnh làng có một con [sông] nhỏ.
+en | river | There's a small [river] beside the village.
+ko | 강 | 마을 옆에 작은 [강]이 있어요.
+ja | 川 | 村のそばに小さな[川]があります。
+zh | 河 | 村子旁边有一条小[河]。
+es | río | Junto al pueblo hay un [río] pequeño.
+id | sungai | Di samping desa ada [sungai] kecil.
+
+@ vi | thành phố | 장소
+ex | [Thành phố] này về đêm rất đẹp.
+en | city | This [city] is beautiful at night.
+ko | 도시 | 이 [도시]는 밤에 정말 예뻐요.
+ja | 都市、街 | この[街]は夜がとてもきれいです。
+zh | 城市 | 这座[城市]的夜景很美。
+es | ciudad | Esta [ciudad] es preciosa de noche.
+id | kota | [Kota] ini indah sekali di malam hari.
+
+@ vi | quê | 장소
+ex | Tết này bạn có về [quê] không?
+en | hometown | Are you going back to your [hometown] for Tet?
+ko | 고향, 시골 | 이번 설에 [고향]에 가요?
+ja | 故郷、田舎 | 今年のテトは[田舎]に帰りますか。
+zh | 老家 | 今年过年你回[老家]吗？
+es | pueblo natal | ¿Vuelves a tu [pueblo] por el Tet?
+id | kampung halaman | Tet ini kamu pulang [kampung]?
+
+@ vi | đây | 장소
+ex | Bạn ngồi ở [đây] nhé.
+en | here | Sit [here], okay?
+ko | 여기 | [여기] 앉아요.
+ja | ここ | [ここ]に座ってください。
+zh | 这里 | 你坐[这儿]吧。
+es | aquí | Siéntate [aquí].
+id | sini | Duduk di [sini], ya.
+
+@ vi | đó | 장소
+ex | Quán [đó] bán bún ngon lắm.
+en | that | [That] place sells great noodles.
+ko | 그, 저 | [그] 가게 분짜가 정말 맛있어요.
+ja | その、あの | [あの]店の麺はとてもおいしいです。
+zh | 那个 | [那]家店的米粉很好吃。
+es | ese, aquel | En [ese] local hacen unos fideos buenísimos.
+id | itu | Bihun di warung [itu] enak sekali.
+
+@ vi | này | 장소
+ex | Cái [này] để làm gì?
+en | this | What is [this] one for?
+ko | 이 (이것) | [이]건 어디에 써요?
+ja | この、これ | [これ]は何に使うんですか。
+zh | 这个 | [这]个是干什么用的？
+es | este | ¿Para qué sirve [esto]?
+id | ini | Yang [ini] untuk apa?
+
+@ vi | con mèo | 취미·일
+ex | [Con mèo] đang nằm trên ghế.
+en | cat | The [cat] is lying on the chair.
+ko | 고양이 | [고양이]가 의자 위에 누워 있어요.
+ja | 猫 | [猫]が椅子の上で寝ています。
+zh | 猫 | [小猫]正躺在椅子上。
+es | gato | El [gato] está tumbado en la silla.
+id | kucing | [Kucing]nya sedang berbaring di kursi.
+
+@ vi | con chó | 취미·일
+ex | [Con chó] nhà tôi rất khôn.
+en | dog | Our [dog] is very smart.
+ko | 개, 강아지 | 우리 집 [개]는 아주 똑똑해요.
+ja | 犬 | うちの[犬]はとても賢いです。
+zh | 狗 | 我家的[狗]很聪明。
+es | perro | Nuestro [perro] es muy listo.
+id | anjing | [Anjing] di rumah saya pintar sekali.
+
+@ vi | cây | 장소
+ex | Trước nhà có một [cây] to.
+en | tree | There's a big [tree] in front of the house.
+ko | 나무 | 집 앞에 큰 [나무]가 있어요.
+ja | 木 | 家の前に大きな[木]があります。
+zh | 树 | 房前有一棵大[树]。
+es | árbol | Delante de casa hay un [árbol] grande.
+id | pohon | Di depan rumah ada [pohon] besar.

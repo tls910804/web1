@@ -1,0 +1,224 @@
+@ en | child | 사람
+ex | The [child] is drawing a cat.
+ko | 아이 | [아이]가 고양이를 그리고 있어요.
+ja | 子ども | [子ども]が猫を描いています。
+zh | 孩子 | 那个[孩子]在画猫。
+es | niño | El [niño] está dibujando un gato.
+id | anak | [Anak] itu sedang menggambar kucing.
+vi | đứa trẻ | [Đứa bé] đang vẽ con mèo.
+
+@ en | guest | 사람
+ex | We have [guests] tonight.
+ko | (집에 온) 손님 | 오늘 밤에 [손님]이 와요.
+ja | 来客 | 今夜は[来客]があります。
+zh | 客人 | 今晚我们有[客人]。
+es | invitado | Esta noche tenemos [invitados].
+id | tamu | Malam ini ada [tamu].
+vi | khách mời | Tối nay nhà có [khách].
+
+@ en | stranger | 사람
+ex | A [stranger] asked me the way.
+ko | 낯선 사람 | [낯선 사람]이 길을 물었어요.
+ja | 知らない人 | [知らない人]に道を聞かれました。
+zh | 陌生人 | 一个[陌生人]向我问路。
+es | desconocido | Un [desconocido] me preguntó el camino.
+id | orang asing | Seorang [orang asing] bertanya jalan.
+vi | người lạ | Một [người lạ] hỏi đường mình.
+
+@ en | kitchen | 장소
+ex | Dad is cooking in the [kitchen].
+ko | 부엌 | 아빠는 [부엌]에서 요리하고 계세요.
+ja | 台所 | 父は[台所]で料理しています。
+zh | 厨房 | 爸爸在[厨房]做饭。
+es | cocina | Papá está guisando en la [cocina].
+id | dapur | Ayah sedang memasak di [dapur].
+vi | nhà bếp | Bố đang nấu trong [bếp].
+
+@ en | bathroom | 장소
+ex | Where is the [bathroom]?
+ko | 화장실, 욕실 | [화장실]이 어디예요?
+ja | お手洗い, 浴室 | [お手洗い]はどこですか。
+zh | 卫生间 | [卫生间]在哪儿？
+es | baño | ¿Dónde está el [baño]?
+id | kamar mandi | Di mana [kamar mandi]?
+vi | nhà vệ sinh | [Nhà vệ sinh] ở đâu?
+
+@ en | bedroom | 장소
+ex | Our apartment has two [bedrooms].
+ko | 침실 | 우리 집은 [침실]이 두 개예요.
+ja | 寝室 | うちには[寝室]が二つあります。
+zh | 卧室 | 我们家有两间[卧室]。
+es | dormitorio | Nuestro piso tiene dos [dormitorios].
+id | kamar tidur | Apartemen kami punya dua [kamar tidur].
+vi | phòng ngủ | Nhà mình có hai [phòng ngủ].
+
+@ en | living room | 장소
+ex | We watch TV in the [living room].
+ko | 거실 | 우리는 [거실]에서 TV를 봐요.
+ja | 居間, リビング | [リビング]でテレビを見ます。
+zh | 客厅 | 我们在[客厅]看电视。
+es | salón | Vemos la tele en el [salón].
+id | ruang tamu | Kami menonton TV di [ruang tamu].
+vi | phòng khách | Cả nhà xem TV ở [phòng khách].
+
+@ en | floor | 장소
+ex | Don't sit on the cold [floor].
+ko | 바닥 | 차가운 [바닥]에 앉지 마세요.
+ja | 床(ゆか) | 冷たい[床]に座らないでください。
+zh | 地板, 地上 | 别坐在冰凉的[地上]。
+es | suelo | No te sientes en el [suelo] frío.
+id | lantai | Jangan duduk di [lantai] yang dingin.
+vi | sàn nhà | Đừng ngồi trên [sàn] lạnh.
+
+@ en | wall | 장소
+ex | There's a clock on the [wall].
+ko | 벽 | [벽]에 시계가 걸려 있어요.
+ja | 壁 | [壁]に時計が掛かっています。
+zh | 墙 | [墙]上挂着一个钟。
+es | pared | Hay un reloj en la [pared].
+id | dinding | Ada jam di [dinding].
+vi | bức tường | Trên [tường] có cái đồng hồ.
+
+@ en | roof | 장소
+ex | Snow covered the [roof].
+ko | 지붕 | 눈이 [지붕]을 덮었어요.
+ja | 屋根 | 雪が[屋根]を覆いました。
+zh | 屋顶 | 雪盖住了[屋顶]。
+es | tejado | La nieve cubrió el [tejado].
+id | atap | Salju menutupi [atap].
+vi | mái nhà | Tuyết phủ kín [mái nhà].
+
+@ en | yard | 장소
+ex | The dog is running in the [yard].
+ko | 마당 | 개가 [마당]에서 뛰어놀아요.
+ja | 庭 | 犬が[庭]を走っています。
+zh | 院子 | 小狗在[院子]里跑。
+es | patio | El perro corre por el [patio].
+id | halaman | Anjing itu berlari di [halaman].
+vi | sân | Con chó đang chạy trong [sân].
+
+@ en | key | 쇼핑·돈
+ex | I can't find my [key].
+ko | 열쇠 | [열쇠]를 못 찾겠어요.
+ja | 鍵 | [鍵]が見つかりません。
+zh | 钥匙 | 我找不到[钥匙]了。
+es | llave | No encuentro mi [llave].
+id | kunci | Saya tidak menemukan [kunci] saya.
+vi | chìa khóa | Mình không tìm thấy [chìa khóa].
+
+@ en | blanket | 건강
+ex | Pull the [blanket] over you.
+ko | 이불, 담요 | [이불]을 덮으세요.
+ja | 毛布, 掛け布団 | [毛布]をかけてください。
+zh | 毯子, 被子 | 把[毯子]盖好。
+es | manta | Tápate con la [manta].
+id | selimut | Tarik [selimutnya].
+vi | chăn | Đắp [chăn] vào đi.
+
+@ en | pillow | 건강
+ex | This [pillow] is too high.
+ko | 베개 | 이 [베개]는 너무 높아요.
+ja | 枕 | この[枕]は高すぎます。
+zh | 枕头 | 这个[枕头]太高了。
+es | almohada | Esta [almohada] es demasiado alta.
+id | bantal | [Bantal] ini terlalu tinggi.
+vi | gối | Cái [gối] này cao quá.
+
+@ en | towel | 건강
+ex | Can I get a clean [towel]?
+ko | 수건 | 깨끗한 [수건] 좀 주실래요?
+ja | タオル | きれいな[タオル]をもらえますか。
+zh | 毛巾 | 能给我一条干净的[毛巾]吗？
+es | toalla | ¿Me da una [toalla] limpia?
+id | handuk | Boleh minta [handuk] bersih?
+vi | khăn tắm | Cho mình xin [khăn] sạch được không?
+
+@ en | soap | 건강
+ex | We're out of [soap].
+ko | 비누 | [비누]가 다 떨어졌어요.
+ja | 石けん | [石けん]を切らしています。
+zh | 肥皂, 香皂 | [肥皂]用完了。
+es | jabón | Se ha acabado el [jabón].
+id | sabun | [Sabunnya] habis.
+vi | xà phòng | Hết [xà phòng] rồi.
+
+@ en | toothbrush | 건강
+ex | I forgot my [toothbrush].
+ko | 칫솔 | [칫솔]을 깜빡했어요.
+ja | 歯ブラシ | [歯ブラシ]を忘れました。
+zh | 牙刷 | 我忘带[牙刷]了。
+es | cepillo de dientes | Olvidé mi [cepillo de dientes].
+id | sikat gigi | Saya lupa membawa [sikat gigi].
+vi | bàn chải đánh răng | Mình quên [bàn chải] rồi.
+
+@ en | laundry | 건강
+ex | I do the [laundry] on Sundays.
+ko | 빨래 | 저는 일요일에 [빨래]를 해요.
+ja | 洗濯 | 日曜日に[洗濯]をします。
+zh | 洗衣服 | 我周日[洗衣服]。
+es | colada | Hago la [colada] los domingos.
+id | cucian | Saya mengurus [cucian] tiap hari Minggu.
+vi | giặt giũ | Chủ nhật mình [giặt đồ].
+
+@ en | trash | 건강
+ex | Please take out the [trash].
+ko | 쓰레기 | [쓰레기] 좀 버려 주세요.
+ja | ごみ | [ごみ]を出してください。
+zh | 垃圾 | 请把[垃圾]拿出去。
+es | basura | Saca la [basura], por favor.
+id | sampah | Tolong buang [sampahnya].
+vi | rác | Đổ [rác] giúp mình nhé.
+
+@ en | dish | 음식
+ex | Who's washing the [dishes]?
+ko | 식기, 설거지감 | [설거지]는 누가 해요?
+ja | 食器 | [食器]は誰が洗いますか。
+zh | 碗盘 | 谁来洗[碗]？
+es | plato (vajilla) | ¿Quién lava los [platos]?
+id | piring (cucian) | Siapa yang mencuci [piring]?
+vi | bát đĩa | Ai rửa [bát] đây?
+
+@ en | spoon | 음식
+ex | Could I have a [spoon]?
+ko | 숟가락 | [숟가락] 좀 주시겠어요?
+ja | スプーン | [スプーン]をもらえますか。
+zh | 勺子 | 能给我一把[勺子]吗？
+es | cuchara | ¿Me trae una [cuchara]?
+id | sendok | Boleh minta [sendok]?
+vi | thìa | Cho mình xin cái [thìa].
+
+@ en | fork | 음식
+ex | I dropped my [fork].
+ko | 포크 | [포크]를 떨어뜨렸어요.
+ja | フォーク | [フォーク]を落としました。
+zh | 叉子 | 我把[叉子]弄掉了。
+es | tenedor | Se me cayó el [tenedor].
+id | garpu | [Garpu] saya jatuh.
+vi | nĩa | Mình làm rơi cái [nĩa].
+
+@ en | knife | 음식
+ex | Be careful with that [knife].
+ko | 칼 | 그 [칼] 조심해요.
+ja | 包丁, ナイフ | その[ナイフ]に気をつけて。
+zh | 刀 | 小心那把[刀]。
+es | cuchillo | Cuidado con ese [cuchillo].
+id | pisau | Hati-hati dengan [pisau] itu.
+vi | con dao | Cẩn thận con [dao] đó.
+
+@ en | cup | 음식
+ex | I'd like a [cup] of tea.
+ko | 잔, 컵 | 차 한 [잔] 주세요.
+ja | (お茶などの)一杯, カップ | お茶を一[杯]ください。
+zh | 杯 | 我想要一[杯]茶。
+es | taza | Quisiera una [taza] de té.
+id | cangkir | Saya mau satu [cangkir] teh.
+vi | cốc, tách | Cho mình một [tách] trà.
+
+@ en | plate | 음식
+ex | Put it on a clean [plate].
+ko | 접시 | 깨끗한 [접시]에 담아 주세요.
+ja | 取り皿 | きれいな[皿]にのせてください。
+zh | 盘子 | 放到干净的[盘子]上。
+es | plato llano | Ponlo en un [plato] limpio.
+id | piring saji | Taruh di [piring] yang bersih.
+vi | cái đĩa | Để lên [đĩa] sạch nhé.

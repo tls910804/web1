@@ -1,0 +1,224 @@
+@ en-toeic | qualified | 회사·공부
+ex | She is highly [qualified] for the job.
+ko | 자격을 갖춘 | 그녀는 그 일에 [자격]이 충분해요.
+ja | 資格がある, 適任の | 彼女はその仕事に十分[適任です]。
+zh | 合格的, 胜任的 | 她完全[胜任]这份工作。
+es | cualificado | Está muy [cualificada] para el puesto.
+id | memenuhi syarat | Dia sangat [memenuhi syarat] untuk pekerjaan itu.
+vi | đủ tiêu chuẩn | Cô ấy rất [đủ tiêu chuẩn] cho công việc này.
+
+@ en-toeic | personnel | 회사·공부
+ex | Ask [personnel] about your vacation days.
+ko | 인사과, 직원들 | 휴가 일수는 [인사과]에 물어보세요.
+ja | 人事部, 職員 | 休暇の日数は[人事部]に聞いてください。
+zh | 人事部门, 员工 | 休假天数请问[人事部门]。
+es | departamento de personal | Pregunta en [personal] por tus días de vacaciones.
+id | bagian personalia | Tanyakan jatah cutimu ke [bagian personalia].
+vi | phòng nhân sự | Hãy hỏi [phòng nhân sự] về số ngày nghỉ phép.
+
+@ en-toeic | vacancy | 회사·공부
+ex | There is a [vacancy] on the sales team.
+ko | 빈자리, 공석 | 영업팀에 [빈자리]가 있어요.
+ja | 欠員, 空席 | 営業チームに[欠員]があります。
+zh | 空缺职位 | 销售组有一个[空缺]。
+es | puesto vacante | Hay una [vacante] en el equipo de ventas.
+id | lowongan | Ada [lowongan] di tim penjualan.
+vi | vị trí trống | Nhóm bán hàng đang có một [vị trí trống].
+
+@ en-toeic | maintenance | 회사·공부
+ex | The elevator is closed for [maintenance].
+ko | 유지 보수, 점검 | 엘리베이터가 [점검] 중이라 멈췄어요.
+ja | 保守点検 | エレベーターは[点検]のため停止中です。
+zh | 维护, 检修 | 电梯因[检修]暂停使用。
+es | mantenimiento | El ascensor está cerrado por [mantenimiento].
+id | pemeliharaan | Lift ditutup karena [pemeliharaan].
+vi | bảo trì | Thang máy tạm ngưng để [bảo trì].
+
+@ en-toeic | facility | 장소
+ex | The new [facility] opens in May.
+ko | 시설 | 새 [시설]이 5월에 문을 열어요.
+ja | 施設 | 新しい[施設]は5月にオープンします。
+zh | 设施 | 新[设施]五月启用。
+es | instalación | La nueva [instalación] abre en mayo.
+id | fasilitas | [Fasilitas] baru itu dibuka bulan Mei.
+vi | cơ sở | [Cơ sở] mới sẽ mở cửa vào tháng Năm.
+
+@ en-toeic | renovation | 장소
+ex | The lobby is under [renovation].
+ko | 보수 공사 | 로비는 [보수 공사] 중이에요.
+ja | 改装工事 | ロビーは[改装工事]中です。
+zh | 翻修 | 大厅正在[翻修]。
+es | reforma, obras | El vestíbulo está en [obras].
+id | renovasi | Lobi sedang dalam [renovasi].
+vi | cải tạo | Sảnh đang được [cải tạo].
+
+@ en-toeic | equipment | 회사·공부
+ex | Please return the [equipment] after use.
+ko | 장비 | 쓴 뒤에 [장비]를 돌려주세요.
+ja | 機材, 装備 | 使用後は[機材]を返却してください。
+zh | 设备, 器材 | 使用后请归还[器材]。
+es | equipo (material) | Devuelva el [equipo] después de usarlo.
+id | peralatan | Harap kembalikan [peralatan] setelah dipakai.
+vi | thiết bị | Vui lòng trả [thiết bị] sau khi dùng.
+
+@ en-toeic | supply | 회사·공부
+ex | Office [supplies] are in the cabinet.
+ko | 용품, 공급 | [사무용품]은 캐비닛에 있어요.
+ja | 備品, 供給 | [事務用品]は戸棚にあります。
+zh | 用品, 供应 | 办公[用品]在柜子里。
+es | suministro, material | El [material] de oficina está en el armario.
+id | perlengkapan, pasokan | [Perlengkapan] kantor ada di lemari.
+vi | đồ dùng, nguồn cung | [Đồ dùng] văn phòng ở trong tủ.
+
+@ en-toeic | subscription | 쇼핑·돈
+ex | You can cancel your [subscription] anytime.
+ko | 구독 | 언제든 [구독]을 취소할 수 있어요.
+ja | 定期購読 | [定期購読]はいつでも解約できます。
+zh | 订阅 | 你可以随时取消[订阅]。
+es | suscripción | Puedes cancelar la [suscripción] cuando quieras.
+id | langganan | Anda bisa membatalkan [langganan] kapan saja.
+vi | gói đăng ký | Bạn có thể hủy [gói đăng ký] bất cứ lúc nào.
+
+@ en-toeic | client | 사람
+ex | I'm meeting a [client] at two.
+ko | 고객, 의뢰인 | 두 시에 [고객]을 만나요.
+ja | 顧客, 依頼人 | 2時に[顧客]と会います。
+zh | 客户 | 我两点要见一位[客户]。
+es | cliente (de servicios) | Tengo una reunión con un [cliente] a las dos.
+id | klien | Saya akan bertemu [klien] jam dua.
+vi | khách hàng (dịch vụ) | Tôi gặp [khách hàng] lúc hai giờ.
+
+@ en-toeic | expense | 쇼핑·돈
+ex | Keep your receipts for travel [expenses].
+ko | 비용 | 출장 [비용] 영수증을 챙기세요.
+ja | 経費 | 出張[経費]の領収書は保管してください。
+zh | 费用, 开支 | 出差[费用]的收据请保存好。
+es | gastos | Guarda los recibos de los [gastos] del viaje.
+id | pengeluaran | Simpan struk [pengeluaran] perjalananmu.
+vi | chi phí | Hãy giữ biên lai [chi phí] đi công tác.
+
+@ en-toeic | payment | 쇼핑·돈
+ex | The [payment] is due at the end of the month.
+ko | 결제 | [결제]는 월말까지예요.
+ja | 支払い | [支払い]期限は月末です。
+zh | 付款 | [付款]期限是月底。
+es | pago | El [pago] vence a fin de mes.
+id | pembayaran | [Pembayaran] jatuh tempo akhir bulan.
+vi | khoản thanh toán | Hạn [thanh toán] là cuối tháng.
+
+@ en-toeic | accounting | 회사·공부
+ex | Send the receipts to [accounting].
+ko | 회계(팀) | 영수증은 [회계팀]에 보내세요.
+ja | 経理部, 会計 | 領収書は[経理部]に送ってください。
+zh | 会计部门 | 请把收据交给[会计部]。
+es | contabilidad | Envía los recibos a [contabilidad].
+id | bagian akuntansi | Kirim struk itu ke [bagian akuntansi].
+vi | phòng kế toán | Gửi biên lai cho [phòng kế toán].
+
+@ en-toeic | commute | 여행·교통
+ex | I [commute] to work by subway.
+ko | 통근하다 | 저는 지하철로 [출퇴근해요].
+ja | 通勤する | 私は地下鉄で[通勤して]います。
+zh | 通勤 | 我坐地铁[上下班]。
+es | desplazarse al trabajo | [Voy al trabajo] en metro.
+id | pulang pergi kerja | Saya [pulang pergi kerja] naik kereta bawah tanah.
+vi | đi làm hằng ngày | Tôi [đi làm] bằng tàu điện ngầm.
+
+@ en-toeic | venue | 장소
+ex | The [venue] for the event is a hotel.
+ko | 장소 | 행사 [장소]는 호텔이에요.
+ja | 会場 | イベントの[会場]はホテルです。
+zh | 场地, 会场 | 活动[场地]是一家酒店。
+es | sede (del evento) | La [sede] del evento es un hotel.
+id | tempat acara | [Tempat] acaranya sebuah hotel.
+vi | địa điểm tổ chức | [Địa điểm] tổ chức sự kiện là một khách sạn.
+
+@ en-toeic | announce | 회사·공부
+ex | The CEO will [announce] the results tomorrow.
+ko | 발표하다 | 대표가 내일 결과를 [발표할] 거예요.
+ja | 発表する, 公表する | 社長が明日、結果を[発表します]。
+zh | 宣布, 公布 | 首席执行官明天[公布]结果。
+es | anunciar | El director [anunciará] los resultados mañana.
+id | mengumumkan | Direktur utama akan [mengumumkan] hasilnya besok.
+vi | công bố | Giám đốc sẽ [công bố] kết quả vào ngày mai.
+
+@ en-toeic | survey | 회사·공부
+ex | Please fill out this short [survey].
+ko | 설문 조사 | 이 짧은 [설문 조사]에 답해 주세요.
+ja | アンケート, 調査 | この短い[アンケート]にご記入ください。
+zh | 问卷调查 | 请填写这份简短的[问卷]。
+es | encuesta | Rellene esta breve [encuesta], por favor.
+id | survei | Mohon isi [survei] singkat ini.
+vi | khảo sát | Vui lòng điền [khảo sát] ngắn này.
+
+@ en-toeic | complimentary | 쇼핑·돈
+ex | Breakfast is [complimentary] for guests.
+ko | 무료의 | 투숙객은 아침이 [무료]예요.
+ja | 無料サービスの | 宿泊者の朝食は[無料]です。
+zh | 免费赠送的 | 住客可享[免费]早餐。
+es | de cortesía, gratuito | El desayuno es [gratuito] para los huéspedes.
+id | gratis (bonus) | Sarapan [gratis] untuk tamu.
+vi | miễn phí | Khách lưu trú được ăn sáng [miễn phí].
+
+@ en-toeic | extension | 회사·공부
+ex | Call me at [extension] 204.
+ko | 내선 번호 | [내선] 204번으로 전화 주세요.
+ja | 内線番号 | [内線]204におかけください。
+zh | 分机号 | 请拨[分机]204找我。
+es | extensión (teléfono) | Llámame a la [extensión] 204.
+id | nomor ekstensi | Hubungi saya di [ekstensi] 204.
+vi | số máy lẻ | Gọi cho tôi theo [số máy lẻ] 204.
+
+@ en-toeic | proposal | 회사·공부
+ex | I'll send you the [proposal] tomorrow.
+ko | 제안서 | 내일 [제안서]를 보낼게요.
+ja | 提案書 | 明日[提案書]をお送りします。
+zh | 提案, 方案 | 我明天把[方案]发给你。
+es | propuesta | Mañana te envío la [propuesta].
+id | proposal | Besok saya kirim [proposalnya].
+vi | bản đề xuất | Mai tôi gửi [bản đề xuất] cho bạn.
+
+@ en-toeic | deposit | 쇼핑·돈
+ex | A [deposit] of 100 dollars is required.
+ko | 보증금 | 100달러의 [보증금]이 필요해요.
+ja | 保証金, 頭金 | 100ドルの[保証金]が必要です。
+zh | 押金 | 需要交100美元[押金]。
+es | depósito, fianza | Se requiere un [depósito] de 100 dólares.
+id | uang jaminan | Diperlukan [uang jaminan] 100 dolar.
+vi | tiền đặt cọc | Cần [đặt cọc] 100 đô la.
+
+@ en-toeic | reception | 장소
+ex | Please wait at [reception].
+ko | 접수처 | [접수처]에서 기다려 주세요.
+ja | 受付 | [受付]でお待ちください。
+zh | 前台, 接待处 | 请在[前台]稍等。
+es | recepción | Espere en [recepción], por favor.
+id | resepsionis | Silakan tunggu di [resepsionis].
+vi | quầy tiếp tân | Vui lòng đợi ở [quầy tiếp tân].
+
+@ en-toeic | annual | 회사·공부
+ex | The [annual] meeting is in March.
+ko | 연례의, 해마다 하는 | [연례] 회의는 3월에 있어요.
+ja | 年に一度の, 年次の | [年次]総会は3月です。
+zh | 年度的 | [年度]会议在三月举行。
+es | anual | La reunión [anual] es en marzo.
+id | tahunan | Rapat [tahunan] diadakan bulan Maret.
+vi | thường niên | Cuộc họp [thường niên] diễn ra vào tháng Ba.
+
+@ en-toeic | warehouse | 장소
+ex | The boxes are stored in the [warehouse].
+ko | 창고 | 상자들은 [창고]에 보관돼 있어요.
+ja | 倉庫 | 箱は[倉庫]に保管されています。
+zh | 仓库 | 箱子存放在[仓库]里。
+es | almacén | Las cajas están guardadas en el [almacén].
+id | gudang | Kotak-kotak itu disimpan di [gudang].
+vi | nhà kho | Các thùng hàng được cất trong [nhà kho].
+
+@ en-toeic | overdue | 쇼핑·돈
+ex | This bill is [overdue].
+ko | 기한이 지난 | 이 청구서는 [기한이 지났어요].
+ja | 期限を過ぎた | この請求書は[支払期限を過ぎて]います。
+zh | 逾期的 | 这张账单已经[逾期]了。
+es | vencido | Esta factura está [vencida].
+id | lewat jatuh tempo | Tagihan ini sudah [lewat jatuh tempo].
+vi | quá hạn | Hóa đơn này đã [quá hạn].

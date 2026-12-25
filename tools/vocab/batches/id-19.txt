@@ -1,0 +1,224 @@
+@ id | akhirnya | 자주 쓰는 표현
+ex | [Akhirnya] kami sampai di rumah.
+en | finally | We [finally] got home.
+ko | 마침내, 드디어 | [드디어] 집에 도착했어요.
+ja | やっと | [やっと]家に着きました。
+zh | 终于 | 我们[终于]到家了。
+es | por fin | [Por fin] llegamos a casa.
+vi | cuối cùng | [Cuối cùng] cũng về đến nhà.
+
+@ id | pasti | 감정·생각
+ex | Dia [pasti] datang.
+en | surely, certain | He will [definitely] come.
+ko | 분명히, 틀림없이 | 그 사람은 [분명히] 올 거예요.
+ja | きっと | 彼は[きっと]来ます。
+zh | 肯定, 一定 | 他[肯定]会来。
+es | seguro que, sin duda | [Seguro] que viene.
+vi | chắc chắn | [Chắc chắn] anh ấy sẽ đến.
+
+@ id | tentu | 자주 쓰는 표현
+ex | [Tentu] saja boleh.
+en | of course | [Of course] you may.
+ko | 물론 | [물론]이죠, 돼요.
+ja | もちろん | [もちろん]いいですよ。
+zh | 当然 | [当然]可以。
+es | claro | [Claro] que sí.
+vi | đương nhiên | [Đương nhiên] là được.
+
+@ id | sebenarnya | 감정·생각
+ex | [Sebenarnya] saya tidak suka durian.
+en | actually | [Actually], I don't like durian.
+ko | 사실은 | [사실] 저는 두리안을 안 좋아해요.
+ja | 実は | [実は]ドリアンが苦手です。
+zh | 其实 | [其实]我不喜欢榴莲。
+es | en realidad | [En realidad] no me gusta el durián.
+vi | thật ra | [Thật ra] mình không thích sầu riêng.
+
+@ id | memang | 감정·생각
+ex | Harinya [memang] panas sekali.
+en | indeed | It is [indeed] very hot today.
+ko | 정말로, 과연 | 오늘 [정말] 덥긴 덥네요.
+ja | 確かに | 今日は[確かに]暑いですね。
+zh | 确实 | 今天[确实]很热。
+es | de verdad | Hoy [de verdad] hace mucho calor.
+vi | đúng là | Hôm nay [đúng là] nóng thật.
+
+@ id | hampir | 시간·약속
+ex | Saya [hampir] terlambat.
+en | almost | I was [almost] late.
+ko | 거의, 하마터면 | [하마터면] 늦을 뻔했어요.
+ja | 危うく, ほとんど | [危うく]遅刻するところでした。
+zh | 差点, 几乎 | 我[差点]迟到。
+es | casi | [Casi] llego tarde.
+vi | suýt, gần như | Mình [suýt] bị muộn.
+
+@ id | terlalu | 기본 동사·형용사
+ex | Kopinya [terlalu] panas.
+en | too (excessively) | The coffee is [too] hot.
+ko | 너무, 지나치게 | 커피가 [너무] 뜨거워요.
+ja | ～すぎる | コーヒーが熱[すぎます]。
+zh | 太 | 咖啡[太]烫了。
+es | demasiado | El café está [demasiado] caliente.
+vi | quá | Cà phê nóng [quá].
+
+@ id | agak | 기본 동사·형용사
+ex | Hari ini saya [agak] capek.
+en | somewhat, rather | I'm [rather] tired today.
+ko | 약간, 다소 | 오늘은 [좀] 지쳐요.
+ja | やや | 今日は[少し]疲れています。
+zh | 有点 | 我今天[有点]累。
+es | algo | Hoy estoy [algo] cansado.
+vi | hơi | Hôm nay mình [hơi] mệt.
+
+@ id | benar | 감정·생각
+ex | Apa yang kamu katakan itu [benar].
+en | true, correct | What you said is [true].
+ko | 맞다, 사실이다 | 네 말이 [맞아요].
+ja | 正しい, 本当だ | あなたの言ったことは[本当です]。
+zh | 对, 正确 | 你说的是[对]的。
+es | verdad | Lo que dices es [verdad].
+vi | đúng | Điều bạn nói là [đúng].
+
+@ id | salah | 감정·생각
+ex | Maaf, Anda [salah] nomor.
+en | wrong | Sorry, you have the [wrong] number.
+ko | 틀리다, 잘못되다 | 죄송하지만 [잘못] 거셨어요.
+ja | 間違っている | すみません、番号[違い]です。
+zh | 错 | 不好意思，您打[错]了。
+es | equivocado | Perdone, se ha [equivocado] de número.
+vi | sai, nhầm | Xin lỗi, bạn gọi [nhầm] số rồi.
+
+@ id | senang | 감정·생각
+ex | Saya [senang] bisa membantu.
+en | glad, happy | I'm [glad] I could help.
+ko | 기쁘다 | 도울 수 있어서 [기뻐요].
+ja | うれしい | お役に立てて[うれしいです]。
+zh | 高兴 | 很[高兴]能帮上忙。
+es | contento | Estoy [contento] de poder ayudar.
+vi | vui | Mình [vui] vì giúp được.
+
+@ id | sedih | 감정·생각
+ex | Kenapa kamu terlihat [sedih]?
+en | sad | Why do you look [sad]?
+ko | 슬프다 | 왜 그렇게 [슬퍼] 보여요?
+ja | 悲しい | どうして[悲しそう]なのですか。
+zh | 难过 | 你怎么看起来很[难过]？
+es | triste | ¿Por qué pareces [triste]?
+vi | buồn | Sao trông bạn [buồn] thế?
+
+@ id | marah | 감정·생각
+ex | Ibu [marah] karena kamar berantakan.
+en | angry | Mom is [angry] because the room is messy.
+ko | 화나다 | 방이 어질러져서 어머니가 [화나셨어요].
+ja | 怒る | 部屋が散らかっていて母が[怒っています]。
+zh | 生气 | 房间太乱，妈妈[生气]了。
+es | enfadado | Mamá está [enfadada] porque el cuarto está desordenado.
+vi | tức giận | Phòng bừa bộn nên mẹ [tức giận].
+
+@ id | takut | 감정·생각
+ex | Adik saya [takut] gelap.
+en | afraid, scared | My little sister is [afraid] of the dark.
+ko | 무서워하다 | 동생은 어둠을 [무서워해요].
+ja | 怖がる | 妹は暗いのを[怖がります]。
+zh | 害怕 | 我妹妹[怕]黑。
+es | tener miedo | Mi hermanita tiene [miedo] a la oscuridad.
+vi | sợ | Em mình [sợ] bóng tối.
+
+@ id | malu | 감정·생각
+ex | Saya [malu] berbicara di depan orang.
+en | shy, embarrassed | I'm [shy] about speaking in front of people.
+ko | 부끄럽다 | 사람들 앞에서 말하기가 [부끄러워요].
+ja | 恥ずかしい | 人前で話すのは[恥ずかしいです]。
+zh | 害羞, 不好意思 | 在别人面前说话我很[害羞]。
+es | dar vergüenza | Me da [vergüenza] hablar delante de la gente.
+vi | ngại, xấu hổ | Mình [ngại] nói trước đám đông.
+
+@ id | bangga | 감정·생각
+ex | Orang tua saya [bangga] pada saya.
+en | proud | My parents are [proud] of me.
+ko | 자랑스러워하다 | 부모님은 저를 [자랑스러워하세요].
+ja | 誇りに思う | 両親は私を[誇りに思っています]。
+zh | 骄傲, 自豪 | 我父母为我感到[骄傲]。
+es | orgulloso | Mis padres están [orgullosos] de mí.
+vi | tự hào | Bố mẹ [tự hào] về mình.
+
+@ id | bosan | 감정·생각
+ex | Saya [bosan] di rumah terus.
+en | bored | I'm [bored] of staying home.
+ko | 지루하다, 질리다 | 집에만 있으니까 [지루해요].
+ja | 退屈だ | 家にばかりいて[退屈です]。
+zh | 无聊, 腻 | 老待在家里好[无聊]。
+es | aburrido | Estoy [aburrido] de estar siempre en casa.
+vi | chán | Ở nhà mãi [chán] quá.
+
+@ id | kaget | 감정·생각
+ex | Saya [kaget] mendengar berita itu.
+en | surprised, startled | I was [shocked] to hear that news.
+ko | 놀라다 | 그 소식을 듣고 [놀랐어요].
+ja | 驚く | その知らせを聞いて[驚きました]。
+zh | 吃惊 | 听到那个消息我很[吃惊]。
+es | sorprenderse | Me [sorprendió] mucho esa noticia.
+vi | giật mình, ngạc nhiên | Nghe tin đó mình [sốc] quá.
+
+@ id | kecewa | 감정·생각
+ex | Penonton [kecewa] karena tim kalah.
+en | disappointed | The fans were [disappointed] that the team lost.
+ko | 실망하다 | 팀이 져서 관중이 [실망했어요].
+ja | がっかりする | チームが負けて観客は[がっかりしました]。
+zh | 失望 | 球队输了，观众很[失望]。
+es | decepcionado | El público quedó [decepcionado] porque el equipo perdió.
+vi | thất vọng | Đội thua nên khán giả [thất vọng].
+
+@ id | rindu | 감정·생각
+ex | Saya [rindu] masakan rumah.
+en | miss, long for | I [miss] home cooking.
+ko | 그리워하다 | 집밥이 [그리워요].
+ja | 恋しい | 家の料理が[恋しいです]。
+zh | 想念 | 我[想念]家里的饭菜。
+es | echar de menos | [Echo de menos] la comida casera.
+vi | nhớ (mong) | Mình [nhớ] cơm nhà.
+
+@ id | suka | 감정·생각
+ex | Saya [suka] makanan pedas.
+en | like | I [like] spicy food.
+ko | 좋아하다 | 저는 매운 음식을 [좋아해요].
+ja | 好きだ | 辛い料理が[好きです]。
+zh | 喜欢 | 我[喜欢]吃辣的。
+es | gustar | Me [gusta] la comida picante.
+vi | thích | Mình [thích] đồ cay.
+
+@ id | benci | 감정·생각
+ex | Saya [benci] bangun terlalu pagi.
+en | hate | I [hate] getting up too early.
+ko | 싫어하다, 미워하다 | 너무 일찍 일어나는 건 [정말 싫어요].
+ja | 大嫌いだ | 早起きは[大嫌いです]。
+zh | 讨厌 | 我[讨厌]起太早。
+es | odiar | [Odio] madrugar demasiado.
+vi | ghét | Mình [ghét] dậy quá sớm.
+
+@ id | setuju | 감정·생각
+ex | Saya [setuju] dengan pendapatmu.
+en | agree | I [agree] with your opinion.
+ko | 동의하다 | 네 의견에 [동의해요].
+ja | 賛成する | あなたの意見に[賛成です]。
+zh | 同意 | 我[同意]你的看法。
+es | estar de acuerdo | Estoy [de acuerdo] contigo.
+vi | đồng ý | Mình [đồng ý] với bạn.
+
+@ id | berharap | 감정·생각
+ex | Saya [berharap] besok cerah.
+en | hope | I [hope] it's sunny tomorrow.
+ko | 바라다, 희망하다 | 내일 맑기를 [바라요].
+ja | 願う | 明日晴れることを[願っています]。
+zh | 希望 | 我[希望]明天是晴天。
+es | esperar (desear) | [Espero] que mañana haga sol.
+vi | hy vọng | Mình [hy vọng] mai trời nắng.
+
+@ id | merasa | 감정·생각
+ex | Saya [merasa] lebih baik sekarang.
+en | feel | I [feel] better now.
+ko | 느끼다 | 이제 좀 나아졌다고 [느껴요].
+ja | 感じる | 前より良くなったと[感じます]。
+zh | 感觉 | 我现在[感觉]好多了。
+es | sentirse | Ahora me [siento] mejor.
+vi | cảm thấy | Giờ mình [thấy] đỡ hơn.

@@ -1,0 +1,224 @@
+@ ja-n4 | 屋上 | 장소
+ex | [屋上]から町が見えます。
+en | rooftop | You can see the town from the [rooftop].
+ko | 옥상 | [옥상]에서 동네가 보여요.
+zh | 屋顶, 天台 | 从[楼顶]能看到整个城镇。
+es | azotea | Desde la [azotea] se ve la ciudad.
+id | atap gedung | Dari [atap gedung] kelihatan kotanya.
+vi | sân thượng | Từ [sân thượng] nhìn thấy cả phố.
+
+@ ja-n4 | 踊り | 취미·일
+ex | 祭りで[踊り]を見ました。
+en | dance | I saw a [dance] at the festival.
+ko | 춤 | 축제에서 [춤]을 봤어요.
+zh | 舞蹈 | 我在庙会上看了[舞蹈]。
+es | baile | Vi un [baile] en el festival.
+id | tarian | Saya menonton [tarian] di festival.
+vi | điệu múa | Mình xem [múa] ở lễ hội.
+
+@ ja-n4 | 驚く | 감정·생각
+ex | 大きな音に[驚き]ました。
+en | to be surprised | I was [startled] by the loud noise.
+ko | 놀라다 | 큰 소리에 [놀랐어요].
+zh | 吃惊 | 那声巨响让我[吓了一跳]。
+es | asustarse, sorprenderse | Me [sobresalté] con el ruido.
+id | terkejut | Saya [terkejut] mendengar suara keras itu.
+vi | giật mình, ngạc nhiên | Mình [giật mình] vì tiếng động lớn.
+
+@ ja-n4 | 海岸 | 장소
+ex | 朝、[海岸]を走りました。
+en | coast, shore | I ran along the [shore] in the morning.
+ko | 해안, 바닷가 | 아침에 [바닷가]를 달렸어요.
+zh | 海岸 | 早上我沿着[海边]跑步。
+es | costa, orilla | Por la mañana corrí por la [orilla].
+id | pantai | Pagi tadi saya berlari di [pantai].
+vi | bờ biển | Sáng nay mình chạy dọc [bờ biển].
+
+@ ja-n4 | 会議室 | 회사·공부
+ex | [会議室]は三階にあります。
+en | meeting room | The [meeting room] is on the third floor.
+ko | 회의실 | [회의실]은 3층에 있어요.
+zh | 会议室 | [会议室]在三楼。
+es | sala de reuniones | La [sala de reuniones] está en la tercera planta.
+id | ruang rapat | [Ruang rapat] ada di lantai tiga.
+vi | phòng họp | [Phòng họp] ở tầng ba.
+
+@ ja-n4 | 会話 | 회사·공부
+ex | 日本語の[会話]を練習しています。
+en | conversation | I'm practicing Japanese [conversation].
+ko | 회화, 대화 | 일본어 [회화]를 연습하고 있어요.
+zh | 会话 | 我在练习日语[会话]。
+es | conversación | Practico [conversación] en japonés.
+id | percakapan | Saya berlatih [percakapan] bahasa Jepang.
+vi | hội thoại | Mình đang luyện [hội thoại] tiếng Nhật.
+
+@ ja-n4 | 科学 | 회사·공부
+ex | 子どもは[科学]の本が好きです。
+en | science | My child likes [science] books.
+ko | 과학 | 아이는 [과학]책을 좋아해요.
+zh | 科学 | 孩子喜欢[科学]书。
+es | ciencia | A mi hijo le gustan los libros de [ciencia].
+id | ilmu pengetahuan | Anak saya suka buku [sains].
+vi | khoa học | Con mình thích sách [khoa học].
+
+@ ja-n4 | 鏡 | 일상·약속
+ex | [鏡]を見て髪を直します。
+en | mirror | I fix my hair in the [mirror].
+ko | 거울 | [거울]을 보고 머리를 다듬어요.
+zh | 镜子 | 我照着[镜子]整理头发。
+es | espejo | Me arreglo el pelo ante el [espejo].
+id | cermin | Saya merapikan rambut di depan [cermin].
+vi | cái gương | Mình soi [gương] chỉnh tóc.
+
+@ ja-n4 | 飾り | 일상·약속
+ex | 部屋に正月の[飾り]を置きました。
+en | decoration | I put New Year [decorations] in the room.
+ko | 장식 | 방에 새해 [장식]을 놓았어요.
+zh | 装饰品 | 我在屋里摆了新年[装饰]。
+es | adorno | Puse [adornos] de Año Nuevo en la habitación.
+id | hiasan | Saya menaruh [hiasan] tahun baru di kamar.
+vi | đồ trang trí | Mình bày [đồ trang trí] Tết trong phòng.
+
+@ ja-n4 | 火事 | 일상·약속
+ex | 昨夜、近くで[火事]がありました。
+en | fire (accident) | There was a [fire] nearby last night.
+ko | 화재, 불 | 어젯밤 근처에 [불]이 났어요.
+zh | 火灾 | 昨晚附近发生了[火灾]。
+es | incendio | Anoche hubo un [incendio] cerca.
+id | kebakaran | Semalam ada [kebakaran] di dekat sini.
+vi | hỏa hoạn | Tối qua gần đây có [cháy].
+
+@ ja-n4 | 形 | 쇼핑·돈
+ex | このパンは[形]がおもしろいです。
+en | shape | This bread has a funny [shape].
+ko | 모양 | 이 빵은 [모양]이 재미있어요.
+zh | 形状 | 这个面包的[形状]很有趣。
+es | forma | Este pan tiene una [forma] curiosa.
+id | bentuk | [Bentuk] roti ini lucu.
+vi | hình dáng | Bánh này có [hình] ngộ thật.
+
+@ ja-n4 | 課長 | 회사·공부
+ex | [課長]は今、外出中です。
+en | section manager | The [section manager] is out right now.
+ko | 과장 | [과장]님은 지금 외출 중이에요.
+zh | 科长 | [科长]现在外出了。
+es | jefe de sección | El [jefe de sección] está fuera ahora.
+id | kepala seksi | [Kepala seksi] sedang keluar.
+vi | trưởng phòng | [Trưởng phòng] hiện đang ra ngoài.
+
+@ ja-n4 | 壁 | 장소
+ex | [壁]にカレンダーがあります。
+en | wall | There's a calendar on the [wall].
+ko | 벽 | [벽]에 달력이 있어요.
+zh | 墙壁 | [墙]上挂着日历。
+es | pared | En la [pared] hay un calendario.
+id | dinding | Di [dinding] ada kalender.
+vi | bức tường | Trên [tường] có tờ lịch.
+
+@ ja-n4 | 噛む | 건강
+ex | 食べ物はよく[噛ん]でください。
+en | to chew, bite | Please [chew] your food well.
+ko | 씹다, 물다 | 음식은 꼭꼭 [씹어] 드세요.
+zh | 嚼, 咬 | 吃东西请细细[嚼]。
+es | masticar, morder | [Mastique] bien la comida.
+id | mengunyah | [Kunyah] makanan baik-baik.
+vi | nhai, cắn | Bạn [nhai] kỹ thức ăn nhé.
+
+@ ja-n4 | 通う | 회사·공부
+ex | 週二回、料理教室に[通って]います。
+en | to attend regularly | I [go to] a cooking class twice a week.
+ko | 다니다 | 일주일에 두 번 요리 교실에 [다녀요].
+zh | 定期去（上课） | 我每周两次[去上]烹饪班。
+es | asistir regularmente | [Asisto] a clases de cocina dos veces por semana.
+id | rutin mengikuti | Saya [rutin ikut] kelas masak dua kali seminggu.
+vi | đi học đều đặn | Mình [đi học] lớp nấu ăn tuần hai buổi.
+
+@ ja-n4 | 乾く | 일상·약속
+ex | 洗濯物がもう[乾き]ました。
+en | to dry | The laundry is already [dry].
+ko | 마르다 | 빨래가 벌써 [말랐어요].
+zh | 干（变干） | 衣服已经[干]了。
+es | secarse | La ropa ya se ha [secado].
+id | kering | Cuciannya sudah [kering].
+vi | khô | Quần áo [khô] rồi.
+
+@ ja-n4 | 代わり | 일상·약속
+ex | 部長の[代わり]に私が行きます。
+en | substitute, instead | I'll go [instead] of the manager.
+ko | 대신 | 부장님 [대신] 제가 가요.
+zh | 代替 | 我[代替]部长去。
+es | en lugar de | Voy yo [en lugar] del director.
+id | pengganti | Saya yang pergi sebagai [pengganti] manajer.
+vi | thay | Mình đi [thay] trưởng bộ phận.
+
+@ ja-n4 | 関係 | 사람
+ex | 二人はいい[関係]です。
+en | relationship | The two have a good [relationship].
+ko | 관계, 사이 | 두 사람은 좋은 [사이]예요.
+zh | 关系 | 两个人[关系]很好。
+es | relación | Los dos tienen una buena [relación].
+id | hubungan | [Hubungan] mereka berdua baik.
+vi | mối quan hệ | Hai người có [quan hệ] tốt.
+
+@ ja-n4 | 看護師 | 사람
+ex | 姉は[看護師]として働いています。
+en | nurse | My sister works as a [nurse].
+ko | 간호사 | 언니는 [간호사]로 일해요.
+zh | 护士 | 姐姐当[护士]。
+es | enfermera | Mi hermana trabaja de [enfermera].
+id | perawat | Kakak saya bekerja sebagai [perawat].
+vi | y tá | Chị mình làm [y tá].
+
+@ ja-n4 | 危険 | 일상·약속
+ex | ここは[危険]だから入らないでください。
+en | danger | It's a [danger] zone, so keep out.
+ko | 위험 | 여기는 [위험]하니까 들어가지 마세요.
+zh | 危险 | 这里有[危险]，请勿进入。
+es | peligro | Hay [peligro], no entre.
+id | bahaya | Di sini ada [bahaya], jangan masuk.
+vi | sự nguy hiểm | Chỗ này [nguy hiểm], đừng vào.
+
+@ ja-n4 | 技術 | 회사·공부
+ex | この会社は[技術]が高いです。
+en | technology, skill | This company has strong [technology].
+ko | 기술 | 이 회사는 [기술]이 좋아요.
+zh | 技术 | 这家公司[技术]很强。
+es | tecnología, técnica | Esta empresa tiene buena [tecnología].
+id | teknologi | [Teknologi] perusahaan ini maju.
+vi | kỹ thuật | Công ty này có [kỹ thuật] cao.
+
+@ ja-n4 | 季節 | 날씨·건강
+ex | 好きな[季節]はいつですか。
+en | season | What's your favorite [season]?
+ko | 계절 | 좋아하는 [계절]은 언제예요?
+zh | 季节 | 你喜欢哪个[季节]？
+es | estación del año | ¿Cuál es tu [estación] favorita?
+id | musim | [Musim] apa yang Anda sukai?
+vi | mùa | Bạn thích [mùa] nào?
+
+@ ja-n4 | 規則 | 회사·공부
+ex | 寮の[規則]を守ってください。
+en | rule | Please follow the dorm [rules].
+ko | 규칙 | 기숙사 [규칙]을 지켜 주세요.
+zh | 规则 | 请遵守宿舍[规定]。
+es | norma | Respete las [normas] de la residencia.
+id | peraturan | Patuhi [peraturan] asrama.
+vi | quy tắc | Hãy tuân thủ [quy định] ký túc xá.
+
+@ ja-n4 | 厳しい | 회사·공부
+ex | 部長はとても[厳しい]人です。
+en | strict | The manager is very [strict].
+ko | 엄하다, 엄격하다 | 부장님은 아주 [엄격한] 사람이에요.
+zh | 严格 | 部长是个很[严格]的人。
+es | estricto | El director es muy [estricto].
+id | tegas, ketat | Manajer itu orang yang sangat [tegas].
+vi | nghiêm khắc | Trưởng bộ phận rất [nghiêm khắc].
+
+@ ja-n4 | 君 | 사람
+ex | [君]も一緒に来ませんか。
+en | you (casual) | Won't [you] come with us?
+ko | 너, 자네 | [자네]도 함께 오지 않겠어요?
+zh | 你（口语） | [你]也一起来吧？
+es | tú | ¿No vienes [tú] también?
+id | kamu | [Kamu] tidak ikut juga?
+vi | cậu | [Cậu] cũng đi cùng chứ?

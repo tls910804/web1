@@ -1,0 +1,224 @@
+@ en-toefl | syllabus | 회사·공부
+ex | The exam dates are on the [syllabus].
+ko | 강의 계획서 | 시험 날짜는 [강의 계획서]에 있어요.
+ja | シラバス, 授業計画書 | 試験日は[シラバス]に載っています。
+zh | 教学大纲 | 考试日期写在[课程大纲]里。
+es | programa del curso | Las fechas de examen están en el [programa del curso].
+id | silabus | Tanggal ujian ada di [silabus].
+vi | đề cương môn học | Ngày thi ghi trong [đề cương môn học].
+
+@ en-toefl | prerequisite | 회사·공부
+ex | Basic math is a [prerequisite] for this course.
+ko | 선수 과목, 필수 조건 | 이 수업은 기초 수학이 [선수 과목]이에요.
+ja | 履修の前提条件 | この授業は基礎数学が[前提条件]です。
+zh | 先修条件 | 基础数学是这门课的[先修要求]。
+es | requisito previo | Las matemáticas básicas son un [requisito previo] del curso.
+id | prasyarat | Matematika dasar adalah [prasyarat] mata kuliah ini.
+vi | điều kiện tiên quyết | Toán cơ bản là [điều kiện tiên quyết] của môn này.
+
+@ en-toefl | undergraduate | 사람
+ex | As an [undergraduate], I studied history.
+ko | 학부생 | [학부생] 때 저는 역사를 공부했어요.
+ja | 学部生 | [学部生]のときは歴史を学びました。
+zh | 本科生 | 我[本科]时学的是历史。
+es | estudiante de grado | Como [estudiante de grado] estudié historia.
+id | mahasiswa S1 | Sebagai [mahasiswa S1], saya belajar sejarah.
+vi | sinh viên đại học | Hồi là [sinh viên đại học], tôi học sử.
+
+@ en-toefl | graduate | 회사·공부
+ex | I will [graduate] in February.
+ko | 졸업하다 | 저는 2월에 [졸업해요].
+ja | 卒業する | 私は2月に[卒業します]。
+zh | 毕业 | 我二月[毕业]。
+es | graduarse | Voy a [graduarme] en febrero.
+id | lulus | Saya akan [lulus] bulan Februari.
+vi | tốt nghiệp | Tôi sẽ [tốt nghiệp] vào tháng Hai.
+
+@ en-toefl | faculty | 사람
+ex | The [faculty] voted on the new rule.
+ko | 교수진 | [교수진]이 새 규칙에 투표했어요.
+ja | 教授陣 | [教授陣]が新しい規則について投票しました。
+zh | 全体教师 | [全体教师]对新规定进行了表决。
+es | profesorado | El [profesorado] votó la nueva norma.
+id | dewan dosen | [Dewan dosen] memberi suara soal aturan baru.
+vi | đội ngũ giảng viên | [Đội ngũ giảng viên] đã bỏ phiếu về quy định mới.
+
+@ en-toefl | advisor | 사람
+ex | My [advisor] helped me choose classes.
+ko | 지도 교수 | [지도 교수]님이 수업 고르는 걸 도와주셨어요.
+ja | 指導教員 | [指導教員]が授業選びを手伝ってくれました。
+zh | 指导老师, 导师 | [导师]帮我选了课。
+es | tutor académico | Mi [tutor académico] me ayudó a elegir las asignaturas.
+id | dosen pembimbing | [Dosen pembimbing] membantu saya memilih kelas.
+vi | cố vấn học tập | [Cố vấn học tập] giúp tôi chọn môn.
+
+@ en-toefl | essay | 회사·공부
+ex | The [essay] must be two pages long.
+ko | 에세이, 작문 과제 | [에세이]는 두 쪽이어야 해요.
+ja | 小論文 | [小論文]は2ページで書かなければなりません。
+zh | 短文, 论述文 | 这篇[文章]要写两页。
+es | ensayo | El [ensayo] debe tener dos páginas.
+id | esai | [Esai] itu harus dua halaman.
+vi | bài luận | [Bài luận] phải dài hai trang.
+
+@ en-toefl | summarize | 회사·공부
+ex | Please [summarize] the chapter in one page.
+ko | 요약하다 | 그 장을 한 쪽으로 [요약해] 주세요.
+ja | 要約する | その章を1ページに[要約し]てください。
+zh | 总结, 概括 | 请用一页纸[概括]这一章。
+es | resumir | [Resume] el capítulo en una página.
+id | merangkum | Tolong [rangkum] bab itu dalam satu halaman.
+vi | tóm tắt | Hãy [tóm tắt] chương này trong một trang.
+
+@ en-toefl | cite | 회사·공부
+ex | You must [cite] your sources.
+ko | 인용 출처를 밝히다 | [출처를 밝혀야] 해요.
+ja | 引用する, 出典を示す | 出典を[示さ]なければなりません。
+zh | 引用 | 必须[注明引用]来源。
+es | citar | Tienes que [citar] tus fuentes.
+id | mengutip | Anda harus [mengutip] sumbernya.
+vi | trích dẫn | Bạn phải [trích dẫn] nguồn.
+
+@ en-toefl | quote | 회사·공부
+ex | She began with a [quote] from the letter.
+ko | 인용문 | 그녀는 편지의 [인용문]으로 시작했어요.
+ja | 引用文 | 彼女は手紙の[引用]から始めました。
+zh | 引语, 引文 | 她以信里的一句[引文]开头。
+es | cita textual | Empezó con una [cita] de la carta.
+id | kutipan | Dia membuka dengan [kutipan] dari surat itu.
+vi | câu trích | Cô ấy mở đầu bằng một [câu trích] từ lá thư.
+
+@ en-toefl | outline | 회사·공부
+ex | Make an [outline] before you write.
+ko | 개요 | 쓰기 전에 [개요]를 짜세요.
+ja | 構成メモ, アウトライン | 書く前に[アウトライン]を作ってください。
+zh | 提纲 | 动笔前先列个[提纲]。
+es | esquema | Haz un [esquema] antes de escribir.
+id | kerangka tulisan | Buat [kerangka] sebelum menulis.
+vi | dàn ý | Hãy lập [dàn ý] trước khi viết.
+
+@ en-toefl | draft | 회사·공부
+ex | I finished the first [draft] last night.
+ko | 초안 | 어젯밤에 [초안]을 끝냈어요.
+ja | 下書き | 昨夜、最初の[下書き]を書き終えました。
+zh | 草稿, 初稿 | 我昨晚写完了[初稿]。
+es | borrador | Anoche terminé el primer [borrador].
+id | draf | Tadi malam saya selesaikan [draf] pertama.
+vi | bản nháp | Tối qua tôi viết xong [bản nháp] đầu.
+
+@ en-toefl | argument | 감정·생각
+ex | His [argument] is weak without examples.
+ko | 논거, 주장 | 예시가 없으면 그의 [주장]은 약해요.
+ja | 論拠, 主張 | 例がないので彼の[主張]は弱いです。
+zh | 论点 | 没有例子，他的[论点]很无力。
+es | argumento | Su [argumento] es débil sin ejemplos.
+id | argumen | [Argumennya] lemah tanpa contoh.
+vi | lập luận | [Lập luận] của anh ấy yếu vì thiếu ví dụ.
+
+@ en-toefl | assume | 감정·생각
+ex | Don't [assume] that everyone agrees.
+ko | (확인 없이) 가정하다 | 모두가 동의한다고 [단정하지] 마세요.
+ja | 思い込む, 仮定する | 全員が賛成だと[思い込ま]ないでください。
+zh | 假定, 想当然 | 别[想当然地认为]大家都同意。
+es | suponer | No [supongas] que todos están de acuerdo.
+id | berasumsi | Jangan [berasumsi] semua orang setuju.
+vi | cho rằng | Đừng [cho rằng] ai cũng đồng ý.
+
+@ en-toefl | imply | 감정·생각
+ex | His words [imply] that he knew.
+ko | 암시하다, 내비치다 | 그의 말은 그가 알고 있었음을 [암시해요].
+ja | ほのめかす, 暗に示す | 彼の言葉は知っていたことを[ほのめかして]います。
+zh | 暗示 | 他的话[暗示]他早就知道。
+es | dar a entender | Sus palabras [dan a entender] que lo sabía.
+id | menyiratkan | Ucapannya [menyiratkan] bahwa dia tahu.
+vi | ngụ ý | Lời anh ta [ngụ ý] rằng anh ta đã biết.
+
+@ en-toefl | infer | 감정·생각
+ex | From the tracks, we can [infer] its size.
+ko | 추론하다 | 발자국을 보면 크기를 [짐작할] 수 있어요.
+ja | 推測する, 推論する | 足跡から大きさを[推測]できます。
+zh | 推断 | 从脚印可以[推断]它的大小。
+es | deducir | Por las huellas podemos [deducir] su tamaño.
+id | menebak dari petunjuk | Dari jejaknya kita bisa [menebak] ukurannya.
+vi | suy ra | Từ dấu chân có thể [suy ra] kích cỡ của nó.
+
+@ en-toefl | illustrate | 회사·공부
+ex | This chart helps [illustrate] the change.
+ko | (예를 들어) 설명하다 | 이 도표는 변화를 [설명하는] 데 도움이 돼요.
+ja | 図や例で示す | このグラフは変化を[示す]のに役立ちます。
+zh | 举例说明, 阐明 | 这张图表有助于[说明]这一变化。
+es | ilustrar | Este gráfico ayuda a [ilustrar] el cambio.
+id | mengilustrasikan | Grafik ini membantu [mengilustrasikan] perubahan itu.
+vi | minh họa | Biểu đồ này giúp [minh họa] sự thay đổi.
+
+@ en-toefl | indicate | 회사·공부
+ex | The signs [indicate] a coming storm.
+ko | 나타내다, 시사하다 | 그 징후들은 폭풍이 온다는 걸 [나타내요].
+ja | 示す, 兆しを見せる | その兆候は嵐が来ることを[示して]います。
+zh | 表明, 预示 | 这些迹象[表明]暴风雨要来了。
+es | indicar | Las señales [indican] que viene una tormenta.
+id | menunjukkan tanda | Tanda-tanda itu [menunjukkan] badai akan datang.
+vi | cho thấy | Các dấu hiệu [cho thấy] bão sắp đến.
+
+@ en-toefl | reveal | 회사·공부
+ex | The test may [reveal] the cause.
+ko | 밝혀내다, 드러내다 | 검사로 원인이 [밝혀질] 수도 있어요.
+ja | 明らかにする | 検査で原因が[明らかになる]かもしれません。
+zh | 揭示 | 检测也许能[揭示]原因。
+es | revelar | La prueba puede [revelar] la causa.
+id | mengungkap | Tes itu mungkin [mengungkap] penyebabnya.
+vi | tiết lộ, làm rõ | Xét nghiệm có thể [làm rõ] nguyên nhân.
+
+@ en-toefl | identify | 회사·공부
+ex | Can you [identify] this bird?
+ko | 식별하다, 알아보다 | 이 새가 뭔지 [알아볼] 수 있어요?
+ja | 識別する, 特定する | この鳥の種類が[分かり]ますか。
+zh | 辨认, 识别 | 你能[认出]这是什么鸟吗？
+es | identificar | ¿Puedes [identificar] este pájaro?
+id | mengenali | Bisakah kamu [mengenali] burung ini?
+vi | nhận dạng | Bạn [nhận dạng] được con chim này không?
+
+@ en-toefl | classify | 회사·공부
+ex | We [classify] rocks into three types.
+ko | 분류하다 | 우리는 암석을 세 종류로 [분류해요].
+ja | 分類する | 岩石は3種類に[分類します]。
+zh | 分类 | 我们把岩石[分]为三类。
+es | clasificar | [Clasificamos] las rocas en tres tipos.
+id | mengklasifikasikan | Kita [mengklasifikasikan] batuan menjadi tiga jenis.
+vi | phân loại | Người ta [phân loại] đá thành ba nhóm.
+
+@ en-toefl | compare | 회사·공부
+ex | Let's [compare] the two maps.
+ko | 비교하다 | 두 지도를 [비교해] 봐요.
+ja | 比べる | 二つの地図を[比べて]みましょう。
+zh | 比较 | 我们来[比较]一下这两张地图。
+es | comparar | Vamos a [comparar] los dos mapas.
+id | membandingkan | Ayo [bandingkan] kedua peta itu.
+vi | so sánh | Hãy [so sánh] hai tấm bản đồ.
+
+@ en-toefl | differ | 기본 동사·형용사
+ex | The two twins [differ] in height.
+ko | 다르다 | 그 쌍둥이는 키가 [달라요].
+ja | 異なる | その双子は身長が[違います]。
+zh | 不同, 有差异 | 这对双胞胎身高[不同]。
+es | diferir | Los dos gemelos [difieren] en altura.
+id | berbeda | Si kembar itu [berbeda] tinggi badan.
+vi | khác nhau | Hai anh em sinh đôi [khác] nhau về chiều cao.
+
+@ en-toefl | resemble | 기본 동사·형용사
+ex | Some insects [resemble] dry leaves.
+ko | 닮다 | 어떤 곤충은 마른 잎을 [닮았어요].
+ja | 似ている | ある昆虫は枯れ葉に[似て]います。
+zh | 像, 类似 | 有些昆虫[像]枯叶。
+es | parecerse a | Algunos insectos [se parecen a] hojas secas.
+id | menyerupai | Beberapa serangga [menyerupai] daun kering.
+vi | giống với | Một số côn trùng [giống] lá khô.
+
+@ en-toefl | accumulate | 기본 동사·형용사
+ex | Dust can [accumulate] on the shelves.
+ko | 쌓이다, 축적되다 | 선반에는 먼지가 [쌓일] 수 있어요.
+ja | 蓄積する, たまる | 棚にはほこりが[たまる]ことがあります。
+zh | 积累, 堆积 | 架子上会[积]灰。
+es | acumularse | El polvo puede [acumularse] en los estantes.
+id | menumpuk | Debu bisa [menumpuk] di rak.
+vi | tích tụ | Bụi có thể [tích tụ] trên kệ.

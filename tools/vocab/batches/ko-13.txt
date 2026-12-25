@@ -1,0 +1,224 @@
+@ ko-topik1 | 지금 | 시간·약속
+ex | [지금] 몇 시예요?
+en | now | What time is it [now]?
+ja | 今 | [今]何時ですか。
+zh | 现在 | [现在]几点了？
+es | ahora | ¿Qué hora es [ahora]?
+id | sekarang | [Sekarang] jam berapa?
+vi | bây giờ | [Bây giờ] là mấy giờ?
+
+@ ko-topik1 | 아까 | 시간·약속
+ex | [아까] 전화했어요.
+en | a little while ago | I called [a little while ago].
+ja | さっき | [さっき]電話しました。
+zh | 刚才 | 我[刚才]打过电话。
+es | hace un rato | Te llamé [hace un rato].
+id | tadi | [Tadi] saya sudah menelepon.
+vi | lúc nãy | [Lúc nãy] mình có gọi.
+
+@ ko-topik1 | 이따가 | 시간·약속
+ex | [이따가] 다시 올게요.
+en | later (today) | I'll come back [later].
+ja | あとで | [あとで]また来ます。
+zh | 待会儿 | 我[待会儿]再来。
+es | dentro de un rato | Vuelvo [dentro de un rato].
+id | nanti | [Nanti] saya datang lagi.
+vi | lát nữa | [Lát nữa] mình quay lại.
+
+@ ko-topik1 | 나중에 | 시간·약속
+ex | [나중에] 같이 가요.
+en | some other time | Let's go together [some other time].
+ja | 今度、いつか | [今度]一緒に行きましょう。
+zh | 以后，改天 | 我们[改天]一起去吧。
+es | más adelante, otro día | Vamos juntos [otro día].
+id | lain kali | [Lain kali] kita pergi bareng.
+vi | sau này, khi khác | [Khi khác] mình đi cùng nhé.
+
+@ ko-topik1 | 벌써 | 시간·약속
+ex | [벌써] 다 먹었어요?
+en | already | Have you finished eating [already]?
+ja | もう | [もう]全部食べたんですか。
+zh | 已经（这么快） | 你[这么快]就吃完了？
+es | ya (tan pronto) | ¿[Ya] te lo has comido todo?
+id | sudah (secepat itu) | [Sudah] habis dimakan?
+vi | đã (nhanh thế) | Bạn ăn xong [rồi] à?
+
+@ ko-topik1 | 아직 | 시간·약속
+ex | 숙제를 [아직] 못 했어요.
+en | not yet, still | I haven't done my homework [yet].
+ja | まだ | 宿題を[まだ]していません。
+zh | 还（没） | 我作业[还]没做。
+es | todavía, aún | [Todavía] no he hecho los deberes.
+id | belum, masih | Saya [belum] mengerjakan PR.
+vi | vẫn chưa | Mình [vẫn chưa] làm bài tập.
+
+@ ko-topik1 | 먼저 | 시간·약속
+ex | 제가 [먼저] 갈게요.
+en | first, ahead | I'll head out [first].
+ja | 先に | [お先に]失礼します。
+zh | 先 | 我[先]走了。
+es | primero, antes | Me voy yo [primero].
+id | duluan, lebih dulu | Saya [duluan] ya.
+vi | trước | Mình về [trước] nhé.
+
+@ ko-topik1 | 항상 | 시간·약속
+ex | 그 친구는 [항상] 웃어요.
+en | always | That friend is [always] smiling.
+ja | いつも | あの友達は[いつも]笑っています。
+zh | 总是 | 那个朋友[总是]笑眯眯的。
+es | siempre | Ese amigo [siempre] está sonriendo.
+id | selalu | Teman itu [selalu] tersenyum.
+vi | luôn luôn | Bạn ấy [lúc nào cũng] cười.
+
+@ ko-topik1 | 자주 | 시간·약속
+ex | 이 식당에 [자주] 와요.
+en | often | I come to this restaurant [often].
+ja | よく | この店には[よく]来ます。
+zh | 经常 | 我[经常]来这家餐馆。
+es | a menudo | Vengo [a menudo] a este restaurante.
+id | sering | Saya [sering] ke rumah makan ini.
+vi | thường xuyên | Mình [hay] đến quán này.
+
+@ ko-topik1 | 가끔 | 시간·약속
+ex | [가끔] 영화관에 가요.
+en | sometimes | I [sometimes] go to the movies.
+ja | たまに | [たまに]映画館に行きます。
+zh | 偶尔 | 我[偶尔]去电影院。
+es | a veces | [A veces] voy al cine.
+id | kadang-kadang | [Kadang-kadang] saya ke bioskop.
+vi | thỉnh thoảng | [Thỉnh thoảng] mình đi xem phim.
+
+@ ko-topik1 | 매일 | 시간·약속
+ex | [매일] 일기를 써요.
+en | every day | I write in my diary [every day].
+ja | 毎日 | [毎日]日記を書きます。
+zh | 每天 | 我[每天]写日记。
+es | cada día | Escribo un diario [cada día].
+id | setiap hari | Saya menulis buku harian [setiap hari].
+vi | hằng ngày | [Hằng ngày] mình viết nhật ký.
+
+@ ko-topik1 | 다시 | 자주 쓰는 표현
+ex | 한 번 [다시] 해 볼게요.
+en | again | I'll try it [again].
+ja | もう一度、また | [もう一度]やってみます。
+zh | 再，重新 | 我[再]试一次。
+es | otra vez, de nuevo | Lo intentaré [de nuevo].
+id | lagi, ulang | Saya coba [lagi].
+vi | lại | Mình thử [lại] một lần.
+
+@ ko-topik1 | 같이 | 자주 쓰는 표현
+ex | 저하고 [같이] 가요.
+en | together | Let's go [together].
+ja | 一緒に | 私と[一緒に]行きましょう。
+zh | 一起 | 跟我[一起]走吧。
+es | juntos | Vamos [juntos].
+id | bersama | Pergi [bareng] saya, yuk.
+vi | cùng nhau | Đi [cùng] mình nhé.
+
+@ ko-topik1 | 혼자 | 자주 쓰는 표현
+ex | [혼자] 여행한 적이 있어요.
+en | alone, by oneself | I've traveled [alone] before.
+ja | 一人で | [一人で]旅行したことがあります。
+zh | 独自，一个人 | 我[一个人]旅行过。
+es | solo | He viajado [solo] alguna vez.
+id | sendirian | Saya pernah bepergian [sendirian].
+vi | một mình | Mình từng đi du lịch [một mình].
+
+@ ko-topik1 | 아주 | 자주 쓰는 표현
+ex | 이 빵은 [아주] 맛있어요.
+en | very | This bread is [very] tasty.
+ja | とても | このパンは[とても]おいしいです。
+zh | 很，非常 | 这个面包[非常]好吃。
+es | muy | Este pan está [muy] rico.
+id | sangat | Roti ini [sangat] enak.
+vi | rất | Bánh này ngon [lắm].
+
+@ ko-topik1 | 정말 | 자주 쓰는 표현
+ex | [정말] 고마워요.
+en | really, truly | Thank you, [really].
+ja | 本当に | [本当に]ありがとう。
+zh | 真，真的 | [真的]很感谢。
+es | de verdad | [De verdad], gracias.
+id | benar-benar | [Benar-benar] terima kasih.
+vi | thật sự | Cảm ơn bạn [thật nhiều].
+
+@ ko-topik1 | 너무 | 자주 쓰는 표현
+ex | 소리가 [너무] 커요.
+en | too (excessively) | The sound is [too] loud.
+ja | あまりに、〜すぎる | 音が大き[すぎ]ます。
+zh | 太 | 声音[太]大了。
+es | demasiado | El sonido está [demasiado] alto.
+id | terlalu | Suaranya [terlalu] keras.
+vi | quá | Âm thanh to [quá].
+
+@ ko-topik1 | 조금 | 자주 쓰는 표현
+ex | 설탕을 [조금] 넣었어요.
+en | a little | I added [a little] sugar.
+ja | 少し | 砂糖を[少し]入れました。
+zh | 一点儿 | 我放了[一点儿]糖。
+es | un poco | Le puse [un poco] de azúcar.
+id | sedikit | Saya beri [sedikit] gula.
+vi | một chút | Mình cho [một chút] đường.
+
+@ ko-topik1 | 많이 | 자주 쓰는 표현
+ex | [많이] 드세요.
+en | a lot, plenty | Please eat [plenty].
+ja | たくさん | [たくさん]召し上がってください。
+zh | 多，很多 | 请[多]吃点。
+es | mucho | Come [mucho].
+id | banyak | Makan yang [banyak] ya.
+vi | nhiều | Ăn [nhiều] vào nhé.
+
+@ ko-topik1 | 더 | 자주 쓰는 표현
+ex | 밥을 [더] 주세요.
+en | more | Some [more] rice, please.
+ja | もっと | ご飯を[もっと]ください。
+zh | 再，更 | 请[再]来点饭。
+es | más | Ponme [más] arroz, por favor.
+id | tambah, lebih | Minta [tambah] nasi.
+vi | thêm | Cho mình [thêm] cơm.
+
+@ ko-topik1 | 덜 | 자주 쓰는 표현
+ex | 이거는 [덜] 매워요.
+en | less | This one is [less] spicy.
+ja | より少なく、〜ほど〜ない | こっちは辛さが[控えめ]です。
+zh | 不那么，较少 | 这个[没那么]辣。
+es | menos | Este pica [menos].
+id | kurang | Yang ini [kurang] pedas.
+vi | ít hơn | Món này [ít] cay hơn.
+
+@ ko-topik1 | 제일 | 자주 쓰는 표현
+ex | 여름을 [제일] 좋아해요.
+en | most, best | I like summer the [most].
+ja | 一番 | 夏が[一番]好きです。
+zh | 最 | 我[最]喜欢夏天。
+es | el que más | El verano es lo que [más] me gusta.
+id | paling | Saya [paling] suka musim panas.
+vi | nhất | Mình thích mùa hè [nhất].
+
+@ ko-topik1 | 이미 | 시간·약속
+ex | 기차는 [이미] 떠났어요.
+en | already (done) | The train has [already] left.
+ja | すでに | 電車は[すでに]出発しました。
+zh | 已经 | 火车[已经]开走了。
+es | ya | El tren [ya] se ha ido.
+id | sudah (terlanjur) | Keretanya [sudah] berangkat.
+vi | đã ... rồi | Tàu [đã] chạy mất rồi.
+
+@ ko-topik1 | 빨리 | 자주 쓰는 표현
+ex | [빨리] 오세요.
+en | quickly, hurry | Come [quickly].
+ja | 早く | [早く]来てください。
+zh | 快点 | 你[快点]来。
+es | rápido, pronto | Ven [rápido].
+id | cepat-cepat | [Cepat] datang ya.
+vi | nhanh lên | Đến [nhanh] nhé.
+
+@ ko-topik1 | 천천히 | 자주 쓰는 표현
+ex | [천천히] 드세요.
+en | slowly | Take your time and eat [slowly].
+ja | ゆっくり | [ゆっくり]召し上がってください。
+zh | 慢慢地 | 请[慢慢]吃。
+es | despacio | Come [despacio].
+id | pelan-pelan | Makan [pelan-pelan] saja.
+vi | từ từ | Cứ ăn [từ từ] thôi.

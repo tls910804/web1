@@ -1,0 +1,224 @@
+@ ko-topik2 | 직장 | 회사·공부
+ex | 새 [직장]을 구하고 있어요.
+en | workplace, job | I'm looking for a new [job].
+ja | 職場 | 新しい[職場]を探しています。
+zh | 工作单位 | 我在找新[工作]。
+es | puesto de trabajo | Estoy buscando un nuevo [empleo].
+id | tempat kerja | Saya sedang mencari [tempat kerja] baru.
+vi | chỗ làm | Mình đang tìm [chỗ làm] mới.
+
+@ ko-topik2 | 취직 | 회사·공부
+ex | 졸업하고 바로 [취직]했어요.
+en | getting a job | I [got a job] right after graduating.
+ja | 就職 | 卒業してすぐ[就職]しました。
+zh | 就业，找到工作 | 我毕业后马上[就业]了。
+es | colocación laboral | [Encontré trabajo] nada más graduarme.
+id | diterima kerja | Setelah lulus saya langsung [dapat kerja].
+vi | có việc làm | Tốt nghiệp xong mình [có việc] ngay.
+
+@ ko-topik2 | 면접 | 회사·공부
+ex | 내일 [면접]을 봐요.
+en | interview (job) | I have an [interview] tomorrow.
+ja | 面接 | 明日[面接]を受けます。
+zh | 面试 | 我明天[面试]。
+es | entrevista | Mañana tengo una [entrevista].
+id | wawancara | Besok saya ada [wawancara].
+vi | phỏng vấn | Mai mình đi [phỏng vấn].
+
+@ ko-topik2 | 출근 | 회사·공부
+ex | 보통 아홉 시에 [출근]해요.
+en | going to work | I usually [get to work] at nine.
+ja | 出勤 | 普段は9時に[出勤]します。
+zh | 上班 | 我一般九点[上班]。
+es | entrada al trabajo | Suelo [entrar a trabajar] a las nueve.
+id | berangkat kerja | Saya biasanya [masuk kerja] jam sembilan.
+vi | đi làm | Mình thường [đi làm] lúc chín giờ.
+
+@ ko-topik2 | 퇴근 | 회사·공부
+ex | [퇴근] 후에 만나요.
+en | leaving work | Let's meet after [work].
+ja | 退勤 | [退勤]後に会いましょう。
+zh | 下班 | [下班]后见面吧。
+es | salida del trabajo | Quedamos después de la [salida del trabajo].
+id | pulang kerja | Ketemu setelah [pulang kerja] ya.
+vi | tan làm | Gặp nhau sau giờ [tan làm] nhé.
+
+@ ko-topik2 | 출장 | 회사·공부
+ex | 다음 주에 일본으로 [출장] 가요.
+en | business trip | I'm going to Japan on a [business trip] next week.
+ja | 出張 | 来週日本へ[出張]します。
+zh | 出差 | 我下周去日本[出差]。
+es | viaje de negocios | La próxima semana tengo un [viaje de negocios] a Japón.
+id | dinas luar | Minggu depan saya [dinas] ke Jepang.
+vi | đi công tác | Tuần sau mình đi [công tác] ở Nhật.
+
+@ ko-topik2 | 승진 | 회사·공부
+ex | 선배가 과장으로 [승진]했어요.
+en | promotion | My senior got a [promotion] to manager.
+ja | 昇進 | 先輩が課長に[昇進]しました。
+zh | 晋升 | 前辈[晋升]为科长了。
+es | ascenso | Mi compañero veterano consiguió un [ascenso] a jefe.
+id | kenaikan jabatan | Senior saya [naik jabatan] jadi manajer.
+vi | thăng chức | Tiền bối được [thăng chức] trưởng phòng.
+
+@ ko-topik2 | 동료 | 사람
+ex | [동료]가 일을 도와줬어요.
+en | colleague | A [colleague] helped me with the work.
+ja | 同僚 | [同僚]が仕事を手伝ってくれました。
+zh | 同事 | [同事]帮我干了活。
+es | colega, compañero | Un [compañero] me ayudó con el trabajo.
+id | rekan kerja | [Rekan kerja] membantu pekerjaan saya.
+vi | đồng nghiệp | [Đồng nghiệp] đã giúp mình.
+
+@ ko-topik2 | 업무 | 회사·공부
+ex | 오늘은 [업무]가 많아요.
+en | work duties, tasks | I have a lot of [work] today.
+ja | 業務 | 今日は[業務]が多いです。
+zh | 业务，工作任务 | 今天[工作]很多。
+es | tareas laborales | Hoy tengo muchas [tareas].
+id | tugas kerja | Hari ini [tugas] saya banyak.
+vi | công việc (nghiệp vụ) | Hôm nay nhiều [công việc].
+
+@ ko-topik2 | 보고서 | 회사·공부
+ex | [보고서]를 내일까지 내야 해요.
+en | report | I have to hand in the [report] by tomorrow.
+ja | 報告書 | [報告書]を明日までに出さないといけません。
+zh | 报告 | [报告]明天之前得交。
+es | informe | Tengo que entregar el [informe] para mañana.
+id | laporan | [Laporan] harus dikumpulkan paling lambat besok.
+vi | báo cáo | Mình phải nộp [báo cáo] trước ngày mai.
+
+@ ko-topik2 | 발표 | 회사·공부
+ex | [발표]가 끝나서 후련해요.
+en | presentation | I'm relieved the [presentation] is over.
+ja | 発表 | [発表]が終わってすっきりしました。
+zh | 发表，报告 | [发表]结束了，轻松多了。
+es | presentación, exposición | Qué alivio haber terminado la [exposición].
+id | presentasi | Lega, [presentasi]nya sudah selesai.
+vi | bài thuyết trình | [Thuyết trình] xong, nhẹ cả người.
+
+@ ko-topik2 | 자료 | 회사·공부
+ex | 회의 [자료]를 준비했어요.
+en | materials, data | I prepared the meeting [materials].
+ja | 資料 | 会議の[資料]を準備しました。
+zh | 资料 | 我准备了会议[资料]。
+es | material, datos | He preparado el [material] de la reunión.
+id | bahan, data | Saya sudah siapkan [bahan] rapat.
+vi | tài liệu | Mình đã chuẩn bị [tài liệu] họp.
+
+@ ko-topik2 | 계약 | 회사·공부
+ex | 어제 집 [계약]을 했어요.
+en | contract | I signed the house [contract] yesterday.
+ja | 契約 | 昨日、家の[契約]をしました。
+zh | 合同，签约 | 昨天我签了房子的[合同]。
+es | contrato | Ayer firmé el [contrato] de la casa.
+id | kontrak | Kemarin saya menandatangani [kontrak] rumah.
+vi | hợp đồng | Hôm qua mình ký [hợp đồng] nhà.
+
+@ ko-topik2 | 저축 | 쇼핑·돈
+ex | 월급의 반을 [저축]해요.
+en | savings | I put half my salary into [savings].
+ja | 貯金 | 給料の半分を[貯金]します。
+zh | 储蓄 | 我把工资的一半[存起来]。
+es | ahorro | [Ahorro] la mitad del sueldo.
+id | tabungan | Saya [menabung] separuh gaji.
+vi | tiết kiệm | Mình [để dành] nửa tháng lương.
+
+@ ko-topik2 | 소비 | 쇼핑·돈
+ex | 요즘 [소비]를 줄이고 있어요.
+en | consumption, spending | I'm cutting my [spending] these days.
+ja | 消費 | 最近[消費]を減らしています。
+zh | 消费 | 最近我在减少[消费]。
+es | consumo, gasto | Últimamente estoy reduciendo el [gasto].
+id | konsumsi, belanja | Akhir-akhir ini saya mengurangi [belanja].
+vi | tiêu dùng | Dạo này mình đang bớt [chi tiêu].
+
+@ ko-topik2 | 할인 | 쇼핑·돈
+ex | 학생은 [할인]을 받을 수 있어요.
+en | discount | Students can get a [discount].
+ja | 割引 | 学生は[割引]が受けられます。
+zh | 折扣 | 学生可以享受[折扣]。
+es | descuento | Los estudiantes tienen [descuento].
+id | diskon | Pelajar bisa dapat [diskon].
+vi | giảm giá | Học sinh được [giảm giá].
+
+@ ko-topik2 | 환불 | 쇼핑·돈
+ex | [환불]은 일주일 안에 하세요.
+en | refund | Please request a [refund] within a week.
+ja | 払い戻し、返金 | [返金]は一週間以内にしてください。
+zh | 退款 | [退款]请在一周内办理。
+es | reembolso | Pida el [reembolso] en el plazo de una semana.
+id | pengembalian uang | [Pengembalian uang] paling lambat seminggu.
+vi | hoàn tiền | [Hoàn tiền] trong vòng một tuần nhé.
+
+@ ko-topik2 | 교환 | 쇼핑·돈
+ex | 사이즈가 안 맞아서 [교환]했어요.
+en | exchange | The size didn't fit, so I got an [exchange].
+ja | 交換 | サイズが合わなくて[交換]しました。
+zh | 换货，交换 | 尺码不合适，我[换]了一件。
+es | cambio | No era mi talla, así que hice un [cambio].
+id | penukaran | Ukurannya tidak pas, jadi saya [tukar].
+vi | đổi hàng | Không vừa cỡ nên mình đã [đổi].
+
+@ ko-topik2 | 배달 | 음식
+ex | 저녁에 치킨을 [배달]시켰어요.
+en | delivery (food) | I ordered chicken [delivery] for dinner.
+ja | 出前、配達 | 夕飯にチキンの[出前]を頼みました。
+zh | 外卖 | 晚上我叫了炸鸡[外卖]。
+es | entrega a domicilio | Pedí pollo a [domicilio] para cenar.
+id | pesan antar | Malam ini saya pesan [antar] ayam goreng.
+vi | giao đồ ăn | Tối mình gọi gà [giao tận nơi].
+
+@ ko-topik2 | 주문 | 음식
+ex | [주문]하신 음식 나왔습니다.
+en | order | Here's the food you [ordered].
+ja | 注文 | ご[注文]のお料理です。
+zh | 点菜，订单 | 您[点]的菜来了。
+es | pedido | Aquí tiene su [pedido].
+id | pesanan | Ini [pesanan] Anda.
+vi | gọi món | Món quý khách [gọi] đây ạ.
+
+@ ko-topik2 | 택배 | 쇼핑·돈
+ex | [택배]가 문 앞에 왔어요.
+en | parcel delivery | The [parcel] is at the door.
+ja | 宅配便 | [宅配便]がドアの前に届きました。
+zh | 快递 | [快递]到门口了。
+es | paquete (mensajería) | El [paquete] está en la puerta.
+id | paket kiriman | [Paket]nya sudah di depan pintu.
+vi | bưu phẩm chuyển phát | [Bưu phẩm] đến trước cửa rồi.
+
+@ ko-topik2 | 요금 | 쇼핑·돈
+ex | 지하철 [요금]이 올랐어요.
+en | fare, fee | The subway [fare] went up.
+ja | 料金 | 地下鉄の[料金]が上がりました。
+zh | 费用，票价 | 地铁[票价]涨了。
+es | tarifa | Ha subido la [tarifa] del metro.
+id | tarif | [Tarif] kereta bawah tanah naik.
+vi | giá cước | [Giá vé] tàu điện tăng rồi.
+
+@ ko-topik2 | 세금 | 쇼핑·돈
+ex | 월급에서 [세금]이 빠져요.
+en | tax | [Tax] is taken out of my salary.
+ja | 税金 | 給料から[税金]が引かれます。
+zh | 税 | 工资里要扣[税]。
+es | impuesto | Del sueldo se descuentan [impuestos].
+id | pajak | [Pajak] dipotong dari gaji.
+vi | thuế | Lương bị trừ [thuế].
+
+@ ko-topik2 | 통장 | 쇼핑·돈
+ex | 은행에서 [통장]을 만들었어요.
+en | bankbook, account | I opened a [bank account] at the bank.
+ja | 通帳 | 銀行で[通帳]を作りました。
+zh | 存折，账户 | 我在银行开了[账户]。
+es | libreta bancaria, cuenta | Abrí una [cuenta] en el banco.
+id | buku rekening | Saya membuka [rekening] di bank.
+vi | sổ tài khoản | Mình mở [tài khoản] ở ngân hàng.
+
+@ ko-topik2 | 현금 | 쇼핑·돈
+ex | [현금]으로 계산할게요.
+en | cash | I'll pay in [cash].
+ja | 現金 | [現金]で払います。
+zh | 现金 | 我付[现金]。
+es | efectivo | Pago en [efectivo].
+id | uang tunai | Saya bayar [tunai].
+vi | tiền mặt | Mình trả bằng [tiền mặt].

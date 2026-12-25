@@ -1,0 +1,224 @@
+@ vi-nltv | phong tục | 자주 쓰는 표현
+ex | Mỗi vùng có [phong tục] riêng.
+en | custom | Every region has its own [customs].
+ko | 풍습 | 지역마다 고유한 [풍습]이 있어요.
+ja | 風習 | 地方ごとに独自の[風習]があります。
+zh | 风俗 | 每个地方有自己的[风俗]。
+es | costumbre local | Cada región tiene sus propias [costumbres].
+id | adat istiadat | Tiap daerah punya [adat] sendiri.
+
+@ vi-nltv | truyền thống | 자주 쓰는 표현
+ex | Áo dài là trang phục [truyền thống].
+en | traditional | The ao dai is a [traditional] outfit.
+ko | 전통의 | 아오자이는 [전통] 의상이에요.
+ja | 伝統的な | アオザイは[伝統]衣装です。
+zh | 传统 | 奥黛是[传统]服装。
+es | tradicional | El ao dai es un traje [tradicional].
+id | tradisional | Ao dai adalah pakaian [tradisional].
+
+@ vi-nltv | lễ hội | 일상·약속
+ex | Làng tôi có [lễ hội] vào mùa xuân.
+en | festival | My village holds a [festival] in spring.
+ko | 축제 | 우리 마을은 봄에 [축제]가 열려요.
+ja | 祭り | 私の村では春に[お祭り]があります。
+zh | 节庆，庙会 | 我们村春天有[庙会]。
+es | fiesta, festival | En mi pueblo hay una [fiesta] en primavera.
+id | festival | Di desa saya ada [festival] tiap musim semi.
+
+@ vi-nltv | đám cưới | 일상·약속
+ex | Thứ Bảy tôi đi ăn [đám cưới].
+en | wedding | I'm going to a [wedding] on Saturday.
+ko | 결혼식 | 토요일에 [결혼식]에 가요.
+ja | 結婚式 | 土曜日は[結婚式]に行きます。
+zh | 婚礼 | 周六我去喝[喜酒]。
+es | boda | El sábado voy a una [boda].
+id | pesta pernikahan | Sabtu saya ke [kondangan].
+
+@ vi-nltv | sinh nhật | 일상·약속
+ex | [Sinh nhật] bạn là ngày nào?
+en | birthday | When is your [birthday]?
+ko | 생일 | [생일]이 며칠이에요?
+ja | 誕生日 | [お誕生日]はいつですか。
+zh | 生日 | 你[生日]是哪天？
+es | cumpleaños | ¿Qué día es tu [cumpleaños]?
+id | ulang tahun | [Ulang tahun]mu tanggal berapa?
+
+@ vi-nltv | quà | 일상·약속
+ex | Đây là [quà] tôi mang từ Hàn sang.
+en | gift | This is a [gift] I brought from Korea.
+ko | 선물 | 이건 한국에서 가져온 [선물]이에요.
+ja | お土産、贈り物 | これは韓国から持ってきた[お土産]です。
+zh | 礼物 | 这是我从韩国带来的[礼物]。
+es | regalo | Este es un [regalo] que traje de Corea.
+id | oleh-oleh, hadiah | Ini [oleh-oleh] yang saya bawa dari Korea.
+
+@ vi-nltv | hàng xóm | 사람
+ex | [Hàng xóm] cho nhà tôi ít rau.
+en | neighbor | Our [neighbor] gave us some vegetables.
+ko | 이웃 | [이웃]이 채소를 좀 나눠 줬어요.
+ja | 隣人、ご近所 | [ご近所さん]が野菜を少しくれました。
+zh | 邻居 | [邻居]给了我们一些菜。
+es | vecino | El [vecino] nos ha dado algo de verdura.
+id | tetangga | [Tetangga] memberi kami sedikit sayur.
+
+@ vi-nltv | họ hàng | 사람
+ex | Tết là dịp đi thăm [họ hàng].
+en | relatives | Tet is a time to visit [relatives].
+ko | 친척 | 설은 [친척] 집에 인사 가는 때예요.
+ja | 親戚 | テトは[親戚]を訪ねる時期です。
+zh | 亲戚 | 春节是走[亲戚]的时候。
+es | parientes | El Tet es el momento de visitar a los [parientes].
+id | kerabat | Tet adalah saatnya mengunjungi [kerabat].
+
+@ vi-nltv | ông bà | 사람
+ex | Hè nào em cũng về thăm [ông bà].
+en | grandparents | Every summer I visit my [grandparents].
+ko | 조부모님 | 저는 여름마다 [할아버지 할머니]를 뵈러 가요.
+ja | 祖父母 | 毎年夏に[祖父母]に会いに行きます。
+zh | 爷爷奶奶 | 每年夏天我都回去看[爷爷奶奶]。
+es | abuelos | Cada verano voy a ver a mis [abuelos].
+id | kakek nenek | Tiap liburan saya menengok [kakek nenek].
+
+@ vi-nltv | thăm | 일상·약속
+ex | Chiều nay tôi đi [thăm] thầy cũ.
+en | to visit (someone) | I'm going to [visit] my old teacher.
+ko | 방문하다, 찾아뵙다 | 오늘 오후에 옛 은사님을 [찾아뵈러] 가요.
+ja | 訪ねる、見舞う | 午後、昔の先生を[訪ね]に行きます。
+zh | 看望 | 今天下午我去[看望]以前的老师。
+es | visitar (a alguien) | Esta tarde voy a [ver] a mi antiguo profesor.
+id | menjenguk, mengunjungi | Sore ini saya mau [mengunjungi] guru lama.
+
+@ vi-nltv | giới thiệu | 일상·약속
+ex | Xin [giới thiệu], đây là vợ tôi.
+en | to introduce | Let me [introduce] you: this is my wife.
+ko | 소개하다 | [소개할게요], 제 아내예요.
+ja | 紹介する | [ご紹介し]ます。こちらは妻です。
+zh | 介绍 | [介绍]一下，这是我太太。
+es | presentar | Te [presento]: esta es mi mujer.
+id | memperkenalkan | [Perkenalkan], ini istri saya.
+
+@ vi-nltv | liên lạc | 일상·약속
+ex | Lâu rồi tôi không [liên lạc] với cô ấy.
+en | to get in touch | I haven't been in [touch] with her for ages.
+ko | 연락하다 | 그녀랑 [연락한] 지 오래됐어요.
+ja | 連絡する | 彼女とは長いこと[連絡して]いません。
+zh | 联系 | 我好久没跟她[联系]了。
+es | contactar | Hace mucho que no [hablo] con ella.
+id | berkomunikasi, kontak | Sudah lama saya tidak [kontak] dengan dia.
+
+@ vi-nltv | tin nhắn | 일상·약속
+ex | Tôi gửi [tin nhắn] rồi đấy.
+en | text message | I've sent you a [message].
+ko | 문자, 메시지 | [메시지] 보냈어요.
+ja | メッセージ | [メッセージ]を送りましたよ。
+zh | 短信，消息 | 我发[消息]了。
+es | mensaje | Ya te mandé el [mensaje].
+id | pesan singkat | [Pesan]nya sudah saya kirim.
+
+@ vi-nltv | mạng | 자주 쓰는 표현
+ex | Ở đây [mạng] yếu quá.
+en | network, internet | The [internet] is really weak here.
+ko | 인터넷, 통신망 | 여기는 [인터넷]이 너무 약해요.
+ja | ネット回線 | ここは[ネット]がとても弱いです。
+zh | 网络 | 这里[网]太差了。
+es | red, internet | Aquí el [internet] va fatal.
+id | jaringan internet | Di sini [sinyal]nya lemah sekali.
+
+@ vi-nltv | thông tin | 회사·공부
+ex | Tôi cần thêm [thông tin] về khóa học.
+en | information | I need more [information] about the course.
+ko | 정보 | 강좌에 대한 [정보]가 더 필요해요.
+ja | 情報 | 講座についてもっと[情報]が必要です。
+zh | 信息 | 我需要更多课程[信息]。
+es | información | Necesito más [información] sobre el curso.
+id | informasi | Saya butuh [informasi] lagi soal kursusnya.
+
+@ vi-nltv | thông báo | 회사·공부
+ex | Nhà trường [thông báo] nghỉ học.
+en | to announce, notice | The school [announced] there'd be no classes.
+ko | 알리다, 공지하다 | 학교에서 휴교를 [알렸어요].
+ja | 通知する、知らせる | 学校が休校を[知らせ]ました。
+zh | 通知 | 学校[通知]停课。
+es | anunciar, avisar | El colegio [avisó] de que no habría clase.
+id | mengumumkan | Sekolah [mengumumkan] libur.
+
+@ vi-nltv | quảng cáo | 쇼핑·돈
+ex | Trang này nhiều [quảng cáo] quá.
+en | advertisement | This site has too many [ads].
+ko | 광고 | 이 사이트는 [광고]가 너무 많아요.
+ja | 広告 | このサイトは[広告]が多すぎます。
+zh | 广告 | 这个网页[广告]太多了。
+es | anuncio, publicidad | Esta página tiene demasiada [publicidad].
+id | iklan | Situs ini kebanyakan [iklan].
+
+@ vi-nltv | sản phẩm | 쇼핑·돈
+ex | [Sản phẩm] này làm từ tre.
+en | product | This [product] is made of bamboo.
+ko | 제품, 상품 | 이 [제품]은 대나무로 만들었어요.
+ja | 製品 | この[製品]は竹でできています。
+zh | 产品 | 这个[产品]是竹子做的。
+es | producto | Este [producto] está hecho de bambú.
+id | produk | [Produk] ini terbuat dari bambu.
+
+@ vi-nltv | khách hàng | 회사·공부
+ex | [Khách hàng] đang đợi ở dưới.
+en | customer, client | The [client] is waiting downstairs.
+ko | 고객 | [고객]이 아래층에서 기다리고 있어요.
+ja | 顧客、お客様 | [お客様]が下でお待ちです。
+zh | 客户 | [客户]在楼下等着呢。
+es | cliente | El [cliente] está esperando abajo.
+id | pelanggan | [Pelanggan] sedang menunggu di bawah.
+
+@ vi-nltv | dịch vụ | 쇼핑·돈
+ex | [Dịch vụ] giao hàng ở đây rất nhanh.
+en | service | The delivery [service] here is very fast.
+ko | 서비스 | 여기 배달 [서비스]는 아주 빨라요.
+ja | サービス | ここの配達[サービス]はとても速いです。
+zh | 服务 | 这里的送货[服务]很快。
+es | servicio | El [servicio] de reparto aquí es muy rápido.
+id | layanan | [Layanan] antar di sini sangat cepat.
+
+@ vi-nltv | giao hàng | 쇼핑·돈
+ex | Họ [giao hàng] tận nhà miễn phí.
+en | to deliver goods | They [deliver] to your door for free.
+ko | 배달하다, 배송하다 | 집 앞까지 무료로 [배달해] 줘요.
+ja | 配達する | 自宅まで無料で[配達して]くれます。
+zh | 送货 | 他们免费[送货]上门。
+es | repartir a domicilio | [Entregan] a domicilio gratis.
+id | mengantar pesanan | Mereka [antar] sampai rumah gratis.
+
+@ vi-nltv | miễn phí | 쇼핑·돈
+ex | Trẻ em được vào cửa [miễn phí].
+en | free of charge | Children get in for [free].
+ko | 무료 | 어린이는 [무료]로 입장해요.
+ja | 無料 | 子どもは入場[無料]です。
+zh | 免费 | 儿童[免费]入场。
+es | gratis | Los niños entran [gratis].
+id | gratis | Anak-anak masuk [gratis].
+
+@ vi-nltv | thuê | 쇼핑·돈
+ex | Tôi [thuê] một căn phòng gần trường.
+en | to rent, to hire | I [rent] a room near the school.
+ko | 세 들다, 빌려 쓰다(돈 내고) | 학교 근처에 방을 [얻어] 살아요.
+ja | （お金を払って）借りる | 学校の近くに部屋を[借りて]います。
+zh | 租 | 我在学校附近[租]了个房间。
+es | alquilar | [Alquilo] una habitación cerca de la escuela.
+id | menyewa | Saya [sewa] kamar dekat sekolah.
+
+@ vi-nltv | chuyển | 일상·약속
+ex | Tháng sau nhà tôi [chuyển] đi.
+en | to move, to transfer | We're [moving] away next month.
+ko | 이사하다, 옮기다 | 다음 달에 우리 집은 [이사 가요].
+ja | 引っ越す、移す | 来月うちは[引っ越し]ます。
+zh | 搬，转 | 下个月我们家要[搬]走。
+es | mudarse, trasladar | El mes que viene nos [mudamos].
+id | pindah | Bulan depan kami [pindah].
+
+@ vi-nltv | sửa | 일상·약속
+ex | Tôi mang xe đi [sửa].
+en | to repair, to fix | I'm taking the bike to get [repaired].
+ko | 고치다, 수리하다 | 오토바이를 [고치러] 가져가요.
+ja | 直す、修理する | バイクを[修理し]に持っていきます。
+zh | 修理 | 我把车拿去[修]。
+es | arreglar, reparar | Llevo la moto a [arreglar].
+id | memperbaiki | Saya bawa motor untuk [diperbaiki].

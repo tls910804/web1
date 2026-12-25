@@ -1,0 +1,224 @@
+@ ja | 話す | 기본 동사·형용사
+ex | ゆっくり[話し]てください。
+en | to speak, talk | Please [speak] slowly.
+ko | 말하다 | 천천히 [말해] 주세요.
+zh | 说话 | 请慢一点[说]。
+es | hablar | [Hable] despacio, por favor.
+id | berbicara | Tolong [bicara] pelan-pelan.
+vi | nói | Bạn [nói] chậm thôi nhé.
+
+@ ja | 聞く | 기본 동사·형용사
+ex | よく[聞い]てください。
+en | to listen, hear | Please [listen] carefully.
+ko | 듣다 | 잘 [들어] 보세요.
+zh | 听 | 请仔细[听]。
+es | escuchar | [Escuche] con atención.
+id | mendengar | Tolong [dengarkan] baik-baik.
+vi | nghe | Bạn [nghe] kỹ nhé.
+
+@ ja | 分かる | 감정·생각
+ex | あなたの言うことが[分かり]ます。
+en | to understand | I [understand] what you're saying.
+ko | 이해하다, 알겠다 | 저는 그 말을 [이해해요].
+zh | 明白 | 我[明白]你的意思。
+es | entender | [Entiendo] lo que dices.
+id | mengerti | Saya [mengerti] maksud Anda.
+vi | hiểu | Mình [hiểu] ý bạn.
+
+@ ja | 知る | 감정·생각
+ex | 彼の名前を[知って]いますか。
+en | to know | Do you [know] his name?
+ko | 알다 | 그 사람 이름을 [알아요]?
+zh | 知道 | 你[知道]他的名字吗？
+es | saber | ¿[Sabes] cómo se llama?
+id | tahu | Apakah Anda [tahu] namanya?
+vi | biết | Bạn có [biết] tên anh ấy không?
+
+@ ja | 思う | 감정·생각
+ex | 私はそう[思い]ます。
+en | to think | I [think] so.
+ko | 생각하다 | 저는 그렇게 [생각해요].
+zh | 认为 | 我是这么[认为]的。
+es | pensar, creer | Yo [creo] que sí.
+id | berpikir | Saya [pikir] begitu.
+vi | nghĩ | Mình [nghĩ] vậy.
+
+@ ja | 手伝う | 일상·약속
+ex | [手伝って]くれますか。
+en | to help | Can you [help] me?
+ko | 돕다 | 저를 좀 [도와]줄래요?
+zh | 帮忙 | 你能[帮]我一下吗？
+es | ayudar | ¿Me puedes [ayudar]?
+id | membantu | Bisa [bantu] saya?
+vi | giúp đỡ | Bạn [giúp] mình được không?
+
+@ ja | 尋ねる | 일상·약속
+ex | 道を[尋ね]ます。
+en | to ask | I'll [ask] for directions.
+ko | 묻다 | 길을 [물어]볼게요.
+zh | 询问 | 我去[问]路。
+es | preguntar | Voy a [preguntar] el camino.
+id | bertanya | Saya akan [tanya] jalan.
+vi | hỏi | Để mình [hỏi] đường.
+
+@ ja | 答える | 회사·공부
+ex | 彼はすぐに[答え]ました。
+en | to answer | He [answered] right away.
+ko | 대답하다 | 그는 바로 [대답했어요].
+zh | 回答 | 他马上[回答]了。
+es | responder | Él [respondió] enseguida.
+id | menjawab | Dia langsung [menjawab].
+vi | trả lời | Anh ấy [trả lời] ngay.
+
+@ ja | かける | 일상·약속
+ex | 後で電話を[かけ]ます。
+en | to make (a call) | I'll [call] you later.
+ko | (전화를) 걸다 | 나중에 [전화할게요].
+zh | 打（电话） | 我等会儿给你[打]电话。
+es | llamar | Luego te [llamo].
+id | menelepon | Nanti saya [telepon].
+vi | gọi (điện) | Lát nữa mình [gọi] nhé.
+
+@ ja | 待つ | 시간·약속
+ex | ちょっと[待って]ください。
+en | to wait | Please [wait] a moment.
+ko | 기다리다 | 잠깐만 [기다려] 주세요.
+zh | 等 | 请[等]一下。
+es | esperar | [Espera] un momento, por favor.
+id | menunggu | Tolong [tunggu] sebentar.
+vi | đợi, chờ | Bạn [đợi] một chút nhé.
+
+@ ja | 着く | 여행·교통
+ex | 電車は十時に[着き]ます。
+en | to arrive | The train [arrives] at ten.
+ko | 도착하다 | 기차가 열 시에 [도착해요].
+zh | 到达 | 电车十点[到]。
+es | llegar | El tren [llega] a las diez.
+id | tiba | Keretanya [tiba] jam sepuluh.
+vi | đến nơi | Tàu [đến] lúc mười giờ.
+
+@ ja | 出発する | 여행·교통
+ex | 私たちは明日[出発]します。
+en | to leave, depart | We [leave] tomorrow.
+ko | 떠나다, 출발하다 | 우리는 내일 [떠나요].
+zh | 出发 | 我们明天[出发]。
+es | partir, salir de viaje | [Salimos] mañana.
+id | berangkat | Kami [berangkat] besok.
+vi | khởi hành | Mai bọn mình [xuất phát].
+
+@ ja | 開ける | 기본 동사·형용사
+ex | 窓を[開け]てください。
+en | to open | Please [open] the window.
+ko | 열다 | 창문을 [열어] 주세요.
+zh | 打开 | 请[打开]窗户。
+es | abrir | [Abre] la ventana, por favor.
+id | membuka | Tolong [buka] jendelanya.
+vi | mở | Bạn [mở] cửa sổ giúp mình.
+
+@ ja | 閉める | 기본 동사·형용사
+ex | ドアを[閉め]てください。
+en | to close | Please [close] the door.
+ko | 닫다 | 문을 [닫아] 주세요.
+zh | 关上 | 请[关上]门。
+es | cerrar | [Cierra] la puerta, por favor.
+id | menutup | Tolong [tutup] pintunya.
+vi | đóng | Bạn [đóng] cửa giúp mình.
+
+@ ja | あげる | 기본 동사·형용사
+ex | この本を友だちに[あげ]ます。
+en | to give | I'll [give] this book to my friend.
+ko | 주다 | 이 책을 친구에게 [줄게요].
+zh | 送给 | 我要把这本书[送给]朋友。
+es | dar | Le voy a [dar] este libro a mi amigo.
+id | memberi | Saya akan [memberikan] buku ini kepada teman.
+vi | tặng, cho | Mình sẽ [tặng] bạn mình cuốn sách này.
+
+@ ja | 持っていく | 일상·약속
+ex | かさを[持って]いってください。
+en | to take (with you) | Please [take] an umbrella.
+ko | 가져가다 | 우산을 [가져가세요].
+zh | 带去 | 请[带]上雨伞。
+es | llevar | [Llévate] un paraguas.
+id | membawa pergi | [Bawa] payung, ya.
+vi | mang đi | Bạn [mang] ô theo nhé.
+
+@ ja | 探す | 일상·약속
+ex | かぎを[探し]ています。
+en | to look for | I'm [looking for] my key.
+ko | 찾다 | 제 열쇠를 [찾고] 있어요.
+zh | 找 | 我在[找]钥匙。
+es | buscar | Estoy [buscando] la llave.
+id | mencari | Saya sedang [mencari] kunci.
+vi | tìm | Mình đang [tìm] chìa khóa.
+
+@ ja | なくす | 일상·약속
+ex | 財布を[なくし]ました。
+en | to lose | I [lost] my wallet.
+ko | 잃어버리다 | 지갑을 [잃어버렸어요].
+zh | 弄丢 | 我把钱包[弄丢]了。
+es | perder | [Perdí] la cartera.
+id | kehilangan | Saya [kehilangan] dompet.
+vi | làm mất | Mình [làm mất] ví rồi.
+
+@ ja | 試す | 기본 동사·형용사
+ex | もう一度[試し]てみます。
+en | to try | I'll [try] again.
+ko | 시도하다, 해 보다 | 다시 한번 [해 볼게요].
+zh | 尝试 | 我再[试]一次。
+es | intentar | Voy a [intentar]lo otra vez.
+id | mencoba | Saya akan [coba] sekali lagi.
+vi | thử | Để mình [thử] lại.
+
+@ ja | 使う | 기본 동사·형용사
+ex | このペンを[使って]もいいですか。
+en | to use | May I [use] this pen?
+ko | 사용하다, 쓰다 | 이 펜을 [써도] 돼요?
+zh | 使用 | 我可以[用]这支笔吗？
+es | usar | ¿Puedo [usar] este bolígrafo?
+id | memakai | Boleh saya [pakai] pulpen ini?
+vi | dùng | Mình [dùng] bút này được không?
+
+@ ja | 始まる | 시간·약속
+ex | 授業がもうすぐ[始まり]ます。
+en | to begin, start | Class [starts] soon.
+ko | 시작하다 | 수업이 곧 [시작해요].
+zh | 开始 | 快[开始]上课了。
+es | empezar | La clase [empieza] pronto.
+id | mulai | Kelas akan segera [dimulai].
+vi | bắt đầu | Sắp [bắt đầu] học rồi.
+
+@ ja | 終わる | 시간·약속
+ex | 会議が[終わり]ました。
+en | to end, finish | The meeting is [over].
+ko | 끝나다 | 회의가 [끝났어요].
+zh | 结束 | 会议[结束]了。
+es | terminar | La reunión ha [terminado].
+id | selesai | Rapatnya sudah [selesai].
+vi | kết thúc | Họp [xong] rồi.
+
+@ ja | 忘れる | 감정·생각
+ex | パスワードを[忘れ]ました。
+en | to forget | I [forgot] my password.
+ko | 잊다 | 비밀번호를 [잊어버렸어요].
+zh | 忘记 | 我[忘]了密码。
+es | olvidar | [Olvidé] la contraseña.
+id | lupa | Saya [lupa] kata sandinya.
+vi | quên | Mình [quên] mật khẩu rồi.
+
+@ ja | 覚える | 감정·생각
+ex | その日のことを[覚え]ています。
+en | to remember | I [remember] that day.
+ko | 기억하다, 외우다 | 저는 그날을 [기억해요].
+zh | 记得 | 我还[记得]那一天。
+es | recordar | [Recuerdo] aquel día.
+id | ingat | Saya masih [ingat] hari itu.
+vi | nhớ | Mình vẫn [nhớ] ngày hôm đó.
+
+@ ja | 旅する | 여행·교통
+ex | 私は一人で[旅]するのが好きです。
+en | to travel | I like to [travel] alone.
+ko | 여행하다 | 저는 혼자 [여행하는] 것을 좋아해요.
+zh | 游历 | 我喜欢一个人[旅行]。
+es | viajar | Me gusta [viajar] solo.
+id | bepergian | Saya suka [bepergian] sendiri.
+vi | đi du lịch | Mình thích [đi du lịch] một mình.

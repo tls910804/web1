@@ -1,0 +1,224 @@
+@ zh-hsk4 | 打扮 | 일상·약속
+ex | 她今天[打扮]得很漂亮。
+en | to dress up | She's [dressed up] beautifully today.
+ko | 꾸미다, 단장하다 | 그녀는 오늘 예쁘게 [꾸몄어요].
+ja | おしゃれする | 彼女は今日きれいに[おしゃれして]います。
+es | arreglarse | Hoy [se ha arreglado] muy guapa.
+id | berdandan | Hari ini dia [berdandan] cantik.
+vi | ăn diện, chưng diện | Hôm nay cô ấy [ăn diện] rất đẹp.
+
+@ zh-hsk4 | 打扰 | 자주 쓰는 표현
+ex | 对不起，[打扰]一下。
+en | to disturb | Sorry to [bother] you.
+ko | 방해하다, 실례하다 | 죄송한데 잠깐 [실례할게요].
+ja | 邪魔する | すみません、ちょっと[お邪魔し]ます。
+es | molestar | Perdone que le [moleste].
+id | mengganggu | Maaf [mengganggu] sebentar.
+vi | làm phiền | Xin lỗi, [làm phiền] một chút.
+
+@ zh-hsk4 | 打印 | 회사·공부
+ex | 请帮我[打印]这份文件。
+en | to print | Please [print] this document for me.
+ko | 인쇄하다 | 이 문서 좀 [인쇄해] 주세요.
+ja | 印刷する | この書類を[印刷して]ください。
+es | imprimir | [Imprímame] este documento, por favor.
+id | mencetak | Tolong [cetak] dokumen ini.
+vi | in (giấy) | Bạn [in] giúp mình tài liệu này.
+
+@ zh-hsk4 | 打折 | 쇼핑·돈
+ex | 今天所有的鞋都[打折]。
+en | to be discounted | All shoes are [on sale] today.
+ko | 할인하다 | 오늘은 모든 신발이 [할인이에요].
+ja | 割引する | 今日は靴が全部[割引です]。
+es | estar de rebajas | Hoy todos los zapatos están [rebajados].
+id | diskon | Hari ini semua sepatu [diskon].
+vi | giảm giá | Hôm nay mọi đôi giày đều [giảm giá].
+
+@ zh-hsk4 | 大概 | 자주 쓰는 표현
+ex | 从这儿到机场[大概]要一个小时。
+en | roughly, probably | It takes [about] an hour to the airport.
+ko | 대략, 대충 | 공항까지 [대략] 한 시간 걸려요.
+ja | だいたい | 空港まで[だいたい]一時間です。
+es | aproximadamente | Hasta el aeropuerto hay [aproximadamente] una hora.
+id | kira-kira | Ke bandara [kira-kira] satu jam.
+vi | khoảng chừng | Ra sân bay mất [khoảng] một tiếng.
+
+@ zh-hsk4 | 戴 | 일상·약속
+ex | 骑车时一定要[戴]帽子。
+en | to wear (on head, face) | Always [wear] a hat when cycling.
+ko | 쓰다, 착용하다 | 자전거를 탈 때는 꼭 모자를 [써야] 해요.
+ja | かぶる, 身につける | 自転車に乗るときは必ず帽子を[かぶって]ください。
+es | ponerse, llevar puesto | En bici hay que [ponerse] gorra siempre.
+id | memakai (di kepala) | Saat bersepeda wajib [pakai] topi.
+vi | đội, đeo | Đi xe đạp nhớ [đội] mũ.
+
+@ zh-hsk4 | 导游 | 여행·교통
+ex | [导游]带我们参观了长城。
+en | tour guide | The [guide] showed us the Great Wall.
+ko | 가이드 | [가이드]가 만리장성을 안내해 줬어요.
+ja | ガイド | [ガイド]さんが長城を案内してくれました。
+es | guía turístico | El [guía] nos enseñó la Gran Muralla.
+id | pemandu wisata | [Pemandu wisata] mengajak kami ke Tembok Besar.
+vi | hướng dẫn viên | [Hướng dẫn viên] đưa chúng mình thăm Trường Thành.
+
+@ zh-hsk4 | 到处 | 장소
+ex | 春天公园里[到处]都是花。
+en | everywhere | In spring there are flowers [everywhere] in the park.
+ko | 곳곳, 여기저기 | 봄에는 공원 [곳곳]이 꽃이에요.
+ja | あちこち, 至る所 | 春の公園は[至る所]花だらけです。
+es | por todas partes | En primavera hay flores [por todas partes].
+id | di mana-mana | Musim semi, bunga ada [di mana-mana].
+vi | khắp nơi | Mùa xuân công viên [khắp nơi] đều là hoa.
+
+@ zh-hsk4 | 道歉 | 감정·생각
+ex | 你应该向他[道歉]。
+en | to apologize | You should [apologize] to him.
+ko | 사과하다 | 그에게 [사과해야] 해요.
+ja | 謝る | 彼に[謝る]べきです。
+es | disculparse | Deberías [disculparte] con él.
+id | meminta maaf | Kamu harus [minta maaf] kepadanya.
+vi | xin lỗi (nhận lỗi) | Bạn nên [xin lỗi] anh ấy.
+
+@ zh-hsk4 | 堵车 | 여행·교통
+ex | 路上[堵车]，我会晚到。
+en | traffic jam | There's a [traffic jam], I'll be late.
+ko | 차가 막히다 | 길이 [막혀서] 늦을 것 같아요.
+ja | 渋滞する | 道が[渋滞して]いるので遅れます。
+es | haber atasco | Hay [atasco], voy a llegar tarde.
+id | macet | Jalanan [macet], saya akan telat.
+vi | tắc đường | Đường [tắc] nên mình sẽ đến muộn.
+
+@ zh-hsk4 | 肚子 | 건강
+ex | 我吃得太多，[肚子]疼。
+en | belly, stomach | I ate too much and my [stomach] hurts.
+ko | 배 (몸) | 너무 많이 먹어서 [배]가 아파요.
+ja | お腹 | 食べすぎて[お腹]が痛いです。
+es | barriga, tripa | He comido demasiado y me duele la [tripa].
+id | perut | Saya kekenyangan, [perut] sakit.
+vi | bụng | Ăn nhiều quá nên đau [bụng].
+
+@ zh-hsk4 | 对面 | 장소
+ex | 邮局就在银行[对面]。
+en | opposite, across | The post office is [across from] the bank.
+ko | 맞은편, 건너편 | 우체국은 은행 [맞은편]에 있어요.
+ja | 向かい | 郵便局は銀行の[向かい]にあります。
+es | enfrente | Correos está [enfrente] del banco.
+id | seberang | Kantor pos ada di [seberang] bank.
+vi | đối diện | Bưu điện ở [đối diện] ngân hàng.
+
+@ zh-hsk4 | 发展 | 회사·공부
+ex | 这个城市[发展]得很快。
+en | to develop | This city is [developing] fast.
+ko | 발전하다 | 이 도시는 빠르게 [발전하고] 있어요.
+ja | 発展する | この町は急速に[発展して]います。
+es | desarrollarse | Esta ciudad [se desarrolla] muy deprisa.
+id | berkembang | Kota ini [berkembang] pesat.
+vi | phát triển | Thành phố này [phát triển] rất nhanh.
+
+@ zh-hsk4 | 翻译 | 회사·공부
+ex | 你能帮我[翻译]这封信吗？
+en | to translate | Can you [translate] this letter for me?
+ko | 번역하다, 통역하다 | 이 편지 좀 [번역해] 줄래요?
+ja | 翻訳する | この手紙を[翻訳して]もらえますか。
+es | traducir | ¿Me puedes [traducir] esta carta?
+id | menerjemahkan | Bisa bantu [terjemahkan] surat ini?
+vi | dịch | Bạn [dịch] giúp mình lá thư này được không?
+
+@ zh-hsk4 | 烦恼 | 감정·생각
+ex | 最近他有很多[烦恼]。
+en | worries, troubles | He has a lot of [worries] lately.
+ko | 고민, 걱정거리 | 요즘 그는 [고민]이 많아요.
+ja | 悩み | 最近、彼は[悩み]が多いです。
+es | preocupaciones | Últimamente tiene muchas [preocupaciones].
+id | kegalauan | Akhir-akhir ini dia banyak [pikiran].
+vi | phiền muộn | Dạo này anh ấy nhiều [phiền muộn].
+
+@ zh-hsk4 | 反对 | 감정·생각
+ex | 妈妈[反对]我一个人住。
+en | to oppose | Mom is [against] me living alone.
+ko | 반대하다 | 엄마는 제가 혼자 사는 걸 [반대해요].
+ja | 反対する | 母は私の一人暮らしに[反対して]います。
+es | oponerse | Mi madre [se opone] a que viva solo.
+id | menentang | Ibu [menentang] saya tinggal sendiri.
+vi | phản đối | Mẹ [phản đối] mình sống một mình.
+
+@ zh-hsk4 | 方向 | 여행·교통
+ex | 我们好像走错[方向]了。
+en | direction | I think we're going the wrong [way].
+ko | 방향 | 우리가 [방향]을 잘못 잡은 것 같아요.
+ja | 方向 | [方向]を間違えたようです。
+es | dirección | Creo que vamos en [dirección] equivocada.
+id | arah | Sepertinya kita salah [arah].
+vi | phương hướng | Hình như mình đi nhầm [hướng] rồi.
+
+@ zh-hsk4 | 房东 | 사람
+ex | [房东]说下个月要涨房租。
+en | landlord | The [landlord] says rent goes up next month.
+ko | 집주인 | [집주인]이 다음 달에 월세를 올린대요.
+ja | 大家 | [大家さん]が来月家賃を上げると言っています。
+es | casero | El [casero] dice que sube el alquiler.
+id | pemilik kontrakan | [Pemilik kontrakan] bilang sewanya naik bulan depan.
+vi | chủ nhà | [Chủ nhà] bảo tháng sau tăng tiền thuê.
+
+@ zh-hsk4 | 放弃 | 감정·생각
+ex | 遇到困难也不要[放弃]。
+en | to give up | Don't [give up] when things get hard.
+ko | 포기하다 | 힘들어도 [포기하지] 마세요.
+ja | 諦める | 大変でも[諦め]ないでください。
+es | rendirse | No [te rindas] aunque sea difícil.
+id | menyerah | Walau sulit, jangan [menyerah].
+vi | từ bỏ | Gặp khó cũng đừng [bỏ cuộc].
+
+@ zh-hsk4 | 放松 | 건강
+ex | 听听音乐可以让人[放松]。
+en | to relax | Listening to music helps you [relax].
+ko | 긴장을 풀다 | 음악을 들으면 [긴장이 풀려요].
+ja | リラックスする | 音楽を聞くと[リラックスでき]ます。
+es | relajarse | Escuchar música ayuda a [relajarse].
+id | bersantai, rileks | Mendengar musik bikin [rileks].
+vi | thư giãn | Nghe nhạc giúp người ta [thư giãn].
+
+@ zh-hsk4 | 丰富 | 음식
+ex | 今天的晚饭很[丰富]。
+en | rich, plentiful | Tonight's dinner is very [plentiful].
+ko | 푸짐하다, 풍부하다 | 오늘 저녁은 아주 [푸짐해요].
+ja | 豊富, 豪華 | 今日の夕食はとても[豪華です]。
+es | abundante | La cena de hoy es muy [abundante].
+id | berlimpah | Makan malam hari ini [berlimpah].
+vi | phong phú, thịnh soạn | Bữa tối nay [thịnh soạn] quá.
+
+@ zh-hsk4 | 否则 | 자주 쓰는 표현
+ex | 快走吧，[否则]要迟到了。
+en | otherwise | Hurry, [or else] we'll be late.
+ko | 안 그러면 | 빨리 가요. [안 그러면] 늦어요.
+ja | さもないと | 急ごう。[さもないと]遅刻します。
+es | si no | Vamos, [si no] llegaremos tarde.
+id | kalau tidak | Ayo cepat, [kalau tidak] kita telat.
+vi | nếu không thì | Đi nhanh lên, [không thì] muộn đấy.
+
+@ zh-hsk4 | 父亲 | 사람
+ex | 我的[父亲]是一名老师。
+en | father | My [father] is a teacher.
+ko | 아버지 | 저희 [아버지]는 선생님이세요.
+ja | 父親 | 私の[父親]は教師です。
+es | padre | Mi [padre] es profesor.
+id | ayah | [Ayah] saya seorang guru.
+vi | cha | [Cha] mình là giáo viên.
+
+@ zh-hsk4 | 付款 | 쇼핑·돈
+ex | 您可以用手机[付款]。
+en | to pay | You can [pay] by phone.
+ko | 결제하다 | 휴대폰으로 [결제하실] 수 있어요.
+ja | 支払う | 携帯で[支払う]ことができます。
+es | pagar | Puede [pagar] con el móvil.
+id | membayar | Anda bisa [bayar] pakai ponsel.
+vi | thanh toán | Anh có thể [thanh toán] bằng điện thoại.
+
+@ zh-hsk4 | 负责 | 회사·공부
+ex | 这项工作由我[负责]。
+en | to be in charge | I'm [in charge] of this task.
+ko | 담당하다, 책임지다 | 이 일은 제가 [담당해요].
+ja | 担当する | この仕事は私が[担当し]ます。
+es | encargarse | De este trabajo [me encargo] yo.
+id | bertanggung jawab | Pekerjaan ini saya yang [bertanggung jawab].
+vi | phụ trách | Việc này do mình [phụ trách].

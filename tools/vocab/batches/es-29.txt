@@ -1,0 +1,224 @@
+@ es | perro | 일상·약속
+ex | Saco al [perro] por la mañana.
+en | dog | I walk the [dog] in the morning.
+ko | 개 | 아침에 [강아지]를 산책시켜요.
+ja | 犬 | 朝、[犬]を散歩させます。
+zh | 狗 | 我早上遛[狗]。
+id | anjing | Pagi hari saya ajak [anjing] jalan.
+vi | con chó | Buổi sáng mình dắt [chó] đi dạo.
+
+@ es | gato | 일상·약속
+ex | Mi [gato] es negro.
+en | cat | My [cat] is black.
+ko | 고양이 | 우리 [고양이]는 까매요.
+ja | 猫 | うちの[猫]は黒いです。
+zh | 猫 | 我的[猫]是黑色的。
+id | kucing | [Kucing] saya hitam.
+vi | con mèo | [Mèo] nhà mình màu đen.
+
+@ es | pájaro | 날씨·건강
+ex | Un [pájaro] canta en el árbol.
+en | bird | A [bird] is singing in the tree.
+ko | 새 (동물) | 나무에서 [새]가 울어요.
+ja | 鳥 | 木で[鳥]が鳴いています。
+zh | 鸟 | [鸟]在树上叫。
+id | burung | Seekor [burung] berkicau di pohon.
+vi | con chim | Một [chú chim] hót trên cây.
+
+@ es | pez | 취미·일
+ex | El niño tiene un [pez] en casa.
+en | fish (alive) | The boy has a pet [fish] at home.
+ko | 물고기 | 아이는 집에서 [물고기]를 키워요.
+ja | 魚（生きている） | その子は家で[魚]を飼っています。
+zh | 活鱼 | 那个孩子在家养了一条[鱼]。
+id | ikan hidup | Anak itu memelihara [ikan] di rumah.
+vi | con cá | Cậu bé nuôi một con [cá] ở nhà.
+
+@ es | caballo | 취미·일
+ex | Nunca he montado a [caballo].
+en | horse | I've never ridden a [horse].
+ko | 말 (동물) | [말]을 타 본 적이 없어요.
+ja | 馬 | [馬]に乗ったことがありません。
+zh | 马 | 我从没骑过[马]。
+id | kuda | Saya belum pernah naik [kuda].
+vi | con ngựa | Mình chưa bao giờ cưỡi [ngựa].
+
+@ es | vaca | 장소
+ex | Hay una [vaca] en el prado.
+en | cow | There's a [cow] in the meadow.
+ko | 소, 젖소 | 풀밭에 [소]가 한 마리 있어요.
+ja | 牛 | 牧草地に[牛]がいます。
+zh | 牛 | 草地上有一头[牛]。
+id | sapi | Ada seekor [sapi] di padang rumput.
+vi | con bò | Có một con [bò] trên đồng cỏ.
+
+@ es | cerdo | 음식
+ex | No como carne de [cerdo].
+en | pig, pork | I don't eat [pork].
+ko | 돼지 | 저는 [돼지]고기를 안 먹어요.
+ja | 豚 | [豚]肉は食べません。
+zh | 猪 | 我不吃[猪]肉。
+id | babi | Saya tidak makan daging [babi].
+vi | con lợn | Mình không ăn thịt [lợn].
+
+@ es | animal | 날씨·건강
+ex | ¿Cuál es tu [animal] favorito?
+en | animal | What's your favorite [animal]?
+ko | 동물 | 제일 좋아하는 [동물]이 뭐예요?
+ja | 動物 | 一番好きな[動物]は何ですか。
+zh | 动物 | 你最喜欢什么[动物]？
+id | hewan | Apa [hewan] favoritmu?
+vi | động vật | Bạn thích con [vật] nào nhất?
+
+@ es | planta | 취미·일
+ex | Riego las [plantas] cada dos días.
+en | plant | I water the [plants] every two days.
+ko | 식물, 화초 | 이틀마다 [화초]에 물을 줘요.
+ja | 植物 | 二日おきに[植物]に水をやります。
+zh | 植物 | 我每两天给[植物]浇一次水。
+id | tanaman | Saya menyiram [tanaman] dua hari sekali.
+vi | cây cảnh | Hai ngày mình tưới [cây] một lần.
+
+@ es | río | 장소
+ex | Paseamos junto al [río].
+en | river | We stroll along the [river].
+ko | 강 | 우리는 [강]가를 걸어요.
+ja | 川 | [川]沿いを散歩します。
+zh | 河 | 我们在[河]边散步。
+id | sungai | Kami jalan-jalan di tepi [sungai].
+vi | con sông | Chúng mình đi dạo ven [sông].
+
+@ es | lago | 장소
+ex | El agua del [lago] está fría.
+en | lake | The [lake] water is cold.
+ko | 호수 | [호수] 물은 차가워요.
+ja | 湖 | [湖]の水は冷たいです。
+zh | 湖 | [湖]水很凉。
+id | danau | Air [danau]nya dingin.
+vi | cái hồ | Nước [hồ] lạnh.
+
+@ es | playa | 장소
+ex | Pasamos el día en la [playa].
+en | beach | We spend the day at the [beach].
+ko | 해변 | 우리는 하루를 [해변]에서 보내요.
+ja | 浜辺 | 一日を[ビーチ]で過ごします。
+zh | 海滩 | 我们在[海滩]玩一整天。
+id | pantai | Kami seharian di [pantai].
+vi | bãi biển | Chúng mình ở [bãi biển] cả ngày.
+
+@ es | isla | 장소
+ex | Quiero vivir en una [isla].
+en | island | I want to live on an [island].
+ko | 섬 | [섬]에서 살고 싶어요.
+ja | 島 | [島]で暮らしたいです。
+zh | 岛 | 我想住在[岛]上。
+id | pulau | Saya ingin tinggal di [pulau].
+vi | hòn đảo | Mình muốn sống trên một [hòn đảo].
+
+@ es | bosque | 장소
+ex | Caminamos por el [bosque].
+en | forest, woods | We walk through the [forest].
+ko | 숲 | 우리는 [숲]길을 걸어요.
+ja | 森 | [森]の中を歩きます。
+zh | 森林 | 我们在[森林]里走。
+id | hutan | Kami berjalan di [hutan].
+vi | khu rừng | Chúng mình đi bộ trong [rừng].
+
+@ es | campo | 장소
+ex | Prefiero la vida en el [campo].
+en | countryside, field | I prefer life in the [countryside].
+ko | 시골, 들판 | 저는 [시골] 생활이 더 좋아요.
+ja | 田舎、野原 | [田舎]の暮らしのほうが好きです。
+zh | 乡村 | 我更喜欢[乡下]生活。
+id | pedesaan | Saya lebih suka hidup di [desa].
+vi | đồng quê | Mình thích cuộc sống ở [quê] hơn.
+
+@ es | tierra | 날씨·건강
+ex | La [tierra] está muy seca.
+en | ground, earth | The [ground] is very dry.
+ko | 땅, 흙 | [땅]이 바싹 말랐어요.
+ja | 土、地面 | [土]がからからに乾いています。
+zh | 土地 | [土地]很干。
+id | tanah | [Tanah]nya kering sekali.
+vi | đất | [Đất] khô quá.
+
+@ es | aire | 날씨·건강
+ex | Aquí el [aire] es puro.
+en | air | The [air] is clean here.
+ko | 공기 | 여기는 [공기]가 맑아요.
+ja | 空気 | ここは[空気]がきれいです。
+zh | 空气 | 这里的[空气]很清新。
+id | udara | [Udara] di sini bersih.
+vi | không khí | [Không khí] ở đây trong lành.
+
+@ es | fuego | 일상·약속
+ex | Ponga la olla al [fuego].
+en | fire, heat | Put the pot on the [heat].
+ko | 불 | 냄비를 [불]에 올리세요.
+ja | 火 | 鍋を[火]にかけてください。
+zh | 火 | 把锅放到[火]上。
+id | api | Taruh pancinya di atas [api].
+vi | lửa | Đặt nồi lên [bếp lửa].
+
+@ es | luz | 일상·약속
+ex | Apaga la [luz] al salir.
+en | light (lamp) | Turn off the [light] when you leave.
+ko | 불빛, 전등 | 나갈 때 [불]을 끄세요.
+ja | 明かり | 出る時は[電気]を消してください。
+zh | 灯 | 出门时关[灯]。
+id | lampu | Matikan [lampu] saat keluar.
+vi | đèn | Ra ngoài nhớ tắt [đèn].
+
+@ es | luna | 날씨·건강
+ex | La [luna] está llena.
+en | moon | The [moon] is full.
+ko | 달 (하늘) | [달]이 보름달이에요.
+ja | 月 | [月]が満月です。
+zh | 月亮 | [月亮]很圆。
+id | bulan di langit | [Bulan]nya purnama.
+vi | mặt trăng | [Trăng] tròn quá.
+
+@ es | estrella | 날씨·건강
+ex | Desde aquí se ve cada [estrella].
+en | star | You can see every [star] from here.
+ko | 별 | 여기선 [별]이 하나하나 다 보여요.
+ja | 星 | ここからは[星]が一つ一つ見えます。
+zh | 星星 | 从这儿能看清每一颗[星]。
+id | bintang | Dari sini setiap [bintang] kelihatan.
+vi | ngôi sao | Từ đây thấy rõ từng [ngôi sao].
+
+@ es | arena | 장소
+ex | La [arena] está muy caliente.
+en | sand | The [sand] is very hot.
+ko | 모래 | [모래]가 아주 뜨거워요.
+ja | 砂 | [砂]がとても熱いです。
+zh | 沙子 | [沙子]很烫。
+id | pasir | [Pasir]nya panas sekali.
+vi | cát | [Cát] nóng quá.
+
+@ es | piedra | 장소
+ex | Me he sentado en una [piedra].
+en | stone, rock | I sat down on a [rock].
+ko | 돌 | [돌] 위에 앉았어요.
+ja | 石 | [石]の上に座りました。
+zh | 石头 | 我坐在一块[石头]上。
+id | batu | Saya duduk di atas [batu].
+vi | hòn đá | Mình ngồi trên một [tảng đá].
+
+@ es | mundo | 장소
+ex | Quiero viajar por todo el [mundo].
+en | world | I want to travel all over the [world].
+ko | 세계, 세상 | 온 [세계]를 여행하고 싶어요.
+ja | 世界 | [世界]中を旅したいです。
+zh | 世界 | 我想走遍全[世界]。
+id | dunia | Saya ingin keliling [dunia].
+vi | thế giới | Mình muốn đi khắp [thế giới].
+
+@ es | zona | 장소
+ex | Esta [zona] es muy tranquila.
+en | area, zone | This [area] is very quiet.
+ko | 구역, 지역 | 이 [지역]은 아주 조용해요.
+ja | 地域 | この[あたり]はとても静かです。
+zh | 地区 | 这一[带]很安静。
+id | daerah | [Daerah] ini sangat tenang.
+vi | khu vực | [Khu] này rất yên tĩnh.

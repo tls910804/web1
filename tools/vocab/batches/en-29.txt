@@ -1,0 +1,224 @@
+@ en | station | 여행·교통
+ex | Meet me outside the [station].
+ko | 역 | [역] 밖에서 만나요.
+ja | 駅 | [駅]の外で会いましょう。
+zh | 车站 | 在[车站]外面见。
+es | estación | Quedamos fuera de la [estación].
+id | stasiun | Temui saya di luar [stasiun].
+vi | nhà ga | Gặp nhau ngoài [ga] nhé.
+
+@ en | airport | 여행·교통
+ex | How long does it take to the [airport]?
+ko | 공항 | [공항]까지 얼마나 걸려요?
+ja | 空港 | [空港]までどのくらいかかりますか。
+zh | 机场 | 去[机场]要多久？
+es | aeropuerto | ¿Cuánto se tarda al [aeropuerto]?
+id | bandara | Berapa lama ke [bandara]?
+vi | sân bay | Ra [sân bay] mất bao lâu?
+
+@ en | street | 여행·교통
+ex | The bank is across the [street].
+ko | 길, 거리 | 은행은 [길] 건너에 있어요.
+ja | 通り | 銀行は[通り]の向かいです。
+zh | 街道 | 银行在[街]对面。
+es | calle | El banco está al otro lado de la [calle].
+id | jalan | Banknya di seberang [jalan].
+vi | con phố | Ngân hàng ở bên kia [đường].
+
+@ en | corner | 여행·교통
+ex | Turn left at the [corner].
+ko | 모퉁이 | [모퉁이]에서 왼쪽으로 도세요.
+ja | 角 | [角]を左に曲がってください。
+zh | 拐角 | 在[拐角]处左转。
+es | esquina | Gira a la izquierda en la [esquina].
+id | pojok | Belok kiri di [pojok].
+vi | góc đường | Rẽ trái ở [góc đường].
+
+@ en | bridge | 여행·교통
+ex | Walk across the [bridge].
+ko | 다리(건너는) | [다리]를 걸어서 건너세요.
+ja | 橋 | [橋]を歩いて渡ってください。
+zh | 桥 | 走过那座[桥]。
+es | puente | Cruza el [puente] andando.
+id | jembatan | Jalanlah menyeberangi [jembatan].
+vi | cây cầu | Đi bộ qua [cầu].
+
+@ en | traffic | 여행·교통
+ex | There's heavy [traffic] downtown.
+ko | 교통량, 차량 통행 | 시내는 [차]가 많이 막혀요.
+ja | 交通量, 渋滞 | 街の中心部は[渋滞]がひどいです。
+zh | 交通 | 市中心[交通]很堵。
+es | tráfico | Hay mucho [tráfico] en el centro.
+id | lalu lintas | [Lalu lintas] di pusat kota padat.
+vi | giao thông | [Giao thông] ở trung tâm rất đông.
+
+@ en | map | 여행·교통
+ex | Let me check the [map].
+ko | 지도 | [지도] 좀 볼게요.
+ja | 地図 | [地図]を確認します。
+zh | 地图 | 我看一下[地图]。
+es | mapa | Déjame mirar el [mapa].
+id | peta | Saya cek [peta] dulu.
+vi | bản đồ | Để mình xem [bản đồ].
+
+@ en | trip | 여행·교통
+ex | How was your [trip]?
+ko | 여행 | [여행]은 어땠어요?
+ja | 旅行 | [旅行]はどうでしたか。
+zh | 旅行, 行程 | 你[旅行]怎么样？
+es | viaje | ¿Qué tal el [viaje]?
+id | perjalanan | Bagaimana [perjalananmu]?
+vi | chuyến đi | [Chuyến đi] thế nào?
+
+@ en | abroad | 여행·교통
+ex | I've never studied [abroad].
+ko | 해외에서 | [해외에서] 공부한 적은 없어요.
+ja | 海外で | [海外で]勉強したことはありません。
+zh | 在国外 | 我没在[国外]读过书。
+es | en el extranjero | Nunca he estudiado [en el extranjero].
+id | di luar negeri | Saya belum pernah belajar [di luar negeri].
+vi | ở nước ngoài | Mình chưa từng học [ở nước ngoài].
+
+@ en | passport control | 여행·교통
+ex | The line at [passport control] is long.
+ko | 출입국 심사대 | [출입국 심사대] 줄이 길어요.
+ja | 入国審査 | [入国審査]の列が長いです。
+zh | 边检 | [边检]排队很长。
+es | control de pasaportes | La cola del [control de pasaportes] es larga.
+id | pemeriksaan paspor | Antrean di [pemeriksaan paspor] panjang.
+vi | quầy kiểm tra hộ chiếu | Hàng ở [quầy kiểm tra hộ chiếu] dài quá.
+
+@ en | suitcase | 여행·교통
+ex | My [suitcase] is too heavy.
+ko | 여행 가방 | [여행 가방]이 너무 무거워요.
+ja | スーツケース | [スーツケース]が重すぎます。
+zh | 行李箱 | 我的[行李箱]太重了。
+es | maleta | Mi [maleta] pesa demasiado.
+id | koper | [Koper] saya terlalu berat.
+vi | va li | [Va li] của mình nặng quá.
+
+@ en | pack | 여행·교통
+ex | I haven't started to [pack] yet.
+ko | 짐을 싸다 | 아직 [짐 싸기]를 시작도 안 했어요.
+ja | 荷造りする | まだ[荷造り]を始めていません。
+zh | 收拾行李 | 我还没开始[收拾行李]。
+es | hacer la maleta | Todavía no he empezado a [hacer la maleta].
+id | berkemas | Saya belum mulai [berkemas].
+vi | xếp đồ | Mình chưa bắt đầu [xếp đồ].
+
+@ en | leave | 여행·교통
+ex | What time do we [leave]?
+ko | 떠나다, 출발하다 | 우리 몇 시에 [출발해요]?
+ja | 出発する, 出る | 何時に[出ます]か。
+zh | 离开, 动身 | 我们几点[出发]？
+es | salir de un lugar, irse | ¿A qué hora [nos vamos]?
+id | berangkat | Jam berapa kita [berangkat]?
+vi | rời đi | Mấy giờ mình [đi]?
+
+@ en | arrive | 여행·교통
+ex | We'll [arrive] around noon.
+ko | 도착하다 | 정오쯤 [도착할] 거예요.
+ja | 到着する, 着く | お昼ごろ[着きます]。
+zh | 到达 | 我们中午左右[到]。
+es | llegar | [Llegaremos] sobre el mediodía.
+id | tiba | Kami akan [tiba] sekitar tengah hari.
+vi | đến | Khoảng trưa mình [đến].
+
+@ en | return | 여행·교통
+ex | When will you [return]?
+ko | 돌아오다 | 언제 [돌아와요]?
+ja | 戻る | いつ[戻り]ますか。
+zh | 返回, 回来 | 你什么时候[回来]？
+es | volver | ¿Cuándo vas a [volver]?
+id | kembali | Kapan kamu [kembali]?
+vi | quay về | Khi nào bạn [về]?
+
+@ en | miss | 여행·교통
+ex | Hurry or we'll [miss] the train.
+ko | 놓치다 | 서두르지 않으면 기차를 [놓쳐요].
+ja | 乗り遅れる | 急がないと電車に[乗り遅れます]。
+zh | 错过 | 快点，不然要[错过]火车了。
+es | perder (el tren) | Date prisa o vamos a [perder] el tren.
+id | ketinggalan | Cepat, nanti kita [ketinggalan] kereta.
+vi | lỡ | Nhanh lên kẻo [lỡ] tàu.
+
+@ en | catch | 여행·교통
+ex | We can still [catch] the last bus.
+ko | (차를) 잡아타다 | 아직 막차를 [잡아탈] 수 있어요.
+ja | 間に合う | まだ終バスに[間に合います]。
+zh | 赶上 | 我们还能[赶上]末班车。
+es | alcanzar | Todavía podemos [alcanzar] el último autobús.
+id | mengejar | Kita masih bisa [mengejar] bus terakhir.
+vi | bắt kịp | Vẫn còn [kịp] chuyến xe cuối.
+
+@ en | park the car | 여행·교통
+ex | Where can I [park the car]?
+ko | 주차하다 | 어디에 [주차할] 수 있어요?
+ja | 駐車する | どこに[駐車でき]ますか。
+zh | 停车 | 哪里可以[停车]？
+es | aparcar | ¿Dónde puedo [aparcar]?
+id | memarkir mobil | Di mana saya bisa [memarkir mobil]?
+vi | đỗ xe | Mình [đỗ xe] ở đâu được?
+
+@ en | seat belt | 여행·교통
+ex | Please fasten your [seat belt].
+ko | 안전벨트 | [안전벨트]를 매 주세요.
+ja | シートベルト | [シートベルト]を締めてください。
+zh | 安全带 | 请系好[安全带]。
+es | cinturón de seguridad | Abróchese el [cinturón de seguridad].
+id | sabuk pengaman | Kenakan [sabuk pengaman] Anda.
+vi | dây an toàn | Vui lòng thắt [dây an toàn].
+
+@ en | gas station | 여행·교통
+ex | Let's stop at a [gas station].
+ko | 주유소 | [주유소]에 들러요.
+ja | ガソリンスタンド | [ガソリンスタンド]に寄りましょう。
+zh | 加油站 | 我们在[加油站]停一下吧。
+es | gasolinera | Paremos en una [gasolinera].
+id | pom bensin | Ayo mampir ke [pom bensin].
+vi | cây xăng | Ghé [cây xăng] chút đi.
+
+@ en | sightseeing | 여행·교통
+ex | We spent the day [sightseeing].
+ko | 관광 | 하루 종일 [관광]을 했어요.
+ja | 観光 | 一日中[観光]をしました。
+zh | 观光 | 我们[观光]了一整天。
+es | turismo (visitas) | Pasamos el día haciendo [turismo].
+id | jalan-jalan wisata | Kami seharian [jalan-jalan wisata].
+vi | tham quan | Bọn mình [tham quan] cả ngày.
+
+@ en | souvenir | 여행·교통
+ex | I bought a [souvenir] for Mom.
+ko | 기념품 | 엄마 드릴 [기념품]을 샀어요.
+ja | お土産 | 母に[お土産]を買いました。
+zh | 纪念品 | 我给妈妈买了个[纪念品]。
+es | recuerdo (de viaje) | Compré un [recuerdo] para mamá.
+id | oleh-oleh | Saya membeli [oleh-oleh] untuk Ibu.
+vi | quà lưu niệm | Mình mua [quà lưu niệm] cho mẹ.
+
+@ en | currency | 쇼핑·돈
+ex | What [currency] do they use there?
+ko | 통화, 화폐 | 거기는 어떤 [화폐]를 써요?
+ja | 通貨 | そこではどの[通貨]を使いますか。
+zh | 货币 | 那里用什么[货币]？
+es | moneda | ¿Qué [moneda] usan allí?
+id | mata uang | Di sana pakai [mata uang] apa?
+vi | tiền tệ | Ở đó dùng [đồng tiền] nào?
+
+@ en | cash | 쇼핑·돈
+ex | Do you take [cash]?
+ko | 현금 | [현금] 받으세요?
+ja | 現金 | [現金]は使えますか。
+zh | 现金 | 收[现金]吗？
+es | efectivo | ¿Aceptan [efectivo]?
+id | uang tunai | Apakah menerima [uang tunai]?
+vi | tiền mặt | Ở đây nhận [tiền mặt] không?
+
+@ en | wait in line | 자주 쓰는 표현
+ex | We had to [wait in line] for an hour.
+ko | 줄을 서서 기다리다 | 한 시간이나 [줄을 서서 기다려야] 했어요.
+ja | 列に並んで待つ | 1時間も[並んで待た]なければなりませんでした。
+zh | 排队等候 | 我们只好[排队等]了一个小时。
+es | hacer cola | Tuvimos que [hacer cola] durante una hora.
+id | mengantre | Kami harus [mengantre] selama satu jam.
+vi | xếp hàng chờ | Bọn mình phải [xếp hàng chờ] cả tiếng.

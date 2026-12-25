@@ -1,0 +1,224 @@
+@ vi | nhỏ | 기본 동사·형용사
+ex | Phòng của tôi hơi [nhỏ].
+en | small | My room is a bit [small].
+ko | 작다 | 제 방은 좀 [작아요].
+ja | 小さい | 私の部屋は少し[小さい]です。
+zh | 小 | 我的房间有点[小]。
+es | pequeño | Mi habitación es un poco [pequeña].
+id | kecil | Kamar saya agak [kecil].
+
+@ vi | tốt | 기본 동사·형용사
+ex | Anh ấy là một người rất [tốt].
+en | good | He is a very [good] person.
+ko | 좋다, 착하다 | 그는 아주 [좋은] 사람이에요.
+ja | よい | 彼はとても[いい]人です。
+zh | 好 | 他是一个很[好]的人。
+es | bueno | Él es una persona muy [buena].
+id | baik | Dia orang yang sangat [baik].
+
+@ vi | xấu | 기본 동사·형용사
+ex | Thời tiết hôm nay [xấu] quá.
+en | bad, ugly | The weather is really [bad] today.
+ko | 나쁘다, 못생기다 | 오늘 날씨가 너무 [안 좋아요].
+ja | 悪い | 今日は天気がとても[悪い]です。
+zh | 坏，差 | 今天天气真[差]。
+es | malo, feo | Hoy hace muy [mal] tiempo.
+id | buruk, jelek | Cuaca hari ini [buruk] sekali.
+
+@ vi | mới | 기본 동사·형용사
+ex | Tôi vừa mua điện thoại [mới].
+en | new | I just bought a [new] phone.
+ko | 새, 새롭다 | 방금 [새] 휴대폰을 샀어요.
+ja | 新しい | [新しい]携帯を買ったばかりです。
+zh | 新 | 我刚买了一部[新]手机。
+es | nuevo | Acabo de comprar un móvil [nuevo].
+id | baru | Saya baru saja beli HP [baru].
+
+@ vi | cũ | 기본 동사·형용사
+ex | Chiếc xe này [cũ] rồi.
+en | old (thing) | This bike is [old] now.
+ko | 낡다, 오래되다 | 이 오토바이는 이제 [낡았어요].
+ja | 古い | このバイクはもう[古い]です。
+zh | 旧 | 这辆车已经[旧]了。
+es | viejo, usado | Esta moto ya está [vieja].
+id | lama, usang | Motor ini sudah [lama].
+
+@ vi | nóng | 날씨·건강
+ex | Mùa hè ở Hà Nội rất [nóng].
+en | hot | Summer in Hanoi is very [hot].
+ko | 덥다, 뜨겁다 | 하노이의 여름은 아주 [더워요].
+ja | 暑い、熱い | ハノイの夏はとても[暑い]です。
+zh | 热 | 河内的夏天很[热]。
+es | caliente, caluroso | El verano en Hanói es muy [caluroso].
+id | panas | Musim panas di Hanoi sangat [panas].
+
+@ vi | lạnh | 날씨·건강
+ex | Tối nay trời [lạnh], mặc ấm vào nhé.
+en | cold | It's [cold] tonight, so dress warmly.
+ko | 춥다, 차갑다 | 오늘 밤은 [추우니까] 따뜻하게 입어요.
+ja | 寒い、冷たい | 今夜は[寒い]ので、暖かくしてください。
+zh | 冷 | 今晚很[冷]，穿暖和点。
+es | frío | Esta noche hace [frío], abrígate bien.
+id | dingin | Malam ini [dingin], pakai baju hangat ya.
+
+@ vi | hôm nay | 시간·약속
+ex | [Hôm nay] là thứ Sáu.
+en | today | [Today] is Friday.
+ko | 오늘 | [오늘]은 금요일이에요.
+ja | 今日 | [今日]は金曜日です。
+zh | 今天 | [今天]是星期五。
+es | hoy | [Hoy] es viernes.
+id | hari ini | [Hari ini] hari Jumat.
+
+@ vi | ngày mai | 시간·약속
+ex | [Ngày mai] tôi được nghỉ.
+en | tomorrow | I'm off [tomorrow].
+ko | 내일 | [내일]은 쉬는 날이에요.
+ja | 明日 | [明日]は休みです。
+zh | 明天 | 我[明天]休息。
+es | mañana (día siguiente) | [Mañana] tengo el día libre.
+id | besok | [Besok] saya libur.
+
+@ vi | hôm qua | 시간·약속
+ex | [Hôm qua] trời mưa cả ngày.
+en | yesterday | It rained all day [yesterday].
+ko | 어제 | [어제]는 하루 종일 비가 왔어요.
+ja | 昨日 | [昨日]は一日中雨でした。
+zh | 昨天 | [昨天]下了一整天雨。
+es | ayer | [Ayer] llovió todo el día.
+id | kemarin | [Kemarin] hujan seharian.
+
+@ vi | bây giờ | 시간·약속
+ex | [Bây giờ] là mấy giờ?
+en | now | What time is it [now]?
+ko | 지금 | [지금] 몇 시예요?
+ja | 今 | [今]、何時ですか。
+zh | 现在 | [现在]几点了？
+es | ahora | ¿Qué hora es [ahora]?
+id | sekarang | [Sekarang] jam berapa?
+
+@ vi | giờ | 시간·약속
+ex | Tôi làm tám [giờ] một ngày.
+en | hour, o'clock | I work eight [hours] a day.
+ko | 시간, 시 | 저는 하루에 여덟 [시간] 일해요.
+ja | 時間、時 | 一日八[時間]働きます。
+zh | 小时，点钟 | 我一天工作八个[小时]。
+es | hora | Trabajo ocho [horas] al día.
+id | jam | Saya bekerja delapan [jam] sehari.
+
+@ vi | ngày | 시간·약속
+ex | Một tuần có bảy [ngày].
+en | day | There are seven [days] in a week.
+ko | 날, 일 | 일주일은 칠 [일]이에요.
+ja | 日 | 一週間は七[日]あります。
+zh | 天 | 一个星期有七[天]。
+es | día | Una semana tiene siete [días].
+id | hari | Satu minggu ada tujuh [hari].
+
+@ vi | tuần | 시간·약속
+ex | [Tuần] sau tôi đi Huế.
+en | week | I'm going to Hue next [week].
+ko | 주, 일주일 | 다음 [주]에 후에에 가요.
+ja | 週 | 来[週]、フエへ行きます。
+zh | 周，星期 | 我下[周]去顺化。
+es | semana | La [semana] que viene voy a Hue.
+id | minggu | [Minggu] depan saya ke Hue.
+
+@ vi | tháng | 시간·약속
+ex | [Tháng] này tôi bận lắm.
+en | month | I'm very busy this [month].
+ko | 달, 월 | 이번 [달]은 너무 바빠요.
+ja | 月 | 今[月]はとても忙しいです。
+zh | 月 | 这个[月]我很忙。
+es | mes | Este [mes] estoy muy ocupado.
+id | bulan | [Bulan] ini saya sibuk sekali.
+
+@ vi | năm | 시간·약속
+ex | [Năm] nay con trai tôi vào lớp một.
+en | year | My son starts first grade this [year].
+ko | 년, 해 | [올해] 아들이 초등학교에 들어가요.
+ja | 年 | 今[年]、息子は一年生になります。
+zh | 年 | 今[年]我儿子上一年级。
+es | año | Este [año] mi hijo empieza primero.
+id | tahun | [Tahun] ini anak saya masuk kelas satu.
+
+@ vi | sáng | 시간·약속
+ex | Buổi [sáng] tôi hay chạy bộ.
+en | morning | I often go jogging in the [morning].
+ko | 아침, 오전 | 저는 [아침]에 자주 뛰어요.
+ja | 朝 | [朝]はよくジョギングします。
+zh | 早上 | 我[早上]常常跑步。
+es | mañana (parte del día) | Por la [mañana] suelo salir a correr.
+id | pagi | [Pagi] hari saya sering joging.
+
+@ vi | trưa | 시간·약속
+ex | Đến [trưa] thì quán đông lắm.
+en | noon | The place gets very crowded at [noon].
+ko | 점심때, 정오 | [점심때]면 가게가 아주 붐벼요.
+ja | 昼 | [お昼]になると店はとても混みます。
+zh | 中午 | 一到[中午]店里人很多。
+es | mediodía | Al [mediodía] el local se llena mucho.
+id | siang | Kalau [siang], warungnya ramai sekali.
+
+@ vi | tối | 시간·약속
+ex | [Tối] thứ Bảy mình đi xem phim nhé.
+en | evening | Let's watch a movie on Saturday [evening].
+ko | 저녁 | 토요일 [저녁]에 영화 보러 가요.
+ja | 晩、夜 | 土曜の[夜]、映画を見に行きましょう。
+zh | 晚上 | 周六[晚上]我们去看电影吧。
+es | noche, tarde-noche | El sábado por la [noche] vamos al cine.
+id | malam | Sabtu [malam] kita nonton film yuk.
+
+@ vi | bố | 사람
+ex | [Bố] tôi thích uống trà.
+en | father, dad | My [dad] likes drinking tea.
+ko | 아빠, 아버지 | 우리 [아빠]는 차 마시는 걸 좋아해요.
+ja | 父、お父さん | [父]はお茶を飲むのが好きです。
+zh | 爸爸 | 我[爸爸]喜欢喝茶。
+es | padre, papá | A mi [padre] le gusta tomar té.
+id | ayah | [Ayah] saya suka minum teh.
+
+@ vi | mẹ | 사람
+ex | [Mẹ] đang nấu cơm trong bếp.
+en | mother, mom | [Mom] is cooking in the kitchen.
+ko | 엄마, 어머니 | [엄마]가 부엌에서 밥을 하고 있어요.
+ja | 母、お母さん | [母]は台所でご飯を作っています。
+zh | 妈妈 | [妈妈]正在厨房做饭。
+es | madre, mamá | [Mamá] está cocinando en la cocina.
+id | ibu | [Ibu] sedang memasak di dapur.
+
+@ vi | con | 사람
+ex | Chị ấy có hai [con].
+en | child (one's own) | She has two [children].
+ko | 자녀, 자식 | 그녀는 [아이]가 둘 있어요.
+ja | 子ども（我が子） | 彼女には[子ども]が二人います。
+zh | 孩子 | 她有两个[孩子]。
+es | hijo | Ella tiene dos [hijos].
+id | anak | Dia punya dua [anak].
+
+@ vi | anh | 사람
+ex | [Anh] tôi lớn hơn tôi ba tuổi.
+en | older brother | My [older brother] is three years older than me.
+ko | 형, 오빠 | 우리 [형]은 저보다 세 살 많아요.
+ja | 兄 | [兄]は私より三歳年上です。
+zh | 哥哥 | 我[哥哥]比我大三岁。
+es | hermano mayor | Mi [hermano mayor] me lleva tres años.
+id | kakak laki-laki | [Kakak laki-laki] saya tiga tahun lebih tua.
+
+@ vi | chị | 사람
+ex | [Chị] tôi đang sống ở Hải Phòng.
+en | older sister | My [older sister] lives in Hai Phong.
+ko | 누나, 언니 | 우리 [언니]는 하이퐁에 살아요.
+ja | 姉 | [姉]はハイフォンに住んでいます。
+zh | 姐姐 | 我[姐姐]住在海防。
+es | hermana mayor | Mi [hermana mayor] vive en Hai Phong.
+id | kakak perempuan | [Kakak perempuan] saya tinggal di Hai Phong.
+
+@ vi | em | 사람
+ex | [Em] tôi còn đang học cấp ba.
+en | younger sibling | My [younger sibling] is still in high school.
+ko | 동생 | 제 [동생]은 아직 고등학생이에요.
+ja | 弟、妹 | 下の[きょうだい]はまだ高校生です。
+zh | 弟弟，妹妹 | 我[弟弟]还在上高中。
+es | hermano menor | Mi [hermano menor] todavía está en el instituto.
+id | adik | [Adik] saya masih SMA.

@@ -1,0 +1,224 @@
+@ es-delea | padre | 사람
+ex | Mi [padre] trabaja mucho.
+en | father | My [father] works a lot.
+ko | 아버지 | 우리 [아버지]는 일을 많이 해요.
+ja | 父 | [父]はよく働きます。
+zh | 父亲 | 我[爸爸]工作很忙。
+id | ayah | [Ayah] saya banyak bekerja.
+vi | bố | [Bố] mình làm việc nhiều.
+
+@ es-delea | madre | 사람
+ex | Mi [madre] cocina muy bien.
+en | mother | My [mother] cooks very well.
+ko | 어머니 | 우리 [어머니]는 요리를 아주 잘해요.
+ja | 母 | [母]は料理がとても上手です。
+zh | 母亲 | 我[妈妈]做饭很好吃。
+id | ibu | [Ibu] saya pandai memasak.
+vi | mẹ | [Mẹ] mình nấu ăn rất ngon.
+
+@ es-delea | hermano | 사람
+ex | Tengo un [hermano] mayor.
+en | brother | I have an older [brother].
+ko | 형제, 형·오빠 | 저는 [형]이 한 명 있어요.
+ja | 兄弟 | [兄]が一人います。
+zh | 兄弟 | 我有一个[哥哥]。
+id | saudara laki-laki | Saya punya seorang [kakak laki-laki].
+vi | anh em trai | Mình có một [anh trai].
+
+@ es-delea | hijo | 사람
+ex | Su [hijo] tiene cinco años.
+en | son | Her [son] is five years old.
+ko | 아들 | 그분 [아들]은 다섯 살이에요.
+ja | 息子 | あの人の[息子]さんは五歳です。
+zh | 儿子 | 她的[儿子]五岁了。
+id | anak laki-laki | [Anak laki-laki]nya berumur lima tahun.
+vi | con trai | [Con trai] chị ấy năm tuổi.
+
+@ es-delea | abuelo | 사람
+ex | Mi [abuelo] vive en el campo.
+en | grandfather | My [grandfather] lives in the countryside.
+ko | 할아버지 | [할아버지]는 시골에 사세요.
+ja | 祖父 | [祖父]は田舎に住んでいます。
+zh | 爷爷 | 我[爷爷]住在乡下。
+id | kakek | [Kakek] saya tinggal di desa.
+vi | ông | [Ông] mình sống ở quê.
+
+@ es-delea | tío | 사람
+ex | Mi [tío] tiene una tienda.
+en | uncle | My [uncle] has a shop.
+ko | 삼촌 | 우리 [삼촌]은 가게를 해요.
+ja | おじ | [おじ]は店を持っています。
+zh | 叔叔 | 我[叔叔]开了一家店。
+id | paman | [Paman] saya punya toko.
+vi | chú, bác | [Chú] mình có một cửa hàng.
+
+@ es-delea | primo | 사람
+ex | Mi [primo] estudia en Madrid.
+en | cousin | My [cousin] studies in Madrid.
+ko | 사촌 | 제 [사촌]은 마드리드에서 공부해요.
+ja | いとこ | [いとこ]はマドリードで勉強しています。
+zh | 堂兄弟，表兄弟 | 我[表哥]在马德里上学。
+id | sepupu | [Sepupu] saya kuliah di Madrid.
+vi | anh em họ | [Anh họ] mình học ở Madrid.
+
+@ es-delea | marido | 사람
+ex | Su [marido] es médico.
+en | husband | Her [husband] is a doctor.
+ko | 남편 | 그분 [남편]은 의사예요.
+ja | 夫 | 彼女の[ご主人]は医者です。
+zh | 丈夫 | 她[丈夫]是医生。
+id | suami | [Suami]nya seorang dokter.
+vi | chồng | [Chồng] chị ấy là bác sĩ.
+
+@ es-delea | esposa | 사람
+ex | Mi [esposa] llega a las siete.
+en | wife | My [wife] gets home at seven.
+ko | 아내 | 제 [아내]는 일곱 시에 와요.
+ja | 妻 | [妻]は七時に帰ります。
+zh | 妻子 | 我[妻子]七点到家。
+id | istri | [Istri] saya pulang jam tujuh.
+vi | vợ | [Vợ] mình bảy giờ về.
+
+@ es-delea | novio | 사람
+ex | Mi [novio] es muy divertido.
+en | boyfriend | My [boyfriend] is very funny.
+ko | 남자 친구 | 제 [남자 친구]는 아주 재미있어요.
+ja | 彼氏 | 私の[彼氏]はとても面白いです。
+zh | 男朋友 | 我[男朋友]很幽默。
+id | pacar laki-laki | [Pacar] saya sangat lucu.
+vi | bạn trai | [Bạn trai] mình rất vui tính.
+
+@ es-delea | niño | 사람
+ex | El [niño] quiere un helado.
+en | child, boy | The [boy] wants an ice cream.
+ko | 아이 | [아이]가 아이스크림을 먹고 싶어 해요.
+ja | 子ども | [子ども]がアイスを欲しがっています。
+zh | 小孩 | [小孩]想吃冰淇淋。
+id | anak kecil | [Anak] itu mau es krim.
+vi | đứa trẻ | [Cậu bé] muốn ăn kem.
+
+@ es-delea | bebé | 사람
+ex | El [bebé] está durmiendo.
+en | baby | The [baby] is sleeping.
+ko | 아기 | [아기]가 자고 있어요.
+ja | 赤ちゃん | [赤ちゃん]が寝ています。
+zh | 婴儿 | [宝宝]在睡觉。
+id | bayi | [Bayi]nya sedang tidur.
+vi | em bé | [Em bé] đang ngủ.
+
+@ es-delea | señor | 사람
+ex | Ese [señor] es mi profesor.
+en | man, gentleman | That [man] is my teacher.
+ko | 남자분, 아저씨 | 저 [남자분]은 우리 선생님이에요.
+ja | 男の人 | あの[男の人]は私の先生です。
+zh | 先生 | 那位[先生]是我的老师。
+id | bapak | [Bapak] itu guru saya.
+vi | ông, quý ông | [Ông] ấy là thầy của mình.
+
+@ es-delea | chica | 사람
+ex | La [chica] de rojo es mi amiga.
+en | girl | The [girl] in red is my friend.
+ko | 여자아이, 아가씨 | 빨간 옷 입은 [여자]는 제 친구예요.
+ja | 女の子 | 赤い服の[女の子]は私の友達です。
+zh | 女孩 | 穿红衣服的[女孩]是我朋友。
+id | gadis | [Gadis] berbaju merah itu teman saya.
+vi | cô gái | [Cô gái] mặc đồ đỏ là bạn mình.
+
+@ es-delea | gente | 사람
+ex | Hay mucha [gente] en la calle.
+en | people | There are a lot of [people] in the street.
+ko | 사람들 | 거리에 [사람들]이 많아요.
+ja | 人々 | 通りに[人]がたくさんいます。
+zh | 人群 | 街上[人]很多。
+id | orang-orang | Banyak [orang] di jalan.
+vi | mọi người | Ngoài đường đông [người] quá.
+
+@ es-delea | compañero | 회사·공부
+ex | Mi [compañero] de clase es simpático.
+en | classmate, colleague | My [classmate] is nice.
+ko | 동료, 급우 | 우리 반 [친구]는 상냥해요.
+ja | 仲間 | クラス[メート]は感じがいいです。
+zh | 同伴，同学 | 我的[同学]人很好。
+id | rekan | [Teman] sekelas saya ramah.
+vi | bạn cùng lớp, đồng nghiệp | [Bạn] cùng lớp của mình dễ mến.
+
+@ es-delea | camarero | 음식
+ex | El [camarero] trae la cuenta.
+en | waiter | The [waiter] brings the bill.
+ko | 종업원, 웨이터 | [웨이터]가 계산서를 가져와요.
+ja | ウェイター | [ウェイター]が会計の紙を持ってきます。
+zh | 服务员 | [服务员]把账单拿来了。
+id | pelayan | [Pelayan] membawa tagihannya.
+vi | người phục vụ | [Phục vụ] mang hóa đơn ra.
+
+@ es-delea | enfermero | 건강
+ex | El [enfermero] me toma la temperatura.
+en | nurse | The [nurse] takes my temperature.
+ko | 간호사 | [간호사]가 제 체온을 재요.
+ja | 看護師 | [看護師]が熱を測ります。
+zh | 护士 | [护士]给我量体温。
+id | perawat | [Perawat] mengukur suhu badan saya.
+vi | y tá | [Y tá] đo nhiệt độ cho mình.
+
+@ es-delea | estudiante | 회사·공부
+ex | Soy [estudiante] de español.
+en | student | I'm a [student] of Spanish.
+ko | 학생 | 저는 스페인어를 배우는 [학생]이에요.
+ja | 学生 | 私はスペイン語の[学生]です。
+zh | 学生 | 我是学西班牙语的[学生]。
+id | siswa | Saya [siswa] bahasa Spanyol.
+vi | học viên | Mình là [học viên] tiếng Tây Ban Nha.
+
+@ es-delea | policía | 사람
+ex | Pregunte a la [policía].
+en | police | Ask the [police].
+ko | 경찰 | [경찰]에게 물어보세요.
+ja | 警察 | [警察]に聞いてください。
+zh | 警察 | 请问[警察]吧。
+id | polisi | Tanyakan pada [polisi].
+vi | cảnh sát | Hãy hỏi [cảnh sát].
+
+@ es-delea | cumpleaños | 일상·약속
+ex | Mañana es mi [cumpleaños].
+en | birthday | Tomorrow is my [birthday].
+ko | 생일 | 내일은 제 [생일]이에요.
+ja | 誕生日 | 明日は私の[誕生日]です。
+zh | 生日 | 明天是我的[生日]。
+id | ulang tahun | Besok [ulang tahun] saya.
+vi | sinh nhật | Mai là [sinh nhật] mình.
+
+@ es-delea | nombre | 사람
+ex | Escriba aquí su [nombre].
+en | name, first name | Write your [name] here.
+ko | 이름 | 여기에 [이름]을 적으세요.
+ja | 名前 | ここに[名前]を書いてください。
+zh | 名字 | 请在这里写您的[名字]。
+id | nama | Tulis [nama] Anda di sini.
+vi | tên | Hãy viết [tên] vào đây.
+
+@ es-delea | apellido | 사람
+ex | ¿Cuál es su [apellido]?
+en | last name | What is your [last name]?
+ko | 성 | [성]이 어떻게 되세요?
+ja | 名字、姓 | お[名字]は何ですか。
+zh | 姓 | 请问您贵[姓]？
+id | nama belakang | Apa [nama belakang] Anda?
+vi | họ | Anh [họ] gì ạ?
+
+@ es-delea | edad | 사람
+ex | Tenemos la misma [edad].
+en | age | We are the same [age].
+ko | 나이 | 우리는 [나이]가 같아요.
+ja | 年齢 | 私たちは同じ[年]です。
+zh | 年龄 | 我们[年龄]一样。
+id | umur | [Umur] kami sama.
+vi | tuổi | Chúng mình bằng [tuổi].
+
+@ es-delea | dirección | 장소
+ex | Déme su [dirección], por favor.
+en | address | Give me your [address], please.
+ko | 주소 | [주소]를 알려 주세요.
+ja | 住所 | ご[住所]を教えてください。
+zh | 地址 | 请告诉我您的[地址]。
+id | alamat | Tolong beri tahu [alamat] Anda.
+vi | địa chỉ | Cho tôi xin [địa chỉ].

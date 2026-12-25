@@ -1,0 +1,224 @@
+@ id-bipa | pendek | 기본 동사·형용사
+ex | Jalan ini [pendek] saja.
+en | short | This road is quite [short].
+ko | 짧다 | 이 길은 [짧아요].
+ja | 短い | この道は[短いです]。
+zh | 短 | 这条路很[短]。
+es | corto | Este camino es [corto].
+vi | ngắn | Đường này [ngắn] thôi.
+
+@ id-bipa | tinggi | 사람
+ex | Adik saya lebih [tinggi] dari saya.
+en | tall, high | My younger brother is [taller] than me.
+ko | 키가 크다, 높다 | 동생은 저보다 [키가 커요].
+ja | 背が高い, 高い | 弟は私より[背が高いです]。
+zh | 高 | 我弟弟比我[高]。
+es | alto | Mi hermano menor es más [alto] que yo.
+vi | cao | Em trai [cao] hơn mình.
+
+@ id-bipa | rendah | 기본 동사·형용사
+ex | Meja ini terlalu [rendah].
+en | low | This table is too [low].
+ko | 낮다 | 이 탁자는 너무 [낮아요].
+ja | 低い | この机は[低]すぎます。
+zh | 矮, 低 | 这张桌子太[矮]了。
+es | bajo | Esta mesa es demasiado [baja].
+vi | thấp | Cái bàn này [thấp] quá.
+
+@ id-bipa | bus | 여행·교통
+ex | Saya naik [bus] ke sekolah.
+en | bus | I take the [bus] to school.
+ko | 버스 | 학교에 [버스]를 타고 가요.
+ja | バス | [バス]で学校に行きます。
+zh | 公交车 | 我坐[公交车]上学。
+es | autobús | Voy a la escuela en [autobús].
+vi | xe buýt | Mình đi [xe buýt] đến trường.
+
+@ id-bipa | sepeda | 여행·교통
+ex | Dia pergi naik [sepeda].
+en | bicycle | He goes by [bike].
+ko | 자전거 | 그 사람은 [자전거]를 타고 가요.
+ja | 自転車 | 彼は[自転車]で行きます。
+zh | 自行车 | 他骑[自行车]去。
+es | bicicleta | Él va en [bicicleta].
+vi | xe đạp | Anh ấy đi [xe đạp].
+
+@ id-bipa | motor | 여행·교통
+ex | Banyak orang naik [motor] di sini.
+en | motorbike | Many people ride [motorbikes] here.
+ko | 오토바이 | 여기는 [오토바이]를 타는 사람이 많아요.
+ja | バイク | ここは[バイク]に乗る人が多いです。
+zh | 摩托车 | 这里很多人骑[摩托车]。
+es | moto | Aquí mucha gente va en [moto].
+vi | xe máy | Ở đây nhiều người đi [xe máy].
+
+@ id-bipa | taksi | 여행·교통
+ex | Tolong panggilkan [taksi].
+en | taxi | Please call me a [taxi].
+ko | 택시 | [택시] 좀 불러 주세요.
+ja | タクシー | [タクシー]を呼んでください。
+zh | 出租车 | 请帮我叫辆[出租车]。
+es | taxi | Llámeme un [taxi], por favor.
+vi | taxi | Gọi giúp mình một chiếc [taxi].
+
+@ id-bipa | pesawat | 여행·교통
+ex | [Pesawat] kami terlambat dua jam.
+en | airplane, flight | Our [flight] is two hours late.
+ko | 비행기 | 우리 [비행기]가 두 시간 늦어졌어요.
+ja | 飛行機 | 私たちの[飛行機]は二時間遅れています。
+zh | 飞机 | 我们的[飞机]晚点两个小时。
+es | avión | Nuestro [avión] lleva dos horas de retraso.
+vi | máy bay | [Máy bay] của chúng mình trễ hai tiếng.
+
+@ id-bipa | kapal | 여행·교통
+ex | Kami naik [kapal] ke pulau itu.
+en | ship, boat | We took a [boat] to the island.
+ko | 배 (타는) | [배]를 타고 그 섬에 갔어요.
+ja | 船 | [船]でその島へ行きました。
+zh | 船 | 我们坐[船]去那个岛。
+es | barco | Fuimos a la isla en [barco].
+vi | tàu thủy | Chúng mình đi [tàu thủy] ra đảo.
+
+@ id-bipa | macet | 여행·교통
+ex | Jalan di Jakarta sering [macet].
+en | jammed, congested | Jakarta roads often get [jammed].
+ko | 길이 막히다 | 자카르타는 길이 자주 [막혀요].
+ja | 渋滞する | ジャカルタの道はよく[渋滞します]。
+zh | 堵车 | 雅加达经常[堵车]。
+es | atascado | Las calles de Yakarta suelen estar [atascadas].
+vi | kẹt xe | Đường ở Jakarta hay [kẹt].
+
+@ id-bipa | lampu merah | 여행·교통
+ex | Kita berhenti di [lampu merah].
+en | red light, traffic light | We stopped at the [red light].
+ko | 신호등, 빨간불 | [신호등]에서 멈췄어요.
+ja | 赤信号, 信号 | [信号]で止まりました。
+zh | 红绿灯 | 我们在[红灯]前停下。
+es | semáforo | Paramos en el [semáforo].
+vi | đèn đỏ | Chúng mình dừng ở [đèn đỏ].
+
+@ id-bipa | jembatan | 장소
+ex | Kami berjalan melewati [jembatan] itu.
+en | bridge | We walked across the [bridge].
+ko | 다리 (건너는) | 그 [다리]를 걸어서 건넜어요.
+ja | 橋 | 歩いてその[橋]を渡りました。
+zh | 桥 | 我们走过那座[桥]。
+es | puente | Cruzamos el [puente] a pie.
+vi | cây cầu | Chúng mình đi bộ qua [cầu].
+
+@ id-bipa | belok | 여행·교통
+ex | Nanti [belok] di perempatan itu.
+en | turn (direction) | [Turn] at that intersection.
+ko | 돌다, 꺾다 | 저 사거리에서 [도세요].
+ja | 曲がる | あの交差点で[曲がって]ください。
+zh | 拐弯 | 到那个路口[拐弯]。
+es | girar, doblar | [Gire] en ese cruce.
+vi | rẽ | [Rẽ] ở ngã tư đó nhé.
+
+@ id-bipa | menyeberang | 여행·교통
+ex | Hati-hati saat [menyeberang] jalan.
+en | cross | Be careful when you [cross] the street.
+ko | 건너다 | 길을 [건널] 때 조심하세요.
+ja | 渡る | 道を[渡る]ときは気をつけてください。
+zh | 过马路 | [过]马路要小心。
+es | cruzar | Ten cuidado al [cruzar] la calle.
+vi | băng qua | [Qua] đường nhớ cẩn thận.
+
+@ id-bipa | pergi | 기본 동사·형용사
+ex | Kamu mau [pergi] ke mana?
+en | go | Where are you [going]?
+ko | 가다 | 어디에 [가요]?
+ja | 行く | どこへ[行きます]か。
+zh | 去 | 你要[去]哪儿？
+es | ir | ¿Adónde quieres [ir]?
+vi | đi | Bạn muốn [đi] đâu?
+
+@ id-bipa | datang | 기본 동사·형용사
+ex | Teman-teman akan [datang] malam ini.
+en | come | My friends will [come] tonight.
+ko | 오다 | 오늘 밤에 친구들이 [올] 거예요.
+ja | 来る | 今夜、友達が[来ます]。
+zh | 来 | 朋友们今晚要[来]。
+es | venir | Esta noche van a [venir] mis amigos.
+vi | đến | Tối nay bạn bè sẽ [đến].
+
+@ id-bipa | pulang | 일상·약속
+ex | Saya mau [pulang] dulu.
+en | go home | I'm going to [head home] now.
+ko | 집에 가다 | 먼저 [집에 갈게요].
+ja | 帰る | お先に[帰ります]。
+zh | 回家 | 我先[回家]了。
+es | volver a casa | Yo ya me [vuelvo a casa].
+vi | về nhà | Mình [về] trước nhé.
+
+@ id-bipa | kembali | 일상·약속
+ex | Dia akan [kembali] minggu depan.
+en | return, come back | She'll [return] next week.
+ko | 돌아오다 | 그 사람은 다음 주에 [돌아와요].
+ja | 戻る | 彼は来週[戻ります]。
+zh | 回来 | 他下周[回来]。
+es | regresar | Va a [regresar] la semana que viene.
+vi | quay lại | Tuần sau cô ấy [quay lại].
+
+@ id-bipa | liburan | 여행·교통
+ex | [Liburan] ini kamu mau ke mana?
+en | vacation, holiday | Where are you going this [vacation]?
+ko | 휴가, 방학 | 이번 [휴가]에 어디 갈 거예요?
+ja | 休暇 | 今度の[休み]はどこへ行きますか。
+zh | 假期 | 这个[假期]你想去哪儿？
+es | vacaciones | ¿Adónde vas estas [vacaciones]?
+vi | kỳ nghỉ | [Kỳ nghỉ] này bạn đi đâu?
+
+@ id-bipa | wisata | 여행·교통
+ex | Bali adalah tempat [wisata] terkenal.
+en | tourism, sightseeing | Bali is a famous [tourist] spot.
+ko | 관광 | 발리는 유명한 [관광]지예요.
+ja | 観光 | バリは有名な[観光]地です。
+zh | 旅游 | 巴厘岛是著名的[旅游]胜地。
+es | turismo | Bali es un destino de [turismo] famoso.
+vi | du lịch | Bali là điểm [du lịch] nổi tiếng.
+
+@ id-bipa | pantai | 장소
+ex | Kami bermain di [pantai].
+en | beach | We played on the [beach].
+ko | 해변 | [해변]에서 놀았어요.
+ja | 海岸, 浜辺 | [浜辺]で遊びました。
+zh | 海滩 | 我们在[海滩]上玩。
+es | playa | Jugamos en la [playa].
+vi | bãi biển | Chúng mình chơi ở [bãi biển].
+
+@ id-bipa | pulau | 장소
+ex | Indonesia punya banyak [pulau].
+en | island | Indonesia has many [islands].
+ko | 섬 | 인도네시아에는 [섬]이 많아요.
+ja | 島 | インドネシアには[島]がたくさんあります。
+zh | 岛 | 印尼有很多[岛]。
+es | isla | Indonesia tiene muchas [islas].
+vi | hòn đảo | Indonesia có nhiều [đảo].
+
+@ id-bipa | pemandangan | 여행·교통
+ex | [Pemandangan] dari sini luar biasa.
+en | view, scenery | The [view] from here is amazing.
+ko | 경치, 풍경 | 여기서 보는 [경치]가 대단해요.
+ja | 景色 | ここからの[景色]はすばらしいです。
+zh | 风景 | 从这里看到的[风景]太棒了。
+es | vista, paisaje | La [vista] desde aquí es increíble.
+vi | phong cảnh | [Cảnh] nhìn từ đây tuyệt lắm.
+
+@ id-bipa | oleh-oleh | 여행·교통
+ex | Saya membeli [oleh-oleh] untuk keluarga.
+en | souvenir | I bought [souvenirs] for my family.
+ko | 기념품 | 가족에게 줄 [기념품]을 샀어요.
+ja | お土産 | 家族に[お土産]を買いました。
+zh | 特产, 纪念品 | 我给家人买了[特产]。
+es | recuerdo de viaje | Compré [recuerdos] para mi familia.
+vi | quà lưu niệm | Mình mua [quà lưu niệm] cho gia đình.
+
+@ id-bipa | paspor | 여행·교통
+ex | Jangan lupa bawa [paspor].
+en | passport | Don't forget your [passport].
+ko | 여권 | [여권] 챙기는 것 잊지 마세요.
+ja | パスポート | [パスポート]を忘れないでください。
+zh | 护照 | 别忘了带[护照]。
+es | pasaporte | No olvides llevar el [pasaporte].
+vi | hộ chiếu | Đừng quên mang [hộ chiếu].

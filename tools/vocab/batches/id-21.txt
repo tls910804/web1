@@ -1,0 +1,224 @@
+@ id | luas | 장소
+ex | Taman kota itu sangat [luas].
+en | spacious, wide | The city park is very [spacious].
+ko | 넓다 | 그 도시 공원은 아주 [넓어요].
+ja | 広い | あの市民公園はとても[広いです]。
+zh | 宽广 | 那个城市公园很[宽广]。
+es | amplio, extenso | El parque de la ciudad es muy [amplio].
+vi | rộng rãi | Công viên thành phố rất [rộng].
+
+@ id | sempit | 장소
+ex | Jalan di gang ini [sempit].
+en | narrow | The road in this alley is [narrow].
+ko | 좁다 | 이 골목길은 [좁아요].
+ja | 狭い | この路地は[狭いです]。
+zh | 窄 | 这条巷子很[窄]。
+es | estrecho | La calle de este callejón es [estrecha].
+vi | hẹp | Đường trong ngõ này [hẹp].
+
+@ id | tebal | 기본 동사·형용사
+ex | Buku itu sangat [tebal].
+en | thick | That book is very [thick].
+ko | 두껍다 | 그 책은 아주 [두꺼워요].
+ja | 厚い | その本はとても[厚いです]。
+zh | 厚 | 那本书很[厚]。
+es | grueso | Ese libro es muy [grueso].
+vi | dày | Cuốn sách đó rất [dày].
+
+@ id | tipis | 기본 동사·형용사
+ex | Jaket ini terlalu [tipis].
+en | thin | This jacket is too [thin].
+ko | 얇다 | 이 겉옷은 너무 [얇아요].
+ja | 薄い | この上着は[薄]すぎます。
+zh | 薄 | 这件外套太[薄]了。
+es | fino, delgado | Esta chaqueta es demasiado [fina].
+vi | mỏng | Áo khoác này [mỏng] quá.
+
+@ id | muda | 사람
+ex | Guru kami masih [muda].
+en | young | Our teacher is still [young].
+ko | 젊다 | 우리 선생님은 아직 [젊어요].
+ja | 若い | 私たちの先生はまだ[若いです]。
+zh | 年轻 | 我们的老师还很[年轻]。
+es | joven | Nuestro profesor es todavía [joven].
+vi | trẻ | Cô giáo chúng mình còn [trẻ].
+
+@ id | dalam | 장소
+ex | Kolam ini cukup [dalam].
+en | deep | This pool is quite [deep].
+ko | 깊다 | 이 수영장은 꽤 [깊어요].
+ja | 深い | このプールはかなり[深いです]。
+zh | 深 | 这个泳池挺[深]的。
+es | hondo, profundo | Esta piscina es bastante [honda].
+vi | sâu | Hồ bơi này khá [sâu].
+
+@ id | terang | 장소
+ex | Kamar ini sangat [terang].
+en | bright | This room is very [bright].
+ko | 밝다 | 이 방은 아주 [밝아요].
+ja | 明るい | この部屋はとても[明るいです]。
+zh | 明亮 | 这个房间很[明亮]。
+es | luminoso, claro | Esta habitación es muy [luminosa].
+vi | sáng sủa | Phòng này rất [sáng].
+
+@ id | gelap | 장소
+ex | Di luar sudah [gelap].
+en | dark | It's already [dark] outside.
+ko | 어둡다 | 밖은 벌써 [어두워요].
+ja | 暗い | 外はもう[暗いです]。
+zh | 黑, 暗 | 外面已经[黑]了。
+es | oscuro | Fuera ya está [oscuro].
+vi | tối | Bên ngoài [tối] rồi.
+
+@ id | sepi | 장소
+ex | Malam ini jalanan [sepi].
+en | quiet, deserted | The streets are [quiet] tonight.
+ko | 한산하다, 조용하다 | 오늘 밤 거리는 [한산해요].
+ja | 人気がない, 静かだ | 今夜は通りが[ひっそりしています]。
+zh | 冷清 | 今晚街上很[冷清]。
+es | desierto, tranquilo | Esta noche las calles están [desiertas].
+vi | vắng vẻ | Tối nay đường [vắng].
+
+@ id | ramai | 장소
+ex | Pasar itu selalu [ramai].
+en | crowded, lively | That market is always [crowded].
+ko | 북적이다, 붐비다 | 그 시장은 늘 [북적여요].
+ja | にぎやかだ | あの市場はいつも[にぎやかです]。
+zh | 热闹 | 那个市场总是很[热闹]。
+es | concurrido, animado | Ese mercado siempre está muy [animado].
+vi | đông đúc, nhộn nhịp | Chợ đó lúc nào cũng [đông].
+
+@ id | penting | 감정·생각
+ex | Ini berita yang sangat [penting].
+en | important | This is very [important] news.
+ko | 중요하다 | 이건 아주 [중요한] 소식이에요.
+ja | 大切だ, 重要だ | これはとても[大事な]ニュースです。
+zh | 重要 | 这是很[重要]的消息。
+es | importante | Es una noticia muy [importante].
+vi | quan trọng | Đây là tin rất [quan trọng].
+
+@ id | perlu | 자주 쓰는 표현
+ex | Kamu tidak [perlu] datang.
+en | need to | You don't [need to] come.
+ko | ~할 필요가 있다 | 올 [필요] 없어요.
+ja | ～する必要がある | 来る[必要]はありません。
+zh | 有必要 | 你没[必要]来。
+es | hacer falta | No [hace falta] que vengas.
+vi | cần phải | Bạn không [cần] đến.
+
+@ id | mirip | 사람
+ex | Kamu [mirip] sekali dengan ibumu.
+en | look like, similar | You [look just like] your mom.
+ko | 닮다 | 너는 어머니를 정말 [닮았어요].
+ja | 似ている | あなたはお母さんに本当に[似ています]。
+zh | 像 | 你长得真[像]你妈妈。
+es | parecerse | Te [pareces] mucho a tu madre.
+vi | giống | Bạn [giống] mẹ lắm.
+
+@ id | sama | 기본 동사·형용사
+ex | Tas kita [sama].
+en | same | Our bags are the [same].
+ko | 같다 | 우리 가방이 [같아요].
+ja | 同じだ | 私たちのかばんは[同じです]。
+zh | 一样 | 我们的包[一样]。
+es | igual, mismo | Nuestras mochilas son [iguales].
+vi | y hệt, như nhau | Túi của chúng mình [y hệt] nhau.
+
+@ id | berbeda | 기본 동사·형용사
+ex | Rasa kedua kue ini [berbeda].
+en | different | These two cakes taste [different].
+ko | 다르다 | 두 케이크는 맛이 [달라요].
+ja | 違う | この二つのケーキは味が[違います]。
+zh | 不同 | 这两个蛋糕味道[不一样]。
+es | diferente | Estos dos pasteles saben [diferente].
+vi | khác nhau | Vị hai cái bánh này [khác nhau].
+
+@ id | lain | 기본 동사·형용사
+ex | Ada warna [lain]?
+en | other, another | Do you have any [other] colors?
+ko | 다른 | [다른] 색도 있어요?
+ja | 他の, 別の | [他の]色はありますか。
+zh | 别的 | 有[别的]颜色吗？
+es | otro | ¿Hay [otro] color?
+vi | khác | Có màu [khác] không?
+
+@ id | sendiri | 일상·약속
+ex | Saya memasak [sendiri].
+en | oneself, alone | I cook for [myself].
+ko | 직접, 혼자 | 저는 [직접] 요리해요.
+ja | 自分で | [自分で]料理します。
+zh | 自己 | 我[自己]做饭。
+es | uno mismo, solo | Cocino yo [mismo].
+vi | tự mình | Mình [tự] nấu ăn.
+
+@ id | gratis | 쇼핑·돈
+ex | Masuk museum hari ini [gratis].
+en | free (of charge) | Museum entry is [free] today.
+ko | 무료 | 오늘 박물관 입장은 [무료]예요.
+ja | 無料 | 今日の博物館は入場[無料]です。
+zh | 免费 | 今天博物馆[免费]入场。
+es | gratis | Hoy la entrada al museo es [gratis].
+vi | miễn phí | Hôm nay vào bảo tàng [miễn phí].
+
+@ id | hal | 감정·생각
+ex | Itu [hal] yang biasa.
+en | thing, matter | That's a normal [thing].
+ko | 일, 것 | 그건 흔한 [일]이에요.
+ja | こと | それはよくある[こと]です。
+zh | 事情 | 那是很平常的[事情]。
+es | cosa, asunto | Eso es una [cosa] normal.
+vi | điều, chuyện | Đó là [chuyện] bình thường.
+
+@ id | cara | 감정·생각
+ex | Saya tahu [cara] yang lebih mudah.
+en | way, method | I know an easier [way].
+ko | 방법 | 더 쉬운 [방법]을 알아요.
+ja | 方法 | もっと簡単な[やり方]を知っています。
+zh | 方法 | 我知道一个更简单的[办法]。
+es | manera, forma | Conozco una [manera] más fácil.
+vi | cách | Mình biết [cách] dễ hơn.
+
+@ id | barang | 일상·약속
+ex | [Barang] saya masih di mobil.
+en | things, goods | My [things] are still in the car.
+ko | 짐, 물건 | 제 [짐]은 아직 차에 있어요.
+ja | 荷物, 物 | 私の[荷物]はまだ車にあります。
+zh | 东西, 行李 | 我的[东西]还在车里。
+es | cosas, equipaje | Mis [cosas] siguen en el coche.
+vi | đồ đạc | [Đồ] của mình còn trong xe.
+
+@ id | nomor | 일상·약속
+ex | Berapa [nomor] kamar Anda?
+en | number | What's your room [number]?
+ko | 번호 | 방 [번호]가 몇 번이에요?
+ja | 番号 | お部屋の[番号]は何番ですか。
+zh | 号码 | 您的房间[号码]是多少？
+es | número | ¿Cuál es su [número] de habitación?
+vi | số | Phòng bạn [số] mấy?
+
+@ id | pesan | 일상·약속
+ex | Saya meninggalkan [pesan] untuknya.
+en | message | I left a [message] for him.
+ko | 메시지 | 그 사람에게 [메시지]를 남겼어요.
+ja | 伝言, メッセージ | 彼に[伝言]を残しました。
+zh | 留言 | 我给他留下了[留言]。
+es | mensaje | Le dejé un [mensaje].
+vi | lời nhắn | Mình để lại [lời nhắn] cho anh ấy.
+
+@ id | berita | 일상·약속
+ex | Ayah menonton [berita] malam.
+en | news report | Dad watches the evening [news].
+ko | 뉴스 | 아버지는 저녁 [뉴스]를 보세요.
+ja | ニュース | 父は夜の[ニュース]を見ます。
+zh | 新闻 | 爸爸看晚间[新闻]。
+es | noticiero, noticias | Papá ve las [noticias] de la noche.
+vi | thời sự | Bố xem [thời sự] tối.
+
+@ id | acara | 일상·약속
+ex | [Acara] itu mulai jam tujuh.
+en | event, program | The [event] starts at seven.
+ko | 행사, 프로그램 | 그 [행사]는 일곱 시에 시작해요.
+ja | 行事, 番組 | その[イベント]は七時に始まります。
+zh | 活动, 节目 | 那个[活动]七点开始。
+es | evento, programa | El [evento] empieza a las siete.
+vi | sự kiện, chương trình | [Chương trình] đó bắt đầu lúc bảy giờ.

@@ -1,0 +1,224 @@
+@ zh-hsk3 | 满意 | 감정·생각
+ex | 客人对房间很[满意]。
+en | satisfied | The guest is very [satisfied] with the room.
+ko | 만족하다 | 손님은 방에 아주 [만족했어요].
+ja | 満足する | お客さんは部屋に[満足して]います。
+es | satisfecho | El cliente está muy [satisfecho] con la habitación.
+id | puas | Tamu sangat [puas] dengan kamarnya.
+vi | hài lòng | Khách rất [hài lòng] về phòng.
+
+@ zh-hsk3 | 帽子 | 쇼핑·돈
+ex | 外面太阳大，戴上[帽子]吧。
+en | hat, cap | It's sunny out, put on a [hat].
+ko | 모자 | 햇볕이 세니까 [모자]를 써요.
+ja | 帽子 | 日差しが強いから[帽子]をかぶってください。
+es | gorro, sombrero | Hace mucho sol, ponte un [sombrero].
+id | topi | Mataharinya terik, pakai [topi].
+vi | cái mũ | Nắng to đấy, đội [mũ] vào.
+
+@ zh-hsk3 | 面包 | 음식
+ex | 早饭我吃了两片[面包]。
+en | bread | I had two slices of [bread] for breakfast.
+ko | 빵 | 아침에 [빵] 두 쪽을 먹었어요.
+ja | パン | 朝ご飯に[パン]を二枚食べました。
+es | pan | Desayuné dos rebanadas de [pan].
+id | roti | Sarapan saya dua lembar [roti].
+vi | bánh mì | Bữa sáng mình ăn hai lát [bánh mì].
+
+@ zh-hsk3 | 奶奶 | 사람
+ex | 周末我去看[奶奶]。
+en | grandmother (paternal) | I visit [Grandma] on weekends.
+ko | 할머니 | 주말에 [할머니]를 뵈러 가요.
+ja | おばあさん | 週末は[おばあちゃん]に会いに行きます。
+es | abuela | El finde voy a ver a mi [abuela].
+id | nenek | Akhir pekan saya menjenguk [nenek].
+vi | bà nội | Cuối tuần mình đi thăm [bà].
+
+@ zh-hsk3 | 难过 | 감정·생각
+ex | 听到这个消息，我很[难过]。
+en | sad, upset | I was very [sad] to hear the news.
+ko | 슬프다, 속상하다 | 그 소식을 듣고 너무 [속상했어요].
+ja | 悲しい, つらい | その知らせを聞いて[悲しく]なりました。
+es | triste | Me puse muy [triste] al oír la noticia.
+id | sedih | Saya [sedih] mendengar kabar itu.
+vi | buồn | Nghe tin đó mình [buồn] lắm.
+
+@ zh-hsk3 | 年级 | 회사·공부
+ex | 我妹妹上三[年级]。
+en | grade, year (school) | My sister is in third [grade].
+ko | 학년 | 제 여동생은 3[학년]이에요.
+ja | 学年 | 妹は三[年生]です。
+es | curso, grado | Mi hermana está en tercer [curso].
+id | kelas (tingkat) | Adik perempuan saya [kelas] tiga.
+vi | lớp (khối) | Em gái mình học [lớp] ba.
+
+@ zh-hsk3 | 年轻 | 사람
+ex | 你妈妈看起来很[年轻]。
+en | young | Your mom looks very [young].
+ko | 젊다 | 어머니가 아주 [젊어] 보이세요.
+ja | 若い | お母さんはとても[若く]見えますね。
+es | joven | Tu madre parece muy [joven].
+id | muda | Ibumu kelihatan [muda] sekali.
+vi | trẻ | Mẹ bạn trông [trẻ] quá.
+
+@ zh-hsk3 | 鸟 | 취미·일
+ex | 树上有一只小[鸟]。
+en | bird | There's a little [bird] in the tree.
+ko | 새 | 나무 위에 작은 [새]가 있어요.
+ja | 鳥 | 木の上に小[鳥]がいます。
+es | pájaro | Hay un [pajarito] en el árbol.
+id | burung | Ada [burung] kecil di pohon.
+vi | con chim | Trên cây có một chú [chim] nhỏ.
+
+@ zh-hsk3 | 努力 | 회사·공부
+ex | 她工作一直很[努力]。
+en | hardworking, to strive | She has always worked [hard].
+ko | 노력하다, 열심히 하다 | 그녀는 늘 [열심히] 일해요.
+ja | 努力する, 頑張る | 彼女はいつも仕事を[頑張って]います。
+es | esforzarse | Ella siempre [se esfuerza] mucho en el trabajo.
+id | rajin, berusaha keras | Dia selalu bekerja [keras].
+vi | chăm chỉ, cố gắng | Cô ấy làm việc luôn rất [cố gắng].
+
+@ zh-hsk3 | 爬山 | 취미·일
+ex | 天气好的时候我们去[爬山]。
+en | to go hiking | We go [hiking] when the weather's nice.
+ko | 등산하다 | 날씨가 좋으면 [등산하러] 가요.
+ja | 山登りする | 天気のいい日は[山登り]に行きます。
+es | hacer senderismo | Cuando hace bueno vamos a [hacer senderismo].
+id | mendaki gunung | Kalau cuaca cerah, kami pergi [mendaki].
+vi | leo núi | Trời đẹp thì chúng mình đi [leo núi].
+
+@ zh-hsk3 | 盘子 | 음식
+ex | 请把[盘子]递给我。
+en | plate | Please pass me the [plate].
+ko | 접시 | [접시] 좀 건네주세요.
+ja | お皿 | [お皿]を取ってください。
+es | plato (vajilla) | Pásame el [plato], por favor.
+id | piring | Tolong ambilkan [piring] itu.
+vi | cái đĩa | Đưa giúp mình cái [đĩa].
+
+@ zh-hsk3 | 胖 | 건강
+ex | 我最近好像[胖]了。
+en | fat, to gain weight | I think I've [put on weight] lately.
+ko | 살찌다, 뚱뚱하다 | 요즘 [살찐] 것 같아요.
+ja | 太る | 最近[太った]みたいです。
+es | gordo, engordar | Creo que he [engordado] últimamente.
+id | gemuk | Sepertinya saya jadi [gemuk] akhir-akhir ini.
+vi | béo | Dạo này hình như mình [béo] lên.
+
+@ zh-hsk3 | 啤酒 | 음식
+ex | 我们要两瓶[啤酒]。
+en | beer | We'll have two bottles of [beer].
+ko | 맥주 | [맥주] 두 병 주세요.
+ja | ビール | [ビール]を二本ください。
+es | cerveza | Queremos dos botellas de [cerveza].
+id | bir | Kami pesan dua botol [bir].
+vi | bia | Cho chúng mình hai chai [bia].
+
+@ zh-hsk3 | 瓶子 | 일상·약속
+ex | 空[瓶子]别扔在地上。
+en | bottle | Don't throw empty [bottles] on the ground.
+ko | 병 (용기) | 빈 [병]을 바닥에 버리지 마세요.
+ja | 瓶 | 空き[瓶]を地面に捨てないでください。
+es | botella | No tires las [botellas] vacías al suelo.
+id | botol | Jangan buang [botol] kosong di tanah.
+vi | cái chai | Đừng vứt [chai] rỗng xuống đất.
+
+@ zh-hsk3 | 葡萄 | 음식
+ex | 这些[葡萄]又大又甜。
+en | grape | These [grapes] are big and sweet.
+ko | 포도 | 이 [포도]는 알이 크고 달아요.
+ja | ぶどう | この[ぶどう]は大きくて甘いです。
+es | uva | Estas [uvas] son grandes y dulces.
+id | anggur | [Anggur] ini besar dan manis.
+vi | quả nho | Chùm [nho] này vừa to vừa ngọt.
+
+@ zh-hsk3 | 其实 | 자주 쓰는 표현
+ex | [其实]我不太喜欢甜的。
+en | actually | [Actually], I don't much like sweets.
+ko | 사실은 | [사실] 저는 단 걸 별로 안 좋아해요.
+ja | 実は | [実は]甘いものはあまり好きではありません。
+es | en realidad | [En realidad] no me gusta mucho lo dulce.
+id | sebenarnya | [Sebenarnya] saya kurang suka yang manis.
+vi | thật ra | [Thật ra] mình không thích đồ ngọt lắm.
+
+@ zh-hsk3 | 其他 | 자주 쓰는 표현
+ex | 还有[其他]颜色吗？
+en | other | Do you have any [other] colors?
+ko | 다른, 기타 | [다른] 색깔도 있어요?
+ja | ほかの | [ほかの]色はありますか。
+es | otros | ¿Tienen [otros] colores?
+id | lainnya | Ada warna [lain]?
+vi | khác | Còn màu [khác] không ạ?
+
+@ zh-hsk3 | 奇怪 | 감정·생각
+ex | [奇怪]，我的眼镜怎么不见了？
+en | strange | [Strange], where did my glasses go?
+ko | 이상하다 | [이상하네요], 제 안경이 왜 없죠?
+ja | おかしい, 不思議 | [おかしい]ですね、眼鏡はどこでしょう。
+es | raro, extraño | [Qué raro], ¿dónde están mis gafas?
+id | aneh | [Aneh], kacamata saya ke mana?
+vi | lạ, kỳ lạ | [Lạ] thật, kính mình đâu rồi?
+
+@ zh-hsk3 | 骑 | 여행·교통
+ex | 天气好，我们[骑]车去吧。
+en | to ride (astride) | Nice weather, let's [ride] our bikes.
+ko | (자전거·말을) 타다 | 날씨 좋으니 자전거 [타고] 가요.
+ja | またがって乗る | 天気がいいから自転車に[乗って]行きましょう。
+es | montar | Hace bueno, vamos a [montar] en bici.
+id | mengendarai (sepeda) | Cuacanya cerah, ayo [naik] sepeda.
+vi | cưỡi, đạp xe | Trời đẹp, mình [đạp] xe đi.
+
+@ zh-hsk3 | 起飞 | 여행·교통
+ex | 飞机晚上八点[起飞]。
+en | to take off | The plane [takes off] at 8 p.m.
+ko | 이륙하다 | 비행기는 밤 여덟 시에 [이륙해요].
+ja | 離陸する | 飛行機は夜八時に[離陸し]ます。
+es | despegar | El avión [despega] a las ocho de la tarde.
+id | lepas landas | Pesawat [lepas landas] jam delapan malam.
+vi | cất cánh | Máy bay [cất cánh] lúc tám giờ tối.
+
+@ zh-hsk3 | 清楚 | 기본 동사·형용사
+ex | 这张照片拍得很[清楚]。
+en | clear | This photo is very [clear].
+ko | 선명하다, 분명하다 | 이 사진은 아주 [선명해요].
+ja | はっきりしている | この写真はとても[はっきり]写っています。
+es | claro, nítido | La foto ha salido muy [clara].
+id | jelas | Foto ini sangat [jelas].
+vi | rõ ràng | Tấm ảnh này chụp rất [rõ].
+
+@ zh-hsk3 | 请假 | 회사·공부
+ex | 明天我想[请假]一天。
+en | to ask for leave | I'd like to [take a day off] tomorrow.
+ko | 휴가를 내다 | 내일 하루 [휴가를 내고] 싶어요.
+ja | 休みを取る | 明日一日[休みを取り]たいです。
+es | pedir permiso | Mañana quiero [pedir el día libre].
+id | minta izin cuti | Besok saya mau [izin] sehari.
+vi | xin nghỉ | Mai mình muốn [xin nghỉ] một ngày.
+
+@ zh-hsk3 | 秋天 | 날씨·건강
+ex | 北京的[秋天]最舒服。
+en | autumn | [Autumn] is the nicest time in Beijing.
+ko | 가을 | 베이징은 [가을]이 제일 좋아요.
+ja | 秋 | 北京は[秋]が一番過ごしやすいです。
+es | otoño | El [otoño] es lo mejor de Pekín.
+id | musim gugur | [Musim gugur] di Beijing paling nyaman.
+vi | mùa thu | [Mùa thu] Bắc Kinh dễ chịu nhất.
+
+@ zh-hsk3 | 然后 | 자주 쓰는 표현
+ex | 先洗手，[然后]吃饭。
+en | and then | Wash your hands first, [then] eat.
+ko | 그다음에, 그러고 나서 | 먼저 손을 씻고 [그다음에] 밥 먹어요.
+ja | それから | まず手を洗って、[それから]食べます。
+es | luego | Primero lávate las manos y [luego] come.
+id | lalu | Cuci tangan dulu, [lalu] makan.
+vi | sau đó | Rửa tay trước, [rồi] ăn cơm.
+
+@ zh-hsk3 | 热情 | 사람
+ex | 邻居们对我很[热情]。
+en | warm, enthusiastic | The neighbors are very [warm] to me.
+ko | 다정하다, 열정적이다 | 이웃들이 저를 아주 [살갑게] 대해요.
+ja | 温かい, 熱心 | 近所の人はとても[温かい]です。
+es | cordial, entusiasta | Los vecinos son muy [cordiales] conmigo.
+id | hangat, antusias | Tetangga sangat [hangat] kepada saya.
+vi | nhiệt tình | Hàng xóm đối với mình rất [nhiệt tình].

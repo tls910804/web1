@@ -1,0 +1,224 @@
+@ zh-hsk3 | 当然 | 자주 쓰는 표현
+ex | 你问我去不去？[当然]去！
+en | of course | Am I going? [Of course] I am!
+ko | 당연히, 물론 | 가냐고요? [당연히] 가죠!
+ja | もちろん | 行くかって？[もちろん]行きます！
+es | por supuesto | ¿Que si voy? ¡[Por supuesto]!
+id | tentu saja | Saya ikut tidak? [Tentu saja]!
+vi | đương nhiên | Đi không á? [Đương nhiên] là đi!
+
+@ zh-hsk3 | 灯 | 일상·약속
+ex | 睡觉前别忘了关[灯]。
+en | lamp, light | Don't forget to turn off the [light] before bed.
+ko | 불, 전등 | 자기 전에 [불] 끄는 거 잊지 마세요.
+ja | 電気, 明かり | 寝る前に[電気]を消し忘れないでくださいね。
+es | luz, lámpara | No olvides apagar la [luz] antes de dormir.
+id | lampu | Jangan lupa matikan [lampu] sebelum tidur.
+vi | đèn | Trước khi ngủ đừng quên tắt [đèn].
+
+@ zh-hsk3 | 地图 | 여행·교통
+ex | 我们看一下[地图]吧。
+en | map | Let's check the [map].
+ko | 지도 | [지도] 한번 봐요.
+ja | 地図 | [地図]を見てみましょう。
+es | mapa | Vamos a mirar el [mapa].
+id | peta | Ayo kita lihat [peta].
+vi | bản đồ | Mình xem [bản đồ] đi.
+
+@ zh-hsk3 | 地铁 | 여행·교통
+ex | 坐[地铁]比开车快。
+en | subway | The [subway] is faster than driving.
+ko | 지하철 | [지하철]이 운전하는 것보다 빨라요.
+ja | 地下鉄 | [地下鉄]は車より速いです。
+es | metro | Ir en [metro] es más rápido que en coche.
+id | MRT, kereta bawah tanah | Naik [MRT] lebih cepat daripada menyetir.
+vi | tàu điện ngầm | Đi [tàu điện ngầm] nhanh hơn lái xe.
+
+@ zh-hsk3 | 电子邮件 | 회사·공부
+ex | 我给老师发了一封[电子邮件]。
+en | email | I sent my teacher an [email].
+ko | 이메일 | 선생님께 [이메일]을 보냈어요.
+ja | メール | 先生に[メール]を送りました。
+es | correo electrónico | Envié un [correo] al profesor.
+id | surel, email | Saya mengirim [email] kepada guru.
+vi | thư điện tử | Mình gửi [email] cho thầy giáo.
+
+@ zh-hsk3 | 动物 | 취미·일
+ex | 孩子们都喜欢小[动物]。
+en | animal | All kids love little [animals].
+ko | 동물 | 아이들은 다 작은 [동물]을 좋아해요.
+ja | 動物 | 子供はみんな小[動物]が好きです。
+es | animal | A todos los niños les gustan los [animalitos].
+id | hewan | Anak-anak suka [hewan] kecil.
+vi | động vật | Trẻ con đứa nào cũng thích [con vật] nhỏ.
+
+@ zh-hsk3 | 短 | 기본 동사·형용사
+ex | 这条裤子有点[短]。
+en | short (length) | These pants are a bit [short].
+ko | 짧다 | 이 바지는 좀 [짧아요].
+ja | 短い | このズボンは少し[短いです]。
+es | corto | Este pantalón me queda un poco [corto].
+id | pendek | Celana ini agak [pendek].
+vi | ngắn | Cái quần này hơi [ngắn].
+
+@ zh-hsk3 | 锻炼 | 건강
+ex | 他每天早上[锻炼]身体。
+en | to work out | He [works out] every morning.
+ko | 단련하다 | 그는 아침마다 몸을 [단련해요].
+ja | 鍛える | 彼は毎朝体を[鍛えて]います。
+es | entrenar | Él [entrena] todas las mañanas.
+id | melatih badan | Dia [melatih] badan tiap pagi.
+vi | rèn luyện | Sáng nào anh ấy cũng [rèn luyện] thân thể.
+
+@ zh-hsk3 | 饿 | 음식
+ex | 我有点[饿]了，吃饭吧。
+en | hungry | I'm a bit [hungry], let's eat.
+ko | 배고프다 | 좀 [배고파요]. 밥 먹어요.
+ja | お腹がすいた | 少し[お腹がすいた]ので、ご飯にしましょう。
+es | tener hambre | Tengo un poco de [hambre], vamos a comer.
+id | lapar | Saya agak [lapar], ayo makan.
+vi | đói | Mình hơi [đói], đi ăn thôi.
+
+@ zh-hsk3 | 耳朵 | 건강
+ex | 小兔子的[耳朵]很长。
+en | ear | A bunny has long [ears].
+ko | 귀 | 토끼는 [귀]가 길어요.
+ja | 耳 | うさぎの[耳]は長いです。
+es | oreja | El conejito tiene las [orejas] largas.
+id | telinga | [Telinga] kelinci itu panjang.
+vi | tai | [Tai] thỏ con dài lắm.
+
+@ zh-hsk3 | 发烧 | 건강
+ex | 孩子昨晚[发烧]了。
+en | to have a fever | The child [had a fever] last night.
+ko | 열이 나다 | 아이가 어젯밤에 [열이 났어요].
+ja | 熱が出る | 子供はゆうべ[熱を出し]ました。
+es | tener fiebre | El niño [tuvo fiebre] anoche.
+id | demam | Anak itu [demam] semalam.
+vi | bị sốt | Tối qua bé [bị sốt].
+
+@ zh-hsk3 | 发现 | 감정·생각
+ex | 我[发现]钱包不见了。
+en | to notice, discover | I [noticed] my wallet was gone.
+ko | 알아차리다, 발견하다 | 지갑이 없어진 걸 [알았어요].
+ja | 気づく, 発見する | 財布がないことに[気づき]ました。
+es | darse cuenta | [Me di cuenta] de que no tenía la cartera.
+id | menyadari, menemukan | Saya [sadar] dompet saya hilang.
+vi | phát hiện | Mình [phát hiện] ví biến mất.
+
+@ zh-hsk3 | 方便 | 일상·약속
+ex | 坐地铁上班很[方便]。
+en | convenient | Taking the subway to work is [convenient].
+ko | 편리하다 | 지하철로 출근하면 [편해요].
+ja | 便利 | 地下鉄通勤は[便利です]。
+es | práctico | Ir a trabajar en metro es muy [práctico].
+id | praktis | Naik MRT ke kantor sangat [praktis].
+vi | tiện lợi | Đi làm bằng tàu điện rất [tiện].
+
+@ zh-hsk3 | 放心 | 감정·생각
+ex | 有我在，你[放心]吧。
+en | to rest assured | I'm here, so [don't worry].
+ko | 안심하다, 마음 놓다 | 제가 있으니까 [안심하세요].
+ja | 安心する | 私がいるから[安心して]ください。
+es | estar tranquilo | Estoy yo aquí, [quédate tranquilo].
+id | tenang saja | Ada saya, [tenang] saja.
+vi | yên tâm | Có mình đây, bạn [yên tâm].
+
+@ zh-hsk3 | 附近 | 장소
+ex | 这[附近]有银行吗？
+en | nearby, vicinity | Is there a bank [nearby]?
+ko | 근처, 부근 | 이 [근처]에 은행 있어요?
+ja | 近く, 付近 | この[近く]に銀行はありますか。
+es | cerca, alrededores | ¿Hay un banco por aquí [cerca]?
+id | sekitar | Di [sekitar] sini ada bank?
+vi | gần đây | [Gần] đây có ngân hàng không?
+
+@ zh-hsk3 | 复习 | 회사·공부
+ex | 考试前要好好[复习]。
+en | to review | You should [review] well before the exam.
+ko | 복습하다 | 시험 전에 잘 [복습해야] 해요.
+ja | 復習する | 試験前にしっかり[復習し]ましょう。
+es | repasar | Hay que [repasar] bien antes del examen.
+id | mengulang pelajaran | Sebelum ujian harus [belajar ulang] dengan baik.
+vi | ôn tập | Trước khi thi phải [ôn] cho kỹ.
+
+@ zh-hsk3 | 感冒 | 건강
+ex | 天气变冷了，小心[感冒]。
+en | cold (illness) | It's getting colder, don't catch a [cold].
+ko | 감기 | 날이 추워졌으니 [감기] 조심해요.
+ja | 風邪 | 寒くなったので[風邪]に気をつけてくださいね。
+es | resfriado | Ya hace frío, cuidado con los [resfriados].
+id | pilek, masuk angin | Cuaca mulai dingin, awas [pilek].
+vi | cảm lạnh | Trời trở lạnh, coi chừng bị [cảm].
+
+@ zh-hsk3 | 感兴趣 | 감정·생각
+ex | 我对中国历史很[感兴趣]。
+en | to be interested | I'm very [interested] in Chinese history.
+ko | 관심 있다, 흥미 있다 | 저는 중국 역사에 [관심이 많아요].
+ja | 興味がある | 中国の歴史にとても[興味があります]。
+es | tener interés | [Me interesa] mucho la historia de China.
+id | tertarik | Saya sangat [tertarik] pada sejarah Tiongkok.
+vi | hứng thú | Mình rất [hứng thú] với lịch sử Trung Quốc.
+
+@ zh-hsk3 | 刚才 | 시간·약속
+ex | [刚才]是谁给你打电话？
+en | just now | Who called you [just now]?
+ko | 방금, 아까 | [방금] 누가 전화했어요?
+ja | さっき | [さっき]の電話は誰からですか。
+es | hace un momento | ¿Quién te llamó [hace un momento]?
+id | tadi, barusan | [Barusan] siapa yang meneleponmu?
+vi | vừa nãy | [Vừa nãy] ai gọi cho bạn thế?
+
+@ zh-hsk3 | 个子 | 사람
+ex | 他弟弟[个子]很高。
+en | height, build | His brother is very tall in [height].
+ko | 키 | 그의 남동생은 [키]가 커요.
+ja | 背丈 | 彼の弟は[背]が高いです。
+es | estatura | Su hermano es de [estatura] alta.
+id | perawakan | [Perawakan] adiknya tinggi.
+vi | vóc người | Em trai anh ấy [vóc người] cao.
+
+@ zh-hsk3 | 根据 | 자주 쓰는 표현
+ex | [根据]天气预报，明天有雨。
+en | according to | [According to] the forecast, it'll rain tomorrow.
+ko | ~에 따르면 | 일기 예보[에 따르면] 내일 비가 와요.
+ja | ～によると | 天気予報[によると]、明日は雨です。
+es | según | [Según] el pronóstico, mañana lloverá.
+id | menurut | [Menurut] prakiraan cuaca, besok hujan.
+vi | theo (nguồn) | [Theo] dự báo thời tiết, mai có mưa.
+
+@ zh-hsk3 | 跟 | 자주 쓰는 표현
+ex | 我想[跟]你聊一聊。
+en | with | I'd like to have a chat [with] you.
+ko | ~와, ~하고 | 당신[하고] 얘기 좀 하고 싶어요.
+ja | ～と | あなた[と]少し話したいです。
+es | con | Quiero hablar un rato [con]tigo.
+id | dengan | Saya ingin ngobrol [dengan] kamu.
+vi | với | Mình muốn nói chuyện [với] bạn.
+
+@ zh-hsk3 | 更 | 자주 쓰는 표현
+ex | 穿这件你[更]好看。
+en | even more | You look [even] better in this one.
+ko | 더, 더욱 | 이 옷을 입으니까 [더] 예뻐요.
+ja | もっと, さらに | こっちの方が[もっと]似合います。
+es | aún más | Con esta estás [aún] más guapa.
+id | lebih, semakin | Pakai ini kamu [lebih] cantik.
+vi | càng, hơn nữa | Mặc cái này bạn [càng] đẹp.
+
+@ zh-hsk3 | 公斤 | 쇼핑·돈
+ex | 这个西瓜有五[公斤]。
+en | kilogram | This watermelon weighs five [kilos].
+ko | 킬로그램 | 이 수박은 5[킬로]예요.
+ja | キロ | このスイカは五[キロ]あります。
+es | kilo | Esta sandía pesa cinco [kilos].
+id | kilogram | Semangka ini lima [kilo].
+vi | ki-lô-gam | Quả dưa này nặng năm [cân].
+
+@ zh-hsk3 | 刮风 | 날씨·건강
+ex | 外面[刮风]了，多穿点儿。
+en | to be windy | It's [windy] out, wear more.
+ko | 바람이 불다 | 밖에 [바람 부니까] 더 입어요.
+ja | 風が吹く | 外は[風が吹いて]いるから厚着してくださいね。
+es | hacer viento | Fuera [hace viento], abrígate.
+id | berangin | Di luar [berangin], pakai baju lebih.
+vi | nổi gió | Ngoài trời [nổi gió], mặc thêm vào.

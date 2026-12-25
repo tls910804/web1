@@ -1,0 +1,224 @@
+@ es | estar | 기본 동사·형용사
+ex | ¿Dónde vas a [estar] esta tarde?
+en | to be (location, state) | Where will you [be] this afternoon?
+ko | (어디에) 있다 | 오늘 오후에 어디 [있을] 거예요?
+ja | （場所に）いる | 今日の午後はどこに[います]か。
+zh | 在，处于 | 今天下午你会[在]哪里？
+id | berada | Sore ini kamu akan [berada] di mana?
+vi | ở (trạng thái) | Chiều nay bạn [ở] đâu?
+
+@ es | ser | 기본 동사·형용사
+ex | De mayor quiero [ser] médico.
+en | to be (identity) | I want to [be] a doctor when I grow up.
+ko | …이다, 되다 | 커서 의사가 [되고] 싶어요.
+ja | 〜である、〜になる | 大人になったら医者に[なりたい]です。
+zh | 是，当 | 我长大想[当]医生。
+id | menjadi | Saya ingin [menjadi] dokter kalau besar.
+vi | là, làm | Lớn lên mình muốn [làm] bác sĩ.
+
+@ es | quedar | 일상·약속
+ex | ¿Podemos [quedar] el sábado?
+en | to meet up, to arrange | Can we [meet up] on Saturday?
+ko | 약속해 만나다 | 토요일에 [만날] 수 있어요?
+ja | 会う約束をする | 土曜日に[会えます]か。
+zh | 约见面 | 星期六能[约]一下吗？
+id | janjian bertemu | Bisa kita [ketemuan] hari Sabtu?
+vi | hẹn gặp | Thứ Bảy mình [hẹn gặp] được không?
+
+@ es | pasar | 기본 동사·형용사
+ex | ¿Qué va a [pasar] ahora?
+en | to happen, to pass | What's going to [happen] now?
+ko | 일어나다, 지나다 | 이제 어떻게 [되는] 거예요?
+ja | 起こる、過ぎる | これからどう[なる]んですか。
+zh | 发生 | 现在会[发生]什么？
+id | terjadi | Sekarang apa yang akan [terjadi]?
+vi | xảy ra | Giờ chuyện gì sẽ [xảy ra]?
+
+@ es | encontrar | 기본 동사·형용사
+ex | No puedo [encontrar] mis gafas.
+en | to find | I can't [find] my glasses.
+ko | 발견하다, 찾아내다 | 안경을 못 [찾겠어요].
+ja | 見つける | 眼鏡が[見つかりません]。
+zh | 找到 | 我[找不到]眼镜。
+id | menemukan | Saya tidak bisa [menemukan] kacamata saya.
+vi | tìm thấy | Mình không [tìm ra] kính.
+
+@ es | traer | 일상·약속
+ex | ¿Puedes [traer] pan?
+en | to bring | Can you [bring] some bread?
+ko | 가져오다 | 빵 좀 [가져올] 수 있어요?
+ja | 持って来る | パンを[持って来て]もらえますか。
+zh | 带来 | 你能[带]点面包来吗？
+id | membawakan | Bisa [bawakan] roti?
+vi | mang đến | Bạn [mang bánh mì đến] được không?
+
+@ es | dejar | 일상·약속
+ex | ¿Me vas a [dejar] tu bici?
+en | to lend, to let have | Will you [let me have] your bike?
+ko | 두고 가다, 빌려주다 | 자전거 [빌려줄] 거예요?
+ja | 貸してやる、置く | 自転車を[貸して]もらえますか。
+zh | 留下，借给 | 你能把自行车[借]我吗？
+id | meninggalkan, meminjami | Kamu mau [pinjami] saya sepeda?
+vi | để lại, cho mượn | Bạn [cho mình mượn] xe đạp nhé?
+
+@ es | seguir | 여행·교통
+ex | Hay que [seguir] todo recto.
+en | to continue, to follow | You have to [keep going] straight ahead.
+ko | 계속 가다, 따라가다 | 곧장 [계속 가야] 해요.
+ja | そのまま進む | まっすぐ[進んで]ください。
+zh | 继续走 | 得一直[往前走]。
+id | terus mengikuti | Harus [terus] lurus saja.
+vi | đi tiếp | Phải [đi tiếp] thẳng.
+
+@ es | sacar | 기본 동사·형용사
+ex | Voy a [sacar] el móvil del bolso.
+en | to take out | I'll [take my phone out] of my bag.
+ko | 꺼내다 | 가방에서 휴대폰을 [꺼낼게요].
+ja | 取り出す | かばんから携帯を[取り出します]。
+zh | 拿出来 | 我把手机从包里[拿出来]。
+id | mengeluarkan | Saya mau [mengeluarkan] ponsel dari tas.
+vi | lấy ra | Mình [lấy điện thoại ra] khỏi túi.
+
+@ es | meter | 기본 동사·형용사
+ex | Hay que [meter] la leche en la nevera.
+en | to put in | We need to [put the milk in] the fridge.
+ko | 집어넣다 | 우유를 냉장고에 [넣어야] 해요.
+ja | 入れる | 牛乳を冷蔵庫に[入れ]なければなりません。
+zh | 放进 | 得把牛奶[放进]冰箱。
+id | memasukkan | Susunya harus [dimasukkan] ke kulkas.
+vi | cho vào | Phải [cất] sữa vào tủ lạnh.
+
+@ es | caer | 기본 동사·형용사
+ex | Cuidado, que se puede [caer].
+en | to fall | Careful, it could [fall].
+ko | 떨어지다, 넘어지다 | 조심하세요, [떨어질] 수 있어요.
+ja | 落ちる、倒れる | 気をつけてください、[落ちる]かもしれません。
+zh | 掉下，摔倒 | 小心，可能会[掉下来]。
+id | jatuh | Hati-hati, bisa [jatuh].
+vi | rơi, ngã | Cẩn thận, kẻo [rơi].
+
+@ es | levantar | 기본 동사·형용사
+ex | ¿Me ayudas a [levantar] la mesa?
+en | to lift | Can you help me [lift] the table?
+ko | 들어 올리다 | 탁자 [드는] 것 좀 도와줄래요?
+ja | 持ち上げる | テーブルを[持ち上げる]のを手伝ってもらえますか。
+zh | 抬起 | 帮我[抬]一下桌子好吗？
+id | mengangkat ke atas | Bisa bantu saya [mengangkat] meja?
+vi | nhấc lên | Giúp mình [nhấc] cái bàn được không?
+
+@ es | girar | 여행·교통
+ex | Tienes que [girar] a la izquierda.
+en | to turn | You have to [turn] left.
+ko | 돌다, 방향을 틀다 | 왼쪽으로 [돌아야] 해요.
+ja | 曲がる | 左に[曲がら]なければなりません。
+zh | 转弯 | 你得向左[转]。
+id | berbelok | Kamu harus [belok] kiri.
+vi | rẽ | Bạn phải [rẽ] trái.
+
+@ es | cruzar | 여행·교통
+ex | Mira antes de [cruzar] la calle.
+en | to cross | Look before you [cross] the street.
+ko | 건너다 | 길을 [건너기] 전에 잘 보세요.
+ja | 渡る | 道を[渡る]前によく見てください。
+zh | 穿过 | [过]马路前先看看。
+id | menyeberang | Lihat dulu sebelum [menyeberang] jalan.
+vi | băng qua | Nhìn kỹ trước khi [sang] đường.
+
+@ es | probar | 음식
+ex | ¿Quieres [probar] la salsa?
+en | to taste, to try | Do you want to [taste] the sauce?
+ko | 맛보다, 해 보다 | 소스 [맛볼래요]?
+ja | 味見する | ソースを[味見します]か。
+zh | 尝一尝 | 你要[尝]一下酱汁吗？
+id | mencicipi | Mau [mencicipi] sausnya?
+vi | nếm thử | Bạn muốn [nếm] nước sốt không?
+
+@ es | oler | 기본 동사·형용사
+ex | Ven a [oler] estas flores.
+en | to smell | Come and [smell] these flowers.
+ko | 냄새 맡다 | 와서 이 꽃 [향 좀 맡아] 보세요.
+ja | においをかぐ | この花の[香りをかいで]みてください。
+zh | 闻 | 过来[闻闻]这些花。
+id | mencium bau | Sini [cium] bunga-bunga ini.
+vi | ngửi | Lại đây [ngửi] mấy bông hoa này.
+
+@ es | tocar | 취미·일
+ex | Sé [tocar] el piano un poco.
+en | to play (an instrument), to touch | I can [play] the piano a little.
+ko | 연주하다, 만지다 | 피아노를 조금 [칠] 줄 알아요.
+ja | 弾く、触る | ピアノが少し[弾けます]。
+zh | 弹奏，触摸 | 我会[弹]一点钢琴。
+id | memainkan alat musik, menyentuh | Saya bisa sedikit [main] piano.
+vi | chơi đàn, chạm | Mình biết [chơi] piano một chút.
+
+@ es | sentir | 감정·생각
+ex | ¿No puedes [sentir] el frío?
+en | to feel | Can't you [feel] the cold?
+ko | 느끼다 | 추위가 안 [느껴져요]?
+ja | 感じる | 寒さを[感じない]んですか。
+zh | 感觉到 | 你[感觉]不到冷吗？
+id | merasakan | Kamu tidak [merasakan] dinginnya?
+vi | cảm thấy | Bạn không [thấy] lạnh à?
+
+@ es | cortar | 음식
+ex | Voy a [cortar] el pan.
+en | to cut | I'm going to [cut] the bread.
+ko | 자르다, 썰다 | 빵을 [자를게요].
+ja | 切る | パンを[切ります]。
+zh | 切 | 我来[切]面包。
+id | memotong | Saya akan [memotong] rotinya.
+vi | cắt | Mình [cắt] bánh mì đây.
+
+@ es | romper | 기본 동사·형용사
+ex | Ten cuidado, no vayas a [romper] el vaso.
+en | to break | Be careful not to [break] the glass.
+ko | 깨다, 부수다 | 컵 [깨지] 않게 조심하세요.
+ja | 割る、壊す | コップを[割らない]ように気をつけてください。
+zh | 打破 | 小心别把杯子[打碎]了。
+id | memecahkan | Hati-hati, jangan sampai [memecahkan] gelas.
+vi | làm vỡ | Cẩn thận kẻo [làm vỡ] cốc.
+
+@ es | encender | 일상·약속
+ex | ¿Puedes [encender] la lámpara?
+en | to turn on | Can you [turn on] the lamp?
+ko | 켜다 | 스탠드 좀 [켜] 줄래요?
+ja | （明かりを）つける | ランプを[つけて]もらえますか。
+zh | 打开（电器） | 能把台灯[打开]吗？
+id | menyalakan | Bisa [nyalakan] lampunya?
+vi | bật lên | Bạn [bật] đèn bàn giúp nhé?
+
+@ es | apagar | 일상·약속
+ex | No te olvides de [apagar] el horno.
+en | to turn off | Don't forget to [turn off] the oven.
+ko | 끄다 | 오븐 [끄는] 거 잊지 마세요.
+ja | 消す | オーブンを[消す]のを忘れないでください。
+zh | 关掉 | 别忘了[关]烤箱。
+id | mematikan | Jangan lupa [mematikan] oven.
+vi | tắt | Đừng quên [tắt] lò nướng.
+
+@ es | invitar | 일상·약속
+ex | Te quiero [invitar] a mi boda.
+en | to invite | I want to [invite] you to my wedding.
+ko | 초대하다 | 제 결혼식에 [초대하고] 싶어요.
+ja | 招待する | 結婚式に[招待したい]です。
+zh | 邀请 | 我想[邀请]你参加我的婚礼。
+id | mengundang | Saya ingin [mengundang] kamu ke pernikahan saya.
+vi | mời | Mình muốn [mời] bạn dự đám cưới.
+
+@ es | explicar | 회사·공부
+ex | ¿Me lo puede [explicar] otra vez?
+en | to explain | Can you [explain] it to me again?
+ko | 설명하다 | 다시 한번 [설명해] 주시겠어요?
+ja | 説明する | もう一度[説明して]もらえますか。
+zh | 解释 | 能再给我[解释]一遍吗？
+id | menjelaskan | Bisa [jelaskan] sekali lagi?
+vi | giải thích | Anh [giải thích] lại giúp được không?
+
+@ es | repetir | 회사·공부
+ex | Vamos a [repetir] la frase.
+en | to repeat | Let's [repeat] the sentence.
+ko | 반복하다, 따라 하다 | 문장을 [따라 해] 봅시다.
+ja | 繰り返す | 文を[繰り返しましょう]。
+zh | 重复 | 我们[重复]一下这个句子。
+id | mengulang | Mari kita [ulangi] kalimatnya.
+vi | lặp lại | Chúng ta [nhắc lại] câu này nhé.

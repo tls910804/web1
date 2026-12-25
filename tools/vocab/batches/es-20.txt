@@ -1,0 +1,224 @@
+@ es-deleb | equipaje | 여행·교통
+ex | Solo llevo [equipaje] de mano.
+en | luggage | I only have hand [luggage].
+ko | 짐, 수하물 | 저는 기내에 들고 탈 [짐]만 있어요.
+ja | 荷物 | 手[荷物]だけです。
+zh | 行李 | 我只带了手提[行李]。
+id | bagasi | Saya hanya bawa [bagasi] kabin.
+vi | hành lý | Mình chỉ có [hành lý] xách tay.
+
+@ es-deleb | maleta | 여행·교통
+ex | Todavía no he hecho la [maleta].
+en | suitcase | I haven't packed my [suitcase] yet.
+ko | 여행 가방, 캐리어 | 아직 [캐리어]를 안 쌌어요.
+ja | スーツケース | まだ[スーツケース]に荷物を詰めていません。
+zh | 行李箱 | 我还没收拾[行李箱]。
+id | koper | Saya belum mengepak [koper].
+vi | va li | Mình chưa xếp [va li].
+
+@ es-deleb | aduana | 여행·교통
+ex | Hay mucha cola en la [aduana].
+en | customs | There's a long line at [customs].
+ko | 세관 | [세관]에 줄이 길어요.
+ja | 税関 | [税関]に長い列ができています。
+zh | 海关 | [海关]排着长队。
+id | bea cukai | Antrean di [bea cukai] panjang.
+vi | hải quan | Ở [hải quan] xếp hàng dài.
+
+@ es-deleb | vuelo | 여행·교통
+ex | Nuestro [vuelo] sale a medianoche.
+en | flight | Our [flight] leaves at midnight.
+ko | 항공편, 비행 | 우리 [항공편]은 자정에 출발해요.
+ja | 便、フライト | 私たちの[便]は深夜零時発です。
+zh | 航班 | 我们的[航班]半夜起飞。
+id | penerbangan | [Penerbangan] kami tengah malam.
+vi | chuyến bay | [Chuyến bay] của chúng mình cất cánh lúc nửa đêm.
+
+@ es-deleb | retraso | 여행·교통
+ex | El avión lleva dos horas de [retraso].
+en | delay | The plane has a two-hour [delay].
+ko | 지연 | 비행기가 두 시간 [지연]됐어요.
+ja | 遅れ | 飛行機は二時間の[遅れ]です。
+zh | 延误 | 飞机[晚点]两个小时。
+id | keterlambatan | Pesawatnya [delay] dua jam.
+vi | sự chậm trễ | Máy bay bị [hoãn] hai tiếng.
+
+@ es-deleb | atasco | 여행·교통
+ex | Me quedé en un [atasco].
+en | traffic jam | I got stuck in a [traffic jam].
+ko | 교통 체증 | [길이 막혀서] 꼼짝 못 했어요.
+ja | 渋滞 | [渋滞]にはまりました。
+zh | 堵车 | 我遇上[堵车]了。
+id | kemacetan | Saya terjebak [macet].
+vi | kẹt xe | Mình bị [kẹt xe].
+
+@ es-deleb | peatón | 여행·교통
+ex | Esta calle es solo para [peatones].
+en | pedestrian | This street is only for [pedestrians].
+ko | 보행자 | 이 길은 [보행자] 전용이에요.
+ja | 歩行者 | この道は[歩行者]専用です。
+zh | 行人 | 这条街只供[行人]通行。
+id | pejalan kaki | Jalan ini khusus [pejalan kaki].
+vi | người đi bộ | Con phố này chỉ dành cho [người đi bộ].
+
+@ es-deleb | acera | 여행·교통
+ex | Camina por la [acera].
+en | sidewalk | Walk on the [sidewalk].
+ko | 인도, 보도 | [인도]로 걸으세요.
+ja | 歩道 | [歩道]を歩いてください。
+zh | 人行道 | 走[人行道]。
+id | trotoar | Berjalanlah di [trotoar].
+vi | vỉa hè | Đi trên [vỉa hè] nhé.
+
+@ es-deleb | semáforo | 여행·교통
+ex | Gire en el segundo [semáforo].
+en | traffic light | Turn at the second [traffic light].
+ko | 신호등 | 두 번째 [신호등]에서 도세요.
+ja | 信号 | 二つ目の[信号]で曲がってください。
+zh | 红绿灯 | 在第二个[红绿灯]拐弯。
+id | lampu lalu lintas | Belok di [lampu merah] kedua.
+vi | đèn giao thông | Rẽ ở [đèn đỏ] thứ hai.
+
+@ es-deleb | cruce | 여행·교통
+ex | Hay un accidente en el [cruce].
+en | intersection, crossing | There's an accident at the [intersection].
+ko | 교차로 | [교차로]에서 사고가 났어요.
+ja | 交差点 | [交差点]で事故がありました。
+zh | 十字路口 | [路口]出了车祸。
+id | persimpangan | Ada kecelakaan di [persimpangan].
+vi | ngã tư | Có tai nạn ở [ngã tư].
+
+@ es-deleb | autopista | 여행·교통
+ex | Por la [autopista] se llega antes.
+en | highway | You get there sooner on the [highway].
+ko | 고속도로 | [고속도로]로 가면 더 빨리 도착해요.
+ja | 高速道路 | [高速道路]を使うと早く着きます。
+zh | 高速公路 | 走[高速]到得更快。
+id | jalan tol | Lewat [jalan tol] lebih cepat sampai.
+vi | đường cao tốc | Đi [cao tốc] thì đến sớm hơn.
+
+@ es-deleb | paisaje | 여행·교통
+ex | El [paisaje] desde aquí es precioso.
+en | landscape, scenery | The [scenery] from here is gorgeous.
+ko | 풍경, 경치 | 여기서 보는 [경치]는 참 멋져요.
+ja | 景色 | ここからの[景色]は素晴らしいです。
+zh | 风景 | 从这里看[风景]美极了。
+id | pemandangan | [Pemandangan] dari sini indah sekali.
+vi | phong cảnh | [Cảnh] nhìn từ đây đẹp tuyệt.
+
+@ es-deleb | alojamiento | 여행·교통
+ex | El precio incluye el [alojamiento].
+en | accommodation | The price includes [accommodation].
+ko | 숙소, 숙박 | 가격에 [숙박]이 포함돼요.
+ja | 宿泊 | 料金には[宿泊]が含まれます。
+zh | 住宿 | 价格包含[住宿]。
+id | akomodasi | Harganya sudah termasuk [penginapan].
+vi | chỗ ở | Giá đã bao gồm [chỗ ở].
+
+@ es-deleb | estancia | 여행·교통
+ex | Disfrute de su [estancia].
+en | stay | Enjoy your [stay].
+ko | 머무름, 체류 | [머무시는] 동안 즐겁게 지내세요.
+ja | 滞在 | ご[滞在]をお楽しみください。
+zh | 逗留 | 祝您[入住]愉快。
+id | masa menginap | Selamat menikmati [masa menginap] Anda.
+vi | thời gian lưu trú | Chúc quý khách có [kỳ nghỉ] vui vẻ.
+
+@ es-deleb | itinerario | 여행·교통
+ex | Han cambiado el [itinerario] del viaje.
+en | itinerary, route | They've changed the trip [itinerary].
+ko | 여행 일정 | 여행 [일정]이 바뀌었어요.
+ja | 旅程 | 旅行の[日程]が変わりました。
+zh | 行程 | 旅行[路线]改了。
+id | rencana perjalanan | [Rute] perjalanannya sudah diubah.
+vi | lịch trình | Người ta đã đổi [lịch trình] chuyến đi.
+
+@ es-deleb | medio ambiente | 날씨·건강
+ex | Hay que cuidar el [medio ambiente].
+en | environment | We must take care of the [environment].
+ko | 환경 | [환경]을 보호해야 해요.
+ja | 環境 | [環境]を大切にしなければなりません。
+zh | 环境 | 要爱护[环境]。
+id | lingkungan hidup | Kita harus menjaga [lingkungan].
+vi | môi trường | Phải bảo vệ [môi trường].
+
+@ es-deleb | contaminación | 날씨·건강
+ex | La [contaminación] del aire es alta.
+en | pollution | Air [pollution] is high.
+ko | 오염 | 공기 [오염]이 심해요.
+ja | 汚染 | 大気[汚染]がひどいです。
+zh | 污染 | 空气[污染]很严重。
+id | polusi | [Polusi] udara sedang tinggi.
+vi | ô nhiễm | [Ô nhiễm] không khí đang cao.
+
+@ es-deleb | reciclaje | 일상·약속
+ex | En mi barrio fomentan el [reciclaje].
+en | recycling | My neighborhood encourages [recycling].
+ko | 재활용 | 우리 동네는 [재활용]을 장려해요.
+ja | リサイクル | 私の地域は[リサイクル]を勧めています。
+zh | 回收利用 | 我们社区提倡[回收]。
+id | daur ulang | Di lingkungan saya [daur ulang] digalakkan.
+vi | tái chế | Khu mình khuyến khích [tái chế].
+
+@ es-deleb | basura | 일상·약속
+ex | Esta noche me toca sacar la [basura].
+en | trash, garbage | It's my turn to take out the [trash] tonight.
+ko | 쓰레기 | 오늘 밤은 제가 [쓰레기]를 버릴 차례예요.
+ja | ごみ | 今夜は私が[ごみ]を出す番です。
+zh | 垃圾 | 今晚轮到我倒[垃圾]。
+id | sampah | Malam ini giliran saya buang [sampah].
+vi | rác | Tối nay đến lượt mình đổ [rác].
+
+@ es-deleb | energía | 날씨·건강
+ex | Usamos [energía] solar en casa.
+en | energy | We use solar [energy] at home.
+ko | 에너지 | 집에서 태양 [에너지]를 써요.
+ja | エネルギー | 家では太陽[エネルギー]を使っています。
+zh | 能源 | 我们家用太阳[能]。
+id | energi | Di rumah kami pakai [energi] surya.
+vi | năng lượng | Nhà mình dùng [năng lượng] mặt trời.
+
+@ es-deleb | sequía | 날씨·건강
+ex | La [sequía] dura ya varios meses.
+en | drought | The [drought] has lasted several months.
+ko | 가뭄 | [가뭄]이 벌써 몇 달째예요.
+ja | 干ばつ | [干ばつ]はもう数か月続いています。
+zh | 干旱 | [旱情]已经持续好几个月了。
+id | kekeringan | [Kekeringan] sudah berbulan-bulan.
+vi | hạn hán | [Hạn hán] đã kéo dài nhiều tháng.
+
+@ es-deleb | incendio | 날씨·건강
+ex | Los bomberos apagaron el [incendio].
+en | fire | The firefighters put out the [fire].
+ko | 화재, 불 | 소방관들이 [불]을 껐어요.
+ja | 火事 | 消防士が[火事]を消しました。
+zh | 火灾 | 消防员扑灭了[大火]。
+id | kebakaran | Pemadam memadamkan [kebakaran] itu.
+vi | đám cháy | Lính cứu hỏa đã dập tắt [đám cháy].
+
+@ es-deleb | inundación | 날씨·건강
+ex | Las lluvias causaron una [inundación].
+en | flood | The rains caused a [flood].
+ko | 홍수 | 비 때문에 [홍수]가 났어요.
+ja | 洪水 | 雨で[洪水]が起きました。
+zh | 洪水 | 大雨引发了[水灾]。
+id | banjir | Hujan itu menyebabkan [banjir].
+vi | lũ lụt | Mưa đã gây ra [lũ].
+
+@ es-deleb | barrio | 장소
+ex | Me gusta la vida de [barrio].
+en | neighborhood | I like [neighborhood] life.
+ko | 동네 | 저는 [동네] 생활이 좋아요.
+ja | 地区、町内 | [地元]の暮らしが好きです。
+zh | 街区 | 我喜欢[街坊]生活。
+id | lingkungan permukiman | Saya suka kehidupan [kampung].
+vi | khu phố | Mình thích cuộc sống ở [khu phố].
+
+@ es-deleb | afueras | 장소
+ex | Viven en las [afueras] de Lima.
+en | outskirts | They live on the [outskirts] of Lima.
+ko | 교외, 변두리 | 그들은 리마 [외곽]에 살아요.
+ja | 郊外 | 彼らはリマの[郊外]に住んでいます。
+zh | 郊区 | 他们住在利马[郊区]。
+id | pinggiran kota | Mereka tinggal di [pinggiran] Lima.
+vi | vùng ngoại ô | Họ sống ở [ngoại ô] Lima.

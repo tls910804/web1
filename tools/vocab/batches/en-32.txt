@@ -1,0 +1,224 @@
+@ en | come | 기본 동사·형용사
+ex | Can you [come] to my party?
+ko | 오다 | 제 파티에 [올] 수 있어요?
+ja | 来る | 私のパーティーに[来られ]ますか。
+zh | 来 | 你能[来]我的派对吗？
+es | venir | ¿Puedes [venir] a mi fiesta?
+id | datang | Bisa [datang] ke pesta saya?
+vi | đến dự | Bạn [đến] dự tiệc của mình được không?
+
+@ en | go | 기본 동사·형용사
+ex | Let's [go] home.
+ko | 가다 | 집에 [가요].
+ja | 行く, 帰る | 家に[帰り]ましょう。
+zh | 去, 走 | 我们回家，[走]吧。
+es | ir | Vamos a [ir] a casa.
+id | pergi | Ayo [pergi], kita pulang.
+vi | đi | Mình [đi] về thôi.
+
+@ en | give | 기본 동사·형용사
+ex | Please [give] me a minute.
+ko | 주다 | 잠깐만 시간 좀 [주세요].
+ja | 与える, くれる | 少し時間を[ください]。
+zh | 给 | 请[给]我一分钟。
+es | dar | Por favor, [dame] un minuto.
+id | memberi | Tolong [beri] saya waktu sebentar.
+vi | cho | [Cho] mình một phút nhé.
+
+@ en | get | 기본 동사·형용사
+ex | Where did you [get] that hat?
+ko | 구하다, 얻다 | 그 모자 어디서 [구했어요]?
+ja | 手に入れる | その帽子はどこで[手に入れた]んですか。
+zh | 得到, 弄到 | 那顶帽子你在哪儿[弄到]的？
+es | conseguir | ¿Dónde [conseguiste] ese gorro?
+id | mendapatkan | Di mana kamu [mendapatkan] topi itu?
+vi | lấy được | Cái mũ đó bạn [lấy] ở đâu?
+
+@ en | find | 기본 동사·형용사
+ex | I can't [find] my phone.
+ko | 찾다 | 휴대폰을 못 [찾겠어요].
+ja | 見つける | 携帯が[見つかり]ません。
+zh | 找到 | 我找不[到]手机了。
+es | encontrar | No puedo [encontrar] mi móvil.
+id | menemukan | Saya tidak bisa [menemukan] ponsel saya.
+vi | tìm thấy | Mình không [tìm thấy] điện thoại.
+
+@ en | lose | 기본 동사·형용사
+ex | Be careful not to [lose] the key.
+ko | 잃어버리다 | 열쇠를 [잃어버리지] 않게 조심해요.
+ja | なくす | 鍵を[なくさ]ないように気をつけて。
+zh | 弄丢 | 小心别把钥匙[弄丢]了。
+es | perder (un objeto) | Cuidado, no vayas a [perder] la llave.
+id | menghilangkan | Hati-hati jangan sampai [menghilangkan] kuncinya.
+vi | làm mất | Cẩn thận kẻo [làm mất] chìa khóa.
+
+@ en | keep | 기본 동사·형용사
+ex | You can [keep] the change.
+ko | 가지다, 간직하다 | 잔돈은 [가지세요].
+ja | 取っておく | おつりは[取っておいて]ください。
+zh | 留着 | 零钱你[留着]吧。
+es | quedarse con | Puede [quedarse con] el cambio.
+id | menyimpan | [Simpan] saja kembaliannya.
+vi | giữ lại | Bạn [giữ lại] tiền thừa đi.
+
+@ en | bring | 기본 동사·형용사
+ex | [Bring] your own cup.
+ko | 가져오다 | 자기 컵을 [가져오세요].
+ja | 持ってくる | 自分のコップを[持ってきて]ください。
+zh | 带来 | 请[带上]自己的杯子。
+es | traer | [Trae] tu propio vaso.
+id | membawa ke sini | [Bawa] cangkir sendiri.
+vi | mang theo | Hãy [mang theo] cốc riêng.
+
+@ en | open | 기본 동사·형용사
+ex | The shop will [open] at ten.
+ko | 열다 | 가게는 열 시에 문을 [열어요].
+ja | 開く, 開ける | 店は10時に[開きます]。
+zh | 开, 打开 | 商店十点[开]门。
+es | abrir | La tienda va a [abrir] a las diez.
+id | membuka | Toko akan [buka] jam sepuluh.
+vi | mở | Cửa hàng [mở] lúc mười giờ.
+
+@ en | close | 기본 동사·형용사
+ex | Please [close] the window.
+ko | 닫다 | 창문 좀 [닫아] 주세요.
+ja | 閉める | 窓を[閉めて]ください。
+zh | 关上 | 请把窗户[关上]。
+es | cerrar | [Cierra] la ventana, por favor.
+id | menutup | Tolong [tutup] jendelanya.
+vi | đóng | [Đóng] cửa sổ giúp mình.
+
+@ en | start | 기본 동사·형용사
+ex | Let's [start] the game.
+ko | 시작하다 | 게임을 [시작해요].
+ja | 始める | ゲームを[始め]ましょう。
+zh | 开始 | 我们[开始]游戏吧。
+es | empezar | Vamos a [empezar] el juego.
+id | memulai | Ayo [mulai] permainannya.
+vi | bắt đầu | Mình [bắt đầu] chơi nhé.
+
+@ en | finish | 기본 동사·형용사
+ex | I'll [finish] this by five.
+ko | 끝내다 | 다섯 시까지 이걸 [끝낼게요].
+ja | 終える | 5時までにこれを[終えます]。
+zh | 完成 | 我五点前[做完]这个。
+es | terminar | Voy a [terminar] esto antes de las cinco.
+id | menyelesaikan | Saya akan [selesaikan] ini sebelum jam lima.
+vi | hoàn thành | Mình sẽ [làm xong] trước năm giờ.
+
+@ en | try | 기본 동사·형용사
+ex | [Try] it again.
+ko | 시도하다, 해 보다 | 다시 [해 보세요].
+ja | 試す, やってみる | もう一度[やってみて]ください。
+zh | 试试 | 再[试]一次。
+es | intentar | [Inténtalo] otra vez.
+id | mencoba | [Coba] lagi.
+vi | thử | [Thử] lại lần nữa đi.
+
+@ en | use | 기본 동사·형용사
+ex | May I [use] your phone?
+ko | 사용하다 | 휴대폰 좀 [써도] 돼요?
+ja | 使う | 携帯を[使わせて]もらえますか。
+zh | 使用 | 我能[用]一下你的手机吗？
+es | usar | ¿Puedo [usar] tu móvil?
+id | menggunakan | Boleh saya [pakai] ponselmu?
+vi | dùng | Mình [dùng] điện thoại bạn được không?
+
+@ en | need | 기본 동사·형용사
+ex | We [need] more chairs.
+ko | 필요하다 | 의자가 더 [필요해요].
+ja | 必要とする | 椅子がもっと[必要]です。
+zh | 需要 | 我们[需要]更多椅子。
+es | necesitar | [Necesitamos] más sillas.
+id | memerlukan | Kami [perlu] lebih banyak kursi.
+vi | cần | Mình [cần] thêm ghế.
+
+@ en | want | 기본 동사·형용사
+ex | What do you [want] for dinner?
+ko | 원하다 | 저녁으로 뭘 [원해요]?
+ja | 欲しい | 夕食は何が[欲しい]ですか。
+zh | 想要 | 晚饭你[想要]吃什么？
+es | querer (desear) | ¿Qué [quieres] cenar?
+id | ingin | Kamu [ingin] makan malam apa?
+vi | muốn | Tối nay bạn [muốn] ăn gì?
+
+@ en | help | 기본 동사·형용사
+ex | Can you [help] me move this?
+ko | 돕다, 도와주다 | 이것 옮기는 것 좀 [도와줄래요]?
+ja | 助ける, 手伝う | これを運ぶのを[手伝って]くれますか。
+zh | 帮忙 | 你能[帮]我搬一下这个吗？
+es | ayudar | ¿Me [ayudas] a mover esto?
+id | menolong | Bisa [tolong] saya pindahkan ini?
+vi | giúp | Bạn [giúp] mình chuyển cái này được không?
+
+@ en | ask | 기본 동사·형용사
+ex | [Ask] the teacher if you're not sure.
+ko | 묻다, 물어보다 | 잘 모르겠으면 선생님께 [물어보세요].
+ja | 尋ねる, 聞く | 分からなければ先生に[聞いて]ください。
+zh | 问 | 不确定就去[问]老师。
+es | preguntar | Si tienes dudas, [pregunta] al profesor.
+id | bertanya | Kalau ragu, [tanya] guru.
+vi | hỏi | Không chắc thì [hỏi] thầy cô.
+
+@ en | answer | 기본 동사·형용사
+ex | Please [answer] the phone.
+ko | 대답하다, (전화를) 받다 | 전화 좀 [받아] 주세요.
+ja | 答える, 出る | 電話に[出て]ください。
+zh | 回答, 接(电话) | 请[接]一下电话。
+es | contestar | [Contesta] el teléfono, por favor.
+id | menjawab | Tolong [jawab] teleponnya.
+vi | nghe máy, đáp lại | [Nghe] máy giúp mình với.
+
+@ en | tell | 기본 동사·형용사
+ex | [Tell] me about your day.
+ko | 말해 주다 | 오늘 하루 어땠는지 [말해 주세요].
+ja | 話して聞かせる | 今日のことを[話して]ください。
+zh | 告诉, 讲 | 跟我[讲讲]你今天过得怎么样。
+es | contar | [Cuéntame] tu día.
+id | menceritakan | [Ceritakan] harimu.
+vi | kể | [Kể] mình nghe hôm nay thế nào.
+
+@ en | meet | 사람
+ex | Nice to [meet] you.
+ko | 만나다 | [만나서] 반가워요.
+ja | 会う | お[会い]できてうれしいです。
+zh | 见面, 认识 | 很高兴[认识]你。
+es | conocer, encontrarse | Encantado de [conocerte].
+id | bertemu | Senang [bertemu] denganmu.
+vi | gặp | Rất vui được [gặp] bạn.
+
+@ en | call | 일상·약속
+ex | I'll [call] you tonight.
+ko | 전화하다 | 오늘 밤에 [전화할게요].
+ja | 電話する | 今夜[電話します]。
+zh | 打电话 | 我今晚给你[打电话]。
+es | llamar | Te voy a [llamar] esta noche.
+id | menelepon | Saya akan [menelepon] kamu malam ini.
+vi | gọi điện | Tối nay mình [gọi] cho bạn.
+
+@ en | visit | 일상·약속
+ex | We'll [visit] my grandparents.
+ko | 방문하다, 찾아뵙다 | 조부모님을 [찾아뵐] 거예요.
+ja | 訪ねる | 祖父母を[訪ねます]。
+zh | 看望, 拜访 | 我们要去[看望]爷爷奶奶。
+es | visitar | Vamos a [visitar] a mis abuelos.
+id | mengunjungi | Kami akan [mengunjungi] kakek nenek.
+vi | thăm | Bọn mình sẽ đi [thăm] ông bà.
+
+@ en | wake up | 일상·약속
+ex | I [wake up] at seven.
+ko | 잠에서 깨다 | 저는 일곱 시에 [깨요].
+ja | 目を覚ます | 7時に[目を覚まします]。
+zh | 醒来 | 我七点[醒]。
+es | despertarse | [Me despierto] a las siete.
+id | bangun tidur | Saya [bangun] jam tujuh.
+vi | thức dậy | Mình [thức dậy] lúc bảy giờ.
+
+@ en | wait for | 일상·약속
+ex | I'll [wait for] you at the door.
+ko | 기다리다 | 문 앞에서 [기다릴게요].
+ja | 待つ | ドアのところで[待って]います。
+zh | 等待 | 我在门口[等]你。
+es | esperar (a alguien) | Te voy a [esperar] en la puerta.
+id | menunggu | Saya akan [menunggu] kamu di pintu.
+vi | đợi | Mình sẽ [đợi] bạn ở cửa.

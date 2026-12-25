@@ -1,0 +1,224 @@
+@ ja-n5 | お皿 | 음식
+ex | [お皿]を三枚出してください。
+en | plate | Please get out three [plates].
+ko | 접시 | [접시] 세 장 꺼내 주세요.
+zh | 盘子 | 请拿三个[盘子]。
+es | plato | Saca tres [platos], por favor.
+id | piring | Tolong keluarkan tiga [piring].
+vi | cái đĩa | Bạn lấy ba cái [đĩa] nhé.
+
+@ ja-n5 | はし | 음식
+ex | [はし]の使い方が上手ですね。
+en | chopsticks | You're good with [chopsticks].
+ko | 젓가락 | [젓가락]질을 잘하시네요.
+zh | 筷子 | 你[筷子]用得真好。
+es | palillos | Usas muy bien los [palillos].
+id | sumpit | Anda pandai memakai [sumpit].
+vi | đũa | Bạn dùng [đũa] giỏi quá.
+
+@ ja-n5 | 石けん | 일상·약속
+ex | [石けん]で手を洗います。
+en | soap | I wash my hands with [soap].
+ko | 비누 | [비누]로 손을 씻어요.
+zh | 肥皂 | 我用[肥皂]洗手。
+es | jabón | Me lavo las manos con [jabón].
+id | sabun | Saya cuci tangan pakai [sabun].
+vi | xà phòng | Mình rửa tay bằng [xà phòng].
+
+@ ja-n5 | 荷物 | 여행·교통
+ex | この[荷物]を預かってください。
+en | luggage, package | Please keep this [luggage] for me.
+ko | 짐 | 이 [짐] 좀 맡아 주세요.
+zh | 行李 | 请帮我保管这件[行李]。
+es | equipaje | Guárdeme este [equipaje], por favor.
+id | barang bawaan | Tolong titip [barang] ini.
+vi | hành lý | Giữ giúp mình [hành lý] này.
+
+@ ja-n5 | お弁当 | 음식
+ex | 今日は[お弁当]を持ってきました。
+en | packed lunch | I brought a [packed lunch] today.
+ko | 도시락 | 오늘은 [도시락]을 싸 왔어요.
+zh | 便当 | 今天我带了[便当]。
+es | comida para llevar | Hoy he traído la [fiambrera].
+id | bekal makan | Hari ini saya bawa [bekal].
+vi | cơm hộp | Hôm nay mình mang [cơm hộp].
+
+@ ja-n5 | 買い物 | 쇼핑·돈
+ex | 週末にデパートで[買い物]します。
+en | shopping | I go [shopping] at a department store on weekends.
+ko | 쇼핑, 장보기 | 주말에 백화점에서 [쇼핑]해요.
+zh | 购物 | 周末我在百货商店[购物]。
+es | compras | Los fines de semana voy de [compras] al centro comercial.
+id | belanja | Akhir pekan saya [berbelanja] di mal.
+vi | mua sắm | Cuối tuần mình đi [mua sắm] ở trung tâm thương mại.
+
+@ ja-n5 | 洗濯 | 일상·약속
+ex | 天気がいいから[洗濯]します。
+en | laundry | The weather's nice, so I'll do the [laundry].
+ko | 빨래 | 날씨가 좋으니까 [빨래]할게요.
+zh | 洗衣服 | 天气好，我要[洗衣服]。
+es | colada | Hace buen tiempo, así que haré la [colada].
+id | cucian | Cuacanya bagus, jadi saya mau [mencuci baju].
+vi | giặt giũ | Trời đẹp nên mình [giặt đồ].
+
+@ ja-n5 | 休み | 일상·약속
+ex | 明日は会社が[休み]です。
+en | day off, break | I have tomorrow [off] work.
+ko | 휴일, 쉬는 날 | 내일은 회사가 [쉬는 날]이에요.
+zh | 休假 | 明天公司[休息]。
+es | día libre | Mañana tengo [libre] en el trabajo.
+id | libur | Besok kantor [libur].
+vi | ngày nghỉ | Mai công ty [nghỉ].
+
+@ ja-n5 | 誕生日 | 일상·약속
+ex | 母の[誕生日]にケーキを買います。
+en | birthday | I'll buy a cake for my mom's [birthday].
+ko | 생일 | 엄마 [생일]에 케이크를 살 거예요.
+zh | 生日 | 妈妈[生日]那天我买蛋糕。
+es | cumpleaños | Compraré una tarta para el [cumpleaños] de mi madre.
+id | ulang tahun | Saya akan beli kue untuk [ulang tahun] ibu.
+vi | sinh nhật | [Sinh nhật] mẹ mình sẽ mua bánh.
+
+@ ja-n5 | 外国 | 여행·교통
+ex | いつか[外国]に住みたいです。
+en | foreign country | I want to live in a [foreign country] someday.
+ko | 외국 | 언젠가 [외국]에 살고 싶어요.
+zh | 外国 | 我想有一天住在[国外]。
+es | extranjero | Algún día quiero vivir en el [extranjero].
+id | luar negeri | Suatu hari saya ingin tinggal di [luar negeri].
+vi | nước ngoài | Sau này mình muốn sống ở [nước ngoài].
+
+@ ja-n5 | 英語 | 회사·공부
+ex | 彼は[英語]が上手です。
+en | English | He speaks good [English].
+ko | 영어 | 그는 [영어]를 잘해요.
+zh | 英语 | 他[英语]很好。
+es | inglés | Él habla muy bien [inglés].
+id | bahasa Inggris | Dia pandai [bahasa Inggris].
+vi | tiếng Anh | Anh ấy giỏi [tiếng Anh].
+
+@ ja-n5 | 上手 | 취미·일
+ex | 姉は歌が[上手]です。
+en | good at, skillful | My sister is [good at] singing.
+ko | 잘하다, 능숙하다 | 언니는 노래를 [잘해요].
+zh | 擅长 | 姐姐很[会]唱歌。
+es | hábil | A mi hermana se le da [bien] cantar.
+id | pandai | Kakak saya [pandai] menyanyi.
+vi | giỏi | Chị mình hát [giỏi].
+
+@ ja-n5 | 下手 | 취미·일
+ex | 私は料理が[下手]です。
+en | bad at, unskillful | I'm [bad at] cooking.
+ko | 서툴다, 못하다 | 저는 요리를 [못해요].
+zh | 不擅长 | 我做菜很[差劲]。
+es | torpe | Soy muy [malo] cocinando.
+id | tidak pandai | Saya [tidak pandai] memasak.
+vi | kém, vụng | Mình nấu ăn [dở].
+
+@ ja-n5 | 好き | 감정·생각
+ex | 私は静かな所が[好き]です。
+en | to like | I [like] quiet places.
+ko | 좋아하다 | 저는 조용한 곳을 [좋아해요].
+zh | 喜欢 | 我[喜欢]安静的地方。
+es | gustar | Me [gustan] los sitios tranquilos.
+id | suka | Saya [suka] tempat yang tenang.
+vi | thích | Mình [thích] chỗ yên tĩnh.
+
+@ ja-n5 | 嫌い | 감정·생각
+ex | 弟は野菜が[嫌い]です。
+en | to dislike | My brother [dislikes] vegetables.
+ko | 싫어하다 | 동생은 채소를 [싫어해요].
+zh | 讨厌 | 弟弟[讨厌]蔬菜。
+es | no gustar, odiar | Mi hermano [odia] la verdura.
+id | tidak suka | Adik saya [tidak suka] sayur.
+vi | ghét | Em trai mình [ghét] rau.
+
+@ ja-n5 | 大丈夫 | 자주 쓰는 표현
+ex | 一人で[大丈夫]ですか。
+en | okay, all right | Will you be [okay] on your own?
+ko | 괜찮다 | 혼자서 [괜찮아요]?
+zh | 没问题, 没事 | 你一个人[没问题]吗？
+es | estar bien | ¿Estarás [bien] solo?
+id | tidak apa-apa | [Tidak apa-apa] sendirian?
+vi | ổn, không sao | Bạn một mình có [ổn] không?
+
+@ ja-n5 | 大変 | 감정·생각
+ex | 引っ越しは[大変]でした。
+en | hard, tough | Moving was [tough].
+ko | 힘들다, 큰일이다 | 이사는 [힘들었어요].
+zh | 辛苦, 够呛 | 搬家真[辛苦]。
+es | duro, trabajoso | La mudanza fue muy [dura].
+id | repot, berat | Pindahan itu [repot] sekali.
+vi | vất vả | Chuyển nhà [vất vả] lắm.
+
+@ ja-n5 | 便利 | 일상·약속
+ex | このアプリはとても[便利]です。
+en | convenient | This app is very [convenient].
+ko | 편리하다 | 이 앱은 아주 [편리해요].
+zh | 方便 | 这个应用很[方便]。
+es | práctico | Esta aplicación es muy [práctica].
+id | praktis | Aplikasi ini sangat [praktis].
+vi | tiện lợi | Ứng dụng này rất [tiện].
+
+@ ja-n5 | にぎやか | 장소
+ex | 駅前はいつも[にぎやか]です。
+en | lively, bustling | The area by the station is always [lively].
+ko | 북적이다, 번화하다 | 역 앞은 늘 [북적여요].
+zh | 热闹 | 车站前总是很[热闹]。
+es | animado, bullicioso | La zona de la estación siempre está [animada].
+id | ramai | Depan stasiun selalu [ramai].
+vi | nhộn nhịp | Trước ga lúc nào cũng [nhộn nhịp].
+
+@ ja-n5 | 静か | 장소
+ex | 図書館は[静か]です。
+en | quiet | The library is [quiet].
+ko | 조용하다 | 도서관은 [조용해요].
+zh | 安静 | 图书馆很[安静]。
+es | tranquilo, silencioso | La biblioteca es muy [silenciosa].
+id | tenang, sepi | Perpustakaan itu [tenang].
+vi | yên tĩnh | Thư viện [yên tĩnh].
+
+@ ja-n5 | 有名 | 장소
+ex | この町は温泉で[有名]です。
+en | famous | This town is [famous] for hot springs.
+ko | 유명하다 | 이 마을은 온천으로 [유명해요].
+zh | 有名 | 这个镇以温泉[闻名]。
+es | famoso | Este pueblo es [famoso] por sus aguas termales.
+id | terkenal | Kota ini [terkenal] dengan pemandian air panasnya.
+vi | nổi tiếng | Thị trấn này [nổi tiếng] về suối nước nóng.
+
+@ ja-n5 | 広い | 장소
+ex | この公園はとても[広い]です。
+en | wide, spacious | This park is very [spacious].
+ko | 넓다 | 이 공원은 아주 [넓어요].
+zh | 宽敞 | 这个公园很[大]。
+es | amplio | Este parque es muy [amplio].
+id | luas | Taman ini sangat [luas].
+vi | rộng rãi | Công viên này [rộng] lắm.
+
+@ ja-n5 | 狭い | 장소
+ex | 道が[狭い]から気をつけて。
+en | narrow, cramped | The road is [narrow], so be careful.
+ko | 좁다 | 길이 [좁으니까] 조심해요.
+zh | 窄 | 路很[窄]，小心点。
+es | estrecho | La calle es [estrecha], ten cuidado.
+id | sempit | Jalannya [sempit], hati-hati.
+vi | hẹp, chật | Đường [hẹp], cẩn thận nhé.
+
+@ ja-n5 | 長い | 기본 동사·형용사
+ex | 彼女は髪が[長い]です。
+en | long | She has [long] hair.
+ko | 길다 | 그녀는 머리가 [길어요].
+zh | 长 | 她头发很[长]。
+es | largo | Ella tiene el pelo [largo].
+id | panjang | Rambutnya [panjang].
+vi | dài | Cô ấy tóc [dài].
+
+@ ja-n5 | 短い | 기본 동사·형용사
+ex | 冬は昼が[短い]です。
+en | short (length) | Days are [short] in winter.
+ko | 짧다 | 겨울에는 낮이 [짧아요].
+zh | 短 | 冬天白天很[短]。
+es | corto | En invierno los días son [cortos].
+id | pendek | Siang hari di musim dingin [pendek].
+vi | ngắn | Mùa đông ngày [ngắn].

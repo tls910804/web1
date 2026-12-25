@@ -132,3 +132,29 @@ export function exampleWords([a, b, c]: [string, string, string], spaced: boolea
   });
   return { words, key };
 }
+
+/** 여러 단어장을 한 단어씩 번갈아 이어 붙여요 */
+export function interleave<T>(lists: T[][]): T[] {
+  const out: T[] = [];
+  for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) out.push(l[i]);
+  return out;
+}
+
+type SavedRun = { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[]; knewIt?: number[]; newly?: number[]; words?: string[] };
+/** 하다 만 판의 번호를 지금 단어 목록의 번호로 바꿔요. 단어가 하나라도 없으면 null.
+ *  words가 없는 예전 판: 한 단어장은 번호가 그대로예요. '모든 단어'(en-mix)는 일상 200·토익 50·토플 50개를 섞던 때의 번호예요 */
+export function restoreRun<R extends SavedRun>(run: R, words: string[], books: string[][]): R | null {
+  const old = run.words ? null : run.code.endsWith('-mix') ? interleave(books.map((b, i) => b.slice(0, i ? 50 : 200))) : words;
+  const at = new Map(words.map((w, i) => [w, i]));
+  const to = new Map(run.ids.map((id, k) => [id, at.get(run.words ? run.words[k] : old![id])]));
+  if ([...to.values()].some((x) => x === undefined)) return null;
+  const move = (a?: number[]) => (a ?? []).flatMap((i) => to.get(i) ?? []);
+  return { ...run, ids: move(run.ids), done: move(run.done), miss: move(run.miss), knew: move(run.knew), knewIt: move(run.knewIt), newly: move(run.newly) };
+}
+
+/** 뜻이 하나라도 같으면 true ('전화, 통화'와 '통화'). 이런 단어는 퀴즈 보기에 같이 내면 정답이 둘로 보여요 */
+export function sameMeaning(a: string, b: string) {
+  const parts = (m: string) => m.replace(/\(.*?\)|（.*?）/g, '').split(/[,;，、；/]/).map((x) => x.trim().toLowerCase()).filter(Boolean);
+  const has = new Set(parts(a));
+  return parts(b).some((x) => has.has(x));
+}

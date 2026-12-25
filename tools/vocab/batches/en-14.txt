@@ -1,0 +1,224 @@
+@ en-toeic | launch | 회사·공부
+ex | They will [launch] the product in June.
+ko | 출시하다 | 그들은 6월에 제품을 [출시할] 거예요.
+ja | 発売する | 6月に商品を[発売する]予定です。
+zh | 推出, 上市 | 他们六月[推出]这款产品。
+es | lanzar al mercado | Van a [lanzar] el producto en junio.
+id | meluncurkan | Mereka akan [meluncurkan] produk itu bulan Juni.
+vi | ra mắt | Họ sẽ [ra mắt] sản phẩm vào tháng Sáu.
+
+@ en-toeic | demonstrate | 회사·공부
+ex | Let me [demonstrate] how the machine works.
+ko | 시연하다 | 기계가 어떻게 작동하는지 [시연해] 드릴게요.
+ja | 実演する | 機械の使い方を[実演し]ます。
+zh | 演示 | 我来[演示]一下这台机器怎么用。
+es | demostrar | Voy a [demostrar] cómo funciona la máquina.
+id | memperagakan | Saya akan [memperagakan] cara kerja mesin ini.
+vi | trình diễn | Để tôi [trình diễn] cách máy hoạt động.
+
+@ en-toeic | merchandise | 쇼핑·돈
+ex | All [merchandise] is half price today.
+ko | 상품 | 오늘은 모든 [상품]이 반값이에요.
+ja | 商品 | 本日は全[商品]が半額です。
+zh | 商品 | 今天全部[商品]半价。
+es | mercancía | Toda la [mercancía] está a mitad de precio.
+id | barang dagangan | Semua [barang dagangan] setengah harga hari ini.
+vi | hàng hóa | Hôm nay mọi [hàng hóa] đều giảm nửa giá.
+
+@ en-toeic | sample | 쇼핑·돈
+ex | Would you like a free [sample]?
+ko | 샘플, 견본 | 무료 [샘플] 드릴까요?
+ja | サンプル, 見本 | 無料の[サンプル]はいかがですか。
+zh | 样品, 试用装 | 要不要一份免费[试用装]？
+es | muestra | ¿Quiere una [muestra] gratis?
+id | sampel | Mau [sampel] gratis?
+vi | hàng mẫu | Bạn có muốn lấy [hàng mẫu] miễn phí không?
+
+@ en-toeic | catalog | 쇼핑·돈
+ex | The chair is on page five of the [catalog].
+ko | 카탈로그 | 그 의자는 [카탈로그] 5쪽에 있어요.
+ja | カタログ | その椅子は[カタログ]の5ページにあります。
+zh | 产品目录 | 那把椅子在[目录]第五页。
+es | catálogo | La silla está en la página cinco del [catálogo].
+id | katalog | Kursi itu ada di halaman lima [katalog].
+vi | danh mục sản phẩm | Cái ghế ở trang năm của [danh mục].
+
+@ en-toeic | package | 여행·교통
+ex | A [package] arrived for you.
+ko | 소포 | 당신 앞으로 [소포]가 왔어요.
+ja | 小包, 荷物 | あなた宛ての[荷物]が届きました。
+zh | 包裹 | 你有一个[包裹]到了。
+es | paquete | Ha llegado un [paquete] para ti.
+id | paket | Ada [paket] datang untukmu.
+vi | bưu kiện | Có [bưu kiện] gửi cho bạn.
+
+@ en-toeic | courier | 여행·교통
+ex | A [courier] will pick up the documents.
+ko | 택배 기사 | [택배 기사]가 서류를 가지러 올 거예요.
+ja | 宅配業者 | [宅配業者]が書類を取りに来ます。
+zh | 快递员 | [快递员]会来取文件。
+es | mensajero | Un [mensajero] recogerá los documentos.
+id | kurir | [Kurir] akan mengambil dokumennya.
+vi | nhân viên chuyển phát | [Nhân viên chuyển phát] sẽ đến lấy tài liệu.
+
+@ en-toeic | freight | 여행·교통
+ex | Sea [freight] is cheaper than air.
+ko | 화물 운송 | 해상 [화물 운송]이 항공보다 싸요.
+ja | 貨物輸送 | 船の[貨物輸送]は航空便より安いです。
+zh | 货运 | 海上[货运]比空运便宜。
+es | transporte de carga | El [flete] marítimo es más barato que el aéreo.
+id | angkutan kargo | [Angkutan kargo] laut lebih murah daripada udara.
+vi | cước vận tải | [Vận tải] đường biển rẻ hơn đường hàng không.
+
+@ en-toeic | customs | 여행·교통
+ex | The goods are still at [customs].
+ko | 세관 | 물건이 아직 [세관]에 있어요.
+ja | 税関 | 品物はまだ[税関]にあります。
+zh | 海关 | 货物还在[海关]。
+es | aduana | La mercancía sigue en la [aduana].
+id | bea cukai | Barangnya masih di [bea cukai].
+vi | hải quan | Hàng vẫn còn ở [hải quan].
+
+@ en-toeic | import | 회사·공부
+ex | We [import] coffee beans from Brazil.
+ko | 수입하다 | 우리는 브라질에서 원두를 [수입해요].
+ja | 輸入する | ブラジルからコーヒー豆を[輸入して]います。
+zh | 进口 | 我们从巴西[进口]咖啡豆。
+es | importar | [Importamos] café de Brasil.
+id | mengimpor | Kami [mengimpor] biji kopi dari Brasil.
+vi | nhập khẩu | Chúng tôi [nhập khẩu] hạt cà phê từ Brazil.
+
+@ en-toeic | export | 회사·공부
+ex | The factory [exports] parts to Europe.
+ko | 수출하다 | 그 공장은 유럽에 부품을 [수출해요].
+ja | 輸出する | その工場はヨーロッパに部品を[輸出して]います。
+zh | 出口 | 这家工厂向欧洲[出口]零件。
+es | exportar | La fábrica [exporta] piezas a Europa.
+id | mengekspor | Pabrik itu [mengekspor] suku cadang ke Eropa.
+vi | xuất khẩu | Nhà máy [xuất khẩu] linh kiện sang châu Âu.
+
+@ en-toeic | assemble | 회사·공부
+ex | Workers [assemble] the desks by hand.
+ko | 조립하다 | 직원들이 책상을 손으로 [조립해요].
+ja | 組み立てる | 作業員が机を手で[組み立てます]。
+zh | 组装 | 工人们手工[组装]书桌。
+es | ensamblar | Los operarios [ensamblan] las mesas a mano.
+id | merakit | Para pekerja [merakit] meja dengan tangan.
+vi | lắp ráp | Công nhân [lắp ráp] bàn bằng tay.
+
+@ en-toeic | install | 회사·공부
+ex | A technician will [install] the software.
+ko | 설치하다 | 기사가 프로그램을 [설치할] 거예요.
+ja | インストールする, 設置する | 技術者がソフトを[インストールし]ます。
+zh | 安装 | 技术员会来[安装]软件。
+es | instalar | Un técnico va a [instalar] el programa.
+id | memasang | Teknisi akan [memasang] perangkat lunaknya.
+vi | cài đặt | Kỹ thuật viên sẽ [cài đặt] phần mềm.
+
+@ en-toeic | inspect | 회사·공부
+ex | They [inspect] every car before shipping.
+ko | 점검하다 | 그들은 출고 전에 모든 차를 [점검해요].
+ja | 検査する | 出荷前にすべての車を[検査します]。
+zh | 检查, 检验 | 发货前他们会[检查]每一辆车。
+es | inspeccionar | [Inspeccionan] cada coche antes de enviarlo.
+id | memeriksa | Mereka [memeriksa] setiap mobil sebelum dikirim.
+vi | kiểm tra | Họ [kiểm tra] từng chiếc xe trước khi giao.
+
+@ en-toeic | comply | 회사·공부
+ex | All staff must [comply] with safety rules.
+ko | (규칙을) 준수하다 | 모든 직원은 안전 수칙을 [준수해야] 해요.
+ja | (規則に)従う | 全社員は安全規則に[従わ]なければなりません。
+zh | 遵守 | 全体员工必须[遵守]安全规定。
+es | cumplir (las normas) | Todo el personal debe [cumplir] las normas de seguridad.
+id | mematuhi | Semua staf harus [mematuhi] aturan keselamatan.
+vi | tuân thủ | Mọi nhân viên phải [tuân thủ] quy định an toàn.
+
+@ en-toeic | regulation | 회사·공부
+ex | A new [regulation] bans smoking here.
+ko | 규정 | 새 [규정]으로 여기서는 금연이에요.
+ja | 規定 | 新しい[規定]でここは禁煙です。
+zh | 规定 | 新[规定]禁止在这里吸烟。
+es | reglamento | Un nuevo [reglamento] prohíbe fumar aquí.
+id | peraturan | [Peraturan] baru melarang merokok di sini.
+vi | quy định | [Quy định] mới cấm hút thuốc ở đây.
+
+@ en-toeic | policy | 회사·공부
+ex | What is your return [policy]?
+ko | 정책, 방침 | 반품 [정책]이 어떻게 되나요?
+ja | 方針, ポリシー | 返品の[ポリシー]はどうなっていますか。
+zh | 政策 | 你们的退货[政策]是什么？
+es | política (norma) | ¿Cuál es su [política] de devoluciones?
+id | kebijakan | Apa [kebijakan] pengembalian barang Anda?
+vi | chính sách | [Chính sách] đổi trả của bạn thế nào?
+
+@ en-toeic | procedure | 회사·공부
+ex | Follow the [procedure] step by step.
+ko | 절차 | [절차]를 차근차근 따라 주세요.
+ja | 手順 | [手順]に一つずつ従ってください。
+zh | 流程, 步骤 | 请按[流程]一步步操作。
+es | procedimiento | Siga el [procedimiento] paso a paso.
+id | prosedur | Ikuti [prosedurnya] langkah demi langkah.
+vi | quy trình | Hãy làm theo [quy trình] từng bước.
+
+@ en-toeic | permit | 회사·공부
+ex | You need a parking [permit].
+ko | 허가증 | 주차 [허가증]이 필요해요.
+ja | 許可証 | 駐車[許可証]が必要です。
+zh | 许可证 | 你需要停车[许可证]。
+es | permiso | Necesitas un [permiso] de estacionamiento.
+id | izin | Anda butuh [izin] parkir.
+vi | giấy phép | Bạn cần [giấy phép] đỗ xe.
+
+@ en-toeic | approve | 회사·공부
+ex | My manager will [approve] the request.
+ko | 승인하다 | 팀장님이 그 요청을 [승인할] 거예요.
+ja | 承認する | 部長がその申請を[承認し]ます。
+zh | 批准 | 经理会[批准]这个申请。
+es | aprobar | Mi jefe va a [aprobar] la solicitud.
+id | menyetujui | Manajer saya akan [menyetujui] permintaan itu.
+vi | phê duyệt | Quản lý sẽ [phê duyệt] yêu cầu đó.
+
+@ en-toeic | reject | 회사·공부
+ex | They had to [reject] our offer.
+ko | 거절하다 | 그들은 우리 제안을 [거절할] 수밖에 없었어요.
+ja | 断る, 却下する | 先方は私たちの提案を[断る]しかありませんでした。
+zh | 拒绝, 驳回 | 他们只好[拒绝]了我们的报价。
+es | rechazar | Tuvieron que [rechazar] nuestra oferta.
+id | menolak | Mereka terpaksa [menolak] tawaran kami.
+vi | từ chối | Họ đành [từ chối] đề nghị của chúng tôi.
+
+@ en-toeic | submit | 회사·공부
+ex | Please [submit] the report by noon.
+ko | 제출하다 | 정오까지 보고서를 [제출해] 주세요.
+ja | 提出する | 正午までに報告書を[提出し]てください。
+zh | 提交 | 请在中午前[提交]报告。
+es | entregar (documento) | [Entregue] el informe antes del mediodía.
+id | menyerahkan | Tolong [serahkan] laporan sebelum tengah hari.
+vi | nộp | Vui lòng [nộp] báo cáo trước buổi trưa.
+
+@ en-toeic | review | 회사·공부
+ex | I'll [review] the document tonight.
+ko | 검토하다 | 오늘 밤에 문서를 [검토할게요].
+ja | 確認する, 見直す | 今夜、資料に[目を通し]ます。
+zh | 审阅 | 我今晚[审阅]这份文件。
+es | revisar | Voy a [revisar] el documento esta noche.
+id | meninjau | Saya akan [meninjau] dokumen itu malam ini.
+vi | xem xét | Tối nay tôi sẽ [xem xét] tài liệu.
+
+@ en-toeic | revise | 회사·공부
+ex | We need to [revise] the schedule.
+ko | 수정하다 | 일정을 [수정해야] 해요.
+ja | 修正する | スケジュールを[修正する]必要があります。
+zh | 修改, 修订 | 我们需要[修改]日程。
+es | modificar | Hay que [modificar] el calendario.
+id | merevisi | Kita perlu [merevisi] jadwalnya.
+vi | điều chỉnh | Chúng ta cần [điều chỉnh] lịch.
+
+@ en-toeic | enclose | 회사·공부
+ex | I [enclose] a copy of the receipt.
+ko | 동봉하다 | 영수증 사본을 [동봉합니다].
+ja | 同封する | 領収書のコピーを[同封し]ます。
+zh | 随信附上 | 现将收据复印件[随信附上]。
+es | adjuntar en el sobre | [Incluyo] una copia del recibo en el sobre.
+id | menyertakan | Saya [sertakan] salinan struknya.
+vi | gửi kèm | Tôi [gửi kèm] bản sao biên lai.

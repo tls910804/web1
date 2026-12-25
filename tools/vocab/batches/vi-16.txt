@@ -1,0 +1,224 @@
+@ vi-nltv | tuy nhiên | 자주 쓰는 표현
+ex | Giá hơi cao, [tuy nhiên] đồ rất bền.
+en | however | It's pricey; [however], it lasts long.
+ko | 그러나, 하지만 | 값은 좀 비싸요. [하지만] 아주 튼튼해요.
+ja | しかし | 少し高いです。[しかし]とても丈夫です。
+zh | 然而，不过 | 价格有点高，[不过]很耐用。
+es | sin embargo | Es algo caro; [sin embargo], dura mucho.
+id | namun | Harganya agak mahal, [namun] awet sekali.
+
+@ vi-nltv | vì vậy | 자주 쓰는 표현
+ex | Trời mưa to, [vì vậy] tôi ở nhà.
+en | therefore, so | It poured, [so] I stayed home.
+ko | 그래서 | 비가 많이 왔어요. [그래서] 집에 있었어요.
+ja | だから、そのため | 大雨でした。[だから]家にいました。
+zh | 因此 | 雨很大，[所以]我待在家里。
+es | por eso | Llovía mucho, [así que] me quedé en casa.
+id | oleh karena itu | Hujan deras, [makanya] saya di rumah.
+
+@ vi-nltv | bởi vì | 자주 쓰는 표현
+ex | Tôi nghỉ [bởi vì] bị đau bụng.
+en | because | I took the day off [because] my stomach hurt.
+ko | 왜냐하면, ~때문에 | 배가 아팠기 [때문에] 쉬었어요.
+ja | なぜなら、〜ので | お腹が痛かった[ので]休みました。
+zh | 因为 | 我请假[因为]肚子疼。
+es | porque | Falté [porque] me dolía la barriga.
+id | karena | Saya izin [karena] sakit perut.
+
+@ vi-nltv | mặc dù | 자주 쓰는 표현
+ex | [Mặc dù] bận, chị ấy vẫn đến.
+en | although | [Although] she was busy, she still came.
+ko | 비록 ~지만 | 바빴[지만] 그래도 왔어요.
+ja | 〜にもかかわらず | 忙しかった[のに]、彼女は来てくれました。
+zh | 虽然 | [虽然]很忙，她还是来了。
+es | aunque | [Aunque] estaba ocupada, vino igual.
+id | meskipun | [Meskipun] sibuk, dia tetap datang.
+
+@ vi-nltv | nếu | 자주 쓰는 표현
+ex | [Nếu] rảnh thì qua nhà tôi chơi.
+en | if | [If] you're free, drop by my place.
+ko | 만약 ~면 | 시간 있으[면] 우리 집에 놀러 와요.
+ja | もし〜なら | 暇[なら]うちに遊びに来てください。
+zh | 如果 | [如果]有空就来我家玩。
+es | si (condicional) | [Si] tienes tiempo, pásate por casa.
+id | kalau | [Kalau] sempat, main ke rumah saya.
+
+@ vi-nltv | trước khi | 시간·약속
+ex | Rửa tay [trước khi] ăn nhé.
+en | before | Wash your hands [before] eating.
+ko | ~하기 전에 | 먹기 [전에] 손 씻어요.
+ja | 〜する前に | 食べる[前に]手を洗ってください。
+zh | …之前 | 吃饭[前]要洗手。
+es | antes de | Lávate las manos [antes de] comer.
+id | sebelum | Cuci tangan [sebelum] makan, ya.
+
+@ vi-nltv | sau khi | 시간·약속
+ex | [Sau khi] tốt nghiệp, tôi sẽ đi làm.
+en | after | [After] graduating, I'll get a job.
+ko | ~한 후에 | 졸업한 [후에] 취직할 거예요.
+ja | 〜した後で | 卒業した[後]、就職します。
+zh | …之后 | 毕业[以后]我就去工作。
+es | después de | [Después de] graduarme, me pondré a trabajar.
+id | setelah | [Setelah] lulus, saya akan kerja.
+
+@ vi-nltv | trong khi | 시간·약속
+ex | [Trong khi] tôi nấu, anh bày bàn nhé.
+en | while | [While] I cook, you set the table.
+ko | ~하는 동안 | 제가 요리하는 [동안] 상 좀 차려 주세요.
+ja | 〜している間に | 私が料理している[間に]テーブルを準備してください。
+zh | …的时候（同时） | 我做饭的[同时]，你摆桌子吧。
+es | mientras | [Mientras] cocino, pon tú la mesa.
+id | sementara | [Sementara] saya masak, kamu siapkan meja.
+
+@ vi-nltv | tốt nghiệp | 회사·공부
+ex | Em trai tôi sắp [tốt nghiệp] đại học.
+en | to graduate | My brother will soon [graduate] from college.
+ko | 졸업하다 | 남동생은 곧 대학을 [졸업해요].
+ja | 卒業する | 弟はもうすぐ大学を[卒業し]ます。
+zh | 毕业 | 我弟弟快大学[毕业]了。
+es | graduarse | Mi hermano se [gradúa] pronto de la universidad.
+id | lulus | Adik saya sebentar lagi [lulus] kuliah.
+
+@ vi-nltv | chuyên ngành | 회사·공부
+ex | [Chuyên ngành] của tôi là kinh tế.
+en | major, specialty | My [major] is economics.
+ko | 전공 | 제 [전공]은 경제예요.
+ja | 専攻 | 私の[専攻]は経済です。
+zh | 专业 | 我的[专业]是经济。
+es | especialidad | Mi [especialidad] es Economía.
+id | jurusan | [Jurusan] saya ekonomi.
+
+@ vi-nltv | học phí | 회사·공부
+ex | [Học phí] kỳ này tăng một chút.
+en | tuition fee | [Tuition] went up a little this term.
+ko | 학비, 수업료 | 이번 학기 [학비]가 조금 올랐어요.
+ja | 学費 | 今学期の[学費]は少し上がりました。
+zh | 学费 | 这学期[学费]涨了一点。
+es | matrícula | La [matrícula] ha subido un poco este semestre.
+id | uang kuliah | [Uang kuliah] semester ini naik sedikit.
+
+@ vi-nltv | học bổng | 회사·공부
+ex | Cô ấy được [học bổng] toàn phần.
+en | scholarship | She received a full [scholarship].
+ko | 장학금 | 그녀는 전액 [장학금]을 받았어요.
+ja | 奨学金 | 彼女は全額[奨学金]をもらいました。
+zh | 奖学金 | 她拿到了全额[奖学金]。
+es | beca | Le han dado una [beca] completa.
+id | beasiswa | Dia dapat [beasiswa] penuh.
+
+@ vi-nltv | bằng cấp | 회사·공부
+ex | Công việc này không cần [bằng cấp].
+en | degree, qualification | This job requires no [qualifications].
+ko | 학위, 자격증 | 이 일은 [학위]가 필요 없어요.
+ja | 学歴、資格 | この仕事に[資格]は要りません。
+zh | 学历，文凭 | 这份工作不要求[学历]。
+es | título | Este trabajo no exige [título].
+id | ijazah | Pekerjaan ini tidak perlu [ijazah].
+
+@ vi-nltv | tuyển | 회사·공부
+ex | Quán đang [tuyển] người làm buổi tối.
+en | to recruit, to hire | The café is [hiring] evening staff.
+ko | 모집하다, 뽑다 | 가게에서 저녁 알바를 [뽑고] 있어요.
+ja | 募集する | 店は夜のスタッフを[募集して]います。
+zh | 招聘 | 店里正在[招]晚班员工。
+es | contratar | El bar está [contratando] gente para las noches.
+id | merekrut | Warung itu sedang [cari] pekerja malam.
+
+@ vi-nltv | xin việc | 회사·공부
+ex | Em đang nộp hồ sơ [xin việc].
+en | to apply for a job | I'm sending out [job applications].
+ko | 구직하다, 입사 지원하다 | [취업] 지원서를 내고 있어요.
+ja | 就職活動する | [就職]の書類を出しているところです。
+zh | 求职 | 我正在投[求职]简历。
+es | buscar empleo | Estoy enviando currículos para [buscar empleo].
+id | melamar kerja | Saya sedang kirim berkas [lamaran kerja].
+
+@ vi-nltv | làm thêm | 회사·공부
+ex | Sinh viên thường đi [làm thêm].
+en | part-time work, overtime | Students often work [part-time].
+ko | 아르바이트하다, 부업하다 | 대학생들은 흔히 [아르바이트]를 해요.
+ja | アルバイトする | 学生はよく[アルバイト]をします。
+zh | 打工 | 大学生常常去[打工]。
+es | trabajar a tiempo parcial | Los estudiantes suelen [trabajar por horas].
+id | kerja sampingan | Mahasiswa biasanya [kerja sampingan].
+
+@ vi-nltv | nghỉ phép | 회사·공부
+ex | Tuần sau sếp [nghỉ phép].
+en | to be on leave | The boss is [on leave] next week.
+ko | 휴가를 내다 | 다음 주에 팀장님은 [휴가예요].
+ja | 休暇を取る | 来週、上司は[休暇を取り]ます。
+zh | 休假 | 领导下周[休假]。
+es | estar de permiso | El jefe está [de vacaciones] la semana que viene.
+id | cuti | Minggu depan bos [cuti].
+
+@ vi-nltv | công tác | 회사·공부
+ex | Bố tôi đi [công tác] ở Huế.
+en | business trip | My dad is on a [business trip] in Hue.
+ko | 출장 | 아버지는 후에로 [출장] 가셨어요.
+ja | 出張 | 父はフエに[出張]しています。
+zh | 出差 | 我爸爸去顺化[出差]了。
+es | viaje de trabajo | Mi padre está de [viaje de trabajo] en Hue.
+id | dinas luar kota | Ayah sedang [dinas] ke Hue.
+
+@ vi-nltv | văn phòng | 장소
+ex | [Văn phòng] ở tầng năm.
+en | office | The [office] is on the fifth floor.
+ko | 사무실 | [사무실]은 5층이에요.
+ja | 事務所、オフィス | [オフィス]は五階です。
+zh | 办公室 | [办公室]在五楼。
+es | oficina | La [oficina] está en la quinta planta.
+id | ruang kantor | [Ruang kantor]nya di lantai lima.
+
+@ vi-nltv | tầng | 장소
+ex | Thang máy không dừng ở [tầng] bốn.
+en | floor, storey | The elevator doesn't stop at the fourth [floor].
+ko | 층 | 엘리베이터는 4[층]에 안 서요.
+ja | 階 | エレベーターは四[階]に止まりません。
+zh | 楼层 | 电梯四[楼]不停。
+es | planta, piso | El ascensor no para en el cuarto [piso].
+id | lantai | Liftnya tidak berhenti di [lantai] empat.
+
+@ vi-nltv | đồ đạc | 자주 쓰는 표현
+ex | [Đồ đạc] trong phòng bừa bộn quá.
+en | belongings, furniture | The [stuff] in the room is such a mess.
+ko | 살림살이, 물건 | 방 안의 [물건]이 너무 어지러워요.
+ja | 持ち物、家財 | 部屋の[物]が散らかりすぎです。
+zh | 家什，东西 | 屋里的[东西]太乱了。
+es | cosas, enseres | Las [cosas] del cuarto están hechas un desastre.
+id | barang-barang | [Barang-barang] di kamar berantakan sekali.
+
+@ vi-nltv | tủ lạnh | 음식
+ex | Cất sữa vào [tủ lạnh] đi.
+en | refrigerator | Put the milk in the [fridge].
+ko | 냉장고 | 우유는 [냉장고]에 넣어요.
+ja | 冷蔵庫 | 牛乳は[冷蔵庫]に入れてください。
+zh | 冰箱 | 把牛奶放进[冰箱]吧。
+es | nevera | Guarda la leche en la [nevera].
+id | kulkas | Simpan susunya di [kulkas].
+
+@ vi-nltv | máy giặt | 자주 쓰는 표현
+ex | [Máy giặt] nhà tôi hỏng rồi.
+en | washing machine | Our [washing machine] is broken.
+ko | 세탁기 | 우리 집 [세탁기]가 고장 났어요.
+ja | 洗濯機 | うちの[洗濯機]が壊れました。
+zh | 洗衣机 | 我家[洗衣机]坏了。
+es | lavadora | Se nos ha estropeado la [lavadora].
+id | mesin cuci | [Mesin cuci] di rumah rusak.
+
+@ vi-nltv | điều hòa | 날씨·건강
+ex | Nóng quá, bật [điều hòa] lên đi.
+en | air conditioner | It's so hot; turn on the [AC].
+ko | 에어컨 | 너무 더우니 [에어컨] 켜요.
+ja | エアコン | 暑いので[エアコン]をつけてください。
+zh | 空调 | 太热了，开[空调]吧。
+es | aire acondicionado | Qué calor, pon el [aire acondicionado].
+id | AC (pendingin ruangan) | Panas sekali, nyalakan [AC]-nya.
+
+@ vi-nltv | rác | 자주 쓰는 표현
+ex | Nhớ đổ [rác] trước khi đi.
+en | garbage | Remember to take out the [trash] before you go.
+ko | 쓰레기 | 나가기 전에 [쓰레기] 버려요.
+ja | ごみ | 出かける前に[ごみ]を出してください。
+zh | 垃圾 | 走之前记得倒[垃圾]。
+es | basura | Saca la [basura] antes de irte.
+id | sampah | Jangan lupa buang [sampah] sebelum pergi.

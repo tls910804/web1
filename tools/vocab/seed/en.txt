@@ -1,0 +1,300 @@
+en | appointment | 일상·약속 | I have a doctor's appointment at three. | appointment | 약속, 예약 | 세 시에 병원 [예약]이 있어. | cuộc hẹn, lịch hẹn | Mình có [lịch hẹn] bác sĩ lúc ba giờ.
+en | available | 일상·약속 | Are you available on Friday? | available | 시간이 되는, 이용 가능한 | 금요일에 [시간 돼]? | rảnh, có sẵn | Thứ Sáu bạn [rảnh không]?
+en | borrow | 일상·약속 | Can I borrow your charger? | borrow | 빌리다 | 충전기 좀 [빌려도] 돼? | mượn | Cho mình [mượn] cục sạc được không?
+en | lend | 일상·약속 | Could you lend me a pen? | lend | 빌려주다 | 펜 좀 [빌려]줄래? | cho mượn | [Cho] mình [mượn] cây bút được không?
+en | receipt | 쇼핑·돈 | Do you need a receipt? | receipt | 영수증 | [영수증] 필요하세요? | biên lai | Quý khách cần [biên lai] không?
+en | refund | 쇼핑·돈 | I'd like a refund, please. | refund | 환불 | [환불]해 주세요. | hoàn tiền | Cho tôi [hoàn tiền] ạ.
+en | exchange | 쇼핑·돈 | Can I exchange this for a bigger size? | exchange | 교환하다 | 더 큰 사이즈로 [교환]할 수 있나요? | đổi hàng | Tôi [đổi] sang cỡ lớn hơn được không?
+en | reservation | 일상·약속 | I made a reservation for two. | reservation | 예약 | 두 명 [예약]했어요. | đặt chỗ | Tôi đã [đặt chỗ] cho hai người.
+en | deadline | 일상·약속 | The deadline is next Monday. | deadline | 마감일 | [마감일]은 다음 주 월요일이야. | hạn chót | [Hạn chót] là thứ Hai tuần sau.
+en | schedule | 일상·약속 | My schedule is full today. | schedule | 일정 | 오늘은 [일정]이 꽉 찼어. | lịch trình | Hôm nay [lịch] kín rồi.
+en | postpone | 일상·약속 | We had to postpone the meeting. | postpone | 연기하다 | 회의를 [연기]해야 했어. | hoãn lại | Chúng tôi đã phải [hoãn] cuộc họp.
+en | cancel | 일상·약속 | I need to cancel my order. | cancel | 취소하다 | 주문을 [취소]해야 해요. | hủy | Tôi cần [hủy] đơn hàng.
+en | confirm | 일상·약속 | Please confirm your email address. | confirm | 확인하다 | 이메일 주소를 [확인]해 주세요. | xác nhận | Vui lòng [xác nhận] địa chỉ email.
+en | recommend | 감정·생각 | What do you recommend? | recommend | 추천하다 | 뭘 [추천]하세요? | gợi ý, giới thiệu | Bạn [gợi ý] món gì?
+en | prefer | 감정·생각 | I prefer tea to coffee. | prefer | 더 좋아하다 | 난 커피보다 차가 [더 좋아]. | thích hơn | Mình [thích] trà [hơn] cà phê.
+en | decide | 감정·생각 | I can't decide what to eat. | decide | 결정하다 | 뭘 먹을지 못 [정하겠어]. | quyết định | Mình không [quyết] được ăn gì.
+en | suggest | 감정·생각 | I suggest we leave early. | suggest | 제안하다 | 일찍 출발하자고 [제안]해. | đề xuất | Mình [đề xuất] đi sớm.
+en | agree | 감정·생각 | I totally agree with you. | agree | 동의하다 | 네 말에 완전 [동의]해. | đồng ý | Mình hoàn toàn [đồng ý] với bạn.
+en | apologize | 감정·생각 | I want to apologize for being late. | apologize | 사과하다 | 늦어서 [사과]하고 싶어. | xin lỗi | Mình muốn [xin lỗi] vì đến trễ.
+en | complain | 감정·생각 | He never complains about work. | complains | 불평하다 | 그는 일 [불평]을 절대 안 해. | phàn nàn | Anh ấy không bao giờ [phàn nàn] về công việc.
+en | improve | 회사·공부 | I want to improve my English. | improve | 나아지다, 향상시키다 | 영어 실력을 [늘리고] 싶어. | cải thiện, tiến bộ | Mình muốn [cải thiện] tiếng Anh.
+en | practice | 회사·공부 | I practice speaking every day. | practice | 연습하다 | 매일 말하기를 [연습]해. | luyện tập | Mình [luyện] nói mỗi ngày.
+en | remember | 일상·약속 | I can't remember her name. | remember | 기억하다 | 그녀 이름이 [기억이 안 나]. | nhớ | Mình [không nhớ] tên cô ấy.
+en | forget | 일상·약속 | Don't forget your passport. | forget | 잊다 | 여권 [잊지] 마. | quên | Đừng [quên] hộ chiếu.
+en | remind | 일상·약속 | Remind me to call mom. | remind | 상기시키다 | 엄마한테 전화하라고 [알려 줘]. | nhắc nhở | [Nhắc] mình gọi cho mẹ nhé.
+en | notice | 감정·생각 | Did you notice anything different? | notice | 알아차리다 | 뭔가 달라진 거 [알아]챘어? | để ý, nhận thấy | Bạn có [để ý] thấy gì khác không?
+en | realize | 감정·생각 | I didn't realize it was so late. | realize | 깨닫다 | 이렇게 늦은 [줄 몰랐어]. | nhận ra | Mình [không ngờ] đã muộn thế này.
+en | expect | 감정·생각 | I didn't expect to see you here. | expect | 예상하다 | 여기서 널 [볼 줄 몰랐어]. | mong đợi, ngờ tới | Mình [không ngờ] gặp bạn ở đây.
+en | avoid | 감정·생각 | I try to avoid rush hour. | avoid | 피하다 | 출퇴근 시간은 [피하려고] 해. | tránh | Mình cố [tránh] giờ cao điểm.
+en | manage | 감정·생각 | I managed to finish on time. | managed | 해내다, 관리하다 | [겨우] 제시간에 끝냈어. | xoay xở được, quản lý | Mình [xoay xở] làm xong kịp giờ.
+en | afford | 쇼핑·돈 | I can't afford a new car. | afford | 살 여유가 있다 | 새 차를 [살 여유가] 없어. | đủ tiền mua | Mình không [đủ tiền mua] xe mới.
+en | save | 쇼핑·돈 | I'm saving money for a trip. | saving | 모으다, 아끼다 | 여행 가려고 돈을 [모으]는 중이야. | để dành, tiết kiệm | Mình đang [để dành] tiền đi du lịch.
+en | spend | 쇼핑·돈 | I spend too much on coffee. | spend | 쓰다, 보내다 | 커피에 돈을 너무 많이 [써]. | tiêu, dành | Mình [tiêu] quá nhiều tiền cho cà phê.
+en | earn | 쇼핑·돈 | How much do you earn a month? | earn | 벌다 | 한 달에 얼마 [벌어]? | kiếm được | Mỗi tháng bạn [kiếm] bao nhiêu?
+en | expensive | 쇼핑·돈 | This bag is too expensive. | expensive | 비싼 | 이 가방은 너무 [비싸]. | đắt | Cái túi này [đắt] quá.
+en | cheap | 쇼핑·돈 | I found a cheap flight. | cheap | 싼 | [싼] 항공권을 찾았어. | rẻ | Mình tìm được vé máy bay [rẻ].
+en | crowded | 여행·교통 | The subway was really crowded. | crowded | 붐비는 | 지하철이 정말 [붐볐어]. | đông đúc | Tàu điện ngầm [đông] kinh khủng.
+en | quiet | 감정·생각 | I need a quiet place to study. | quiet | 조용한 | 공부할 [조용]한 곳이 필요해. | yên tĩnh | Mình cần chỗ [yên tĩnh] để học.
+en | convenient | 감정·생각 | This app is very convenient. | convenient | 편리한 | 이 앱은 아주 [편리]해. | tiện lợi | Ứng dụng này rất [tiện].
+en | comfortable | 감정·생각 | These shoes are really comfortable. | comfortable | 편안한 | 이 신발 정말 [편해]. | thoải mái | Đôi giày này [êm] thật.
+en | exhausted | 감정·생각 | I'm exhausted after work. | exhausted | 녹초가 된 | 퇴근하고 나니 [녹초]야. | kiệt sức | Tan làm xong mình [mệt rã rời].
+en | nervous | 감정·생각 | I'm nervous about the interview. | nervous | 긴장한 | 면접 때문에 [긴장]돼. | hồi hộp, lo lắng | Mình [hồi hộp] vì buổi phỏng vấn.
+en | excited | 감정·생각 | I'm excited about the concert. | excited | 신난, 기대되는 | 콘서트가 너무 [기대]돼. | háo hức | Mình rất [háo hức] chờ buổi hòa nhạc.
+en | disappointed | 감정·생각 | She was disappointed with the result. | disappointed | 실망한 | 그녀는 결과에 [실망]했어. | thất vọng | Cô ấy [thất vọng] về kết quả.
+en | annoyed | 감정·생각 | I was annoyed by the noise. | annoyed | 짜증 난 | 소음 때문에 [짜증 났어]. | bực mình | Mình [bực] vì tiếng ồn.
+en | embarrassed | 감정·생각 | I felt so embarrassed. | embarrassed | 창피한 | 너무 [창피]했어. | ngượng, xấu hổ | Mình [ngượng] quá.
+en | proud | 감정·생각 | I'm proud of you. | proud | 자랑스러운 | 네가 [자랑스러]워. | tự hào | Mình [tự hào] về bạn.
+en | jealous | 감정·생각 | I'm so jealous of your trip. | jealous | 질투하는, 부러운 | 네 여행 진짜 [부럽다]. | ghen tị | Mình [ghen tị] với chuyến đi của bạn đấy.
+en | lonely | 감정·생각 | I felt lonely in a new city. | lonely | 외로운 | 새 도시에서 [외로]웠어. | cô đơn | Ở thành phố mới mình thấy [cô đơn].
+en | grateful | 감정·생각 | I'm grateful for your help. | grateful | 감사하는 | 도와줘서 [감사]해. | biết ơn | Mình [biết ơn] vì bạn đã giúp.
+en | delicious | 음식 | This soup is delicious. | delicious | 맛있는 | 이 수프 [맛있]다. | ngon | Món súp này [ngon] quá.
+en | spicy | 음식 | Is this sauce spicy? | spicy | 매운 | 이 소스 [매워요]? | cay | Sốt này có [cay] không?
+en | ingredient | 음식 | What ingredients do you need? | ingredients | 재료 | 어떤 [재료]가 필요해? | nguyên liệu | Cần [nguyên liệu] gì?
+en | leftovers | 음식 | I had leftovers for lunch. | leftovers | 남은 음식 | 점심으로 [남은 음식]을 먹었어. | đồ ăn thừa | Trưa nay mình ăn [đồ thừa].
+en | bill | 쇼핑·돈 | Can we have the bill, please? | bill | 계산서, 청구서 | [계산서] 주세요. | hóa đơn | Cho tôi [hóa đơn] ạ.
+en | order | 음식 | Are you ready to order? | order | 주문하다 | [주문]하시겠어요? | gọi món | Quý khách [gọi món] chưa ạ?
+en | takeout | 음식 | Let's get takeout tonight. | takeout | 포장 음식 | 오늘 밤은 [포장해] 먹자. | đồ ăn mang về | Tối nay mình ăn [đồ mang về] đi.
+en | grocery | 쇼핑·돈 | I need to buy some groceries. | groceries | 식료품 | [장을] 좀 봐야 해. | thực phẩm | Mình phải đi mua ít [thực phẩm].
+en | luggage | 여행·교통 | My luggage didn't arrive. | luggage | 짐, 수하물 | 내 [짐]이 도착하지 않았어. | hành lý | [Hành lý] của tôi chưa tới.
+en | boarding | 여행·교통 | Boarding starts at gate five. | boarding | 탑승 | [탑승]은 5번 게이트에서 시작해요. | lên máy bay | [Lên máy bay] bắt đầu ở cổng số 5.
+en | departure | 여행·교통 | Check the departure time. | departure | 출발 | [출발] 시간을 확인해. | khởi hành | Xem giờ [khởi hành] đi.
+en | arrival | 여행·교통 | Our arrival was delayed. | arrival | 도착 | [도착]이 지연됐어. | đến nơi | Chuyến [đến] bị trễ.
+en | delay | 여행·교통 | There is a two-hour delay. | delay | 지연 | 두 시간 [지연]이에요. | sự chậm trễ | Bị [hoãn] hai tiếng.
+en | direction | 여행·교통 | Can you give me directions? | directions | 방향, 길 안내 | [길] 좀 알려 주실래요? | phương hướng, chỉ đường | Bạn [chỉ đường] giúp mình được không?
+en | neighborhood | 여행·교통 | I love my neighborhood. | neighborhood | 동네 | 난 우리 [동네]가 좋아. | khu phố | Mình thích [khu phố] của mình.
+en | rent | 쇼핑·돈 | The rent went up again. | rent | 월세, 빌리다 | [월세]가 또 올랐어. | tiền thuê nhà, thuê | [Tiền thuê nhà] lại tăng.
+en | repair | 회사·공부 | I need to repair my phone. | repair | 수리하다 | 휴대폰을 [수리]해야 해. | sửa chữa | Mình phải [sửa] điện thoại.
+en | broken | 회사·공부 | The elevator is broken. | broken | 고장 난 | 엘리베이터가 [고장 났어]. | bị hỏng | Thang máy [hỏng] rồi.
+en | charge | 쇼핑·돈 | I forgot to charge my phone. | charge | 충전하다 | 휴대폰 [충전]을 깜빡했어. | sạc | Mình quên [sạc] điện thoại.
+en | download | 회사·공부 | You can download it for free. | download | 내려받다 | 무료로 [내려받]을 수 있어. | tải xuống | Bạn [tải] miễn phí được.
+en | update | 회사·공부 | Please update the app. | update | 업데이트하다 | 앱을 [업데이트]해 주세요. | cập nhật | Vui lòng [cập nhật] ứng dụng.
+en | password | 회사·공부 | I forgot my password. | password | 비밀번호 | [비밀번호]를 잊어버렸어. | mật khẩu | Mình quên [mật khẩu] rồi.
+en | attach | 회사·공부 | I'll attach the file. | attach | 첨부하다 | 파일을 [첨부]할게. | đính kèm | Mình sẽ [đính kèm] tệp.
+en | reply | 회사·공부 | Sorry for the late reply. | reply | 답장하다 | [답장]이 늦어 미안해. | trả lời | Xin lỗi vì [trả lời] muộn.
+en | colleague | 회사·공부 | My colleague helped me a lot. | colleague | 직장 동료 | [동료]가 많이 도와줬어. | đồng nghiệp | [Đồng nghiệp] giúp mình rất nhiều.
+en | interview | 회사·공부 | The interview went well. | interview | 면접 | [면접]은 잘 봤어. | phỏng vấn | [Phỏng vấn] suôn sẻ.
+en | salary | 회사·공부 | The salary is paid on the 25th. | salary | 월급 | [월급]은 25일에 들어와. | lương | [Lương] về ngày 25.
+en | promotion | 회사·공부 | She got a promotion. | promotion | 승진 | 그녀는 [승진]했어. | thăng chức | Cô ấy được [thăng chức].
+en | quit | 회사·공부 | He quit his job last month. | quit | 그만두다 | 그는 지난달에 일을 [그만]뒀어. | nghỉ việc | Tháng trước anh ấy đã [nghỉ] việc.
+en | hire | 회사·공부 | They want to hire more people. | hire | 고용하다 | 사람을 더 [뽑으려고] 해. | tuyển dụng | Chúng tôi định [tuyển] thêm người.
+en | overtime | 회사·공부 | I worked overtime again. | overtime | 야근 | 또 [야근]했어. | làm thêm giờ | Mình lại [tăng ca].
+en | vacation | 여행·교통 | I'm on vacation next week. | vacation | 휴가 | 다음 주에 [휴가]야. | kỳ nghỉ | Tuần sau mình [nghỉ phép].
+en | symptom | 건강 | What symptoms do you have? | symptoms | 증상 | 어떤 [증상]이 있나요? | triệu chứng | Bạn có [triệu chứng] gì?
+en | headache | 건강 | I have a bad headache. | headache | 두통 | [두통]이 심해. | đau đầu | Mình [đau đầu] lắm.
+en | fever | 건강 | The baby has a fever. | fever | 열 | 아기가 [열]이 나. | sốt | Em bé bị [sốt].
+en | prescription | 건강 | Do I need a prescription? | prescription | 처방전 | [처방전]이 필요한가요? | đơn thuốc | Có cần [đơn thuốc] không?
+en | exercise | 건강 | I exercise three times a week. | exercise | 운동하다 | 일주일에 세 번 [운동]해. | tập thể dục | Mình [tập] ba lần một tuần.
+en | recover | 건강 | It took a week to recover. | recover | 회복하다 | [회복]하는 데 일주일 걸렸어. | hồi phục | Mất một tuần mới [hồi phục].
+en | weather | 여행·교통 | How's the weather today? | weather | 날씨 | 오늘 [날씨] 어때? | thời tiết | Hôm nay [thời tiết] thế nào?
+en | forecast | 여행·교통 | The forecast says rain. | forecast | 일기예보 | [예보]에 비 온대. | dự báo thời tiết | [Dự báo] nói có mưa.
+en | umbrella | 여행·교통 | Take an umbrella with you. | umbrella | 우산 | [우산] 챙겨 가. | ô, dù | Nhớ mang [ô] theo.
+en | invite | 일상·약속 | Thanks for inviting me. | inviting | 초대하다 | [초대]해 줘서 고마워. | mời | Cảm ơn đã [mời] mình.
+en | celebrate | 일상·약속 | Let's celebrate your birthday. | celebrate | 축하하다 | 네 생일 [축하]하자. | ăn mừng | Mình [mừng] sinh nhật bạn nhé.
+en | gift | 일상·약속 | I bought a gift for her. | gift | 선물 | 그녀 [선물]을 샀어. | quà | Mình mua [quà] cho cô ấy.
+en | hang out | 자주 쓰는 표현 | Do you want to hang out tonight? | hang out | 놀다, 어울리다 | 오늘 밤에 [놀래]? | đi chơi | Tối nay [đi chơi] không?
+en | give up | 자주 쓰는 표현 | Don't give up yet. | give up | 포기하다 | 아직 [포기]하지 마. | bỏ cuộc | Đừng [bỏ cuộc] vội.
+en | figure out | 자주 쓰는 표현 | I can't figure out this problem. | figure out | 알아내다 | 이 문제를 못 [풀겠어]. | tìm ra cách | Mình không [giải] ra bài này.
+en | run out of | 자주 쓰는 표현 | We ran out of milk. | ran out of | 다 떨어지다 | 우유가 다 [떨어]졌어. | hết sạch | Nhà [hết] sữa rồi.
+en | look forward to | 자주 쓰는 표현 | I look forward to seeing you. | look forward to | 기대하다 | 만나 뵙기를 [기대]해요. | mong chờ | Tôi rất [mong] được gặp.
+en | by the way | 자주 쓰는 표현 | By the way, are you free tonight? | by the way | 그런데, 참 | [그런데] 오늘 밤에 시간 있어? | nhân tiện, à mà | [À mà] tối nay bạn rảnh không?
+en | neighbor |  | Our neighbor is very kind. | neighbor | 이웃 | 우리 [이웃]은 아주 친절해요.
+en | boss |  | My boss is very busy. | boss | 상사 | 제 [상사]는 아주 바빠요.
+en | customer |  | There are many customers in the store. | customers | 손님 | 가게에 [손님]이 많아요.
+en | experience |  | I have experience working abroad. | experience | 경험 | 저는 해외에서 일한 [경험]이 있어요.
+en | chance |  | This is a good chance. | chance | 기회 | 이번이 좋은 [기회]예요.
+en | reason |  | Please tell me the reason you were late. | reason | 이유 | 늦은 [이유]를 말해 주세요.
+en | result |  | The test results are out. | results | 결과 | 시험 [결과]가 나왔어요.
+en | plan |  | I have a plan for the summer vacation. | plan | 계획 | 여름 휴가 [계획]이 있어요.
+en | medicine |  | Take this medicine three times a day. | medicine | 약 | 이 [약]을 하루에 세 번 드세요.
+en | voice |  | She has a beautiful voice. | voice | 목소리 | 그녀는 [목소리]가 예뻐요.
+en | face |  | Your face looks good today. | face | 얼굴 | 오늘은 [얼굴]이 좋아 보여요.
+en | hand |  | Please wash your hands. | hands | 손 | [손]을 깨끗이 씻으세요.
+en | eye |  | My eyes hurt. | eyes | 눈 (몸) | [눈]이 아파요.
+en | mouth |  | Open your mouth wide. | mouth | 입 | [입]을 크게 벌려 보세요.
+en | leg |  | My legs hurt. | legs | 다리 | [다리]가 아파요.
+en | room |  | My room is very small. | room | 방 | 제 [방]은 아주 작아요.
+en | window |  | Can I open the window? | window | 창문 | [창문]을 열어도 돼요?
+en | door |  | The door is locked. | door | 문 | [문]이 잠겨 있어요.
+en | stairs |  | The stairs are very steep. | stairs | 계단 | [계단]이 아주 가팔라요.
+en | elevator |  | The elevator is broken. | elevator | 엘리베이터 | [엘리베이터]가 고장 났어요.
+en | wallet |  | I left my wallet at home. | wallet | 지갑 | [지갑]을 두고 왔어요.
+en | watch |  | I got this watch as a gift. | watch | 시계 | 이 [시계]는 선물 받았어요.
+en | glasses |  | I'm wearing glasses. | glasses | 안경 | [안경]을 쓰고 있어요.
+en | bed |  | The bed is very comfortable. | bed | 침대 | [침대]가 아주 편해요.
+en | chair |  | Please sit in this chair. | chair | 의자 | 이 [의자]에 앉으세요.
+en | table |  | I booked a table. | table | 테이블 | [테이블]을 예약했어요.
+en | newspaper |  | My father reads the newspaper every day. | newspaper | 신문 | 아버지는 매일 [신문]을 읽어요.
+en | letter |  | I wrote a letter to my grandmother. | letter | 편지 | 할머니께 [편지]를 썼어요.
+en | news |  | I have good news. | news | 소식 | 좋은 [소식]이 있어요.
+en | country |  | I want to visit another country. | country | 나라 | 저는 다른 [나라]에 가 보고 싶어요.
+en | village |  | I grew up in a small village. | village | 마을 | 저는 작은 [마을]에서 자랐어요.
+en | park |  | I take a walk in the park on weekends. | park | 공원 | 주말에 [공원]에서 산책해요.
+en | sea |  | We go to the sea in summer. | sea | 바다 | 여름에는 [바다]에 가요.
+en | mountain |  | We climbed the mountain. | mountain | 산 | 우리는 [산]에 올라갔어요.
+en | flower |  | This flower smells nice. | flower | 꽃 | 이 [꽃]은 향기가 좋아요.
+en | tree |  | There is a big tree in front of my house. | tree | 나무 | 집 앞에 큰 [나무]가 있어요.
+en | sky |  | The sky is clear today. | sky | 하늘 | 오늘은 [하늘]이 맑아요.
+en | wind |  | The wind is blowing hard today. | wind | 바람 | 오늘은 [바람]이 세게 불어요.
+en | winter |  | I like winter. | winter | 겨울 | 저는 [겨울]을 좋아해요.
+en | summer |  | It is really hot in summer. | summer | 여름 | [여름]에는 정말 더워요.
+en | walk |  | I walk for an hour every day. | walk | 걷다 | 저는 매일 한 시간 [걸어요].
+en | run |  | He runs in the park. | runs | 달리다 | 그는 공원에서 [달려요].
+en | sit |  | Please sit here. | sit | 앉다 | 여기에 [앉으세요].
+en | stop |  | The bus stopped at the bus stop. | stopped | 서다 | 버스가 정류장에 [섰어요].
+en | enter |  | Please enter the room. | enter | 들어가다 | 방에 [들어가세요].
+en | go out |  | I'm going out now. | going out | 나가다 | 저는 지금 밖에 [나가요].
+en | go up |  | Please go up the stairs. | go up | 올라가다 | 계단으로 [올라가세요].
+en | go down |  | Please go down slowly. | go down | 내려가다 | 천천히 [내려가세요].
+en | take |  | I take the bus. | take | 타다 | 저는 버스를 [타요].
+en | get off |  | I get off at the next station. | get off | 내리다 | 다음 역에서 [내려요].
+en | transfer |  | Please transfer at Seoul Station. | transfer | 갈아타다 | 서울역에서 [갈아타세요].
+en | hang |  | I hung a picture on the wall. | hung | 걸다 | 벽에 그림을 [걸었어요].
+en | wash |  | I wash my hands before eating. | wash | 씻다 | 밥 먹기 전에 손을 [씻어요].
+en | wear |  | I wear a coat today. | wear | 입다 | 오늘은 코트를 [입어요].
+en | take off |  | Please take off your shoes. | take off | 벗다 | 신발을 [벗어] 주세요.
+en | write |  | Please write your name here. | write | 쓰다 | 이름을 여기에 [써] 주세요.
+en | draw |  | He draws pictures. | draws | 그리다 | 그는 그림을 [그려요].
+en | sing |  | She sings a song. | sings | 부르다 | 그녀는 노래를 [불러요].
+en | dance |  | We dance together. | dance | 춤추다 | 우리는 같이 [춤춰요].
+en | laugh |  | He laughs often. | laughs | 웃다 | 그는 자주 [웃어요].
+en | cry |  | The baby is crying. | crying | 울다 | 아기가 [울어요].
+en | play |  | The children are playing outside. | playing | 놀다 | 아이들이 밖에서 [놀아요].
+en | rest |  | I want to rest at home today. | rest | 쉬다 | 오늘은 집에서 [쉬고] 싶어요.
+en | drive |  | I drive a car every day. | drive | 운전하다 | 저는 매일 차를 [운전해요].
+en | cook |  | I cook dinner. | cook | 요리하다 | 저는 저녁을 [요리해요].
+en | clean |  | I clean my room on weekends. | clean | 청소하다 | 주말에 방을 [청소해요].
+en | send |  | I sent a message to my friend. | sent | 보내다 | 친구에게 메시지를 [보냈어요].
+en | receive |  | I received a gift today. | received | 받다 | 오늘 선물을 [받았어요].
+en | change |  | I changed my plan. | changed | 바꾸다 | 계획을 [바꿨어요].
+en | choose |  | I choose the one I like. | choose | 고르다 | 마음에 드는 것을 [골라요].
+en | make |  | I make a cake. | make | 만들다 | 저는 케이크를 [만들어요].
+en | fix |  | I fixed the watch. | fixed | 고치다 | 시계를 [고쳤어요].
+en | put |  | Please put the bag here. | put | 놓다 | 가방을 여기에 [놓으세요].
+en | carry |  | Please carry this box. | carry | 들다 | 이 상자를 [들어] 주세요.
+en | throw |  | I throw the ball. | throw | 던지다 | 공을 [던져요].
+en | hold |  | Please hold my hand. | hold | 잡다 | 제 손을 [잡으세요].
+en | push |  | Please push the door. | push | 밀다 | 문을 [미세요].
+en | pull |  | Please pull the door. | pull | 당기다 | 문을 [당기세요].
+en | believe |  | I believe that. | believe | 믿다 | 저는 그 말을 [믿어요].
+en | worry |  | Please don't worry too much. | worry | 걱정하다 | 너무 [걱정하지] 마세요.
+en | love |  | I love my family. | love | 사랑하다 | 저는 가족을 [사랑해요].
+en | marry |  | They will marry next year. | marry | 결혼하다 | 그들은 내년에 [결혼해요].
+en | be born |  | I was born in Busan. | born | 태어나다 | 저는 부산에서 [태어났어요].
+en | live |  | I live in Seoul. | live | 살다 | 저는 서울에 [살아요].
+en | show |  | Please show me the photo. | show | 보여 주다 | 사진을 [보여] 주세요.
+en | heavy |  | This bag is too heavy. | heavy | 무겁다 | 이 가방은 너무 [무거워요].
+en | light |  | This laptop is very light. | light | 가볍다 | 이 노트북은 아주 [가벼워요].
+en | fast |  | This train is fast. | fast | 빠르다 | 이 기차는 [빨라요].
+en | slow |  | The internet is too slow. | slow | 느리다 | 인터넷이 너무 [느려요].
+en | hot |  | It is really hot today. | hot | 덥다 | 오늘은 정말 [더워요].
+en | cold |  | It is very cold outside. | cold | 춥다 | 밖은 아주 [추워요].
+en | cool |  | The wind is cool. | cool | 시원하다 | 바람이 [시원해요].
+en | warm |  | This room is warm. | warm | 따뜻하다 | 이 방은 [따뜻해요].
+en | tidy |  | The room is very tidy. | tidy | 깨끗하다 | 방이 아주 [깨끗해요].
+en | dirty |  | My hands are dirty. | dirty | 더럽다 | 손이 [더러워요].
+en | dangerous |  | This road is dangerous. | dangerous | 위험하다 | 이 길은 [위험해요].
+en | safe |  | This neighborhood is safe. | safe | 안전하다 | 이 동네는 [안전해요].
+en | noisy |  | It is too noisy outside. | noisy | 시끄럽다 | 밖이 너무 [시끄러워요].
+en | smart |  | That child is very smart. | smart | 똑똑하다 | 그 아이는 아주 [똑똑해요].
+en | kind |  | The clerk is very kind. | kind | 친절하다 | 점원이 아주 [친절해요].
+en-toeic | invoice |  | Please send the invoice by Friday. | invoice | 청구서 | 금요일까지 [청구서]를 보내 주세요.
+en-toeic | warranty |  | The printer is still under warranty. | warranty | 품질 보증 | 그 프린터는 아직 [품질 보증] 기간이에요.
+en-toeic | inventory |  | We need to check the inventory today. | inventory | 재고 | 오늘 [재고]를 확인해야 해요.
+en-toeic | applicant |  | Each applicant will have a short interview. | applicant | 지원자 | 모든 [지원자]는 짧은 면접을 봐요.
+en-toeic | itinerary |  | I emailed you the itinerary for the trip. | itinerary | 여행 일정표 | 출장 [일정표]를 이메일로 보냈어요.
+en-toeic | reimburse |  | The company will reimburse your travel costs. | reimburse | 비용을 돌려주다 | 회사가 출장비를 [돌려줄] 거예요.
+en-toeic | supervisor |  | Please ask your supervisor first. | supervisor | 상사, 관리자 | 먼저 [상사]에게 물어보세요.
+en-toeic | headquarters |  | Our headquarters is in Seoul. | headquarters | 본사 | 우리 [본사]는 서울에 있어요.
+en-toeic | branch |  | The bank opened a new branch downtown. | branch | 지점 | 그 은행은 시내에 새 [지점]을 열었어요.
+en-toeic | merger |  | The merger will be announced next week. | merger | 합병 | [합병]은 다음 주에 발표될 거예요.
+en-toeic | quarterly |  | We hold a quarterly sales meeting. | quarterly | 분기별의 | 우리는 [분기별] 영업 회의를 해요.
+en-toeic | revenue |  | Our revenue grew by ten percent this year. | revenue | 수익 | 올해 우리 [수익]이 10퍼센트 늘었어요.
+en-toeic | budget |  | We are over budget on this project. | budget | 예산 | 이 프로젝트는 [예산]을 넘었어요.
+en-toeic | estimate |  | Can you give me an estimate for the repair? | estimate | 견적 | 수리 [견적]을 내 주실 수 있나요?
+en-toeic | contract |  | Please sign the contract here. | contract | 계약(서) | 여기 [계약서]에 서명해 주세요.
+en-toeic | negotiate |  | We negotiated a lower price. | negotiated | 협상하다 | 우리는 더 낮은 가격으로 [협상했어요].
+en-toeic | shipment |  | The shipment arrived this morning. | shipment | 배송품, 발송 | [배송품]이 오늘 아침에 도착했어요.
+en-toeic | delivery |  | Free delivery is available for large orders. | delivery | 배달 | 많이 주문하면 [배달]이 무료예요.
+en-toeic | brochure |  | Take a brochure at the front desk. | brochure | 안내 책자 | 안내 데스크에서 [안내 책자]를 가져가세요.
+en-toeic | registration |  | Online registration closes at noon. | registration | 등록 | 온라인 [등록]은 정오에 마감돼요.
+en-toeic | conference |  | She is speaking at a conference in Tokyo. | conference | 학회, 큰 회의 | 그녀는 도쿄 [학회]에서 발표해요.
+en-toeic | agenda |  | The first item on the agenda is the budget. | agenda | 회의 안건 | [안건]의 첫 번째는 예산이에요.
+en-toeic | presentation |  | I have a presentation at ten. | presentation | 발표 | 열 시에 [발표]가 있어요.
+en-toeic | promote |  | She was promoted to manager. | promoted | 승진시키다 | 그녀는 매니저로 [승진했어요].
+en-toeic | resign |  | He resigned last month. | resigned | 사직하다 | 그는 지난달에 [사직했어요].
+en-toeic | qualified |  | She is highly qualified for the job. | qualified | 자격을 갖춘 | 그녀는 그 일에 [자격]이 충분해요.
+en-toeic | personnel |  | Ask personnel about your vacation days. | personnel | 인사과, 직원들 | 휴가 일수는 [인사과]에 물어보세요.
+en-toeic | vacancy |  | There is a vacancy on the sales team. | vacancy | 빈자리, 공석 | 영업팀에 [빈자리]가 있어요.
+en-toeic | maintenance |  | The elevator is closed for maintenance. | maintenance | 유지 보수, 점검 | 엘리베이터가 [점검] 중이라 멈췄어요.
+en-toeic | facility |  | The new facility opens in May. | facility | 시설 | 새 [시설]이 5월에 문을 열어요.
+en-toeic | renovation |  | The lobby is under renovation. | renovation | 보수 공사 | 로비는 [보수 공사] 중이에요.
+en-toeic | equipment |  | Please return the equipment after use. | equipment | 장비 | 쓴 뒤에 [장비]를 돌려주세요.
+en-toeic | supply |  | Office supplies are in the cabinet. | supplies | 용품, 공급 | [사무용품]은 캐비닛에 있어요.
+en-toeic | subscription |  | You can cancel your subscription anytime. | subscription | 구독 | 언제든 [구독]을 취소할 수 있어요.
+en-toeic | client |  | I'm meeting a client at two. | client | 고객, 의뢰인 | 두 시에 [고객]을 만나요.
+en-toeic | expense |  | Keep your receipts for travel expenses. | expenses | 비용 | 출장 [비용] 영수증을 챙기세요.
+en-toeic | payment |  | The payment is due at the end of the month. | payment | 결제 | [결제]는 월말까지예요.
+en-toeic | accounting |  | Send the receipts to accounting. | accounting | 회계(팀) | 영수증은 [회계팀]에 보내세요.
+en-toeic | commute |  | I commute to work by subway. | commute | 통근하다 | 저는 지하철로 [출퇴근해요].
+en-toeic | venue |  | The venue for the event is a hotel. | venue | 장소 | 행사 [장소]는 호텔이에요.
+en-toeic | announce |  | The CEO will announce the results tomorrow. | announce | 발표하다 | 대표가 내일 결과를 [발표할] 거예요.
+en-toeic | survey |  | Please fill out this short survey. | survey | 설문 조사 | 이 짧은 [설문 조사]에 답해 주세요.
+en-toeic | complimentary |  | Breakfast is complimentary for guests. | complimentary | 무료의 | 투숙객은 아침이 [무료]예요.
+en-toeic | extension |  | Call me at extension 204. | extension | 내선 번호 | [내선] 204번으로 전화 주세요.
+en-toeic | proposal |  | I'll send you the proposal tomorrow. | proposal | 제안서 | 내일 [제안서]를 보낼게요.
+en-toeic | deposit |  | A deposit of 100 dollars is required. | deposit | 보증금 | 100달러의 [보증금]이 필요해요.
+en-toeic | reception |  | Please wait at reception. | reception | 접수처 | [접수처]에서 기다려 주세요.
+en-toeic | annual |  | The annual meeting is in March. | annual | 연례의, 해마다 하는 | [연례] 회의는 3월에 있어요.
+en-toeic | warehouse |  | The boxes are stored in the warehouse. | warehouse | 창고 | 상자들은 [창고]에 보관돼 있어요.
+en-toeic | overdue |  | This bill is overdue. | overdue | 기한이 지난 | 이 청구서는 [기한이 지났어요].
+en-toefl | hypothesis |  | The scientist tested her hypothesis carefully. | hypothesis | 가설 | 그 과학자는 자신의 [가설]을 꼼꼼히 시험했어요.
+en-toefl | evidence |  | There is no clear evidence for this idea. | evidence | 증거 | 이 생각에는 뚜렷한 [증거]가 없어요.
+en-toefl | theory |  | The lecture explained a new theory of light. | theory | 이론 | 강의에서 빛에 대한 새 [이론]을 설명했어요.
+en-toefl | species |  | This species lives only on the island. | species | 종(생물의 종류) | 이 [종]은 그 섬에서만 살아요.
+en-toefl | habitat |  | Many animals lost their habitat to farming. | habitat | 서식지 | 많은 동물이 농사 때문에 [서식지]를 잃었어요.
+en-toefl | erosion |  | Wind and rain cause erosion of the rocks. | erosion | 침식 | 바람과 비가 바위의 [침식]을 일으켜요.
+en-toefl | fossil |  | They found a fossil of an old fish. | fossil | 화석 | 그들은 오래된 물고기 [화석]을 찾았어요.
+en-toefl | organism |  | Bacteria are tiny living organisms. | organisms | 생물 | 박테리아는 아주 작은 [생물]이에요.
+en-toefl | evolve |  | Whales evolved from land animals. | evolved | 진화하다 | 고래는 육지 동물에서 [진화했어요].
+en-toefl | predator |  | The fox is a predator of rabbits. | predator | 포식자 | 여우는 토끼의 [포식자]예요.
+en-toefl | prey |  | Owls hunt their prey at night. | prey | 먹이(잡아먹히는 동물) | 올빼미는 밤에 [먹이]를 사냥해요.
+en-toefl | migrate |  | These birds migrate south every winter. | migrate | 이동하다(철새 등) | 이 새들은 겨울마다 남쪽으로 [이동해요].
+en-toefl | civilization |  | The river helped the early civilization grow. | civilization | 문명 | 그 강 덕분에 초기 [문명]이 자랐어요.
+en-toefl | ancient |  | We read about ancient Egypt in class. | ancient | 고대의 | 수업에서 [고대] 이집트에 대해 읽었어요.
+en-toefl | agriculture |  | Agriculture changed how people lived. | agriculture | 농업 | [농업]은 사람들이 사는 방식을 바꿨어요.
+en-toefl | irrigation |  | Irrigation brought water to the dry fields. | irrigation | 관개(물 대기) | [관개]로 마른 밭에 물을 댔어요.
+en-toefl | sediment |  | Sediment builds up at the bottom of the lake. | sediment | 퇴적물 | 호수 바닥에 [퇴적물]이 쌓여요.
+en-toefl | glacier |  | The glacier is melting faster each year. | glacier | 빙하 | 그 [빙하]는 해마다 더 빨리 녹고 있어요.
+en-toefl | atmosphere |  | Mars has a very thin atmosphere. | atmosphere | 대기 | 화성은 [대기]가 아주 얇아요.
+en-toefl | photosynthesis |  | Plants make food through photosynthesis. | photosynthesis | 광합성 | 식물은 [광합성]으로 양분을 만들어요.
+en-toefl | molecule |  | A water molecule has three atoms. | molecule | 분자 | 물 [분자]에는 원자가 세 개 있어요.
+en-toefl | experiment |  | We did an experiment in the lab today. | experiment | 실험 | 오늘 실험실에서 [실험]을 했어요.
+en-toefl | data |  | The data shows a clear pattern. | data | 자료, 데이터 | 그 [자료]는 뚜렷한 흐름을 보여 줘요.
+en-toefl | lecture |  | I missed the first lecture this morning. | lecture | 강의 | 오늘 아침 첫 [강의]를 놓쳤어요.
+en-toefl | professor |  | My professor gave us extra reading. | professor | 교수 | [교수]님이 읽을거리를 더 주셨어요.
+en-toefl | assignment |  | The assignment is due next Monday. | assignment | 과제 | [과제]는 다음 주 월요일까지예요.
+en-toefl | thesis |  | She is writing her thesis on ocean plants. | thesis | 논문 | 그녀는 바다 식물에 대한 [논문]을 쓰고 있어요.
+en-toefl | seminar |  | Our seminar meets every Thursday. | seminar | 세미나(토론 수업) | 우리 [세미나]는 매주 목요일에 모여요.
+en-toefl | scholarship |  | He won a scholarship to study abroad. | scholarship | 장학금 | 그는 유학 [장학금]을 받았어요.
+en-toefl | dormitory |  | I live in a dormitory near the library. | dormitory | 기숙사 | 도서관 근처 [기숙사]에 살아요.
+en-toefl | semester |  | This semester I am taking five classes. | semester | 학기 | 이번 [학기]에 수업 다섯 개를 들어요.
+en-toefl | tuition |  | Tuition went up again this year. | tuition | 등록금 | 올해 [등록금]이 또 올랐어요.
+en-toefl | enroll |  | I enrolled in a biology course. | enrolled | 등록하다(수강 신청) | 생물학 수업에 [등록했어요].
+en-toefl | consequence |  | Pollution has serious consequences for fish. | consequences | 결과 | 오염은 물고기에게 심각한 [결과]를 가져와요.
+en-toefl | phenomenon |  | A rainbow is a natural phenomenon. | phenomenon | 현상 | 무지개는 자연 [현상]이에요.
+en-toefl | significant |  | The study found a significant change. | significant | 중요한, 상당한 | 그 연구는 [상당한] 변화를 찾아냈어요.
+en-toefl | contradict |  | The new results contradict the old theory. | contradict | 반박하다, 모순되다 | 새 결과는 옛 이론과 [모순돼요].
+en-toefl | emerge |  | New cities emerged along the coast. | emerged | 나타나다 | 해안을 따라 새 도시들이 [나타났어요].
+en-toefl | decline |  | The number of bees has declined. | declined | 감소하다 | 벌의 수가 [줄어들었어요].
+en-toefl | abundant |  | Fish were abundant in the river. | abundant | 풍부한 | 그 강에는 물고기가 [풍부했어요].
+en-toefl | adapt |  | Camels have adapted to life in the desert. | adapted | 적응하다 | 낙타는 사막 생활에 [적응했어요].
+en-toefl | extinct |  | Dinosaurs became extinct long ago. | extinct | 멸종한 | 공룡은 아주 오래전에 [멸종했어요].
+en-toefl | volcano |  | The volcano erupted last year. | volcano | 화산 | 그 [화산]은 작년에 폭발했어요.
+en-toefl | mineral |  | The mountain is rich in minerals. | minerals | 광물 | 그 산에는 [광물]이 많아요.
+en-toefl | territory |  | The wolf marks its territory. | territory | 영역, 영토 | 늑대는 자기 [영역]을 표시해요.
+en-toefl | population |  | The city's population doubled in ten years. | population | 인구, 개체 수 | 그 도시 [인구]는 10년 만에 두 배가 됐어요.
+en-toefl | colony |  | Ants live together in a colony. | colony | 식민지, 군집 | 개미는 [군집]을 이루어 함께 살아요.
+en-toefl | artifact |  | The museum shows artifacts from old tombs. | artifacts | 유물 | 박물관에 옛 무덤의 [유물]이 전시돼 있어요.
+en-toefl | drought |  | The long drought killed many crops. | drought | 가뭄 | 긴 [가뭄]으로 많은 작물이 죽었어요.
+en-toefl | generate |  | Wind turbines generate electricity. | generate | 만들어 내다 | 풍력 발전기는 전기를 [만들어 내요].

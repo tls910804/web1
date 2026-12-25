@@ -1,0 +1,200 @@
+ko | 약속 | 시간·약속 | 내일 친구하고 약속이 있어요. | 약속 | appointment, promise | I have [plans] with a friend tomorrow. | cuộc hẹn, lời hứa | Ngày mai mình có [hẹn] với bạn.
+ko | 시간 | 시간·약속 | 지금 시간 있어요? | 시간 | time | Do you have [time] now? | thời gian | Giờ bạn có [thời gian] không?
+ko | 오늘 | 시간·약속 | 오늘 날씨가 좋아요. | 오늘 | today | The weather is nice [today]. | hôm nay | [Hôm nay] trời đẹp.
+ko | 내일 | 시간·약속 | 내일 만나요. | 내일 | tomorrow | See you [tomorrow]. | ngày mai | Hẹn gặp [ngày mai].
+ko | 어제 | 시간·약속 | 어제 영화를 봤어요. | 어제 | yesterday | I watched a movie [yesterday]. | hôm qua | [Hôm qua] mình xem phim.
+ko | 주말 | 시간·약속 | 주말에 뭐 해요? | 주말 | weekend | What are you doing this [weekend]? | cuối tuần | [Cuối tuần] này bạn làm gì?
+ko | 아침 | 시간·약속 | 아침 먹었어요? | 아침 | morning, breakfast | Did you have [breakfast]? | buổi sáng, bữa sáng | Bạn ăn [sáng] chưa?
+ko | 점심 | 시간·약속 | 점심 같이 먹을래요? | 점심 | lunch | Want to have [lunch] together? | bữa trưa | Ăn [trưa] cùng nhau không?
+ko | 저녁 | 시간·약속 | 저녁에 전화할게요. | 저녁 | evening, dinner | I'll call you in the [evening]. | buổi tối, bữa tối | [Tối] mình gọi cho bạn.
+ko | 밤 | 시간·약속 | 어젯밤에 늦게 잤어요. | 밤 | night | I went to bed late last [night]. | đêm | [Đêm] qua mình ngủ muộn.
+ko | 집 | 장소 | 이제 집에 가요. | 집 | home, house | I'm going [home] now. | nhà | Giờ mình về [nhà].
+ko | 회사 | 장소 | 회사가 강남에 있어요. | 회사 | company, office | My [office] is in Gangnam. | công ty | [Công ty] mình ở Gangnam.
+ko | 학교 | 장소 | 학교까지 걸어가요. | 학교 | school | I walk to [school]. | trường học | Mình đi bộ đến [trường].
+ko | 병원 | 장소 | 병원에 가야 해요. | 병원 | hospital, clinic | I need to [see a doctor]. | bệnh viện, phòng khám | Mình cần đi [khám].
+ko | 약국 | 장소 | 근처에 약국이 있어요? | 약국 | pharmacy | Is there a [pharmacy] nearby? | hiệu thuốc | Gần đây có [hiệu thuốc] không?
+ko | 은행 | 장소 | 은행은 네 시에 닫아요. | 은행 | bank | The [bank] closes at four. | ngân hàng | [Ngân hàng] đóng cửa lúc bốn giờ.
+ko | 가게 | 장소 | 저 가게는 싸요. | 가게 | shop | That [shop] is cheap. | cửa hàng | [Cửa hàng] đó rẻ.
+ko | 식당 | 장소 | 맛있는 식당을 알아요. | 식당 | restaurant | I know a good [restaurant]. | quán ăn | Mình biết một [quán] ngon.
+ko | 화장실 | 장소 | 화장실이 어디예요? | 화장실 | restroom | Where is the [restroom]? | nhà vệ sinh | [Nhà vệ sinh] ở đâu?
+ko | 공항 | 여행·교통 | 공항까지 얼마나 걸려요? | 공항 | airport | How long does it take to the [airport]? | sân bay | Ra [sân bay] mất bao lâu?
+ko | 지하철 | 여행·교통 | 지하철로 가는 게 빨라요. | 지하철 | subway | It's faster by [subway]. | tàu điện ngầm | Đi [tàu điện ngầm] nhanh hơn.
+ko | 버스 | 여행·교통 | 버스가 안 와요. | 버스 | bus | The [bus] isn't coming. | xe buýt | [Xe buýt] chưa tới.
+ko | 택시 | 여행·교통 | 택시를 탈까요? | 택시 | taxi | Shall we take a [taxi]? | taxi | Mình đi [taxi] nhé?
+ko | 길 | 여행·교통 | 길을 잃었어요. | 길 | road, way | I'm [lost]. | đường | Mình bị [lạc đường].
+ko | 물 | 음식 | 물 한 잔 주세요. | 물 | water | A glass of [water], please. | nước | Cho tôi một ly [nước].
+ko | 밥 | 음식 | 밥 먹었어요? | 밥 | rice, meal | Have you [eaten]? | cơm, bữa ăn | Bạn [ăn cơm] chưa?
+ko | 커피 | 음식 | 커피 한 잔 해요. | 커피 | coffee | Let's have a [coffee]. | cà phê | Uống [cà phê] đi.
+ko | 고기 | 음식 | 고기를 안 먹어요. | 고기 | meat | I don't eat [meat]. | thịt | Mình không ăn [thịt].
+ko | 생선 | 음식 | 생선 요리를 좋아해요. | 생선 | fish | I like [fish] dishes. | cá | Mình thích món [cá].
+ko | 과일 | 음식 | 과일을 많이 먹어요. | 과일 | fruit | I eat a lot of [fruit]. | trái cây | Mình ăn nhiều [trái cây].
+ko | 메뉴 | 음식 | 메뉴 좀 주세요. | 메뉴 | menu | Can I have the [menu]? | thực đơn | Cho tôi xem [thực đơn].
+ko | 계산 | 쇼핑·돈 | 계산해 주세요. | 계산 | payment, bill | [Check], please. | tính tiền, thanh toán | [Tính tiền] giúp tôi.
+ko | 돈 | 쇼핑·돈 | 돈이 모자라요. | 돈 | money | I don't have enough [money]. | tiền | Mình không đủ [tiền].
+ko | 가격 | 쇼핑·돈 | 가격이 얼마예요? | 가격 | price | What's the [price]? | giá | [Giá] bao nhiêu?
+ko | 영수증 | 쇼핑·돈 | 영수증 드릴까요? | 영수증 | receipt | Would you like a [receipt]? | biên lai | Quý khách cần [biên lai] không?
+ko | 카드 | 쇼핑·돈 | 카드로 할게요. | 카드 | card | I'll pay by [card]. | thẻ | Tôi trả bằng [thẻ].
+ko | 옷 | 쇼핑·돈 | 옷을 사러 가요. | 옷 | clothes | I'm going to buy [clothes]. | quần áo | Mình định mua [quần áo].
+ko | 신발 | 쇼핑·돈 | 이 신발이 편해요. | 신발 | shoes | These [shoes] are comfortable. | giày | Đôi [giày] này êm.
+ko | 가방 | 쇼핑·돈 | 가방을 두고 왔어요. | 가방 | bag | I left my [bag] behind. | túi xách | Mình bỏ quên [túi].
+ko | 우산 | 쇼핑·돈 | 우산을 가져가세요. | 우산 | umbrella | Take an [umbrella]. | ô, dù | Mang [ô] theo đi.
+ko | 휴대폰 | 쇼핑·돈 | 휴대폰이 고장 났어요. | 휴대폰 | phone | My [phone] is broken. | điện thoại | [Điện thoại] mình hỏng rồi.
+ko | 사진 | 취미·일 | 사진 좀 찍어 주세요. | 사진 | photo | Could you take a [photo]? | ảnh | Chụp giúp tôi tấm [ảnh] được không?
+ko | 이름 | 사람 | 이름이 뭐예요? | 이름 | name | What's your [name]? | tên | [Tên] bạn là gì?
+ko | 친구 | 사람 | 친구를 만나요. | 친구 | friend | I'm meeting a [friend]. | bạn bè | Mình đi gặp [bạn].
+ko | 가족 | 사람 | 가족이 보고 싶어요. | 가족 | family | I miss my [family]. | gia đình | Mình nhớ [gia đình].
+ko | 부모님 | 사람 | 부모님은 부산에 계세요. | 부모님 | parents | My [parents] are in Busan. | bố mẹ | [Bố mẹ] mình ở Busan.
+ko | 아이 | 사람 | 아이가 자고 있어요. | 아이 | child | The [child] is sleeping. | đứa trẻ | [Em bé] đang ngủ.
+ko | 사람 | 사람 | 사람이 정말 많아요. | 사람 | person, people | There are so many [people]. | người | Đông [người] quá.
+ko | 선생님 | 사람 | 선생님께 물어볼게요. | 선생님 | teacher | I'll ask the [teacher]. | giáo viên | Mình sẽ hỏi [thầy cô].
+ko | 손님 | 사람 | 손님이 많아요. | 손님 | customer, guest | There are many [customers]. | khách | Có nhiều [khách].
+ko | 날씨 | 날씨·건강 | 날씨가 추워요. | 날씨 | weather | The [weather] is cold. | thời tiết | [Trời] lạnh.
+ko | 비 | 날씨·건강 | 밖에 비가 와요. | 비 | rain | It's [raining] outside. | mưa | Ngoài trời đang [mưa].
+ko | 눈 | 날씨·건강 | 첫눈이 왔어요. | 눈 | snow, eye | The first [snow] came. | tuyết, mắt | [Tuyết] đầu mùa đã rơi.
+ko | 머리 | 날씨·건강 | 머리가 아파요. | 머리 | head, hair | I have a [headache]. | đầu, tóc | Mình bị [đau đầu].
+ko | 배 | 날씨·건강 | 배가 고파요. | 배 | stomach | I'm [hungry]. | bụng | Mình [đói].
+ko | 목 | 날씨·건강 | 목이 말라요. | 목 | neck, throat | I'm [thirsty]. | cổ, họng | Mình [khát].
+ko | 감기 | 날씨·건강 | 감기에 걸렸어요. | 감기 | cold (illness) | I caught a [cold]. | cảm lạnh | Mình bị [cảm].
+ko | 약 | 날씨·건강 | 약을 먹었어요. | 약 | medicine | I took some [medicine]. | thuốc | Mình đã uống [thuốc].
+ko | 운동 | 날씨·건강 | 매일 운동해요. | 운동 | exercise | I [exercise] every day. | tập thể dục | Mình [tập thể dục] mỗi ngày.
+ko | 여행 | 여행·교통 | 여행 가고 싶어요. | 여행 | travel, trip | I want to go on a [trip]. | du lịch | Mình muốn đi [du lịch].
+ko | 휴가 | 여행·교통 | 다음 주에 휴가예요. | 휴가 | vacation | I'm on [vacation] next week. | kỳ nghỉ | Tuần sau mình [nghỉ phép].
+ko | 영화 | 취미·일 | 영화 볼래요? | 영화 | movie | Want to watch a [movie]? | phim | Xem [phim] không?
+ko | 음악 | 취미·일 | 음악을 자주 들어요. | 음악 | music | I often listen to [music]. | âm nhạc | Mình hay nghe [nhạc].
+ko | 책 | 취미·일 | 이 책은 재미있어요. | 책 | book | This [book] is fun. | sách | Cuốn [sách] này hay.
+ko | 공부 | 취미·일 | 한국어 공부를 해요. | 공부 | study | I [study] Korean. | học | Mình [học] tiếng Hàn.
+ko | 숙제 | 취미·일 | 숙제를 다 했어요. | 숙제 | homework | I finished my [homework]. | bài tập | Mình làm xong [bài tập].
+ko | 시험 | 취미·일 | 내일 시험이 있어요. | 시험 | exam | I have an [exam] tomorrow. | kỳ thi | Mai mình [thi].
+ko | 회의 | 취미·일 | 지금 회의 중이에요. | 회의 | meeting | I'm in a [meeting]. | cuộc họp | Mình đang [họp].
+ko | 월급 | 취미·일 | 오늘 월급을 받았어요. | 월급 | salary | I [got paid] today. | lương | Hôm nay mình [lãnh lương].
+ko | 야근 | 취미·일 | 오늘도 야근해요. | 야근 | overtime | I'm [working late] again. | làm đêm, tăng ca | Mình lại [tăng ca].
+ko | 가다 | 기본 동사·형용사 | 어디에 가요? | 가요 | to go | Where are you [going]? | đi | Bạn [đi] đâu đấy?
+ko | 오다 | 기본 동사·형용사 | 여기로 오세요. | 오세요 | to come | Please [come] here. | đến | [Đến] đây nhé.
+ko | 먹다 | 기본 동사·형용사 | 뭘 먹을까요? | 먹을까요 | to eat | What shall we [eat]? | ăn | Mình [ăn] gì đây?
+ko | 마시다 | 기본 동사·형용사 | 차를 마실래요. | 마실래요 | to drink | I'll [drink] tea. | uống | Mình [uống] trà.
+ko | 보다 | 기본 동사·형용사 | 나중에 봐요. | 봐요 | to see, watch | [See] you later. | xem, nhìn | [Gặp] lại sau nhé.
+ko | 듣다 | 기본 동사·형용사 | 다시 들어 보세요. | 들어 | to listen, hear | [Listen] again. | nghe | [Nghe] lại đi.
+ko | 말하다 | 기본 동사·형용사 | 천천히 말해 주세요. | 말해 | to speak | Please [speak] slowly. | nói | Xin [nói] chậm thôi.
+ko | 읽다 | 기본 동사·형용사 | 이 글을 읽어 보세요. | 읽어 | to read | Try [reading] this. | đọc | Thử [đọc] cái này.
+ko | 쓰다 | 기본 동사·형용사 | 여기에 이름을 쓰세요. | 쓰세요 | to write, use | [Write] your name here. | viết, dùng | [Viết] tên vào đây.
+ko | 사다 | 기본 동사·형용사 | 선물을 사고 싶어요. | 사고 | to buy | I want to [buy] a gift. | mua | Mình muốn [mua] quà.
+ko | 팔다 | 기본 동사·형용사 | 여기서 표를 팔아요. | 팔아요 | to sell | They [sell] tickets here. | bán | Ở đây [bán] vé.
+ko | 주다 | 기본 동사·형용사 | 이거 하나 주세요. | 주세요 | to give | One of these, [please]. | cho, đưa | [Cho] tôi một cái này.
+ko | 받다 | 기본 동사·형용사 | 전화를 안 받아요. | 받아요 | to receive | They're not [answering] the phone. | nhận | Họ không [bắt] máy.
+ko | 만나다 | 기본 동사·형용사 | 몇 시에 만날까요? | 만날까요 | to meet | What time shall we [meet]? | gặp | Mấy giờ mình [gặp]?
+ko | 기다리다 | 기본 동사·형용사 | 잠깐만 기다리세요. | 기다리세요 | to wait | Please [wait] a moment. | đợi | Xin [đợi] một chút.
+ko | 찾다 | 기본 동사·형용사 | 지갑을 찾고 있어요. | 찾고 | to look for | I'm [looking for] my wallet. | tìm | Mình đang [tìm] ví.
+ko | 알다 | 기본 동사·형용사 | 그 사람을 알아요? | 알아요 | to know | Do you [know] that person? | biết | Bạn có [biết] người đó không?
+ko | 모르다 | 기본 동사·형용사 | 잘 모르겠어요. | 모르겠어요 | to not know | I'm [not sure]. | không biết | Mình [không rõ].
+ko | 좋아하다 | 기본 동사·형용사 | 매운 음식을 좋아해요. | 좋아해요 | to like | I [like] spicy food. | thích | Mình [thích] đồ cay.
+ko | 싫어하다 | 기본 동사·형용사 | 비 오는 날을 싫어해요. | 싫어해요 | to dislike | I [dislike] rainy days. | ghét | Mình [ghét] ngày mưa.
+ko | 자다 | 기본 동사·형용사 | 보통 열한 시에 자요. | 자요 | to sleep | I usually [sleep] at eleven. | ngủ | Mình thường [ngủ] lúc mười một giờ.
+ko | 일어나다 | 기본 동사·형용사 | 일곱 시에 일어나요. | 일어나요 | to get up | I [get up] at seven. | thức dậy | Mình [dậy] lúc bảy giờ.
+ko | 크다 | 기본 동사·형용사 | 이 옷은 너무 커요. | 커요 | to be big | These clothes are too [big]. | to, lớn | Áo này [rộng] quá.
+ko | 작다 | 기본 동사·형용사 | 방이 조금 작아요. | 작아요 | to be small | The room is a bit [small]. | nhỏ | Phòng hơi [nhỏ].
+ko | 비싸다 | 기본 동사·형용사 | 너무 비싸요. | 비싸요 | to be expensive | It's too [expensive]. | đắt | [Đắt] quá.
+ko | 싸다 | 기본 동사·형용사 | 생각보다 싸요. | 싸요 | to be cheap | It's [cheaper] than I thought. | rẻ | [Rẻ] hơn mình tưởng.
+ko | 바쁘다 | 기본 동사·형용사 | 요즘 많이 바빠요. | 바빠요 | to be busy | I'm very [busy] these days. | bận | Dạo này mình [bận] lắm.
+ko | 피곤하다 | 기본 동사·형용사 | 오늘은 정말 피곤해요. | 피곤해요 | to be tired | I'm really [tired] today. | mệt | Hôm nay mình [mệt] thật.
+ko | 재미있다 | 기본 동사·형용사 | 그 영화는 정말 재미있어요. | 재미있어요 | to be fun | That movie is really [fun]. | thú vị, vui | Phim đó [hay] thật.
+ko | 괜찮다 | 기본 동사·형용사 | 저는 괜찮아요. | 괜찮아요 | to be okay | I'm [okay]. | ổn, không sao | Mình [ổn].
+ko | 이웃 |  | 우리 이웃은 아주 친절해요. | 이웃 | neighbor | Our [neighbor] is very kind.
+ko | 상사 |  | 제 상사는 아주 바빠요. | 상사 | boss | My [boss] is very busy.
+ko | 주인 |  | 가게 주인은 친절해요. | 주인 | owner | The store [owner] is kind.
+ko | 경험 |  | 저는 해외에서 일한 경험이 있어요. | 경험 | experience | I have [experience] working abroad.
+ko | 기회 |  | 이번이 좋은 기회예요. | 기회 | chance, opportunity | This is a good [chance].
+ko | 이유 |  | 늦은 이유를 말해 주세요. | 이유 | reason | Please tell me the [reason] you were late.
+ko | 결과 |  | 시험 결과가 나왔어요. | 결과 | result | The test [results] are out.
+ko | 계획 |  | 여름 휴가 계획이 있어요. | 계획 | plan | I have a [plan] for the summer vacation.
+ko | 주사 |  | 병원에서 주사를 맞았어요. | 주사 | injection, shot | I got a [shot] at the hospital.
+ko | 목소리 |  | 그녀는 목소리가 예뻐요. | 목소리 | voice | She has a beautiful [voice].
+ko | 얼굴 |  | 오늘은 얼굴이 좋아 보여요. | 얼굴 | face | Your [face] looks good today.
+ko | 손 |  | 손을 깨끗이 씻으세요. | 손 | hand | Please wash your [hands].
+ko | 귀 |  | 귀가 아파요. | 귀 | ear | My [ears] hurt.
+ko | 입 |  | 입을 크게 벌려 보세요. | 입 | mouth | Open your [mouth] wide.
+ko | 다리 |  | 다리가 아파요. | 다리 | leg | My [legs] hurt.
+ko | 방 |  | 제 방은 아주 작아요. | 방 | room | My [room] is very small.
+ko | 창문 |  | 창문을 열어도 돼요? | 창문 | window | Can I open the [window]?
+ko | 문 |  | 문이 잠겨 있어요. | 문 | door | The [door] is locked.
+ko | 계단 |  | 계단이 아주 가팔라요. | 계단 | stairs | The [stairs] are very steep.
+ko | 엘리베이터 |  | 엘리베이터가 고장 났어요. | 엘리베이터 | elevator | The [elevator] is broken.
+ko | 지갑 |  | 지갑을 두고 왔어요. | 지갑 | wallet | I left my [wallet] at home.
+ko | 시계 |  | 이 시계는 선물 받았어요. | 시계 | watch, clock | I got this [watch] as a gift.
+ko | 안경 |  | 안경을 쓰고 있어요. | 안경 | glasses | I'm wearing [glasses].
+ko | 침대 |  | 침대가 아주 편해요. | 침대 | bed | The [bed] is very comfortable.
+ko | 의자 |  | 이 의자에 앉으세요. | 의자 | chair | Please sit in this [chair].
+ko | 테이블 |  | 테이블을 예약했어요. | 테이블 | table | I booked a [table].
+ko | 신문 |  | 아버지는 매일 신문을 읽어요. | 신문 | newspaper | My father reads the [newspaper] every day.
+ko | 편지 |  | 할머니께 편지를 썼어요. | 편지 | letter | I wrote a [letter] to my grandmother.
+ko | 소식 |  | 좋은 소식이 있어요. | 소식 | news | I have good [news].
+ko | 나라 |  | 저는 다른 나라에 가 보고 싶어요. | 나라 | country | I want to visit another [country].
+ko | 마을 |  | 저는 작은 마을에서 자랐어요. | 마을 | village | I grew up in a small [village].
+ko | 공원 |  | 주말에 공원에서 산책해요. | 공원 | park | I take a walk in the [park] on weekends.
+ko | 바다 |  | 여름에는 바다에 가요. | 바다 | sea | We go to the [sea] in summer.
+ko | 산 |  | 우리는 산에 올라갔어요. | 산 | mountain | We climbed the [mountain].
+ko | 꽃 |  | 이 꽃은 향기가 좋아요. | 꽃 | flower | This [flower] smells nice.
+ko | 나무 |  | 집 앞에 큰 나무가 있어요. | 나무 | tree | There is a big [tree] in front of my house.
+ko | 하늘 |  | 오늘은 하늘이 맑아요. | 하늘 | sky | The [sky] is clear today.
+ko | 바람 |  | 오늘은 바람이 세게 불어요. | 바람 | wind | The [wind] is blowing hard today.
+ko | 겨울 |  | 저는 겨울을 좋아해요. | 겨울 | winter | I like [winter].
+ko | 여름 |  | 여름에는 정말 더워요. | 여름 | summer | It is really hot in [summer].
+ko | 걷다 |  | 저는 매일 한 시간 걸어요. | 걸어요 | to walk | I [walk] for an hour every day.
+ko | 달리다 |  | 그는 공원에서 달려요. | 달려요 | to run | He [runs] in the park.
+ko | 앉다 |  | 여기에 앉으세요. | 앉으세요 | to sit | Please [sit] here.
+ko | 서다 |  | 버스가 정류장에 섰어요. | 섰어요 | to stop | The bus [stopped] at the bus stop.
+ko | 들어가다 |  | 방에 들어가세요. | 들어가세요 | to enter | Please [enter] the room.
+ko | 나가다 |  | 저는 지금 밖에 나가요. | 나가요 | to go out | I'm [going out] now.
+ko | 올라가다 |  | 계단으로 올라가세요. | 올라가세요 | to go up | Please [go up] the stairs.
+ko | 내려가다 |  | 천천히 내려가세요. | 내려가세요 | to go down | Please [go down] slowly.
+ko | 타다 |  | 저는 버스를 타요. | 타요 | to ride, to take | I [take] the bus.
+ko | 내리다 |  | 다음 역에서 내려요. | 내려요 | to get off | I [get off] at the next station.
+ko | 갈아타다 |  | 서울역에서 갈아타세요. | 갈아타세요 | to transfer | Please [transfer] at Seoul Station.
+ko | 걸다 |  | 벽에 그림을 걸었어요. | 걸었어요 | to hang | I [hung] a picture on the wall.
+ko | 씻다 |  | 밥 먹기 전에 손을 씻어요. | 씻어요 | to wash | I [wash] my hands before eating.
+ko | 입다 |  | 오늘은 코트를 입어요. | 입어요 | to wear | I [wear] a coat today.
+ko | 벗다 |  | 신발을 벗어 주세요. | 벗어 | to take off | Please [take off] your shoes.
+ko | 적다 |  | 이름을 여기에 적어 주세요. | 적어 | to write down | Please [write] your name here.
+ko | 그리다 |  | 그는 그림을 그려요. | 그려요 | to draw | He [draws] pictures.
+ko | 부르다 |  | 그녀는 노래를 불러요. | 불러요 | to sing, to call | She [sings] a song.
+ko | 춤추다 |  | 우리는 같이 춤춰요. | 춤춰요 | to dance | We [dance] together.
+ko | 웃다 |  | 그는 자주 웃어요. | 웃어요 | to laugh | He [laughs] often.
+ko | 울다 |  | 아기가 울어요. | 울어요 | to cry | The baby is [crying].
+ko | 놀다 |  | 아이들이 밖에서 놀아요. | 놀아요 | to play | The children are [playing] outside.
+ko | 쉬다 |  | 오늘은 집에서 쉬고 싶어요. | 쉬고 | to rest | I want to [rest] at home today.
+ko | 운전하다 |  | 저는 매일 차를 운전해요. | 운전해요 | to drive | I [drive] a car every day.
+ko | 요리하다 |  | 저는 저녁을 요리해요. | 요리해요 | to cook | I [cook] dinner.
+ko | 청소하다 |  | 주말에 방을 청소해요. | 청소해요 | to clean | I [clean] my room on weekends.
+ko | 보내다 |  | 친구에게 메시지를 보냈어요. | 보냈어요 | to send | I [sent] a message to my friend.
+ko | 가져오다 |  | 물을 좀 가져와 주세요. | 가져와 | to bring | Please [bring] me some water.
+ko | 바꾸다 |  | 계획을 바꿨어요. | 바꿨어요 | to change | I [changed] my plan.
+ko | 고르다 |  | 마음에 드는 것을 골라요. | 골라요 | to choose | I [choose] the one I like.
+ko | 만들다 |  | 저는 케이크를 만들어요. | 만들어요 | to make | I [make] a cake.
+ko | 고치다 |  | 시계를 고쳤어요. | 고쳤어요 | to fix | I [fixed] the watch.
+ko | 놓다 |  | 가방을 여기에 놓으세요. | 놓으세요 | to put | Please [put] the bag here.
+ko | 들다 |  | 이 상자를 들어 주세요. | 들어 | to carry, to hold | Please [carry] this box.
+ko | 던지다 |  | 공을 던져요. | 던져요 | to throw | I [throw] the ball.
+ko | 잡다 |  | 제 손을 잡으세요. | 잡으세요 | to hold, to catch | Please [hold] my hand.
+ko | 밀다 |  | 문을 미세요. | 미세요 | to push | Please [push] the door.
+ko | 당기다 |  | 문을 당기세요. | 당기세요 | to pull | Please [pull] the door.
+ko | 믿다 |  | 저는 그 말을 믿어요. | 믿어요 | to believe | I [believe] that.
+ko | 걱정하다 |  | 너무 걱정하지 마세요. | 걱정하지 | to worry | Please don't [worry] too much.
+ko | 사랑하다 |  | 저는 가족을 사랑해요. | 사랑해요 | to love | I [love] my family.
+ko | 결혼하다 |  | 그들은 내년에 결혼해요. | 결혼해요 | to marry | They will [marry] next year.
+ko | 태어나다 |  | 저는 부산에서 태어났어요. | 태어났어요 | to be born | I was [born] in Busan.
+ko | 살다 |  | 저는 서울에 살아요. | 살아요 | to live | I [live] in Seoul.
+ko | 보여 주다 |  | 사진을 보여 주세요. | 보여 | to show | Please [show] me the photo.
+ko | 무겁다 |  | 이 가방은 너무 무거워요. | 무거워요 | to be heavy | This bag is too [heavy].
+ko | 가볍다 |  | 이 노트북은 아주 가벼워요. | 가벼워요 | to be light | This laptop is very [light].
+ko | 빠르다 |  | 이 기차는 빨라요. | 빨라요 | to be fast | This train is [fast].
+ko | 느리다 |  | 인터넷이 너무 느려요. | 느려요 | to be slow | The internet is too [slow].
+ko | 덥다 |  | 오늘은 정말 더워요. | 더워요 | to be hot | It is really [hot] today.
+ko | 춥다 |  | 밖은 아주 추워요. | 추워요 | to be cold | It is very [cold] outside.
+ko | 시원하다 |  | 바람이 시원해요. | 시원해요 | to be cool | The wind is [cool].
+ko | 따뜻하다 |  | 이 방은 따뜻해요. | 따뜻해요 | to be warm | This room is [warm].
+ko | 깨끗하다 |  | 방이 아주 깨끗해요. | 깨끗해요 | to be clean | The room is very [tidy].
+ko | 더럽다 |  | 손이 더러워요. | 더러워요 | to be dirty | My hands are [dirty].
+ko | 위험하다 |  | 이 길은 위험해요. | 위험해요 | to be dangerous | This road is [dangerous].
+ko | 안전하다 |  | 이 동네는 안전해요. | 안전해요 | to be safe | This neighborhood is [safe].
+ko | 시끄럽다 |  | 밖이 너무 시끄러워요. | 시끄러워요 | to be noisy | It is too [noisy] outside.
+ko | 똑똑하다 |  | 그 아이는 아주 똑똑해요. | 똑똑해요 | to be smart | That child is very [smart].
+ko | 친절하다 |  | 점원이 아주 친절해요. | 친절해요 | to be kind | The clerk is very [kind].

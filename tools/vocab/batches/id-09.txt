@@ -1,0 +1,224 @@
+@ id-bipa | nama | 사람
+ex | Siapa [nama] Anda?
+en | name | What is your [name]?
+ko | 이름 | [성함]이 어떻게 되세요?
+ja | 名前 | お[名前]は何ですか。
+zh | 名字 | 你叫什么[名字]？
+es | nombre | ¿Cuál es su [nombre]?
+vi | tên | Bạn [tên] là gì?
+
+@ id-bipa | alamat | 장소
+ex | Tolong tulis [alamat] rumah Anda.
+en | address | Please write down your home [address].
+ko | 주소 | 집 [주소]를 적어 주세요.
+ja | 住所 | ご自宅の[住所]を書いてください。
+zh | 地址 | 请写下你的家庭[地址]。
+es | dirección, domicilio | Escriba su [dirección], por favor.
+vi | địa chỉ | Bạn ghi [địa chỉ] nhà nhé.
+
+@ id-bipa | umur | 사람
+ex | [Umur] saya dua puluh tahun.
+en | age | My [age] is twenty.
+ko | 나이 | 제 [나이]는 스무 살이에요.
+ja | 年齢 | 私の[年]は二十歳です。
+zh | 年龄 | 我的[年龄]是二十岁。
+es | edad | Tengo veinte años de [edad].
+vi | tuổi | Mình hai mươi [tuổi].
+
+@ id-bipa | orang | 사람
+ex | Ada tiga [orang] di kamar.
+en | person, people | There are three [people] in the room.
+ko | 사람 | 방에 [사람] 세 명이 있어요.
+ja | 人 | 部屋に[人]が三人います。
+zh | 人 | 房间里有三个[人]。
+es | persona | Hay tres [personas] en la habitación.
+vi | người | Có ba [người] trong phòng.
+
+@ id-bipa | ayah | 사람
+ex | [Ayah] saya seorang dokter.
+en | father | My [father] is a doctor.
+ko | 아버지 | 우리 [아버지]는 의사예요.
+ja | 父 | 私の[父]は医者です。
+zh | 爸爸 | 我[爸爸]是医生。
+es | padre | Mi [padre] es médico.
+vi | bố | [Bố] mình là bác sĩ.
+
+@ id-bipa | ibu | 사람
+ex | [Ibu] sedang memasak di dapur.
+en | mother | [Mom] is cooking in the kitchen.
+ko | 어머니 | [어머니]는 부엌에서 요리하고 계세요.
+ja | 母 | [母]は台所で料理しています。
+zh | 妈妈 | [妈妈]在厨房做饭。
+es | madre | [Mamá] está cocinando en la cocina.
+vi | mẹ | [Mẹ] đang nấu ăn trong bếp.
+
+@ id-bipa | kakak | 사람
+ex | [Kakak] saya bekerja di Jakarta.
+en | older sibling | My [older sister] works in Jakarta.
+ko | 형, 언니, 오빠, 누나 | 우리 [언니]는 자카르타에서 일해요.
+ja | 兄, 姉 | [姉]はジャカルタで働いています。
+zh | 哥哥, 姐姐 | 我[姐姐]在雅加达工作。
+es | hermano mayor | Mi [hermana mayor] trabaja en Yakarta.
+vi | anh, chị | [Chị] mình làm việc ở Jakarta.
+
+@ id-bipa | adik | 사람
+ex | [Adik] saya masih kecil.
+en | younger sibling | My [little brother] is still young.
+ko | 동생 | 제 [동생]은 아직 어려요.
+ja | 弟, 妹 | [弟]はまだ小さいです。
+zh | 弟弟, 妹妹 | 我[弟弟]还小。
+es | hermano menor | Mi [hermanito] todavía es pequeño.
+vi | em | [Em] mình còn nhỏ.
+
+@ id-bipa | anak | 사람
+ex | Mereka punya dua [anak].
+en | child | They have two [children].
+ko | 아이, 자녀 | 그 집에는 [아이]가 둘 있어요.
+ja | 子ども | あの夫婦には[子ども]が二人います。
+zh | 孩子 | 他们有两个[孩子]。
+es | hijo, niño | Tienen dos [hijos].
+vi | con, trẻ em | Họ có hai [con].
+
+@ id-bipa | suami | 사람
+ex | [Suami] saya orang Indonesia.
+en | husband | My [husband] is Indonesian.
+ko | 남편 | 제 [남편]은 인도네시아 사람이에요.
+ja | 夫 | 私の[夫]はインドネシア人です。
+zh | 丈夫 | 我[丈夫]是印尼人。
+es | marido | Mi [marido] es indonesio.
+vi | chồng | [Chồng] mình là người Indonesia.
+
+@ id-bipa | istri | 사람
+ex | [Istri] saya seorang perawat.
+en | wife | My [wife] is a nurse.
+ko | 아내 | 제 [아내]는 간호사예요.
+ja | 妻 | 私の[妻]は看護師です。
+zh | 妻子 | 我[妻子]是护士。
+es | esposa | Mi [esposa] es enfermera.
+vi | vợ | [Vợ] mình là y tá.
+
+@ id-bipa | nenek | 사람
+ex | [Nenek] tinggal di desa.
+en | grandmother | My [grandmother] lives in the village.
+ko | 할머니 | [할머니]는 시골에 사세요.
+ja | 祖母 | [祖母]は村に住んでいます。
+zh | 奶奶, 外婆 | [奶奶]住在乡下。
+es | abuela | Mi [abuela] vive en el pueblo.
+vi | bà | [Bà] mình sống ở quê.
+
+@ id-bipa | kakek | 사람
+ex | [Kakek] suka membaca koran.
+en | grandfather | [Grandpa] likes reading the newspaper.
+ko | 할아버지 | [할아버지]는 신문 읽는 걸 좋아하세요.
+ja | 祖父 | [祖父]は新聞を読むのが好きです。
+zh | 爷爷, 外公 | [爷爷]喜欢看报纸。
+es | abuelo | Al [abuelo] le gusta leer el periódico.
+vi | ông | [Ông] thích đọc báo.
+
+@ id-bipa | terima kasih | 자주 쓰는 표현
+ex | [Terima kasih] atas bantuan Anda.
+en | thank you | [Thank you] for your help.
+ko | 감사합니다 | 도와주셔서 [감사합니다].
+ja | ありがとう | 手伝ってくれて[ありがとうございます]。
+zh | 谢谢 | [谢谢]您的帮助。
+es | gracias | [Gracias] por su ayuda.
+vi | cảm ơn | [Cảm ơn] bạn đã giúp.
+
+@ id-bipa | maaf | 자주 쓰는 표현
+ex | [Maaf], saya datang terlambat.
+en | sorry | [Sorry] I'm late.
+ko | 죄송합니다 | 늦어서 [죄송합니다].
+ja | すみません | 遅れて[すみません]。
+zh | 对不起 | [对不起]，我来晚了。
+es | perdón | [Perdón] por llegar tarde.
+vi | xin lỗi | [Xin lỗi], mình đến muộn.
+
+@ id-bipa | permisi | 자주 쓰는 표현
+ex | [Permisi], boleh saya lewat?
+en | excuse me | [Excuse me], may I get by?
+ko | 실례합니다 | [실례합니다], 좀 지나가도 될까요?
+ja | 失礼します | [失礼します]、通ってもいいですか。
+zh | 不好意思, 借过 | [不好意思]，我可以过一下吗？
+es | con permiso | [Con permiso], ¿puedo pasar?
+vi | xin phép | [Xin phép], cho mình đi qua được không?
+
+@ id-bipa | sama-sama | 자주 쓰는 표현
+ex | [Sama-sama], senang bisa membantu.
+en | you're welcome | [You're welcome], I'm glad I could help.
+ko | 천만에요 | [천만에요], 도움이 돼서 기뻐요.
+ja | どういたしまして | [どういたしまして]、お役に立ててよかったです。
+zh | 不客气 | [不客气]，很高兴能帮上忙。
+es | de nada | [De nada], me alegra haber ayudado.
+vi | không có gì | [Không có gì], giúp được là mình vui rồi.
+
+@ id-bipa | siapa | 자주 쓰는 표현
+ex | [Siapa] orang itu?
+en | who | [Who] is that person?
+ko | 누구 | 저 사람은 [누구]예요?
+ja | 誰 | あの人は[誰]ですか。
+zh | 谁 | 那个人是[谁]？
+es | quién | ¿[Quién] es esa persona?
+vi | ai | Người đó là [ai]?
+
+@ id-bipa | apa | 자주 쓰는 표현
+ex | [Apa] ini?
+en | what | [What] is this?
+ko | 무엇 | 이게 [뭐]예요?
+ja | 何 | これは[何]ですか。
+zh | 什么 | 这是[什么]？
+es | qué | ¿[Qué] es esto?
+vi | cái gì | Đây là [cái gì]?
+
+@ id-bipa | berapa | 쇼핑·돈
+ex | [Berapa] harga baju ini?
+en | how much, how many | [How much] is this shirt?
+ko | 얼마, 몇 | 이 옷은 [얼마]예요?
+ja | いくら, いくつ | この服は[いくら]ですか。
+zh | 多少 | 这件衣服[多少]钱？
+es | cuánto | ¿[Cuánto] cuesta esta camisa?
+vi | bao nhiêu | Cái áo này giá [bao nhiêu]?
+
+@ id-bipa | kapan | 시간·약속
+ex | [Kapan] kamu datang?
+en | when | [When] are you coming?
+ko | 언제 | [언제] 올 거예요?
+ja | いつ | [いつ]来ますか。
+zh | 什么时候 | 你[什么时候]来？
+es | cuándo | ¿[Cuándo] vienes?
+vi | khi nào | [Khi nào] bạn đến?
+
+@ id-bipa | mengapa | 자주 쓰는 표현
+ex | [Mengapa] kamu belajar bahasa Indonesia?
+en | why | [Why] are you learning Indonesian?
+ko | 왜 | [왜] 인도네시아어를 배워요?
+ja | なぜ | [どうして]インドネシア語を勉強していますか。
+zh | 为什么 | 你[为什么]学印尼语？
+es | por qué | ¿[Por qué] estudias indonesio?
+vi | tại sao | [Tại sao] bạn học tiếng Indonesia?
+
+@ id-bipa | bagaimana | 자주 쓰는 표현
+ex | [Bagaimana] kabar Anda?
+en | how | [How] have you been?
+ko | 어떻게 | 요즘 [어떻게] 지내세요?
+ja | どう, いかが | 最近は[いかが]お過ごしですか。
+zh | 怎么样 | 您最近[怎么样]？
+es | cómo | ¿[Cómo] está usted?
+vi | thế nào | Dạo này bạn [thế nào]?
+
+@ id-bipa | perkenalkan | 사람
+ex | [Perkenalkan], saya Minji dari Korea.
+en | let me introduce myself | [Let me introduce myself]: I'm Minji from Korea.
+ko | 소개합니다 | [소개할게요], 저는 한국에서 온 민지예요.
+ja | 紹介します | [紹介します]ね、私は韓国から来たミンジです。
+zh | 介绍一下 | [自我介绍一下]，我是来自韩国的敏智。
+es | permítame presentarme | [Me presento]: soy Minji, de Corea.
+vi | xin giới thiệu | [Xin giới thiệu], mình là Minji đến từ Hàn Quốc.
+
+@ id-bipa | mahasiswa | 회사·공부
+ex | Saya [mahasiswa] di universitas ini.
+en | college student | I'm a [college student] at this university.
+ko | 대학생 | 저는 이 학교에 다니는 [대학생]이에요.
+ja | 大学生 | 私はこの大学に通う[大学生]です。
+zh | 大学生 | 我是这所学校的[大学生]。
+es | estudiante universitario | Soy [estudiante universitario] en este campus.
+vi | sinh viên | Mình là [sinh viên] trường này.

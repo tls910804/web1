@@ -1,0 +1,224 @@
+@ zh-hsk3 | 节目 | 취미·일
+ex | 这个电视[节目]很有意思。
+en | program, show | This TV [show] is fun.
+ko | 프로그램 | 이 텔레비전 [프로그램]은 재미있어요.
+ja | 番組 | このテレビ[番組]は面白いです。
+es | programa | Este [programa] de televisión es muy divertido.
+id | acara TV | [Acara] TV ini menarik.
+vi | chương trình | [Chương trình] TV này hay lắm.
+
+@ zh-hsk3 | 节日 | 일상·약속
+ex | 春节是中国最大的[节日]。
+en | holiday, festival | Spring Festival is China's biggest [holiday].
+ko | 명절 | 춘절은 중국에서 가장 큰 [명절]이에요.
+ja | 祝日, 祭日 | 春節は中国最大の[祝日]です。
+es | fiesta, festividad | El Año Nuevo es la mayor [fiesta] de China.
+id | hari raya | Imlek adalah [hari raya] terbesar di Tiongkok.
+vi | ngày lễ | Tết là [ngày lễ] lớn nhất ở Trung Quốc.
+
+@ zh-hsk3 | 解决 | 회사·공부
+ex | 这个问题已经[解决]了。
+en | to solve | That problem has been [solved].
+ko | 해결하다 | 그 문제는 이미 [해결했어요].
+ja | 解決する | その問題はもう[解決し]ました。
+es | resolver | Ese problema ya está [resuelto].
+id | menyelesaikan masalah | Masalah itu sudah [beres].
+vi | giải quyết | Vấn đề đó [giải quyết] xong rồi.
+
+@ zh-hsk3 | 借 | 일상·약속
+ex | 我想跟你[借]一本书。
+en | to borrow | I'd like to [borrow] a book from you.
+ko | 빌리다 | 책 한 권 [빌리고] 싶어요.
+ja | 借りる | 本を一冊[借り]たいです。
+es | pedir prestado | Quiero [pedirte prestado] un libro.
+id | meminjam | Saya mau [pinjam] sebuah buku.
+vi | mượn | Mình muốn [mượn] bạn một quyển sách.
+
+@ zh-hsk3 | 经常 | 시간·약속
+ex | 他[经常]去图书馆看书。
+en | often | He [often] reads at the library.
+ko | 자주 | 그는 [자주] 도서관에 가서 책을 읽어요.
+ja | よく, しょっちゅう | 彼は[よく]図書館で本を読みます。
+es | a menudo | Él va [a menudo] a la biblioteca a leer.
+id | sering | Dia [sering] membaca di perpustakaan.
+vi | thường xuyên | Anh ấy [hay] đến thư viện đọc sách.
+
+@ zh-hsk3 | 经过 | 여행·교통
+ex | 这路车[经过]火车站吗？
+en | to pass by | Does this bus [pass] the train station?
+ko | 지나가다, 거치다 | 이 버스는 기차역을 [지나가요]?
+ja | 通る, 経由する | このバスは駅を[通り]ますか。
+es | pasar por | ¿Este autobús [pasa por] la estación?
+id | melewati | Apakah bus ini [lewat] stasiun?
+vi | đi ngang qua | Xe này có [đi qua] ga không?
+
+@ zh-hsk3 | 经理 | 회사·공부
+ex | 王[经理]正在开会。
+en | manager | [Manager] Wang is in a meeting.
+ko | 매니저, 팀장 | 왕 [팀장님]은 회의 중이에요.
+ja | マネージャー, 部長 | 王[部長]は会議中です。
+es | gerente | El [gerente] Wang está reunido.
+id | manajer | [Manajer] Wang sedang rapat.
+vi | giám đốc, quản lý | [Giám đốc] Vương đang họp.
+
+@ zh-hsk3 | 久 | 시간·약속
+ex | 让你等[久]了。
+en | long (time) | Sorry to keep you waiting so [long].
+ko | 오래 | [오래] 기다리게 했네요.
+ja | 長い間 | [長く]お待たせしました。
+es | mucho tiempo | Te he hecho esperar [mucho].
+id | lama | Maaf membuatmu menunggu [lama].
+vi | lâu | Để bạn đợi [lâu] rồi.
+
+@ zh-hsk3 | 句子 | 회사·공부
+ex | 请用这个词写一个[句子]。
+en | sentence | Please write a [sentence] with this word.
+ko | 문장 | 이 단어로 [문장]을 하나 써 보세요.
+ja | 文 | この単語を使って[文]を作ってください。
+es | frase, oración | Escriba una [frase] con esta palabra.
+id | kalimat | Buatlah satu [kalimat] dengan kata ini.
+vi | câu | Hãy đặt một [câu] với từ này.
+
+@ zh-hsk3 | 决定 | 감정·생각
+ex | 我[决定]明年去留学。
+en | to decide | I've [decided] to study abroad next year.
+ko | 결정하다, 결심하다 | 내년에 유학 가기로 [결정했어요].
+ja | 決める | 来年留学することに[決め]ました。
+es | decidir | He [decidido] estudiar fuera el año que viene.
+id | memutuskan | Saya [memutuskan] kuliah di luar negeri tahun depan.
+vi | quyết định | Mình [quyết định] sang năm đi du học.
+
+@ zh-hsk3 | 可爱 | 사람
+ex | 你家小狗太[可爱]了。
+en | cute | Your puppy is so [cute].
+ko | 귀엽다 | 너희 집 강아지 너무 [귀여워요].
+ja | かわいい | お宅の子犬はとても[かわいい]ですね。
+es | mono, adorable | Tu perrito es muy [mono].
+id | lucu, imut | Anak anjingmu [imut] sekali.
+vi | dễ thương | Cún nhà bạn [dễ thương] quá.
+
+@ zh-hsk3 | 渴 | 음식
+ex | 天太热了，我很[渴]。
+en | thirsty | It's so hot, I'm really [thirsty].
+ko | 목마르다 | 날이 너무 더워서 [목말라요].
+ja | のどが渇いた | 暑くて[のどが渇き]ました。
+es | tener sed | Con este calor tengo mucha [sed].
+id | haus | Panas sekali, saya [haus].
+vi | khát | Trời nóng quá, mình [khát].
+
+@ zh-hsk3 | 客人 | 사람
+ex | 今天家里要来[客人]。
+en | guest | We're having [guests] today.
+ko | 손님 | 오늘 집에 [손님]이 와요.
+ja | お客様 | 今日は家に[お客さん]が来ます。
+es | invitado | Hoy vienen [invitados] a casa.
+id | tamu | Hari ini ada [tamu] ke rumah.
+vi | khách đến nhà | Hôm nay nhà có [khách].
+
+@ zh-hsk3 | 空调 | 날씨·건강
+ex | 太热了，开一下[空调]吧。
+en | air conditioner | It's too hot, turn on the [AC].
+ko | 에어컨 | 너무 더워요. [에어컨] 좀 켜요.
+ja | エアコン | 暑いので[エアコン]をつけましょう。
+es | aire acondicionado | Qué calor, pon el [aire acondicionado].
+id | AC | Panas sekali, nyalakan [AC].
+vi | máy lạnh | Nóng quá, bật [điều hòa] đi.
+
+@ zh-hsk3 | 裤子 | 쇼핑·돈
+ex | 这条[裤子]可以试一下吗？
+en | pants | Can I try on these [pants]?
+ko | 바지 | 이 [바지] 입어 봐도 돼요?
+ja | ズボン | この[ズボン]を試着してもいいですか。
+es | pantalones | ¿Me puedo probar estos [pantalones]?
+id | celana | Boleh saya coba [celana] ini?
+vi | cái quần | Mình thử [quần] này được không?
+
+@ zh-hsk3 | 筷子 | 음식
+ex | 你会用[筷子]吗？
+en | chopsticks | Can you use [chopsticks]?
+ko | 젓가락 | [젓가락] 쓸 줄 알아요?
+ja | お箸 | [お箸]は使えますか。
+es | palillos | ¿Sabes usar los [palillos]?
+id | sumpit | Kamu bisa pakai [sumpit]?
+vi | đũa | Bạn biết dùng [đũa] không?
+
+@ zh-hsk3 | 蓝 | 기본 동사·형용사
+ex | 今天的天很[蓝]。
+en | blue | The sky is so [blue] today.
+ko | 파랗다 | 오늘 하늘이 아주 [파래요].
+ja | 青い | 今日の空はとても[青いです]。
+es | azul | Hoy el cielo está muy [azul].
+id | biru | Langit hari ini sangat [biru].
+vi | xanh dương | Hôm nay trời [xanh] quá.
+
+@ zh-hsk3 | 历史 | 회사·공부
+ex | 这座城市的[历史]很长。
+en | history | This city has a long [history].
+ko | 역사 | 이 도시는 [역사]가 길어요.
+ja | 歴史 | この町は[歴史]が長いです。
+es | historia (pasado) | Esta ciudad tiene una larga [historia].
+id | sejarah | Kota ini punya [sejarah] panjang.
+vi | lịch sử | Thành phố này có [lịch sử] lâu đời.
+
+@ zh-hsk3 | 练习 | 회사·공부
+ex | 你应该多[练习]口语。
+en | to practice | You should [practice] speaking more.
+ko | 연습하다 | 말하기를 더 많이 [연습해야] 해요.
+ja | 練習する | 会話をもっと[練習し]たほうがいいです。
+es | practicar | Deberías [practicar] más el habla.
+id | berlatih | Kamu harus sering [latihan] bicara.
+vi | luyện tập | Bạn nên [luyện] nói nhiều hơn.
+
+@ zh-hsk3 | 聊天 | 취미·일
+ex | 我们喝着茶[聊天]。
+en | to chat | We [chat] over tea.
+ko | 수다 떨다, 이야기 나누다 | 우리는 차를 마시며 [수다를 떨어요].
+ja | おしゃべりする | お茶を飲みながら[おしゃべりし]ます。
+es | charlar | [Charlamos] tomando té.
+id | mengobrol | Kami [mengobrol] sambil minum teh.
+vi | trò chuyện | Chúng mình vừa uống trà vừa [trò chuyện].
+
+@ zh-hsk3 | 了解 | 감정·생각
+ex | 我想多[了解]中国文化。
+en | to learn about, understand | I want to [learn] more about Chinese culture.
+ko | 알아 가다, 이해하다 | 중국 문화를 더 [알고] 싶어요.
+ja | 知る, 理解を深める | 中国の文化をもっと[知り]たいです。
+es | conocer a fondo | Quiero [conocer] mejor la cultura china.
+id | mengenal, memahami | Saya ingin lebih [mengenal] budaya Tiongkok.
+vi | tìm hiểu | Mình muốn [tìm hiểu] thêm văn hóa Trung Quốc.
+
+@ zh-hsk3 | 留学 | 회사·공부
+ex | 她在英国[留学]两年了。
+en | to study abroad | She's been [studying abroad] in the UK for two years.
+ko | 유학하다 | 그녀는 영국에서 [유학한] 지 2년 됐어요.
+ja | 留学する | 彼女はイギリスに[留学し]て二年です。
+es | estudiar en el extranjero | Lleva dos años [estudiando fuera], en Inglaterra.
+id | kuliah di luar negeri | Dia sudah dua tahun [kuliah di luar negeri], di Inggris.
+vi | du học | Cô ấy [du học] ở Anh hai năm rồi.
+
+@ zh-hsk3 | 楼 | 장소
+ex | 那座[楼]是新盖的。
+en | building (multi-story) | That [building] is newly built.
+ko | 건물, 빌딩 | 저 [건물]은 새로 지은 거예요.
+ja | ビル, 建物 | あの[ビル]は新しく建てたものです。
+es | edificio | Ese [edificio] es nuevo.
+id | gedung | [Gedung] itu baru dibangun.
+vi | tòa nhà | [Tòa nhà] kia mới xây.
+
+@ zh-hsk3 | 绿 | 기본 동사·형용사
+ex | [绿]灯亮了，走吧。
+en | green | The light's [green], let's go.
+ko | 초록색 | [초록] 불이에요. 가요.
+ja | 緑, (信号の)青 | [青]信号になったから行きましょう。
+es | verde | El semáforo está [verde], vamos.
+id | hijau | Lampunya [hijau], ayo jalan.
+vi | xanh lá | Đèn [xanh] rồi, đi thôi.
+
+@ zh-hsk3 | 马上 | 시간·약속
+ex | 我[马上]就到。
+en | right away, soon | I'll be there [right away].
+ko | 곧, 바로 | [곧] 도착해요.
+ja | すぐに | [すぐ]着きます。
+es | enseguida | Llego [enseguida].
+id | segera | Saya [segera] sampai.
+vi | ngay lập tức | Mình đến [ngay] đây.

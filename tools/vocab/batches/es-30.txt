@@ -1,0 +1,224 @@
+@ es | cerveza | 음식
+ex | Dos [cervezas], por favor.
+en | beer | Two [beers], please.
+ko | 맥주 | [맥주] 두 잔 주세요.
+ja | ビール | [ビール]を二つください。
+zh | 啤酒 | 请来两杯[啤酒]。
+id | bir | Minta dua [bir].
+vi | bia | Cho hai [bia] nhé.
+
+@ es | vino | 음식
+ex | ¿Prefiere [vino] tinto o blanco?
+en | wine | Do you prefer red or white [wine]?
+ko | 와인, 포도주 | 레드 [와인]과 화이트 중 뭘 드릴까요?
+ja | ワイン | 赤[ワイン]と白、どちらがいいですか。
+zh | 葡萄酒 | 您要红[酒]还是白的？
+id | anggur (minuman) | Mau [anggur] merah atau putih?
+vi | rượu vang | Anh dùng [vang] đỏ hay trắng?
+
+@ es | café | 음식
+ex | ¿Te apetece un [café]?
+en | coffee | Do you feel like a [coffee]?
+ko | 커피 | [커피] 한잔할래요?
+ja | コーヒー | [コーヒー]でもいかがですか。
+zh | 咖啡 | 想喝杯[咖啡]吗？
+id | kopi | Mau [kopi]?
+vi | cà phê | Uống [cà phê] không?
+
+@ es | té | 음식
+ex | El [té] está ardiendo.
+en | tea | The [tea] is scalding hot.
+ko | 차 (음료) | [차]가 펄펄 뜨거워요.
+ja | お茶 | [お茶]がとても熱いです。
+zh | 茶 | [茶]烫得很。
+id | teh | [Teh]nya panas sekali.
+vi | trà | [Trà] đang nóng bỏng.
+
+@ es | hambre | 음식
+ex | Tengo mucha [hambre].
+en | hunger | I'm very [hungry].
+ko | 배고픔 | 저는 [배가 많이 고파요].
+ja | 空腹 | とても[お腹がすきました]。
+zh | 饥饿 | 我很[饿]。
+id | rasa lapar | Saya [lapar] sekali.
+vi | cơn đói | Mình [đói] quá.
+
+@ es | sed | 음식
+ex | ¿No tienes [sed]?
+en | thirst | Aren't you [thirsty]?
+ko | 갈증 | [목 안 말라요]?
+ja | 喉の渇き | [喉が渇いて]いませんか。
+zh | 口渴 | 你不[渴]吗？
+id | rasa haus | Kamu tidak [haus]?
+vi | cơn khát | Bạn không [khát] à?
+
+@ es | mantequilla | 음식
+ex | Unto [mantequilla] en la tostada.
+en | butter | I spread [butter] on my toast.
+ko | 버터 | 토스트에 [버터]를 발라요.
+ja | バター | トーストに[バター]を塗ります。
+zh | 黄油 | 我在吐司上抹[黄油]。
+id | mentega | Saya mengoles [mentega] di roti panggang.
+vi | bơ | Mình phết [bơ] lên bánh mì nướng.
+
+@ es | mermelada | 음식
+ex | Esta [mermelada] la hizo mi abuela.
+en | jam | My grandma made this [jam].
+ko | 잼 | 이 [잼]은 할머니가 만드셨어요.
+ja | ジャム | この[ジャム]は祖母の手作りです。
+zh | 果酱 | 这个[果酱]是我奶奶做的。
+id | selai | [Selai] ini buatan nenek saya.
+vi | mứt | Hũ [mứt] này bà mình làm.
+
+@ es | ajo | 음식
+ex | La salsa tiene mucho [ajo].
+en | garlic | The sauce has a lot of [garlic].
+ko | 마늘 | 소스에 [마늘]이 많이 들어갔어요.
+ja | にんにく | このソースは[にんにく]がたっぷりです。
+zh | 大蒜 | 这个酱里[蒜]很多。
+id | bawang putih | Sausnya banyak [bawang putih].
+vi | tỏi | Nước sốt có nhiều [tỏi].
+
+@ es | cebolla | 음식
+ex | Corta la [cebolla] muy fina.
+en | onion | Chop the [onion] very finely.
+ko | 양파 | [양파]를 아주 잘게 써세요.
+ja | たまねぎ | [たまねぎ]を細かく切ってください。
+zh | 洋葱 | 把[洋葱]切得细一点。
+id | bawang bombai | Iris [bawang bombai]nya tipis-tipis.
+vi | hành tây | Thái [hành tây] thật nhỏ.
+
+@ es | pimiento | 음식
+ex | Compra un [pimiento] verde.
+en | bell pepper | Buy a green [bell pepper].
+ko | 피망, 파프리카 | 초록색 [피망] 하나 사 오세요.
+ja | ピーマン | 緑の[ピーマン]を一つ買ってきてください。
+zh | 甜椒 | 买个青[椒]回来。
+id | paprika | Beli satu [paprika] hijau.
+vi | ớt chuông | Mua một quả [ớt chuông] xanh.
+
+@ es | limón | 음식
+ex | El té con [limón], por favor.
+en | lemon | Tea with [lemon], please.
+ko | 레몬 | 차에 [레몬]을 넣어 주세요.
+ja | レモン | [レモン]ティーをください。
+zh | 柠檬 | 茶里请加[柠檬]。
+id | lemon | Tehnya pakai [lemon], ya.
+vi | chanh | Cho trà [chanh] nhé.
+
+@ es | fresa | 음식
+ex | Me encanta el helado de [fresa].
+en | strawberry | I love [strawberry] ice cream.
+ko | 딸기 | 저는 [딸기] 아이스크림을 좋아해요.
+ja | いちご | [いちご]アイスが大好きです。
+zh | 草莓 | 我爱吃[草莓]冰淇淋。
+id | stroberi | Saya suka es krim [stroberi].
+vi | dâu tây | Mình mê kem [dâu].
+
+@ es | uva | 음식
+ex | Estas [uvas] están muy dulces.
+en | grape | These [grapes] are very sweet.
+ko | 포도 | 이 [포도]는 아주 달아요.
+ja | ぶどう | この[ぶどう]はとても甘いです。
+zh | 葡萄 | 这些[葡萄]很甜。
+id | buah anggur | [Anggur] ini manis sekali.
+vi | nho | [Nho] này ngọt lắm.
+
+@ es | sandía | 음식
+ex | En verano comemos [sandía].
+en | watermelon | In summer we eat [watermelon].
+ko | 수박 | 여름에는 [수박]을 먹어요.
+ja | すいか | 夏は[すいか]を食べます。
+zh | 西瓜 | 夏天我们吃[西瓜]。
+id | semangka | Musim panas kami makan [semangka].
+vi | dưa hấu | Mùa hè tụi mình ăn [dưa hấu].
+
+@ es | melocotón | 음식
+ex | Este [melocotón] huele muy bien.
+en | peach | This [peach] smells wonderful.
+ko | 복숭아 | 이 [복숭아]는 향이 좋아요.
+ja | 桃 | この[桃]はいい香りです。
+zh | 桃子 | 这个[桃子]很香。
+id | buah persik | [Persik] ini harum sekali.
+vi | quả đào | Quả [đào] này thơm quá.
+
+@ es | pastel | 음식
+ex | Hay un [pastel] para ti.
+en | cake | There's a [cake] for you.
+ko | 케이크 | 당신을 위한 [케이크]가 있어요.
+ja | ケーキ | あなたに[ケーキ]があります。
+zh | 蛋糕 | 有个[蛋糕]是给你的。
+id | kue tar | Ada [kue] untukmu.
+vi | bánh kem | Có cái [bánh] cho bạn này.
+
+@ es | galleta | 음식
+ex | Me como una [galleta] con la leche.
+en | cookie, biscuit | I have a [cookie] with my milk.
+ko | 과자, 쿠키 | 우유랑 [쿠키]를 먹어요.
+ja | クッキー | 牛乳と一緒に[クッキー]を食べます。
+zh | 饼干 | 我就着牛奶吃[饼干]。
+id | biskuit | Saya makan [biskuit] dengan susu.
+vi | bánh quy | Mình ăn [bánh quy] với sữa.
+
+@ es | chocolate | 음식
+ex | ¿Quieres un poco de [chocolate]?
+en | chocolate | Would you like some [chocolate]?
+ko | 초콜릿 | [초콜릿] 좀 먹을래요?
+ja | チョコレート | [チョコレート]を少し食べますか。
+zh | 巧克力 | 要不要来点[巧克力]？
+id | cokelat | Mau [cokelat] sedikit?
+vi | sô cô la | Ăn chút [sô cô la] không?
+
+@ es | bocadillo | 음식
+ex | Me llevo un [bocadillo] de jamón.
+en | sandwich | I'm taking a ham [sandwich].
+ko | 샌드위치 | 햄 [샌드위치]를 싸 가요.
+ja | サンドイッチ | ハムの[サンドイッチ]を持って行きます。
+zh | 三明治 | 我带一个火腿[三明治]。
+id | roti isi | Saya bawa [roti isi] ham.
+vi | bánh mì kẹp | Mình mang theo [bánh mì kẹp] giăm bông.
+
+@ es | menú | 음식
+ex | El [menú] del día es barato.
+en | menu, set meal | The [set menu] of the day is cheap.
+ko | 메뉴 | 오늘의 [메뉴]는 값이 싸요.
+ja | メニュー、定食 | 日替わり[定食]は安いです。
+zh | 菜单，套餐 | 今日[套餐]很便宜。
+id | menu | [Menu] hari ini murah.
+vi | thực đơn | [Suất] trong ngày rẻ lắm.
+
+@ es | sabor | 음식
+ex | Tiene un [sabor] muy especial.
+en | taste, flavor | It has a very special [flavor].
+ko | 맛 | [맛]이 아주 특별해요.
+ja | 味 | とても特別な[味]がします。
+zh | 味道 | 它的[味道]很特别。
+id | rasa | [Rasa]nya sangat khas.
+vi | hương vị | Nó có [vị] rất đặc biệt.
+
+@ es | picante | 음식
+ex | Esta comida está muy [picante].
+en | spicy | This food is very [spicy].
+ko | 맵다 | 이 음식은 아주 [매워요].
+ja | 辛い | この料理はとても[辛いです]。
+zh | 辣 | 这个菜很[辣]。
+id | pedas | Makanan ini [pedas] sekali.
+vi | cay | Món này [cay] quá.
+
+@ es | dulce | 음식
+ex | Este postre es demasiado [dulce].
+en | sweet | This dessert is too [sweet].
+ko | 달다 | 이 후식은 너무 [달아요].
+ja | 甘い | このデザートは[甘すぎます]。
+zh | 甜 | 这个甜点太[甜]了。
+id | manis | Hidangan ini terlalu [manis].
+vi | ngọt | Món này [ngọt] quá.
+
+@ es | salado | 음식
+ex | La sopa está un poco [salada].
+en | salty | The soup is a bit [salty].
+ko | 짜다 | 국이 좀 [짜요].
+ja | しょっぱい | スープが少し[しょっぱいです]。
+zh | 咸 | 汤有点[咸]。
+id | asin | Supnya agak [asin].
+vi | mặn | Súp hơi [mặn].

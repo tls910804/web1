@@ -1,0 +1,224 @@
+@ ko | 약속 | 시간·약속
+ex | 내일 친구하고 [약속]이 있어요.
+en | appointment, promise | I have [plans] with a friend tomorrow.
+ja | 約束 | 明日、友達と[約束]があります。
+zh | 约会，约定 | 明天我和朋友有个[约会]。
+es | cita, promesa | Mañana tengo una [cita] con un amigo.
+id | janji | Besok saya ada [janji] dengan teman.
+vi | cuộc hẹn, lời hứa | Ngày mai mình có [hẹn] với bạn.
+
+@ ko | 시간 | 시간·약속
+ex | 지금 [시간] 있어요?
+en | time | Do you have [time] now?
+ja | 時間 | 今、[時間]ありますか。
+zh | 时间 | 你现在有[时间]吗？
+es | tiempo | ¿Tienes [tiempo] ahora?
+id | waktu | Sekarang ada [waktu]?
+vi | thời gian | Giờ bạn có [thời gian] không?
+
+@ ko | 오늘 | 시간·약속
+ex | [오늘] 날씨가 좋아요.
+en | today | The weather is nice [today].
+ja | 今日 | [今日]は天気がいいです。
+zh | 今天 | [今天]天气很好。
+es | hoy | [Hoy] hace buen tiempo.
+id | hari ini | [Hari ini] cuacanya bagus.
+vi | hôm nay | [Hôm nay] trời đẹp.
+
+@ ko | 내일 | 시간·약속
+ex | [내일] 만나요.
+en | tomorrow | See you [tomorrow].
+ja | 明日 | [明日]会いましょう。
+zh | 明天 | [明天]见。
+es | mañana (día siguiente) | Nos vemos [mañana].
+id | besok | Sampai jumpa [besok].
+vi | ngày mai | Hẹn gặp [ngày mai].
+
+@ ko | 어제 | 시간·약속
+ex | [어제] 영화를 봤어요.
+en | yesterday | I watched a movie [yesterday].
+ja | 昨日 | [昨日]、映画を見ました。
+zh | 昨天 | [昨天]我看了电影。
+es | ayer | [Ayer] vi una película.
+id | kemarin | [Kemarin] saya menonton film.
+vi | hôm qua | [Hôm qua] mình xem phim.
+
+@ ko | 주말 | 시간·약속
+ex | [주말]에 뭐 해요?
+en | weekend | What are you doing this [weekend]?
+ja | 週末 | [週末]は何をしますか。
+zh | 周末 | 你[周末]干什么？
+es | fin de semana | ¿Qué haces el [fin de semana]?
+id | akhir pekan | [Akhir pekan] mau apa?
+vi | cuối tuần | [Cuối tuần] này bạn làm gì?
+
+@ ko | 아침 | 시간·약속
+ex | [아침] 먹었어요?
+en | morning, breakfast | Did you have [breakfast]?
+ja | 朝、朝ご飯 | [朝ご飯]は食べましたか。
+zh | 早上，早饭 | 你吃[早饭]了吗？
+es | mañana, desayuno | ¿Has tomado el [desayuno]?
+id | pagi, sarapan | Sudah [sarapan]?
+vi | buổi sáng, bữa sáng | Bạn ăn [sáng] chưa?
+
+@ ko | 점심 | 시간·약속
+ex | [점심] 같이 먹을래요?
+en | lunch | Want to have [lunch] together?
+ja | 昼ご飯 | 一緒に[昼ご飯]を食べませんか。
+zh | 午饭 | 一起吃[午饭]好吗？
+es | almuerzo | ¿Comemos el [almuerzo] juntos?
+id | makan siang | Mau [makan siang] bareng?
+vi | bữa trưa | Ăn [trưa] cùng nhau không?
+
+@ ko | 저녁 | 시간·약속
+ex | [저녁]에 전화할게요.
+en | evening, dinner | I'll call you in the [evening].
+ja | 夕方、夕ご飯 | [夕方]に電話します。
+zh | 晚上，晚饭 | 我[晚上]给你打电话。
+es | tarde, cena | Te llamo por la [tarde].
+id | sore, makan malam | Nanti [sore] saya telepon.
+vi | buổi tối, bữa tối | [Tối] mình gọi cho bạn.
+
+@ ko | 밤 | 시간·약속
+ex | 어젯[밤]에 늦게 잤어요.
+en | night | I went to bed late last [night].
+ja | 夜 | ゆうべは[夜]遅く寝ました。
+zh | 夜，夜里 | 昨天[夜里]我睡得很晚。
+es | noche | Ayer por la [noche] me acosté tarde.
+id | malam | Tadi [malam] saya tidur larut.
+vi | đêm | [Đêm] qua mình ngủ muộn.
+
+@ ko | 집 | 장소
+ex | 이제 [집]에 가요.
+en | home, house | I'm going [home] now.
+ja | 家 | もう[家]に帰ります。
+zh | 家 | 我现在回[家]。
+es | casa | Ya me voy a [casa].
+id | rumah | Saya pulang ke [rumah] sekarang.
+vi | nhà | Giờ mình về [nhà].
+
+@ ko | 회사 | 장소
+ex | [회사]가 강남에 있어요.
+en | company, office | My [office] is in Gangnam.
+ja | 会社 | [会社]は江南にあります。
+zh | 公司 | 我的[公司]在江南。
+es | empresa, oficina | Mi [oficina] está en Gangnam.
+id | perusahaan, kantor | [Kantor] saya di Gangnam.
+vi | công ty | [Công ty] mình ở Gangnam.
+
+@ ko | 학교 | 장소
+ex | [학교]까지 걸어가요.
+en | school | I walk to [school].
+ja | 学校 | [学校]まで歩いて行きます。
+zh | 学校 | 我走路去[学校]。
+es | escuela | Voy a la [escuela] a pie.
+id | sekolah | Saya jalan kaki ke [sekolah].
+vi | trường học | Mình đi bộ đến [trường].
+
+@ ko | 병원 | 장소
+ex | [병원]에 가야 해요.
+en | hospital, clinic | I need to go to the [hospital].
+ja | 病院 | [病院]に行かないといけません。
+zh | 医院 | 我得去[医院]。
+es | hospital, clínica | Tengo que ir al [hospital].
+id | rumah sakit | Saya harus ke [rumah sakit].
+vi | bệnh viện, phòng khám | Mình cần đi [bệnh viện].
+
+@ ko | 약국 | 장소
+ex | 근처에 [약국]이 있어요?
+en | pharmacy | Is there a [pharmacy] nearby?
+ja | 薬局 | 近くに[薬局]はありますか。
+zh | 药店 | 附近有[药店]吗？
+es | farmacia | ¿Hay una [farmacia] cerca?
+id | apotek | Apa ada [apotek] di dekat sini?
+vi | hiệu thuốc | Gần đây có [hiệu thuốc] không?
+
+@ ko | 은행 | 장소
+ex | [은행]은 네 시에 닫아요.
+en | bank | The [bank] closes at four.
+ja | 銀行 | [銀行]は4時に閉まります。
+zh | 银行 | [银行]四点关门。
+es | banco | El [banco] cierra a las cuatro.
+id | bank | [Bank] tutup jam empat.
+vi | ngân hàng | [Ngân hàng] đóng cửa lúc bốn giờ.
+
+@ ko | 가게 | 장소
+ex | 저 [가게]는 싸요.
+en | shop | That [shop] is cheap.
+ja | 店 | あの[店]は安いです。
+zh | 商店，店 | 那家[店]很便宜。
+es | tienda | Esa [tienda] es barata.
+id | toko | [Toko] itu murah.
+vi | cửa hàng | [Cửa hàng] đó rẻ.
+
+@ ko | 식당 | 장소
+ex | 맛있는 [식당]을 알아요.
+en | restaurant | I know a good [restaurant].
+ja | 食堂、レストラン | おいしい[食堂]を知っています。
+zh | 餐馆 | 我知道一家好吃的[餐馆]。
+es | restaurante | Conozco un buen [restaurante].
+id | rumah makan | Saya tahu [rumah makan] yang enak.
+vi | quán ăn | Mình biết một [quán] ngon.
+
+@ ko | 화장실 | 장소
+ex | [화장실]이 어디예요?
+en | restroom | Where is the [restroom]?
+ja | トイレ | [トイレ]はどこですか。
+zh | 洗手间 | [洗手间]在哪儿？
+es | baño, aseo | ¿Dónde está el [baño]?
+id | toilet | [Toilet] di mana?
+vi | nhà vệ sinh | [Nhà vệ sinh] ở đâu?
+
+@ ko | 공항 | 여행·교통
+ex | [공항]까지 얼마나 걸려요?
+en | airport | How long does it take to the [airport]?
+ja | 空港 | [空港]までどのくらいかかりますか。
+zh | 机场 | 到[机场]要多久？
+es | aeropuerto | ¿Cuánto se tarda hasta el [aeropuerto]?
+id | bandara | Berapa lama ke [bandara]?
+vi | sân bay | Ra [sân bay] mất bao lâu?
+
+@ ko | 지하철 | 여행·교통
+ex | [지하철]로 가는 게 빨라요.
+en | subway | It's faster by [subway].
+ja | 地下鉄 | [地下鉄]で行くほうが早いです。
+zh | 地铁 | 坐[地铁]去更快。
+es | metro | Es más rápido ir en [metro].
+id | kereta bawah tanah | Lebih cepat naik [kereta bawah tanah].
+vi | tàu điện ngầm | Đi [tàu điện ngầm] nhanh hơn.
+
+@ ko | 버스 | 여행·교통
+ex | [버스]가 안 와요.
+en | bus | The [bus] isn't coming.
+ja | バス | [バス]が来ません。
+zh | 公交车 | [公交车]还不来。
+es | autobús | El [autobús] no llega.
+id | bus | [Bus]nya belum datang.
+vi | xe buýt | [Xe buýt] chưa tới.
+
+@ ko | 택시 | 여행·교통
+ex | [택시]를 탈까요?
+en | taxi | Shall we take a [taxi]?
+ja | タクシー | [タクシー]に乗りましょうか。
+zh | 出租车 | 要打[出租车]吗？
+es | taxi | ¿Tomamos un [taxi]?
+id | taksi | Naik [taksi] saja?
+vi | taxi | Mình đi [taxi] nhé?
+
+@ ko | 길 | 여행·교통
+ex | [길]을 잃었어요.
+en | road, way | I lost my [way].
+ja | 道 | [道]に迷いました。
+zh | 路 | 我迷[路]了。
+es | camino, calle | Me he perdido por el [camino].
+id | jalan | Saya tersesat di [jalan].
+vi | đường | Mình bị lạc [đường].
+
+@ ko | 물 | 음식
+ex | [물] 한 잔 주세요.
+en | water | A glass of [water], please.
+ja | 水 | お[水]を一杯ください。
+zh | 水 | 请给我一杯[水]。
+es | agua | Un vaso de [agua], por favor.
+id | air | Minta segelas [air].
+vi | nước | Cho tôi một ly [nước].

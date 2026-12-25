@@ -1,0 +1,226 @@
+@ ko-topik2 | 갑자기 | 시간·약속
+ex | [갑자기] 비가 쏟아졌어요.
+en | suddenly | [Suddenly] it started pouring.
+ja | 急に | [急に]雨が降り出しました。
+zh | 突然 | [突然]下起了大雨。
+es | de repente | [De repente] empezó a llover a cántaros.
+id | tiba-tiba | [Tiba-tiba] hujan deras.
+vi | đột nhiên | [Đột nhiên] mưa trút xuống.
+
+@ ko-topik2 | 드디어 | 시간·약속
+ex | [드디어] 시험이 끝났어요.
+en | at last, finally | The exam is [finally] over.
+ja | ついに | [ついに]試験が終わりました。
+zh | 终于 | 考试[终于]结束了。
+es | por fin | [Por fin] han terminado los exámenes.
+id | akhirnya | [Akhirnya] ujian selesai.
+vi | cuối cùng cũng | [Cuối cùng cũng] thi xong.
+
+@ ko-topik2 | 금방 | 시간·약속
+ex | [금방] 돌아올게요.
+en | soon, right away | I'll be [right] back.
+ja | すぐ | [すぐ]戻ります。
+zh | 马上 | 我[马上]回来。
+es | enseguida | Vuelvo [enseguida].
+id | sebentar lagi | [Sebentar] lagi saya kembali.
+vi | ngay | Mình quay lại [ngay].
+
+@ ko-topik2 | 미리 | 시간·약속
+ex | 표를 [미리] 사 두세요.
+en | in advance | Buy your ticket [in advance].
+ja | 前もって | チケットは[前もって]買っておいてください。
+zh | 提前 | 请[提前]买好票。
+es | con antelación | Compra la entrada [con antelación].
+id | lebih awal | Beli tiketnya [lebih awal].
+vi | trước, sẵn | Hãy mua vé [sẵn] trước.
+
+@ ko-topik2 | 요즘 | 시간·약속
+ex | [요즘] 잠을 잘 못 자요.
+en | these days | I haven't slept well [these days].
+ja | 最近 | [最近]よく眠れません。
+zh | 最近 | 我[最近]睡不好。
+es | últimamente | [Últimamente] no duermo bien.
+id | akhir-akhir ini | [Akhir-akhir ini] saya susah tidur.
+vi | dạo này | [Dạo này] mình ngủ không ngon.
+
+@ ko-topik2 | 예전 | 시간·약속
+ex | [예전]에는 여기가 논이었어요.
+en | the past, formerly | This used to be rice fields [in the past].
+ja | 昔、以前 | [昔]はここは田んぼでした。
+zh | 从前 | [从前]这里是稻田。
+es | antes, antaño | [Antes] esto eran arrozales.
+id | dulu | [Dulu] di sini sawah.
+vi | trước đây, ngày xưa | [Trước đây] chỗ này là ruộng lúa.
+
+@ ko-topik2 | 평소 | 시간·약속
+ex | [평소]보다 일찍 나왔어요.
+en | usual | I left earlier than [usual].
+ja | 普段 | [普段]より早く出ました。
+zh | 平时 | 我比[平时]出门早。
+es | lo habitual | He salido antes de lo [habitual].
+id | biasanya | Saya berangkat lebih awal dari [biasanya].
+vi | thường ngày | Mình ra sớm hơn [thường lệ].
+
+@ ko-topik2 | 최근 | 시간·약속
+ex | [최근]에 이사를 했어요.
+en | recently | I moved [recently].
+ja | 近ごろ、このごろ | [近ごろ]引っ越しました。
+zh | 近期 | 我[近期]搬家了。
+es | recientemente | Me he mudado [recientemente].
+id | baru-baru ini | [Baru-baru ini] saya pindah rumah.
+vi | gần đây (mới rồi) | [Gần đây] mình vừa chuyển nhà.
+
+@ ko-topik2 | 당분간 | 시간·약속
+ex | [당분간] 술을 안 마실 거예요.
+en | for the time being | I won't drink [for a while].
+ja | 当分 | [当分]お酒は飲みません。
+zh | 暂时 | 我[暂时]不喝酒了。
+es | por un tiempo | No beberé [por un tiempo].
+id | untuk sementara | [Untuk sementara] saya tidak minum alkohol.
+vi | tạm một thời gian | [Một thời gian] mình sẽ không uống rượu.
+
+@ ko-topik2 | 점점 | 시간·약속
+ex | 날씨가 [점점] 따뜻해져요.
+en | gradually, more and more | It's getting [gradually] warmer.
+ja | だんだん | [だんだん]暖かくなってきます。
+zh | 渐渐 | 天气[渐渐]暖和了。
+es | cada vez más | Hace [cada vez más] calor.
+id | makin lama makin | Cuacanya [makin] hangat.
+vi | dần dần | Trời [dần dần] ấm lên.
+
+@ ko-topik2 | 오히려 | 자주 쓰는 표현
+ex | 쉬니까 [오히려] 더 피곤해요.
+en | rather, on the contrary | Resting made me even more tired, [if anything].
+ja | かえって | 休んだら[かえって]疲れました。
+zh | 反而 | 休息了[反而]更累。
+es | al contrario | Descansando estoy, [al contrario], más cansado.
+id | malah | Istirahat [malah] makin capek.
+vi | ngược lại | Nghỉ xong [ngược lại] còn mệt hơn.
+
+@ ko-topik2 | 게다가 | 자주 쓰는 표현
+ex | 싸고 [게다가] 맛있어요.
+en | besides, moreover | It's cheap, and tasty [on top of that].
+ja | そのうえ | 安くて、[そのうえ]おいしいです。
+zh | 而且 | 又便宜，[而且]好吃。
+es | además | Es barato y [además] rico.
+id | lagi pula | Murah, [lagi pula] enak.
+vi | hơn nữa | Vừa rẻ, [hơn nữa] còn ngon.
+
+@ ko-topik2 | 그러나 | 자주 쓰는 표현
+ex | 값은 쌌어요. [그러나] 금방 고장 났어요.
+en | however | It was cheap. [However], it soon broke.
+ja | しかし | 値段は安かったです。[しかし]すぐ壊れました。
+zh | 然而 | 价格很便宜。[然而]很快就坏了。
+es | sin embargo | Fue barato. [Sin embargo], se rompió pronto.
+id | namun | Harganya murah. [Namun], cepat rusak.
+vi | tuy nhiên | Giá thì rẻ. [Tuy nhiên] hỏng rất nhanh.
+
+@ ko-topik2 | 그러므로 | 자주 쓰는 표현
+ex | 비가 와요. [그러므로] 행사를 미뤄요.
+en | therefore | It's raining. [Therefore], we're postponing the event.
+ja | したがって | 雨です。[したがって]行事を延期します。
+zh | 因此 | 下雨了。[因此]活动延期。
+es | por lo tanto | Está lloviendo; [por lo tanto], aplazamos el acto.
+id | oleh karena itu | Hujan turun. [Oleh karena itu], acara ditunda.
+vi | do đó | Trời mưa. [Do đó] sự kiện được hoãn.
+
+@ ko-topik2 | 따라서 | 자주 쓰는 표현
+ex | 수요가 늘었고 [따라서] 값도 올랐어요.
+en | accordingly | Demand rose, and prices rose [accordingly].
+ja | それに伴って | 需要が増え、[それに伴って]値段も上がりました。
+zh | 所以，从而 | 需求增加了，[从而]价格也涨了。
+es | en consecuencia | Subió la demanda y, [en consecuencia], el precio.
+id | dengan demikian | Permintaan naik, [dengan demikian] harga pun naik.
+vi | theo đó | Nhu cầu tăng, [theo đó] giá cũng tăng.
+
+@ ko-topik2 | 반면 | 자주 쓰는 표현
+ex | 형은 조용한 [반면] 동생은 활발해요.
+en | on the other hand | The older brother is quiet, [while] the younger is lively.
+ja | 一方 | 兄は静かな[一方]、弟は活発です。
+zh | 而，相反 | 哥哥很安静，弟弟[则]很活泼。
+es | en cambio | El mayor es callado; el pequeño, [en cambio], es muy activo.
+id | sebaliknya | Kakaknya pendiam, [sebaliknya] adiknya aktif.
+vi | trái lại | Anh thì trầm, [trái lại] em rất hoạt bát.
+
+@ ko-topik2 | 결국 | 자주 쓰는 표현
+ex | [결국] 새 것을 샀어요.
+en | in the end | [In the end], I bought a new one.
+ja | 結局 | [結局]新しいのを買いました。
+zh | 结果还是 | 我[最后还是]买了新的。
+es | al final | [Al final] compré uno nuevo.
+id | pada akhirnya | [Pada akhirnya] saya beli yang baru.
+vi | rốt cuộc | [Rốt cuộc] mình mua cái mới.
+
+@ ko-topik2 | 특히 | 자주 쓰는 표현
+ex | 과일 중에서 [특히] 딸기를 좋아해요.
+en | especially | Among fruits, I [especially] like strawberries.
+ja | 特に | 果物の中で[特に]いちごが好きです。
+zh | 尤其 | 水果里我[尤其]喜欢草莓。
+es | sobre todo | De las frutas, me gustan [sobre todo] las fresas.
+id | terutama | Dari semua buah, saya [terutama] suka stroberi.
+vi | đặc biệt là | Trong các loại quả, mình [đặc biệt] thích dâu.
+
+@ ko-topik2 | 대부분 | 자주 쓰는 표현
+ex | 손님은 [대부분] 학생이에요.
+en | mostly, most | The customers are [mostly] students.
+ja | ほとんど | お客さんは[ほとんど]学生です。
+zh | 大部分 | 客人[大部分]是学生。
+es | en su mayoría | Los clientes son [en su mayoría] estudiantes.
+id | sebagian besar | Pelanggannya [sebagian besar] pelajar.
+vi | phần lớn | Khách [phần lớn] là học sinh.
+
+@ ko-topik2 | 전혀 | 자주 쓰는 표현
+ex | 저는 그 일을 [전혀] 몰랐어요.
+en | not at all | I didn't know about it [at all].
+ja | 全然 | そのことは[全然]知りませんでした。
+zh | 完全（不），根本 | 那件事我[根本]不知道。
+es | en absoluto | No sabía nada de eso [en absoluto].
+id | sama sekali | Saya [sama sekali] tidak tahu soal itu.
+vi | hoàn toàn (không) | Mình [hoàn toàn] không biết chuyện đó.
+
+@ ko-topik2 | 별로 | 자주 쓰는 표현
+ex | 오늘은 [별로] 안 추워요.
+en | not particularly | It's not [particularly] cold today.
+ja | あまり（〜ない） | 今日は[あまり]寒くないです。
+zh | 不怎么 | 今天[不怎么]冷。
+es | no especialmente | Hoy no hace [especialmente] frío.
+id | tidak terlalu | Hari ini [tidak terlalu] dingin.
+vi | không mấy | Hôm nay không lạnh [lắm].
+
+@ ko-topik2 | 거의 | 자주 쓰는 표현
+ex | 준비가 [거의] 끝났어요.
+en | almost, nearly | The preparations are [almost] done.
+ja | ほぼ | 準備は[ほぼ]終わりました。
+zh | 几乎，差不多 | 准备[差不多]做完了。
+es | casi | Los preparativos están [casi] terminados.
+id | hampir | Persiapannya [hampir] selesai.
+vi | gần như | Chuẩn bị [gần như] xong rồi.
+
+
+
+@ ko-topik2 | 아마 | 자주 쓰는 표현
+ex | [아마] 내일은 올 거예요.
+en | probably | They'll [probably] come tomorrow.
+ja | たぶん | [たぶん]明日は来るでしょう。
+zh | 大概，也许 | 他明天[大概]会来。
+es | probablemente | [Probablemente] venga mañana.
+id | mungkin | [Mungkin] besok dia datang.
+vi | có lẽ | [Có lẽ] mai họ đến.
+
+@ ko-topik2 | 반드시 | 자주 쓰는 표현
+ex | 안전벨트를 [반드시] 매세요.
+en | without fail | Wear your seat belt [without fail].
+ja | 必ず | シートベルトは[必ず]締めてください。
+zh | 务必 | 请[务必]系好安全带。
+es | obligatoriamente | Abróchese el cinturón [obligatoriamente].
+id | wajib, pasti | [Wajib] pakai sabuk pengaman.
+vi | nhất thiết phải | [Nhất thiết phải] thắt dây an toàn.
+
+@ ko-topik2 | 일부러 | 자주 쓰는 표현
+ex | 그는 [일부러] 늦게 왔어요.
+en | on purpose | He came late [on purpose].
+ja | わざと | 彼は[わざと]遅く来ました。
+zh | 故意 | 他是[故意]迟到的。
+es | a propósito | Llegó tarde [a propósito].
+id | sengaja | Dia [sengaja] datang telat.
+vi | cố ý | Anh ấy [cố ý] đến muộn.

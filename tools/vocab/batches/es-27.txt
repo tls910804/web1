@@ -1,0 +1,224 @@
+@ es | primero | 자주 쓰는 표현
+ex | [Primero], lávate las manos.
+en | first | [First], wash your hands.
+ko | 먼저, 첫 번째 | [먼저] 손부터 씻으세요.
+ja | まず、最初に | [まず]手を洗ってください。
+zh | 首先 | [先]去洗手。
+id | pertama | [Pertama], cuci tangan dulu.
+vi | đầu tiên | [Trước tiên], rửa tay đã.
+
+@ es | segundo | 자주 쓰는 표현
+ex | Vivo en el [segundo] piso.
+en | second | I live on the [second] floor.
+ko | 두 번째 | 제가 사는 곳은 [두 번째] 층이에요.
+ja | 二番目の | 私は[二]階に住んでいます。
+zh | 第二 | 我住在[二]楼。
+id | kedua | Saya tinggal di lantai [dua].
+vi | thứ hai | Mình sống ở tầng [hai].
+
+@ es | mitad | 자주 쓰는 표현
+ex | Dame la [mitad] del bocadillo.
+en | half | Give me [half] of the sandwich.
+ko | 절반 | 샌드위치 [반]만 주세요.
+ja | 半分 | サンドイッチを[半分]ください。
+zh | 一半 | 把三明治分我[一半]。
+id | setengah | Beri saya [setengah] rotinya.
+vi | một nửa | Cho mình [một nửa] cái bánh.
+
+@ es | doble | 자주 쓰는 표현
+ex | Ahora cuesta el [doble].
+en | double, twice as much | Now it costs [twice as much].
+ko | 두 배 | 이제 값이 [두 배]예요.
+ja | 二倍 | 今は値段が[二倍]です。
+zh | 两倍 | 现在价钱是原来的[两倍]。
+id | dua kali lipat | Sekarang harganya [dua kali lipat].
+vi | gấp đôi | Giờ giá [gấp đôi].
+
+@ es | todo | 자주 쓰는 표현
+ex | Me lo he comido [todo].
+en | everything, all | I ate it [all].
+ko | 전부, 모두 | 제가 [다] 먹었어요.
+ja | 全部 | [全部]食べました。
+zh | 全部 | 我[全]吃光了。
+id | semua | Sudah saya makan [semua].
+vi | tất cả | Mình ăn [hết] rồi.
+
+@ es | nada | 자주 쓰는 표현
+ex | No quiero [nada], gracias.
+en | nothing, anything | I don't want [anything], thanks.
+ko | 아무것도 | [아무것도] 필요 없어요, 고마워요.
+ja | 何も | [何も]いりません。
+zh | 什么也（没有） | 我[什么都]不要，谢谢。
+id | tidak ada apa-apa | Saya tidak mau [apa-apa], terima kasih.
+vi | không gì cả | Mình không muốn [gì] cả, cảm ơn.
+
+@ es | algo | 자주 쓰는 표현
+ex | ¿Quieres [algo] de beber?
+en | something | Would you like [something] to drink?
+ko | 뭔가 | [뭔가] 마실래요?
+ja | 何か | [何か]飲みますか。
+zh | 一些东西 | 想喝点[什么]吗？
+id | sesuatu | Mau minum [sesuatu]?
+vi | chút gì đó | Bạn muốn uống [gì] không?
+
+@ es | alguien | 사람
+ex | [Alguien] ha llamado a la puerta.
+en | someone | [Someone] knocked at the door.
+ko | 누군가 | [누군가] 문을 두드렸어요.
+ja | 誰か | [誰か]がドアをノックしました。
+zh | 有人 | [有人]敲门了。
+id | seseorang | [Seseorang] mengetuk pintu.
+vi | ai đó | [Ai đó] vừa gõ cửa.
+
+@ es | nadie | 사람
+ex | [Nadie] lo sabe.
+en | nobody | [Nobody] knows.
+ko | 아무도 | [아무도] 몰라요.
+ja | 誰も | [誰も]知りません。
+zh | 谁也（没有） | [没人]知道。
+id | tak seorang pun | [Tidak ada yang] tahu.
+vi | không ai | [Không ai] biết cả.
+
+@ es | cada | 자주 쓰는 표현
+ex | [Cada] persona tiene su gusto.
+en | each, every | [Each] person has their own taste.
+ko | 각각, …마다 | 사람[마다] 취향이 있어요.
+ja | それぞれの | [それぞれの]人に好みがあります。
+zh | 每个 | [每个]人都有自己的喜好。
+id | setiap | [Setiap] orang punya selera sendiri.
+vi | mỗi | [Mỗi] người một sở thích.
+
+@ es | otro | 자주 쓰는 표현
+ex | ¿Me pones [otro] café?
+en | another | Can I have [another] coffee?
+ko | 다른, 하나 더 | 커피 [한 잔 더] 주실래요?
+ja | もう一つの、別の | コーヒーを[もう]一杯ください。
+zh | 另一个，再一个 | 能[再]给我来杯咖啡吗？
+id | lagi, lainnya | Bisa minta kopi satu [lagi]?
+vi | khác, thêm | Cho mình [thêm] ly cà phê nhé?
+
+@ es | mismo | 자주 쓰는 표현
+ex | Vamos a la [misma] escuela.
+en | same | We go to the [same] school.
+ko | 같은 | 우리는 [같은] 학교에 다녀요.
+ja | 同じ | 私たちは[同じ]学校に通っています。
+zh | 同一个，相同 | 我们上[同一所]学校。
+id | sama | Kami satu sekolah yang [sama].
+vi | cùng một, giống | Chúng mình học [cùng] trường.
+
+@ es | varios | 자주 쓰는 표현
+ex | He llamado [varias] veces.
+en | several | I called [several] times.
+ko | 여러 | [여러] 번 전화했어요.
+ja | いくつかの、何度も | [何度も]電話しました。
+zh | 好几个 | 我打了[好几]次电话。
+id | beberapa | Saya sudah menelepon [beberapa] kali.
+vi | vài | Mình đã gọi [mấy] lần.
+
+@ es | solo | 자주 쓰는 표현
+ex | [Solo] quiero un vaso de agua.
+en | only, just | I [just] want a glass of water.
+ko | 그냥, 오직 | 물 한 잔[만] 원해요.
+ja | ただ〜だけ | 水を一杯[だけ]ください。
+zh | 只，仅仅 | 我[只]要一杯水。
+id | hanya | Saya [cuma] mau segelas air.
+vi | chỉ | Mình [chỉ] muốn một cốc nước.
+
+@ es | tampoco | 자주 쓰는 표현
+ex | Yo [tampoco] lo sé.
+en | neither, either | I don't know [either].
+ko | …도 아니다 | 저[도] 몰라요.
+ja | 〜もまた（ない） | 私[も]知りません。
+zh | 也不 | 我[也不]知道。
+id | juga tidak | Saya [juga tidak] tahu.
+vi | cũng không | Mình [cũng không] biết.
+
+@ es | más | 자주 쓰는 표현
+ex | Quiero [más] sopa, por favor.
+en | more | I'd like [more] soup, please.
+ko | 더 | 국 좀 [더] 주세요.
+ja | もっと | スープを[もっと]ください。
+zh | 更多，再 | 请[再]给我点汤。
+id | lebih banyak, tambah | Minta [tambah] supnya.
+vi | thêm nữa | Cho mình [thêm] súp.
+
+@ es | menos | 자주 쓰는 표현
+ex | Hoy hace [menos] frío.
+en | less | It's [less] cold today.
+ko | 덜 | 오늘은 [덜] 추워요.
+ja | より少なく | 今日は寒さが[ましです]。
+zh | 较少，没那么 | 今天[没那么]冷。
+id | kurang | Hari ini [kurang] dingin.
+vi | bớt, ít hơn | Hôm nay [đỡ] lạnh.
+
+@ es | bastante | 자주 쓰는 표현
+ex | La comida estaba [bastante] buena.
+en | quite | The food was [quite] good.
+ko | 꽤 | 음식이 [꽤] 괜찮았어요.
+ja | かなり、なかなか | 料理は[なかなか]おいしかったです。
+zh | 相当 | 饭菜[相当]不错。
+id | cukup, lumayan | Makanannya [lumayan] enak.
+vi | khá | Đồ ăn [khá] ngon.
+
+@ es | entonces | 자주 쓰는 표현
+ex | ¿No vienes? [Entonces] voy solo.
+en | then, so | You're not coming? [Then] I'll go alone.
+ko | 그럼 | 안 와요? [그럼] 혼자 갈게요.
+ja | それなら | 来ないんですか。[じゃあ]一人で行きます。
+zh | 那么 | 你不来？[那]我自己去。
+id | kalau begitu | Kamu tidak ikut? [Kalau begitu] saya pergi sendiri.
+vi | thế thì | Bạn không đi à? [Vậy] mình đi một mình.
+
+@ es | pero | 자주 쓰는 표현
+ex | Quiero ir, [pero] no puedo.
+en | but | I want to go, [but] I can't.
+ko | 하지만 | 가고 싶[지만] 못 가요.
+ja | でも | 行きたい[けど]行けません。
+zh | 但是 | 我想去，[但是]去不了。
+id | tetapi | Saya ingin pergi, [tapi] tidak bisa.
+vi | nhưng | Mình muốn đi [nhưng] không được.
+
+@ es | si | 자주 쓰는 표현
+ex | [Si] llueve, me quedo en casa.
+en | if | [If] it rains, I'll stay home.
+ko | 만약 …면 | 비가 오[면] 집에 있을게요.
+ja | もし〜なら | 雨[なら]家にいます。
+zh | 如果 | [如果]下雨，我就待在家里。
+id | kalau | [Kalau] hujan, saya di rumah.
+vi | nếu | [Nếu] mưa thì mình ở nhà.
+
+@ es | otra vez | 자주 쓰는 표현
+ex | ¿Has llegado tarde [otra vez]?
+en | again | Were you late [again]?
+ko | 또, 다시 | [또] 늦었어요?
+ja | また、もう一度 | [また]遅刻したんですか。
+zh | 又，再一次 | 你[又]迟到了？
+id | lagi | Kamu telat [lagi]?
+vi | lại | Bạn [lại] đến muộn à?
+
+@ es | de repente | 시간·약속
+ex | [De repente] empezó a llover.
+en | suddenly | [Suddenly] it started to rain.
+ko | 갑자기 | [갑자기] 비가 오기 시작했어요.
+ja | 急に | [急に]雨が降り出しました。
+zh | 突然 | [突然]下起雨来了。
+id | tiba-tiba | [Tiba-tiba] turun hujan.
+vi | đột nhiên | [Đột nhiên] trời đổ mưa.
+
+@ es | por fin | 시간·약속
+ex | ¡[Por fin] es viernes!
+en | finally, at last | It's [finally] Friday!
+ko | 드디어 | [드디어] 금요일이에요!
+ja | やっと | [やっと]金曜日です！
+zh | 终于 | [终于]到星期五了！
+id | akhirnya | [Akhirnya] hari Jumat!
+vi | cuối cùng cũng | [Cuối cùng cũng] đến thứ Sáu!
+
+@ es | incluso | 자주 쓰는 표현
+ex | [Incluso] mi abuelo usa el móvil.
+en | even | [Even] my grandpa uses a cell phone.
+ko | 심지어 | [심지어] 할아버지도 휴대폰을 써요.
+ja | 〜でさえ | 祖父[でさえ]携帯を使います。
+zh | 甚至 | [连]我爷爷都用手机。
+id | bahkan | [Bahkan] kakek saya pakai ponsel.
+vi | thậm chí | [Ngay cả] ông mình cũng dùng điện thoại.

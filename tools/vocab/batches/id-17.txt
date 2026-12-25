@@ -1,0 +1,224 @@
+@ id | saya | 사람
+ex | [Saya] orang Korea.
+en | I | [I] am Korean.
+ko | 저, 나 | [저]는 한국 사람이에요.
+ja | 私 | [私]は韓国人です。
+zh | 我 | [我]是韩国人。
+es | yo | [Yo] soy coreano.
+vi | tôi | [Tôi] là người Hàn Quốc.
+
+@ id | kamu | 사람
+ex | [Kamu] mau ke mana?
+en | you (casual) | Where are [you] going?
+ko | 너 | [너]는 어디에 가요?
+ja | 君, あなた | [君]はどこへ行きますか。
+zh | 你 | [你]要去哪儿？
+es | tú | ¿Adónde vas [tú]?
+vi | bạn, cậu | [Cậu] đi đâu đấy?
+
+@ id | dia | 사람
+ex | [Dia] teman sekantor saya.
+en | he, she | [She] is my coworker.
+ko | 그, 그녀 | [그 사람]은 제 직장 동료예요.
+ja | 彼, 彼女 | [彼]は私の同僚です。
+zh | 他, 她 | [他]是我同事。
+es | él, ella | [Ella] es mi compañera de trabajo.
+vi | anh ấy, cô ấy | [Anh ấy] là đồng nghiệp của mình.
+
+@ id | kami | 사람
+ex | [Kami] datang dari Jepang.
+en | we (not you) | [We] came from Japan.
+ko | 저희 (듣는 사람 제외) | [저희]는 일본에서 왔어요.
+ja | 私たち（相手を含まない） | [私たち]は日本から来ました。
+zh | 我们（不含对方） | [我们]是从日本来的。
+es | nosotros (sin ti) | [Nosotros] venimos de Japón.
+vi | chúng tôi | [Chúng tôi] đến từ Nhật Bản.
+
+@ id | kita | 사람
+ex | [Kita] makan dulu, yuk.
+en | we (with you) | Shall [we] eat first?
+ko | 우리 (듣는 사람 포함) | [우리] 먼저 밥 먹어요.
+ja | （相手を含む）私たち | まず[私たち]でご飯を食べましょう。
+zh | 咱们 | [咱们]先吃饭吧。
+es | nosotros (contigo) | Comamos primero [nosotros].
+vi | chúng ta | [Chúng ta] ăn trước đã nhé.
+
+@ id | mereka | 사람
+ex | [Mereka] belum datang.
+en | they | [They] haven't arrived yet.
+ko | 그들 | [그 사람들]은 아직 안 왔어요.
+ja | 彼ら | [彼ら]はまだ来ていません。
+zh | 他们 | [他们]还没来。
+es | ellos | [Ellos] todavía no han llegado.
+vi | họ | [Họ] chưa đến.
+
+@ id | ini | 자주 쓰는 표현
+ex | [Ini] rumah saya.
+en | this | [This] is my house.
+ko | 이것 | [이게] 우리 집이에요.
+ja | これ | [これ]が私の家です。
+zh | 这 | [这]是我家。
+es | esto, esta | [Esta] es mi casa.
+vi | đây, này | [Đây] là nhà mình.
+
+@ id | itu | 자주 쓰는 표현
+ex | [Itu] bukan punya saya.
+en | that | [That] isn't mine.
+ko | 그것, 저것 | [그건] 제 것이 아니에요.
+ja | それ, あれ | [それ]は私のではありません。
+zh | 那 | [那]不是我的。
+es | eso | [Eso] no es mío.
+vi | đó, kia | [Cái đó] không phải của mình.
+
+@ id | di sini | 장소
+ex | Tolong tunggu [di sini].
+en | here | Please wait [here].
+ko | 여기에서 | [여기]에서 기다려 주세요.
+ja | ここで | [ここで]待ってください。
+zh | 在这里 | 请[在这儿]等一下。
+es | aquí | Espere [aquí], por favor.
+vi | ở đây | Bạn đợi [ở đây] nhé.
+
+@ id | di sana | 장소
+ex | Toilet ada [di sana].
+en | over there | The restroom is [over there].
+ko | 저기에 | 화장실은 [저기]에 있어요.
+ja | あそこに | お手洗いは[あそこに]あります。
+zh | 在那边 | 洗手间[在那边]。
+es | allí | El baño está [allí].
+vi | ở đằng kia | Nhà vệ sinh [ở đằng kia].
+
+@ id | mana | 장소
+ex | Kamu mau yang [mana]?
+en | which | [Which] one do you want?
+ko | 어느 | [어느] 것을 원해요?
+ja | どれ, どの | [どれ]がいいですか。
+zh | 哪个 | 你要[哪]一个？
+es | cuál | ¿[Cuál] quieres?
+vi | nào | Bạn muốn cái [nào]?
+
+@ id | bisa | 기본 동사·형용사
+ex | Saya [bisa] berbahasa Korea.
+en | can, be able to | I [can] speak Korean.
+ko | ~할 수 있다 | 저는 한국어를 [할 수 있어요].
+ja | できる | 私は韓国語が[できます]。
+zh | 会, 能 | 我[会]说韩语。
+es | poder, saber | [Sé] hablar coreano.
+vi | có thể, biết | Mình [biết] nói tiếng Hàn.
+
+@ id | boleh | 자주 쓰는 표현
+ex | [Boleh] saya duduk di sini?
+en | may | [May] I sit here?
+ko | ~해도 되다 | 여기 앉아[도 돼요]?
+ja | ～してもいい | ここに座っ[てもいいですか]。
+zh | 可以 | 我[可以]坐这儿吗？
+es | estar permitido | ¿[Puedo] sentarme aquí?
+vi | được phép | Mình ngồi đây [được] không?
+
+@ id | harus | 자주 쓰는 표현
+ex | Saya [harus] pergi sekarang.
+en | must, have to | I [have to] go now.
+ko | ~해야 하다 | 지금 가[야 해요].
+ja | ～しなければならない | 今行か[なければなりません]。
+zh | 必须 | 我现在[得]走了。
+es | tener que | [Tengo que] irme ya.
+vi | phải | Bây giờ mình [phải] đi rồi.
+
+@ id | akan | 시간·약속
+ex | Besok saya [akan] datang.
+en | will | I [will] come tomorrow.
+ko | ~할 것이다 | 내일 올 [거예요].
+ja | ～するつもりだ | 明日行く[つもりです]。
+zh | 将要, 会 | 我明天[会]来。
+es | ir a (futuro) | Mañana [voy a] venir.
+vi | sẽ | Ngày mai mình [sẽ] đến.
+
+@ id | ada | 기본 동사·형용사
+ex | Di kulkas [ada] susu.
+en | there is, exist | [There is] milk in the fridge.
+ko | 있다 | 냉장고에 우유가 [있어요].
+ja | ある, いる | 冷蔵庫に牛乳が[あります]。
+zh | 有 | 冰箱里[有]牛奶。
+es | haber | [Hay] leche en la nevera.
+vi | có | Trong tủ lạnh [có] sữa.
+
+@ id | tidak | 자주 쓰는 표현
+ex | Saya [tidak] suka kopi.
+en | not (verb, adj.) | I [don't] like coffee.
+ko | 안 ~, ~지 않다 | 저는 커피를 [안] 좋아해요.
+ja | ～ない | コーヒーは好きじゃ[ない]です。
+zh | 不 | 我[不]喜欢喝咖啡。
+es | no | [No] me gusta el café.
+vi | không | Mình [không] thích cà phê.
+
+@ id | bukan | 자주 쓰는 표현
+ex | Dia [bukan] guru saya.
+en | not (noun) | He is [not] my teacher.
+ko | ~이 아니다 | 그분은 제 선생님이 [아니에요].
+ja | ～ではない | あの人は私の先生[ではありません]。
+zh | 不是 | 他[不是]我的老师。
+es | no (es) | Él [no] es mi profesor.
+vi | không phải | Thầy ấy [không phải] giáo viên của mình.
+
+@ id | juga | 자주 쓰는 표현
+ex | Saya [juga] mau ikut.
+en | also, too | I want to come [too].
+ko | ~도, 역시 | 저[도] 같이 갈래요.
+ja | ～も | 私[も]行きたいです。
+zh | 也 | 我[也]想去。
+es | también | Yo [también] quiero ir.
+vi | cũng | Mình [cũng] muốn đi.
+
+@ id | hanya | 자주 쓰는 표현
+ex | Saya [hanya] punya lima ribu.
+en | only | I [only] have five thousand.
+ko | ~만, 오직 | 저는 오천[밖에] 없어요.
+ja | ～だけ, ～しか | 五千[しか]ありません。
+zh | 只 | 我[只]有五千。
+es | solo | [Solo] tengo cinco mil.
+vi | chỉ | Mình [chỉ] có năm nghìn.
+
+@ id | lagi | 시간·약속
+ex | Coba katakan [lagi].
+en | again | Say it [again].
+ko | 다시, 또 | [다시] 한번 말해 보세요.
+ja | また, もう一度 | [もう一度]言ってみてください。
+zh | 再 | [再]说一遍。
+es | otra vez | Dilo [otra vez].
+vi | lại, nữa | Bạn nói [lại] xem.
+
+@ id | tetapi | 자주 쓰는 표현
+ex | Dia kaya, [tetapi] tidak bahagia.
+en | but | He's rich [but] not happy.
+ko | 하지만 | 그 사람은 부자[지만] 행복하지 않아요.
+ja | しかし, ～が | 彼はお金持ちです[が]、幸せではありません。
+zh | 但是 | 他很有钱，[但是]不幸福。
+es | pero | Es rico, [pero] no es feliz.
+vi | nhưng | Anh ấy giàu [nhưng] không hạnh phúc.
+
+@ id | atau | 자주 쓰는 표현
+ex | Mau nasi [atau] mi?
+en | or | Do you want rice [or] noodles?
+ko | 아니면, 또는 | 밥 먹을래요, [아니면] 국수 먹을래요?
+ja | それとも, または | ご飯[それとも]麺がいいですか。
+zh | 还是, 或者 | 你要米饭[还是]面条？
+es | o | ¿Quieres arroz [o] fideos?
+vi | hay, hoặc | Bạn ăn cơm [hay] mì?
+
+@ id | kalau | 자주 쓰는 표현
+ex | [Kalau] hujan, kami tidak pergi.
+en | if | [If] it rains, we won't go.
+ko | 만약 ~면 | 비가 오[면] 안 가요.
+ja | ～たら, もし | 雨が降っ[たら]行きません。
+zh | 如果 | [如果]下雨，我们就不去。
+es | si | [Si] llueve, no vamos.
+vi | nếu | [Nếu] mưa thì chúng mình không đi.
+
+@ id | sampai | 시간·약속
+ex | Toko buka [sampai] jam sepuluh.
+en | until | The shop is open [until] ten.
+ko | ~까지 | 가게는 열 시[까지] 열어요.
+ja | ～まで | 店は十時[まで]開いています。
+zh | 到 | 商店开[到]十点。
+es | hasta | La tienda abre [hasta] las diez.
+vi | đến (tận) | Cửa hàng mở [đến] mười giờ.

@@ -1,0 +1,224 @@
+@ vi | ông | 사람
+ex | [Ông] ơi, ông uống trà ạ.
+en | grandfather | [Grandpa], please have some tea.
+ko | 할아버지 | [할아버지], 차 드세요.
+ja | 祖父、おじいさん | [おじいちゃん]、お茶をどうぞ。
+zh | 爷爷 | [爷爷]，请喝茶。
+es | abuelo | [Abuelo], tómate un té.
+id | kakek | [Kakek], silakan minum teh.
+
+@ vi | bà | 사람
+ex | [Bà] tôi làm mứt rất khéo.
+en | grandmother | My [grandma] makes wonderful candied fruit.
+ko | 할머니 | 우리 [할머니]는 과일 정과를 잘 만드세요.
+ja | 祖母、おばあさん | [祖母]は果物の砂糖漬けが上手です。
+zh | 奶奶 | 我[奶奶]做蜜饯很拿手。
+es | abuela | Mi [abuela] hace unas frutas confitadas riquísimas.
+id | nenek | [Nenek] saya pintar membuat manisan.
+
+@ vi | chú | 사람
+ex | [Chú] tôi lái xe tải.
+en | uncle | My [uncle] drives a truck.
+ko | 삼촌, 작은아버지 | 우리 [삼촌]은 트럭을 몰아요.
+ja | おじ | [おじ]はトラックの運転手です。
+zh | 叔叔 | 我[叔叔]是开卡车的。
+es | tío | Mi [tío] conduce un camión.
+id | paman | [Paman] saya sopir truk.
+
+@ vi | cô | 사람
+ex | [Cô] tôi dạy mẫu giáo.
+en | aunt, miss | My [aunt] teaches kindergarten.
+ko | 고모, 여자 선생님 | 우리 [고모]는 유치원에서 가르치세요.
+ja | おばさん | [おば]は幼稚園で教えています。
+zh | 姑姑 | 我[姑姑]在幼儿园教书。
+es | tía | Mi [tía] da clase en un jardín de infancia.
+id | bibi, tante | [Tante] saya mengajar di TK.
+
+@ vi | vợ | 사람
+ex | [Vợ] tôi đang đợi ở nhà.
+en | wife | My [wife] is waiting at home.
+ko | 아내 | [아내]가 집에서 기다려요.
+ja | 妻 | [妻]が家で待っています。
+zh | 妻子，老婆 | 我[老婆]在家等着呢。
+es | esposa | Mi [mujer] me espera en casa.
+id | istri | [Istri] saya menunggu di rumah.
+
+@ vi | chồng | 사람
+ex | [Chồng] chị ấy là kỹ sư.
+en | husband | Her [husband] is an engineer.
+ko | 남편 | 그분 [남편]은 엔지니어예요.
+ja | 夫、ご主人 | 彼女の[ご主人]はエンジニアです。
+zh | 丈夫，老公 | 她[丈夫]是工程师。
+es | marido | Su [marido] es ingeniero.
+id | suami | [Suami]nya seorang insinyur.
+
+@ vi | con trai | 사람
+ex | Chị tôi mới sinh [con trai].
+en | son, boy | My sister just had a baby [boy].
+ko | 아들 | 언니가 얼마 전에 [아들]을 낳았어요.
+ja | 息子、男の子 | 姉は[男の子]を産んだばかりです。
+zh | 儿子，男孩 | 我姐姐刚生了个[儿子]。
+es | niño, varón | Mi hermana acaba de tener un [niño].
+id | anak laki-laki | Kakak saya baru melahirkan [anak laki-laki].
+
+@ vi | con gái | 사람
+ex | [Con gái] tôi mới ba tuổi.
+en | daughter, girl | My [daughter] is only three.
+ko | 딸 | 우리 [딸]은 이제 세 살이에요.
+ja | 娘、女の子 | [娘]はまだ三歳です。
+zh | 女儿，女孩 | 我[女儿]才三岁。
+es | hija | Mi [hija] tiene solo tres años.
+id | anak perempuan | [Anak perempuan] saya baru tiga tahun.
+
+@ vi | trẻ con | 사람
+ex | [Trẻ con] trong xóm rất đáng yêu.
+en | children, kids | The [kids] in the neighborhood are adorable.
+ko | 아이들, 어린애 | 동네 [아이들]이 정말 귀여워요.
+ja | 子どもたち | 近所の[子どもたち]はとてもかわいいです。
+zh | 小孩子 | 胡同里的[小孩]很可爱。
+es | críos, niños | Los [niños] del barrio son adorables.
+id | anak-anak | [Anak-anak] di kampung ini lucu-lucu.
+
+@ vi | bạn bè | 사람
+ex | Tôi hay tụ tập với [bạn bè].
+en | friends | I often hang out with my [friends].
+ko | 친구들 | 저는 [친구들]이랑 자주 모여요.
+ja | 友達、仲間 | よく[友達]と集まります。
+zh | 朋友们 | 我常跟[朋友]聚会。
+es | amigos | Suelo juntarme con los [amigos].
+id | teman-teman | Saya sering kumpul dengan [teman-teman].
+
+@ vi | khách | 사람
+ex | Tối nay nhà có [khách].
+en | guest | We're having [guests] tonight.
+ko | 손님 | 오늘 밤에 집에 [손님]이 와요.
+ja | 来客、客 | 今晩はうちに[お客さん]が来ます。
+zh | 客人 | 今晚家里有[客人]。
+es | invitado, visita | Esta noche tenemos [invitados].
+id | tamu | Malam ini ada [tamu] di rumah.
+
+@ vi | tuổi | 사람
+ex | Năm nay cháu bao nhiêu [tuổi]?
+en | age, years old | How [old] are you this year?
+ko | 나이, 살 | 올해 몇 [살]이에요?
+ja | 歳 | 今年で何[歳]になりましたか。
+zh | 岁 | 你今年几[岁]了？
+es | años (edad) | ¿Cuántos [años] tienes?
+id | umur | Tahun ini [umur]mu berapa?
+
+@ vi | đầu | 건강
+ex | Đội mũ để che [đầu] nhé.
+en | head | Wear a hat to cover your [head].
+ko | 머리(신체) | 모자를 써서 [머리]를 가려요.
+ja | 頭 | 帽子をかぶって[頭]を守ってください。
+zh | 头 | 戴帽子护住[头]。
+es | cabeza | Ponte gorra para cubrirte la [cabeza].
+id | kepala | Pakai topi untuk menutupi [kepala].
+
+@ vi | tóc | 건강
+ex | Chị ấy mới cắt [tóc] ngắn.
+en | hair | She just cut her [hair] short.
+ko | 머리카락 | 그녀는 얼마 전에 [머리]를 짧게 잘랐어요.
+ja | 髪 | 彼女は[髪]を短く切ったばかりです。
+zh | 头发 | 她刚把[头发]剪短了。
+es | pelo | Se acaba de cortar el [pelo].
+id | rambut | Dia baru potong [rambut] pendek.
+
+@ vi | mắt | 건강
+ex | Xem máy tính lâu mỏi [mắt].
+en | eye | Staring at a screen tires your [eyes].
+ko | 눈(신체) | 컴퓨터를 오래 보면 [눈]이 피로해요.
+ja | 目 | 長くパソコンを見ると[目]が疲れます。
+zh | 眼睛 | 看电脑久了[眼睛]累。
+es | ojo | Mirar mucho el ordenador cansa la [vista].
+id | mata | Lama lihat komputer bikin [mata] lelah.
+
+@ vi | tai | 건강
+ex | Bơi xong nước vào [tai] khó chịu quá.
+en | ear | I got water in my [ear] after swimming.
+ko | 귀 | 수영하고 나서 [귀]에 물이 들어갔어요.
+ja | 耳 | 泳いだ後、[耳]に水が入りました。
+zh | 耳朵 | 游完泳[耳朵]进水了，好难受。
+es | oído, oreja | Me ha entrado agua en el [oído] al nadar.
+id | telinga | Habis berenang, [telinga] saya kemasukan air.
+
+@ vi | miệng | 건강
+ex | Bác sĩ bảo tôi há [miệng] ra.
+en | mouth | The doctor told me to open my [mouth].
+ko | 입 | 의사가 [입]을 벌려 보라고 했어요.
+ja | 口 | お医者さんに[口]を開けてと言われました。
+zh | 嘴 | 医生让我张开[嘴]。
+es | boca | El médico me pidió que abriera la [boca].
+id | mulut | Dokter menyuruh saya buka [mulut].
+
+@ vi | răng | 건강
+ex | Con đánh [răng] chưa?
+en | tooth | Have you brushed your [teeth]?
+ko | 이, 치아 | [이] 닦았어요?
+ja | 歯 | [歯]は磨きましたか。
+zh | 牙齿 | 你刷[牙]了吗？
+es | diente | ¿Te has lavado los [dientes]?
+id | gigi | Sudah sikat [gigi] belum?
+
+@ vi | tay | 건강
+ex | Rửa [tay] rồi mới ăn nhé.
+en | hand, arm | Wash your [hands] before you eat.
+ko | 손, 팔 | [손] 씻고 먹어요.
+ja | 手 | [手]を洗ってから食べてください。
+zh | 手 | 先洗[手]再吃。
+es | mano | Lávate las [manos] antes de comer.
+id | tangan | Cuci [tangan] dulu baru makan.
+
+@ vi | chân | 건강
+ex | Đi cả ngày mỏi [chân] quá.
+en | leg, foot | My [feet] are sore from walking all day.
+ko | 다리, 발 | 하루 종일 걸었더니 [다리]가 아파요.
+ja | 足、脚 | 一日中歩いて[足]がくたくたです。
+zh | 脚，腿 | 走了一天，[腿]好酸。
+es | pie, pierna | De andar todo el día me duelen los [pies].
+id | kaki | Jalan seharian, [kaki] pegal sekali.
+
+@ vi | bụng | 건강
+ex | Ăn nhiều quá no căng [bụng].
+en | belly, stomach | I ate so much my [stomach] is bursting.
+ko | 배(신체) | 너무 많이 먹어서 [배]가 터질 것 같아요.
+ja | お腹 | 食べすぎて[お腹]がはちきれそうです。
+zh | 肚子 | 吃太多了，[肚子]好撑。
+es | barriga | He comido tanto que me va a estallar la [barriga].
+id | perut | Makan kebanyakan, [perut] kenyang sekali.
+
+@ vi | lưng | 건강
+ex | Ngồi lâu làm tôi đau [lưng].
+en | back | Sitting long hurts my [back].
+ko | 등, 허리 | 오래 앉아 있으니 [허리]가 아파요.
+ja | 背中、腰 | 長く座っていると[腰]が痛くなります。
+zh | 背，腰 | 坐久了我[腰]疼。
+es | espalda | Estar mucho sentado me da dolor de [espalda].
+id | punggung | Duduk lama bikin [punggung] saya sakit.
+
+@ vi | da | 건강
+ex | Kem này hợp với [da] khô.
+en | skin | This cream suits dry [skin].
+ko | 피부 | 이 크림은 건조한 [피부]에 맞아요.
+ja | 肌、皮膚 | このクリームは乾燥[肌]に合います。
+zh | 皮肤 | 这款面霜适合干性[皮肤]。
+es | piel | Esta crema va bien para [piel] seca.
+id | kulit | Krim ini cocok untuk [kulit] kering.
+
+@ vi | khỏe | 건강
+ex | Dạo này bác có [khỏe] không ạ?
+en | healthy, well | Have you been [well] lately?
+ko | 건강하다, 잘 지내다 | 요즘 [잘 지내세요]?
+ja | 元気だ | 最近お[元気]ですか。
+zh | 身体好 | 您最近身体[好]吗？
+es | bien de salud | ¿Se encuentra [bien] últimamente?
+id | sehat | Akhir-akhir ini [sehat], Pak?
+
+@ vi | buồn ngủ | 건강
+ex | Ăn trưa xong tôi [buồn ngủ] quá.
+en | sleepy | I get so [sleepy] after lunch.
+ko | 졸리다 | 점심 먹고 나니 너무 [졸려요].
+ja | 眠い | 昼ご飯の後はとても[眠い]です。
+zh | 困 | 吃完午饭我好[困]。
+es | tener sueño | Después de comer me entra mucho [sueño].
+id | mengantuk | Habis makan siang saya [ngantuk] sekali.

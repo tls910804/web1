@@ -1,0 +1,224 @@
+@ ko-topik1 | 아버지 | 사람
+ex | [아버지]는 요리를 잘하세요.
+en | father | My [father] cooks well.
+ja | 父、お父さん | [父]は料理が上手です。
+zh | 爸爸，父亲 | 我[爸爸]做饭很好吃。
+es | padre | Mi [padre] cocina bien.
+id | ayah | [Ayah] saya pandai memasak.
+vi | bố | [Bố] mình nấu ăn giỏi.
+
+@ ko-topik1 | 어머니 | 사람
+ex | [어머니]께 전화를 드렸어요.
+en | mother | I called my [mother].
+ja | 母、お母さん | [母]に電話しました。
+zh | 妈妈，母亲 | 我给[妈妈]打了电话。
+es | madre | He llamado a mi [madre].
+id | ibu | Saya menelepon [ibu].
+vi | mẹ | Mình đã gọi cho [mẹ].
+
+@ ko-topik1 | 형 | 사람
+ex | [형]은 대학생이에요.
+en | older brother (of a male) | My older [brother] is a college student.
+ja | 兄（弟から見て） | [兄]は大学生です。
+zh | 哥哥（男称） | 我[哥哥]是大学生。
+es | hermano mayor (de un chico) | Mi [hermano] mayor es universitario.
+id | kakak laki-laki (sebutan adik lk.) | [Kakak] saya mahasiswa.
+vi | anh trai (em trai gọi) | [Anh] mình là sinh viên.
+
+@ ko-topik1 | 누나 | 사람
+ex | [누나]가 선물을 줬어요.
+en | older sister (of a male) | My older [sister] gave me a present.
+ja | 姉（弟から見て） | [姉]がプレゼントをくれました。
+zh | 姐姐（男称） | [姐姐]送了我礼物。
+es | hermana mayor (de un chico) | Mi [hermana] mayor me dio un regalo.
+id | kakak perempuan (sebutan adik lk.) | [Kakak] memberi saya hadiah.
+vi | chị gái (em trai gọi) | [Chị] tặng mình quà.
+
+@ ko-topik1 | 오빠 | 사람
+ex | [오빠]는 키가 커요.
+en | older brother (of a female) | My older [brother] is tall.
+ja | 兄（妹から見て） | [兄]は背が高いです。
+zh | 哥哥（女称） | 我[哥哥]个子很高。
+es | hermano mayor (de una chica) | Mi [hermano] mayor es alto.
+id | kakak laki-laki (sebutan adik pr.) | [Kakak] saya tinggi.
+vi | anh trai (em gái gọi) | [Anh] mình cao lắm.
+
+@ ko-topik1 | 언니 | 사람
+ex | [언니]하고 쇼핑을 했어요.
+en | older sister (of a female) | I went shopping with my older [sister].
+ja | 姉（妹から見て） | [姉]と買い物をしました。
+zh | 姐姐（女称） | 我和[姐姐]去逛街了。
+es | hermana mayor (de una chica) | Fui de compras con mi [hermana] mayor.
+id | kakak perempuan (sebutan adik pr.) | Saya belanja bareng [kakak].
+vi | chị gái (em gái gọi) | Mình đi mua sắm với [chị].
+
+@ ko-topik1 | 동생 | 사람
+ex | [동생]은 고등학생이에요.
+en | younger sibling | My [younger sibling] is in high school.
+ja | 弟、妹 | [弟]は高校生です。
+zh | 弟弟，妹妹 | 我[弟弟]是高中生。
+es | hermano menor | Mi [hermano] menor está en el instituto.
+id | adik | [Adik] saya anak SMA.
+vi | em | [Em] mình là học sinh cấp ba.
+
+@ ko-topik1 | 할아버지 | 사람
+ex | [할아버지]는 산책을 좋아하세요.
+en | grandfather | My [grandfather] likes taking walks.
+ja | 祖父、おじいさん | [祖父]は散歩が好きです。
+zh | 爷爷 | 我[爷爷]喜欢散步。
+es | abuelo | A mi [abuelo] le gusta pasear.
+id | kakek | [Kakek] suka jalan-jalan.
+vi | ông | [Ông] mình thích đi dạo.
+
+@ ko-topik1 | 할머니 | 사람
+ex | [할머니] 댁에 갈 거예요.
+en | grandmother | I'm going to my [grandmother]'s house.
+ja | 祖母、おばあさん | [祖母]の家に行きます。
+zh | 奶奶 | 我要去[奶奶]家。
+es | abuela | Voy a casa de mi [abuela].
+id | nenek | Saya mau ke rumah [nenek].
+vi | bà | Mình sẽ đến nhà [bà].
+
+@ ko-topik1 | 남편 | 사람
+ex | [남편]은 지금 출장 중이에요.
+en | husband | My [husband] is on a business trip.
+ja | 夫 | [夫]は今出張中です。
+zh | 丈夫，老公 | 我[丈夫]在出差。
+es | marido | Mi [marido] está de viaje de negocios.
+id | suami | [Suami] saya sedang dinas luar.
+vi | chồng | [Chồng] mình đang đi công tác.
+
+@ ko-topik1 | 아내 | 사람
+ex | [아내]가 김치를 만들었어요.
+en | wife | My [wife] made kimchi.
+ja | 妻 | [妻]がキムチを作りました。
+zh | 妻子，老婆 | 我[妻子]做了泡菜。
+es | esposa | Mi [esposa] ha hecho kimchi.
+id | istri | [Istri] saya membuat kimchi.
+vi | vợ | [Vợ] mình làm kim chi.
+
+@ ko-topik1 | 남자 | 사람
+ex | 저 [남자]는 누구예요?
+en | man, male | Who is that [man]?
+ja | 男の人 | あの[男の人]はだれですか。
+zh | 男人，男的 | 那个[男的]是谁？
+es | hombre | ¿Quién es ese [hombre]?
+id | laki-laki, pria | Siapa [pria] itu?
+vi | đàn ông, con trai | [Anh] kia là ai?
+
+@ ko-topik1 | 여자 | 사람
+ex | [여자] 화장실은 이쪽이에요.
+en | woman, female | The [women]'s restroom is this way.
+ja | 女の人、女性 | [女性]用トイレはこちらです。
+zh | 女人，女的 | [女]洗手间在这边。
+es | mujer | El baño de [mujeres] está por aquí.
+id | perempuan, wanita | Toilet [wanita] di sebelah sini.
+vi | phụ nữ, con gái | Nhà vệ sinh [nữ] ở phía này.
+
+@ ko-topik1 | 학생 | 사람
+ex | 저는 한국어를 배우는 [학생]이에요.
+en | student | I'm a [student] learning Korean.
+ja | 学生 | 私は韓国語を学ぶ[学生]です。
+zh | 学生 | 我是学韩语的[学生]。
+es | estudiante | Soy [estudiante] de coreano.
+id | pelajar, siswa | Saya [pelajar] bahasa Korea.
+vi | học sinh, sinh viên | Mình là [sinh viên] học tiếng Hàn.
+
+@ ko-topik1 | 의사 | 사람
+ex | [의사]가 푹 쉬라고 했어요.
+en | doctor | The [doctor] told me to rest well.
+ja | 医者 | [医者]にゆっくり休むように言われました。
+zh | 医生 | [医生]让我好好休息。
+es | médico | El [médico] me dijo que descansara bien.
+id | dokter | [Dokter] bilang saya harus istirahat.
+vi | bác sĩ | [Bác sĩ] bảo mình nghỉ ngơi cho khỏe.
+
+@ ko-topik1 | 간호사 | 사람
+ex | [간호사]가 이름을 불렀어요.
+en | nurse | The [nurse] called my name.
+ja | 看護師 | [看護師]さんが名前を呼びました。
+zh | 护士 | [护士]叫了我的名字。
+es | enfermero | El [enfermero] dijo mi nombre.
+id | perawat | [Perawat] memanggil nama saya.
+vi | y tá | [Y tá] đã gọi tên mình.
+
+@ ko-topik1 | 경찰 | 사람
+ex | [경찰]에게 길을 물었어요.
+en | police officer | I asked a [police officer] for directions.
+ja | 警察官 | [警察官]に道を聞きました。
+zh | 警察 | 我向[警察]问了路。
+es | policía | Le pregunté el camino a un [policía].
+id | polisi | Saya bertanya jalan kepada [polisi].
+vi | cảnh sát | Mình đã hỏi đường [cảnh sát].
+
+@ ko-topik1 | 회사원 | 사람
+ex | 우리 아버지는 [회사원]이에요.
+en | office worker | My father is an [office worker].
+ja | 会社員 | 父は[会社員]です。
+zh | 公司职员 | 我爸爸是[公司职员]。
+es | oficinista, empleado | Mi padre es [oficinista].
+id | karyawan | Ayah saya [karyawan] kantor.
+vi | nhân viên công ty | Bố mình là [nhân viên công ty].
+
+@ ko-topik1 | 점원 | 사람
+ex | [점원]에게 사이즈를 물어봤어요.
+en | shop clerk | I asked the [clerk] about the size.
+ja | 店員 | [店員]にサイズを聞きました。
+zh | 店员 | 我向[店员]问了尺码。
+es | dependiente | Le pregunté la talla al [dependiente].
+id | pramuniaga | Saya tanya ukuran ke [pramuniaga].
+vi | nhân viên bán hàng | Mình hỏi [người bán] về cỡ.
+
+@ ko-topik1 | 기사 | 사람
+ex | [기사]님, 여기서 세워 주세요.
+en | driver | [Driver], please stop here.
+ja | 運転手 | [運転手]さん、ここで止めてください。
+zh | 司机 | [师傅]，请在这儿停车。
+es | conductor, chófer | [Conductor], pare aquí, por favor.
+id | sopir | Pak [Sopir], berhenti di sini.
+vi | tài xế | [Bác tài] ơi, dừng ở đây ạ.
+
+@ ko-topik1 | 빵 | 음식
+ex | 아침에 [빵]을 먹었어요.
+en | bread | I had [bread] in the morning.
+ja | パン | 朝[パン]を食べました。
+zh | 面包 | 我早上吃了[面包]。
+es | pan | Por la mañana comí [pan].
+id | roti | Pagi tadi saya makan [roti].
+vi | bánh mì | Sáng mình ăn [bánh mì].
+
+@ ko-topik1 | 우유 | 음식
+ex | [우유]를 컵에 따랐어요.
+en | milk | I poured [milk] into the cup.
+ja | 牛乳 | コップに[牛乳]を注ぎました。
+zh | 牛奶 | 我把[牛奶]倒进了杯子。
+es | leche | Eché [leche] en el vaso.
+id | susu | Saya menuang [susu] ke gelas.
+vi | sữa | Mình rót [sữa] vào cốc.
+
+@ ko-topik1 | 주스 | 음식
+ex | 오렌지 [주스] 주세요.
+en | juice | Orange [juice], please.
+ja | ジュース | オレンジ[ジュース]をください。
+zh | 果汁 | 请给我一杯橙[汁]。
+es | zumo | Un [zumo] de naranja, por favor.
+id | jus | Minta [jus] jeruk.
+vi | nước ép | Cho mình [nước ép] cam.
+
+@ ko-topik1 | 술 | 음식
+ex | 저는 [술]을 못 마셔요.
+en | alcohol, liquor | I can't drink [alcohol].
+ja | お酒 | 私は[お酒]が飲めません。
+zh | 酒 | 我不能喝[酒]。
+es | alcohol, bebida alcohólica | No puedo beber [alcohol].
+id | minuman keras | Saya tidak bisa minum [alkohol].
+vi | rượu | Mình không uống được [rượu].
+
+@ ko-topik1 | 달걀 | 음식
+ex | [달걀] 두 개를 삶았어요.
+en | egg | I boiled two [eggs].
+ja | 卵 | [卵]を二つゆでました。
+zh | 鸡蛋 | 我煮了两个[鸡蛋]。
+es | huevo | He cocido dos [huevos].
+id | telur | Saya merebus dua [telur].
+vi | trứng | Mình luộc hai quả [trứng].

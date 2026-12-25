@@ -1,0 +1,224 @@
+@ es-deleb | salud | 건강
+ex | El deporte es bueno para la [salud].
+en | health | Sport is good for your [health].
+ko | 건강 | 운동은 [건강]에 좋아요.
+ja | 健康 | 運動は[健康]にいいです。
+zh | 健康 | 运动对[身体]好。
+id | kesehatan | Olahraga baik untuk [kesehatan].
+vi | sức khỏe | Thể thao tốt cho [sức khỏe].
+
+@ es-deleb | síntoma | 건강
+ex | ¿Desde cuándo tiene estos [síntomas]?
+en | symptom | How long have you had these [symptoms]?
+ko | 증상 | 언제부터 이런 [증상]이 있었어요?
+ja | 症状 | いつからこの[症状]がありますか。
+zh | 症状 | 这些[症状]从什么时候开始的？
+id | gejala | Sejak kapan Anda punya [gejala] ini?
+vi | triệu chứng | Anh có [triệu chứng] này từ bao giờ?
+
+@ es-deleb | receta | 건강
+ex | Sin [receta] no se vende.
+en | prescription | It isn't sold without a [prescription].
+ko | 처방전 | [처방전] 없이는 안 팔아요.
+ja | 処方箋 | [処方箋]がないと買えません。
+zh | 处方 | 没有[处方]不能卖。
+id | resep dokter | Tidak dijual tanpa [resep].
+vi | đơn thuốc | Không có [đơn] thì không bán.
+
+@ es-deleb | tratamiento | 건강
+ex | El [tratamiento] dura dos semanas.
+en | treatment | The [treatment] lasts two weeks.
+ko | 치료 | [치료]는 2주 걸려요.
+ja | 治療 | [治療]は二週間かかります。
+zh | 治疗 | [治疗]要两个星期。
+id | pengobatan | [Pengobatan]nya dua minggu.
+vi | việc điều trị | [Đợt điều trị] kéo dài hai tuần.
+
+@ es-deleb | herida | 건강
+ex | La [herida] ya está curada.
+en | wound, injury | The [wound] has healed.
+ko | 상처 | [상처]가 다 나았어요.
+ja | 傷 | [傷]はもう治りました。
+zh | 伤口 | [伤口]已经好了。
+id | luka | [Luka]nya sudah sembuh.
+vi | vết thương | [Vết thương] đã lành rồi.
+
+@ es-deleb | alergia | 건강
+ex | Tengo [alergia] a los gatos.
+en | allergy | I have a cat [allergy].
+ko | 알레르기 | 저는 고양이 [알레르기]가 있어요.
+ja | アレルギー | 猫[アレルギー]があります。
+zh | 过敏 | 我对猫[过敏]。
+id | alergi | Saya [alergi] kucing.
+vi | dị ứng | Mình bị [dị ứng] mèo.
+
+@ es-deleb | estrés | 건강
+ex | El [estrés] no me deja dormir.
+en | stress | [Stress] keeps me from sleeping.
+ko | 스트레스 | [스트레스] 때문에 잠을 못 자요.
+ja | ストレス | [ストレス]で眠れません。
+zh | 压力 | [压力]大得我睡不着。
+id | stres | [Stres] membuat saya tidak bisa tidur.
+vi | căng thẳng | [Căng thẳng] làm mình mất ngủ.
+
+@ es-deleb | cirugía | 건강
+ex | La [cirugía] salió muy bien.
+en | surgery | The [surgery] went very well.
+ko | 수술 | [수술]은 아주 잘됐어요.
+ja | 手術 | [手術]はとてもうまくいきました。
+zh | 手术 | [手术]很成功。
+id | operasi | [Operasi]nya berjalan lancar.
+vi | phẫu thuật | [Ca mổ] diễn ra rất tốt.
+
+@ es-deleb | vacuna | 건강
+ex | Ya me he puesto la [vacuna].
+en | vaccine | I've already had the [vaccine].
+ko | 예방 접종, 백신 | 벌써 [예방 접종]을 했어요.
+ja | ワクチン | もう[ワクチン]を打ちました。
+zh | 疫苗 | 我已经打了[疫苗]。
+id | vaksin | Saya sudah mendapat [vaksin].
+vi | vắc-xin | Mình tiêm [vắc-xin] rồi.
+
+@ es-deleb | urgencias | 건강
+ex | Lo llevaron a [urgencias].
+en | emergency room | They took him to the [emergency room].
+ko | 응급실 | 그는 [응급실]로 실려 갔어요.
+ja | 救急外来 | 彼は[救急外来]に運ばれました。
+zh | 急诊 | 他被送去了[急诊]。
+id | unit gawat darurat | Dia dibawa ke [UGD].
+vi | phòng cấp cứu | Anh ấy được đưa vào [cấp cứu].
+
+@ es-deleb | gripe | 건강
+ex | Estoy en cama con [gripe].
+en | flu | I'm in bed with the [flu].
+ko | 독감 | [독감]에 걸려 누워 있어요.
+ja | インフルエンザ | [インフルエンザ]で寝込んでいます。
+zh | 流感 | 我得了[流感]躺在床上。
+id | flu | Saya terbaring karena [flu].
+vi | cúm | Mình bị [cúm] nằm bẹp.
+
+@ es-deleb | tos | 건강
+ex | Esta [tos] no se me quita.
+en | cough | I can't get rid of this [cough].
+ko | 기침 | 이 [기침]이 안 떨어져요.
+ja | せき | この[せき]がなかなか治りません。
+zh | 咳嗽 | 这[咳嗽]老是好不了。
+id | batuk | [Batuk] ini tidak hilang-hilang.
+vi | cơn ho | Cơn [ho] này mãi không dứt.
+
+@ es-deleb | mareo | 건강
+ex | En los barcos siento [mareo].
+en | dizziness, motion sickness | I feel [dizzy] on boats.
+ko | 어지럼증, 멀미 | 배를 타면 [멀미]가 나요.
+ja | めまい、乗り物酔い | 船に乗ると[酔います]。
+zh | 头晕 | 我一坐船就[晕]。
+id | pusing, mabuk perjalanan | Saya [mabuk] kalau naik kapal.
+vi | chóng mặt, say xe | Đi thuyền là mình bị [say].
+
+@ es-deleb | dieta | 건강
+ex | Sigo una [dieta] sin sal.
+en | diet | I'm on a salt-free [diet].
+ko | 식단, 식이 요법 | 저는 저염 [식단]을 지켜요.
+ja | 食事療法 | 塩分を控えた[食事]をしています。
+zh | 饮食方案 | 我在吃无盐[餐]。
+id | diet | Saya sedang [diet] tanpa garam.
+vi | chế độ ăn | Mình đang theo [chế độ ăn] không muối.
+
+@ es-deleb | hábito | 건강
+ex | Leer cada día es un buen [hábito].
+en | habit | Reading every day is a good [habit].
+ko | 습관 | 매일 책 읽기는 좋은 [습관]이에요.
+ja | 癖、習慣 | 毎日の読書はいい[習慣]です。
+zh | 习惯 | 每天读书是个好[习惯]。
+id | kebiasaan | Membaca tiap hari itu [kebiasaan] baik.
+vi | thói quen | Đọc sách mỗi ngày là [thói quen] tốt.
+
+@ es-deleb | bienestar | 건강
+ex | Dormir bien mejora el [bienestar].
+en | well-being | Sleeping well improves [well-being].
+ko | 안녕, 웰빙 | 잘 자면 [몸과 마음]이 편해져요.
+ja | 心身の健やかさ | よく眠ると[体調]が良くなります。
+zh | 身心舒适 | 睡得好能提升[身心状态]。
+id | kesejahteraan | Tidur nyenyak meningkatkan [kebugaran].
+vi | sự khỏe khoắn | Ngủ ngon giúp [tinh thần thể chất] tốt hơn.
+
+@ es-deleb | paciente | 건강
+ex | El médico escucha al [paciente].
+en | patient | The doctor listens to the [patient].
+ko | 환자 | 의사가 [환자]의 말을 들어요.
+ja | 患者 | 医者は[患者]の話を聞きます。
+zh | 病人 | 医生在听[病人]说话。
+id | pasien | Dokter mendengarkan [pasien].
+vi | bệnh nhân | Bác sĩ lắng nghe [bệnh nhân].
+
+@ es-deleb | hueso | 건강
+ex | La leche es buena para los [huesos].
+en | bone | Milk is good for your [bones].
+ko | 뼈 | 우유는 [뼈]에 좋아요.
+ja | 骨 | 牛乳は[骨]にいいです。
+zh | 骨头 | 牛奶对[骨骼]好。
+id | tulang | Susu baik untuk [tulang].
+vi | xương | Sữa tốt cho [xương].
+
+@ es-deleb | sangre | 건강
+ex | Me van a sacar [sangre].
+en | blood | They're going to take some [blood].
+ko | 피, 혈액 | [피]를 뽑을 거예요.
+ja | 血 | [血]を採ります。
+zh | 血 | 要给我抽[血]了。
+id | darah | [Darah] saya akan diambil.
+vi | máu | Người ta sắp lấy [máu] mình.
+
+@ es-deleb | piel | 건강
+ex | Tengo la [piel] muy seca.
+en | skin | My [skin] is very dry.
+ko | 피부 | 제 [피부]는 아주 건조해요.
+ja | 肌 | [肌]がとても乾燥しています。
+zh | 皮肤 | 我[皮肤]很干。
+id | kulit | [Kulit] saya kering sekali.
+vi | làn da | [Da] mình khô lắm.
+
+@ es-deleb | corazón | 건강
+ex | El [corazón] me late muy rápido.
+en | heart | My [heart] is beating very fast.
+ko | 심장 | [심장]이 아주 빨리 뛰어요.
+ja | 心臓 | [心臓]がどきどきしています。
+zh | 心脏 | 我的[心]跳得很快。
+id | jantung | [Jantung] saya berdetak cepat sekali.
+vi | tim | [Tim] mình đập nhanh quá.
+
+@ es-deleb | pulmón | 건강
+ex | Fumar daña los [pulmones].
+en | lung | Smoking damages your [lungs].
+ko | 폐 | 담배는 [폐]를 해쳐요.
+ja | 肺 | たばこは[肺]を傷めます。
+zh | 肺 | 吸烟伤[肺]。
+id | paru-paru | Merokok merusak [paru-paru].
+vi | phổi | Hút thuốc hại [phổi].
+
+@ es-deleb | cuidado | 자주 쓰는 표현
+ex | Ten [cuidado] con el escalón.
+en | care, caution | Be [careful] with the step.
+ko | 조심, 주의 | 계단 턱 [조심]하세요.
+ja | 注意 | 段差に[気をつけて]ください。
+zh | 小心 | [小心]台阶。
+id | hati-hati | [Hati-hati] dengan anak tangganya.
+vi | sự cẩn thận | [Cẩn thận] bậc thềm nhé.
+
+@ es-deleb | peso | 건강
+ex | He perdido [peso] este verano.
+en | weight | I've lost [weight] this summer.
+ko | 체중, 몸무게 | 이번 여름에 [살]이 빠졌어요.
+ja | 体重 | この夏は[体重]が減りました。
+zh | 体重 | 这个夏天我[体重]减轻了。
+id | berat badan | [Berat badan] saya turun musim panas ini.
+vi | cân nặng | Hè này mình giảm [cân].
+
+@ es-deleb | baja | 회사·공부
+ex | Está de [baja] por enfermedad.
+en | sick leave, leave | He is on sick [leave].
+ko | 병가, 휴직 | 그는 [병가] 중이에요.
+ja | 休職 | 彼は病気[休暇]中です。
+zh | 病假 | 他在休[病假]。
+id | cuti sakit | Dia sedang [cuti] sakit.
+vi | nghỉ ốm | Anh ấy đang [nghỉ phép] vì ốm.

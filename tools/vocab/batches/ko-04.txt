@@ -1,0 +1,224 @@
+@ ko | 듣다 | 기본 동사·형용사
+ex | 다시 [들어] 보세요.
+en | to listen, hear | [Listen] again.
+ja | 聞く | もう一度[聞いて]ください。
+zh | 听 | 再[听]一遍。
+es | oír, escuchar | [Escucha] otra vez.
+id | mendengar | Coba [dengar] lagi.
+vi | nghe | [Nghe] lại đi.
+
+@ ko | 말하다 | 기본 동사·형용사
+ex | 천천히 [말해] 주세요.
+en | to speak | Please [speak] slowly.
+ja | 話す | ゆっくり[話して]ください。
+zh | 说 | 请[说]慢一点。
+es | hablar | [Habla] despacio, por favor.
+id | berbicara | Tolong [bicara] pelan-pelan.
+vi | nói | Xin [nói] chậm thôi.
+
+@ ko | 읽다 | 기본 동사·형용사
+ex | 이 글을 [읽어] 보세요.
+en | to read | Try [reading] this.
+ja | 読む | この文章を[読んで]みてください。
+zh | 读 | 你[读]一下这篇文章。
+es | leer | Prueba a [leer] este texto.
+id | membaca | Coba [baca] tulisan ini.
+vi | đọc | Thử [đọc] cái này.
+
+@ ko | 쓰다 | 기본 동사·형용사
+ex | 여기에 이름을 [쓰세요].
+en | to write, use | [Write] your name here.
+ja | 書く、使う | ここに名前を[書いて]ください。
+zh | 写，用 | 请在这里[写]名字。
+es | escribir, usar | [Escribe] tu nombre aquí.
+id | menulis, memakai | [Tulis] nama Anda di sini.
+vi | viết, dùng | [Viết] tên vào đây.
+
+@ ko | 사다 | 기본 동사·형용사
+ex | 선물을 [사고] 싶어요.
+en | to buy | I want to [buy] a gift.
+ja | 買う | プレゼントを[買い]たいです。
+zh | 买 | 我想[买]礼物。
+es | comprar | Quiero [comprar] un regalo.
+id | membeli | Saya ingin [beli] hadiah.
+vi | mua | Mình muốn [mua] quà.
+
+@ ko | 팔다 | 기본 동사·형용사
+ex | 여기서 표를 [팔아요].
+en | to sell | They [sell] tickets here.
+ja | 売る | ここでチケットを[売って]います。
+zh | 卖 | 这里[卖]票。
+es | vender | Aquí [venden] entradas.
+id | menjual | Di sini [jual] tiket.
+vi | bán | Ở đây [bán] vé.
+
+@ ko | 주다 | 기본 동사·형용사
+ex | 이거 하나 [주세요].
+en | to give | [Give] me one of these, please.
+ja | あげる、くれる | これを一つ[ください]。
+zh | 给 | 请[给]我一个这个。
+es | dar | [Deme] uno de estos.
+id | memberi | [Beri] saya satu yang ini.
+vi | cho, đưa | [Cho] tôi một cái này.
+
+@ ko | 받다 | 기본 동사·형용사
+ex | 전화를 안 [받아요].
+en | to receive, to answer a call | They're not [answering] the phone.
+ja | 受ける、電話に出る | 電話に[出]ません。
+zh | 收，接 | 他不[接]电话。
+es | recibir, contestar | No [coge] el teléfono.
+id | menerima, mengangkat | Teleponnya tidak [diangkat].
+vi | nhận, bắt máy | Họ không [bắt] máy.
+
+@ ko | 만나다 | 기본 동사·형용사
+ex | 몇 시에 [만날까요]?
+en | to meet | What time shall we [meet]?
+ja | 会う | 何時に[会い]ましょうか。
+zh | 见面 | 我们几点[见面]？
+es | quedar, reunirse | ¿A qué hora [quedamos]?
+id | bertemu | Jam berapa kita [bertemu]?
+vi | gặp | Mấy giờ mình [gặp]?
+
+@ ko | 기다리다 | 기본 동사·형용사
+ex | 잠깐만 [기다리세요].
+en | to wait | Please [wait] a moment.
+ja | 待つ | 少々[お待ち]ください。
+zh | 等 | 请[等]一下。
+es | esperar | [Espere] un momento, por favor.
+id | menunggu | [Tunggu] sebentar.
+vi | đợi | Xin [đợi] một chút.
+
+@ ko | 찾다 | 기본 동사·형용사
+ex | 지갑을 [찾고] 있어요.
+en | to look for | I'm [looking for] my wallet.
+ja | 探す | 財布を[探して]います。
+zh | 找 | 我在[找]钱包。
+es | buscar | Estoy [buscando] mi cartera.
+id | mencari | Saya sedang [mencari] dompet.
+vi | tìm | Mình đang [tìm] ví.
+
+@ ko | 알다 | 기본 동사·형용사
+ex | 그 사람을 [알아요]?
+en | to know | Do you [know] that person?
+ja | 知る、わかる | あの人を[知って]いますか。
+zh | 知道，认识 | 你[认识]那个人吗？
+es | saber, conocer | ¿[Conoces] a esa persona?
+id | tahu, kenal | Anda [kenal] orang itu?
+vi | biết | Bạn có [biết] người đó không?
+
+@ ko | 모르다 | 기본 동사·형용사
+ex | 잘 [모르겠어요].
+en | to not know | I'm [not sure].
+ja | 知らない、わからない | よく[わかりません]。
+zh | 不知道 | 我[不太清楚]。
+es | no saber | [No lo sé] muy bien.
+id | tidak tahu | Saya [kurang tahu].
+vi | không biết | Mình [không rõ].
+
+@ ko | 좋아하다 | 기본 동사·형용사
+ex | 매운 음식을 [좋아해요].
+en | to like | I [like] spicy food.
+ja | 好きだ | 辛い料理が[好き]です。
+zh | 喜欢 | 我[喜欢]吃辣的。
+es | gustar | Me [gusta] la comida picante.
+id | suka | Saya [suka] makanan pedas.
+vi | thích | Mình [thích] đồ cay.
+
+@ ko | 싫어하다 | 기본 동사·형용사
+ex | 비 오는 날을 [싫어해요].
+en | to dislike | I [dislike] rainy days.
+ja | 嫌いだ | 雨の日は[嫌い]です。
+zh | 讨厌 | 我[讨厌]下雨天。
+es | no gustar, odiar | [Odio] los días de lluvia.
+id | benci, tidak suka | Saya [benci] hari hujan.
+vi | ghét | Mình [ghét] ngày mưa.
+
+@ ko | 자다 | 기본 동사·형용사
+ex | 보통 열한 시에 [자요].
+en | to sleep | I usually [sleep] at eleven.
+ja | 寝る | 普段は11時に[寝ます]。
+zh | 睡觉 | 我一般十一点[睡觉]。
+es | dormir | Normalmente me voy a [dormir] a las once.
+id | tidur | Saya biasanya [tidur] jam sebelas.
+vi | ngủ | Mình thường [ngủ] lúc mười một giờ.
+
+@ ko | 일어나다 | 기본 동사·형용사
+ex | 일곱 시에 [일어나요].
+en | to get up | I [get up] at seven.
+ja | 起きる | 7時に[起きます]。
+zh | 起床 | 我七点[起床]。
+es | levantarse | Me [levanto] a las siete.
+id | bangun | Saya [bangun] jam tujuh.
+vi | thức dậy | Mình [dậy] lúc bảy giờ.
+
+@ ko | 크다 | 기본 동사·형용사
+ex | 이 옷은 너무 [커요].
+en | to be big | These clothes are too [big].
+ja | 大きい | この服は[大き]すぎます。
+zh | 大 | 这件衣服太[大]了。
+es | grande | Esta ropa es demasiado [grande].
+id | besar | Baju ini terlalu [besar].
+vi | to, lớn | Áo này [to] quá.
+
+@ ko | 작다 | 기본 동사·형용사
+ex | 방이 조금 [작아요].
+en | to be small | The room is a bit [small].
+ja | 小さい | 部屋が少し[小さい]です。
+zh | 小 | 房间有点[小]。
+es | pequeño | El cuarto es un poco [pequeño].
+id | kecil | Kamarnya agak [kecil].
+vi | nhỏ | Phòng hơi [nhỏ].
+
+@ ko | 비싸다 | 기본 동사·형용사
+ex | 너무 [비싸요].
+en | to be expensive | It's too [expensive].
+ja | 高い（値段） | [高]すぎます。
+zh | 贵 | 太[贵]了。
+es | caro | Es demasiado [caro].
+id | mahal | [Mahal] sekali.
+vi | đắt | [Đắt] quá.
+
+@ ko | 싸다 | 기본 동사·형용사
+ex | 생각보다 [싸요].
+en | to be cheap | It's [cheaper] than I thought.
+ja | 安い | 思ったより[安い]です。
+zh | 便宜 | 比想象的[便宜]。
+es | barato | Es más [barato] de lo que creía.
+id | murah | Lebih [murah] dari dugaan saya.
+vi | rẻ | [Rẻ] hơn mình tưởng.
+
+@ ko | 바쁘다 | 기본 동사·형용사
+ex | 요즘 많이 [바빠요].
+en | to be busy | I'm very [busy] these days.
+ja | 忙しい | 最近とても[忙しい]です。
+zh | 忙 | 我最近很[忙]。
+es | ocupado | Últimamente estoy muy [ocupado].
+id | sibuk | Akhir-akhir ini saya [sibuk] sekali.
+vi | bận | Dạo này mình [bận] lắm.
+
+@ ko | 피곤하다 | 기본 동사·형용사
+ex | 오늘은 정말 [피곤해요].
+en | to be tired | I'm really [tired] today.
+ja | 疲れている | 今日は本当に[疲れました]。
+zh | 累 | 今天真[累]。
+es | cansado | Hoy estoy muy [cansado].
+id | capek, lelah | Hari ini saya benar-benar [capek].
+vi | mệt | Hôm nay mình [mệt] thật.
+
+@ ko | 재미있다 | 기본 동사·형용사
+ex | 그 영화는 정말 [재미있어요].
+en | to be fun | That movie is really [fun].
+ja | 面白い | あの映画は本当に[面白い]です。
+zh | 有意思 | 那部电影真[有意思]。
+es | divertido | Esa película es muy [divertida].
+id | seru, menarik | Film itu benar-benar [seru].
+vi | thú vị, vui | Phim đó [hay] thật.
+
+@ ko | 괜찮다 | 기본 동사·형용사
+ex | 저는 [괜찮아요].
+en | to be okay | I'm [okay].
+ja | 大丈夫だ | 私は[大丈夫]です。
+zh | 没关系，还好 | 我[没事]。
+es | estar bien | Estoy [bien].
+id | tidak apa-apa | Saya [tidak apa-apa].
+vi | ổn, không sao | Mình [ổn].

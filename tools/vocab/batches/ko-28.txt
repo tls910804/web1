@@ -1,0 +1,224 @@
+@ ko | 수건 | 일상·약속
+ex | [수건]으로 머리를 말렸어요.
+en | towel | I dried my hair with a [towel].
+ja | タオル | [タオル]で髪を乾かしました。
+zh | 毛巾 | 我用[毛巾]擦干了头发。
+es | toalla | Me sequé el pelo con la [toalla].
+id | handuk | Saya mengeringkan rambut dengan [handuk].
+vi | khăn tắm | Mình lau tóc bằng [khăn].
+
+@ ko | 비누 | 일상·약속
+ex | [비누]로 손을 씻어요.
+en | soap | Wash your hands with [soap].
+ja | 石けん | [石けん]で手を洗います。
+zh | 肥皂 | 用[肥皂]洗手。
+es | jabón | Lávate las manos con [jabón].
+id | sabun | Cuci tangan pakai [sabun].
+vi | xà phòng | Rửa tay bằng [xà phòng].
+
+@ ko | 칫솔 | 일상·약속
+ex | 새 [칫솔]을 꺼냈어요.
+en | toothbrush | I took out a new [toothbrush].
+ja | 歯ブラシ | 新しい[歯ブラシ]を出しました。
+zh | 牙刷 | 我拿出一把新[牙刷]。
+es | cepillo de dientes | He sacado un [cepillo de dientes] nuevo.
+id | sikat gigi | Saya ambil [sikat gigi] baru.
+vi | bàn chải đánh răng | Mình lấy [bàn chải] mới.
+
+@ ko | 치약 | 일상·약속
+ex | [치약]이 다 떨어졌어요.
+en | toothpaste | We're out of [toothpaste].
+ja | 歯磨き粉 | [歯磨き粉]がなくなりました。
+zh | 牙膏 | [牙膏]用完了。
+es | pasta de dientes | Se ha acabado la [pasta de dientes].
+id | pasta gigi | [Pasta gigi]nya habis.
+vi | kem đánh răng | Hết [kem đánh răng] rồi.
+
+@ ko | 휴지 | 일상·약속
+ex | [휴지] 좀 주세요.
+en | tissue | Could I have a [tissue]?
+ja | ティッシュ | [ティッシュ]をください。
+zh | 纸巾 | 请给我点[纸巾]。
+es | pañuelo de papel | Dame un [pañuelo], por favor.
+id | tisu | Minta [tisu].
+vi | khăn giấy | Cho mình xin [khăn giấy].
+
+@ ko | 쓰레기 | 일상·약속
+ex | [쓰레기]를 버리고 올게요.
+en | trash | I'll go take out the [trash].
+ja | ごみ | [ごみ]を捨ててきます。
+zh | 垃圾 | 我去扔一下[垃圾]。
+es | basura | Voy a tirar la [basura].
+id | sampah | Saya buang [sampah] dulu.
+vi | rác | Mình đi đổ [rác] đã.
+
+@ ko | 거울 | 일상·약속
+ex | [거울]을 보고 머리를 빗었어요.
+en | mirror | I combed my hair in the [mirror].
+ja | 鏡 | [鏡]を見て髪をとかしました。
+zh | 镜子 | 我照着[镜子]梳头。
+es | espejo | Me peiné mirando al [espejo].
+id | cermin | Saya menyisir di depan [cermin].
+vi | gương | Mình soi [gương] chải tóc.
+
+@ ko | 이불 | 일상·약속
+ex | [이불]을 덮고 누웠어요.
+en | blanket, duvet | I lay down under the [duvet].
+ja | 布団 | [布団]をかけて横になりました。
+zh | 被子 | 我盖上[被子]躺下了。
+es | edredón, manta | Me acosté tapado con el [edredón].
+id | selimut | Saya berbaring pakai [selimut].
+vi | chăn | Mình đắp [chăn] nằm.
+
+@ ko | 베개 | 일상·약속
+ex | [베개]가 너무 높아요.
+en | pillow | The [pillow] is too high.
+ja | 枕 | [枕]が高すぎます。
+zh | 枕头 | [枕头]太高了。
+es | almohada | La [almohada] está demasiado alta.
+id | bantal | [Bantal]nya terlalu tinggi.
+vi | gối | [Gối] cao quá.
+
+@ ko | 책상 | 장소
+ex | [책상] 정리를 했어요.
+en | desk | I tidied my [desk].
+ja | 机 | [机]を片付けました。
+zh | 书桌 | 我收拾了[书桌]。
+es | escritorio | He ordenado el [escritorio].
+id | meja belajar | Saya merapikan [meja belajar].
+vi | bàn học | Mình dọn [bàn học].
+
+@ ko | 서랍 | 장소
+ex | [서랍] 안에 열쇠가 있어요.
+en | drawer | The keys are in the [drawer].
+ja | 引き出し | [引き出し]の中に鍵があります。
+zh | 抽屉 | 钥匙在[抽屉]里。
+es | cajón | Las llaves están en el [cajón].
+id | laci | Kuncinya ada di [laci].
+vi | ngăn kéo | Chìa khóa ở trong [ngăn kéo].
+
+@ ko | 옷장 | 장소
+ex | [옷장]에 코트를 걸었어요.
+en | closet, wardrobe | I hung my coat in the [closet].
+ja | たんす、クローゼット | [クローゼット]にコートを掛けました。
+zh | 衣柜 | 我把大衣挂进了[衣柜]。
+es | armario | Colgué el abrigo en el [armario].
+id | lemari pakaian | Saya gantung mantel di [lemari].
+vi | tủ quần áo | Mình treo áo khoác vào [tủ quần áo].
+
+@ ko | 소파 | 장소
+ex | [소파]에서 잠이 들었어요.
+en | sofa | I fell asleep on the [sofa].
+ja | ソファー | [ソファー]で寝てしまいました。
+zh | 沙发 | 我在[沙发]上睡着了。
+es | sofá | Me quedé dormido en el [sofá].
+id | sofa | Saya ketiduran di [sofa].
+vi | ghế sô pha | Mình ngủ quên trên [sô pha].
+
+@ ko | 세탁기 | 일상·약속
+ex | [세탁기]를 돌렸어요.
+en | washing machine | I ran the [washing machine].
+ja | 洗濯機 | [洗濯機]を回しました。
+zh | 洗衣机 | 我开了[洗衣机]。
+es | lavadora | He puesto la [lavadora].
+id | mesin cuci | Saya menyalakan [mesin cuci].
+vi | máy giặt | Mình bật [máy giặt] rồi.
+
+@ ko | 에어컨 | 일상·약속
+ex | 더우면 [에어컨]을 켜세요.
+en | air conditioner | Turn on the [air conditioner] if you're hot.
+ja | エアコン | 暑かったら[エアコン]をつけてください。
+zh | 空调 | 热的话就开[空调]。
+es | aire acondicionado | Si tienes calor, pon el [aire acondicionado].
+id | AC | Kalau panas, nyalakan [AC].
+vi | điều hòa | Nóng thì bật [điều hòa] lên.
+
+@ ko | 선풍기 | 일상·약속
+ex | [선풍기] 바람이 시원해요.
+en | electric fan | The breeze from the [fan] is cool.
+ja | 扇風機 | [扇風機]の風が涼しいです。
+zh | 电风扇 | [电风扇]的风很凉快。
+es | ventilador | El aire del [ventilador] está fresquito.
+id | kipas angin | Angin [kipas]nya sejuk.
+vi | quạt máy | Gió [quạt] mát quá.
+
+@ ko | 열쇠 | 일상·약속
+ex | [열쇠]를 어디에 뒀지?
+en | key | Where did I put my [key]?
+ja | 鍵 | [鍵]をどこに置いたかな。
+zh | 钥匙 | 我把[钥匙]放哪儿了？
+es | llave | ¿Dónde habré dejado la [llave]?
+id | kunci | Di mana tadi saya taruh [kunci]?
+vi | chìa khóa | Mình để [chìa khóa] đâu nhỉ?
+
+@ ko | 비밀번호 | 일상·약속
+ex | 와이파이 [비밀번호]가 뭐예요?
+en | password | What's the Wi-Fi [password]?
+ja | パスワード | Wi-Fiの[パスワード]は何ですか。
+zh | 密码 | Wi-Fi[密码]是多少？
+es | contraseña | ¿Cuál es la [contraseña] del wifi?
+id | kata sandi | Apa [kata sandi] wifi-nya?
+vi | mật khẩu | [Mật khẩu] wifi là gì?
+
+@ ko | 충전기 | 일상·약속
+ex | [충전기] 좀 빌릴 수 있어요?
+en | charger | Can I borrow a [charger]?
+ja | 充電器 | [充電器]を借りられますか。
+zh | 充电器 | 能借一下[充电器]吗？
+es | cargador | ¿Me prestas el [cargador]?
+id | charger, pengisi daya | Boleh pinjam [charger]?
+vi | cục sạc | Cho mình mượn [sạc] được không?
+
+@ ko | 배터리 | 일상·약속
+ex | [배터리]가 얼마 안 남았어요.
+en | battery | My [battery] is almost dead.
+ja | バッテリー | [バッテリー]の残りが少ないです。
+zh | 电池，电量 | [电量]快没了。
+es | batería | Me queda poca [batería].
+id | baterai | [Baterai]nya tinggal sedikit.
+vi | pin | [Pin] sắp hết rồi.
+
+@ ko | 이어폰 | 일상·약속
+ex | [이어폰]을 끼고 들어요.
+en | earphones | I listen with [earphones] in.
+ja | イヤホン | [イヤホン]をつけて聞きます。
+zh | 耳机 | 我戴着[耳机]听。
+es | auriculares | Lo escucho con [auriculares].
+id | earphone | Saya dengar pakai [earphone].
+vi | tai nghe | Mình đeo [tai nghe] nghe.
+
+@ ko | 영상 | 취미·일
+ex | 재미있는 [영상]을 봤어요.
+en | video | I watched a funny [video].
+ja | 動画 | 面白い[動画]を見ました。
+zh | 视频 | 我看了个有趣的[视频]。
+es | vídeo | He visto un [vídeo] divertido.
+id | video | Saya menonton [video] lucu.
+vi | đoạn phim, video | Mình xem một [video] vui.
+
+@ ko | 문자 | 일상·약속
+ex | 도착하면 [문자] 주세요.
+en | text message | Send me a [text] when you get there.
+ja | メール（SMS） | 着いたら[メール]ください。
+zh | 短信 | 到了给我发[短信]。
+es | mensaje de texto | Mándame un [mensaje] cuando llegues.
+id | SMS, pesan singkat | Kirim [SMS] kalau sudah sampai.
+vi | tin nhắn | Đến nơi thì gửi [tin nhắn] nhé.
+
+@ ko | 전화 | 일상·약속
+ex | 이따가 [전화] 드릴게요.
+en | phone call | I'll give you a [call] later.
+ja | 電話 | あとで[電話]します。
+zh | 电话 | 我待会儿给您打[电话]。
+es | llamada | Luego le hago una [llamada].
+id | telepon | Nanti saya [telepon].
+vi | cuộc gọi, gọi điện | Lát nữa mình [gọi điện] nhé.
+
+@ ko | 번호표 | 쇼핑·돈
+ex | [번호표]를 뽑고 기다리세요.
+en | queue number ticket | Take a [number ticket] and wait.
+ja | 番号札 | [番号札]を取ってお待ちください。
+zh | 号码牌 | 请取[号码牌]等候。
+es | ticket de turno | Coja un [ticket de turno] y espere.
+id | nomor antrean | Ambil [nomor antrean] lalu tunggu.
+vi | phiếu số thứ tự | Lấy [phiếu số thứ tự] rồi đợi nhé.

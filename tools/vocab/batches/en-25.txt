@@ -1,0 +1,224 @@
+@ en | hungry | 음식
+ex | I'm so [hungry] right now.
+ko | 배고픈 | 지금 너무 [배고파요].
+ja | お腹がすいた | 今すごく[お腹がすいて]います。
+zh | 饿 | 我现在好[饿]。
+es | hambriento, con hambre | Ahora mismo tengo mucha [hambre].
+id | lapar | Sekarang saya [lapar] sekali.
+vi | đói | Giờ mình [đói] quá.
+
+@ en | thirsty | 음식
+ex | Are you [thirsty]?
+ko | 목마른 | [목말라요]?
+ja | のどが渇いた | [のどが渇いて]いますか。
+zh | 渴 | 你[渴]吗？
+es | sediento, con sed | ¿Tienes [sed]?
+id | haus | Apakah kamu [haus]?
+vi | khát | Bạn [khát] không?
+
+@ en | tired | 건강
+ex | I'm too [tired] to cook.
+ko | 피곤한 | 너무 [피곤해서] 요리를 못 하겠어요.
+ja | 疲れた | [疲れ]すぎて料理できません。
+zh | 累 | 我太[累]了，不想做饭。
+es | cansado | Estoy demasiado [cansado] para cocinar.
+id | capek | Saya terlalu [capek] untuk memasak.
+vi | mệt | Mình [mệt] quá, không nấu nổi.
+
+@ en | sleepy | 건강
+ex | I always get [sleepy] after lunch.
+ko | 졸린 | 점심 먹고 나면 늘 [졸려요].
+ja | 眠い | 昼食の後はいつも[眠く]なります。
+zh | 困 | 我午饭后总是[犯困]。
+es | con sueño, somnoliento | Siempre me entra [sueño] después de comer.
+id | mengantuk | Saya selalu [mengantuk] setelah makan siang.
+vi | buồn ngủ | Ăn trưa xong mình lúc nào cũng [buồn ngủ].
+
+@ en | busy | 일상·약속
+ex | I've been really [busy] lately.
+ko | 바쁜 | 요즘 정말 [바빴어요].
+ja | 忙しい | 最近本当に[忙しい]です。
+zh | 忙 | 我最近真的很[忙]。
+es | ocupado | Últimamente he estado muy [ocupado].
+id | sibuk | Akhir-akhir ini saya sangat [sibuk].
+vi | bận | Dạo này mình [bận] lắm.
+
+@ en | free time | 취미·일
+ex | What do you do in your [free time]?
+ko | 여가 시간 | [여가 시간]에 뭐 하세요?
+ja | 暇な時間, 余暇 | [暇な時間]は何をしていますか。
+zh | 业余时间, 空闲时间 | 你[业余时间]做什么？
+es | tiempo libre | ¿Qué haces en tu [tiempo libre]?
+id | waktu luang | Apa yang kamu lakukan di [waktu luang]?
+vi | thời gian rảnh | [Thời gian rảnh] bạn làm gì?
+
+@ en | weekend | 시간·약속
+ex | Do you have plans for the [weekend]?
+ko | 주말 | [주말]에 계획 있어요?
+ja | 週末 | [週末]の予定はありますか。
+zh | 周末 | 你[周末]有安排吗？
+es | fin de semana | ¿Tienes planes para el [fin de semana]?
+id | akhir pekan | Ada rencana [akhir pekan] ini?
+vi | cuối tuần | [Cuối tuần] bạn có kế hoạch gì không?
+
+@ en | holiday | 시간·약속
+ex | Tomorrow is a national [holiday].
+ko | 공휴일 | 내일은 [공휴일]이에요.
+ja | 祝日 | 明日は[祝日]です。
+zh | 假日, 节日 | 明天是法定[假日]。
+es | día festivo | Mañana es [día festivo].
+id | hari libur | Besok [hari libur] nasional.
+vi | ngày lễ | Mai là [ngày lễ].
+
+@ en | early | 시간·약속
+ex | I got up [early] today.
+ko | 일찍 | 오늘은 [일찍] 일어났어요.
+ja | 早く | 今日は[早く]起きました。
+zh | 早 | 我今天起得很[早]。
+es | temprano | Hoy me levanté [temprano].
+id | pagi-pagi, lebih awal | Hari ini saya bangun [pagi-pagi].
+vi | sớm | Hôm nay mình dậy [sớm].
+
+@ en | late | 시간·약속
+ex | Sorry, I'm running [late].
+ko | 늦은 | 미안해요, 좀 [늦을] 것 같아요.
+ja | 遅れて | すみません、[遅れ]そうです。
+zh | 迟, 晚 | 抱歉，我要[迟到]了。
+es | con retraso, tarde | Perdona, voy a llegar [tarde].
+id | terlambat | Maaf, saya akan [terlambat].
+vi | trễ | Xin lỗi, mình sắp đến [trễ].
+
+@ en | soon | 시간·약속
+ex | I'll be there [soon].
+ko | 곧 | [곧] 갈게요.
+ja | まもなく, すぐに | [すぐに]行きます。
+zh | 马上, 很快 | 我[马上]就到。
+es | pronto | Llego [pronto].
+id | segera | Saya akan [segera] sampai.
+vi | sắp, ngay | Mình đến [ngay].
+
+@ en | already | 시간·약속
+ex | I've [already] eaten.
+ko | 이미, 벌써 | 저는 [벌써] 먹었어요.
+ja | もう, すでに | [もう]食べました。
+zh | 已经 | 我[已经]吃过了。
+es | ya | [Ya] he comido.
+id | sudah | Saya [sudah] makan.
+vi | rồi, đã | Mình [đã] ăn rồi.
+
+@ en | still | 시간·약속
+ex | Are you [still] at work?
+ko | 아직도 | [아직도] 회사예요?
+ja | まだ | [まだ]会社にいるんですか。
+zh | 还, 仍然 | 你[还]在公司吗？
+es | todavía | ¿[Todavía] estás en el trabajo?
+id | masih | Kamu [masih] di kantor?
+vi | vẫn còn | Bạn [vẫn] ở công ty à?
+
+@ en | yet | 시간·약속
+ex | The package hasn't come [yet].
+ko | 아직 (~않다) | 소포가 [아직] 안 왔어요.
+ja | まだ(〜ない) | 荷物は[まだ]来ていません。
+zh | 尚(未) | 包裹[还]没到。
+es | aún | El paquete no ha llegado [aún].
+id | belum | Paketnya [belum] datang.
+vi | chưa | Bưu kiện [chưa] đến.
+
+@ en | sometimes | 시간·약속
+ex | I [sometimes] skip breakfast.
+ko | 가끔 | [가끔] 아침을 걸러요.
+ja | 時々 | [時々]朝食を抜きます。
+zh | 有时候 | 我[有时候]不吃早饭。
+es | a veces | [A veces] no desayuno.
+id | kadang-kadang | Saya [kadang-kadang] melewatkan sarapan.
+vi | thỉnh thoảng | [Thỉnh thoảng] mình bỏ bữa sáng.
+
+@ en | always | 시간·약속
+ex | She is [always] on time.
+ko | 항상 | 그녀는 [항상] 시간을 지켜요.
+ja | いつも | 彼女は[いつも]時間通りです。
+zh | 总是 | 她[总是]很准时。
+es | siempre | Ella [siempre] llega a la hora.
+id | selalu | Dia [selalu] tepat waktu.
+vi | luôn luôn | Cô ấy [luôn] đúng giờ.
+
+@ en | never | 시간·약속
+ex | I've [never] been to Spain.
+ko | 한 번도 (~않다) | 스페인에는 [한 번도] 안 가 봤어요.
+ja | 一度も(〜ない) | スペインには[一度も]行ったことがありません。
+zh | 从来没 | 我[从来没]去过西班牙。
+es | nunca | [Nunca] he estado en España.
+id | tidak pernah | Saya [tidak pernah] ke Spanyol.
+vi | chưa bao giờ | Mình [chưa bao giờ] đến Tây Ban Nha.
+
+@ en | usually | 시간·약속
+ex | I [usually] walk to work.
+ko | 보통, 대개 | 저는 [보통] 걸어서 출근해요.
+ja | たいてい, 普段 | [普段]は歩いて通勤します。
+zh | 通常 | 我[通常]走路上班。
+es | normalmente | [Normalmente] voy andando al trabajo.
+id | biasanya | Saya [biasanya] jalan kaki ke kantor.
+vi | thường | Mình [thường] đi bộ đi làm.
+
+@ en | often | 시간·약속
+ex | We [often] eat out on Fridays.
+ko | 자주 | 우리는 금요일에 [자주] 외식해요.
+ja | よく, しばしば | 金曜日は[よく]外食します。
+zh | 经常 | 我们周五[经常]下馆子。
+es | a menudo | [A menudo] comemos fuera los viernes.
+id | sering | Kami [sering] makan di luar tiap Jumat.
+vi | hay, thường xuyên | Thứ Sáu chúng tôi [hay] ăn ngoài.
+
+@ en | together | 사람
+ex | Let's study [together].
+ko | 함께, 같이 | [같이] 공부해요.
+ja | 一緒に | [一緒に]勉強しましょう。
+zh | 一起 | 我们[一起]学习吧。
+es | juntos | Estudiemos [juntos].
+id | bersama | Ayo belajar [bersama].
+vi | cùng nhau | Mình học [cùng nhau] nhé.
+
+@ en | alone | 사람
+ex | He lives [alone].
+ko | 혼자 | 그는 [혼자] 살아요.
+ja | 一人で | 彼は[一人で]暮らしています。
+zh | 独自, 一个人 | 他[一个人]住。
+es | solo, sin compañía | Él vive [solo].
+id | sendirian | Dia tinggal [sendirian].
+vi | một mình | Anh ấy sống [một mình].
+
+@ en | family | 사람
+ex | My [family] is very close.
+ko | 가족 | 우리 [가족]은 사이가 아주 좋아요.
+ja | 家族 | うちの[家族]はとても仲がいいです。
+zh | 家人, 家庭 | 我们[一家人]很亲。
+es | familia | Mi [familia] está muy unida.
+id | keluarga | [Keluarga] saya sangat akrab.
+vi | gia đình | [Gia đình] mình rất gắn bó.
+
+@ en | parents | 사람
+ex | My [parents] live in the countryside.
+ko | 부모님 | [부모님]은 시골에 사세요.
+ja | 両親 | [両親]は田舎に住んでいます。
+zh | 父母 | 我[父母]住在乡下。
+es | padres | Mis [padres] viven en el campo.
+id | orang tua | [Orang tua] saya tinggal di desa.
+vi | bố mẹ | [Bố mẹ] mình sống ở quê.
+
+@ en | sibling | 사람
+ex | Do you have any [siblings]?
+ko | 형제자매 | [형제자매]가 있어요?
+ja | きょうだい | [きょうだい]はいますか。
+zh | 兄弟姐妹 | 你有[兄弟姐妹]吗？
+es | hermanos | ¿Tienes [hermanos]?
+id | saudara kandung | Apakah kamu punya [saudara kandung]?
+vi | anh chị em | Bạn có [anh chị em] không?
+
+@ en | cousin | 사람
+ex | My [cousin] is getting married.
+ko | 사촌 | 제 [사촌]이 결혼해요.
+ja | いとこ | [いとこ]が結婚します。
+zh | 堂(表)兄弟姐妹 | 我[表姐]要结婚了。
+es | primo | Mi [primo] se va a casar.
+id | sepupu | [Sepupu] saya akan menikah.
+vi | anh chị em họ | [Anh họ] mình sắp cưới.

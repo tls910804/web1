@@ -1,0 +1,224 @@
+@ ko | 무슨 | 자주 쓰는 표현
+ex | [무슨] 일 있어요?
+en | what (kind of) | [What]'s the matter?
+ja | 何の、何か | [何か]あったんですか。
+zh | 什么（事） | 出[什么]事了？
+es | qué (+ sustantivo) | ¿[Qué] ha pasado?
+id | apa (jenis) | Ada [apa]?
+vi | chuyện gì, loại gì | Có chuyện [gì] vậy?
+
+@ ko | 이거 | 자주 쓰는 표현
+ex | [이거] 주세요.
+en | this one | I'll take [this one].
+ja | これ | [これ]をください。
+zh | 这个 | 请给我[这个]。
+es | esto | Deme [esto], por favor.
+id | yang ini | Minta [yang ini].
+vi | cái này | Cho mình [cái này].
+
+@ ko | 그거 | 자주 쓰는 표현
+ex | [그거] 어디서 샀어요?
+en | that one | Where did you buy [that]?
+ja | それ | [それ]はどこで買いましたか。
+zh | 那个 | [那个]你在哪儿买的？
+es | eso | ¿Dónde compraste [eso]?
+id | itu | [Itu] beli di mana?
+vi | cái đó | [Cái đó] bạn mua ở đâu?
+
+@ ko | 우리 | 사람
+ex | [우리] 집에 놀러 와요.
+en | we, our | Come over to [our] place.
+ja | 私たち、うち | [うち]に遊びに来てください。
+zh | 我们 | 来[我们]家玩吧。
+es | nosotros, nuestro | Ven a [nuestra] casa.
+id | kami, kita | Main ke rumah [kami] ya.
+vi | chúng tôi, chúng ta | Qua nhà [chúng mình] chơi nhé.
+
+@ ko | 저희 | 사람
+ex | [저희] 가게에 오신 걸 환영합니다.
+en | we, our (humble) | Welcome to [our] shop.
+ja | 私ども | [私ども]の店へようこそ。
+zh | 敝，我们（谦称） | 欢迎光临[敝]店。
+es | nosotros (humilde) | Bienvenidos a [nuestra] tienda.
+id | kami (hormat) | Selamat datang di toko [kami].
+vi | chúng em (khiêm nhường) | Chào mừng đến cửa hàng [chúng tôi].
+
+@ ko | 여러분 | 사람
+ex | [여러분], 안녕하세요!
+en | everyone | Hello, [everyone]!
+ja | 皆さん | [皆さん]、こんにちは！
+zh | 各位，大家 | [大家]好！
+es | todos ustedes | ¡Hola a [todos]!
+id | hadirin, kalian semua | Halo [semuanya]!
+vi | các bạn | Xin chào [các bạn]!
+
+@ ko | 자기 | 사람
+ex | [자기] 물건은 자기가 챙기세요.
+en | oneself, one's own | Take care of your [own] things.
+ja | 自分 | [自分]の物は自分で持ってください。
+zh | 自己 | [自己]的东西自己看好。
+es | uno mismo, propio | Cada uno cuide de lo [suyo].
+id | diri sendiri | Jaga barang [sendiri] masing-masing.
+vi | bản thân, của mình | Đồ của [mình] thì tự giữ.
+
+@ ko | 어른 | 사람
+ex | [어른]께 먼저 드리세요.
+en | adult, elder | Serve the [elders] first.
+ja | 大人、目上の人 | [目上の人]に先に差し上げてください。
+zh | 长辈，大人 | 请先给[长辈]。
+es | adulto, mayor | Sirve primero a los [mayores].
+id | orang dewasa | Berikan dulu kepada [orang dewasa].
+vi | người lớn | Mời [người lớn] trước đi.
+
+@ ko | 아기 | 사람
+ex | [아기]가 웃고 있어요.
+en | baby | The [baby] is smiling.
+ja | 赤ちゃん | [赤ちゃん]が笑っています。
+zh | 婴儿，宝宝 | [宝宝]在笑。
+es | bebé | El [bebé] está sonriendo.
+id | bayi | [Bayi]nya sedang tersenyum.
+vi | em bé sơ sinh | [Em bé] đang cười.
+
+@ ko | 아들 | 사람
+ex | [아들]이 학교에 갔어요.
+en | son | My [son] went to school.
+ja | 息子 | [息子]は学校へ行きました。
+zh | 儿子 | [儿子]上学去了。
+es | hijo | Mi [hijo] se ha ido a la escuela.
+id | anak laki-laki | [Anak laki-laki] saya pergi sekolah.
+vi | con trai | [Con trai] mình đi học rồi.
+
+@ ko | 딸 | 사람
+ex | [딸]이 그림을 잘 그려요.
+en | daughter | My [daughter] draws well.
+ja | 娘 | [娘]は絵が上手です。
+zh | 女儿 | 我[女儿]画画很好。
+es | hija | Mi [hija] dibuja bien.
+id | anak perempuan | [Anak perempuan] saya pintar menggambar.
+vi | con gái | [Con gái] mình vẽ đẹp.
+
+@ ko | 삼촌 | 사람
+ex | [삼촌]이 용돈을 줬어요.
+en | uncle | My [uncle] gave me pocket money.
+ja | おじさん | [おじさん]がお小遣いをくれました。
+zh | 叔叔，舅舅 | [叔叔]给了我零花钱。
+es | tío | Mi [tío] me dio una paga.
+id | paman | [Paman] memberi saya uang saku.
+vi | chú, cậu | [Chú] cho mình tiền tiêu vặt.
+
+@ ko | 이모 | 사람
+ex | [이모]는 제주도에 살아요.
+en | aunt (mother's sister) | My [aunt] lives on Jeju.
+ja | おば（母の姉妹） | [おば]は済州島に住んでいます。
+zh | 姨妈 | 我[姨妈]住在济州岛。
+es | tía | Mi [tía] vive en Jeju.
+id | bibi, tante | [Tante] saya tinggal di Jeju.
+vi | dì | [Dì] mình sống ở Jeju.
+
+@ ko | 조카 | 사람
+ex | [조카]에게 장난감을 사 줬어요.
+en | niece, nephew | I bought my [nephew] a toy.
+ja | 甥、姪 | [甥]におもちゃを買ってあげました。
+zh | 侄子，外甥 | 我给[侄子]买了玩具。
+es | sobrino | Le compré un juguete a mi [sobrino].
+id | keponakan | Saya belikan mainan untuk [keponakan].
+vi | cháu (con anh chị em) | Mình mua đồ chơi cho [cháu].
+
+@ ko | 후배 | 사람
+ex | [후배]에게 밥을 사 줬어요.
+en | junior (at school/work) | I treated my [junior] to a meal.
+ja | 後輩 | [後輩]にご飯をおごりました。
+zh | 后辈，学弟学妹 | 我请[学弟]吃了饭。
+es | compañero menor (de curso o trabajo) | Invité a comer a un [compañero más joven].
+id | junior, adik kelas | Saya traktir [junior] makan.
+vi | đàn em, hậu bối | Mình đãi [đàn em] một bữa.
+
+@ ko | 선배 | 사람
+ex | [선배]가 많이 도와줬어요.
+en | senior (at school/work) | A [senior] helped me a lot.
+ja | 先輩 | [先輩]がたくさん助けてくれました。
+zh | 前辈，学长 | [学长]帮了我很多。
+es | compañero veterano | Un [veterano] me ayudó mucho.
+id | senior, kakak kelas | [Senior] banyak membantu saya.
+vi | đàn anh, tiền bối | [Tiền bối] giúp mình nhiều lắm.
+
+@ ko | 애인 | 사람
+ex | [애인]하고 영화를 봤어요.
+en | boyfriend/girlfriend | I saw a movie with my [partner].
+ja | 恋人 | [恋人]と映画を見ました。
+zh | 恋人，对象 | 我和[对象]看了电影。
+es | pareja, novio | Vi una película con mi [pareja].
+id | pacar | Saya nonton film sama [pacar].
+vi | người yêu | Mình đi xem phim với [người yêu].
+
+@ ko | 외국인 | 사람
+ex | 이 동네에는 [외국인]이 많아요.
+en | foreigner | There are many [foreigners] around here.
+ja | 外国人 | この町には[外国人]が多いです。
+zh | 外国人 | 这一带[外国人]很多。
+es | extranjero | En este barrio hay muchos [extranjeros].
+id | orang asing | Di daerah ini banyak [orang asing].
+vi | người nước ngoài | Khu này nhiều [người nước ngoài].
+
+@ ko | 아저씨 | 사람
+ex | 편의점 [아저씨]가 친절해요.
+en | middle-aged man, mister | The [man] at the store is kind.
+ja | おじさん（他人の男性） | コンビニの[おじさん]は親切です。
+zh | 大叔 | 便利店的[大叔]很热情。
+es | señor | El [señor] de la tienda es amable.
+id | bapak-bapak | [Bapak] penjaga toko itu ramah.
+vi | chú (người đàn ông) | [Chú] bán hàng rất thân thiện.
+
+@ ko | 아주머니 | 사람
+ex | 식당 [아주머니]가 반찬을 더 주셨어요.
+en | middle-aged woman, ma'am | The [lady] at the restaurant gave us more side dishes.
+ja | おばさん（他人の女性） | 食堂の[おばさん]がおかずをもっとくれました。
+zh | 大婶，阿姨 | 餐馆的[阿姨]又给我们添了小菜。
+es | señora | La [señora] del restaurante nos puso más guarnición.
+id | ibu-ibu | [Ibu] di warung memberi lauk tambahan.
+vi | cô, bác gái | [Cô] ở quán cho thêm món ăn kèm.
+
+@ ko | 몸 | 건강
+ex | 오늘은 [몸]이 안 좋아요.
+en | body | My [body] doesn't feel good today.
+ja | 体 | 今日は[体]の調子がよくないです。
+zh | 身体 | 今天[身体]不舒服。
+es | cuerpo | Hoy no tengo bien el [cuerpo].
+id | badan | Hari ini [badan] saya kurang enak.
+vi | cơ thể, người | Hôm nay trong [người] không khỏe.
+
+@ ko | 코 | 건강
+ex | [코]가 막혔어요.
+en | nose | My [nose] is stuffed up.
+ja | 鼻 | [鼻]が詰まりました。
+zh | 鼻子 | 我[鼻子]堵了。
+es | nariz | Tengo la [nariz] tapada.
+id | hidung | [Hidung] saya tersumbat.
+vi | mũi | Mình bị nghẹt [mũi].
+
+@ ko | 이 | 건강
+ex | [이]를 닦고 자요.
+en | tooth | I brush my [teeth] and go to bed.
+ja | 歯 | [歯]を磨いて寝ます。
+zh | 牙齿 | 我刷完[牙]就睡。
+es | diente | Me cepillo los [dientes] y me acuesto.
+id | gigi | Saya sikat [gigi] lalu tidur.
+vi | răng | Mình đánh [răng] rồi đi ngủ.
+
+@ ko | 어깨 | 건강
+ex | [어깨]가 뭉쳤어요.
+en | shoulder | My [shoulders] are stiff.
+ja | 肩 | [肩]が凝りました。
+zh | 肩膀 | 我[肩膀]很僵。
+es | hombro | Tengo los [hombros] cargados.
+id | bahu | [Bahu] saya pegal.
+vi | vai | [Vai] mình mỏi nhừ.
+
+@ ko | 허리 | 건강
+ex | [허리]를 펴고 앉으세요.
+en | waist, lower back | Sit with your [back] straight.
+ja | 腰 | [腰]を伸ばして座ってください。
+zh | 腰 | 请挺直[腰]坐。
+es | cintura, zona lumbar | Siéntese con la [espalda] recta.
+id | pinggang, punggung bawah | Duduk dengan [punggung] tegak.
+vi | eo, thắt lưng | Ngồi thẳng [lưng] lên.

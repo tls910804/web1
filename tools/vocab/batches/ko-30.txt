@@ -1,0 +1,224 @@
+@ ko | 딸기 | 음식
+ex | [딸기]를 한 상자 샀어요.
+en | strawberry | I bought a box of [strawberries].
+ja | いちご | [いちご]を一箱買いました。
+zh | 草莓 | 我买了一盒[草莓]。
+es | fresa | He comprado una caja de [fresas].
+id | stroberi | Saya beli sekotak [stroberi].
+vi | dâu tây | Mình mua một hộp [dâu].
+
+@ ko | 포도 | 음식
+ex | [포도]는 씻어서 드세요.
+en | grape | Wash the [grapes] before eating.
+ja | ぶどう | [ぶどう]は洗って召し上がってください。
+zh | 葡萄 | [葡萄]请洗了再吃。
+es | uva | Lave las [uvas] antes de comerlas.
+id | anggur | Cuci dulu [anggur]nya.
+vi | nho | [Nho] rửa rồi hãy ăn.
+
+@ ko | 바나나 | 음식
+ex | 아침 대신 [바나나]를 먹었어요.
+en | banana | I had a [banana] instead of breakfast.
+ja | バナナ | 朝ご飯の代わりに[バナナ]を食べました。
+zh | 香蕉 | 我拿[香蕉]当早饭。
+es | plátano | Comí un [plátano] en vez de desayunar.
+id | pisang | Saya makan [pisang] pengganti sarapan.
+vi | chuối | Mình ăn [chuối] thay bữa sáng.
+
+@ ko | 귤 | 음식
+ex | [귤]을 까서 나눠 먹었어요.
+en | tangerine | We peeled [tangerines] and shared them.
+ja | みかん | [みかん]をむいて分けて食べました。
+zh | 橘子 | 我们剥[橘子]分着吃了。
+es | mandarina | Pelamos [mandarinas] y las compartimos.
+id | jeruk | Kami kupas [jeruk] dan makan bersama.
+vi | quýt | Tụi mình bóc [quýt] chia nhau ăn.
+
+@ ko | 과자 | 음식
+ex | [과자]를 먹으면서 영화를 봐요.
+en | snack, cookies | I eat [snacks] while watching movies.
+ja | お菓子 | [お菓子]を食べながら映画を見ます。
+zh | 饼干，零食 | 我边吃[零食]边看电影。
+es | galletas, picoteo | Veo películas comiendo [galletas].
+id | camilan | Saya nonton film sambil makan [camilan].
+vi | bánh kẹo | Mình vừa ăn [bánh kẹo] vừa xem phim.
+
+@ ko | 아이스크림 | 음식
+ex | [아이스크림]이 녹고 있어요.
+en | ice cream | The [ice cream] is melting.
+ja | アイスクリーム | [アイスクリーム]が溶けています。
+zh | 冰淇淋 | [冰淇淋]要化了。
+es | helado | El [helado] se está derritiendo.
+id | es krim | [Es krim]nya meleleh.
+vi | kem | [Kem] đang chảy kìa.
+
+@ ko | 얼음 | 음식
+ex | [얼음]을 넣어 주세요.
+en | ice | Please add [ice].
+ja | 氷 | [氷]を入れてください。
+zh | 冰块 | 请加[冰块]。
+es | hielo | Póngale [hielo], por favor.
+id | es batu | Tolong pakai [es batu].
+vi | đá lạnh | Cho thêm [đá] giúp mình.
+
+@ ko | 컵 | 음식
+ex | [컵]에 물을 따랐어요.
+en | cup, glass | I poured water into the [cup].
+ja | コップ | [コップ]に水を注ぎました。
+zh | 杯子 | 我往[杯子]里倒了水。
+es | vaso | Eché agua en el [vaso].
+id | gelas | Saya tuang air ke [gelas].
+vi | cốc | Mình rót nước vào [cốc].
+
+@ ko | 그릇 | 음식
+ex | 밥을 두 [그릇] 먹었어요.
+en | bowl | I ate two [bowls] of rice.
+ja | 器、〜杯 | ご飯を2[杯]食べました。
+zh | 碗 | 我吃了两[碗]饭。
+es | cuenco | Comí dos [cuencos] de arroz.
+id | mangkuk | Saya makan dua [mangkuk] nasi.
+vi | bát | Mình ăn hai [bát] cơm.
+
+@ ko | 칼 | 음식
+ex | 이 [칼]은 잘 들어요.
+en | knife | This [knife] cuts well.
+ja | 包丁、ナイフ | この[包丁]はよく切れます。
+zh | 刀 | 这把[刀]很快。
+es | cuchillo | Este [cuchillo] corta bien.
+id | pisau | [Pisau] ini tajam.
+vi | con dao | Con [dao] này sắc.
+
+@ ko | 양념 | 음식
+ex | [양념]이 조금 싱거워요.
+en | seasoning, sauce | The [seasoning] is a bit bland.
+ja | 味付け、たれ | [味付け]が少し薄いです。
+zh | 调料 | [调料]有点淡。
+es | condimento, aliño | El [aliño] está un poco soso.
+id | bumbu | [Bumbu]nya agak hambar.
+vi | gia vị | [Gia vị] hơi nhạt.
+
+@ ko | 외식 | 음식
+ex | 오늘 저녁은 [외식]해요.
+en | eating out | Let's [eat out] tonight.
+ja | 外食 | 今晩は[外食]しましょう。
+zh | 下馆子 | 今晚[下馆子]吧。
+es | comida fuera de casa | Esta noche [cenamos fuera].
+id | makan di luar | Malam ini kita [makan di luar].
+vi | ăn ngoài | Tối nay [ăn ngoài] đi.
+
+@ ko | 간식 | 음식
+ex | [간식]으로 빵을 먹었어요.
+en | snack (between meals) | I had bread as a [snack].
+ja | おやつ | [おやつ]にパンを食べました。
+zh | 点心，加餐 | 我吃面包当[点心]。
+es | tentempié, merienda | Me comí un pan de [merienda].
+id | kudapan | Saya makan roti sebagai [kudapan].
+vi | bữa phụ | Mình ăn bánh mì làm [bữa phụ].
+
+@ ko | 포장 | 음식
+ex | 남은 건 [포장]해 주세요.
+en | takeout, wrapping | Please [pack up] the leftovers.
+ja | 持ち帰り、包装 | 残りは[持ち帰り]にしてください。
+zh | 打包 | 剩下的请帮我[打包]。
+es | envasado para llevar | Póngame lo que sobra [para llevar].
+id | bungkus | Sisanya tolong [dibungkus].
+vi | gói mang về | Phần còn lại [gói mang về] giúp mình.
+
+@ ko | 단골 | 사람
+ex | 이 집 [단골]이에요.
+en | regular (customer) | I'm a [regular] here.
+ja | 常連 | この店の[常連]です。
+zh | 常客 | 我是这家的[常客]。
+es | cliente habitual | Soy [cliente habitual] de aquí.
+id | pelanggan tetap | Saya [pelanggan tetap] di sini.
+vi | khách quen | Mình là [khách quen] quán này.
+
+@ ko | 줄 | 장소
+ex | [줄]을 서서 기다렸어요.
+en | line, queue | I waited in [line].
+ja | 列 | [列]に並んで待ちました。
+zh | 队 | 我排[队]等了。
+es | fila, cola | Esperé haciendo [cola].
+id | antrean | Saya menunggu dalam [antrean].
+vi | hàng (xếp hàng) | Mình xếp [hàng] đợi.
+
+@ ko | 장 | 쇼핑·돈
+ex | 퇴근길에 [장]을 봤어요.
+en | grocery shopping | I did the [grocery shopping] on the way home.
+ja | （食料の）買い物 | 帰りに[買い物]をしました。
+zh | 买菜（采购） | 下班路上我去[买菜]了。
+es | la compra | De camino a casa hice la [compra].
+id | belanja dapur | Pulang kerja saya [belanja dapur].
+vi | việc đi chợ | Tan làm mình [đi chợ].
+
+@ ko | 물건 | 쇼핑·돈
+ex | 이 [물건]은 얼마예요?
+en | thing, item | How much is this [item]?
+ja | 品物 | この[品物]はいくらですか。
+zh | 东西，物品 | 这个[东西]多少钱？
+es | artículo, objeto | ¿Cuánto cuesta este [artículo]?
+id | barang | [Barang] ini berapa?
+vi | món đồ | [Món đồ] này bao nhiêu?
+
+@ ko | 사이즈 | 쇼핑·돈
+ex | 더 큰 [사이즈] 있어요?
+en | size | Do you have a bigger [size]?
+ja | サイズ | もっと大きい[サイズ]はありますか。
+zh | 尺码 | 有大一点的[尺码]吗？
+es | talla | ¿Tienen una [talla] más grande?
+id | ukuran | Ada [ukuran] yang lebih besar?
+vi | cỡ | Có [cỡ] lớn hơn không?
+
+@ ko | 색깔 | 쇼핑·돈
+ex | 어떤 [색깔]을 좋아해요?
+en | color | What [color] do you like?
+ja | 色 | どんな[色]が好きですか。
+zh | 颜色 | 你喜欢什么[颜色]？
+es | color | ¿Qué [color] te gusta?
+id | warna | Suka [warna] apa?
+vi | màu sắc | Bạn thích [màu] gì?
+
+@ ko | 바지 | 쇼핑·돈
+ex | [바지]가 좀 커요.
+en | pants | The [pants] are a bit big.
+ja | ズボン | [ズボン]がちょっと大きいです。
+zh | 裤子 | [裤子]有点大。
+es | pantalones | Los [pantalones] me quedan algo grandes.
+id | celana | [Celana]nya agak kebesaran.
+vi | quần | [Quần] hơi rộng.
+
+@ ko | 치마 | 쇼핑·돈
+ex | 긴 [치마]를 입었어요.
+en | skirt | I wore a long [skirt].
+ja | スカート | 長い[スカート]をはきました。
+zh | 裙子 | 我穿了条长[裙子]。
+es | falda | Me puse una [falda] larga.
+id | rok | Saya pakai [rok] panjang.
+vi | váy | Mình mặc [váy] dài.
+
+@ ko | 양말 | 쇼핑·돈
+ex | [양말]에 구멍이 났어요.
+en | socks | There's a hole in my [sock].
+ja | 靴下 | [靴下]に穴があきました。
+zh | 袜子 | [袜子]破了个洞。
+es | calcetines | El [calcetín] tiene un agujero.
+id | kaus kaki | [Kaus kaki] saya bolong.
+vi | tất | [Tất] bị thủng rồi.
+
+@ ko | 모자 | 쇼핑·돈
+ex | 햇빛이 세니까 [모자]를 써요.
+en | hat | The sun is strong, so wear a [hat].
+ja | 帽子 | 日差しが強いので[帽子]をかぶります。
+zh | 帽子 | 太阳大，戴上[帽子]吧。
+es | sombrero, gorra | Hace mucho sol, ponte [gorra].
+id | topi | Mataharinya terik, pakai [topi].
+vi | mũ | Nắng gắt nên đội [mũ] đi.
+
+@ ko | 장갑 | 쇼핑·돈
+ex | [장갑]을 끼니까 따뜻해요.
+en | gloves | My hands are warm with [gloves] on.
+ja | 手袋 | [手袋]をはめると暖かいです。
+zh | 手套 | 戴上[手套]很暖和。
+es | guantes | Con [guantes] se está calentito.
+id | sarung tangan | Pakai [sarung tangan] jadi hangat.
+vi | găng tay | Đeo [găng tay] vào ấm hẳn.

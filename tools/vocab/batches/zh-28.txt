@@ -1,0 +1,224 @@
+@ zh | 软件 | 회사·공부
+ex | 这个学习[软件]很好用。
+en | app, software | This study [app] is really handy.
+ko | 앱, 소프트웨어 | 이 공부 [앱]은 쓰기 좋아요.
+ja | アプリ, ソフト | この学習[アプリ]は使いやすいです。
+es | aplicación | Esta [aplicación] para estudiar es muy útil.
+id | aplikasi | [Aplikasi] belajar ini enak dipakai.
+vi | phần mềm | [Phần mềm] học này dùng thích lắm.
+
+@ zh | 下载 | 일상·약속
+ex | 先[下载]，路上再看。
+en | to download | [Download] it now and watch on the way.
+ko | 내려받다 | 먼저 [내려받고] 가면서 봐요.
+ja | ダウンロードする | 先に[ダウンロードして]、道中で見ましょう。
+es | descargar | Primero [descárgalo] y lo ves por el camino.
+id | mengunduh | [Unduh] dulu, tonton di jalan.
+vi | tải về | [Tải] trước rồi đi đường xem.
+
+@ zh | 照片 | 취미·일
+ex | 这张[照片]是在海边拍的。
+en | photo | This [photo] was taken at the beach.
+ko | 사진 | 이 [사진]은 바닷가에서 찍었어요.
+ja | 写真 | この[写真]は海辺で撮りました。
+es | foto | Esta [foto] es de la playa.
+id | foto | [Foto] ini diambil di pantai.
+vi | bức ảnh | Tấm [ảnh] này chụp ở biển.
+
+@ zh | 拍照 | 취미·일
+ex | 这里风景好，我们[拍照]吧。
+en | to take photos | Great view, let's [take pictures].
+ko | 사진을 찍다 | 경치가 좋으니 [사진 찍어요].
+ja | 写真を撮る | いい景色だから[写真を撮りましょう]。
+es | hacer fotos | Qué vistas, vamos a [hacer fotos].
+id | berfoto | Pemandangannya bagus, ayo [foto].
+vi | chụp ảnh | Cảnh đẹp quá, mình [chụp ảnh] đi.
+
+@ zh | 视频 | 취미·일
+ex | 他每天看做饭的[视频]。
+en | video | He watches cooking [videos] daily.
+ko | 동영상 | 그는 매일 요리 [동영상]을 봐요.
+ja | 動画 | 彼は毎日料理の[動画]を見ます。
+es | vídeo | Cada día ve [vídeos] de cocina.
+id | video | Tiap hari dia nonton [video] masak.
+vi | video | Ngày nào anh ấy cũng xem [video] nấu ăn.
+
+@ zh | 短信 | 일상·약속
+ex | 我给你发[短信]了。
+en | text message | I sent you a [text].
+ko | 문자 | [문자] 보냈어요.
+ja | ショートメール | [ショートメール]を送りました。
+es | mensaje de texto | Te he mandado un [SMS].
+id | SMS, pesan singkat | Saya sudah kirim [SMS].
+vi | tin nhắn | Mình gửi [tin nhắn] cho bạn rồi.
+
+@ zh | 充电 | 일상·약속
+ex | 我的手机要[充电]了。
+en | to charge | My phone needs to [charge].
+ko | 충전하다 | 휴대폰을 [충전해야] 해요.
+ja | 充電する | 携帯を[充電し]ないといけません。
+es | cargar | Tengo que [cargar] el móvil.
+id | mengisi daya | Ponsel saya harus [dicas].
+vi | sạc pin | Điện thoại mình phải [sạc] rồi.
+
+@ zh | 关机 | 일상·약속
+ex | 开会时请[关机]。
+en | to power off | Please [turn off] your phone in the meeting.
+ko | 전원을 끄다 | 회의 때는 [전원을 꺼] 주세요.
+ja | 電源を切る | 会議中は[電源を切って]ください。
+es | apagar el móvil | Por favor, [apaguen el móvil] en la reunión.
+id | mematikan ponsel | Saat rapat tolong [matikan ponsel].
+vi | tắt máy | Họp thì xin [tắt máy].
+
+@ zh | 开机 | 일상·약속
+ex | 电脑[开机]很慢。
+en | to boot up | The computer takes ages to [start up].
+ko | 부팅하다, 켜지다 | 컴퓨터가 [켜지는] 데 오래 걸려요.
+ja | 起動する | パソコンの[起動]が遅いです。
+es | encenderse | El ordenador tarda mucho en [encenderse].
+id | menyala (booting) | Komputer lama sekali [menyalanya].
+vi | khởi động | Máy tính [khởi động] chậm quá.
+
+@ zh | 点击 | 일상·약속
+ex | 请[点击]下面的按钮。
+en | to click, tap | Please [tap] the button below.
+ko | 누르다, 클릭하다 | 아래 버튼을 [눌러] 주세요.
+ja | クリックする | 下のボタンを[クリックして]ください。
+es | hacer clic | [Haz clic] en el botón de abajo.
+id | mengklik | Silakan [klik] tombol di bawah.
+vi | nhấp, bấm | Bạn [bấm] nút bên dưới nhé.
+
+@ zh | 保存 | 회사·공부
+ex | 别忘了[保存]文件。
+en | to save (a file) | Don't forget to [save] the file.
+ko | 저장하다 | 파일 [저장하는] 거 잊지 마요.
+ja | 保存する | ファイルの[保存]を忘れないでください。
+es | guardar | No olvides [guardar] el archivo.
+id | menyimpan | Jangan lupa [simpan] filenya.
+vi | lưu lại | Đừng quên [lưu] tệp.
+
+@ zh | 删除 | 회사·공부
+ex | 这张照片不要[删除]。
+en | to delete | Don't [delete] this photo.
+ko | 삭제하다 | 이 사진은 [삭제하지] 마세요.
+ja | 削除する | この写真は[削除し]ないでください。
+es | borrar | No [borres] esta foto.
+id | menghapus | Foto ini jangan [dihapus].
+vi | xóa | Đừng [xóa] tấm ảnh này.
+
+@ zh | 分享 | 취미·일
+ex | 有好歌记得跟我[分享]。
+en | to share | [Share] good songs with me.
+ko | 공유하다, 나누다 | 좋은 노래 있으면 [공유해] 줘요.
+ja | 共有する | いい曲があったら[シェアして]くださいね。
+es | compartir | Si hay buenas canciones, [compártelas].
+id | berbagi | Kalau ada lagu bagus, [bagikan] ke saya.
+vi | chia sẻ | Có bài hay nhớ [chia sẻ] nhé.
+
+@ zh | 评论 | 취미·일
+ex | 很多人在下面[评论]。
+en | to comment | Lots of people [commented] below.
+ko | 댓글을 달다 | 많은 사람이 아래에 [댓글을 달았어요].
+ja | コメントする | たくさんの人が下に[コメントして]います。
+es | comentar | Mucha gente ha [comentado] abajo.
+id | berkomentar | Banyak orang [berkomentar] di bawah.
+vi | bình luận | Nhiều người [bình luận] bên dưới.
+
+@ zh | 点赞 | 취미·일
+ex | 朋友给我的照片[点赞]了。
+en | to like (online) | My friend [liked] my photo.
+ko | 좋아요를 누르다 | 친구가 제 사진에 [좋아요를 눌렀어요].
+ja | いいねする | 友達が私の写真に[いいねし]てくれました。
+es | dar me gusta | Mi amigo le [dio me gusta] a mi foto.
+id | menyukai (like) | Teman [menyukai] foto saya.
+vi | thả tim, bấm thích | Bạn mình [thả tim] ảnh của mình.
+
+@ zh | 耳机 | 취미·일
+ex | 坐地铁时我戴[耳机]。
+en | earphones | I wear [earphones] on the subway.
+ko | 이어폰 | 지하철에서는 [이어폰]을 껴요.
+ja | イヤホン | 地下鉄では[イヤホン]をします。
+es | auriculares | En el metro llevo [auriculares].
+id | earphone | Di MRT saya pakai [earphone].
+vi | tai nghe | Đi tàu điện mình đeo [tai nghe].
+
+@ zh | 现金 | 쇼핑·돈
+ex | 我身上没带[现金]。
+en | cash | I don't have any [cash] on me.
+ko | 현금 | 지금 [현금]이 없어요.
+ja | 現金 | [現金]を持っていません。
+es | efectivo | No llevo [efectivo] encima.
+id | uang tunai | Saya tidak bawa [uang tunai].
+vi | tiền mặt | Mình không mang [tiền mặt].
+
+@ zh | 刷卡 | 쇼핑·돈
+ex | 这里可以[刷卡]吗？
+en | to pay by card | Can I [pay by card] here?
+ko | 카드로 결제하다 | 여기 [카드로 결제] 돼요?
+ja | カードで払う | ここは[カードで払え]ますか。
+es | pagar con tarjeta | ¿Se puede [pagar con tarjeta]?
+id | gesek kartu | Di sini bisa [gesek kartu]?
+vi | quẹt thẻ | Ở đây [quẹt thẻ] được không?
+
+@ zh | 找钱 | 쇼핑·돈
+ex | 您忘了给我[找钱]。
+en | to give change | You forgot to give me my [change].
+ko | 거슬러 주다 | [거슬러 주는] 걸 잊으셨어요.
+ja | お釣りを渡す | [お釣り]をまだもらっていません。
+es | dar el cambio | Se ha olvidado de [darme el cambio].
+id | memberi kembalian | Anda lupa memberi [kembalian].
+vi | thối tiền | Anh quên [thối tiền] cho mình.
+
+@ zh | 零钱 | 쇼핑·돈
+ex | 你有没有[零钱]？
+en | small change | Do you have any [small change]?
+ko | 잔돈 | [잔돈] 있어요?
+ja | 小銭 | [小銭]はありますか。
+es | suelto, monedas | ¿Tienes [suelto]?
+id | uang receh | Kamu punya [uang receh]?
+vi | tiền lẻ | Bạn có [tiền lẻ] không?
+
+@ zh | 优惠 | 쇼핑·돈
+ex | 学生买票有[优惠]。
+en | discount, deal | Students get a [discount] on tickets.
+ko | 할인 혜택 | 학생은 표를 살 때 [할인]을 받아요.
+ja | 割引, 特典 | 学生はチケットの[割引]があります。
+es | descuento, oferta | Los estudiantes tienen [descuento].
+id | potongan harga | Pelajar dapat [potongan] tiket.
+vi | ưu đãi | Sinh viên mua vé có [ưu đãi].
+
+@ zh | 便利店 | 장소
+ex | 楼下的[便利店]二十四小时开门。
+en | convenience store | The [convenience store] downstairs is open 24 hours.
+ko | 편의점 | 아래 [편의점]은 24시간 열어요.
+ja | コンビニ | 下の[コンビニ]は24時間営業です。
+es | tienda de conveniencia | La [tienda 24 horas] de abajo no cierra.
+id | minimarket | [Minimarket] di bawah buka 24 jam.
+vi | cửa hàng tiện lợi | [Cửa hàng tiện lợi] dưới nhà mở 24 giờ.
+
+@ zh | 药店 | 장소
+ex | 附近有[药店]吗？
+en | pharmacy | Is there a [pharmacy] nearby?
+ko | 약국 | 근처에 [약국] 있어요?
+ja | 薬局 | 近くに[薬局]はありますか。
+es | farmacia | ¿Hay una [farmacia] cerca?
+id | apotek | Ada [apotek] di dekat sini?
+vi | hiệu thuốc | Gần đây có [hiệu thuốc] không?
+
+@ zh | 书店 | 장소
+ex | 我们在[书店]门口见吧。
+en | bookstore | Let's meet in front of the [bookstore].
+ko | 서점 | [서점] 앞에서 만나요.
+ja | 本屋 | [本屋]の前で会いましょう。
+es | librería | Quedamos en la puerta de la [librería].
+id | toko buku | Kita ketemu di depan [toko buku].
+vi | hiệu sách | Mình gặp nhau trước [hiệu sách] nhé.
+
+@ zh | 商场 | 장소
+ex | 周末[商场]里人很多。
+en | shopping mall | The [mall] is crowded on weekends.
+ko | 쇼핑몰, 백화점 | 주말에는 [쇼핑몰]에 사람이 많아요.
+ja | ショッピングモール | 週末の[モール]は人が多いです。
+es | centro comercial | El [centro comercial] se llena los findes.
+id | mal | Akhir pekan [mal] ramai sekali.
+vi | trung tâm thương mại | Cuối tuần [trung tâm thương mại] đông lắm.

@@ -1,0 +1,224 @@
+@ zh-hsk3 | 关系 | 사람
+ex | 我和同事的[关系]很好。
+en | relationship | I have a good [relationship] with my coworkers.
+ko | 관계, 사이 | 저는 동료들과 [사이]가 좋아요.
+ja | 関係 | 同僚との[関係]は良好です。
+es | relación | Tengo buena [relación] con mis compañeros.
+id | hubungan | [Hubungan] saya dengan rekan kerja baik.
+vi | quan hệ | [Quan hệ] của mình với đồng nghiệp rất tốt.
+
+@ zh-hsk3 | 关心 | 사람
+ex | 老师很[关心]每个学生。
+en | to care about | The teacher [cares about] every student.
+ko | 관심을 갖고 챙기다 | 선생님은 학생 하나하나를 [챙겨요].
+ja | 気にかける | 先生は生徒一人一人を[気にかけて]います。
+es | preocuparse por | El profesor [se preocupa por] cada alumno.
+id | peduli | Guru sangat [peduli] pada tiap murid.
+vi | quan tâm | Thầy giáo rất [quan tâm] từng học sinh.
+
+@ zh-hsk3 | 关于 | 자주 쓰는 표현
+ex | 这是一本[关于]旅行的书。
+en | about, regarding | This is a book [about] travel.
+ko | ~에 관한 | 이건 여행[에 관한] 책이에요.
+ja | ～に関する | これは旅行[に関する]本です。
+es | sobre | Es un libro [sobre] viajes.
+id | tentang | Ini buku [tentang] perjalanan.
+vi | về (chủ đề) | Đây là quyển sách [về] du lịch.
+
+@ zh-hsk3 | 果汁 | 음식
+ex | 早上我喝了一杯[果汁]。
+en | juice | I had a glass of [juice] this morning.
+ko | 주스 | 아침에 [주스] 한 잔 마셨어요.
+ja | ジュース | 朝、[ジュース]を一杯飲みました。
+es | zumo | Esta mañana tomé un [zumo].
+id | jus buah | Pagi ini saya minum segelas [jus].
+vi | nước ép | Sáng nay mình uống một cốc [nước ép].
+
+@ zh-hsk3 | 过去 | 시간·약속
+ex | [过去]这里没有高楼。
+en | the past, formerly | [In the past] there were no tall buildings here.
+ko | 과거, 예전 | [예전]에는 여기 높은 건물이 없었어요.
+ja | 昔, 過去 | [昔]はここに高いビルはありませんでした。
+es | antes, el pasado | [Antes] aquí no había edificios altos.
+id | dulu, masa lalu | [Dulu] di sini tidak ada gedung tinggi.
+vi | trước kia | [Trước kia] ở đây không có nhà cao tầng.
+
+@ zh-hsk3 | 害怕 | 감정·생각
+ex | 我小时候很[害怕]打针。
+en | to be afraid | As a child I was [afraid] of shots.
+ko | 무서워하다 | 어렸을 때는 주사를 [무서워했어요].
+ja | 怖がる | 小さいころ、注射が[怖かった]です。
+es | tener miedo | De pequeño me daban [miedo] las inyecciones.
+id | takut | Waktu kecil saya [takut] disuntik.
+vi | sợ hãi | Hồi bé mình rất [sợ] tiêm.
+
+@ zh-hsk3 | 黑板 | 회사·공부
+ex | 请看[黑板]上的字。
+en | blackboard | Please look at the words on the [blackboard].
+ko | 칠판 | [칠판]의 글자를 보세요.
+ja | 黒板 | [黒板]の字を見てください。
+es | pizarra | Miren las palabras de la [pizarra].
+id | papan tulis | Lihat tulisan di [papan tulis].
+vi | bảng đen | Các em nhìn chữ trên [bảng].
+
+@ zh-hsk3 | 后来 | 시간·약속
+ex | 我们吵了架，[后来]和好了。
+en | later, afterwards | We argued but made up [later].
+ko | 나중에, 그 후 | 우리는 싸웠다가 [나중에] 화해했어요.
+ja | その後 | けんかしましたが、[あとで]仲直りしました。
+es | después, más tarde | Discutimos, pero [luego] hicimos las paces.
+id | kemudian | Kami bertengkar, [kemudian] baikan.
+vi | về sau | Chúng mình cãi nhau, [về sau] làm hòa.
+
+@ zh-hsk3 | 护照 | 여행·교통
+ex | 出国一定要带[护照]。
+en | passport | You must take your [passport] abroad.
+ko | 여권 | 해외에 갈 때는 꼭 [여권]을 챙겨야 해요.
+ja | パスポート | 海外へは必ず[パスポート]を持って行きます。
+es | pasaporte | Para salir del país hay que llevar el [pasaporte].
+id | paspor | Ke luar negeri wajib bawa [paspor].
+vi | hộ chiếu | Ra nước ngoài nhất định phải mang [hộ chiếu].
+
+@ zh-hsk3 | 坏 | 일상·약속
+ex | 我的手机摔[坏]了。
+en | broken | I dropped my phone and it's [broken].
+ko | 고장 나다, 망가지다 | 휴대폰을 떨어뜨려서 [고장 났어요].
+ja | 壊れる | 携帯を落として[壊し]ました。
+es | estropeado, roto | Se me cayó el móvil y se ha [roto].
+id | rusak | Ponsel saya jatuh dan [rusak].
+vi | hỏng | Điện thoại mình rơi [hỏng] rồi.
+
+@ zh-hsk3 | 欢迎 | 자주 쓰는 표현
+ex | [欢迎]你们来我们家。
+en | welcome | [Welcome] to our home.
+ko | 환영하다 | 우리 집에 오신 걸 [환영해요].
+ja | 歓迎する | ようこそわが家へ、[歓迎し]ます。
+es | dar la bienvenida | [Bienvenidos] a nuestra casa.
+id | selamat datang | [Selamat datang] di rumah kami.
+vi | hoan nghênh | [Chào mừng] các bạn đến nhà mình.
+
+@ zh-hsk3 | 环境 | 장소
+ex | 这个学校的[环境]很好。
+en | environment | This school has a nice [environment].
+ko | 환경 | 이 학교는 [환경]이 좋아요.
+ja | 環境 | この学校は[環境]がいいです。
+es | entorno, ambiente | Esta escuela tiene un buen [ambiente].
+id | lingkungan | [Lingkungan] sekolah ini bagus.
+vi | môi trường | [Môi trường] trường này rất tốt.
+
+@ zh-hsk3 | 换 | 쇼핑·돈
+ex | 这件衣服可以[换]吗？
+en | to exchange | Can I [exchange] this top?
+ko | 바꾸다, 교환하다 | 이 옷 [교환할] 수 있어요?
+ja | 交換する | この服は[交換]できますか。
+es | cambiar, canjear | ¿Puedo [cambiar] esta prenda?
+id | menukar | Baju ini bisa [ditukar]?
+vi | đổi | Cái áo này [đổi] được không?
+
+@ zh-hsk3 | 会议 | 회사·공부
+ex | 下午的[会议]取消了。
+en | meeting | The afternoon [meeting] was canceled.
+ko | 회의 | 오후 [회의]는 취소됐어요.
+ja | 会議 | 午後の[会議]は中止になりました。
+es | reunión | Han cancelado la [reunión] de la tarde.
+id | rapat | [Rapat] sore ini dibatalkan.
+vi | cuộc họp | [Cuộc họp] chiều nay hủy rồi.
+
+@ zh-hsk3 | 或者 | 자주 쓰는 표현
+ex | 坐公交车[或者]走路都行。
+en | or | Either the bus [or] walking is fine.
+ko | 또는, ~이나 | 버스를 타[거나] 걸어가도 돼요.
+ja | または | バスか、[または]歩きでも大丈夫です。
+es | o | Podemos ir en autobús [o] andando.
+id | atau | Naik bus [atau] jalan kaki, dua-duanya boleh.
+vi | hoặc | Đi xe buýt [hoặc] đi bộ đều được.
+
+@ zh-hsk3 | 几乎 | 자주 쓰는 표현
+ex | 我[几乎]每天都喝咖啡。
+en | almost | I drink coffee [almost] every day.
+ko | 거의 | 저는 [거의] 매일 커피를 마셔요.
+ja | ほとんど | [ほとんど]毎日コーヒーを飲みます。
+es | casi | Tomo café [casi] todos los días.
+id | hampir | Saya [hampir] tiap hari minum kopi.
+vi | hầu như | [Hầu như] ngày nào mình cũng uống cà phê.
+
+@ zh-hsk3 | 季节 | 날씨·건강
+ex | 你最喜欢哪个[季节]？
+en | season | Which [season] do you like best?
+ko | 계절 | 어느 [계절]을 제일 좋아해요?
+ja | 季節 | どの[季節]が一番好きですか。
+es | estación del año | ¿Qué [estación] te gusta más?
+id | musim | Kamu paling suka [musim] apa?
+vi | mùa | Bạn thích [mùa] nào nhất?
+
+@ zh-hsk3 | 检查 | 건강
+ex | 医生给我[检查]了身体。
+en | to check, examine | The doctor [examined] me.
+ko | 검사하다, 확인하다 | 의사 선생님이 몸을 [검사해] 줬어요.
+ja | 診る, 検査する | 先生に体を[診て]もらいました。
+es | revisar, examinar | El médico me [examinó].
+id | memeriksa | Dokter [memeriksa] badan saya.
+vi | khám, kiểm tra | Bác sĩ [khám] cho mình rồi.
+
+@ zh-hsk3 | 简单 | 기본 동사·형용사
+ex | 这个菜做起来很[简单]。
+en | simple | This dish is [simple] to make.
+ko | 간단하다 | 이 요리는 만들기 [간단해요].
+ja | 簡単 | この料理は作り方が[簡単です]。
+es | sencillo | Este plato es muy [sencillo] de hacer.
+id | sederhana | Masakan ini [simpel] dibuat.
+vi | đơn giản | Món này làm rất [đơn giản].
+
+@ zh-hsk3 | 见面 | 일상·약속
+ex | 我们在哪儿[见面]？
+en | to meet up | Where shall we [meet]?
+ko | 만나다 | 우리 어디서 [만날까요]?
+ja | 会う, 待ち合わせる | どこで[会い]ましょうか。
+es | quedar, verse | ¿Dónde [quedamos]?
+id | bertemu | Kita [ketemuan] di mana?
+vi | gặp mặt | Mình [gặp nhau] ở đâu?
+
+@ zh-hsk3 | 健康 | 건강
+ex | 祝您身体[健康]。
+en | healthy | I wish you [good health].
+ko | 건강하다 | 늘 [건강하세요].
+ja | 健康 | ご[健康]をお祈りします。
+es | sano, con salud | Le deseo mucha [salud].
+id | sehat | Semoga Anda [sehat] selalu.
+vi | khỏe mạnh | Chúc bác luôn [mạnh khỏe].
+
+@ zh-hsk3 | 讲 | 회사·공부
+ex | 老师[讲]得很清楚。
+en | to explain, tell | The teacher [explains] things clearly.
+ko | 설명하다, 이야기하다 | 선생님은 아주 알기 쉽게 [설명해요].
+ja | 説明する, 語る | 先生の[説明]はとても分かりやすいです。
+es | explicar | El profesor lo [explica] muy claro.
+id | menerangkan | Guru [menerangkan] dengan sangat jelas.
+vi | giảng, kể | Thầy [giảng] rất dễ hiểu.
+
+@ zh-hsk3 | 脚 | 건강
+ex | 走了一天，我的[脚]很疼。
+en | foot | My [feet] hurt after walking all day.
+ko | 발 | 하루 종일 걸었더니 [발]이 아파요.
+ja | 足 | 一日歩いて[足]が痛いです。
+es | pie | Me duelen los [pies] de andar todo el día.
+id | kaki (telapak) | [Kaki] saya sakit habis jalan seharian.
+vi | bàn chân | Đi cả ngày nên [chân] đau quá.
+
+@ zh-hsk3 | 接 | 여행·교통
+ex | 晚上我去车站[接]你。
+en | to pick up, meet | I'll [pick] you up at the station tonight.
+ko | 마중하다, 데리러 가다 | 저녁에 역으로 [데리러] 갈게요.
+ja | 迎える | 夜、駅へ[迎え]に行きます。
+es | recoger | Esta noche voy a [recogerte] a la estación.
+id | menjemput | Malam ini saya [jemput] kamu di stasiun.
+vi | đón | Tối mình ra ga [đón] bạn.
+
+@ zh-hsk3 | 街道 | 장소
+ex | 这条[街道]很干净。
+en | street | This [street] is very clean.
+ko | 거리 | 이 [거리]는 아주 깨끗해요.
+ja | 通り | この[通り]はとてもきれいです。
+es | calle | Esta [calle] está muy limpia.
+id | jalanan | [Jalanan] ini bersih sekali.
+vi | đường phố | [Con phố] này sạch lắm.

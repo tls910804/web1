@@ -1,0 +1,224 @@
+@ vi | khát | 건강
+ex | Đi bộ nhiều nên tôi [khát] nước.
+en | thirsty | I walked a lot, so I'm [thirsty].
+ko | 목마르다 | 많이 걸어서 [목이 말라요].
+ja | のどが渇いた | たくさん歩いたので[のどが渇き]ました。
+zh | 渴 | 走了很多路，我[渴]了。
+es | tener sed | He andado mucho y tengo [sed].
+id | haus | Saya banyak berjalan, jadi [haus].
+
+@ vi | mệt | 건강
+ex | Hôm nay làm nhiều nên [mệt].
+en | tired | I worked a lot today, so I'm [tired].
+ko | 피곤하다 | 오늘 일을 많이 해서 [피곤해요].
+ja | 疲れた | 今日はたくさん働いて[疲れ]ました。
+zh | 累 | 今天活儿多，好[累]。
+es | cansado | Hoy he trabajado mucho y estoy [cansado].
+id | capek | Hari ini kerjaan banyak, jadi [capek].
+
+@ vi | ốm | 건강
+ex | Con tôi bị [ốm] từ tối qua.
+en | sick | My child has been [sick] since last night.
+ko | 아프다(병이 나다) | 아이가 어젯밤부터 [아파요].
+ja | 病気だ | 子どもが昨夜から[具合が悪い]んです。
+zh | 生病 | 我孩子从昨晚开始就[病]了。
+es | enfermo | Mi hijo está [enfermo] desde anoche.
+id | sakit (demam) | Anak saya [sakit] sejak tadi malam.
+
+@ vi | đau | 건강
+ex | Tôi bị [đau] đầu từ sáng.
+en | to hurt, pain | I've had a head[ache] since this morning.
+ko | 아프다(통증) | 아침부터 머리가 [아파요].
+ja | 痛い | 朝から頭が[痛い]です。
+zh | 疼 | 我从早上开始头[疼]。
+es | doler | Me [duele] la cabeza desde la mañana.
+id | nyeri | Kepala saya [nyeri] sejak pagi.
+
+@ vi | thuốc | 건강
+ex | Nhớ uống [thuốc] sau khi ăn.
+en | medicine | Remember to take your [medicine] after eating.
+ko | 약 | 식후에 [약] 꼭 드세요.
+ja | 薬 | 食後に[薬]を飲むのを忘れずに。
+zh | 药 | 记得饭后吃[药]。
+es | medicina | Acuérdate de tomar la [medicina] después de comer.
+id | obat | Jangan lupa minum [obat] setelah makan.
+
+@ vi | bác sĩ | 건강
+ex | [Bác sĩ] bảo tôi nên nghỉ ngơi.
+en | doctor | The [doctor] told me to rest.
+ko | 의사 | [의사]가 쉬라고 했어요.
+ja | 医者 | [お医者さん]に休むように言われました。
+zh | 医生 | [医生]叫我休息。
+es | médico | El [médico] me dijo que descansara.
+id | dokter | [Dokter] menyuruh saya istirahat.
+
+@ vi | bệnh viện | 장소
+ex | [Bệnh viện] cách đây hai cây số.
+en | hospital | The [hospital] is two kilometers from here.
+ko | 병원 | [병원]은 여기서 2킬로미터 떨어져 있어요.
+ja | 病院 | [病院]はここから二キロです。
+zh | 医院 | [医院]离这儿两公里。
+es | hospital | El [hospital] está a dos kilómetros.
+id | rumah sakit | [Rumah sakit] jaraknya dua kilometer dari sini.
+
+@ vi | trường | 장소
+ex | [Trường] em ở cạnh công viên.
+en | school | My [school] is next to the park.
+ko | 학교 | 우리 [학교]는 공원 옆에 있어요.
+ja | 学校 | 私の[学校]は公園の隣です。
+zh | 学校 | 我们[学校]在公园旁边。
+es | escuela | Mi [escuela] está al lado del parque.
+id | sekolah | [Sekolah] saya di sebelah taman.
+
+@ vi | công ty | 회사·공부
+ex | [Công ty] tôi nghỉ thứ Bảy.
+en | company | My [company] is closed on Saturdays.
+ko | 회사 | 우리 [회사]는 토요일에 쉬어요.
+ja | 会社 | うちの[会社]は土曜が休みです。
+zh | 公司 | 我们[公司]周六休息。
+es | empresa | Mi [empresa] cierra los sábados.
+id | perusahaan, kantor | [Kantor] saya libur hari Sabtu.
+
+@ vi | công viên | 장소
+ex | Chiều mát ta ra [công viên] đi.
+en | park | It's cool this evening; let's go to the [park].
+ko | 공원 | 선선한 오후에 [공원]에 가요.
+ja | 公園 | 涼しい夕方、[公園]に行きましょう。
+zh | 公园 | 傍晚凉快，我们去[公园]吧。
+es | parque | Con el fresco de la tarde, vamos al [parque].
+id | taman | Sore yang sejuk, ayo ke [taman].
+
+@ vi | ngân hàng | 쇼핑·돈
+ex | [Ngân hàng] đóng cửa lúc năm giờ.
+en | bank | The [bank] closes at five.
+ko | 은행 | [은행]은 다섯 시에 닫아요.
+ja | 銀行 | [銀行]は五時に閉まります。
+zh | 银行 | [银行]五点关门。
+es | banco | El [banco] cierra a las cinco.
+id | bank | [Bank] tutup jam lima.
+
+@ vi | việc | 회사·공부
+ex | Tuần này tôi nhiều [việc] lắm.
+en | work, task | I have a lot of [work] this week.
+ko | 일, 업무 | 이번 주는 [일]이 정말 많아요.
+ja | 仕事、用事 | 今週は[仕事]がとても多いです。
+zh | 事情，工作 | 我这周[事]很多。
+es | tarea, trabajo | Esta semana tengo mucho [trabajo].
+id | pekerjaan, urusan | Minggu ini [kerjaan] saya banyak.
+
+@ vi | sách | 회사·공부
+ex | Cuốn [sách] này đọc dễ lắm.
+en | book | This [book] is very easy to read.
+ko | 책 | 이 [책]은 아주 술술 읽혀요.
+ja | 本 | この[本]はとても読みやすいです。
+zh | 书 | 这本[书]很好读。
+es | libro | Este [libro] se lee muy fácil.
+id | buku | [Buku] ini gampang sekali dibaca.
+
+@ vi | điện thoại | 자주 쓰는 표현
+ex | [Điện thoại] của tôi sắp hết pin.
+en | phone | My [phone] is almost out of battery.
+ko | 휴대폰, 전화 | 제 [휴대폰] 배터리가 거의 없어요.
+ja | 携帯、電話 | 私の[携帯]はもうすぐ電池が切れます。
+zh | 手机，电话 | 我的[手机]快没电了。
+es | teléfono | A mi [teléfono] se le acaba la batería.
+id | telepon | Baterai [HP] saya hampir habis.
+
+@ vi | máy tính | 회사·공부
+ex | [Máy tính] này chạy chậm quá.
+en | computer | This [computer] is really slow.
+ko | 컴퓨터 | 이 [컴퓨터]는 너무 느려요.
+ja | パソコン | この[パソコン]は動きが遅すぎます。
+zh | 电脑 | 这台[电脑]太慢了。
+es | ordenador | Este [ordenador] va muy lento.
+id | komputer | [Komputer] ini lambat sekali.
+
+@ vi | áo | 쇼핑·돈
+ex | Cái [áo] này mặc vừa lắm.
+en | shirt, top | This [shirt] fits really well.
+ko | 옷, 상의 | 이 [윗옷]은 딱 맞아요.
+ja | 服、上着 | この[服]はサイズがぴったりです。
+zh | 衣服，上衣 | 这件[上衣]很合身。
+es | camisa, prenda | Esta [camisa] me queda muy bien.
+id | baju | [Baju] ini pas sekali.
+
+@ vi | quần | 쇼핑·돈
+ex | Cái [quần] này hơi dài.
+en | pants, trousers | These [pants] are a bit long.
+ko | 바지 | 이 [바지]는 좀 길어요.
+ja | ズボン | この[ズボン]は少し長いです。
+zh | 裤子 | 这条[裤子]有点长。
+es | pantalón | Este [pantalón] es un poco largo.
+id | celana | [Celana] ini agak panjang.
+
+@ vi | giày | 쇼핑·돈
+ex | Đôi [giày] này đi êm chân.
+en | shoes | These [shoes] are comfortable to walk in.
+ko | 신발, 구두 | 이 [신발]은 발이 편해요.
+ja | 靴 | この[靴]は履き心地がいいです。
+zh | 鞋 | 这双[鞋]穿着很舒服。
+es | zapatos | Estos [zapatos] son muy cómodos.
+id | sepatu | [Sepatu] ini empuk dipakai.
+
+@ vi | mũ | 쇼핑·돈
+ex | Ra nắng nhớ đội [mũ].
+en | hat, cap | Wear a [hat] when you're out in the sun.
+ko | 모자 | 햇볕에 나갈 땐 [모자]를 써요.
+ja | 帽子 | 日なたに出るときは[帽子]をかぶってください。
+zh | 帽子 | 出太阳记得戴[帽子]。
+es | gorra, sombrero | Si sales al sol, ponte [gorra].
+id | topi | Kalau kena matahari, pakai [topi].
+
+@ vi | ô | 날씨·건강
+ex | Trời sắp mưa, mang [ô] đi.
+en | umbrella | It's about to rain, so take an [umbrella].
+ko | 우산 | 곧 비 올 것 같으니 [우산] 가져가요.
+ja | 傘 | 雨が降りそうなので[傘]を持っていってください。
+zh | 伞 | 快下雨了，带把[伞]吧。
+es | paraguas | Va a llover, llévate el [paraguas].
+id | payung | Sebentar lagi hujan, bawa [payung].
+
+@ vi | mưa | 날씨·건강
+ex | Ngoài trời đang [mưa] to.
+en | rain | It's [raining] hard outside.
+ko | 비, 비가 오다 | 밖에 [비]가 많이 와요.
+ja | 雨（が降る） | 外は大[雨]です。
+zh | 雨，下雨 | 外面正下着大[雨]。
+es | llover, lluvia | Fuera está [lloviendo] mucho.
+id | hujan | Di luar sedang [hujan] deras.
+
+@ vi | nắng | 날씨·건강
+ex | Trưa nay [nắng] gắt quá.
+en | sunny, sunshine | The [sun] is really harsh this noon.
+ko | 햇볕, 화창하다 | 오늘 점심땐 [햇볕]이 너무 따가워요.
+ja | 日差し | 今日の昼は[日差し]がきつすぎます。
+zh | 太阳，晒 | 今天中午[太阳]太毒了。
+es | sol | Hoy al mediodía el [sol] pega muy fuerte.
+id | terik, panas matahari | Siang ini [terik]nya bukan main.
+
+@ vi | gió | 날씨·건강
+ex | Tối nay [gió] mát thật.
+en | wind | The [wind] is so cool tonight.
+ko | 바람 | 오늘 밤은 [바람]이 정말 시원해요.
+ja | 風 | 今夜は[風]が本当に涼しいです。
+zh | 风 | 今晚的[风]真凉快。
+es | viento, brisa | Esta noche sopla un [viento] muy fresco.
+id | angin | Malam ini [angin]nya sejuk sekali.
+
+@ vi | mát | 날씨·건강
+ex | Mùa thu trời [mát] và dễ chịu.
+en | cool (pleasant) | Autumn is [cool] and pleasant.
+ko | 시원하다 | 가을은 [선선하고] 기분 좋아요.
+ja | 涼しい | 秋は[涼しくて]過ごしやすいです。
+zh | 凉快 | 秋天很[凉快]，很舒服。
+es | fresco | En otoño hace [fresco] y se está a gusto.
+id | sejuk | Musim gugur [sejuk] dan nyaman.
+
+@ vi | ấm | 날씨·건강
+ex | Mặc thêm áo cho [ấm] vào.
+en | warm | Put on another layer to keep [warm].
+ko | 따뜻하다 | [따뜻하게] 옷 하나 더 입어요.
+ja | 暖かい | [暖かく]なるようにもう一枚着てください。
+zh | 暖和 | 多穿一件，[暖和]点。
+es | abrigado, cálido | Ponte algo más para estar [abrigado].
+id | hangat | Pakai satu baju lagi biar [hangat].

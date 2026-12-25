@@ -1,0 +1,224 @@
+@ ja-n5 | 服 | 쇼핑·돈
+ex | 新しい[服]がほしいです。
+en | clothes | I want some new [clothes].
+ko | 옷 | 새 [옷]이 갖고 싶어요.
+zh | 衣服 | 我想要新[衣服]。
+es | ropa | Quiero [ropa] nueva.
+id | pakaian | Saya ingin [baju] baru.
+vi | quần áo | Mình muốn có [quần áo] mới.
+
+@ ja-n5 | 帽子 | 쇼핑·돈
+ex | 暑いから[帽子]をかぶります。
+en | hat | It's hot, so I'll wear a [hat].
+ko | 모자 | 더우니까 [모자]를 써요.
+zh | 帽子 | 天热，我戴[帽子]。
+es | sombrero, gorra | Hace calor, así que me pongo una [gorra].
+id | topi | Karena panas, saya pakai [topi].
+vi | mũ | Trời nóng nên mình đội [mũ].
+
+@ ja-n5 | 靴下 | 쇼핑·돈
+ex | [靴下]が片方ありません。
+en | socks | One of my [socks] is missing.
+ko | 양말 | [양말] 한 짝이 없어요.
+zh | 袜子 | 有一只[袜子]不见了。
+es | calcetines | Me falta un [calcetín].
+id | kaus kaki | [Kaus kaki] saya hilang sebelah.
+vi | tất | Mình mất một chiếc [tất].
+
+@ ja-n5 | かさ | 날씨·건강
+ex | [かさ]を忘れないでください。
+en | umbrella | Don't forget your [umbrella].
+ko | 우산 | [우산]을 잊지 마세요.
+zh | 雨伞 | 别忘了带[伞]。
+es | paraguas | No olvides el [paraguas].
+id | payung | Jangan lupa [payung]nya.
+vi | ô, dù | Đừng quên [ô] nhé.
+
+@ ja-n5 | はがき | 일상·약속
+ex | 旅先から[はがき]を出しました。
+en | postcard | I sent a [postcard] from my trip.
+ko | 엽서 | 여행지에서 [엽서]를 보냈어요.
+zh | 明信片 | 我从旅游地寄了[明信片]。
+es | postal | Mandé una [postal] desde el viaje.
+id | kartu pos | Saya mengirim [kartu pos] dari tempat wisata.
+vi | bưu thiếp | Mình gửi [bưu thiếp] từ nơi du lịch.
+
+@ ja-n5 | 切手 | 일상·약속
+ex | 封筒に[切手]をはります。
+en | postage stamp | I put a [stamp] on the envelope.
+ko | 우표 | 봉투에 [우표]를 붙여요.
+zh | 邮票 | 我在信封上贴[邮票]。
+es | sello | Pego un [sello] en el sobre.
+id | perangko | Saya menempel [perangko] di amplop.
+vi | tem thư | Mình dán [tem] lên phong bì.
+
+@ ja-n5 | 辞書 | 회사·공부
+ex | 分からない言葉は[辞書]で調べます。
+en | dictionary | I look up unknown words in a [dictionary].
+ko | 사전 | 모르는 말은 [사전]에서 찾아요.
+zh | 词典 | 不懂的词我查[词典]。
+es | diccionario | Busco las palabras que no sé en el [diccionario].
+id | kamus | Kata yang tidak saya tahu saya cari di [kamus].
+vi | từ điển | Từ nào không biết mình tra [từ điển].
+
+@ ja-n5 | 鉛筆 | 회사·공부
+ex | [鉛筆]で書いてもいいですか。
+en | pencil | May I write in [pencil]?
+ko | 연필 | [연필]로 써도 돼요?
+zh | 铅笔 | 可以用[铅笔]写吗？
+es | lápiz | ¿Puedo escribir a [lápiz]?
+id | pensil | Boleh saya tulis pakai [pensil]?
+vi | bút chì | Mình viết bằng [bút chì] được không?
+
+@ ja-n5 | 紙 | 회사·공부
+ex | この[紙]に名前を書いてください。
+en | paper | Write your name on this [paper].
+ko | 종이 | 이 [종이]에 이름을 써 주세요.
+zh | 纸 | 请在这张[纸]上写名字。
+es | papel | Escriba su nombre en este [papel].
+id | kertas | Tulis nama di [kertas] ini.
+vi | tờ giấy | Bạn viết tên vào [giấy] này nhé.
+
+@ ja-n5 | 宿題 | 회사·공부
+ex | [宿題]はもう終わりました。
+en | homework | I've already finished my [homework].
+ko | 숙제 | [숙제]는 벌써 끝냈어요.
+zh | 作业 | [作业]已经做完了。
+es | deberes | Ya he terminado los [deberes].
+id | PR, pekerjaan rumah | [PR]-nya sudah selesai.
+vi | bài tập về nhà | Mình làm xong [bài tập] rồi.
+
+@ ja-n5 | 授業 | 회사·공부
+ex | 今日の[授業]は九時からです。
+en | class, lesson | Today's [class] starts at nine.
+ko | 수업 | 오늘 [수업]은 아홉 시부터예요.
+zh | 课 | 今天的[课]九点开始。
+es | clase | La [clase] de hoy empieza a las nueve.
+id | pelajaran | [Pelajaran] hari ini mulai jam sembilan.
+vi | tiết học | [Tiết học] hôm nay bắt đầu lúc chín giờ.
+
+@ ja-n5 | 言葉 | 회사·공부
+ex | この[言葉]の意味は何ですか。
+en | word | What does this [word] mean?
+ko | 말, 단어 | 이 [말]은 무슨 뜻이에요?
+zh | 词语 | 这个[词]是什么意思？
+es | palabra | ¿Qué significa esta [palabra]?
+id | kata | Apa arti [kata] ini?
+vi | từ ngữ | [Từ] này nghĩa là gì?
+
+@ ja-n5 | 漢字 | 회사·공부
+ex | [漢字]は難しいけど面白いです。
+en | kanji, Chinese characters | [Kanji] is hard but fun.
+ko | 한자 | [한자]는 어렵지만 재미있어요.
+zh | 汉字 | [汉字]虽然难，但很有意思。
+es | kanji | Los [kanji] son difíciles pero interesantes.
+id | huruf kanji | [Kanji] itu sulit tapi menarik.
+vi | chữ Hán | [Chữ Hán] khó nhưng thú vị.
+
+@ ja-n5 | 番号 | 일상·약속
+ex | 電話[番号]を教えてください。
+en | number | Tell me your phone [number].
+ko | 번호 | 전화[번호]를 알려 주세요.
+zh | 号码 | 请告诉我你的电话[号码]。
+es | número | Dime tu [número] de teléfono.
+id | nomor | Tolong beri tahu [nomor] telepon Anda.
+vi | số | Cho mình xin [số] điện thoại.
+
+@ ja-n5 | 写真 | 취미·일
+ex | ここで[写真]を撮ってもいいですか。
+en | photo | May I take a [photo] here?
+ko | 사진 | 여기서 [사진]을 찍어도 돼요?
+zh | 照片 | 这里可以拍[照]吗？
+es | foto | ¿Puedo hacer una [foto] aquí?
+id | foto | Boleh ambil [foto] di sini?
+vi | ảnh | Chụp [ảnh] ở đây được không?
+
+@ ja-n5 | 歌 | 취미·일
+ex | この[歌]を知っていますか。
+en | song | Do you know this [song]?
+ko | 노래 | 이 [노래]를 알아요?
+zh | 歌曲 | 你知道这首[歌]吗？
+es | canción | ¿Conoces esta [canción]?
+id | lagu | Apakah Anda tahu [lagu] ini?
+vi | bài hát | Bạn biết [bài hát] này không?
+
+@ ja-n5 | 絵 | 취미·일
+ex | 子どもが[絵]をかいています。
+en | picture, drawing | The child is drawing a [picture].
+ko | 그림 | 아이가 [그림]을 그리고 있어요.
+zh | 画儿 | 孩子在画[画儿]。
+es | dibujo | El niño está haciendo un [dibujo].
+id | gambar | Anak itu sedang membuat [gambar].
+vi | bức tranh | Đứa bé đang vẽ [tranh].
+
+@ ja-n5 | 趣味 | 취미·일
+ex | 私の[趣味]は料理です。
+en | hobby | My [hobby] is cooking.
+ko | 취미 | 제 [취미]는 요리예요.
+zh | 爱好 | 我的[爱好]是做菜。
+es | afición | Mi [afición] es cocinar.
+id | hobi | [Hobi] saya memasak.
+vi | sở thích | [Sở thích] của mình là nấu ăn.
+
+@ ja-n5 | 散歩 | 취미·일
+ex | 毎晩、犬と[散歩]します。
+en | walk, stroll | I take a [walk] with my dog every evening.
+ko | 산책 | 매일 저녁 개랑 [산책]해요.
+zh | 散步 | 我每天晚上和狗[散步]。
+es | paseo | Cada noche doy un [paseo] con el perro.
+id | jalan santai | Setiap malam saya [jalan-jalan] dengan anjing.
+vi | đi dạo | Tối nào mình cũng [đi dạo] với chó.
+
+@ ja-n5 | 泳ぐ | 취미·일
+ex | 夏は川で[泳ぎ]ます。
+en | to swim | We [swim] in the river in summer.
+ko | 수영하다 | 여름에는 강에서 [수영해요].
+zh | 游泳 | 夏天我们在河里[游泳]。
+es | nadar | En verano [nadamos] en el río.
+id | berenang | Musim panas kami [berenang] di sungai.
+vi | bơi | Mùa hè bọn mình [bơi] ở sông.
+
+@ ja-n5 | 起きる | 일상·약속
+ex | 毎朝七時に[起き]ます。
+en | to get up | I [get up] at seven every morning.
+ko | 일어나다 | 매일 아침 일곱 시에 [일어나요].
+zh | 起床 | 我每天早上七点[起床]。
+es | levantarse | Me [levanto] a las siete cada mañana.
+id | bangun | Setiap pagi saya [bangun] jam tujuh.
+vi | thức dậy | Sáng nào mình cũng [dậy] lúc bảy giờ.
+
+@ ja-n5 | 立つ | 기본 동사·형용사
+ex | 店の前に人が[立って]います。
+en | to stand | Someone is [standing] in front of the shop.
+ko | 서 있다 | 가게 앞에 사람이 [서 있어요].
+zh | 站立 | 店门口[站]着一个人。
+es | estar de pie | Hay alguien [de pie] delante de la tienda.
+id | berdiri | Ada orang [berdiri] di depan toko.
+vi | đứng | Có người [đứng] trước cửa hàng.
+
+@ ja-n5 | 帰る | 일상·약속
+ex | 六時に家へ[帰り]ます。
+en | to go home, return | I [go home] at six.
+ko | 돌아가다, 돌아오다 | 여섯 시에 집에 [돌아가요].
+zh | 回家 | 我六点[回]家。
+es | volver | [Vuelvo] a casa a las seis.
+id | pulang | Saya [pulang] jam enam.
+vi | về | Sáu giờ mình [về] nhà.
+
+@ ja-n5 | 行く | 기본 동사·형용사
+ex | 週末はどこへ[行き]ますか。
+en | to go | Where are you [going] this weekend?
+ko | 가다 | 주말에는 어디에 [가요]?
+zh | 去 | 周末你[去]哪儿？
+es | ir | ¿Adónde [vas] el fin de semana?
+id | pergi | Akhir pekan mau [pergi] ke mana?
+vi | đi | Cuối tuần bạn [đi] đâu?
+
+@ ja-n5 | 来る | 기본 동사·형용사
+ex | また遊びに[来て]ください。
+en | to come | Please [come] and visit again.
+ko | 오다 | 또 놀러 [오세요].
+zh | 来 | 欢迎你再[来]玩。
+es | venir | [Ven] otra vez a visitarnos.
+id | datang | [Datang]lah main lagi.
+vi | đến | Lần sau lại [đến] chơi nhé.

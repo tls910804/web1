@@ -1,0 +1,224 @@
+@ en-toefl | particle | 회사·공부
+ex | Tiny [particles] of dust float in the air.
+ko | 입자 | 작은 먼지 [입자]가 공기 중에 떠다녀요.
+ja | 粒子 | 小さなほこりの[粒子]が空中に浮いています。
+zh | 颗粒, 微粒 | 细小的灰尘[颗粒]飘在空中。
+es | partícula | Diminutas [partículas] de polvo flotan en el aire.
+id | partikel | [Partikel] debu kecil melayang di udara.
+vi | hạt nhỏ li ti | Các [hạt] bụi li ti lơ lửng trong không khí.
+
+@ en-toefl | element | 회사·공부
+ex | Iron is a common [element].
+ko | 원소 | 철은 흔한 [원소]예요.
+ja | 元素 | 鉄はありふれた[元素]です。
+zh | 元素 | 铁是一种常见[元素]。
+es | elemento | El hierro es un [elemento] común.
+id | unsur | Besi adalah [unsur] yang umum.
+vi | nguyên tố | Sắt là một [nguyên tố] phổ biến.
+
+@ en-toefl | compound | 회사·공부
+ex | Salt is a [compound] of two elements.
+ko | 화합물 | 소금은 두 원소의 [화합물]이에요.
+ja | 化合物 | 塩は二つの元素の[化合物]です。
+zh | 化合物 | 盐是由两种元素组成的[化合物]。
+es | compuesto | La sal es un [compuesto] de dos elementos.
+id | senyawa | Garam adalah [senyawa] dari dua unsur.
+vi | hợp chất | Muối là [hợp chất] của hai nguyên tố.
+
+@ en-toefl | chemical reaction | 회사·공부
+ex | Rust forms through a [chemical reaction].
+ko | 화학 반응 | 녹은 [화학 반응]으로 생겨요.
+ja | 化学反応 | さびは[化学反応]でできます。
+zh | 化学反应 | 铁锈是由[化学反应]形成的。
+es | reacción química | El óxido se forma por una [reacción química].
+id | reaksi kimia | Karat terbentuk lewat [reaksi kimia].
+vi | phản ứng hóa học | Gỉ sét hình thành do [phản ứng hóa học].
+
+@ en-toefl | electricity | 회사·공부
+ex | The storm cut off the [electricity].
+ko | 전기 | 폭풍으로 [전기]가 끊겼어요.
+ja | 電気 | 嵐で[電気]が止まりました。
+zh | 电, 电力 | 暴风雨把[电]给断了。
+es | electricidad | La tormenta cortó la [electricidad].
+id | listrik | Badai memutus [listrik].
+vi | điện | Cơn bão làm mất [điện].
+
+@ en-toefl | magnetic | 회사·공부
+ex | The earth has a [magnetic] field.
+ko | 자기의, 자석의 | 지구에는 [자기]장이 있어요.
+ja | 磁気の | 地球には[磁]場があります。
+zh | 磁性的, 磁的 | 地球有[磁]场。
+es | magnético | La Tierra tiene un campo [magnético].
+id | magnetik | Bumi punya medan [magnetik].
+vi | từ tính | Trái Đất có [từ] trường.
+
+@ en-toefl | industrial | 회사·공부
+ex | The [industrial] age changed city life.
+ko | 산업의 | [산업] 시대가 도시 생활을 바꿨어요.
+ja | 産業の, 工業の | [産業]化の時代は都市の生活を変えました。
+zh | 工业的 | [工业]时代改变了城市生活。
+es | industrial | La era [industrial] cambió la vida urbana.
+id | industri | Zaman [industri] mengubah kehidupan kota.
+vi | công nghiệp | Thời đại [công nghiệp] đã đổi thay đời sống đô thị.
+
+@ en-toefl | breakthrough | 회사·공부
+ex | The internet was a major [breakthrough].
+ko | 획기적인 발전 | 인터넷은 [획기적인 발전]이었어요.
+ja | 画期的な進歩 | インターネットは[画期的な進歩]でした。
+zh | 突破 | 互联网是一项重大[突破]。
+es | avance decisivo | Internet fue un [avance decisivo].
+id | terobosan | Internet adalah sebuah [terobosan] besar.
+vi | bước đột phá | Internet là một [bước đột phá] lớn.
+
+@ en-toefl | innovation | 회사·공부
+ex | The wheel was a great [innovation].
+ko | 혁신, 새 발명 | 바퀴는 위대한 [혁신]이었어요.
+ja | 革新 | 車輪は偉大な[革新]でした。
+zh | 创新 | 轮子是一项伟大的[创新]。
+es | innovación | La rueda fue una gran [innovación].
+id | inovasi | Roda adalah [inovasi] besar.
+vi | sự đổi mới | Bánh xe là một [đổi mới] vĩ đại.
+
+@ en-toefl | obtain | 기본 동사·형용사
+ex | We [obtained] the samples from a lake.
+ko | 얻다, 입수하다 | 우리는 호수에서 표본을 [얻었어요].
+ja | 入手する | 私たちは湖から試料を[手に入れました]。
+zh | 获得, 取得 | 我们从湖里[取得]了样本。
+es | obtener | [Obtuvimos] las muestras de un lago.
+id | memperoleh | Kami [memperoleh] sampel dari danau.
+vi | thu được | Chúng tôi [thu được] mẫu từ một cái hồ.
+
+@ en-toefl | derive | 회사·공부
+ex | Many English words [derive] from Latin.
+ko | 유래하다 | 많은 영어 단어가 라틴어에서 [나왔어요].
+ja | 由来する | 多くの英単語はラテン語に[由来します]。
+zh | 源自 | 很多英语单词[源自]拉丁语。
+es | derivar | Muchas palabras inglesas [derivan] del latín.
+id | berasal dari | Banyak kata bahasa Inggris [berasal] dari bahasa Latin.
+vi | bắt nguồn | Nhiều từ tiếng Anh [bắt nguồn] từ tiếng La-tinh.
+
+@ en-toefl | constitute | 회사·공부
+ex | Women [constitute] half of the class.
+ko | (비율을) 차지하다, 구성하다 | 여학생이 반의 절반을 [차지해요].
+ja | 構成する, 占める | 女子がクラスの半分を[占めています]。
+zh | 构成, 占 | 女生[占]全班一半。
+es | constituir | Las mujeres [constituyen] la mitad de la clase.
+id | merupakan bagian | Perempuan [merupakan] separuh kelas.
+vi | chiếm | Nữ sinh [chiếm] một nửa lớp.
+
+@ en-toefl | comprise | 회사·공부
+ex | The course [comprises] ten short units.
+ko | ~으로 이루어지다 | 이 과정은 짧은 단원 열 개로 [이루어져 있어요].
+ja | ~から成る | この講座は10の短い単元から[成ります]。
+zh | 包含, 由…组成 | 这门课[包含]十个小单元。
+es | constar de | El curso [consta de] diez unidades cortas.
+id | terdiri atas | Mata kuliah ini [terdiri atas] sepuluh unit pendek.
+vi | gồm | Khóa học [gồm] mười bài ngắn.
+
+@ en-toefl | primary | 기본 동사·형용사
+ex | Rice is the [primary] food here.
+ko | 주된, 첫째의 | 여기서는 쌀이 [주된] 음식이에요.
+ja | 主要な | ここでは米が[主な]食べ物です。
+zh | 主要的, 首要的 | 大米是这里的[主要]食物。
+es | principal, primordial | El arroz es el alimento [principal] aquí.
+id | utama | Beras adalah makanan [utama] di sini.
+vi | chủ yếu | Gạo là lương thực [chủ yếu] ở đây.
+
+@ en-toefl | previous | 시간·약속
+ex | The [previous] study had a small sample.
+ko | 이전의, 앞선 | [이전] 연구는 표본이 작았어요.
+ja | これまでの, 先行の | [以前の]研究は標本が少なかったです。
+zh | 先前的, 以前的 | [之前的]研究样本很小。
+es | anterior | El estudio [anterior] tenía una muestra pequeña.
+id | terdahulu | Penelitian [terdahulu] sampelnya sedikit.
+vi | trước đây | Nghiên cứu [trước] có mẫu nhỏ.
+
+@ en-toefl | subsequent | 시간·약속
+ex | [Subsequent] tests gave the same answer.
+ko | 그다음의, 이후의 | [이후] 검사에서도 같은 답이 나왔어요.
+ja | その後の | [その後の]検査でも同じ答えが出ました。
+zh | 随后的, 后来的 | [随后的]测试结果相同。
+es | posterior | Las pruebas [posteriores] dieron la misma respuesta.
+id | selanjutnya | Tes-tes [selanjutnya] memberi jawaban sama.
+vi | sau đó | Các thử nghiệm [sau đó] cho cùng đáp án.
+
+@ en-toefl | initial | 시간·약속
+ex | Our [initial] guess was wrong.
+ko | 처음의, 초기의 | 우리의 [처음] 추측은 틀렸어요.
+ja | 最初の, 当初の | 私たちの[最初の]予想は外れました。
+zh | 最初的 | 我们[最初的]猜测错了。
+es | inicial | Nuestra suposición [inicial] era errónea.
+id | awal | Dugaan [awal] kami salah.
+vi | ban đầu | Phỏng đoán [ban đầu] của chúng tôi đã sai.
+
+@ en-toefl | gradual | 시간·약속
+ex | The change was slow and [gradual].
+ko | 점진적인 | 변화는 느리고 [점진적이었어요].
+ja | 徐々の, 緩やかな | 変化はゆっくりと[緩やか]でした。
+zh | 逐渐的 | 变化缓慢而[渐进]。
+es | gradual | El cambio fue lento y [gradual].
+id | bertahap | Perubahannya lambat dan [bertahap].
+vi | dần dần | Sự thay đổi chậm và [từ từ].
+
+@ en-toefl | rapid | 시간·약속
+ex | The town saw [rapid] growth.
+ko | 급속한 | 그 마을은 [급속한] 성장을 겪었어요.
+ja | 急速な | 町は[急速な]成長を遂げました。
+zh | 迅速的, 快速的 | 这个小镇经历了[快速]发展。
+es | acelerado | El pueblo tuvo un crecimiento [acelerado].
+id | pesat | Kota itu tumbuh dengan [pesat].
+vi | nhanh chóng | Thị trấn phát triển [nhanh chóng].
+
+@ en-toefl | rare | 기본 동사·형용사
+ex | This bird is very [rare] now.
+ko | 드문, 희귀한 | 이 새는 이제 아주 [드물어요].
+ja | まれな, 珍しい | この鳥は今ではとても[珍しい]です。
+zh | 稀有的, 罕见的 | 这种鸟现在很[稀少]。
+es | raro, escaso | Esta ave es muy [rara] ahora.
+id | langka | Burung ini sekarang sangat [langka].
+vi | hiếm | Loài chim này giờ rất [hiếm].
+
+@ en-toefl | diverse | 기본 동사·형용사
+ex | The forest has [diverse] plant life.
+ko | 다양한 | 그 숲에는 [다양한] 식물이 살아요.
+ja | 多様な | その森には[多様な]植物があります。
+zh | 多样的 | 这片森林植物[种类多样]。
+es | diverso | El bosque tiene una vegetación [diversa].
+id | beragam | Hutan itu punya tumbuhan yang [beragam].
+vi | đa dạng | Khu rừng có thảm thực vật [đa dạng].
+
+@ en-toefl | complex | 기본 동사·형용사
+ex | The human brain is very [complex].
+ko | 복잡한 | 사람의 뇌는 아주 [복잡해요].
+ja | 複雑な | 人間の脳はとても[複雑]です。
+zh | 复杂的 | 人脑非常[复杂]。
+es | complejo | El cerebro humano es muy [complejo].
+id | rumit | Otak manusia sangat [rumit].
+vi | phức tạp | Não người rất [phức tạp].
+
+@ en-toefl | crucial | 감정·생각
+ex | Water is [crucial] for all life.
+ko | 결정적으로 중요한 | 물은 모든 생명에 [꼭 필요해요].
+ja | 極めて重要な | 水はすべての生命にとって[不可欠]です。
+zh | 至关重要的 | 水对一切生命[至关重要]。
+es | crucial | El agua es [crucial] para toda la vida.
+id | sangat penting | Air [sangat penting] bagi semua makhluk.
+vi | then chốt | Nước có vai trò [then chốt] với mọi sự sống.
+
+@ en-toefl | obvious | 감정·생각
+ex | The answer was [obvious] to everyone.
+ko | 분명한, 뻔한 | 답은 누구에게나 [뻔했어요].
+ja | 明らかな | 答えは誰の目にも[明らか]でした。
+zh | 明显的 | 答案对大家来说很[明显]。
+es | obvio | La respuesta era [obvia] para todos.
+id | jelas | Jawabannya [jelas] bagi semua orang.
+vi | hiển nhiên | Câu trả lời [hiển nhiên] với mọi người.
+
+@ en-toefl | controversial | 감정·생각
+ex | The new theory is still [controversial].
+ko | 논란이 있는 | 그 새 이론은 아직 [논란이 있어요].
+ja | 議論を呼ぶ | その新理論はまだ[議論の的]です。
+zh | 有争议的 | 这个新理论仍有[争议]。
+es | polémico | La nueva teoría sigue siendo [polémica].
+id | kontroversial | Teori baru itu masih [kontroversial].
+vi | gây tranh cãi | Lý thuyết mới vẫn còn [gây tranh cãi].

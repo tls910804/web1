@@ -1,0 +1,224 @@
+@ ja-n4 | 世話 | 일상·약속
+ex | 弟の[世話]をしています。
+en | care, looking after | I'm [looking after] my little brother.
+ko | 돌봄, 보살핌 | 동생을 [돌보고] 있어요.
+zh | 照顾 | 我在[照顾]弟弟。
+es | cuidado | Estoy [cuidando] a mi hermano pequeño.
+id | mengurus, merawat | Saya sedang [mengurus] adik.
+vi | chăm sóc | Mình đang [trông] em.
+
+@ ja-n4 | 相談 | 일상·약속
+ex | 先生に進路を[相談]しました。
+en | consultation | I [consulted] my teacher about my future path.
+ko | 상담, 의논 | 선생님께 진로를 [상담]했어요.
+zh | 商量, 咨询 | 我向老师[咨询]了出路。
+es | consulta | [Consulté] al profesor sobre mi futuro.
+id | konsultasi | Saya [berkonsultasi] soal jurusan dengan guru.
+vi | trao đổi, xin tư vấn | Mình [hỏi ý kiến] thầy về hướng đi.
+
+@ ja-n4 | 卒業 | 회사·공부
+ex | 三月に大学を[卒業]します。
+en | graduation | I'll [graduate] from university in March.
+ko | 졸업 | 3월에 대학을 [졸업]해요.
+zh | 毕业 | 我三月大学[毕业]。
+es | graduación | Me [gradúo] de la universidad en marzo.
+id | kelulusan | Saya akan [lulus] kuliah bulan Maret.
+vi | tốt nghiệp | Tháng Ba mình [tốt nghiệp] đại học.
+
+@ ja-n4 | 退院 | 건강
+ex | 祖父は来週[退院]します。
+en | leaving the hospital | My grandfather will be [discharged] next week.
+ko | 퇴원 | 할아버지는 다음 주에 [퇴원]하세요.
+zh | 出院 | 爷爷下周[出院]。
+es | alta hospitalaria | A mi abuelo le dan el [alta] la semana que viene.
+id | keluar rumah sakit | Kakek akan [pulang dari rumah sakit] minggu depan.
+vi | xuất viện | Ông mình tuần sau [xuất viện].
+
+@ ja-n4 | 台風 | 날씨·건강
+ex | [台風]で学校が休みになりました。
+en | typhoon | School was canceled because of the [typhoon].
+ko | 태풍 | [태풍]으로 학교가 쉬었어요.
+zh | 台风 | 因为[台风]学校停课了。
+es | tifón | Se suspendieron las clases por el [tifón].
+id | topan | Sekolah libur karena [topan].
+vi | bão | Trường nghỉ vì [bão].
+
+@ ja-n4 | 畳 | 장소
+ex | この部屋は[畳]です。
+en | tatami mat | This room has [tatami] mats.
+ko | 다다미 | 이 방은 [다다미]방이에요.
+zh | 榻榻米 | 这个房间铺的是[榻榻米]。
+es | tatami | Esta habitación tiene [tatami].
+id | tatami | Kamar ini berlantai [tatami].
+vi | chiếu tatami | Phòng này trải [tatami].
+
+@ ja-n4 | 楽しみ | 감정·생각
+ex | 週末の旅行が[楽しみ]です。
+en | something to look forward to | I'm [looking forward to] the weekend trip.
+ko | 기대, 낙 | 주말 여행이 [기대돼요].
+zh | 期待, 乐趣 | 我很[期待]周末的旅行。
+es | ilusión | Me hace [ilusión] el viaje del fin de semana.
+id | tidak sabar menanti | Saya [menantikan] liburan akhir pekan.
+vi | sự mong đợi | Mình [mong] chuyến đi cuối tuần.
+
+@ ja-n4 | 地震 | 날씨·건강
+ex | 今朝、[地震]がありました。
+en | earthquake | There was an [earthquake] this morning.
+ko | 지진 | 오늘 아침 [지진]이 있었어요.
+zh | 地震 | 今天早上发生了[地震]。
+es | terremoto | Esta mañana hubo un [terremoto].
+id | gempa bumi | Tadi pagi ada [gempa].
+vi | động đất | Sáng nay có [động đất].
+
+@ ja-n4 | 注意 | 일상·약속
+ex | 車に[注意]してください。
+en | caution, attention | [Watch out] for cars.
+ko | 주의, 조심 | 차를 [조심]하세요.
+zh | 注意 | 请[注意]车辆。
+es | precaución | [Cuidado] con los coches.
+id | perhatian, kewaspadaan | [Awas] mobil.
+vi | chú ý | Bạn [chú ý] xe cộ nhé.
+
+@ ja-n4 | 駐車場 | 여행·교통
+ex | [駐車場]は建物の裏です。
+en | parking lot | The [parking lot] is behind the building.
+ko | 주차장 | [주차장]은 건물 뒤에 있어요.
+zh | 停车场 | [停车场]在楼后面。
+es | aparcamiento | El [aparcamiento] está detrás del edificio.
+id | tempat parkir | [Tempat parkir] ada di belakang gedung.
+vi | bãi đỗ xe | [Bãi đỗ xe] ở sau tòa nhà.
+
+@ ja-n4 | 都合 | 시간·약속
+ex | 土曜日は[都合]がいいですか。
+en | convenience (schedule) | Is Saturday [convenient] for you?
+ko | 사정, 형편 | 토요일은 [시간] 괜찮으세요?
+zh | 方便与否 | 周六你[方便]吗？
+es | disponibilidad | ¿Te [viene bien] el sábado?
+id | waktu yang cocok | Apakah Sabtu [cocok] untuk Anda?
+vi | sự tiện, lịch rảnh | Thứ Bảy bạn có [tiện] không?
+
+@ ja-n4 | 店員 | 사람
+ex | [店員]にサイズを聞きました。
+en | shop clerk | I asked the [clerk] about the size.
+ko | 점원 | [점원]에게 사이즈를 물었어요.
+zh | 店员 | 我向[店员]问了尺码。
+es | dependiente | Le pregunté la talla al [dependiente].
+id | pramuniaga | Saya bertanya ukuran ke [pramuniaga].
+vi | nhân viên bán hàng | Mình hỏi [nhân viên] về cỡ.
+
+@ ja-n4 | 特急 | 여행·교통
+ex | [特急]は次の駅に止まりません。
+en | limited express | The [limited express] doesn't stop at the next station.
+ko | 특급 열차 | [특급]은 다음 역에 안 서요.
+zh | 特快 | [特快]不在下一站停。
+es | tren expreso | El [expreso] no para en la próxima estación.
+id | kereta ekspres | [Kereta ekspres] tidak berhenti di stasiun berikutnya.
+vi | tàu tốc hành | [Tàu tốc hành] không dừng ở ga tới.
+
+@ ja-n4 | 泥棒 | 사람
+ex | 隣の家に[泥棒]が入りました。
+en | thief, burglar | A [burglar] broke into the house next door.
+ko | 도둑 | 옆집에 [도둑]이 들었어요.
+zh | 小偷 | 邻居家进了[小偷]。
+es | ladrón | Entró un [ladrón] en la casa de al lado.
+id | pencuri | Rumah sebelah kemasukan [pencuri].
+vi | kẻ trộm | Nhà bên bị [trộm] vào.
+
+@ ja-n4 | 匂い | 음식
+ex | 台所からいい[匂い]がします。
+en | smell | A nice [smell] is coming from the kitchen.
+ko | 냄새 | 부엌에서 좋은 [냄새]가 나요.
+zh | 气味 | 厨房飘来[香味]。
+es | olor | De la cocina llega un buen [olor].
+id | bau, aroma | Ada [aroma] enak dari dapur.
+vi | mùi | Có [mùi] thơm từ bếp.
+
+@ ja-n4 | 人形 | 취미·일
+ex | 娘は[人形]と遊んでいます。
+en | doll | My daughter is playing with a [doll].
+ko | 인형 | 딸은 [인형]을 가지고 놀아요.
+zh | 娃娃 | 女儿在玩[娃娃]。
+es | muñeca | Mi hija juega con una [muñeca].
+id | boneka | Anak perempuan saya bermain [boneka].
+vi | búp bê | Con gái mình đang chơi [búp bê].
+
+@ ja-n4 | 熱 | 건강
+ex | 昨日から[熱]があります。
+en | fever | I've had a [fever] since yesterday.
+ko | 열 | 어제부터 [열]이 있어요.
+zh | 发烧, 热度 | 我从昨天起就[发烧]。
+es | fiebre | Tengo [fiebre] desde ayer.
+id | demam | Saya [demam] sejak kemarin.
+vi | cơn sốt | Mình bị [sốt] từ hôm qua.
+
+@ ja-n4 | 寝坊 | 일상·약속
+ex | 今朝は[寝坊]しました。
+en | oversleeping | I [overslept] this morning.
+ko | 늦잠 | 오늘 아침에는 [늦잠]을 잤어요.
+zh | 睡懒觉, 睡过头 | 今天早上我[睡过头]了。
+es | quedarse dormido | Esta mañana me [quedé dormido].
+id | kesiangan | Tadi pagi saya [kesiangan].
+vi | ngủ quên | Sáng nay mình [ngủ quên].
+
+@ ja | ホーム | 여행·교통
+ex | 三番[ホーム]から電車が出ます。
+en | platform | The train leaves from [platform] 3.
+ko | 승강장, 플랫폼 | 3번 [승강장]에서 전철이 출발해요.
+zh | 站台 | 电车从三号[站台]发车。
+es | andén | El tren sale del [andén] 3.
+id | peron | Kereta berangkat dari [peron] tiga.
+vi | sân ga | Tàu chạy từ [sân ga] số ba.
+
+@ ja | 出口 | 여행·교통
+ex | 北の[出口]で会いましょう。
+en | exit | Let's meet at the north [exit].
+ko | 출구 | 북쪽 [출구]에서 만나요.
+zh | 出口 | 我们在北[出口]见。
+es | salida | Quedamos en la [salida] norte.
+id | pintu keluar | Kita bertemu di [pintu keluar] utara.
+vi | lối ra | Mình gặp nhau ở [cửa ra] phía bắc nhé.
+
+@ ja | 入口 | 여행·교통
+ex | [入口]はあちらです。
+en | entrance | The [entrance] is over there.
+ko | 입구 | [입구]는 저쪽이에요.
+zh | 入口 | [入口]在那边。
+es | entrada | La [entrada] está por allí.
+id | pintu masuk | [Pintu masuk]nya di sana.
+vi | lối vào | [Lối vào] ở đằng kia.
+
+@ ja | 片道 | 여행·교통
+ex | [片道]で一時間かかります。
+en | one way | It takes an hour [one way].
+ko | 편도 | [편도]로 한 시간 걸려요.
+zh | 单程 | [单程]要一个小时。
+es | solo ida | Se tarda una hora por [trayecto de ida].
+id | sekali jalan | [Sekali jalan] butuh satu jam.
+vi | một chiều | [Một chiều] mất một tiếng.
+
+@ ja | 往復 | 여행·교통
+ex | [往復]の切符は少し安いです。
+en | round trip | A [round-trip] ticket is a bit cheaper.
+ko | 왕복 | [왕복] 표는 조금 싸요.
+zh | 往返 | [往返]票便宜一点。
+es | ida y vuelta | El billete de [ida y vuelta] sale algo más barato.
+id | pulang pergi | Tiket [pulang pergi] agak lebih murah.
+vi | khứ hồi | Vé [khứ hồi] rẻ hơn một chút.
+
+@ ja | 渋滞 | 여행·교통
+ex | [渋滞]で遅くなりました。
+en | traffic jam | I'm late because of a [traffic jam].
+ko | 교통 체증 | [차가 막혀서] 늦었어요.
+zh | 堵车 | 因为[堵车]来晚了。
+es | atasco | Llego tarde por el [atasco].
+id | macet | Saya terlambat karena [macet].
+vi | kẹt xe | Mình đến muộn vì [tắc đường].
+
+@ ja | 終電 | 여행·교통
+ex | [終電]は何時ですか。
+en | last train | What time is the [last train]?
+ko | 막차 | [막차]는 몇 시예요?
+zh | 末班车 | [末班车]是几点？
+es | último tren | ¿A qué hora es el [último tren]?
+id | kereta terakhir | Jam berapa [kereta terakhir]?
+vi | chuyến tàu cuối | [Chuyến tàu cuối] là mấy giờ?

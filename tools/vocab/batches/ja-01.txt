@@ -1,0 +1,224 @@
+@ ja | 友だち | 사람
+ex | [友だち]はソウルに住んでいます。
+en | friend | My [friend] lives in Seoul.
+ko | 친구 | 내 [친구]는 서울에 살아요.
+zh | 朋友 | 我[朋友]住在首尔。
+es | amigo | Mi [amigo] vive en Seúl.
+id | teman | [Teman] saya tinggal di Seoul.
+vi | bạn bè | [Bạn] mình sống ở Seoul.
+
+@ ja | 家族 | 사람
+ex | [家族]と一緒に夕ご飯を食べます。
+en | family | I have dinner with my [family].
+ko | 가족 | [가족]과 함께 저녁을 먹어요.
+zh | 家人 | 我和[家人]一起吃晚饭。
+es | familia | Ceno con mi [familia].
+id | keluarga | Saya makan malam bersama [keluarga].
+vi | gia đình | Mình ăn tối cùng [gia đình].
+
+@ ja | 家 | 장소
+ex | 今、[家]にいます。
+en | home | I'm at [home] now.
+ko | 집 | 저는 지금 [집]에 있어요.
+zh | 家 | 我现在在[家]。
+es | casa | Ahora estoy en [casa].
+id | rumah | Sekarang saya di [rumah].
+vi | nhà | Bây giờ mình đang ở [nhà].
+
+@ ja | 仕事 | 회사·공부
+ex | 今日は[仕事]がたくさんあります。
+en | work | I have a lot of [work] today.
+ko | 일, 업무 | 오늘은 [일]이 많아요.
+zh | 工作 | 今天[工作]很多。
+es | trabajo | Hoy tengo mucho [trabajo].
+id | pekerjaan | Hari ini banyak [pekerjaan].
+vi | công việc | Hôm nay có nhiều [việc].
+
+@ ja | お金 | 쇼핑·돈
+ex | [お金]がありません。
+en | money | I don't have any [money].
+ko | 돈 | 저는 [돈]이 없어요.
+zh | 钱 | 我没有[钱]。
+es | dinero | No tengo [dinero].
+id | uang | Saya tidak punya [uang].
+vi | tiền | Mình không có [tiền].
+
+@ ja | 時間 | 시간·약속
+ex | 今、[時間]がありますか。
+en | time | Do you have [time] now?
+ko | 시간 | 지금 [시간] 있어요?
+zh | 时间 | 你现在有[时间]吗？
+es | tiempo | ¿Tienes [tiempo] ahora?
+id | waktu | Apakah Anda ada [waktu] sekarang?
+vi | thời gian | Bây giờ bạn có [thời gian] không?
+
+@ ja | 日 | 시간·약속
+ex | いい[日]ですね。
+en | day | It's a nice [day].
+ko | 날 | 좋은 [날]이에요.
+zh | 日子 | 真是个好[日子]。
+es | día | Qué buen [día].
+id | hari | [Hari] yang indah, ya.
+vi | ngày | Một [ngày] đẹp nhỉ.
+
+@ ja | 夜 | 시간·약속
+ex | [夜]は静かです。
+en | night | It's quiet at [night].
+ko | 밤 | [밤]에는 조용해요.
+zh | 夜晚 | [晚上]很安静。
+es | noche | Por la [noche] está tranquilo.
+id | malam | [Malam] hari suasananya tenang.
+vi | ban đêm | [Ban đêm] rất yên tĩnh.
+
+@ ja | 水 | 음식
+ex | [水]を一杯ください。
+en | water | A glass of [water], please.
+ko | 물 | [물] 한 잔 주세요.
+zh | 水 | 请给我一杯[水]。
+es | agua | Un vaso de [agua], por favor.
+id | air | Minta segelas [air].
+vi | nước | Cho mình một cốc [nước].
+
+@ ja | 食べ物 | 음식
+ex | この[食べ物]はとてもおいしいです。
+en | food | This [food] is really good.
+ko | 음식 | 이 [음식]은 정말 맛있어요.
+zh | 食物 | 这个[食物]很好吃。
+es | comida | Esta [comida] está muy rica.
+id | makanan | [Makanan] ini enak sekali.
+vi | đồ ăn | [Món] này ngon lắm.
+
+@ ja | 都市 | 장소
+ex | ソウルは大きな[都市]です。
+en | city | Seoul is a big [city].
+ko | 도시 | 서울은 큰 [도시]예요.
+zh | 城市 | 首尔是个大[城市]。
+es | ciudad | Seúl es una [ciudad] grande.
+id | kota | Seoul adalah [kota] yang besar.
+vi | thành phố | Seoul là một [thành phố] lớn.
+
+@ ja | 道 | 여행·교통
+ex | この[道]をまっすぐ行ってください。
+en | road, way | Go straight down this [road].
+ko | 길 | 이 [길]로 쭉 가세요.
+zh | 路 | 请沿着这条[路]直走。
+es | camino | Siga recto por este [camino].
+id | jalan | Lurus saja lewat [jalan] ini.
+vi | con đường | Bạn cứ đi thẳng [đường] này nhé.
+
+@ ja | 車 | 여행·교통
+ex | 父は新しい[車]を買いました。
+en | car | My dad bought a new [car].
+ko | 자동차 | 아버지는 새 [자동차]를 샀어요.
+zh | 汽车 | 爸爸买了一辆新[车]。
+es | coche | Mi padre compró un [coche] nuevo.
+id | mobil | Ayah membeli [mobil] baru.
+vi | ô tô | Bố mình mua [ô tô] mới.
+
+@ ja | 電車 | 여행·교통
+ex | [電車]がもうすぐ出ます。
+en | train | The [train] is leaving soon.
+ko | 전철, 기차 | [기차]가 곧 출발해요.
+zh | 电车 | [电车]马上就要开了。
+es | tren | El [tren] sale enseguida.
+id | kereta | [Kereta] akan segera berangkat.
+vi | tàu điện | [Tàu] sắp chạy rồi.
+
+@ ja | 切符 | 여행·교통
+ex | [切符]を二枚ください。
+en | ticket | Two [tickets], please.
+ko | 표, 승차권 | [표] 두 장 주세요.
+zh | 车票 | 请给我两张[票]。
+es | boleto | Dos [boletos], por favor.
+id | tiket | Minta dua [tiket].
+vi | vé | Cho mình hai [vé].
+
+@ ja | ホテル | 여행·교통
+ex | 私たちは[ホテル]に泊まります。
+en | hotel | We're staying at a [hotel].
+ko | 호텔 | 우리는 [호텔]에서 묵어요.
+zh | 酒店 | 我们住[酒店]。
+es | hotel | Nos quedamos en un [hotel].
+id | hotel | Kami menginap di [hotel].
+vi | khách sạn | Bọn mình ở [khách sạn].
+
+@ ja | レストラン | 장소
+ex | この[レストラン]はとても人気があります。
+en | restaurant | This [restaurant] is very popular.
+ko | 식당, 레스토랑 | 이 [식당]은 인기가 많아요.
+zh | 餐厅 | 这家[餐厅]很受欢迎。
+es | restaurante | Este [restaurante] es muy popular.
+id | restoran | [Restoran] ini sangat populer.
+vi | nhà hàng | [Nhà hàng] này rất đông khách.
+
+@ ja | 学校 | 장소
+ex | 子どもたちは[学校]へ行きます。
+en | school | The children go to [school].
+ko | 학교 | 아이들은 [학교]에 가요.
+zh | 学校 | 孩子们去[学校]。
+es | escuela | Los niños van a la [escuela].
+id | sekolah | Anak-anak pergi ke [sekolah].
+vi | trường học | Bọn trẻ đi đến [trường].
+
+@ ja | 先生 | 사람
+ex | 私たちの[先生]は親切です。
+en | teacher | Our [teacher] is kind.
+ko | 선생님 | 우리 [선생님]은 친절해요.
+zh | 老师 | 我们[老师]很亲切。
+es | profesor | Nuestro [profesor] es amable.
+id | guru | [Guru] kami baik hati.
+vi | giáo viên | [Thầy giáo] của bọn mình rất thân thiện.
+
+@ ja | 本 | 취미·일
+ex | 私は[本]を読んでいます。
+en | book | I'm reading a [book].
+ko | 책 | 저는 [책]을 읽고 있어요.
+zh | 书 | 我在看[书]。
+es | libro | Estoy leyendo un [libro].
+id | buku | Saya sedang membaca [buku].
+vi | sách | Mình đang đọc [sách].
+
+@ ja | 電話 | 일상·약속
+ex | 私の[電話]が鳴っています。
+en | phone | My [phone] is ringing.
+ko | 전화 | 제 [전화]가 울려요.
+zh | 电话 | 我的[电话]响了。
+es | teléfono | Está sonando mi [teléfono].
+id | telepon | [Telepon] saya berdering.
+vi | điện thoại | [Điện thoại] của mình đang reo.
+
+@ ja | パソコン | 회사·공부
+ex | [パソコン]が壊れました。
+en | computer | My [computer] broke.
+ko | 컴퓨터 | [컴퓨터]가 고장 났어요.
+zh | 电脑 | [电脑]坏了。
+es | ordenador | Se me ha roto el [ordenador].
+id | komputer | [Komputer] saya rusak.
+vi | máy tính | [Máy tính] bị hỏng rồi.
+
+@ ja | 天気 | 날씨·건강
+ex | 今日は[天気]がいいです。
+en | weather | The [weather] is nice today.
+ko | 날씨 | 오늘은 [날씨]가 좋아요.
+zh | 天气 | 今天[天气]很好。
+es | clima | Hoy hace buen [tiempo].
+id | cuaca | [Cuaca] hari ini bagus.
+vi | thời tiết | Hôm nay [trời] đẹp.
+
+@ ja | 雨 | 날씨·건강
+ex | [雨]が止みません。
+en | rain | The [rain] won't stop.
+ko | 비 | [비]가 그치지 않아요.
+zh | 雨 | [雨]下个不停。
+es | lluvia | La [lluvia] no para.
+id | hujan | [Hujan] tidak juga berhenti.
+vi | mưa | [Mưa] mãi không tạnh.
+
+@ ja | 音楽 | 취미·일
+ex | 私はよく[音楽]を聞きます。
+en | music | I often listen to [music].
+ko | 음악 | 저는 [음악]을 자주 들어요.
+zh | 音乐 | 我经常听[音乐]。
+es | música | Escucho [música] a menudo.
+id | musik | Saya sering mendengarkan [musik].
+vi | âm nhạc | Mình hay nghe [nhạc].

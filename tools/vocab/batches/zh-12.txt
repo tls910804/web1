@@ -1,0 +1,224 @@
+@ zh-hsk12 | 公共汽车 | 여행·교통
+ex | [公共汽车]来了，快走。
+en | public bus | The [bus] is here, hurry.
+ko | 버스 | [버스] 왔어요, 빨리 가요.
+ja | バス | [バス]が来ました、急ぎましょう。
+es | autobús | Ya viene el [autobús], date prisa.
+id | bus | [Busnya] sudah datang, ayo cepat.
+vi | xe buýt | [Xe buýt] đến rồi, đi nhanh.
+
+@ zh-hsk12 | 课 | 회사·공부
+ex | 今天下午没有[课]。
+en | class, lesson | There's no [class] this afternoon.
+ko | 수업 | 오늘 오후에는 [수업]이 없어요.
+ja | 授業 | 今日の午後は[授業]がありません。
+es | clase | Esta tarde no hay [clase].
+id | pelajaran | Sore ini tidak ada [kelas].
+vi | tiết học | Chiều nay không có [tiết].
+
+@ zh-hsk12 | 汉语 | 회사·공부
+ex | 她的[汉语]说得很好。
+en | Chinese language | She speaks [Chinese] really well.
+ko | 중국어 | 그녀는 [중국어]를 잘해요.
+ja | 中国語 | 彼女は[中国語]が上手です。
+es | chino (idioma) | Habla muy bien [chino].
+id | bahasa Mandarin | [Bahasa Mandarin]-nya lancar sekali.
+vi | tiếng Trung | [Tiếng Trung] của cô ấy giỏi lắm.
+
+@ zh-hsk12 | 考试 | 회사·공부
+ex | 明天有汉语[考试]。
+en | exam, test | There's a Chinese [test] tomorrow.
+ko | 시험 | 내일 중국어 [시험]이 있어요.
+ja | 試験 | 明日は中国語の[試験]があります。
+es | examen | Mañana hay [examen] de chino.
+id | ujian | Besok ada [ujian] bahasa Mandarin.
+vi | kỳ thi | Mai có [bài thi] tiếng Trung.
+
+@ zh-hsk12 | 名字 | 사람
+ex | 你的[名字]很好听。
+en | name | You have a lovely [name].
+ko | 이름 | [이름]이 참 예뻐요.
+ja | 名前 | すてきな[お名前]ですね。
+es | nombre | Tienes un [nombre] muy bonito.
+id | nama | [Namamu] bagus sekali.
+vi | tên | [Tên] bạn hay quá.
+
+@ zh-hsk12 | 狗 | 취미·일
+ex | 我家有一只小[狗]。
+en | dog | We have a little [dog] at home.
+ko | 개, 강아지 | 우리 집에는 작은 [강아지]가 있어요.
+ja | 犬 | うちには小さい[犬]がいます。
+es | perro | En casa tenemos un [perrito].
+id | anjing | Di rumah saya ada seekor [anjing] kecil.
+vi | con chó | Nhà mình có một chú [chó] con.
+
+@ zh-hsk12 | 猫 | 취미·일
+ex | 那只[猫]在睡觉。
+en | cat | That [cat] is sleeping.
+ko | 고양이 | 저 [고양이]는 자고 있어요.
+ja | 猫 | あの[猫]は寝ています。
+es | gato | Ese [gato] está durmiendo.
+id | kucing | [Kucing] itu sedang tidur.
+vi | con mèo | Con [mèo] kia đang ngủ.
+
+@ zh-hsk12 | 身体 | 건강
+ex | 奶奶的[身体]很好。
+en | body, health | Grandma is in good [health].
+ko | 몸, 건강 | 할머니는 [건강]이 좋으세요.
+ja | 体 | 祖母は[体]が丈夫です。
+es | salud, cuerpo | Mi abuela está muy bien de [salud].
+id | badan | [Badan] Nenek sehat sekali.
+vi | sức khỏe, cơ thể | [Sức khỏe] của bà rất tốt.
+
+@ zh-hsk12 | 雪 | 날씨·건강
+ex | 外面下[雪]了。
+en | snow | It's [snowing] outside.
+ko | 눈 (날씨) | 밖에 [눈]이 와요.
+ja | 雪 | 外は[雪]が降っています。
+es | nieve | Fuera está cayendo [nieve].
+id | salju | Di luar turun [salju].
+vi | tuyết | Ngoài trời có [tuyết] rơi.
+
+@ zh-hsk12 | 颜色 | 쇼핑·돈
+ex | 你喜欢什么[颜色]？
+en | color | What [color] do you like?
+ko | 색깔 | 무슨 [색깔]을 좋아해요?
+ja | 色 | 何[色]が好きですか。
+es | color | ¿Qué [color] te gusta?
+id | warna | Kamu suka [warna] apa?
+vi | màu sắc | Bạn thích [màu] gì?
+
+@ zh-hsk12 | 看 | 취미·일
+ex | 我喜欢[看]书。
+en | to look, watch, read | I like to [read] books.
+ko | 보다 | 저는 책 [보는] 것을 좋아해요.
+ja | 見る | 本を[読む]のが好きです。
+es | mirar, leer | Me gusta [leer] libros.
+id | melihat, membaca | Saya suka [membaca] buku.
+vi | xem, nhìn | Mình thích [đọc] sách.
+
+@ zh-hsk12 | 叫 | 사람
+ex | 我[叫]王明。
+en | to be called | My name [is] Wang Ming.
+ko | ~라고 하다 | 저는 왕밍[이라고 해요].
+ja | ～という | 私は王明[といいます]。
+es | llamarse | [Me llamo] Wang Ming.
+id | bernama | Saya [bernama] Wang Ming.
+vi | tên là | Mình [tên là] Vương Minh.
+
+@ zh-hsk12 | 来 | 일상·약속
+ex | 欢迎你[来]我家。
+en | to come | You're welcome to [come] to my home.
+ko | 오다 | 우리 집에 [온] 걸 환영해요.
+ja | 来る | わが家へようこそ[来て]くれました。
+es | venir | Bienvenido, me alegra que [vengas] a casa.
+id | datang | Selamat [datang] di rumah saya.
+vi | đến | Chào mừng bạn [đến] nhà mình.
+
+@ zh-hsk12 | 回 | 일상·약속
+ex | 我六点[回]家。
+en | to go back, return | I [get back] home at six.
+ko | 돌아가다 | 저는 여섯 시에 집에 [돌아가요].
+ja | 帰る | 六時に家へ[帰ります]。
+es | volver | [Vuelvo] a casa a las seis.
+id | pulang | Saya [pulang] jam enam.
+vi | về | Sáu giờ mình [về] nhà.
+
+@ zh-hsk12 | 去 | 일상·약속
+ex | 周末我们[去]看电影。
+en | to go | We're [going] to see a movie this weekend.
+ko | 가다 | 주말에 영화 보러 [가요].
+ja | 行く | 週末は映画を見に[行きます]。
+es | ir | El finde [vamos] al cine.
+id | pergi | Akhir pekan kami [pergi] nonton film.
+vi | đi | Cuối tuần chúng mình [đi] xem phim.
+
+@ zh-hsk12 | 读 | 회사·공부
+ex | 请大声[读]课文。
+en | to read aloud | Please [read] the text out loud.
+ko | 읽다 | 본문을 큰 소리로 [읽으세요].
+ja | 読む | 本文を大きな声で[読んで]ください。
+es | leer en voz alta | [Lea] el texto en voz alta.
+id | membaca nyaring | Tolong [baca] teksnya dengan keras.
+vi | đọc | Em [đọc] to bài nhé.
+
+@ zh-hsk12 | 认识 | 사람
+ex | 很高兴[认识]你。
+en | to know (a person) | Nice to [meet] you.
+ko | 알게 되다, 알다 (사람) | [알게 되어] 반가워요.
+ja | 知り合う | [お会い]できて嬉しいです。
+es | conocer | Encantado de [conocerte].
+id | kenal | Senang [berkenalan] denganmu.
+vi | quen biết | Rất vui được [làm quen] với bạn.
+
+@ zh-hsk12 | 喜欢 | 감정·생각
+ex | 我很[喜欢]这首歌。
+en | to like | I really [like] this song.
+ko | 좋아하다 | 저는 이 노래를 정말 [좋아해요].
+ja | 好き | この歌が大[好き]です。
+es | gustar | Me [gusta] mucho esta canción.
+id | suka | Saya [suka] sekali lagu ini.
+vi | thích | Mình rất [thích] bài này.
+
+@ zh-hsk12 | 请 | 자주 쓰는 표현
+ex | 今晚我[请]你吃饭。
+en | to invite, to treat; please | Dinner is my [treat] tonight.
+ko | 대접하다, 청하다 | 오늘 저녁은 제가 [대접할게요].
+ja | おごる, 招く | 今夜は私が[ごちそうします]。
+es | invitar | Esta noche te [invito] a cenar.
+id | mentraktir | Malam ini saya [traktir] kamu makan.
+vi | mời | Tối nay mình [mời] bạn ăn cơm.
+
+@ zh-hsk12 | 会 | 기본 동사·형용사
+ex | 我[会]说一点汉语。
+en | can (learned skill) | I [can] speak a little Chinese.
+ko | ~할 줄 알다 | 저는 중국어를 조금 [할 줄 알아요].
+ja | (習って)できる | 中国語が少し[できます]。
+es | saber (hacer algo) | [Sé] hablar un poco de chino.
+id | bisa (keahlian) | Saya [bisa] sedikit bahasa Mandarin.
+vi | biết (làm gì) | Mình [biết] nói chút tiếng Trung.
+
+@ zh-hsk12 | 能 | 기본 동사·형용사
+ex | 你明天[能]来吗？
+en | to be able to | Will you [be able to] come tomorrow?
+ko | ~할 수 있다 | 내일 올 [수 있어요]?
+ja | ～ことができる | 明日来る[ことができますか]。
+es | poder | ¿[Puedes] venir mañana?
+id | dapat | Besok kamu [bisa] datang?
+vi | có thể | Mai bạn đến [được] không?
+
+@ zh-hsk12 | 可以 | 자주 쓰는 표현
+ex | 这里[可以]拍照吗？
+en | may, to be allowed | [May] I take photos here?
+ko | ~해도 되다 | 여기서 사진 찍어[도 돼요]?
+ja | ～てもいい | ここで写真を撮って[もいいですか]。
+es | estar permitido | ¿Aquí [se puede] hacer fotos?
+id | boleh | Di sini [boleh] foto?
+vi | được phép | Ở đây chụp ảnh [được] không?
+
+@ zh-hsk12 | 要 | 기본 동사·형용사
+ex | 我[要]一碗米饭。
+en | to want, would like | I'd [like] a bowl of rice.
+ko | 달라고 하다, ~하려 하다 | 밥 한 공기 [주세요].
+ja | 要る, ほしい | ご飯を一杯[ください]。
+es | querer (pedir) | [Quiero] un cuenco de arroz.
+id | mau | Saya [mau] semangkuk nasi.
+vi | muốn lấy | Cho mình [lấy] một bát cơm.
+
+@ zh-hsk12 | 在 | 장소
+ex | 爸爸[在]公司。
+en | to be at, in | Dad is [at] the office.
+ko | ~에 있다 | 아빠는 회사[에 계세요].
+ja | ～にいる | 父は会社[にいます]。
+es | estar en | Papá [está en] la oficina.
+id | berada di | Ayah [ada di] kantor.
+vi | ở | Bố đang [ở] công ty.
+
+@ zh-hsk12 | 有 | 기본 동사·형용사
+ex | 我[有]一个问题。
+en | to have | I [have] a question.
+ko | 있다, 가지다 | 질문이 하나 [있어요].
+ja | ある, 持っている | 質問が一つ[あります]。
+es | tener | [Tengo] una pregunta.
+id | punya | Saya [punya] satu pertanyaan.
+vi | có | Mình [có] một câu hỏi.

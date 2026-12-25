@@ -1,0 +1,224 @@
+@ ko | 밥 | 음식
+ex | [밥] 먹었어요?
+en | rice, meal | Have you had a [meal]?
+ja | ご飯 | [ご飯]は食べましたか。
+zh | 米饭，饭 | 你吃[饭]了吗？
+es | arroz, comida | ¿Ya has tomado la [comida]?
+id | nasi, makan | Sudah makan [nasi]?
+vi | cơm, bữa ăn | Bạn ăn [cơm] chưa?
+
+@ ko | 커피 | 음식
+ex | [커피] 한 잔 해요.
+en | coffee | Let's have a [coffee].
+ja | コーヒー | [コーヒー]を一杯飲みましょう。
+zh | 咖啡 | 一起喝杯[咖啡]吧。
+es | café | Vamos a tomar un [café].
+id | kopi | Ayo minum [kopi].
+vi | cà phê | Uống [cà phê] đi.
+
+@ ko | 고기 | 음식
+ex | [고기]를 안 먹어요.
+en | meat | I don't eat [meat].
+ja | 肉 | [肉]は食べません。
+zh | 肉 | 我不吃[肉]。
+es | carne | No como [carne].
+id | daging | Saya tidak makan [daging].
+vi | thịt | Mình không ăn [thịt].
+
+@ ko | 생선 | 음식
+ex | [생선] 요리를 좋아해요.
+en | fish | I like [fish] dishes.
+ja | 魚 | [魚]料理が好きです。
+zh | 鱼 | 我喜欢吃[鱼]。
+es | pescado | Me gustan los platos de [pescado].
+id | ikan | Saya suka masakan [ikan].
+vi | cá | Mình thích món [cá].
+
+@ ko | 과일 | 음식
+ex | [과일]을 많이 먹어요.
+en | fruit | I eat a lot of [fruit].
+ja | 果物 | [果物]をよく食べます。
+zh | 水果 | 我常吃很多[水果]。
+es | fruta | Como mucha [fruta].
+id | buah | Saya banyak makan [buah].
+vi | trái cây | Mình ăn nhiều [trái cây].
+
+@ ko | 메뉴 | 음식
+ex | [메뉴] 좀 주세요.
+en | menu | Can I have the [menu]?
+ja | メニュー | [メニュー]をください。
+zh | 菜单 | 请给我[菜单]。
+es | menú, carta | ¿Me trae el [menú]?
+id | menu | Minta [menu]nya.
+vi | thực đơn | Cho tôi xem [thực đơn].
+
+@ ko | 계산 | 쇼핑·돈
+ex | [계산]해 주세요.
+en | payment, bill | [Check], please.
+ja | 会計 | お[会計]をお願いします。
+zh | 结账 | 请[结账]。
+es | cuenta, pago | La [cuenta], por favor.
+id | pembayaran, bon | Minta [bon]nya.
+vi | tính tiền, thanh toán | [Tính tiền] giúp tôi.
+
+@ ko | 돈 | 쇼핑·돈
+ex | [돈]이 모자라요.
+en | money | I don't have enough [money].
+ja | お金 | [お金]が足りません。
+zh | 钱 | 我的[钱]不够。
+es | dinero | No me alcanza el [dinero].
+id | uang | [Uang]nya kurang.
+vi | tiền | Mình không đủ [tiền].
+
+@ ko | 가격 | 쇼핑·돈
+ex | [가격]이 얼마예요?
+en | price | What's the [price]?
+ja | 値段 | [値段]はいくらですか。
+zh | 价格 | [价格]是多少？
+es | precio | ¿Cuál es el [precio]?
+id | harga | [Harga]nya berapa?
+vi | giá | [Giá] bao nhiêu?
+
+@ ko | 영수증 | 쇼핑·돈
+ex | [영수증] 드릴까요?
+en | receipt | Would you like a [receipt]?
+ja | 領収書、レシート | [レシート]は要りますか。
+zh | 收据，小票 | 需要[小票]吗？
+es | recibo | ¿Quiere el [recibo]?
+id | struk | Mau [struk]nya?
+vi | biên lai | Quý khách cần [biên lai] không?
+
+@ ko | 카드 | 쇼핑·돈
+ex | [카드]로 할게요.
+en | card | I'll pay by [card].
+ja | カード | [カード]で払います。
+zh | 卡 | 我刷[卡]。
+es | tarjeta | Pago con [tarjeta].
+id | kartu | Saya bayar pakai [kartu].
+vi | thẻ | Tôi trả bằng [thẻ].
+
+@ ko | 옷 | 쇼핑·돈
+ex | [옷]을 사러 가요.
+en | clothes | I'm going to buy [clothes].
+ja | 服 | [服]を買いに行きます。
+zh | 衣服 | 我去买[衣服]。
+es | ropa | Voy a comprar [ropa].
+id | baju | Saya mau beli [baju].
+vi | quần áo | Mình định mua [quần áo].
+
+@ ko | 신발 | 쇼핑·돈
+ex | 이 [신발]이 편해요.
+en | shoes | These [shoes] are comfortable.
+ja | 靴 | この[靴]は楽です。
+zh | 鞋 | 这双[鞋]很舒服。
+es | zapatos | Estos [zapatos] son cómodos.
+id | sepatu | [Sepatu] ini nyaman.
+vi | giày | Đôi [giày] này êm.
+
+@ ko | 가방 | 쇼핑·돈
+ex | [가방]을 두고 왔어요.
+en | bag | I left my [bag] behind.
+ja | かばん | [かばん]を置いてきました。
+zh | 包 | 我把[包]落下了。
+es | bolso | Me he dejado el [bolso].
+id | tas | [Tas] saya ketinggalan.
+vi | túi xách | Mình bỏ quên [túi].
+
+@ ko | 우산 | 쇼핑·돈
+ex | [우산]을 가져가세요.
+en | umbrella | Take an [umbrella].
+ja | 傘 | [傘]を持って行ってください。
+zh | 雨伞 | 带上[雨伞]吧。
+es | paraguas | Llévate el [paraguas].
+id | payung | Bawa [payung] saja.
+vi | ô, dù | Mang [ô] theo đi.
+
+@ ko | 휴대폰 | 쇼핑·돈
+ex | [휴대폰]이 고장 났어요.
+en | phone | My [phone] is broken.
+ja | 携帯電話 | [携帯電話]が壊れました。
+zh | 手机 | 我的[手机]坏了。
+es | móvil | Se me ha roto el [móvil].
+id | ponsel | [Ponsel] saya rusak.
+vi | điện thoại | [Điện thoại] mình hỏng rồi.
+
+@ ko | 사진 | 취미·일
+ex | [사진] 좀 찍어 주세요.
+en | photo | Could you take a [photo]?
+ja | 写真 | [写真]を撮ってもらえますか。
+zh | 照片 | 能帮我拍张[照片]吗？
+es | foto | ¿Me saca una [foto]?
+id | foto | Tolong ambilkan [foto].
+vi | ảnh | Chụp giúp tôi tấm [ảnh] được không?
+
+@ ko | 이름 | 사람
+ex | [이름]이 뭐예요?
+en | name | What's your [name]?
+ja | 名前 | お[名前]は何ですか。
+zh | 名字 | 你叫什么[名字]？
+es | nombre | ¿Cuál es tu [nombre]?
+id | nama | [Nama]mu siapa?
+vi | tên | [Tên] bạn là gì?
+
+@ ko | 친구 | 사람
+ex | [친구]를 만나요.
+en | friend | I'm meeting a [friend].
+ja | 友達 | [友達]に会います。
+zh | 朋友 | 我去见[朋友]。
+es | amigo | Voy a ver a un [amigo].
+id | teman | Saya mau bertemu [teman].
+vi | bạn bè | Mình đi gặp [bạn].
+
+@ ko | 가족 | 사람
+ex | [가족]이 보고 싶어요.
+en | family | I miss my [family].
+ja | 家族 | [家族]に会いたいです。
+zh | 家人 | 我想念[家人]。
+es | familia | Echo de menos a mi [familia].
+id | keluarga | Saya rindu [keluarga].
+vi | gia đình | Mình nhớ [gia đình].
+
+@ ko | 부모님 | 사람
+ex | [부모님]은 부산에 계세요.
+en | parents | My [parents] are in Busan.
+ja | 両親 | [両親]は釜山にいます。
+zh | 父母 | 我[父母]在釜山。
+es | padres | Mis [padres] están en Busan.
+id | orang tua | [Orang tua] saya di Busan.
+vi | bố mẹ | [Bố mẹ] mình ở Busan.
+
+@ ko | 아이 | 사람
+ex | [아이]가 자고 있어요.
+en | child | The [child] is sleeping.
+ja | 子供 | [子供]が寝ています。
+zh | 孩子 | [孩子]在睡觉。
+es | niño | El [niño] está durmiendo.
+id | anak | [Anak]nya sedang tidur.
+vi | đứa trẻ | [Em bé] đang ngủ.
+
+@ ko | 사람 | 사람
+ex | [사람]이 정말 많아요.
+en | person, people | There are so many [people].
+ja | 人 | [人]が本当に多いです。
+zh | 人 | [人]真多啊。
+es | persona, gente | Hay muchísima [gente].
+id | orang | Banyak sekali [orang].
+vi | người | Đông [người] quá.
+
+@ ko | 선생님 | 사람
+ex | [선생님]께 물어볼게요.
+en | teacher | I'll ask the [teacher].
+ja | 先生 | [先生]に聞いてみます。
+zh | 老师 | 我去问问[老师]。
+es | profesor | Le preguntaré al [profesor].
+id | guru | Saya akan tanya [guru].
+vi | giáo viên | Mình sẽ hỏi [thầy cô].
+
+@ ko | 손님 | 사람
+ex | [손님]이 많아요.
+en | customer, guest | There are many [customers].
+ja | お客さん | [お客さん]が多いです。
+zh | 客人，顾客 | [客人]很多。
+es | cliente, invitado | Hay muchos [clientes].
+id | pelanggan, tamu | [Pelanggan]nya banyak.
+vi | khách | Có nhiều [khách].

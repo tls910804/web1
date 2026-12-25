@@ -1,0 +1,224 @@
+@ en | delicious | 음식
+ex | This soup is [delicious].
+ko | 맛있는 | 이 수프 정말 [맛있어요].
+ja | おいしい | このスープは[おいしい]です。
+zh | 好吃, 美味 | 这个汤很[好喝]。
+es | delicioso | Esta sopa está [deliciosa].
+id | lezat | Sup ini [lezat].
+vi | ngon | Món súp này [ngon] quá.
+
+@ en | spicy | 음식
+ex | Is this sauce [spicy]?
+ko | 매운 | 이 소스 [매워요]?
+ja | 辛い | このソースは[辛い]ですか。
+zh | 辣 | 这个酱[辣]吗？
+es | picante | ¿Esta salsa es [picante]?
+id | pedas | Apakah saus ini [pedas]?
+vi | cay | Sốt này có [cay] không?
+
+@ en | ingredient | 음식
+ex | What [ingredients] do you need?
+ko | 재료 | 어떤 [재료]가 필요해요?
+ja | 材料 | どんな[材料]が必要ですか。
+zh | 食材, 配料 | 你需要哪些[食材]？
+es | ingrediente | ¿Qué [ingredientes] necesitas?
+id | bahan | [Bahan] apa saja yang kamu perlukan?
+vi | nguyên liệu | Cần [nguyên liệu] gì?
+
+@ en | leftovers | 음식
+ex | I had [leftovers] for lunch.
+ko | 남은 음식 | 점심으로 [남은 음식]을 먹었어요.
+ja | 残り物 | 昼は[残り物]を食べました。
+zh | 剩菜 | 我午饭吃了[剩菜]。
+es | sobras | Almorcé las [sobras].
+id | makanan sisa | Saya makan [makanan sisa] untuk siang.
+vi | đồ ăn thừa | Trưa nay mình ăn [đồ thừa].
+
+@ en | bill | 쇼핑·돈
+ex | Can we have the [bill], please?
+ko | 계산서, 청구서 | [계산서] 주세요.
+ja | お会計, 請求書 | [お会計]をお願いします。
+zh | 账单 | 请给我们[账单]。
+es | cuenta | ¿Nos trae la [cuenta], por favor?
+id | tagihan | Bisa minta [tagihannya]?
+vi | hóa đơn | Cho tôi [hóa đơn] ạ.
+
+@ en | order | 음식
+ex | Are you ready to [order]?
+ko | 주문하다 | [주문]하시겠어요?
+ja | 注文する | ご[注文]はお決まりですか。
+zh | 点菜, 点单 | 您可以[点菜]了吗？
+es | pedir (comida) | ¿Ya van a [pedir]?
+id | memesan | Sudah siap [memesan]?
+vi | gọi món | Quý khách [gọi món] chưa ạ?
+
+@ en | takeout | 음식
+ex | Let's get [takeout] tonight.
+ko | 포장 음식 | 오늘 밤은 [포장해] 먹어요.
+ja | テイクアウト | 今夜は[テイクアウト]にしましょう。
+zh | 外卖, 打包食品 | 今晚我们叫[外卖]吧。
+es | comida para llevar | Esta noche pidamos [comida para llevar].
+id | makanan bawa pulang | Malam ini kita beli [makanan bawa pulang] saja.
+vi | đồ ăn mang về | Tối nay mình ăn [đồ mang về] đi.
+
+@ en | grocery | 쇼핑·돈
+ex | I need to buy some [groceries].
+ko | 식료품 | [장]을 좀 봐야 해요.
+ja | 食料品 | [食料品]を買わないといけません。
+zh | 食品杂货 | 我得去买点[食品杂货]。
+es | comestibles | Tengo que comprar algunos [comestibles].
+id | bahan makanan | Saya perlu membeli [bahan makanan].
+vi | thực phẩm | Mình phải đi mua ít [thực phẩm].
+
+@ en | luggage | 여행·교통
+ex | My [luggage] didn't arrive.
+ko | 짐, 수하물 | 제 [짐]이 도착하지 않았어요.
+ja | 手荷物 | 私の[手荷物]が届きませんでした。
+zh | 行李 | 我的[行李]没到。
+es | equipaje | Mi [equipaje] no llegó.
+id | bagasi | [Bagasi] saya tidak sampai.
+vi | hành lý | [Hành lý] của tôi chưa tới.
+
+@ en | boarding | 여행·교통
+ex | [Boarding] starts at gate five.
+ko | 탑승 | [탑승]은 5번 게이트에서 시작해요.
+ja | 搭乗 | [搭乗]は5番ゲートで始まります。
+zh | 登机 | [登机]在五号门开始。
+es | embarque | El [embarque] empieza en la puerta cinco.
+id | naik pesawat | [Naik pesawat] dimulai di gerbang lima.
+vi | lên máy bay | [Lên máy bay] bắt đầu ở cổng số 5.
+
+@ en | departure | 여행·교통
+ex | Check the [departure] time.
+ko | 출발 | [출발] 시간을 확인해요.
+ja | 出発 | [出発]時刻を確認してください。
+zh | 出发, 起飞 | 查一下[起飞]时间。
+es | salida | Revisa la hora de [salida].
+id | keberangkatan | Cek waktu [keberangkatan].
+vi | khởi hành | Xem giờ [khởi hành] đi.
+
+@ en | arrival | 여행·교통
+ex | Our [arrival] was delayed.
+ko | 도착 | [도착]이 늦어졌어요.
+ja | 到着 | [到着]が遅れました。
+zh | 到达, 抵达 | 我们的[到达]时间晚了。
+es | llegada | Nuestra [llegada] se retrasó.
+id | kedatangan | [Kedatangan] kami tertunda.
+vi | đến nơi | Chuyến [đến] bị trễ.
+
+@ en | delay | 여행·교통
+ex | There is a two-hour [delay].
+ko | 지연 | 두 시간 [지연]이에요.
+ja | 遅れ, 遅延 | 2時間の[遅れ]が出ています。
+zh | 延误 | [延误]了两个小时。
+es | retraso | Hay un [retraso] de dos horas.
+id | keterlambatan | Ada [keterlambatan] dua jam.
+vi | sự chậm trễ | Bị [chậm] hai tiếng.
+
+@ en | direction | 여행·교통
+ex | Can you give me [directions]?
+ko | 방향, 길 안내 | [길] 좀 알려 주시겠어요?
+ja | 道順, 方向 | [道順]を教えてもらえますか。
+zh | 路线, 方向 | 你能给我指一下[路]吗？
+es | indicaciones, dirección | ¿Me puedes dar [indicaciones]?
+id | arah, petunjuk jalan | Bisa beri saya [petunjuk jalan]?
+vi | phương hướng, chỉ đường | Bạn [chỉ đường] giúp mình được không?
+
+@ en | neighborhood | 여행·교통
+ex | I love my [neighborhood].
+ko | 동네 | 저는 우리 [동네]가 좋아요.
+ja | 近所, 町内 | 私はこの[近所]が大好きです。
+zh | 街区, 社区 | 我很喜欢我住的[街区]。
+es | barrio | Me encanta mi [barrio].
+id | lingkungan sekitar | Saya suka [lingkungan] tempat saya tinggal.
+vi | khu phố | Mình thích [khu phố] của mình.
+
+@ en | rent | 쇼핑·돈
+ex | The [rent] went up again.
+ko | 월세, 집세 | [월세]가 또 올랐어요.
+ja | 家賃 | [家賃]がまた上がりました。
+zh | 房租 | [房租]又涨了。
+es | alquiler | El [alquiler] volvió a subir.
+id | uang sewa | [Uang sewanya] naik lagi.
+vi | tiền thuê nhà | [Tiền thuê nhà] lại tăng.
+
+@ en | repair | 회사·공부
+ex | I need to [repair] my phone.
+ko | 수리하다 | 휴대폰을 [수리]해야 해요.
+ja | 修理する | 携帯を[修理し]ないといけません。
+zh | 修理 | 我得[修]一下手机。
+es | reparar | Tengo que [reparar] mi teléfono.
+id | memperbaiki | Saya perlu [memperbaiki] ponsel saya.
+vi | sửa chữa | Mình phải [sửa] điện thoại.
+
+@ en | broken | 회사·공부
+ex | The elevator is [broken].
+ko | 고장 난 | 엘리베이터가 [고장 났어요].
+ja | 故障した, 壊れた | エレベーターが[故障して]います。
+zh | 坏了 | 电梯[坏了]。
+es | averiado, roto | El ascensor está [averiado].
+id | rusak | Liftnya [rusak].
+vi | bị hỏng | Thang máy [hỏng] rồi.
+
+@ en | charge | 쇼핑·돈
+ex | I forgot to [charge] my phone.
+ko | 충전하다 | 휴대폰 [충전]을 깜빡했어요.
+ja | 充電する | 携帯の[充電]を忘れました。
+zh | 充电 | 我忘了给手机[充电]。
+es | cargar | Olvidé [cargar] el teléfono.
+id | mengisi daya | Saya lupa [mengisi daya] ponsel.
+vi | sạc | Mình quên [sạc] điện thoại.
+
+@ en | download | 회사·공부
+ex | You can [download] it for free.
+ko | 내려받다 | 무료로 [내려받을] 수 있어요.
+ja | ダウンロードする | 無料で[ダウンロード]できます。
+zh | 下载 | 你可以免费[下载]。
+es | descargar | Puedes [descargarlo] gratis.
+id | mengunduh | Kamu bisa [mengunduhnya] gratis.
+vi | tải xuống | Bạn [tải] miễn phí được.
+
+@ en | update | 회사·공부
+ex | Please [update] the app.
+ko | 업데이트하다 | 앱을 [업데이트]해 주세요.
+ja | 更新する | アプリを[更新し]てください。
+zh | 更新 | 请[更新]应用。
+es | actualizar | Por favor, [actualice] la aplicación.
+id | memperbarui | Silakan [perbarui] aplikasinya.
+vi | cập nhật | Vui lòng [cập nhật] ứng dụng.
+
+@ en | password | 회사·공부
+ex | I forgot my [password].
+ko | 비밀번호 | [비밀번호]를 잊어버렸어요.
+ja | パスワード | [パスワード]を忘れました。
+zh | 密码 | 我忘了[密码]。
+es | contraseña | Olvidé mi [contraseña].
+id | kata sandi | Saya lupa [kata sandi] saya.
+vi | mật khẩu | Mình quên [mật khẩu] rồi.
+
+@ en | attach | 회사·공부
+ex | I'll [attach] the file.
+ko | 첨부하다 | 파일을 [첨부]할게요.
+ja | 添付する | ファイルを[添付し]ます。
+zh | 添加附件, 附上 | 我会把文件[附上]。
+es | adjuntar | Voy a [adjuntar] el archivo.
+id | melampirkan | Saya akan [melampirkan] berkasnya.
+vi | đính kèm | Mình sẽ [đính kèm] tệp.
+
+@ en | reply | 회사·공부
+ex | Sorry for the late [reply].
+ko | 답장 | [답장]이 늦어서 미안해요.
+ja | 返信 | [返信]が遅くなってすみません。
+zh | 回复 | 抱歉[回复]晚了。
+es | respuesta | Perdón por la [respuesta] tardía.
+id | balasan | Maaf [balasannya] terlambat.
+vi | trả lời | Xin lỗi vì [trả lời] muộn.
+
+@ en | colleague | 회사·공부
+ex | My [colleague] helped me a lot.
+ko | 직장 동료 | [동료]가 많이 도와줬어요.
+ja | 同僚 | [同僚]がたくさん助けてくれました。
+zh | 同事 | 我的[同事]帮了我很多。
+es | colega, compañero de trabajo | Mi [colega] me ayudó mucho.
+id | rekan kerja | [Rekan kerja] saya banyak membantu.
+vi | đồng nghiệp | [Đồng nghiệp] giúp mình rất nhiều.

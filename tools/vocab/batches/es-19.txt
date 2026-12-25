@@ -1,0 +1,224 @@
+@ es-deleb | alquiler | 쇼핑·돈
+ex | El [alquiler] ha subido este año.
+en | rent | The [rent] has gone up this year.
+ko | 월세, 임대료 | 올해 [월세]가 올랐어요.
+ja | 家賃 | 今年は[家賃]が上がりました。
+zh | 房租 | 今年[房租]涨了。
+id | uang sewa | [Sewa]nya naik tahun ini.
+vi | tiền thuê | Năm nay [tiền nhà] tăng.
+
+@ es-deleb | hipoteca | 쇼핑·돈
+ex | Todavía estamos pagando la [hipoteca].
+en | mortgage | We're still paying off the [mortgage].
+ko | 주택 담보 대출 | 아직 [집 대출]을 갚고 있어요.
+ja | 住宅ローン | まだ[住宅ローン]を払っています。
+zh | 房贷 | 我们还在还[房贷]。
+id | KPR, hipotek | Kami masih mencicil [KPR].
+vi | khoản vay mua nhà | Chúng mình vẫn đang trả [nợ mua nhà].
+
+@ es-deleb | factura | 쇼핑·돈
+ex | Ha llegado la [factura] de la luz.
+en | bill, invoice | The electricity [bill] has arrived.
+ko | 청구서 | 전기 요금 [청구서]가 왔어요.
+ja | 請求書 | 電気代の[請求書]が届きました。
+zh | 账单 | 电费[账单]来了。
+id | tagihan | [Tagihan] listrik sudah datang.
+vi | hóa đơn thanh toán | [Hóa đơn] tiền điện đã đến.
+
+@ es-deleb | recibo | 쇼핑·돈
+ex | Guarda el [recibo] por si acaso.
+en | receipt | Keep the [receipt] just in case.
+ko | 영수증 | 혹시 모르니 [영수증]은 보관해요.
+ja | 領収書 | 念のため[レシート]は取っておいてください。
+zh | 收据 | [收据]留着，以防万一。
+id | kuitansi | Simpan [struk]nya untuk jaga-jaga.
+vi | biên lai | Giữ [biên lai] phòng khi cần.
+
+@ es-deleb | descuento | 쇼핑·돈
+ex | Los estudiantes tienen [descuento].
+en | discount | Students get a [discount].
+ko | 할인 | 학생은 [할인]이 돼요.
+ja | 割引 | 学生は[割引]があります。
+zh | 折扣 | 学生有[优惠]。
+id | diskon | Pelajar dapat [diskon].
+vi | giảm giá | Sinh viên được [giảm giá].
+
+@ es-deleb | oferta | 쇼핑·돈
+ex | Las sillas están de [oferta].
+en | offer, sale | The chairs are on [sale].
+ko | 특가, 세일 | 의자가 [세일] 중이에요.
+ja | 特価、セール | 椅子は[セール]中です。
+zh | 特价 | 椅子在[打折]。
+id | penawaran khusus | Kursinya sedang [promo].
+vi | khuyến mãi | Ghế đang [khuyến mãi].
+
+@ es-deleb | ahorro | 쇼핑·돈
+ex | Usé mis [ahorros] para el viaje.
+en | savings | I used my [savings] for the trip.
+ko | 저축, 모은 돈 | 여행에 [모은 돈]을 썼어요.
+ja | 貯金 | 旅行に[貯金]を使いました。
+zh | 积蓄 | 我用[积蓄]去旅行了。
+id | tabungan | Saya pakai [tabungan] untuk perjalanan itu.
+vi | tiền tiết kiệm | Mình dùng [tiền tiết kiệm] để đi chơi.
+
+@ es-deleb | préstamo | 쇼핑·돈
+ex | Pedí un [préstamo] al banco.
+en | loan | I asked the bank for a [loan].
+ko | 대출 | 은행에 [대출]을 신청했어요.
+ja | 借入、ローン | 銀行に[ローン]を申し込みました。
+zh | 贷款 | 我向银行申请了[贷款]。
+id | pinjaman | Saya mengajukan [pinjaman] ke bank.
+vi | khoản vay | Mình đã xin [vay] ngân hàng.
+
+@ es-deleb | impuesto | 쇼핑·돈
+ex | El precio incluye los [impuestos].
+en | tax | The price includes [taxes].
+ko | 세금 | 가격에 [세금]이 포함돼 있어요.
+ja | 税金 | 値段には[税金]が含まれています。
+zh | 税 | 价格含[税]。
+id | pajak | Harganya sudah termasuk [pajak].
+vi | thuế | Giá đã gồm [thuế].
+
+@ es-deleb | presupuesto | 쇼핑·돈
+ex | No me lo permite el [presupuesto].
+en | budget | My [budget] doesn't allow it.
+ko | 예산 | [예산]이 안 돼요.
+ja | 予算 | [予算]が足りません。
+zh | 预算 | [预算]不允许。
+id | anggaran | [Anggaran] saya tidak cukup.
+vi | ngân sách | [Ngân sách] không cho phép.
+
+@ es-deleb | gasto | 쇼핑·돈
+ex | Este mes he tenido muchos [gastos].
+en | expense | I've had a lot of [expenses] this month.
+ko | 지출 | 이번 달은 [지출]이 많았어요.
+ja | 出費 | 今月は[出費]が多かったです。
+zh | 开销 | 这个月[开销]很大。
+id | pengeluaran | Bulan ini [pengeluaran] saya banyak.
+vi | khoản chi | Tháng này mình [chi tiêu] nhiều.
+
+@ es-deleb | ingreso | 쇼핑·돈
+ex | Sus [ingresos] han aumentado.
+en | income | Their [income] has increased.
+ko | 수입, 소득 | 그분은 [수입]이 늘었어요.
+ja | 収入 | あの人の[収入]は増えました。
+zh | 收入 | 他的[收入]增加了。
+id | pendapatan | [Pendapatan]nya bertambah.
+vi | thu nhập | [Thu nhập] của họ đã tăng.
+
+@ es-deleb | cajero | 쇼핑·돈
+ex | El [cajero] no me devuelve la tarjeta.
+en | ATM, cash machine | The [ATM] won't give my card back.
+ko | 현금 인출기 | [현금 인출기]에서 카드가 안 나와요.
+ja | 現金自動預け払い機 | [ATM]からカードが出てきません。
+zh | 取款机 | [取款机]不退我的卡。
+id | ATM | [ATM]-nya tidak mengeluarkan kartu saya.
+vi | cây ATM | [Máy ATM] không trả lại thẻ cho mình.
+
+@ es-deleb | reembolso | 쇼핑·돈
+ex | Quiero solicitar un [reembolso].
+en | refund | I want to request a [refund].
+ko | 환불 | [환불]을 신청하고 싶어요.
+ja | 返金 | [返金]をお願いしたいです。
+zh | 退款 | 我想申请[退款]。
+id | pengembalian dana | Saya ingin mengajukan [refund].
+vi | hoàn tiền | Mình muốn yêu cầu [hoàn tiền].
+
+@ es-deleb | garantía | 쇼핑·돈
+ex | La tele tiene dos años de [garantía].
+en | warranty, guarantee | The TV has a two-year [warranty].
+ko | 품질 보증 | 텔레비전은 [보증] 기간이 2년이에요.
+ja | 保証 | テレビには二年の[保証]があります。
+zh | 保修 | 电视[保修]两年。
+id | garansi | TV-nya [garansi] dua tahun.
+vi | bảo hành | Tivi được [bảo hành] hai năm.
+
+@ es-deleb | devolución | 쇼핑·돈
+ex | No se admiten [devoluciones].
+en | return (of goods) | No [returns] accepted.
+ko | 반품 | [반품]은 안 돼요.
+ja | 返品 | [返品]はできません。
+zh | 退货 | 本店不接受[退货]。
+id | retur | Tidak menerima [pengembalian barang].
+vi | trả hàng | Không nhận [trả hàng].
+
+@ es-deleb | propina | 쇼핑·돈
+ex | Dejamos una [propina] al camarero.
+en | tip | We left the waiter a [tip].
+ko | 팁 | 웨이터에게 [팁]을 남겼어요.
+ja | チップ | ウェイターに[チップ]を置きました。
+zh | 小费 | 我们给服务员留了[小费]。
+id | uang tip | Kami memberi [tip] kepada pelayan.
+vi | tiền boa | Chúng mình để lại [tiền boa] cho phục vụ.
+
+@ es-deleb | deuda | 쇼핑·돈
+ex | Por fin he pagado mi [deuda].
+en | debt | I've finally paid off my [debt].
+ko | 빚 | 드디어 [빚]을 갚았어요.
+ja | 借金 | やっと[借金]を返しました。
+zh | 债务 | 我终于把[债]还清了。
+id | utang | Akhirnya [utang] saya lunas.
+vi | món nợ | Cuối cùng mình đã trả hết [nợ].
+
+@ es-deleb | moneda | 쇼핑·돈
+ex | Necesito [monedas] para la máquina.
+en | coin, currency | I need [coins] for the machine.
+ko | 동전, 화폐 | 자판기에 넣을 [동전]이 필요해요.
+ja | 硬貨、通貨 | 自販機用の[小銭]が必要です。
+zh | 硬币，货币 | 我需要[硬币]用机器。
+id | koin, mata uang | Saya butuh [koin] untuk mesinnya.
+vi | đồng xu, tiền tệ | Mình cần [tiền xu] cho cái máy.
+
+@ es-deleb | inversión | 쇼핑·돈
+ex | Estudiar idiomas es una buena [inversión].
+en | investment | Studying languages is a good [investment].
+ko | 투자 | 외국어 공부는 좋은 [투자]예요.
+ja | 投資 | 語学の勉強はいい[投資]です。
+zh | 投资 | 学语言是很好的[投资]。
+id | investasi | Belajar bahasa itu [investasi] yang bagus.
+vi | khoản đầu tư | Học ngoại ngữ là một [khoản đầu tư] tốt.
+
+@ es-deleb | mudanza | 일상·약속
+ex | La [mudanza] nos llevó todo el día.
+en | move, moving house | The [move] took us all day.
+ko | 이사 | [이사]하는 데 하루 종일 걸렸어요.
+ja | 引っ越し | [引っ越し]に丸一日かかりました。
+zh | 搬家 | [搬家]花了我们一整天。
+id | pindahan | [Pindahan] itu makan waktu seharian.
+vi | việc chuyển nhà | [Chuyển nhà] mất cả ngày.
+
+@ es-deleb | inquilino | 사람
+ex | El nuevo [inquilino] llega el lunes.
+en | tenant | The new [tenant] arrives on Monday.
+ko | 세입자 | 새 [세입자]는 월요일에 와요.
+ja | 借家人 | 新しい[入居者]は月曜に来ます。
+zh | 租客 | 新[租客]星期一到。
+id | penyewa | [Penyewa] baru datang hari Senin.
+vi | người thuê nhà | [Người thuê] mới đến vào thứ Hai.
+
+@ es-deleb | casero | 사람
+ex | El [casero] nunca arregla nada.
+en | landlord | The [landlord] never fixes anything.
+ko | 집주인 | [집주인]은 뭘 고쳐 주는 법이 없어요.
+ja | 大家 | [大家さん]は何も直してくれません。
+zh | 房东 | [房东]从来什么都不修。
+id | pemilik kos | [Pemilik rumah] tidak pernah membetulkan apa pun.
+vi | chủ nhà | [Chủ nhà] chẳng bao giờ sửa gì cả.
+
+@ es-deleb | electrodoméstico | 일상·약속
+ex | Este [electrodoméstico] gasta poca luz.
+en | home appliance | This [appliance] uses little electricity.
+ko | 가전제품 | 이 [가전제품]은 전기를 적게 써요.
+ja | 家電 | この[家電]は電気をあまり使いません。
+zh | 家电 | 这件[家电]很省电。
+id | peralatan elektronik rumah | [Alat elektronik] ini hemat listrik.
+vi | đồ gia dụng | [Đồ điện] này tốn ít điện.
+
+@ es-deleb | calefacción | 일상·약속
+ex | Pon la [calefacción], que hace frío.
+en | heating | Turn on the [heating], it's cold.
+ko | 난방 | 추우니까 [난방] 좀 틀어 주세요.
+ja | 暖房 | 寒いから[暖房]をつけてください。
+zh | 暖气 | 好冷，把[暖气]打开吧。
+id | pemanas ruangan | Nyalakan [pemanas], dingin.
+vi | máy sưởi | Bật [lò sưởi] đi, lạnh quá.

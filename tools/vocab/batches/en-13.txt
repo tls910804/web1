@@ -1,0 +1,224 @@
+@ en-toeic | employee | 회사·공부
+ex | Every [employee] gets a new ID card.
+ko | 직원 | 모든 [직원]은 새 사원증을 받아요.
+ja | 従業員 | すべての[従業員]に新しい社員証が配られます。
+zh | 员工 | 每位[员工]都会领到新工牌。
+es | empleado | Cada [empleado] recibe una tarjeta nueva.
+id | karyawan | Setiap [karyawan] mendapat kartu identitas baru.
+vi | nhân viên | Mỗi [nhân viên] được phát thẻ mới.
+
+@ en-toeic | employer | 회사·공부
+ex | My [employer] pays for my English class.
+ko | 고용주 | 제 [고용주]가 영어 수업료를 내 줘요.
+ja | 雇用主 | [雇用主]が英語の授業料を払ってくれます。
+zh | 雇主 | 我的[雇主]替我付英语课学费。
+es | empleador | Mi [empleador] paga mis clases de inglés.
+id | pemberi kerja | [Pemberi kerja] saya membayar kursus bahasa Inggris saya.
+vi | chủ lao động | [Chủ lao động] trả tiền lớp tiếng Anh cho tôi.
+
+@ en-toeic | department | 회사·공부
+ex | Which [department] do you work in?
+ko | 부서 | 어느 [부서]에서 일하세요?
+ja | 部署 | どの[部署]で働いていますか。
+zh | 部门 | 你在哪个[部门]工作？
+es | departamento | ¿En qué [departamento] trabajas?
+id | departemen | Anda bekerja di [departemen] mana?
+vi | phòng ban | Bạn làm ở [phòng ban] nào?
+
+@ en-toeic | manufacturer | 회사·공부
+ex | The [manufacturer] will replace the broken part.
+ko | 제조업체 | [제조업체]에서 고장 난 부품을 바꿔 줄 거예요.
+ja | 製造会社, メーカー | [メーカー]が壊れた部品を交換してくれます。
+zh | 制造商 | [制造商]会更换损坏的零件。
+es | fabricante | El [fabricante] cambiará la pieza rota.
+id | produsen | [Produsen] akan mengganti bagian yang rusak.
+vi | nhà sản xuất | [Nhà sản xuất] sẽ thay bộ phận bị hỏng.
+
+@ en-toeic | retailer | 쇼핑·돈
+ex | The [retailer] is offering a big discount.
+ko | 소매업체 | 그 [소매업체]는 큰 할인을 하고 있어요.
+ja | 小売業者 | その[小売店]は大幅な値引きをしています。
+zh | 零售商 | 那家[零售商]正在大幅打折。
+es | minorista | El [minorista] ofrece un gran descuento.
+id | pengecer | [Pengecer] itu memberi diskon besar.
+vi | nhà bán lẻ | [Nhà bán lẻ] đó đang giảm giá lớn.
+
+@ en-toeic | supplier | 회사·공부
+ex | We changed to a cheaper paper [supplier].
+ko | 납품업체, 공급업체 | 우리는 더 싼 종이 [납품업체]로 바꿨어요.
+ja | 仕入れ先 | もっと安い紙の[仕入れ先]に変えました。
+zh | 供应商 | 我们换了一家更便宜的纸张[供应商]。
+es | proveedor | Cambiamos a un [proveedor] de papel más barato.
+id | pemasok | Kami ganti ke [pemasok] kertas yang lebih murah.
+vi | nhà cung cấp | Chúng tôi đã đổi sang [nhà cung cấp] giấy rẻ hơn.
+
+@ en-toeic | purchase | 쇼핑·돈
+ex | Thank you for your [purchase].
+ko | 구매 | [구매]해 주셔서 감사합니다.
+ja | 購入 | ご[購入]ありがとうございます。
+zh | 购买 | 感谢您的[购买]。
+es | compra | Gracias por su [compra].
+id | pembelian | Terima kasih atas [pembelian] Anda.
+vi | việc mua hàng | Cảm ơn quý khách đã [mua hàng].
+
+@ en-toeic | discount | 쇼핑·돈
+ex | Members get a ten percent [discount].
+ko | 할인 | 회원은 10퍼센트 [할인]을 받아요.
+ja | 割引 | 会員は10パーセントの[割引]になります。
+zh | 折扣 | 会员享受九折[优惠]。
+es | descuento | Los socios tienen un diez por ciento de [descuento].
+id | diskon | Anggota dapat [diskon] sepuluh persen.
+vi | giảm giá | Hội viên được [giảm giá] mười phần trăm.
+
+@ en-toeic | coupon | 쇼핑·돈
+ex | This [coupon] expires on Sunday.
+ko | 쿠폰 | 이 [쿠폰]은 일요일까지예요.
+ja | クーポン | この[クーポン]は日曜日で期限切れになります。
+zh | 优惠券 | 这张[优惠券]周日过期。
+es | cupón | Este [cupón] caduca el domingo.
+id | kupon | [Kupon] ini berlaku sampai hari Minggu.
+vi | phiếu giảm giá | [Phiếu giảm giá] này hết hạn vào Chủ nhật.
+
+@ en-toeic | expire | 시간·약속
+ex | Your membership will [expire] next month.
+ko | 만료되다 | 회원 자격이 다음 달에 [만료돼요].
+ja | 期限が切れる | 会員資格は来月[切れます]。
+zh | 到期, 过期 | 你的会员资格下个月[到期]。
+es | caducar, vencer | Tu membresía va a [vencer] el mes que viene.
+id | kedaluwarsa | Keanggotaan Anda akan [berakhir] bulan depan.
+vi | hết hạn | Thẻ thành viên của bạn sẽ [hết hạn] tháng sau.
+
+@ en-toeic | renew | 일상·약속
+ex | I need to [renew] my passport.
+ko | 갱신하다 | 여권을 [갱신]해야 해요.
+ja | 更新する(期限) | パスポートを[更新し]なければなりません。
+zh | 续期, 换发 | 我得给护照[换发]了。
+es | renovar | Tengo que [renovar] mi pasaporte.
+id | memperpanjang | Saya harus [memperpanjang] paspor.
+vi | gia hạn | Tôi phải [gia hạn] hộ chiếu.
+
+@ en-toeic | transaction | 쇼핑·돈
+ex | The [transaction] was completed online.
+ko | 거래 | [거래]는 온라인으로 끝났어요.
+ja | 取引 | [取引]はオンラインで完了しました。
+zh | 交易 | 这笔[交易]是在网上完成的。
+es | transacción | La [transacción] se completó en línea.
+id | transaksi | [Transaksi] itu selesai secara daring.
+vi | giao dịch | [Giao dịch] đã hoàn tất trực tuyến.
+
+@ en-toeic | withdraw | 쇼핑·돈
+ex | I want to [withdraw] some cash.
+ko | (돈을) 인출하다 | 현금을 좀 [인출]하고 싶어요.
+ja | (お金を)引き出す | 現金を[引き出し]たいです。
+zh | 取(款) | 我想[取]点现金。
+es | retirar dinero | Quiero [retirar] algo de efectivo.
+id | menarik uang | Saya mau [menarik] uang tunai.
+vi | rút tiền | Tôi muốn [rút] ít tiền mặt.
+
+@ en-toeic | balance | 쇼핑·돈
+ex | Check your account [balance] first.
+ko | 잔액 | 먼저 계좌 [잔액]을 확인하세요.
+ja | 残高 | まず口座の[残高]を確認してください。
+zh | 余额 | 请先查一下账户[余额]。
+es | saldo | Primero revisa el [saldo] de tu cuenta.
+id | saldo | Cek dulu [saldo] rekening Anda.
+vi | số dư | Hãy kiểm tra [số dư] tài khoản trước.
+
+@ en-toeic | interest | 쇼핑·돈
+ex | The bank pays little [interest] on savings.
+ko | 이자 | 그 은행은 예금 [이자]를 조금만 줘요.
+ja | 利息 | その銀行は預金の[利息]がわずかです。
+zh | 利息 | 那家银行的存款[利息]很低。
+es | interés bancario | El banco paga poco [interés] por los ahorros.
+id | bunga bank | Bank itu memberi [bunga] tabungan yang kecil.
+vi | tiền lãi | Ngân hàng trả [lãi] tiết kiệm rất ít.
+
+@ en-toeic | loan | 쇼핑·돈
+ex | They took out a [loan] to buy the office.
+ko | 대출 | 그들은 사무실을 사려고 [대출]을 받았어요.
+ja | ローン, 融資 | 事務所を買うために[融資]を受けました。
+zh | 贷款 | 他们为买办公室申请了[贷款]。
+es | préstamo | Pidieron un [préstamo] para comprar la oficina.
+id | pinjaman | Mereka mengambil [pinjaman] untuk membeli kantor.
+vi | khoản vay | Họ vay một [khoản vay] để mua văn phòng.
+
+@ en-toeic | insurance | 건강
+ex | Does your [insurance] cover dental care?
+ko | 보험 | 당신의 [보험]은 치과 치료도 되나요?
+ja | 保険 | あなたの[保険]は歯の治療もカバーしますか。
+zh | 保险 | 你的[保险]包含牙科吗？
+es | seguro | ¿Tu [seguro] cubre el dentista?
+id | asuransi | Apakah [asuransimu] menanggung perawatan gigi?
+vi | bảo hiểm | [Bảo hiểm] của bạn có chi trả khám răng không?
+
+@ en-toeic | tax | 쇼핑·돈
+ex | The price includes [tax].
+ko | 세금 | 가격에는 [세금]이 포함되어 있어요.
+ja | 税金 | 価格には[税金]が含まれています。
+zh | 税 | 价格里含[税]。
+es | impuesto | El precio incluye el [impuesto].
+id | pajak | Harganya sudah termasuk [pajak].
+vi | thuế | Giá đã bao gồm [thuế].
+
+@ en-toeic | fee | 쇼핑·돈
+ex | There is no entrance [fee].
+ko | 요금, 수수료 | 입장 [요금]은 없어요.
+ja | 料金 | 入場[料]はかかりません。
+zh | 收费, 费用 | 不收入场[费]。
+es | tarifa, cuota | La entrada no tiene [cuota].
+id | biaya masuk | Tidak ada [biaya] masuk.
+vi | lệ phí | Không thu [phí] vào cửa.
+
+@ en-toeic | profit | 쇼핑·돈
+ex | The shop made a small [profit] this month.
+ko | 이익 | 그 가게는 이번 달에 작은 [이익]을 냈어요.
+ja | 利益 | その店は今月少し[利益]が出ました。
+zh | 利润 | 那家店这个月赚了一点[利润]。
+es | ganancia | La tienda tuvo una pequeña [ganancia] este mes.
+id | laba | Toko itu mendapat sedikit [laba] bulan ini.
+vi | lợi nhuận | Tháng này cửa hàng có chút [lợi nhuận].
+
+@ en-toeic | asset | 회사·공부
+ex | Good staff are our greatest [asset].
+ko | 자산 | 좋은 직원은 우리의 가장 큰 [자산]이에요.
+ja | 資産 | 優秀な社員は私たちの最大の[財産]です。
+zh | 资产, 财富 | 优秀的员工是我们最大的[财富]。
+es | activo | Un buen equipo es nuestro mayor [activo].
+id | aset | Staf yang baik adalah [aset] terbesar kami.
+vi | tài sản | Nhân viên giỏi là [tài sản] lớn nhất của chúng tôi.
+
+@ en-toeic | audit | 회사·공부
+ex | The accounting [audit] starts on Monday.
+ko | 회계 감사 | 회계 [감사]는 월요일에 시작해요.
+ja | 監査 | 会計[監査]は月曜日に始まります。
+zh | 审计 | 财务[审计]周一开始。
+es | auditoría | La [auditoría] contable empieza el lunes.
+id | audit | [Audit] keuangan dimulai hari Senin.
+vi | kiểm toán | Đợt [kiểm toán] bắt đầu vào thứ Hai.
+
+@ en-toeic | quota | 회사·공부
+ex | I met my sales [quota] this month.
+ko | 할당량 | 이번 달 판매 [할당량]을 채웠어요.
+ja | ノルマ | 今月の販売[ノルマ]を達成しました。
+zh | 指标, 定额 | 我完成了这个月的销售[指标]。
+es | cupo | Este mes cumplí mi [cupo] de ventas.
+id | kuota | Saya memenuhi [kuota] penjualan bulan ini.
+vi | chỉ tiêu | Tháng này tôi đạt [chỉ tiêu] doanh số.
+
+@ en-toeic | advertise | 회사·공부
+ex | We [advertise] the sale on social media.
+ko | 광고하다 | 우리는 SNS에 세일을 [광고해요].
+ja | 宣伝する | セールをSNSで[宣伝して]います。
+zh | 做广告, 宣传 | 我们在社交媒体上[宣传]这次促销。
+es | hacer publicidad | [Hacemos publicidad] de las rebajas en redes sociales.
+id | mengiklankan | Kami [mengiklankan] obral itu di media sosial.
+vi | quảng cáo | Chúng tôi [quảng cáo] đợt giảm giá trên mạng xã hội.
+
+@ en-toeic | campaign | 회사·공부
+ex | The new ad [campaign] was a success.
+ko | 캠페인 | 새 광고 [캠페인]은 성공이었어요.
+ja | キャンペーン | 新しい広告[キャンペーン]は成功しました。
+zh | (宣传)活动 | 新的广告[活动]很成功。
+es | campaña | La nueva [campaña] publicitaria fue un éxito.
+id | kampanye | [Kampanye] iklan baru itu sukses.
+vi | chiến dịch | [Chiến dịch] quảng cáo mới đã thành công.

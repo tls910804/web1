@@ -1,0 +1,224 @@
+@ en-toeic | clearance | 쇼핑·돈
+ex | The winter coats are on [clearance].
+ko | 재고 정리 할인 | 겨울 코트는 [재고 정리 할인] 중이에요.
+ja | 在庫処分 | 冬のコートは[在庫処分]中です。
+zh | 清仓甩卖 | 冬季大衣正在[清仓]。
+es | liquidación | Los abrigos de invierno están en [liquidación].
+id | cuci gudang | Mantel musim dingin sedang [cuci gudang].
+vi | xả hàng | Áo khoác mùa đông đang [xả hàng].
+
+@ en-toeic | bulk | 쇼핑·돈
+ex | It's cheaper to buy paper in [bulk].
+ko | 대량 | 종이는 [대량]으로 사는 게 더 싸요.
+ja | まとめ, 大口 | 紙は[まとめ]買いの方が安いです。
+zh | 大批量 | 纸张[批量]购买更便宜。
+es | al por mayor | Sale más barato comprar papel [al por mayor].
+id | partai besar | Lebih murah membeli kertas dalam [partai besar].
+vi | số lượng lớn | Mua giấy [số lượng lớn] rẻ hơn.
+
+@ en-toeic | checkout | 쇼핑·돈
+ex | Please pay at the [checkout].
+ko | 계산대 | [계산대]에서 계산해 주세요.
+ja | レジ | [レジ]でお支払いください。
+zh | 收银台 | 请到[收银台]付款。
+es | caja (para pagar) | Pague en la [caja], por favor.
+id | kasir | Silakan bayar di [kasir].
+vi | quầy thu ngân | Vui lòng thanh toán ở [quầy thu ngân].
+
+@ en-toeic | shortage | 회사·공부
+ex | There is a [shortage] of drivers.
+ko | 부족 | 운전기사가 [부족]해요.
+ja | 不足 | 運転手が[不足]しています。
+zh | 短缺 | 司机[短缺]。
+es | escasez | Hay [escasez] de conductores.
+id | kekurangan | Ada [kekurangan] sopir.
+vi | sự thiếu hụt | Đang [thiếu hụt] tài xế.
+
+@ en-toeic | surplus | 쇼핑·돈
+ex | We had a budget [surplus] last year.
+ko | 흑자, 남는 분량 | 작년에는 예산에 [흑자]가 났어요.
+ja | 黒字, 余剰 | 昨年は予算に[余剰]が出ました。
+zh | 盈余 | 去年预算有[盈余]。
+es | superávit, excedente | El año pasado tuvimos un [excedente] en el presupuesto.
+id | surplus | Tahun lalu anggaran kami [surplus].
+vi | thặng dư | Năm ngoái ngân sách [thặng dư].
+
+@ en-toeic | overhead | 쇼핑·돈
+ex | Moving out of town cut our [overhead].
+ko | 간접비, 고정 운영비 | 외곽으로 옮겨서 [고정 운영비]가 줄었어요.
+ja | 諸経費 | 郊外に移って[諸経費]が減りました。
+zh | 管理费用, 经常性开支 | 搬到郊区后[经常性开支]减少了。
+es | gastos fijos | Mudarnos a las afueras redujo los [gastos fijos].
+id | biaya operasional | Pindah ke pinggiran kota memangkas [biaya operasional].
+vi | chi phí vận hành | Dời ra ngoại ô giúp giảm [chi phí vận hành].
+
+@ en-toeic | allowance | 쇼핑·돈
+ex | Staff get a meal [allowance].
+ko | 수당 | 직원은 식대 [수당]을 받아요.
+ja | 手当 | 社員には食事[手当]が出ます。
+zh | 补贴, 津贴 | 员工有餐费[补贴]。
+es | dieta, subsidio | El personal recibe un [subsidio] de comida.
+id | tunjangan | Staf mendapat [tunjangan] makan.
+vi | phụ cấp | Nhân viên có [phụ cấp] ăn trưa.
+
+@ en-toeic | reimbursement | 쇼핑·돈
+ex | The [reimbursement] takes about a week.
+ko | 환급, 정산 | 비용 [환급]은 일주일쯤 걸려요.
+ja | 払い戻し, 精算 | [精算]には1週間ほどかかります。
+zh | 报销款 | [报销款]大约一周到账。
+es | reintegro | El [reintegro] tarda una semana.
+id | penggantian biaya | [Penggantian biaya] butuh sekitar seminggu.
+vi | khoản hoàn phí | [Khoản hoàn phí] mất khoảng một tuần.
+
+@ en-toeic | installment | 쇼핑·돈
+ex | You can pay in six monthly [installments].
+ko | 할부(금) | 6개월 [할부]로 낼 수 있어요.
+ja | 分割払い | 6回の[分割払い]ができます。
+zh | 分期付款 | 可以分六期[付款]。
+es | cuota, plazo | Puede pagar en seis [cuotas] mensuales.
+id | cicilan | Anda bisa bayar dengan enam [cicilan] bulanan.
+vi | đợt trả góp | Bạn có thể trả làm sáu [đợt] hằng tháng.
+
+@ en-toeic | outstanding | 감정·생각
+ex | She did an [outstanding] job.
+ko | 뛰어난 | 그녀는 [뛰어난] 성과를 냈어요.
+ja | 優れた, 抜群の | 彼女は[素晴らしい]仕事をしました。
+zh | 出色的 | 她干得非常[出色]。
+es | sobresaliente | Ella hizo un trabajo [sobresaliente].
+id | luar biasa | Dia melakukan pekerjaan yang [luar biasa].
+vi | xuất sắc | Cô ấy đã làm việc [xuất sắc].
+
+@ en-toeic | competitive | 회사·공부
+ex | Our prices are very [competitive].
+ko | 경쟁력 있는 | 우리 가격은 아주 [경쟁력이 있어요].
+ja | 競争力のある | 当社の価格は非常に[競争力があります]。
+zh | 有竞争力的 | 我们的价格很有[竞争力]。
+es | competitivo | Nuestros precios son muy [competitivos].
+id | bersaing | Harga kami sangat [bersaing].
+vi | cạnh tranh | Giá của chúng tôi rất [cạnh tranh].
+
+@ en-toeic | affordable | 쇼핑·돈
+ex | The apartment is small but [affordable].
+ko | 가격이 적당한 | 그 아파트는 작지만 [가격이 적당해요].
+ja | 手頃な価格の | そのアパートは狭いですが[手頃]です。
+zh | 价格实惠的 | 这套公寓虽小但[价格实惠]。
+es | asequible | El piso es pequeño pero [asequible].
+id | terjangkau | Apartemennya kecil tapi [terjangkau].
+vi | giá phải chăng | Căn hộ nhỏ nhưng [giá phải chăng].
+
+@ en-toeic | durable | 쇼핑·돈
+ex | This bag is light and [durable].
+ko | 튼튼한, 오래가는 | 이 가방은 가볍고 [튼튼해요].
+ja | 丈夫な | このかばんは軽くて[丈夫]です。
+zh | 耐用的 | 这个包又轻又[耐用]。
+es | resistente, duradero | Este bolso es ligero y [resistente].
+id | tahan lama | Tas ini ringan dan [tahan lama].
+vi | bền | Cái túi này nhẹ và [bền].
+
+@ en-toeic | defective | 쇼핑·돈
+ex | We will replace any [defective] item.
+ko | 결함이 있는 | [결함이 있는] 제품은 모두 바꿔 드려요.
+ja | 欠陥のある | [不良]品はすべて交換します。
+zh | 有缺陷的 | 所有[有缺陷的]商品我们都包换。
+es | defectuoso | Cambiamos cualquier artículo [defectuoso].
+id | cacat | Kami akan mengganti setiap barang yang [cacat].
+vi | bị lỗi | Chúng tôi đổi mọi sản phẩm [bị lỗi].
+
+@ en-toeic | fragile | 여행·교통
+ex | Be careful, the glasses are [fragile].
+ko | 깨지기 쉬운 | 조심해요, 유리잔은 [깨지기 쉬워요].
+ja | 壊れやすい | 気をつけて、グラスは[割れやすい]です。
+zh | 易碎的 | 小心，杯子[易碎]。
+es | frágil | Cuidado, los vasos son [frágiles].
+id | mudah pecah | Hati-hati, gelasnya [mudah pecah].
+vi | dễ vỡ | Cẩn thận, ly [dễ vỡ] lắm.
+
+@ en-toeic | accurate | 회사·공부
+ex | Please make sure the figures are [accurate].
+ko | 정확한 | 수치가 [정확한]지 확인해 주세요.
+ja | 正確な | 数字が[正確]か確認してください。
+zh | 准确的 | 请确保数字[准确]。
+es | exacto, preciso | Asegúrese de que las cifras sean [exactas].
+id | akurat | Pastikan angkanya [akurat].
+vi | chính xác | Hãy đảm bảo số liệu [chính xác].
+
+@ en-toeic | confidential | 회사·공부
+ex | This report is strictly [confidential].
+ko | 기밀의 | 이 보고서는 절대 [기밀]이에요.
+ja | 機密の | この報告書は厳重な[機密]です。
+zh | 机密的 | 这份报告属于严格[保密]文件。
+es | confidencial | Este informe es estrictamente [confidencial].
+id | rahasia | Laporan ini sangat [rahasia].
+vi | bảo mật | Báo cáo này tuyệt đối [bảo mật].
+
+@ en-toeic | tentative | 시간·약속
+ex | We set a [tentative] date for May.
+ko | 잠정적인 | 5월로 [잠정] 날짜를 잡았어요.
+ja | 仮の, 暫定的な | 5月に[仮の]日程を組みました。
+zh | 暂定的 | 我们把日期[暂定]在五月。
+es | provisional | Fijamos una fecha [provisional] en mayo.
+id | tentatif | Kami menetapkan tanggal [tentatif] di bulan Mei.
+vi | dự kiến | Chúng tôi đặt ngày [dự kiến] vào tháng Năm.
+
+@ en-toeic | upcoming | 시간·약속
+ex | Are you ready for the [upcoming] trade show?
+ko | 다가오는 | [다가오는] 박람회 준비는 됐어요?
+ja | 今度の, 近づいている | [今度の]展示会の準備はできましたか。
+zh | 即将到来的 | [即将举行]的展会你准备好了吗？
+es | próximo (que viene) | ¿Estás listo para la [próxima] feria?
+id | mendatang | Sudah siap untuk pameran [mendatang]?
+vi | sắp tới | Bạn sẵn sàng cho hội chợ [sắp tới] chưa?
+
+@ en-toeic | exceed | 회사·공부
+ex | Sales may [exceed] our goal this year.
+ko | 초과하다 | 올해 매출은 목표를 [넘을] 수도 있어요.
+ja | 超える | 今年の売上は目標を[超える]かもしれません。
+zh | 超过 | 今年销售额可能[超过]目标。
+es | superar | Las ventas pueden [superar] la meta este año.
+id | melampaui | Penjualan mungkin [melampaui] target tahun ini.
+vi | vượt quá | Doanh số năm nay có thể [vượt] mục tiêu.
+
+@ en-toeic | allocate | 회사·공부
+ex | We will [allocate] more money to marketing.
+ko | 배정하다, 할당하다 | 마케팅에 돈을 더 [배정할] 거예요.
+ja | 割り当てる | マーケティングに予算を多く[割り当て]ます。
+zh | 拨给, 分配 | 我们会给市场部多[拨]些经费。
+es | asignar | Vamos a [asignar] más dinero a marketing.
+id | mengalokasikan | Kami akan [mengalokasikan] lebih banyak dana ke pemasaran.
+vi | phân bổ | Chúng tôi sẽ [phân bổ] thêm tiền cho tiếp thị.
+
+@ en-toeic | implement | 회사·공부
+ex | The company will [implement] a new system.
+ko | 시행하다, 도입하다 | 회사는 새 시스템을 [도입할] 거예요.
+ja | 実施する, 導入する | 会社は新しいシステムを[導入します]。
+zh | 实施 | 公司将[实施]一套新系统。
+es | implantar | La empresa va a [implantar] un sistema nuevo.
+id | menerapkan | Perusahaan akan [menerapkan] sistem baru.
+vi | triển khai | Công ty sẽ [triển khai] hệ thống mới.
+
+@ en-toeic | expand | 회사·공부
+ex | We plan to [expand] into Asia.
+ko | (사업을) 확장하다 | 우리는 아시아로 사업을 [확장할] 계획이에요.
+ja | 拡大する | アジアに事業を[拡大する]計画です。
+zh | 扩展 | 我们计划向亚洲[扩展]。
+es | expandirse | Planeamos [expandirnos] a Asia.
+id | berekspansi | Kami berencana [berekspansi] ke Asia.
+vi | mở rộng | Chúng tôi định [mở rộng] sang châu Á.
+
+@ en-toeic | acquire | 회사·공부
+ex | The group wants to [acquire] a small software firm.
+ko | 인수하다 | 그 그룹은 작은 소프트웨어 회사를 [인수하려고] 해요.
+ja | 買収する | そのグループは小さなソフト会社を[買収し]たがっています。
+zh | 收购 | 该集团想[收购]一家小型软件公司。
+es | adquirir | El grupo quiere [adquirir] una pequeña empresa de software.
+id | mengakuisisi | Grup itu ingin [mengakuisisi] sebuah perusahaan perangkat lunak kecil.
+vi | thâu tóm | Tập đoàn muốn [thâu tóm] một công ty phần mềm nhỏ.
+
+@ en-toeic | collaborate | 회사·공부
+ex | The two teams will [collaborate] on the design.
+ko | 협력하다 | 두 팀이 디자인에서 [협력할] 거예요.
+ja | 協力する, 共同で取り組む | 2つのチームがデザインで[協力し]ます。
+zh | 合作 | 两个团队将在设计上[合作]。
+es | colaborar | Los dos equipos van a [colaborar] en el diseño.
+id | berkolaborasi | Kedua tim akan [berkolaborasi] dalam desain.
+vi | hợp tác | Hai nhóm sẽ [hợp tác] thiết kế.

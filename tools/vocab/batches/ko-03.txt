@@ -1,0 +1,224 @@
+@ ko | 날씨 | 날씨·건강
+ex | [날씨]가 추워요.
+en | weather | The [weather] is cold.
+ja | 天気 | 寒い[天気]ですね。
+zh | 天气 | [天气]很冷。
+es | tiempo, clima | Hace un [tiempo] frío.
+id | cuaca | [Cuaca]nya dingin.
+vi | thời tiết | [Trời] lạnh.
+
+@ ko | 비 | 날씨·건강
+ex | 밖에 [비]가 와요.
+en | rain | There's [rain] outside.
+ja | 雨 | 外は[雨]が降っています。
+zh | 雨 | 外面在下[雨]。
+es | lluvia | Fuera está cayendo [lluvia].
+id | hujan | Di luar [hujan].
+vi | mưa | Ngoài trời đang [mưa].
+
+@ ko | 눈 | 날씨·건강
+ex | 첫[눈]이 왔어요.
+en | snow, eye | The first [snow] came.
+ja | 雪、目 | 初[雪]が降りました。
+zh | 雪，眼睛 | 下第一场[雪]了。
+es | nieve, ojo | Ha caído la primera [nieve].
+id | salju, mata | [Salju] pertama sudah turun.
+vi | tuyết, mắt | [Tuyết] đầu mùa đã rơi.
+
+@ ko | 머리 | 날씨·건강
+ex | [머리]가 아파요.
+en | head, hair | My [head] hurts.
+ja | 頭、髪 | [頭]が痛いです。
+zh | 头，头发 | 我[头]疼。
+es | cabeza, pelo | Me duele la [cabeza].
+id | kepala, rambut | Saya sakit [kepala].
+vi | đầu, tóc | Mình bị đau [đầu].
+
+@ ko | 배 | 날씨·건강
+ex | [배]가 고파요.
+en | stomach | My [stomach] is empty.
+ja | お腹 | [お腹]がすきました。
+zh | 肚子 | 我[肚子]饿了。
+es | barriga, estómago | Me ruge la [barriga].
+id | perut | [Perut] saya lapar.
+vi | bụng | [Bụng] mình đói rồi.
+
+@ ko | 목 | 날씨·건강
+ex | [목]이 말라요.
+en | neck, throat | My [throat] is dry.
+ja | 首、のど | [のど]が渇きました。
+zh | 脖子，嗓子 | 我[嗓子]干了。
+es | cuello, garganta | Tengo la [garganta] seca.
+id | leher, tenggorokan | [Tenggorokan] saya kering.
+vi | cổ, họng | Mình khô [cổ] quá.
+
+@ ko | 감기 | 날씨·건강
+ex | [감기]에 걸렸어요.
+en | cold (illness) | I caught a [cold].
+ja | 風邪 | [風邪]をひきました。
+zh | 感冒 | 我[感冒]了。
+es | resfriado | He pillado un [resfriado].
+id | pilek, flu | Saya kena [flu].
+vi | cảm lạnh | Mình bị [cảm].
+
+@ ko | 약 | 날씨·건강
+ex | [약]을 먹었어요.
+en | medicine | I took some [medicine].
+ja | 薬 | [薬]を飲みました。
+zh | 药 | 我吃了[药]。
+es | medicina, medicamento | He tomado la [medicina].
+id | obat | Saya sudah minum [obat].
+vi | thuốc | Mình đã uống [thuốc].
+
+@ ko | 운동 | 날씨·건강
+ex | 매일 [운동]해요.
+en | exercise | I [exercise] every day.
+ja | 運動 | 毎日[運動]しています。
+zh | 运动 | 我每天[运动]。
+es | ejercicio | Hago [ejercicio] todos los días.
+id | olahraga | Saya [olahraga] tiap hari.
+vi | tập thể dục | Mình [tập thể dục] mỗi ngày.
+
+@ ko | 여행 | 여행·교통
+ex | [여행] 가고 싶어요.
+en | travel, trip | I want to go on a [trip].
+ja | 旅行 | [旅行]に行きたいです。
+zh | 旅行 | 我想去[旅行]。
+es | viaje | Quiero irme de [viaje].
+id | wisata, perjalanan | Saya ingin pergi [wisata].
+vi | du lịch | Mình muốn đi [du lịch].
+
+@ ko | 휴가 | 여행·교통
+ex | 다음 주에 [휴가]예요.
+en | vacation | I'm on [vacation] next week.
+ja | 休暇 | 来週は[休暇]です。
+zh | 休假 | 我下周[休假]。
+es | vacaciones | La semana que viene estoy de [vacaciones].
+id | cuti, liburan | Minggu depan saya [cuti].
+vi | kỳ nghỉ | Tuần sau mình [nghỉ phép].
+
+@ ko | 영화 | 취미·일
+ex | [영화] 볼래요?
+en | movie | Want to watch a [movie]?
+ja | 映画 | [映画]を見ませんか。
+zh | 电影 | 看[电影]吗？
+es | película | ¿Vemos una [película]?
+id | film | Mau nonton [film]?
+vi | phim | Xem [phim] không?
+
+@ ko | 음악 | 취미·일
+ex | [음악]을 자주 들어요.
+en | music | I often listen to [music].
+ja | 音楽 | [音楽]をよく聞きます。
+zh | 音乐 | 我经常听[音乐]。
+es | música | Escucho [música] a menudo.
+id | musik | Saya sering dengar [musik].
+vi | âm nhạc | Mình hay nghe [nhạc].
+
+@ ko | 책 | 취미·일
+ex | 이 [책]은 재미있어요.
+en | book | This [book] is fun.
+ja | 本 | この[本]は面白いです。
+zh | 书 | 这本[书]很有意思。
+es | libro | Este [libro] es divertido.
+id | buku | [Buku] ini seru.
+vi | sách | Cuốn [sách] này hay.
+
+@ ko | 공부 | 취미·일
+ex | 한국어 [공부]를 해요.
+en | study | I [study] Korean.
+ja | 勉強 | 韓国語の[勉強]をしています。
+zh | 学习 | 我在[学习]韩语。
+es | estudio | Estoy con el [estudio] del coreano.
+id | belajar | Saya [belajar] bahasa Korea.
+vi | học | Mình [học] tiếng Hàn.
+
+@ ko | 숙제 | 취미·일
+ex | [숙제]를 다 했어요.
+en | homework | I finished my [homework].
+ja | 宿題 | [宿題]を全部しました。
+zh | 作业 | 我把[作业]做完了。
+es | deberes | He terminado los [deberes].
+id | PR, pekerjaan rumah | Saya sudah selesai [PR].
+vi | bài tập | Mình làm xong [bài tập].
+
+@ ko | 시험 | 취미·일
+ex | 내일 [시험]이 있어요.
+en | exam | I have an [exam] tomorrow.
+ja | 試験 | 明日[試験]があります。
+zh | 考试 | 我明天有[考试]。
+es | examen | Mañana tengo un [examen].
+id | ujian | Besok ada [ujian].
+vi | kỳ thi | Mai mình [thi].
+
+@ ko | 회의 | 취미·일
+ex | 지금 [회의] 중이에요.
+en | meeting | I'm in a [meeting].
+ja | 会議 | 今[会議]中です。
+zh | 会议 | 我正在开[会议]。
+es | reunión | Ahora estoy en una [reunión].
+id | rapat | Saya sedang [rapat].
+vi | cuộc họp | Mình đang [họp].
+
+@ ko | 월급 | 취미·일
+ex | 오늘 [월급]을 받았어요.
+en | salary | I got my [salary] today.
+ja | 給料 | 今日[給料]をもらいました。
+zh | 工资 | 今天发[工资]了。
+es | sueldo | Hoy he cobrado el [sueldo].
+id | gaji | Hari ini saya terima [gaji].
+vi | lương | Hôm nay mình [lãnh lương].
+
+@ ko | 야근 | 취미·일
+ex | 오늘도 [야근]해요.
+en | overtime | I'm doing [overtime] again today.
+ja | 残業 | 今日も[残業]です。
+zh | 加班 | 我今天又要[加班]。
+es | horas extra | Hoy también hago [horas extra].
+id | lembur | Hari ini [lembur] lagi.
+vi | làm đêm, tăng ca | Mình lại [tăng ca].
+
+@ ko | 가다 | 기본 동사·형용사
+ex | 어디에 [가요]?
+en | to go | Where are you [going]?
+ja | 行く | どこに[行く]んですか。
+zh | 去 | 你[去]哪儿？
+es | ir | ¿Adónde [vas]?
+id | pergi | Mau [pergi] ke mana?
+vi | đi | Bạn [đi] đâu đấy?
+
+@ ko | 오다 | 기본 동사·형용사
+ex | 여기로 [오세요].
+en | to come | Please [come] here.
+ja | 来る | こっちに[来て]ください。
+zh | 来 | 请[来]这边。
+es | venir | [Ven] aquí, por favor.
+id | datang | [Datang]lah ke sini.
+vi | đến | [Đến] đây nhé.
+
+@ ko | 먹다 | 기본 동사·형용사
+ex | 뭘 [먹을까요]?
+en | to eat | What shall we [eat]?
+ja | 食べる | 何を[食べ]ましょうか。
+zh | 吃 | 我们[吃]什么？
+es | comer | ¿Qué vamos a [comer]?
+id | makan | Mau [makan] apa?
+vi | ăn | Mình [ăn] gì đây?
+
+@ ko | 마시다 | 기본 동사·형용사
+ex | 차를 [마실래요].
+en | to drink | I'll [drink] tea.
+ja | 飲む | お茶を[飲み]ます。
+zh | 喝 | 我要[喝]茶。
+es | beber | Voy a [beber] té.
+id | minum | Saya mau [minum] teh.
+vi | uống | Mình [uống] trà.
+
+@ ko | 보다 | 기본 동사·형용사
+ex | 나중에 [봐요].
+en | to see, watch | [See] you later.
+ja | 見る、会う | また今度[会いましょう]。
+zh | 看，见 | 回头[见]。
+es | ver, mirar | Nos [vemos] luego.
+id | melihat, menonton | Sampai [bertemu] lagi.
+vi | xem, nhìn | [Gặp] lại sau nhé.

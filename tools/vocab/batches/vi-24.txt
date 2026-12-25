@@ -1,0 +1,224 @@
+@ vi | xe đạp | 여행·교통
+ex | Cuối tuần tôi đạp [xe đạp] quanh hồ.
+en | bicycle | On weekends I ride my [bike] around the lake.
+ko | 자전거 | 주말엔 [자전거]로 호수를 돌아요.
+ja | 自転車 | 週末は[自転車]で湖の周りを走ります。
+zh | 自行车 | 周末我骑[自行车]绕湖一圈。
+es | bicicleta | Los fines de semana doy la vuelta al lago en [bici].
+id | sepeda | Akhir pekan saya naik [sepeda] keliling danau.
+
+@ vi | xe ôm | 여행·교통
+ex | Tôi bắt [xe ôm] cho nhanh.
+en | motorbike taxi | I took a [motorbike taxi] to save time.
+ko | 오토바이 택시 | 빨리 가려고 [오토바이 택시]를 탔어요.
+ja | バイクタクシー | 急ぐので[バイクタクシー]に乗りました。
+zh | 摩的 | 为了快点，我叫了个[摩的]。
+es | mototaxi | Cogí un [mototaxi] para ir más rápido.
+id | ojek | Saya naik [ojek] biar cepat.
+
+@ vi | taxi | 여행·교통
+ex | Mưa to, mình đi [taxi] đi.
+en | taxi | It's pouring; let's take a [taxi].
+ko | 택시 | 비가 많이 오니 [택시] 타요.
+ja | タクシー | 大雨なので[タクシー]で行きましょう。
+zh | 出租车 | 雨很大，我们打[出租车]吧。
+es | taxi | Llueve mucho, vamos en [taxi].
+id | taksi | Hujan deras, naik [taksi] saja.
+
+@ vi | ga | 여행·교통
+ex | [Ga] Hà Nội nằm ngay trung tâm.
+en | railway station | Hanoi [station] is right downtown.
+ko | 기차역 | 하노이[역]은 시내 한가운데에 있어요.
+ja | 駅 | ハノイ[駅]は街の中心にあります。
+zh | 火车站 | 河内[火车站]就在市中心。
+es | estación de tren | La [estación] de Hanói está en pleno centro.
+id | stasiun | [Stasiun] Hanoi ada di pusat kota.
+
+@ vi | cầu | 장소
+ex | Chiều nào [cầu] này cũng tắc.
+en | bridge | This [bridge] jams every evening.
+ko | 다리(교량) | 이 [다리]는 저녁마다 막혀요.
+ja | 橋 | この[橋]は夕方いつも渋滞します。
+zh | 桥 | 这座[桥]每天傍晚都堵。
+es | puente | Este [puente] se atasca todas las tardes.
+id | jembatan | [Jembatan] ini macet tiap sore.
+
+@ vi | hồ | 장소
+ex | Người già hay tập quanh [hồ].
+en | lake | Elderly people often exercise around the [lake].
+ko | 호수 | 어르신들은 [호수] 주변에서 자주 운동하세요.
+ja | 湖 | お年寄りはよく[湖]の周りで体操しています。
+zh | 湖 | 老人们常在[湖]边锻炼。
+es | lago | Los mayores suelen hacer ejercicio junto al [lago].
+id | danau | Para lansia sering senam di sekitar [danau].
+
+@ vi | phố | 장소
+ex | [Phố] này bán toàn đồ tre.
+en | street (in town) | This [street] sells nothing but bamboo goods.
+ko | 거리 | 이 [거리]는 온통 대나무 제품을 팔아요.
+ja | 通り | この[通り]は竹製品の店ばかりです。
+zh | 街 | 这条[街]卖的全是竹器。
+es | calle comercial | En esta [calle] solo venden objetos de bambú.
+id | jalan pertokoan | [Jalan] ini isinya jual barang bambu semua.
+
+@ vi | ngõ | 장소
+ex | Nhà tôi ở cuối [ngõ].
+en | alley, lane | My house is at the end of the [alley].
+ko | 골목 | 우리 집은 [골목] 끝에 있어요.
+ja | 路地 | 家は[路地]の突き当たりです。
+zh | 胡同，巷子 | 我家在[巷子]尽头。
+es | callejón | Mi casa está al final del [callejón].
+id | gang | Rumah saya di ujung [gang].
+
+@ vi | làng | 장소
+ex | [Làng] này nổi tiếng làm gốm.
+en | village | This [village] is famous for pottery.
+ko | 마을 | 이 [마을]은 도자기로 유명해요.
+ja | 村 | この[村]は焼き物で有名です。
+zh | 村子 | 这个[村子]以做陶器出名。
+es | aldea, pueblo | Este [pueblo] es famoso por su cerámica.
+id | desa | [Desa] ini terkenal dengan gerabahnya.
+
+@ vi | nhà vệ sinh | 장소
+ex | Cho tôi dùng nhờ [nhà vệ sinh] được không?
+en | restroom | Could I use your [restroom]?
+ko | 화장실 | [화장실] 좀 써도 될까요?
+ja | トイレ | [トイレ]をお借りできますか。
+zh | 洗手间 | 能借用一下[洗手间]吗？
+es | baño, aseo | ¿Puedo usar el [baño]?
+id | toilet | Boleh numpang ke [toilet]?
+
+@ vi | phòng khách | 장소
+ex | Cả nhà ngồi ở [phòng khách] xem phim.
+en | living room | The family is watching a movie in the [living room].
+ko | 거실 | 온 가족이 [거실]에서 영화를 봐요.
+ja | リビング | 家族みんなで[リビング]で映画を見ています。
+zh | 客厅 | 全家在[客厅]看电影。
+es | salón | Estamos todos viendo una peli en el [salón].
+id | ruang tamu | Sekeluarga nonton film di [ruang tamu].
+
+@ vi | phòng ngủ | 장소
+ex | [Phòng ngủ] của con ở trên gác.
+en | bedroom | Your [bedroom] is upstairs.
+ko | 침실 | 당신 [침실]은 위층에 있어요.
+ja | 寝室 | あなたの[寝室]は上の階です。
+zh | 卧室 | 你的[卧室]在楼上。
+es | dormitorio | Tu [dormitorio] está arriba.
+id | kamar tidur | [Kamar tidur]mu ada di atas.
+
+@ vi | vườn | 장소
+ex | Ông trồng rau trong [vườn].
+en | garden | Grandpa grows vegetables in the [garden].
+ko | 텃밭, 정원 | 할아버지는 [텃밭]에 채소를 기르세요.
+ja | 庭、畑 | 祖父は[庭]で野菜を育てています。
+zh | 园子 | 爷爷在[园子]里种菜。
+es | huerto, jardín | El abuelo cultiva verduras en el [huerto].
+id | kebun | Kakek menanam sayur di [kebun].
+
+@ vi | hoa | 취미·일
+ex | Mẹ mua [hoa] về cắm.
+en | flower | Mom bought [flowers] to arrange.
+ko | 꽃 | 엄마가 꽂으려고 [꽃]을 사 오셨어요.
+ja | 花 | 母が生けるための[花]を買ってきました。
+zh | 花 | 妈妈买[花]回来插。
+es | flor | Mamá ha comprado [flores] para el jarrón.
+id | bunga | Ibu beli [bunga] untuk dirangkai.
+
+@ vi | trời | 날씨·건강
+ex | [Trời] hôm nay xanh ngắt.
+en | sky, weather | The [sky] is deep blue today.
+ko | 하늘 | 오늘 [하늘]이 새파래요.
+ja | 空 | 今日は[空]が真っ青です。
+zh | 天空 | 今天[天]特别蓝。
+es | cielo | Hoy el [cielo] está azulísimo.
+id | langit | [Langit] hari ini biru sekali.
+
+@ vi | màu | 취미·일
+ex | Bạn thích [màu] nào nhất?
+en | color | Which [color] do you like best?
+ko | 색, 색깔 | 어떤 [색]을 제일 좋아해요?
+ja | 色 | 何[色]が一番好きですか。
+zh | 颜色 | 你最喜欢什么[颜色]？
+es | color | ¿Qué [color] te gusta más?
+id | warna | Kamu paling suka [warna] apa?
+
+@ vi | đỏ | 기본 동사·형용사
+ex | Tết người ta hay mặc đồ [đỏ].
+en | red | People often wear [red] at Tet.
+ko | 빨갛다, 빨간색 | 설에는 [빨간] 옷을 많이 입어요.
+ja | 赤い | テトには[赤い]服を着る人が多いです。
+zh | 红 | 过年大家爱穿[红]衣服。
+es | rojo | En el Tet la gente suele vestir de [rojo].
+id | merah | Saat Tet orang sering pakai baju [merah].
+
+@ vi | trắng | 기본 동사·형용사
+ex | Cô ấy mặc áo dài [trắng].
+en | white | She's wearing a [white] ao dai.
+ko | 하얗다, 흰색 | 그녀는 [흰] 아오자이를 입었어요.
+ja | 白い | 彼女は[白い]アオザイを着ています。
+zh | 白 | 她穿着[白]奥黛。
+es | blanco | Lleva un ao dai [blanco].
+id | putih | Dia memakai ao dai [putih].
+
+@ vi | đen | 기본 동사·형용사
+ex | Con mèo [đen] kia của ai thế?
+en | black | Whose is that [black] cat?
+ko | 까맣다, 검은색 | 저 [검은] 고양이는 누구 거예요?
+ja | 黒い | あの[黒い]猫は誰のですか。
+zh | 黑 | 那只[黑]猫是谁的？
+es | negro | ¿De quién es ese gato [negro]?
+id | hitam | Kucing [hitam] itu punya siapa?
+
+@ vi | xanh | 기본 동사·형용사
+ex | Đèn [xanh] rồi, đi thôi.
+en | green, blue | The light's [green]; let's go.
+ko | 파랗다, 초록색 | [초록]불이에요, 가요.
+ja | 青い、緑の | [青]信号です、行きましょう。
+zh | 绿，蓝 | [绿]灯了，走吧。
+es | verde, azul | Ya está en [verde], vamos.
+id | hijau, biru | Lampunya sudah [hijau], ayo jalan.
+
+@ vi | vàng | 기본 동사·형용사
+ex | Mùa thu lá cây ngả [vàng].
+en | yellow, gold | In autumn the leaves turn [yellow].
+ko | 노랗다, 금색 | 가을엔 나뭇잎이 [노랗게] 물들어요.
+ja | 黄色い | 秋には葉が[黄色く]なります。
+zh | 黄 | 秋天树叶变[黄]。
+es | amarillo | En otoño las hojas se ponen [amarillas].
+id | kuning | Musim gugur daunnya [menguning].
+
+@ vi | nặng | 기본 동사·형용사
+ex | Va li này [nặng] quá.
+en | heavy | This suitcase is so [heavy].
+ko | 무겁다 | 이 여행 가방은 너무 [무거워요].
+ja | 重い | このスーツケースは[重]すぎます。
+zh | 重 | 这个箱子太[重]了。
+es | pesado | Esta maleta [pesa] muchísimo.
+id | berat | Koper ini [berat] sekali.
+
+@ vi | nhẹ | 기본 동사·형용사
+ex | Máy này vừa mỏng vừa [nhẹ].
+en | light (weight) | This device is thin and [light].
+ko | 가볍다 | 이 기기는 얇고 [가벼워요].
+ja | 軽い | この機器は薄くて[軽い]です。
+zh | 轻 | 这台机器又薄又[轻]。
+es | ligero | Este aparato es fino y [ligero].
+id | ringan | Perangkat ini tipis dan [ringan].
+
+@ vi | khô | 날씨·건강
+ex | Quần áo phơi đã [khô] chưa?
+en | dry | Is the laundry [dry] yet?
+ko | 마르다(건조) | 널어 둔 빨래 [말랐어요]?
+ja | 乾いた | 干した洗濯物はもう[乾いた]のですか。
+zh | 干 | 晒的衣服[干]了吗？
+es | seco | ¿Ya está [seca] la ropa tendida?
+id | kering | Jemurannya sudah [kering] belum?
+
+@ vi | ướt | 날씨·건강
+ex | Đi dưới mưa nên tóc [ướt] hết.
+en | wet | My hair got all [wet] in the rain.
+ko | 젖다 | 비를 맞아서 머리가 다 [젖었어요].
+ja | 濡れた | 雨の中を歩いて髪がびしょ[濡れ]です。
+zh | 湿 | 淋了雨，头发全[湿]了。
+es | mojado | Con la lluvia se me ha [mojado] todo el pelo.
+id | basah | Kena hujan, rambut saya [basah] semua.

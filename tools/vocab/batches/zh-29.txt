@@ -1,0 +1,224 @@
+@ zh | 尺寸 | 쇼핑·돈
+ex | 这个[尺寸]不合适。
+en | size, measurements | This [size] doesn't fit.
+ko | 치수 | 이 [치수]는 안 맞아요.
+ja | サイズ, 寸法 | この[サイズ]は合いません。
+es | talla, medida | Esta [talla] no me queda bien.
+id | ukuran | [Ukuran] ini tidak pas.
+vi | kích cỡ | [Kích cỡ] này không vừa.
+
+@ zh | 号码 | 일상·약속
+ex | 这是我的新[号码]。
+en | number | This is my new [number].
+ko | 번호 | 이게 제 새 [번호]예요.
+ja | 番号 | これが私の新しい[番号]です。
+es | número | Este es mi [número] nuevo.
+id | nomor | Ini [nomor] baru saya.
+vi | số (liên lạc) | Đây là [số] mới của mình.
+
+@ zh | 退货 | 쇼핑·돈
+ex | 七天内可以[退货]。
+en | to return goods | You can [return] it within seven days.
+ko | 반품하다 | 7일 안에 [반품할] 수 있어요.
+ja | 返品する | 七日以内なら[返品でき]ます。
+es | devolver (compra) | Se puede [devolver] en siete días.
+id | mengembalikan barang | Bisa [retur] dalam tujuh hari.
+vi | trả hàng | Trong bảy ngày được [trả hàng].
+
+@ zh | 发票 | 쇼핑·돈
+ex | 请给我开一张[发票]。
+en | official receipt | Please give me a [receipt].
+ko | 영수증 | [영수증] 하나 끊어 주세요.
+ja | 領収書 | [領収書]をください。
+es | factura | Hágame una [factura], por favor.
+id | faktur, kuitansi | Tolong buatkan [kuitansi].
+vi | hóa đơn | Xuất giúp mình một tờ [hóa đơn].
+
+@ zh | 红绿灯 | 여행·교통
+ex | 到了[红绿灯]往右拐。
+en | traffic light | Turn right at the [traffic light].
+ko | 신호등 | [신호등]에서 오른쪽으로 도세요.
+ja | 信号機 | [信号]を右に曲がってください。
+es | semáforo | En el [semáforo], gira a la derecha.
+id | lampu merah, lampu lalu lintas | Di [lampu merah] belok kanan.
+vi | đèn giao thông | Đến [đèn giao thông] thì rẽ phải.
+
+@ zh | 十字路口 | 여행·교통
+ex | 前面的[十字路口]往左走。
+en | intersection | Go left at the next [intersection].
+ko | 사거리, 교차로 | 앞 [사거리]에서 왼쪽으로 가요.
+ja | 交差点 | 次の[交差点]を左へ行ってください。
+es | cruce | En el próximo [cruce], a la izquierda.
+id | perempatan | Di [perempatan] depan ke kiri.
+vi | ngã tư | Đến [ngã tư] phía trước thì rẽ trái.
+
+@ zh | 拐弯 | 여행·교통
+ex | 前面[拐弯]就到了。
+en | to turn a corner | Just [turn] up ahead and you're there.
+ko | 모퉁이를 돌다 | 앞에서 [돌면] 바로예요.
+ja | 曲がる | この先を[曲がれば]すぐです。
+es | girar, doblar | [Doblando] ahí delante ya llegas.
+id | belok | [Belok] di depan sudah sampai.
+vi | rẽ, quẹo | [Rẽ] phía trước là tới.
+
+@ zh | 直走 | 여행·교통
+ex | 你一直往前[直走]。
+en | to go straight | Just keep [going straight].
+ko | 직진하다 | 앞으로 쭉 [직진하세요].
+ja | まっすぐ行く | このまま[まっすぐ行って]ください。
+es | seguir recto | [Sigue recto] todo el rato.
+id | jalan lurus | [Jalan lurus] terus saja.
+vi | đi thẳng | Bạn cứ [đi thẳng] phía trước.
+
+@ zh | 过马路 | 여행·교통
+ex | [过马路]要看车。
+en | to cross the street | Watch for cars when [crossing the street].
+ko | 길을 건너다 | [길을 건널] 때는 차를 잘 보세요.
+ja | 道路を渡る | [道を渡る]ときは車に気をつけてください。
+es | cruzar la calle | Mira los coches al [cruzar la calle].
+id | menyeberang jalan | Saat [menyeberang], perhatikan mobil.
+vi | qua đường | [Qua đường] nhớ nhìn xe.
+
+@ zh | 停车场 | 장소
+ex | 商场的[停车场]已经满了。
+en | parking lot | The mall [parking lot] is full.
+ko | 주차장 | 쇼핑몰 [주차장]은 벌써 꽉 찼어요.
+ja | 駐車場 | モールの[駐車場]はもう満車です。
+es | aparcamiento | El [aparcamiento] ya está lleno.
+id | tempat parkir | [Parkiran] mal sudah penuh.
+vi | bãi đỗ xe | [Bãi đỗ xe] đã đầy rồi.
+
+@ zh | 加油 | 여행·교통
+ex | 我们先去[加油]吧。
+en | to refuel | Let's [get gas] first.
+ko | 주유하다 | 먼저 [기름 넣으러] 가요.
+ja | 給油する | 先に[給油し]に行きましょう。
+es | repostar | Primero vamos a [repostar].
+id | isi bensin | Kita [isi bensin] dulu.
+vi | đổ xăng | Mình đi [đổ xăng] trước đã.
+
+@ zh | 高铁 | 여행·교통
+ex | 坐[高铁]去上海很快。
+en | high-speed train | The [high-speed train] to Shanghai is fast.
+ko | 고속철도 | [고속철]로 상하이에 가면 빨라요.
+ja | 高速鉄道 | [高速鉄道]なら上海まですぐです。
+es | tren de alta velocidad | A Shanghái en [AVE] se llega rápido.
+id | kereta cepat | Ke Shanghai naik [kereta cepat] cepat sekali.
+vi | tàu cao tốc | Đi Thượng Hải bằng [tàu cao tốc] nhanh lắm.
+
+@ zh | 行李 | 여행·교통
+ex | 你的[行李]太多了。
+en | luggage | You have too much [luggage].
+ko | 짐 | [짐]이 너무 많아요.
+ja | 荷物 | [荷物]が多すぎます。
+es | equipaje | Llevas demasiado [equipaje].
+id | bagasi | [Bagasimu] terlalu banyak.
+vi | hành lý | [Hành lý] của bạn nhiều quá.
+
+@ zh | 行李箱 | 여행·교통
+ex | 我新买了一个[行李箱]。
+en | suitcase | I bought a new [suitcase].
+ko | 여행 가방, 캐리어 | [캐리어]를 새로 샀어요.
+ja | スーツケース | 新しい[スーツケース]を買いました。
+es | maleta | Me he comprado una [maleta].
+id | koper | Saya baru beli [koper].
+vi | va li | Mình mới mua một cái [va li].
+
+@ zh | 签证 | 여행·교통
+ex | 我的[签证]下来了。
+en | visa | My [visa] came through.
+ko | 비자 | 제 [비자]가 나왔어요.
+ja | ビザ | [ビザ]が下りました。
+es | visado | Ya me han dado el [visado].
+id | visa | [Visa] saya sudah keluar.
+vi | thị thực | Mình có [visa] rồi.
+
+@ zh | 退房 | 여행·교통
+ex | 中午十二点以前要[退房]。
+en | to check out | You must [check out] by noon.
+ko | 체크아웃하다 | 낮 12시 전에 [체크아웃해야] 해요.
+ja | チェックアウトする | 正午までに[チェックアウト]してください。
+es | dejar la habitación | Hay que [dejar la habitación] antes de las doce.
+id | check-out | Harus [check-out] sebelum jam dua belas.
+vi | trả phòng | Phải [trả phòng] trước mười hai giờ.
+
+@ zh | 景点 | 여행·교통
+ex | 北京有很多有名的[景点]。
+en | tourist spot | Beijing has many famous [sights].
+ko | 관광지, 명소 | 베이징에는 유명한 [명소]가 많아요.
+ja | 観光地 | 北京には有名な[観光スポット]がたくさんあります。
+es | lugar turístico | Pekín tiene muchos [sitios turísticos] famosos.
+id | objek wisata | Beijing punya banyak [tempat wisata] terkenal.
+vi | điểm tham quan | Bắc Kinh có nhiều [điểm du lịch] nổi tiếng.
+
+@ zh | 门票 | 여행·교통
+ex | 这个公园不要[门票]。
+en | admission ticket, admission fee | This park has no [admission fee].
+ko | 입장권, 입장료 | 이 공원은 [입장료]가 없어요.
+ja | 入場券, 入場料 | この公園は[入場料]がいりません。
+es | entrada (de recinto) | Este parque no cobra [entrada].
+id | tiket masuk | Taman ini tidak pakai [tiket masuk].
+vi | vé vào cửa | Công viên này không cần [vé vào cửa].
+
+@ zh | 地铁站 | 장소
+ex | [地铁站]离我家很近。
+en | subway station | The [subway station] is near my home.
+ko | 지하철역 | [지하철역]은 우리 집에서 가까워요.
+ja | 地下鉄の駅 | [地下鉄の駅]は家から近いです。
+es | estación de metro | La [estación de metro] está cerca de casa.
+id | stasiun MRT | [Stasiun MRT] dekat dari rumah.
+vi | ga tàu điện ngầm | [Ga tàu điện ngầm] gần nhà mình.
+
+@ zh | 打车 | 여행·교통
+ex | 太晚了，我们[打车]回去吧。
+en | to take a cab | It's late, let's [grab a cab] home.
+ko | 택시를 잡아타다 | 늦었으니 [택시 타고] 가요.
+ja | タクシーを拾う | 遅いから[タクシーを拾って]帰りましょう。
+es | coger un taxi | Es tarde, vamos a [coger un taxi].
+id | naik taksi | Sudah malam, kita [naik taksi] saja.
+vi | bắt taxi | Muộn rồi, mình [bắt taxi] về.
+
+@ zh | 步行 | 여행·교통
+ex | 从这儿[步行]十分钟就到。
+en | to go on foot | It's ten minutes [on foot].
+ko | 도보로 가다 | 여기서 [걸어서] 10분이면 도착해요.
+ja | 徒歩で行く | ここから[歩いて]十分です。
+es | ir a pie | [A pie] son diez minutos.
+id | jalan kaki | [Jalan kaki] sepuluh menit dari sini.
+vi | đi bộ tới | [Đi bộ] mười phút là tới.
+
+@ zh | 堵 | 여행·교통
+ex | 这条路早上很[堵]。
+en | jammed, blocked | This road is [jammed] in the morning.
+ko | 막히다 | 이 길은 아침에 많이 [막혀요].
+ja | 混む, 詰まる | この道は朝とても[混みます]。
+es | atascado | Esta calle está muy [atascada] por la mañana.
+id | tersendat | Jalan ini [padat] kalau pagi.
+vi | kẹt, ùn | Đường này buổi sáng [kẹt] lắm.
+
+@ zh | 头 | 건강
+ex | 我[头]有点晕。
+en | head | My [head] feels a bit dizzy.
+ko | 머리 | [머리]가 좀 어지러워요.
+ja | 頭 | [頭]が少しくらくらします。
+es | cabeza | Tengo la [cabeza] un poco mareada.
+id | kepala | [Kepala] saya agak pusing.
+vi | cái đầu | [Đầu] mình hơi choáng.
+
+@ zh | 鼻子 | 건강
+ex | 他的[鼻子]很高。
+en | nose | He has a high-bridged [nose].
+ko | 코 | 그는 [코]가 높아요.
+ja | 鼻 | 彼は[鼻]が高いです。
+es | nariz | Él tiene la [nariz] muy recta y alta.
+id | hidung | [Hidungnya] mancung.
+vi | mũi | [Mũi] anh ấy cao.
+
+@ zh | 牙 | 건강
+ex | 我的[牙]很疼。
+en | tooth | My [tooth] really hurts.
+ko | 이, 치아 | [이]가 너무 아파요.
+ja | 歯 | [歯]がとても痛いです。
+es | diente, muela | Me duele mucho la [muela].
+id | gigi | [Gigi] saya sakit sekali.
+vi | răng | [Răng] mình đau quá.

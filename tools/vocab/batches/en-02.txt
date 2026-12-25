@@ -1,0 +1,224 @@
+@ en | notice | 감정·생각
+ex | Did you [notice] anything different?
+ko | 알아차리다 | 뭔가 달라진 거 [알아]챘어요?
+ja | 気づく | 何か違うことに[気づき]ましたか。
+zh | 注意到 | 你[注意到]有什么不一样了吗？
+es | notar | ¿[Notaste] algo diferente?
+id | memperhatikan | Apakah kamu [memperhatikan] ada yang berbeda?
+vi | để ý, nhận thấy | Bạn có [để ý] thấy gì khác không?
+
+@ en | realize | 감정·생각
+ex | I didn't [realize] it was so late.
+ko | 깨닫다 | 이렇게 늦었는지 [깨닫지] 못했어요.
+ja | 悟る, はっと気づく | こんなに遅いとは[気づきません]でした。
+zh | 意识到 | 我没[意识到]已经这么晚了。
+es | darse cuenta | No [me di cuenta] de que era tan tarde.
+id | menyadari | Saya tidak [sadar] sudah selarut ini.
+vi | nhận ra | Mình không [nhận ra] là đã muộn thế này.
+
+@ en | expect | 감정·생각
+ex | I didn't [expect] to see you here.
+ko | 예상하다 | 여기서 만날 줄은 [예상 못] 했어요.
+ja | 予想する | ここで会うとは[思って]いませんでした。
+zh | 料到, 预料 | 没[想到]会在这儿见到你。
+es | esperar (algo) | No [esperaba] verte aquí.
+id | menduga | Saya tidak [menduga] bertemu kamu di sini.
+vi | mong đợi, ngờ tới | Mình [không ngờ] gặp bạn ở đây.
+
+@ en | avoid | 감정·생각
+ex | I try to [avoid] rush hour.
+ko | 피하다 | 출퇴근 시간은 [피하려고] 해요.
+ja | 避ける | ラッシュは[避ける]ようにしています。
+zh | 避开, 避免 | 我尽量[避开]高峰期。
+es | evitar | Intento [evitar] la hora punta.
+id | menghindari | Saya berusaha [menghindari] jam sibuk.
+vi | tránh | Mình cố [tránh] giờ cao điểm.
+
+@ en | manage | 감정·생각
+ex | I [managed] to finish on time.
+ko | 해내다, 관리하다 | [겨우] 제시간에 끝냈어요.
+ja | 何とかやり遂げる | [なんとか]時間内に終えました。
+zh | 设法做到 | 我[总算]按时完成了。
+es | lograr | [Logré] terminar a tiempo.
+id | berhasil | Saya [berhasil] selesai tepat waktu.
+vi | xoay xở được, quản lý | Mình [xoay xở] làm xong kịp giờ.
+
+@ en | afford | 쇼핑·돈
+ex | I can't [afford] a new car.
+ko | 살 여유가 있다 | 새 차를 [살 여유가] 없어요.
+ja | 買う余裕がある | 新車を[買う余裕]はありません。
+zh | 买得起 | 我[买不起]新车。
+es | permitirse | No puedo [permitirme] un coche nuevo.
+id | mampu membeli | Saya tidak [mampu membeli] mobil baru.
+vi | đủ tiền mua | Mình không [đủ tiền mua] xe mới.
+
+@ en | save | 쇼핑·돈
+ex | I'm [saving] money for a trip.
+ko | 모으다, 아끼다 | 여행 가려고 돈을 [모으는] 중이에요.
+ja | 貯金する, 節約する | 旅行のためにお金を[貯めて]います。
+zh | 存钱, 节省 | 我在为旅行[存]钱。
+es | ahorrar | Estoy [ahorrando] para un viaje.
+id | menabung | Saya sedang [menabung] untuk jalan-jalan.
+vi | để dành, tiết kiệm | Mình đang [để dành] tiền đi du lịch.
+
+@ en | spend | 쇼핑·돈
+ex | I [spend] too much on coffee.
+ko | (돈·시간을) 쓰다 | 커피에 돈을 너무 많이 [써요].
+ja | 使う, 費やす | コーヒーにお金を[使い]すぎています。
+zh | 花费 | 我在咖啡上[花]钱太多了。
+es | gastar | [Gasto] demasiado en café.
+id | menghabiskan | Saya terlalu banyak [menghabiskan] uang untuk kopi.
+vi | tiêu, dành | Mình [tiêu] quá nhiều tiền cho cà phê.
+
+@ en | earn | 쇼핑·돈
+ex | How much do you [earn] a month?
+ko | 벌다 | 한 달에 얼마 [벌어요]?
+ja | 稼ぐ | 月にいくら[稼いで]いますか。
+zh | 挣钱, 赚 | 你一个月[挣]多少钱？
+es | ganar (dinero) | ¿Cuánto [ganas] al mes?
+id | berpenghasilan | Berapa [penghasilanmu] sebulan?
+vi | kiếm được | Mỗi tháng bạn [kiếm] bao nhiêu?
+
+@ en | expensive | 쇼핑·돈
+ex | This bag is too [expensive].
+ko | 비싼 | 이 가방은 너무 [비싸요].
+ja | 高い(値段) | このかばんは[高]すぎます。
+zh | 贵 | 这个包太[贵]了。
+es | caro | Este bolso es demasiado [caro].
+id | mahal | Tas ini terlalu [mahal].
+vi | đắt | Cái túi này [đắt] quá.
+
+@ en | cheap | 쇼핑·돈
+ex | I found a [cheap] flight.
+ko | 싼 | [싼] 항공권을 찾았어요.
+ja | 安い | [安い]航空券を見つけました。
+zh | 便宜 | 我找到了一张[便宜]的机票。
+es | barato | Encontré un vuelo [barato].
+id | murah | Saya menemukan tiket pesawat [murah].
+vi | rẻ | Mình tìm được vé máy bay [rẻ].
+
+@ en | crowded | 여행·교통
+ex | The subway was really [crowded].
+ko | 붐비는 | 지하철이 정말 [붐볐어요].
+ja | 混んでいる | 地下鉄は本当に[混んで]いました。
+zh | 拥挤 | 地铁里真的很[挤]。
+es | lleno de gente | El metro iba muy [lleno].
+id | padat | Keretanya sangat [padat].
+vi | đông đúc | Tàu điện ngầm [đông] kinh khủng.
+
+@ en | quiet | 감정·생각
+ex | I need a [quiet] place to study.
+ko | 조용한 | 공부할 [조용한] 곳이 필요해요.
+ja | 静かな | 勉強できる[静かな]場所が必要です。
+zh | 安静 | 我需要一个[安静]的地方学习。
+es | tranquilo | Necesito un sitio [tranquilo] para estudiar.
+id | tenang | Saya butuh tempat [tenang] untuk belajar.
+vi | yên tĩnh | Mình cần chỗ [yên tĩnh] để học.
+
+@ en | convenient | 감정·생각
+ex | This app is very [convenient].
+ko | 편리한 | 이 앱은 아주 [편리해요].
+ja | 便利な | このアプリはとても[便利]です。
+zh | 方便 | 这个应用很[方便]。
+es | práctico | Esta aplicación es muy [práctica].
+id | praktis | Aplikasi ini sangat [praktis].
+vi | tiện lợi | Ứng dụng này rất [tiện].
+
+@ en | comfortable | 감정·생각
+ex | These shoes are really [comfortable].
+ko | 편안한 | 이 신발은 정말 [편해요].
+ja | 快適な, 楽な | この靴は本当に[楽]です。
+zh | 舒服 | 这双鞋真的很[舒服]。
+es | cómodo | Estos zapatos son muy [cómodos].
+id | nyaman | Sepatu ini benar-benar [nyaman].
+vi | thoải mái | Đôi giày này [êm] thật.
+
+@ en | exhausted | 감정·생각
+ex | I'm [exhausted] after work.
+ko | 녹초가 된 | 퇴근하고 나면 [녹초]예요.
+ja | くたくたの | 仕事のあとで[くたくた]です。
+zh | 筋疲力尽 | 下班后我[累坏了]。
+es | agotado | Estoy [agotado] después del trabajo.
+id | kelelahan | Saya [kelelahan] setelah kerja.
+vi | kiệt sức | Tan làm xong mình [mệt rã rời].
+
+@ en | nervous | 감정·생각
+ex | I'm [nervous] about the interview.
+ko | 긴장한 | 면접 때문에 [긴장돼요].
+ja | 緊張している | 面接で[緊張して]います。
+zh | 紧张 | 面试让我很[紧张]。
+es | nervioso | Estoy [nervioso] por la entrevista.
+id | gugup | Saya [gugup] soal wawancara itu.
+vi | hồi hộp, lo lắng | Mình [hồi hộp] vì buổi phỏng vấn.
+
+@ en | excited | 감정·생각
+ex | I'm [excited] about the concert.
+ko | 신난, 기대되는 | 콘서트가 너무 [기대돼요].
+ja | わくわくしている | コンサートが楽しみで[わくわく]します。
+zh | 兴奋, 期待 | 我对演唱会很[期待]。
+es | emocionado | Estoy muy [emocionado] por el concierto.
+id | bersemangat | Saya [bersemangat] menunggu konsernya.
+vi | háo hức | Mình rất [háo hức] chờ buổi hòa nhạc.
+
+@ en | disappointed | 감정·생각
+ex | She was [disappointed] with the result.
+ko | 실망한 | 그녀는 결과에 [실망했어요].
+ja | がっかりした | 彼女は結果に[がっかりしました]。
+zh | 失望 | 她对结果很[失望]。
+es | decepcionado | Ella quedó [decepcionada] con el resultado.
+id | kecewa | Dia [kecewa] dengan hasilnya.
+vi | thất vọng | Cô ấy [thất vọng] về kết quả.
+
+@ en | annoyed | 감정·생각
+ex | I was [annoyed] by the noise.
+ko | 짜증 난 | 소음 때문에 [짜증 났어요].
+ja | いらいらした | 騒音に[いらいら]しました。
+zh | 恼火, 烦 | 噪音让我很[烦]。
+es | molesto | Estaba [molesto] por el ruido.
+id | kesal | Saya [kesal] karena berisik.
+vi | bực mình | Mình [bực] vì tiếng ồn.
+
+@ en | embarrassed | 감정·생각
+ex | I felt so [embarrassed].
+ko | 창피한 | 너무 [창피했어요].
+ja | 恥ずかしい | とても[恥ずかしかった]です。
+zh | 尴尬, 难为情 | 我当时太[尴尬]了。
+es | avergonzado | Me sentí muy [avergonzado].
+id | malu | Saya merasa sangat [malu].
+vi | ngượng, xấu hổ | Mình [ngượng] quá.
+
+@ en | proud | 감정·생각
+ex | I'm [proud] of you.
+ko | 자랑스러운 | 당신이 [자랑스러워요].
+ja | 誇りに思う | あなたを[誇りに思います]。
+zh | 自豪, 骄傲 | 我为你感到[骄傲]。
+es | orgulloso | Estoy [orgulloso] de ti.
+id | bangga | Saya [bangga] padamu.
+vi | tự hào | Mình [tự hào] về bạn.
+
+@ en | jealous | 감정·생각
+ex | I'm so [jealous] of your trip.
+ko | 질투하는, 부러운 | 당신 여행이 정말 [부러워요].
+ja | うらやましい | あなたの旅行が本当に[うらやましい]です。
+zh | 羡慕, 嫉妒 | 我好[羡慕]你的旅行。
+es | envidioso, celoso | ¡Qué [envidia] me da tu viaje!
+id | iri | Saya [iri] sekali dengan liburanmu.
+vi | ghen tị | Mình [ghen tị] với chuyến đi của bạn đấy.
+
+@ en | lonely | 감정·생각
+ex | I felt [lonely] in a new city.
+ko | 외로운 | 새 도시에서 [외로웠어요].
+ja | 寂しい | 新しい街で[寂しかった]です。
+zh | 孤独, 寂寞 | 在新城市里我很[孤单]。
+es | solo, solitario | Me sentí [solo] en una ciudad nueva.
+id | kesepian | Saya [kesepian] di kota baru.
+vi | cô đơn | Ở thành phố mới mình thấy [cô đơn].
+
+@ en | grateful | 감정·생각
+ex | I'm [grateful] for your help.
+ko | 감사하는 | 도와주셔서 [감사해요].
+ja | 感謝している | 手伝っていただいて[感謝して]います。
+zh | 感激 | 很[感激]你的帮助。
+es | agradecido | Estoy [agradecido] por tu ayuda.
+id | bersyukur | Saya [bersyukur] atas bantuanmu.
+vi | biết ơn | Mình [biết ơn] vì bạn đã giúp.

@@ -1,0 +1,224 @@
+@ es-delea | aprender | 회사·공부
+ex | Quiero [aprender] a cocinar.
+en | to learn | I want to [learn] to cook.
+ko | 배우다 | 요리를 [배우고] 싶어요.
+ja | 習う | 料理を[習いたい]です。
+zh | 学会 | 我想[学]做饭。
+id | mempelajari | Saya ingin [belajar] memasak.
+vi | học hỏi | Mình muốn [học] nấu ăn.
+
+@ es-delea | leer | 취미·일
+ex | Me gusta [leer] antes de dormir.
+en | to read | I like to [read] before bed.
+ko | 읽다 | 자기 전에 [읽는] 걸 좋아해요.
+ja | 読む | 寝る前に[読む]のが好きです。
+zh | 阅读 | 我喜欢睡前[看书]。
+id | membaca | Saya suka [membaca] sebelum tidur.
+vi | đọc | Mình thích [đọc] trước khi ngủ.
+
+@ es-delea | desayunar | 음식
+ex | [Desayuno] a las siete.
+en | to have breakfast | I [have breakfast] at seven.
+ko | 아침을 먹다 | 일곱 시에 [아침을 먹어요].
+ja | 朝食をとる | 七時に[朝ご飯を食べます]。
+zh | 吃早饭 | 我七点[吃早饭]。
+id | sarapan pagi | Saya [sarapan] jam tujuh.
+vi | ăn sáng | Mình [ăn sáng] lúc bảy giờ.
+
+@ es-delea | cenar | 음식
+ex | ¿Quieres [cenar] conmigo?
+en | to have dinner | Do you want to [have dinner] with me?
+ko | 저녁을 먹다 | 저랑 [저녁 먹을래요]?
+ja | 夕食をとる | 一緒に[夕食を食べませんか]。
+zh | 吃晚饭 | 你想和我一起[吃晚饭]吗？
+id | bersantap malam | Mau [makan malam] dengan saya?
+vi | ăn tối | Bạn muốn [ăn tối] với mình không?
+
+@ es-delea | levantarse | 일상·약속
+ex | Me [levanto] a las seis.
+en | to get up | I [get up] at six.
+ko | 일어나다 | 여섯 시에 [일어나요].
+ja | 起きる | 六時に[起きます]。
+zh | 起床 | 我六点[起床]。
+id | bangun dari tempat tidur | Saya [bangun] jam enam.
+vi | ngủ dậy | Mình [dậy] lúc sáu giờ.
+
+@ es-delea | acostarse | 일상·약속
+ex | Hoy me [acuesto] temprano.
+en | to go to bed | I'm [going to bed] early today.
+ko | 잠자리에 들다 | 오늘은 일찍 [잘 거예요].
+ja | 床に就く | 今日は早く[寝ます]。
+zh | 上床睡觉 | 我今天早点[睡]。
+id | pergi tidur | Hari ini saya [tidur] lebih awal.
+vi | đi ngủ | Hôm nay mình [đi ngủ] sớm.
+
+@ es-delea | despertarse | 일상·약속
+ex | Siempre me [despierto] a la misma hora.
+en | to wake up | I always [wake up] at the same time.
+ko | 잠에서 깨다 | 늘 같은 시간에 [깨요].
+ja | 目が覚める | いつも同じ時間に[目が覚めます]。
+zh | 醒来 | 我总是同一时间[醒]。
+id | terbangun | Saya selalu [terbangun] di jam yang sama.
+vi | tỉnh giấc | Mình lúc nào cũng [thức giấc] cùng một giờ.
+
+@ es-delea | ducharse | 건강
+ex | Me [ducho] después de correr.
+en | to take a shower | I [shower] after running.
+ko | 샤워하다 | 달리고 나서 [샤워해요].
+ja | シャワーを浴びる | 走った後で[シャワーを浴びます]。
+zh | 洗澡 | 我跑完步[洗澡]。
+id | mandi | Saya [mandi] setelah lari.
+vi | tắm | Mình [tắm] sau khi chạy.
+
+@ es-delea | pagar | 쇼핑·돈
+ex | ¿Puedo [pagar] con tarjeta?
+en | to pay | Can I [pay] by card?
+ko | 계산하다, 내다 | 카드로 [계산해도] 돼요?
+ja | 払う | カードで[払えます]か。
+zh | 付钱 | 可以刷卡[付]吗？
+id | membayar | Bisa [bayar] pakai kartu?
+vi | trả tiền | Mình [trả] bằng thẻ được không?
+
+@ es-delea | costar | 쇼핑·돈
+ex | ¿Cuánto [cuesta] este libro?
+en | to cost | How much does this book [cost]?
+ko | (값이) 들다 | 이 책은 [얼마예요]?
+ja | （費用が）かかる | この本は[いくらします]か。
+zh | 花费，价钱是 | 这本书多少[钱]？
+id | berharga | Berapa [harga] buku ini?
+vi | có giá | Quyển sách này [giá] bao nhiêu?
+
+@ es-delea | conocer | 사람
+ex | Quiero [conocer] a tus padres.
+en | to meet, to get to know | I want to [meet] your parents.
+ko | 만나서 알게 되다 | 당신 부모님을 [뵙고] 싶어요.
+ja | 知り合う | ご両親に[会ってみたい]です。
+zh | 认识 | 我想[认识]一下你父母。
+id | mengenal | Saya ingin [berkenalan] dengan orang tuamu.
+vi | làm quen | Mình muốn [gặp] bố mẹ bạn.
+
+@ es-delea | venir | 일상·약속
+ex | ¿Puedes [venir] mañana?
+en | to come | Can you [come] tomorrow?
+ko | 오다 | 내일 [올] 수 있어요?
+ja | 来る | 明日[来られます]か。
+zh | 来 | 你明天能[来]吗？
+id | datang | Besok kamu bisa [datang]?
+vi | đến | Mai bạn [đến] được không?
+
+@ es-delea | volver | 일상·약속
+ex | [Vuelvo] a casa a las nueve.
+en | to return | I [get back] home at nine.
+ko | 돌아오다 | 아홉 시에 집에 [돌아와요].
+ja | 帰る | 九時に家に[帰ります]。
+zh | 回来 | 我九点[回]家。
+id | pulang | Saya [pulang] jam sembilan.
+vi | trở về | Mình [về] nhà lúc chín giờ.
+
+@ es-delea | ir | 기본 동사·형용사
+ex | Quiero [ir] a la playa.
+en | to go | I want to [go] to the beach.
+ko | 가다 | 바닷가에 [가고] 싶어요.
+ja | 行く | 浜辺に[行きたい]です。
+zh | 去 | 我想[去]海边。
+id | pergi | Saya ingin [pergi] ke pantai.
+vi | đi | Mình muốn [đi] biển.
+
+@ es-delea | ver | 기본 동사·형용사
+ex | No puedo [ver] sin gafas.
+en | to see | I can't [see] without glasses.
+ko | 보다 | 안경 없이는 [못 봐요].
+ja | 見える | 眼鏡がないと[見えません]。
+zh | 看见 | 我不戴眼镜[看]不清。
+id | melihat | Saya tidak bisa [melihat] tanpa kacamata.
+vi | nhìn thấy | Không đeo kính mình không [thấy] gì.
+
+@ es-delea | mirar | 기본 동사·형용사
+ex | [Mira] esta foto.
+en | to look at | [Look at] this photo.
+ko | 쳐다보다 | 이 사진 좀 [보세요].
+ja | 眺める、見る | この写真を[見て]ください。
+zh | 瞧，观看 | 你[瞧]这张照片。
+id | memandang | [Lihat] foto ini.
+vi | ngắm, nhìn | [Nhìn] tấm ảnh này đi.
+
+@ es-delea | oír | 기본 동사·형용사
+ex | No puedo [oír] nada.
+en | to hear | I can't [hear] anything.
+ko | 들리다 | 아무것도 안 [들려요].
+ja | 聞こえる | 何も[聞こえません]。
+zh | 听见 | 我什么都[听]不见。
+id | mendengar | Saya tidak bisa [dengar] apa-apa.
+vi | nghe thấy | Mình không [nghe] thấy gì.
+
+@ es-delea | decir | 일상·약속
+ex | ¿Me puedes [decir] la hora?
+en | to say, to tell | Can you [tell] me the time?
+ko | 말해 주다 | 지금 몇 시인지 [말해] 줄래요?
+ja | 言う | 時間を[教えて]くれますか。
+zh | 告诉 | 你能[告诉]我几点了吗？
+id | mengatakan | Bisa [beri tahu] saya jam berapa?
+vi | nói cho biết | Bạn [cho] mình biết mấy giờ được không?
+
+@ es-delea | poder | 기본 동사·형용사
+ex | Hoy no [puedo] salir.
+en | can, to be able to | I [can't] go out today.
+ko | 할 수 있다 | 오늘은 [못] 나가요.
+ja | できる | 今日は[出られません]。
+zh | 能够 | 我今天不[能]出门。
+id | bisa | Hari ini saya tidak [bisa] keluar.
+vi | có thể | Hôm nay mình không [thể] ra ngoài.
+
+@ es-delea | tener | 기본 동사·형용사
+ex | [Tengo] dos gatos.
+en | to have | I [have] two cats.
+ko | 가지고 있다 | 저는 고양이를 두 마리 [키워요].
+ja | 持っている | 猫を二匹[飼っています]。
+zh | 有 | 我[有]两只猫。
+id | mempunyai | Saya [punya] dua kucing.
+vi | có | Mình [có] hai con mèo.
+
+@ es-delea | gustar | 감정·생각
+ex | Me [gusta] mucho el chocolate.
+en | to like (to be pleasing) | I really [like] chocolate.
+ko | 마음에 들다, 좋아하다 | 저는 초콜릿을 정말 [좋아해요].
+ja | 好きだ | チョコレートが大[好きです]。
+zh | 喜欢 | 我很[喜欢]巧克力。
+id | menyukai | Saya [suka] sekali cokelat.
+vi | thích | Mình rất [thích] sô cô la.
+
+@ es-delea | preferir | 감정·생각
+ex | [Prefiero] el té al café.
+en | to prefer | I [prefer] tea to coffee.
+ko | 더 좋아하다 | 커피보다 차를 [더 좋아해요].
+ja | 〜のほうを好む | コーヒーよりお茶の[ほうが好きです]。
+zh | 更喜欢 | 比起咖啡，我[更喜欢]茶。
+id | lebih suka | Saya [lebih suka] teh daripada kopi.
+vi | thích hơn | Mình [thích trà hơn] cà phê.
+
+@ es-delea | visitar | 여행·교통
+ex | Vamos a [visitar] a la abuela.
+en | to visit | We're going to [visit] grandma.
+ko | 방문하다 | 할머니를 [뵈러] 갈 거예요.
+ja | 訪ねる | おばあちゃんを[訪ねます]。
+zh | 看望 | 我们去[看望]奶奶。
+id | mengunjungi | Kami akan [mengunjungi] nenek.
+vi | thăm | Chúng mình đi [thăm] bà.
+
+@ es-delea | nadar | 취미·일
+ex | No sé [nadar] muy bien.
+en | to swim | I can't [swim] very well.
+ko | 수영하다 | 저는 [수영을] 잘 못해요.
+ja | 泳ぐ | あまりうまく[泳げません]。
+zh | 游水 | 我[游]得不太好。
+id | berenang | Saya tidak pandai [berenang].
+vi | bơi | Mình [bơi] không giỏi lắm.
+
+@ es-delea | reservar | 여행·교통
+ex | Quiero [reservar] una habitación.
+en | to book, to reserve | I'd like to [book] a room.
+ko | 예약하다 | 방을 [예약하고] 싶어요.
+ja | 予約する | 部屋を[予約したい]です。
+zh | 预订 | 我想[订]一个房间。
+id | memesan | Saya ingin [memesan] kamar.
+vi | đặt trước | Mình muốn [đặt] phòng.

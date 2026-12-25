@@ -1,0 +1,224 @@
+@ zh | 没问题 | 자주 쓰는 표현
+ex | [没问题]，交给我吧。
+en | no problem | [No problem], leave it to me.
+ko | 문제없다 | [문제없어요]. 저한테 맡겨요.
+ja | 問題ない | [問題ない]です、任せてください。
+es | sin problema | [Sin problema], déjamelo a mí.
+id | tidak masalah | [Tidak masalah], serahkan pada saya.
+vi | không vấn đề gì | [Không vấn đề], cứ giao cho mình.
+
+@ zh | 无所谓 | 자주 쓰는 표현
+ex | 去哪儿我都[无所谓]。
+en | not to mind | I [don't mind] where we go.
+ko | 상관없다 | 어디를 가든 [상관없어요].
+ja | どうでもいい, 構わない | どこへ行くかは[どちらでも構いません]。
+es | dar igual | Adonde vayamos me [da igual].
+id | tidak ambil pusing | Mau ke mana saja saya [tidak ambil pusing].
+vi | không quan trọng | Đi đâu với mình cũng [không quan trọng].
+
+@ zh | 算了 | 자주 쓰는 표현
+ex | [算了]，我们下次再去吧。
+en | forget it | [Never mind], let's go another time.
+ko | 됐다, 그만두자 | [됐어요], 다음에 가요.
+ja | もういい, やめておく | [やめておこう]、また今度行きましょう。
+es | déjalo | [Déjalo], vamos otro día.
+id | sudahlah | [Sudahlah], lain kali saja kita pergi.
+vi | thôi bỏ đi | [Thôi], để lần sau đi.
+
+@ zh | 好久不见 | 자주 쓰는 표현
+ex | [好久不见]，你还好吗？
+en | long time no see | [Long time no see], how are you?
+ko | 오랜만이다 | [오랜만이에요]. 잘 지냈어요?
+ja | 久しぶり | [お久しぶり]です、お元気ですか。
+es | cuánto tiempo | ¡[Cuánto tiempo]! ¿Qué tal?
+id | lama tidak jumpa | [Lama tidak jumpa], apa kabar?
+vi | lâu quá không gặp | [Lâu rồi không gặp], bạn khỏe không?
+
+@ zh | 干杯 | 자주 쓰는 표현
+ex | 为我们的友谊[干杯]！
+en | cheers | [Cheers] to our friendship!
+ko | 건배하다 | 우리의 우정을 위해 [건배]!
+ja | 乾杯 | 私たちの友情に[乾杯]！
+es | brindar | ¡[Brindemos] por nuestra amistad!
+id | bersulang | [Bersulang] untuk persahabatan kita!
+vi | cạn ly | [Cạn ly] vì tình bạn của chúng ta!
+
+@ zh | 礼貌 | 사람
+ex | 这个孩子很有[礼貌]。
+en | manners, politeness | This child has good [manners].
+ko | 예의 | 이 아이는 [예의]가 발라요.
+ja | 礼儀 | この子は[礼儀]正しいです。
+es | educación, modales | Este niño tiene muy buenos [modales].
+id | sopan santun | Anak ini sangat [sopan].
+vi | lễ phép | Đứa bé này rất [lễ phép].
+
+@ zh | 小偷 | 사람
+ex | 出门旅行要小心[小偷]。
+en | thief | Watch out for [thieves] when traveling.
+ko | 도둑, 소매치기 | 여행할 때는 [소매치기]를 조심하세요.
+ja | 泥棒, すり | 旅行中は[すり]に気をつけてください。
+es | ladrón | De viaje, cuidado con los [ladrones].
+id | pencuri | Saat jalan-jalan hati-hati [pencuri].
+vi | kẻ trộm | Đi du lịch coi chừng [kẻ trộm].
+
+@ zh | 雨衣 | 날씨·건강
+ex | 骑车记得穿[雨衣]。
+en | raincoat | Wear a [raincoat] when cycling.
+ko | 비옷 | 자전거 탈 때는 [비옷] 입는 거 잊지 마요.
+ja | レインコート | 自転車では[レインコート]を着てくださいね。
+es | chubasquero | En bici, ponte el [chubasquero].
+id | jas hujan | Naik sepeda jangan lupa pakai [jas hujan].
+vi | áo mưa | Đi xe nhớ mặc [áo mưa].
+
+@ zh | 拖鞋 | 일상·약속
+ex | 进门请换[拖鞋]。
+en | slippers | Please change into [slippers] inside.
+ko | 슬리퍼 | 들어오면 [슬리퍼]로 갈아 신으세요.
+ja | スリッパ | 中では[スリッパ]に履き替えてください。
+es | zapatillas de casa | Al entrar, ponte las [zapatillas].
+id | sandal rumah | Masuk rumah, ganti pakai [sandal].
+vi | dép lê | Vào nhà thì thay [dép] nhé.
+
+@ zh | 睡衣 | 쇼핑·돈
+ex | 她还穿着[睡衣]呢。
+en | pajamas | She's still in her [pajamas].
+ko | 잠옷 | 그녀는 아직 [잠옷] 차림이에요.
+ja | パジャマ | 彼女はまだ[パジャマ]のままです。
+es | pijama | Ella todavía está en [pijama].
+id | piyama | Dia masih pakai [piyama].
+vi | đồ ngủ | Cô ấy vẫn đang mặc [đồ ngủ].
+
+@ zh | 外套 | 쇼핑·돈
+ex | 外面冷，穿件[外套]吧。
+en | jacket, coat | It's cold, put on a [jacket].
+ko | 겉옷 | 밖이 추우니까 [겉옷] 입어요.
+ja | 上着 | 外は寒いから[上着]を着てください。
+es | chaqueta | Hace frío, ponte una [chaqueta].
+id | jaket | Di luar dingin, pakai [jaket].
+vi | áo khoác ngoài | Ngoài trời lạnh, mặc [áo khoác] vào.
+
+@ zh | 毛衣 | 쇼핑·돈
+ex | 这件[毛衣]很暖。
+en | sweater | This [sweater] is very warm.
+ko | 스웨터 | 이 [스웨터]는 정말 따뜻해요.
+ja | セーター | この[セーター]はとても暖かいです。
+es | jersey | Este [jersey] abriga mucho.
+id | sweter | [Sweter] ini hangat sekali.
+vi | áo len | Cái [áo len] này ấm lắm.
+
+@ zh | 牛仔裤 | 쇼핑·돈
+ex | 我周末常穿[牛仔裤]。
+en | jeans | I often wear [jeans] on weekends.
+ko | 청바지 | 주말에는 [청바지]를 자주 입어요.
+ja | ジーンズ | 週末はよく[ジーンズ]をはきます。
+es | vaqueros | Los findes suelo llevar [vaqueros].
+id | celana jin | Akhir pekan saya sering pakai [jins].
+vi | quần bò | Cuối tuần mình hay mặc [quần bò].
+
+@ zh | 裙子 | 쇼핑·돈
+ex | 这条红[裙子]很适合你。
+en | skirt, dress | That red [skirt] suits you.
+ko | 치마 | 그 빨간 [치마] 잘 어울려요.
+ja | スカート | その赤い[スカート]、似合います。
+es | falda | Esa [falda] roja te sienta muy bien.
+id | rok | [Rok] merah itu cocok buatmu.
+vi | váy | Cái [váy] đỏ này hợp với bạn.
+
+@ zh | 袜子 | 쇼핑·돈
+ex | 我的[袜子]破了一个洞。
+en | socks | My [sock] has a hole.
+ko | 양말 | 제 [양말]에 구멍이 났어요.
+ja | 靴下 | [靴下]に穴があきました。
+es | calcetín | Tengo un agujero en el [calcetín].
+id | kaus kaki | [Kaus kaki] saya bolong.
+vi | tất, vớ | [Tất] mình bị thủng một lỗ.
+
+@ zh | 鞋子 | 쇼핑·돈
+ex | 请把[鞋子]放在门口。
+en | shoes | Please leave your [shoes] by the door.
+ko | 신발 | [신발]은 문 앞에 두세요.
+ja | 靴 | [靴]は玄関に置いてください。
+es | zapatos | Deja los [zapatos] en la entrada.
+id | sepatu | Taruh [sepatunya] di depan pintu.
+vi | giày dép | Để [giày] ở cửa nhé.
+
+@ zh | 手套 | 쇼핑·돈
+ex | 冬天骑车要戴[手套]。
+en | gloves | Wear [gloves] when cycling in winter.
+ko | 장갑 | 겨울에 자전거를 탈 때는 [장갑]을 껴요.
+ja | 手袋 | 冬の自転車には[手袋]が必要です。
+es | guantes | En invierno, en bici, ponte [guantes].
+id | sarung tangan | Naik sepeda saat dingin pakai [sarung tangan].
+vi | găng tay | Mùa đông đi xe phải đeo [găng tay].
+
+@ zh | 围巾 | 쇼핑·돈
+ex | 这条[围巾]是我自己织的。
+en | scarf | I knitted this [scarf] myself.
+ko | 목도리 | 이 [목도리]는 제가 직접 떴어요.
+ja | マフラー | この[マフラー]は自分で編みました。
+es | bufanda | Esta [bufanda] la he tejido yo.
+id | syal | [Syal] ini saya rajut sendiri.
+vi | khăn quàng cổ | Cái [khăn quàng] này mình tự đan.
+
+@ zh | 口罩 | 건강
+ex | 感冒了就戴上[口罩]吧。
+en | face mask | Wear a [mask] if you have a cold.
+ko | 마스크 | 감기에 걸렸으면 [마스크]를 써요.
+ja | マスク | 風邪なら[マスク]をしてくださいね。
+es | mascarilla | Si estás resfriado, ponte [mascarilla].
+id | masker | Kalau pilek, pakai [masker].
+vi | khẩu trang | Bị cảm thì đeo [khẩu trang] vào.
+
+@ zh | 书包 | 회사·공부
+ex | 他的[书包]很重。
+en | schoolbag, backpack | His [schoolbag] is very heavy.
+ko | 책가방 | 그의 [책가방]은 아주 무거워요.
+ja | 通学かばん | 彼の[通学かばん]はとても重いです。
+es | mochila | Su [mochila] pesa muchísimo.
+id | tas sekolah | [Tas sekolahnya] berat sekali.
+vi | cặp sách | [Cặp sách] của em ấy nặng lắm.
+
+@ zh | 本子 | 회사·공부
+ex | 请把答案写在[本子]上。
+en | exercise book | Write the answers in your [exercise book].
+ko | 노트 | 답은 [노트]에 쓰세요.
+ja | 帳面, ノート | 答えは[ノート]に書いてください。
+es | libreta | Escriban las respuestas en la [libreta].
+id | buku tulis | Tulis jawabannya di [buku tulis].
+vi | quyển vở | Viết đáp án vào [vở] nhé.
+
+@ zh | 剪刀 | 일상·약속
+ex | 家里的[剪刀]在哪儿？
+en | scissors | Where are the [scissors]?
+ko | 가위 | 집에 있는 [가위]는 어디 있어요?
+ja | はさみ | 家の[はさみ]はどこですか。
+es | tijeras | ¿Dónde están las [tijeras]?
+id | gunting | [Gunting] di rumah ada di mana?
+vi | cái kéo | Cái [kéo] ở nhà đâu rồi?
+
+@ zh | 橡皮 | 회사·공부
+ex | 借我用一下你的[橡皮]。
+en | eraser | Let me borrow your [eraser].
+ko | 지우개 | [지우개] 좀 빌려줘요.
+ja | 消しゴム | [消しゴム]を貸してください。
+es | goma de borrar | Déjame tu [goma].
+id | penghapus | Pinjam [penghapusmu] sebentar.
+vi | cục tẩy | Cho mình mượn [cục tẩy].
+
+@ zh | 电池 | 일상·약속
+ex | 遥控器该换[电池]了。
+en | battery | The remote needs new [batteries].
+ko | 건전지, 배터리 | 리모컨 [건전지]를 갈아야 해요.
+ja | 電池 | リモコンの[電池]を替えないといけません。
+es | pila | Hay que cambiar las [pilas] del mando.
+id | baterai | [Baterai] remot harus diganti.
+vi | cục pin | Điều khiển phải thay [pin] rồi.
+
+@ zh | 天气预报 | 날씨·건강
+ex | [天气预报]说明天下雪。
+en | weather forecast | The [forecast] says snow tomorrow.
+ko | 일기 예보 | [일기 예보]에서 내일 눈이 온대요.
+ja | 天気予報 | [天気予報]によると明日は雪です。
+es | pronóstico del tiempo | El [pronóstico] dice que mañana nieva.
+id | prakiraan cuaca | [Prakiraan cuaca] bilang besok bersalju.
+vi | dự báo thời tiết | [Dự báo thời tiết] bảo mai có tuyết.

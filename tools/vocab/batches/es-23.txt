@@ -1,0 +1,224 @@
+@ es-deleb | discutir | 감정·생각
+ex | No quiero [discutir] contigo.
+en | to argue | I don't want to [argue] with you.
+ko | 말다툼하다 | 너랑 [다투고] 싶지 않아요.
+ja | 口論する | あなたと[言い争いたく]ありません。
+zh | 争吵 | 我不想和你[吵]。
+id | bertengkar | Saya tidak mau [bertengkar] denganmu.
+vi | cãi nhau | Mình không muốn [cãi] với bạn.
+
+@ es-deleb | quejarse | 감정·생각
+ex | Siempre [se queja] del trabajo.
+en | to complain | He always [complains] about work.
+ko | 불평하다 | 그는 늘 일에 대해 [불평해요].
+ja | 不満を言う | 彼はいつも仕事の[愚痴を言っています]。
+zh | 抱怨 | 他总是[抱怨]工作。
+id | mengeluh | Dia selalu [mengeluh] soal kerjaan.
+vi | phàn nàn | Anh ấy lúc nào cũng [than phiền] về công việc.
+
+@ es-deleb | disculparse | 일상·약속
+ex | Deberías [disculparte] con ella.
+en | to apologize | You should [apologize] to her.
+ko | 사과하다 | 그녀에게 [사과하는] 게 좋겠어요.
+ja | 謝る | 彼女に[謝った]ほうがいいです。
+zh | 道歉 | 你应该向她[道歉]。
+id | meminta maaf | Kamu sebaiknya [minta maaf] padanya.
+vi | xin lỗi | Bạn nên [xin lỗi] cô ấy.
+
+@ es-deleb | agradecer | 일상·약속
+ex | Quiero [agradecer] su ayuda.
+en | to thank, to be grateful for | I want to [thank] you for your help.
+ko | 감사하다 | 도와주셔서 [감사드리고] 싶어요.
+ja | 感謝する | ご協力に[感謝したい]です。
+zh | 感谢 | 我想[感谢]您的帮助。
+id | berterima kasih | Saya ingin [berterima kasih] atas bantuan Anda.
+vi | cảm ơn | Tôi muốn [cảm ơn] sự giúp đỡ của anh.
+
+@ es-deleb | felicitar | 일상·약속
+ex | Te llamo para [felicitarte].
+en | to congratulate | I'm calling to [congratulate you].
+ko | 축하하다 | [축하해] 주려고 전화했어요.
+ja | 祝う | [お祝いを言い]たくて電話しました。
+zh | 祝贺 | 我打电话来[祝贺你]。
+id | memberi selamat | Saya telepon untuk [memberi selamat].
+vi | chúc mừng | Mình gọi để [chúc mừng] bạn.
+
+@ es-deleb | echar de menos | 감정·생각
+ex | Voy a [echar de menos] esta ciudad.
+en | to miss | I'm going to [miss] this city.
+ko | 그리워하다 | 이 도시가 [그리울] 거예요.
+ja | 恋しく思う | この町が[恋しくなる]でしょう。
+zh | 想念 | 我会[想念]这座城市的。
+id | merindukan | Saya akan [merindukan] kota ini.
+vi | nhớ nhung | Mình sẽ [nhớ] thành phố này lắm.
+
+@ es-deleb | darse cuenta | 감정·생각
+ex | No quiero [darme cuenta] demasiado tarde.
+en | to realize, to notice | I don't want to [realize] it too late.
+ko | 깨닫다, 알아차리다 | 너무 늦게 [깨닫고] 싶지 않아요.
+ja | 気づく | [気づく]のが遅すぎるのは嫌です。
+zh | 意识到 | 我不想太晚才[意识到]。
+id | menyadari | Saya tidak mau terlambat [sadar].
+vi | nhận ra | Mình không muốn [nhận ra] quá muộn.
+
+@ es-deleb | acordarse | 감정·생각
+ex | No consigo [acordarme] de su nombre.
+en | to recall | I can't [remember] his name.
+ko | 생각나다, 떠올리다 | 그 사람 이름이 [생각] 안 나요.
+ja | 思い出す | 彼の名前が[思い出せません]。
+zh | 想起 | 我怎么也[想不起]他的名字。
+id | teringat | Saya tidak bisa [ingat] namanya.
+vi | nhớ ra | Mình không [nhớ ra] tên anh ấy.
+
+@ es-deleb | arrepentirse | 감정·생각
+ex | No te vas a [arrepentir].
+en | to regret | You won't [regret] it.
+ko | 후회하다 | [후회하지] 않을 거예요.
+ja | 後悔する | [後悔]はしませんよ。
+zh | 后悔 | 你不会[后悔]的。
+id | menyesal | Kamu tidak akan [menyesal].
+vi | hối hận | Bạn sẽ không [hối hận] đâu.
+
+@ es-deleb | atreverse | 감정·생각
+ex | No me [atrevo] a preguntar.
+en | to dare | I don't [dare] to ask.
+ko | 감히 …하다, 용기를 내다 | 물어볼 [엄두가] 안 나요.
+ja | 思い切ってする | 聞く[勇気]がありません。
+zh | 敢于 | 我不[敢]问。
+id | berani | Saya tidak [berani] bertanya.
+vi | dám | Mình không [dám] hỏi.
+
+@ es-deleb | soportar | 감정·생각
+ex | No puedo [soportar] este ruido.
+en | to stand, to bear | I can't [stand] this noise.
+ko | 견디다, 참다 | 이 소음은 [못 견디겠어요].
+ja | 耐える | この騒音には[耐えられません]。
+zh | 忍受 | 我[受不了]这噪音。
+id | tahan | Saya tidak [tahan] bising begini.
+vi | chịu đựng | Mình không [chịu] nổi tiếng ồn này.
+
+@ es-deleb | apoyar | 감정·생각
+ex | Mi familia me va a [apoyar].
+en | to support | My family will [support] me.
+ko | 응원하다, 지지하다 | 가족이 저를 [응원해] 줄 거예요.
+ja | 支える | 家族が私を[支えて]くれます。
+zh | 支持 | 家人会[支持]我的。
+id | mendukung | Keluarga saya akan [mendukung] saya.
+vi | ủng hộ | Gia đình sẽ [ủng hộ] mình.
+
+@ es-deleb | confiar | 감정·생각
+ex | Puedes [confiar] en mí.
+en | to trust | You can [trust] me.
+ko | 믿고 맡기다 | 저를 [믿어도] 돼요.
+ja | 頼る、信用する | 私を[信用して]いいですよ。
+zh | 信赖 | 你可以[相信]我。
+id | mengandalkan | Kamu bisa [percaya] pada saya.
+vi | tin cậy | Bạn có thể [tin] ở mình.
+
+@ es-deleb | dudar | 감정·생각
+ex | Si tienes una pregunta, no [dudes] en llamar.
+en | to hesitate, to doubt | If you have a question, don't [hesitate] to call.
+ko | 망설이다, 의심하다 | 궁금하면 [망설이지] 말고 전화하세요.
+ja | ためらう、疑う | 質問があれば[遠慮]なく電話してください。
+zh | 犹豫，怀疑 | 有问题就打电话，别[犹豫]。
+id | ragu | Kalau ada pertanyaan, jangan [ragu] menelepon.
+vi | ngần ngại | Có gì thắc mắc đừng [ngại] gọi nhé.
+
+@ es-deleb | suponer | 감정·생각
+ex | [Supongo] que ya lo sabes.
+en | to suppose | I [suppose] you already know.
+ko | 짐작하다, 추측하다 | 이미 알고 있을 [거라고 생각해요].
+ja | 推測する | もう知っていると[思います]が。
+zh | 猜想 | 我[猜]你已经知道了。
+id | menduga | Saya [kira] kamu sudah tahu.
+vi | cho rằng, đoán | Mình [đoán] là bạn biết rồi.
+
+@ es-deleb | imaginar | 감정·생각
+ex | No me puedo [imaginar] la vida sin música.
+en | to imagine | I can't [imagine] life without music.
+ko | 상상하다 | 음악 없는 삶은 [상상할] 수 없어요.
+ja | 想像する | 音楽のない生活は[想像できません]。
+zh | 想象 | 我无法[想象]没有音乐的生活。
+id | membayangkan | Saya tidak bisa [membayangkan] hidup tanpa musik.
+vi | tưởng tượng | Mình không [tưởng tượng] nổi cuộc sống không có nhạc.
+
+@ es-deleb | merecer | 감정·생각
+ex | Te vas a [merecer] un buen descanso.
+en | to deserve | You're going to [deserve] a good rest.
+ko | …할 자격이 있다 | 당신은 푹 쉴 [자격이 있어요].
+ja | 値する | ゆっくり休む[資格があります]。
+zh | 值得，应得 | 你[该]好好休息一下。
+id | pantas mendapat | Kamu [pantas] istirahat dengan baik.
+vi | xứng đáng | Bạn [xứng đáng] được nghỉ ngơi.
+
+@ es-deleb | tratar | 자주 쓰는 표현
+ex | Voy a [tratar] de llegar antes.
+en | to try to | I'll [try] to get there earlier.
+ko | 애쓰다, …하려고 하다 | 더 일찍 가도록 [해 볼게요].
+ja | 努める | 早めに着くように[します]。
+zh | 争取，设法 | 我[尽量]早点到。
+id | berupaya | Saya akan [usahakan] datang lebih awal.
+vi | cố gắng | Mình sẽ [cố] đến sớm hơn.
+
+@ es-deleb | tardar | 시간·약속
+ex | No voy a [tardar] mucho.
+en | to take (time), to be long | I won't [be] long.
+ko | (시간이) 걸리다 | 오래 안 [걸릴] 거예요.
+ja | 時間がかかる | そんなに[かかりません]。
+zh | 耽搁，花时间 | 我不会[耽搁]太久。
+id | memakan waktu | Saya tidak akan [lama].
+vi | mất thời gian | Mình không [mất] lâu đâu.
+
+@ es-deleb | durar | 시간·약속
+ex | La película va a [durar] dos horas.
+en | to last | The movie will [last] two hours.
+ko | 지속되다 | 영화는 두 시간 [동안 해요].
+ja | 続く | 映画は二時間[あります]。
+zh | 持续 | 电影要[放]两个小时。
+id | berlangsung | Filmnya akan [berlangsung] dua jam.
+vi | kéo dài | Phim [dài] hai tiếng.
+
+@ es-deleb | averiguar | 회사·공부
+ex | Tengo que [averiguar] el horario.
+en | to find out | I have to [find out] the schedule.
+ko | 알아보다 | 시간표를 [알아봐야] 해요.
+ja | 調べる | 時間を[調べなければ]なりません。
+zh | 打听，查明 | 我得[打听]一下时间。
+id | mencari tahu | Saya harus [cari tahu] jadwalnya.
+vi | tìm hiểu | Mình phải [tìm hiểu] giờ giấc.
+
+@ es-deleb | desarrollar | 회사·공부
+ex | Quieren [desarrollar] una aplicación.
+en | to develop | They want to [develop] an app.
+ko | 개발하다 | 그들은 앱을 [개발하려고] 해요.
+ja | 開発する | 彼らはアプリを[開発したい]そうです。
+zh | 开发 | 他们想[开发]一个应用。
+id | mengembangkan | Mereka ingin [mengembangkan] aplikasi.
+vi | phát triển | Họ muốn [phát triển] một ứng dụng.
+
+@ es-deleb | proteger | 날씨·건강
+ex | Esta crema va a [proteger] tu piel.
+en | to protect | This cream will [protect] your skin.
+ko | 보호하다 | 이 크림이 피부를 [보호해] 줄 거예요.
+ja | 守る | このクリームは肌を[守ります]。
+zh | 保护 | 这款霜能[保护]你的皮肤。
+id | melindungi | Krim ini akan [melindungi] kulitmu.
+vi | bảo vệ | Kem này sẽ [bảo vệ] da bạn.
+
+@ es-deleb | superar | 감정·생각
+ex | Con tiempo lo vas a [superar].
+en | to overcome, to get over | You'll [get over] it with time.
+ko | 극복하다 | 시간이 지나면 [이겨낼] 거예요.
+ja | 乗り越える | 時間がたてば[乗り越えられます]。
+zh | 克服，走出来 | 时间久了你会[走出来]的。
+id | mengatasi | Lama-lama kamu pasti bisa [melewati]nya.
+vi | vượt qua | Rồi thời gian sẽ giúp bạn [vượt qua].
+
+@ es-deleb | disfrutar | 취미·일
+ex | Vamos a [disfrutar] del fin de semana.
+en | to enjoy | Let's [enjoy] the weekend.
+ko | 즐기다 | 주말을 [즐겨요].
+ja | 楽しむ | 週末を[楽しみましょう]。
+zh | 享受 | 咱们好好[享受]周末吧。
+id | menikmati | Ayo [nikmati] akhir pekan.
+vi | tận hưởng | [Tận hưởng] cuối tuần thôi.

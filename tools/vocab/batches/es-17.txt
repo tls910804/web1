@@ -1,0 +1,224 @@
+@ es-deleb | entrevista | 회사·공부
+ex | Mañana tengo una [entrevista] de trabajo.
+en | interview | I have a job [interview] tomorrow.
+ko | 면접 | 내일 취업 [면접]이 있어요.
+ja | 面接 | 明日、就職の[面接]があります。
+zh | 面试 | 我明天有个工作[面试]。
+id | wawancara | Besok saya ada [wawancara] kerja.
+vi | phỏng vấn | Mai mình có buổi [phỏng vấn] xin việc.
+
+@ es-deleb | contrato | 회사·공부
+ex | Lee bien el [contrato] antes de firmar.
+en | contract | Read the [contract] carefully before signing.
+ko | 계약서, 계약 | 서명하기 전에 [계약서]를 잘 읽어요.
+ja | 契約 | サインする前に[契約書]をよく読んでください。
+zh | 合同 | 签字前要仔细看[合同]。
+id | kontrak | Baca [kontrak]nya baik-baik sebelum tanda tangan.
+vi | hợp đồng | Đọc kỹ [hợp đồng] trước khi ký.
+
+@ es-deleb | currículum | 회사·공부
+ex | He enviado mi [currículum] a varias empresas.
+en | résumé, CV | I sent my [résumé] to several companies.
+ko | 이력서 | 여러 회사에 [이력서]를 보냈어요.
+ja | 履歴書 | いくつかの会社に[履歴書]を送りました。
+zh | 简历 | 我给好几家公司投了[简历]。
+id | daftar riwayat hidup | Saya sudah mengirim [CV] ke beberapa perusahaan.
+vi | sơ yếu lý lịch | Mình đã gửi [hồ sơ] cho vài công ty.
+
+@ es-deleb | ascenso | 회사·공부
+ex | Le han dado un [ascenso] en la oficina.
+en | promotion | She got a [promotion] at the office.
+ko | 승진 | 그분은 회사에서 [승진]했어요.
+ja | 昇進 | 彼女は職場で[昇進]しました。
+zh | 升职 | 她在单位[升职]了。
+id | kenaikan jabatan | Dia mendapat [promosi] di kantor.
+vi | thăng chức | Chị ấy được [thăng chức] ở cơ quan.
+
+@ es-deleb | empleo | 회사·공부
+ex | Busca un [empleo] a media jornada.
+en | employment, job | He is looking for a part-time [job].
+ko | 일자리 | 그는 시간제 [일자리]를 찾고 있어요.
+ja | 職、勤め口 | 彼はパートの[仕事]を探しています。
+zh | 职位，就业 | 他在找一份兼职[工作]。
+id | lapangan kerja | Dia mencari [pekerjaan] paruh waktu.
+vi | việc làm | Anh ấy đang tìm [việc] bán thời gian.
+
+@ es-deleb | desempleo | 회사·공부
+ex | El [desempleo] ha bajado este año.
+en | unemployment | [Unemployment] has gone down this year.
+ko | 실업 | 올해는 [실업]이 줄었어요.
+ja | 失業 | 今年は[失業]が減りました。
+zh | 失业 | 今年[失业]率下降了。
+id | pengangguran | [Pengangguran] turun tahun ini.
+vi | thất nghiệp | Năm nay [thất nghiệp] đã giảm.
+
+@ es-deleb | jornada | 회사·공부
+ex | Mi [jornada] termina a las cinco.
+en | working day | My [working day] ends at five.
+ko | 근무 시간 | 제 [근무]는 다섯 시에 끝나요.
+ja | 勤務時間 | 私の[勤務]は五時に終わります。
+zh | 工作日时长 | 我五点[下班]。
+id | jam kerja | [Jam kerja] saya selesai jam lima.
+vi | ca làm việc | [Ca làm] của mình kết thúc lúc năm giờ.
+
+@ es-deleb | beca | 회사·공부
+ex | Ha conseguido una [beca] para estudiar fuera.
+en | scholarship | She got a [scholarship] to study abroad.
+ko | 장학금 | 그녀는 유학 [장학금]을 받았어요.
+ja | 奨学金 | 彼女は留学の[奨学金]をもらいました。
+zh | 奖学金 | 她拿到了出国留学的[奖学金]。
+id | beasiswa | Dia mendapat [beasiswa] untuk kuliah di luar negeri.
+vi | học bổng | Cô ấy được [học bổng] du học.
+
+@ es-deleb | carrera | 회사·공부
+ex | Estudio la [carrera] de Medicina.
+en | degree course | I'm doing a medical [degree].
+ko | 전공 과정, 학과 | 저는 의학 [전공]이에요.
+ja | 学部の課程 | 私は医学の[専攻]です。
+zh | 专业 | 我读的是医学[专业]。
+id | jurusan kuliah | Saya kuliah di [jurusan] kedokteran.
+vi | ngành học | Mình học [ngành] y.
+
+@ es-deleb | asignatura | 회사·공부
+ex | Las matemáticas son mi [asignatura] favorita.
+en | subject | Math is my favorite [subject].
+ko | 과목 | 수학은 제가 제일 좋아하는 [과목]이에요.
+ja | 科目 | 数学は一番好きな[科目]です。
+zh | 科目 | 数学是我最喜欢的[科目]。
+id | mata pelajaran | Matematika adalah [mata pelajaran] favorit saya.
+vi | môn học | Toán là [môn] mình thích nhất.
+
+@ es-deleb | matrícula | 회사·공부
+ex | El plazo de [matrícula] acaba el viernes.
+en | enrollment, registration | The [registration] period ends on Friday.
+ko | 등록 (학교) | [등록] 기간은 금요일에 끝나요.
+ja | 入学・履修の登録 | [履修登録]の期間は金曜までです。
+zh | 注册报名 | [报名]星期五截止。
+id | pendaftaran | Masa [pendaftaran] berakhir hari Jumat.
+vi | việc ghi danh | Hạn [đăng ký học] hết vào thứ Sáu.
+
+@ es-deleb | conferencia | 회사·공부
+ex | Asistimos a una [conferencia] sobre el clima.
+en | lecture, talk | We attended a [lecture] on climate.
+ko | 강연 | 우리는 기후에 관한 [강연]을 들었어요.
+ja | 講演 | 気候についての[講演]を聞きました。
+zh | 讲座 | 我们听了一场关于气候的[讲座]。
+id | ceramah | Kami menghadiri [ceramah] tentang iklim.
+vi | buổi thuyết trình | Chúng mình dự [buổi nói chuyện] về khí hậu.
+
+@ es-deleb | informe | 회사·공부
+ex | Tengo que entregar el [informe] hoy.
+en | report | I have to hand in the [report] today.
+ko | 보고서 | 오늘 [보고서]를 내야 해요.
+ja | 報告書 | 今日[報告書]を出さなければなりません。
+zh | 报告 | 我今天得交[报告]。
+id | laporan | Saya harus menyerahkan [laporan] hari ini.
+vi | báo cáo | Hôm nay mình phải nộp [báo cáo].
+
+@ es-deleb | proyecto | 회사·공부
+ex | Estamos trabajando en un [proyecto] nuevo.
+en | project | We're working on a new [project].
+ko | 프로젝트, 과제 | 우리는 새 [프로젝트]를 하고 있어요.
+ja | プロジェクト | 新しい[プロジェクト]に取り組んでいます。
+zh | 项目 | 我们在做一个新[项目]。
+id | proyek | Kami sedang mengerjakan [proyek] baru.
+vi | dự án | Chúng mình đang làm một [dự án] mới.
+
+@ es-deleb | plazo | 시간·약속
+ex | El [plazo] termina esta semana.
+en | deadline, period | The [deadline] is this week.
+ko | 마감 기한 | [마감]이 이번 주예요.
+ja | 締め切り | [締め切り]は今週です。
+zh | 期限 | [期限]这周就到了。
+id | tenggat | [Tenggat]nya minggu ini.
+vi | thời hạn | [Hạn] chót là tuần này.
+
+@ es-deleb | rendimiento | 회사·공부
+ex | El descanso mejora el [rendimiento].
+en | performance | Rest improves [performance].
+ko | 성과, 능률 | 휴식은 [능률]을 올려 줘요.
+ja | 成果、能率 | 休憩は[能率]を上げます。
+zh | 效率，表现 | 休息能提高[效率]。
+id | kinerja | Istirahat meningkatkan [kinerja].
+vi | hiệu suất | Nghỉ ngơi giúp tăng [hiệu suất].
+
+@ es-deleb | sugerencia | 회사·공부
+ex | ¿Tienes alguna [sugerencia]?
+en | suggestion | Do you have any [suggestions]?
+ko | 제안 | [제안]할 거 있어요?
+ja | 提案 | 何か[提案]はありますか。
+zh | 建议 | 你有什么[建议]吗？
+id | saran | Ada [saran]?
+vi | đề xuất | Bạn có [góp ý] gì không?
+
+@ es-deleb | acuerdo | 회사·공부
+ex | Al final llegamos a un [acuerdo].
+en | agreement | In the end we reached an [agreement].
+ko | 합의 | 결국 우리는 [합의]했어요.
+ja | 合意 | 結局、私たちは[合意]しました。
+zh | 协议，共识 | 最后我们达成了[协议]。
+id | kesepakatan | Akhirnya kami mencapai [kesepakatan].
+vi | thỏa thuận | Cuối cùng chúng mình đạt được [thỏa thuận].
+
+@ es-deleb | reto | 감정·생각
+ex | Aprender chino es un gran [reto].
+en | challenge | Learning Chinese is a big [challenge].
+ko | 도전, 과제 | 중국어를 배우는 건 큰 [도전]이에요.
+ja | 挑戦 | 中国語の勉強は大きな[挑戦]です。
+zh | 挑战 | 学中文是个很大的[挑战]。
+id | tantangan | Belajar bahasa Mandarin itu [tantangan] besar.
+vi | thử thách | Học tiếng Trung là một [thử thách] lớn.
+
+@ es-deleb | meta | 감정·생각
+ex | Mi [meta] es correr diez kilómetros.
+en | goal | My [goal] is to run ten kilometers.
+ko | 목표 | 제 [목표]는 10킬로를 뛰는 거예요.
+ja | 目標 | 私の[目標]は十キロ走ることです。
+zh | 目标 | 我的[目标]是跑十公里。
+id | target | [Target] saya lari sepuluh kilometer.
+vi | mục tiêu | [Mục tiêu] của mình là chạy mười cây số.
+
+@ es-deleb | esfuerzo | 감정·생각
+ex | Gracias por tu [esfuerzo].
+en | effort | Thank you for your [effort].
+ko | 노력 | [애써] 줘서 고마워요.
+ja | 努力 | ご[尽力]ありがとうございます。
+zh | 努力 | 谢谢你的[付出]。
+id | usaha | Terima kasih atas [usaha]mu.
+vi | nỗ lực | Cảm ơn bạn đã [cố gắng].
+
+@ es-deleb | éxito | 회사·공부
+ex | La fiesta fue un [éxito].
+en | success | The party was a [success].
+ko | 성공 | 파티는 [성공]이었어요.
+ja | 成功 | パーティーは[大成功]でした。
+zh | 成功 | 聚会办得很[成功]。
+id | kesuksesan | Pestanya [sukses] besar.
+vi | thành công | Bữa tiệc đã [thành công].
+
+@ es-deleb | fracaso | 감정·생각
+ex | Un [fracaso] también enseña mucho.
+en | failure | A [failure] also teaches you a lot.
+ko | 실패 | [실패]에서도 배우는 게 많아요.
+ja | 失敗 | [失敗]からも多くを学べます。
+zh | 失败 | [失败]也能教会人很多。
+id | kegagalan | [Kegagalan] juga memberi banyak pelajaran.
+vi | thất bại | [Thất bại] cũng dạy ta nhiều điều.
+
+@ es-deleb | horas extra | 회사·공부
+ex | Ayer hice [horas extra].
+en | overtime | I worked [overtime] yesterday.
+ko | 초과 근무, 야근 | 어제 [야근]했어요.
+ja | 残業 | 昨日は[残業]しました。
+zh | 加班 | 我昨天[加班]了。
+id | lembur | Kemarin saya [lembur].
+vi | làm thêm giờ | Hôm qua mình [tăng ca].
+
+@ es-deleb | reunión | 회사·공부
+ex | La [reunión] se ha cancelado.
+en | meeting | The [meeting] has been canceled.
+ko | 회의 | [회의]가 취소됐어요.
+ja | 会議 | [会議]は中止になりました。
+zh | 会议 | [会议]取消了。
+id | rapat | [Rapat]nya dibatalkan.
+vi | cuộc họp | [Cuộc họp] đã bị hủy.

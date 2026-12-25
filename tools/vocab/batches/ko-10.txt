@@ -1,0 +1,224 @@
+@ ko-topik1 | 김치 | 음식
+ex | [김치]가 좀 매워요.
+en | kimchi | The [kimchi] is a bit spicy.
+ja | キムチ | [キムチ]がちょっと辛いです。
+zh | 泡菜 | [泡菜]有点辣。
+es | kimchi | El [kimchi] pica un poco.
+id | kimchi | [Kimchi]nya agak pedas.
+vi | kim chi | [Kim chi] hơi cay.
+
+@ ko-topik1 | 라면 | 음식
+ex | 밤에 [라면]을 끓였어요.
+en | ramen noodles | I cooked [ramen] at night.
+ja | ラーメン | 夜に[ラーメン]を作りました。
+zh | 拉面，方便面 | 我晚上煮了[方便面]。
+es | ramen, fideos instantáneos | Por la noche preparé [ramen].
+id | mi instan | Malam-malam saya masak [mi instan].
+vi | mì gói | Buổi tối mình nấu [mì gói].
+
+@ ko-topik1 | 냉면 | 음식
+ex | 여름에는 [냉면]이 최고예요.
+en | cold noodles | [Cold noodles] are the best in summer.
+ja | 冷麺 | 夏は[冷麺]が一番です。
+zh | 冷面 | 夏天吃[冷面]最棒。
+es | fideos fríos | En verano los [fideos fríos] son lo mejor.
+id | mi dingin | Musim panas paling enak makan [mi dingin].
+vi | mì lạnh | Mùa hè thì [mì lạnh] là nhất.
+
+@ ko-topik1 | 국 | 음식
+ex | [국]이 뜨거우니까 조심하세요.
+en | soup | Be careful, the [soup] is hot.
+ja | 汁物、スープ | [スープ]が熱いので気をつけてください。
+zh | 汤 | [汤]很烫，小心点。
+es | sopa | Cuidado, la [sopa] quema.
+id | sup | Hati-hati, [sup]nya panas.
+vi | canh | [Canh] nóng đấy, cẩn thận.
+
+@ ko-topik1 | 반찬 | 음식
+ex | 이 식당은 [반찬]이 많아요.
+en | side dish | This restaurant serves many [side dishes].
+ja | おかず | この店は[おかず]が多いです。
+zh | 小菜，配菜 | 这家店[小菜]很多。
+es | guarnición, acompañamiento | Este restaurante pone muchas [guarniciones].
+id | lauk pendamping | Rumah makan ini banyak [lauk]nya.
+vi | món ăn kèm | Quán này nhiều [món ăn kèm].
+
+@ ko-topik1 | 사과 | 음식
+ex | [사과]를 깎아 줄게요.
+en | apple | I'll peel an [apple] for you.
+ja | りんご | [りんご]をむいてあげます。
+zh | 苹果 | 我给你削个[苹果]。
+es | manzana | Te pelo una [manzana].
+id | apel | Saya kupaskan [apel] ya.
+vi | táo | Mình gọt [táo] cho nhé.
+
+@ ko-topik1 | 수박 | 음식
+ex | [수박]이 정말 달아요.
+en | watermelon | This [watermelon] is really sweet.
+ja | すいか | この[すいか]は本当に甘いです。
+zh | 西瓜 | 这个[西瓜]真甜。
+es | sandía | La [sandía] está muy dulce.
+id | semangka | [Semangka]nya manis sekali.
+vi | dưa hấu | [Dưa hấu] ngọt lắm.
+
+@ ko-topik1 | 설탕 | 음식
+ex | 커피에 [설탕]을 넣지 마세요.
+en | sugar | Don't put [sugar] in the coffee.
+ja | 砂糖 | コーヒーに[砂糖]を入れないでください。
+zh | 白糖 | 咖啡里别放[糖]。
+es | azúcar | No le pongas [azúcar] al café.
+id | gula | Kopinya jangan diberi [gula].
+vi | đường (ăn) | Đừng cho [đường] vào cà phê.
+
+@ ko-topik1 | 소금 | 음식
+ex | [소금]을 조금만 더 넣으세요.
+en | salt | Add just a little more [salt].
+ja | 塩 | [塩]をもう少し入れてください。
+zh | 盐 | 再放一点[盐]吧。
+es | sal | Echa un poco más de [sal].
+id | garam | Tambahkan sedikit [garam] lagi.
+vi | muối | Cho thêm chút [muối] nữa.
+
+@ ko-topik1 | 맛 | 음식
+ex | 이 집은 국물 [맛]이 좋아요.
+en | taste, flavor | The broth here has great [flavor].
+ja | 味 | この店はスープの[味]がいいです。
+zh | 味道 | 这家的汤[味道]很好。
+es | sabor | El caldo de aquí tiene buen [sabor].
+id | rasa | Kuah di sini [rasa]nya enak.
+vi | vị, hương vị | Nước dùng quán này [vị] ngon.
+
+@ ko-topik1 | 젓가락 | 음식
+ex | [젓가락]을 하나 더 주세요.
+en | chopsticks | One more pair of [chopsticks], please.
+ja | はし | [おはし]をもう一つください。
+zh | 筷子 | 请再给我一双[筷子]。
+es | palillos | Otros [palillos], por favor.
+id | sumpit | Minta satu [sumpit] lagi.
+vi | đũa | Cho mình thêm đôi [đũa].
+
+@ ko-topik1 | 숟가락 | 음식
+ex | [숟가락]이 바닥에 떨어졌어요.
+en | spoon | My [spoon] fell on the floor.
+ja | スプーン | [スプーン]が床に落ちました。
+zh | 勺子 | [勺子]掉地上了。
+es | cuchara | Se ha caído la [cuchara] al suelo.
+id | sendok | [Sendok]nya jatuh ke lantai.
+vi | thìa | [Thìa] rơi xuống sàn rồi.
+
+@ ko-topik1 | 접시 | 음식
+ex | [접시]에 과일을 담았어요.
+en | plate | I put the fruit on a [plate].
+ja | 皿 | [皿]に果物を盛りました。
+zh | 盘子 | 我把水果装在[盘子]里。
+es | plato (vajilla) | Puse la fruta en un [plato].
+id | piring | Saya taruh buah di [piring].
+vi | đĩa | Mình bày trái cây ra [đĩa].
+
+@ ko-topik1 | 냉장고 | 장소
+ex | 우유는 [냉장고]에 있어요.
+en | refrigerator | The milk is in the [fridge].
+ja | 冷蔵庫 | 牛乳は[冷蔵庫]にあります。
+zh | 冰箱 | 牛奶在[冰箱]里。
+es | nevera | La leche está en la [nevera].
+id | kulkas | Susunya ada di [kulkas].
+vi | tủ lạnh | Sữa ở trong [tủ lạnh].
+
+@ ko-topik1 | 부엌 | 장소
+ex | 엄마는 [부엌]에 계세요.
+en | kitchen | Mom is in the [kitchen].
+ja | 台所 | 母は[台所]にいます。
+zh | 厨房 | 妈妈在[厨房]。
+es | cocina | Mamá está en la [cocina].
+id | dapur | Ibu ada di [dapur].
+vi | nhà bếp | Mẹ đang ở trong [bếp].
+
+@ ko-topik1 | 거실 | 장소
+ex | [거실]에서 텔레비전을 봐요.
+en | living room | I watch TV in the [living room].
+ja | 居間、リビング | [リビング]でテレビを見ます。
+zh | 客厅 | 我在[客厅]看电视。
+es | salón | Veo la tele en el [salón].
+id | ruang tamu | Saya nonton TV di [ruang tamu].
+vi | phòng khách | Mình xem tivi ở [phòng khách].
+
+@ ko-topik1 | 교실 | 장소
+ex | [교실]에 아무도 없어요.
+en | classroom | There's no one in the [classroom].
+ja | 教室 | [教室]にはだれもいません。
+zh | 教室 | [教室]里一个人也没有。
+es | aula | No hay nadie en el [aula].
+id | ruang kelas | Tidak ada orang di [ruang kelas].
+vi | lớp học | Trong [lớp học] không có ai.
+
+@ ko-topik1 | 도서관 | 장소
+ex | [도서관]에서 책을 빌렸어요.
+en | library | I borrowed a book from the [library].
+ja | 図書館 | [図書館]で本を借りました。
+zh | 图书馆 | 我在[图书馆]借了书。
+es | biblioteca | Saqué un libro de la [biblioteca].
+id | perpustakaan | Saya pinjam buku di [perpustakaan].
+vi | thư viện | Mình mượn sách ở [thư viện].
+
+@ ko-topik1 | 우체국 | 장소
+ex | [우체국]에서 소포를 보냈어요.
+en | post office | I sent a parcel at the [post office].
+ja | 郵便局 | [郵便局]で小包を送りました。
+zh | 邮局 | 我在[邮局]寄了包裹。
+es | oficina de correos | Envié un paquete en [Correos].
+id | kantor pos | Saya kirim paket di [kantor pos].
+vi | bưu điện | Mình gửi bưu kiện ở [bưu điện].
+
+@ ko-topik1 | 극장 | 장소
+ex | [극장] 앞에서 만나요.
+en | theater | Let's meet in front of the [theater].
+ja | 映画館、劇場 | [映画館]の前で会いましょう。
+zh | 电影院，剧场 | 我们在[电影院]门口见。
+es | cine, teatro | Quedamos delante del [cine].
+id | bioskop, teater | Ketemu di depan [bioskop] ya.
+vi | rạp | Gặp nhau trước [rạp] nhé.
+
+@ ko-topik1 | 시장 | 장소
+ex | [시장]에서 채소를 샀어요.
+en | market | I bought vegetables at the [market].
+ja | 市場 | [市場]で野菜を買いました。
+zh | 市场 | 我在[市场]买了菜。
+es | mercado | Compré verduras en el [mercado].
+id | pasar | Saya beli sayur di [pasar].
+vi | chợ | Mình mua rau ở [chợ].
+
+@ ko-topik1 | 백화점 | 장소
+ex | [백화점]은 열 시에 문을 열어요.
+en | department store | The [department store] opens at ten.
+ja | デパート | [デパート]は10時に開きます。
+zh | 百货商店 | [百货商店]十点开门。
+es | grandes almacenes | Los [grandes almacenes] abren a las diez.
+id | toserba | [Toserba] buka jam sepuluh.
+vi | trung tâm thương mại | [Trung tâm thương mại] mở cửa lúc mười giờ.
+
+@ ko-topik1 | 편의점 | 장소
+ex | [편의점]은 밤에도 열어요.
+en | convenience store | The [convenience store] is open even at night.
+ja | コンビニ | [コンビニ]は夜も開いています。
+zh | 便利店 | [便利店]晚上也开门。
+es | tienda 24 horas | La [tienda 24 horas] abre también de noche.
+id | minimarket | [Minimarket] buka sampai malam.
+vi | cửa hàng tiện lợi | [Cửa hàng tiện lợi] mở cả đêm.
+
+@ ko-topik1 | 호텔 | 장소
+ex | [호텔] 방을 예약했어요.
+en | hotel | I booked a [hotel] room.
+ja | ホテル | [ホテル]の部屋を予約しました。
+zh | 酒店 | 我订了[酒店]房间。
+es | hotel | He reservado una habitación de [hotel].
+id | hotel | Saya sudah pesan kamar [hotel].
+vi | khách sạn | Mình đã đặt phòng [khách sạn].
+
+@ ko-topik1 | 기차역 | 장소
+ex | [기차역]이 여기서 가까워요.
+en | train station | The [train station] is close from here.
+ja | 鉄道の駅 | [駅]はここから近いです。
+zh | 火车站 | [火车站]离这儿很近。
+es | estación de tren | La [estación] de tren está cerca.
+id | stasiun kereta | [Stasiun kereta] dekat dari sini.
+vi | ga tàu | [Ga tàu] gần đây.

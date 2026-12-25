@@ -1,0 +1,224 @@
+@ zh-hsk12 | 弟弟 | 사람
+ex | 我[弟弟]喜欢打游戏。
+en | younger brother | My [younger brother] likes video games.
+ko | 남동생 | 제 [남동생]은 게임을 좋아해요.
+ja | 弟 | [弟]はゲームが好きです。
+es | hermano menor | A mi [hermano pequeño] le gustan los videojuegos.
+id | adik laki-laki | [Adik laki-laki] saya suka main gim.
+vi | em trai | [Em trai] mình thích chơi điện tử.
+
+@ zh-hsk12 | 妹妹 | 사람
+ex | 这是我[妹妹]的房间。
+en | younger sister | This is my [younger sister's] room.
+ko | 여동생 | 여기는 제 [여동생] 방이에요.
+ja | 妹 | ここは[妹]の部屋です。
+es | hermana menor | Esta es la habitación de mi [hermana pequeña].
+id | adik perempuan | Ini kamar [adik perempuan] saya.
+vi | em gái | Đây là phòng của [em gái] mình.
+
+@ zh-hsk12 | 丈夫 | 사람
+ex | 她[丈夫]很会做饭。
+en | husband | Her [husband] is a great cook.
+ko | 남편 | 그녀의 [남편]은 요리를 잘해요.
+ja | 夫 | 彼女の[ご主人]は料理が上手です。
+es | marido | Su [marido] cocina muy bien.
+id | suami | [Suaminya] pintar memasak.
+vi | chồng | [Chồng] chị ấy nấu ăn giỏi lắm.
+
+@ zh-hsk12 | 妻子 | 사람
+ex | 我[妻子]是一位护士。
+en | wife | My [wife] is a nurse.
+ko | 아내 | 제 [아내]는 간호사예요.
+ja | 妻 | [妻]は看護師です。
+es | esposa | Mi [esposa] es enfermera.
+id | istri | [Istri] saya seorang perawat.
+vi | vợ | [Vợ] mình là y tá.
+
+@ zh-hsk12 | 孩子 | 사람
+ex | [孩子]已经睡了。
+en | child | The [child] is already asleep.
+ko | 아이 | [아이]는 벌써 잠들었어요.
+ja | 子供 | [子供]はもう寝ました。
+es | niño | El [niño] ya está dormido.
+id | anak | [Anaknya] sudah tidur.
+vi | đứa trẻ | [Bé] ngủ rồi.
+
+@ zh-hsk12 | 先生 | 사람
+ex | 王[先生]，请进。
+en | Mr., sir | Please come in, [Mr.] Wang.
+ko | 씨, 선생 (남성) | 왕 [선생님], 들어오세요.
+ja | ～さん (男性) | 王[さん]、どうぞお入りください。
+es | señor | Pase, [señor] Wang.
+id | tuan, bapak | Silakan masuk, [Pak] Wang.
+vi | ông, ngài | Mời [ông] Vương vào ạ.
+
+@ zh-hsk12 | 小姐 | 사람
+ex | 李[小姐]在吗？
+en | Miss, young lady | Is [Miss] Li here?
+ko | 아가씨, 양 | 리 [씨](여성) 계세요?
+ja | ～さん (若い女性) | 李[さん]はいらっしゃいますか。
+es | señorita | ¿Está la [señorita] Li?
+id | nona | Apakah [Nona] Li ada?
+vi | cô (quý cô) | [Cô] Lý có ở đây không ạ?
+
+@ zh-hsk12 | 同学 | 회사·공부
+ex | 他是我的大学[同学]。
+en | classmate | He's my college [classmate].
+ko | 동창, 반 친구 | 그는 제 대학 [동창]이에요.
+ja | 同級生 | 彼は大学の[同級生]です。
+es | compañero de clase | Es un [compañero] de la universidad.
+id | teman sekelas | Dia [teman kuliah] saya.
+vi | bạn học | Anh ấy là [bạn học] đại học của mình.
+
+@ zh-hsk12 | 学生 | 회사·공부
+ex | 这个班有二十个[学生]。
+en | student | There are twenty [students] in this class.
+ko | 학생 | 이 반에는 [학생]이 스무 명 있어요.
+ja | 学生, 生徒 | このクラスには[生徒]が二十人います。
+es | alumno | En esta clase hay veinte [alumnos].
+id | murid | Di kelas ini ada dua puluh [murid].
+vi | học sinh | Lớp này có hai mươi [học sinh].
+
+@ zh-hsk12 | 服务员 | 사람
+ex | [服务员]，请给我菜单。
+en | waiter, server | [Waiter], could I have the menu?
+ko | 종업원 | [종업원]분, 메뉴판 주세요.
+ja | 店員 | [店員さん]、メニューをください。
+es | camarero | [Camarero], la carta, por favor.
+id | pelayan | [Pelayan], minta menunya.
+vi | nhân viên phục vụ | [Phục vụ] ơi, cho xin thực đơn.
+
+@ zh-hsk12 | 年 | 시간·약속
+ex | 我学汉语一[年]了。
+en | year | I've studied Chinese for a [year].
+ko | 년, 해 | 중국어를 배운 지 일 [년] 됐어요.
+ja | 年 | 中国語を習って一[年]になります。
+es | año | Llevo un [año] estudiando chino.
+id | tahun | Saya sudah belajar bahasa Mandarin satu [tahun].
+vi | năm | Mình học tiếng Trung một [năm] rồi.
+
+@ zh-hsk12 | 月 | 시간·약속
+ex | 我八[月]去中国。
+en | month | I'm going to China in the eighth [month].
+ko | 월, 달 | 저는 8[월]에 중국에 가요.
+ja | 月 | 八[月]に中国へ行きます。
+es | mes | Voy a China el octavo [mes] del año.
+id | bulan | Saya ke Tiongkok [bulan] delapan.
+vi | tháng | Mình đi Trung Quốc vào [tháng] tám.
+
+@ zh-hsk12 | 星期 | 시간·약속
+ex | 今天[星期]五。
+en | week, weekday | Today is Friday, the fifth [weekday].
+ko | 요일, 주 | 오늘은 금[요일]이에요.
+ja | 曜日, 週 | 今日は金[曜日]です。
+es | semana, día de la semana | ¿Viernes? Sí, hoy es el quinto día de la [semana].
+id | minggu (pekan) | Hari ini hari kelima dalam [minggu] ini.
+vi | tuần, thứ | Hôm nay là [thứ] Sáu.
+
+@ zh-hsk12 | 今天 | 시간·약속
+ex | [今天]是我的生日。
+en | today | [Today] is my birthday.
+ko | 오늘 | [오늘]은 제 생일이에요.
+ja | 今日 | [今日]は私の誕生日です。
+es | hoy | [Hoy] es mi cumpleaños.
+id | hari ini | [Hari ini] ulang tahun saya.
+vi | hôm nay | [Hôm nay] là sinh nhật mình.
+
+@ zh-hsk12 | 明天 | 시간·약속
+ex | 我们[明天]见。
+en | tomorrow | See you [tomorrow].
+ko | 내일 | [내일] 만나요.
+ja | 明日 | また[明日]会いましょう。
+es | mañana | Nos vemos [mañana].
+id | besok | Sampai jumpa [besok].
+vi | ngày mai | [Mai] gặp nhé.
+
+@ zh-hsk12 | 昨天 | 시간·약속
+ex | 我[昨天]很早就睡了。
+en | yesterday | I went to bed early [yesterday].
+ko | 어제 | [어제]는 일찍 잤어요.
+ja | 昨日 | [昨日]は早く寝ました。
+es | ayer | [Ayer] me acosté muy temprano.
+id | kemarin | [Kemarin] saya tidur cepat.
+vi | hôm qua | [Hôm qua] mình ngủ sớm.
+
+@ zh-hsk12 | 现在 | 시간·약속
+ex | [现在]几点了？
+en | now | What time is it [now]?
+ko | 지금 | [지금] 몇 시예요?
+ja | 今 | [今]何時ですか。
+es | ahora | ¿Qué hora es [ahora]?
+id | sekarang | [Sekarang] jam berapa?
+vi | bây giờ | [Bây giờ] là mấy giờ?
+
+@ zh-hsk12 | 上午 | 시간·약속
+ex | 我[上午]有两节课。
+en | late morning, a.m. | I have two classes in the [morning].
+ko | 오전 | [오전]에 수업이 두 개 있어요.
+ja | 午前 | [午前]は授業が二つあります。
+es | antes del mediodía | Tengo dos clases [antes del mediodía].
+id | pagi menjelang siang | Saya ada dua kelas [pagi menjelang siang].
+vi | buổi sáng (trước trưa) | [Buổi sáng] mình có hai tiết.
+
+@ zh-hsk12 | 中午 | 시간·약속
+ex | 我们[中午]去吃面吧。
+en | noon | Let's go for noodles at [noon].
+ko | 점심때, 정오 | [점심]에 국수 먹으러 가요.
+ja | お昼 | [お昼]は麺を食べに行きましょう。
+es | mediodía | Vamos a comer fideos al [mediodía].
+id | siang | [Siang] nanti ayo makan mi.
+vi | buổi trưa | [Trưa] nay đi ăn mì nhé.
+
+@ zh-hsk12 | 下午 | 시간·약속
+ex | 他[下午]三点回来。
+en | afternoon | He'll be back at three in the [afternoon].
+ko | 오후 | 그는 [오후] 세 시에 돌아와요.
+ja | 午後 | 彼は[午後]三時に帰ります。
+es | tarde | Vuelve a las tres de la [tarde].
+id | sore | Dia pulang jam tiga [sore].
+vi | buổi chiều | Anh ấy về lúc ba giờ [chiều].
+
+@ zh-hsk12 | 晚上 | 시간·약속
+ex | 你[晚上]有空吗？
+en | evening | Are you free this [evening]?
+ko | 저녁 | [저녁]에 시간 있어요?
+ja | 夜, 晩 | [夜]は空いていますか。
+es | por la noche | ¿Estás libre [por la noche]?
+id | malam | Kamu ada waktu [malam] ini?
+vi | buổi tối | [Tối] nay bạn rảnh không?
+
+@ zh-hsk12 | 分钟 | 시간·약속
+ex | 请等五[分钟]。
+en | minute | Please wait five [minutes].
+ko | 분 | 5[분]만 기다려 주세요.
+ja | 分間 | 五[分]待ってください。
+es | minuto | Espere cinco [minutos], por favor.
+id | menit | Tolong tunggu lima [menit].
+vi | phút | Bạn đợi năm [phút] nhé.
+
+@ zh-hsk12 | 小时 | 시간·약속
+ex | 坐火车要两个[小时]。
+en | hour | It takes two [hours] by train.
+ko | 시간 (길이) | 기차로 두 [시간] 걸려요.
+ja | 時間 | 電車で二[時間]かかります。
+es | hora | En tren se tardan dos [horas].
+id | jam | Naik kereta butuh dua [jam].
+vi | tiếng, giờ | Đi tàu mất hai [tiếng].
+
+@ zh-hsk12 | 去年 | 시간·약속
+ex | 我[去年]来过这里。
+en | last year | I came here [last year].
+ko | 작년 | [작년]에 여기 와 봤어요.
+ja | 去年 | [去年]ここに来たことがあります。
+es | el año pasado | [El año pasado] estuve aquí.
+id | tahun lalu | [Tahun lalu] saya pernah ke sini.
+vi | năm ngoái | [Năm ngoái] mình đã đến đây.
+
+@ zh-hsk12 | 生日 | 일상·약속
+ex | 祝你[生日]快乐！
+en | birthday | Happy [birthday]!
+ko | 생일 | [생일] 축하해요!
+ja | 誕生日 | お[誕生日]おめでとうございます！
+es | cumpleaños | ¡Feliz [cumpleaños]!
+id | ulang tahun | Selamat [ulang tahun]!
+vi | sinh nhật | Chúc mừng [sinh nhật]!

@@ -1,0 +1,224 @@
+@ ja-n3 | 責任 | 회사·공부
+ex | この失敗は私の[責任]です。
+en | responsibility | This mistake is my [responsibility].
+ko | 책임 | 이 실수는 제 [책임]이에요.
+zh | 责任 | 这次失误是我的[责任]。
+es | responsabilidad | Este fallo es [responsabilidad] mía.
+id | tanggung jawab | Kegagalan ini [tanggung jawab] saya.
+vi | trách nhiệm | Sai sót này là [trách nhiệm] của mình.
+
+@ ja-n3 | 節約 | 쇼핑·돈
+ex | 電気代を[節約]しています。
+en | saving, economizing | I'm [saving] on electricity bills.
+ko | 절약 | 전기 요금을 [절약]하고 있어요.
+zh | 节约 | 我在[节省]电费。
+es | ahorro | Estoy [ahorrando] en la factura de la luz.
+id | penghematan | Saya [menghemat] biaya listrik.
+vi | tiết kiệm | Mình đang [tiết kiệm] tiền điện.
+
+@ ja-n3 | 想像 | 감정·생각
+ex | 十年後の自分を[想像]してみます。
+en | imagination | Try to [imagine] yourself in ten years.
+ko | 상상 | 10년 뒤의 나를 [상상]해 봐요.
+zh | 想象 | 我试着[想象]十年后的自己。
+es | imaginación | Intento [imaginarme] dentro de diez años.
+id | bayangan, imajinasi | Saya coba [membayangkan] diri sepuluh tahun lagi.
+vi | tưởng tượng | Mình thử [tưởng tượng] mình mười năm sau.
+
+@ ja-n3 | 尊敬 | 감정·생각
+ex | 私は祖父を[尊敬]しています。
+en | respect | I [respect] my grandfather.
+ko | 존경 | 저는 할아버지를 [존경]해요.
+zh | 尊敬 | 我很[尊敬]爷爷。
+es | respeto, admiración | [Admiro] a mi abuelo.
+id | rasa hormat | Saya [menghormati] kakek.
+vi | kính trọng | Mình [kính trọng] ông.
+
+@ ja-n3 | 態度 | 사람
+ex | 店員の[態度]がよくなかったです。
+en | attitude | The clerk's [attitude] wasn't good.
+ko | 태도 | 점원의 [태도]가 안 좋았어요.
+zh | 态度 | 店员的[态度]不好。
+es | actitud | La [actitud] del dependiente no fue buena.
+id | sikap | [Sikap] pegawainya kurang baik.
+vi | thái độ | [Thái độ] của nhân viên không tốt.
+
+@ ja-n3 | 確かめる | 일상·약속
+ex | 出かける前にかぎを[確かめ]ます。
+en | to check, make sure | I [check] my keys before going out.
+ko | 확인하다 | 나가기 전에 열쇠를 [확인해요].
+zh | 确认 | 出门前我[确认]一下钥匙。
+es | comprobar | [Compruebo] las llaves antes de salir.
+id | memastikan | Saya [memastikan] kunci sebelum pergi.
+vi | kiểm tra lại | Trước khi đi mình [kiểm tra] chìa khóa.
+
+@ ja-n3 | 頼る | 사람
+ex | 困った時は家族に[頼り]ます。
+en | to rely on | I [rely on] my family when in trouble.
+ko | 의지하다, 기대다 | 힘들 때는 가족에게 [의지해요].
+zh | 依靠 | 困难时我[依靠]家人。
+es | recurrir a, apoyarse en | En los apuros me [apoyo] en mi familia.
+id | mengandalkan | Saat susah saya [mengandalkan] keluarga.
+vi | dựa vào | Lúc khó khăn mình [dựa vào] gia đình.
+
+@ ja-n3 | 中止 | 일상·약속
+ex | 雨で試合が[中止]になりました。
+en | cancellation | The game was [canceled] because of rain.
+ko | 중지, 취소 | 비 때문에 경기가 [취소]됐어요.
+zh | 中止, 取消 | 因为下雨比赛[取消]了。
+es | suspensión | El partido se [suspendió] por la lluvia.
+id | pembatalan | Pertandingan [dibatalkan] karena hujan.
+vi | hủy bỏ | Trận đấu bị [hủy] vì mưa.
+
+@ ja-n3 | 通勤 | 회사·공부
+ex | 毎日一時間かけて[通勤]しています。
+en | commuting | I [commute] an hour every day.
+ko | 통근, 출퇴근 | 매일 한 시간 걸려 [출퇴근]해요.
+zh | 通勤 | 我每天花一小时[通勤]。
+es | trayecto al trabajo | Tardo una hora diaria en el [trayecto al trabajo].
+id | perjalanan ke kantor | Saya [pulang-pergi kerja] satu jam setiap hari.
+vi | đi làm hằng ngày | Ngày nào mình cũng [đi làm] mất một tiếng.
+
+@ ja-n3 | 努力 | 회사·공부
+ex | 合格のために[努力]しました。
+en | effort | I made an [effort] to pass.
+ko | 노력 | 합격하려고 [노력]했어요.
+zh | 努力 | 为了考上我很[努力]。
+es | esfuerzo | Hice un [esfuerzo] para aprobar.
+id | usaha | Saya [berusaha] agar lulus.
+vi | nỗ lực | Mình đã [nỗ lực] để thi đậu.
+
+@ ja-n3 | 慣れる | 일상·약속
+ex | 新しい仕事にやっと[慣れ]ました。
+en | to get used to | I've finally [gotten used] to the new job.
+ko | 익숙해지다 | 새 일에 드디어 [익숙해졌어요].
+zh | 适应, 习惯 | 我总算[适应]了新工作。
+es | acostumbrarse | Por fin me he [acostumbrado] al nuevo trabajo.
+id | terbiasa | Akhirnya saya [terbiasa] dengan pekerjaan baru.
+vi | quen dần | Cuối cùng mình cũng [quen] việc mới.
+
+@ ja-n3 | 悩む | 감정·생각
+ex | 仕事を辞めるかどうか[悩んで]います。
+en | to agonize over | I'm [agonizing] over whether to quit.
+ko | 고민하다 | 일을 그만둘지 [고민하고] 있어요.
+zh | 烦恼, 纠结 | 我在[纠结]要不要辞职。
+es | darle vueltas, angustiarse | Le estoy [dando vueltas] a si dejar el trabajo.
+id | bimbang, galau | Saya [bimbang] mau berhenti kerja atau tidak.
+vi | trăn trở | Mình đang [băn khoăn] có nên nghỉ việc.
+
+@ ja-n3 | 眺める | 여행·교통
+ex | 窓から海を[眺め]ていました。
+en | to gaze at | I was [gazing at] the sea from the window.
+ko | 바라보다 | 창밖으로 바다를 [바라보고] 있었어요.
+zh | 眺望 | 我从窗户[眺望]大海。
+es | contemplar | Estaba [contemplando] el mar desde la ventana.
+id | memandangi | Saya [memandangi] laut dari jendela.
+vi | ngắm nhìn | Mình đã [ngắm] biển từ cửa sổ.
+
+@ ja-n3 | 残業 | 회사·공부
+ex | 今日は二時間[残業]しました。
+en | overtime | I did two hours of [overtime] today.
+ko | 야근, 잔업 | 오늘은 두 시간 [야근]했어요.
+zh | 加班 | 今天我[加班]了两小时。
+es | horas extra | Hoy he hecho dos [horas extra].
+id | lembur | Hari ini saya [lembur] dua jam.
+vi | tăng ca | Hôm nay mình [làm thêm giờ] hai tiếng.
+
+@ ja-n3 | 反対 | 감정·생각
+ex | 父は私の留学に[反対]しています。
+en | opposition | My dad is [against] my studying abroad.
+ko | 반대 | 아버지는 제 유학을 [반대]하세요.
+zh | 反对 | 爸爸[反对]我去留学。
+es | oposición | Mi padre se [opone] a que estudie fuera.
+id | penolakan, tentangan | Ayah [menentang] saya kuliah di luar negeri.
+vi | phản đối | Bố [phản đối] mình đi du học.
+
+@ ja-n3 | 比較 | 쇼핑·돈
+ex | 二つの値段を[比較]しました。
+en | comparison | I [compared] the two prices.
+ko | 비교 | 두 가격을 [비교]했어요.
+zh | 比较 | 我[比较]了两个价格。
+es | comparación | [Comparé] los dos precios.
+id | perbandingan | Saya [membandingkan] kedua harga itu.
+vi | so sánh | Mình đã [so sánh] hai mức giá.
+
+@ ja-n3 | 表現 | 회사·공부
+ex | この[表現]は丁寧ではありません。
+en | expression | This [expression] isn't polite.
+ko | 표현 | 이 [표현]은 공손하지 않아요.
+zh | 表达方式 | 这个[说法]不够礼貌。
+es | expresión | Esta [expresión] no es educada.
+id | ungkapan | [Ungkapan] ini kurang sopan.
+vi | cách diễn đạt | [Cách nói] này không lịch sự.
+
+@ ja-n3 | 普通 | 자주 쓰는 표현
+ex | 私は[普通]の会社員です。
+en | ordinary, normal | I'm just an [ordinary] office worker.
+ko | 보통, 평범함 | 저는 [평범]한 회사원이에요.
+zh | 普通 | 我是个[普通]的公司职员。
+es | corriente, normal | Soy un empleado [corriente].
+id | biasa | Saya pegawai kantor [biasa].
+vi | bình thường | Mình là nhân viên [bình thường].
+
+@ ja-n3 | 増加 | 회사·공부
+ex | 外国人の観光客が[増加]しています。
+en | increase (statistics) | The number of foreign tourists is [increasing].
+ko | 증가 | 외국인 관광객이 [증가]하고 있어요.
+zh | 增长 | 外国游客在[增多]。
+es | incremento | Los turistas extranjeros van en [aumento].
+id | peningkatan | Wisatawan asing terus [meningkat].
+vi | gia tăng | Khách du lịch nước ngoài đang [gia tăng].
+
+@ ja-n3 | 防ぐ | 건강
+ex | 手を洗って風邪を[防ぎ]ましょう。
+en | to prevent | Wash your hands to [prevent] colds.
+ko | 막다, 예방하다 | 손을 씻어 감기를 [예방합시다].
+zh | 预防 | 勤洗手，[预防]感冒。
+es | prevenir | Lavémonos las manos para [prevenir] resfriados.
+id | mencegah | Cuci tangan untuk [mencegah] pilek.
+vi | phòng ngừa | Rửa tay để [phòng] cảm nhé.
+
+@ ja-n3 | 変化 | 날씨·건강
+ex | 春は気温の[変化]が大きいです。
+en | change (variation) | Temperature [changes] are big in spring.
+ko | 변화 | 봄에는 기온 [변화]가 커요.
+zh | 变化 | 春天气温[变化]很大。
+es | cambio, variación | En primavera hay grandes [cambios] de temperatura.
+id | perubahan | [Perubahan] suhu di musim semi besar.
+vi | sự biến đổi | Mùa xuân nhiệt độ [thay đổi] nhiều.
+
+@ ja-n3 | 募集 | 회사·공부
+ex | この店はアルバイトを[募集]しています。
+en | recruiting | This shop is [hiring] part-timers.
+ko | 모집 | 이 가게는 아르바이트를 [모집]해요.
+zh | 招聘, 招募 | 这家店在[招]兼职。
+es | convocatoria, búsqueda de personal | Esta tienda [busca] personal a tiempo parcial.
+id | lowongan, perekrutan | Toko ini [membuka lowongan] paruh waktu.
+vi | tuyển dụng | Tiệm này đang [tuyển] người làm thêm.
+
+@ ja-n3 | 満足 | 감정·생각
+ex | 今の生活に[満足]しています。
+en | satisfaction | I'm [satisfied] with my life now.
+ko | 만족 | 지금 생활에 [만족]해요.
+zh | 满足, 满意 | 我对现在的生活很[满意]。
+es | satisfacción | Estoy [satisfecho] con mi vida actual.
+id | kepuasan | Saya [puas] dengan hidup sekarang.
+vi | hài lòng | Mình [hài lòng] với cuộc sống hiện tại.
+
+@ ja-n3 | 迷う | 여행·교통
+ex | 駅の中で道に[迷い]ました。
+en | to get lost, waver | I got [lost] inside the station.
+ko | 헤매다, 망설이다 | 역 안에서 길을 [헤맸어요].
+zh | 迷路, 犹豫 | 我在车站里[迷]了路。
+es | perderse, dudar | Me [perdí] dentro de la estación.
+id | tersesat, ragu | Saya [tersesat] di dalam stasiun.
+vi | lạc, phân vân | Mình bị [lạc] trong ga.
+
+@ ja-n3 | 目的 | 여행·교통
+ex | 旅行の[目的]は何ですか。
+en | purpose | What's the [purpose] of your trip?
+ko | 목적 | 여행의 [목적]이 뭐예요?
+zh | 目的 | 您这次旅行的[目的]是什么？
+es | propósito, objetivo | ¿Cuál es el [propósito] de su viaje?
+id | tujuan | Apa [tujuan] perjalanan Anda?
+vi | mục đích | [Mục đích] chuyến đi của bạn là gì?

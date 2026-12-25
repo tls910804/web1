@@ -1,0 +1,224 @@
+@ ja-n5 | 父 | 사람
+ex | [父]は会社員です。
+en | (my) father | My [father] works for a company.
+ko | 아버지 | 저희 [아버지]는 회사원이에요.
+zh | 父亲 | 我[父亲]是公司职员。
+es | padre | Mi [padre] trabaja en una empresa.
+id | ayah | [Ayah] saya pegawai kantor.
+vi | bố | [Bố] mình là nhân viên công ty.
+
+@ ja-n5 | 母 | 사람
+ex | [母]は料理が上手です。
+en | (my) mother | My [mother] cooks well.
+ko | 어머니 | 저희 [어머니]는 요리를 잘하세요.
+zh | 母亲 | 我[母亲]很会做菜。
+es | madre | Mi [madre] cocina muy bien.
+id | ibu | [Ibu] saya pandai memasak.
+vi | mẹ | [Mẹ] mình nấu ăn giỏi.
+
+@ ja-n5 | 兄 | 사람
+ex | [兄]は大学生です。
+en | older brother | My [older brother] is a college student.
+ko | 형, 오빠 | 우리 [형]은 대학생이에요.
+zh | 哥哥 | 我[哥哥]是大学生。
+es | hermano mayor | Mi [hermano mayor] es universitario.
+id | kakak laki-laki | [Kakak laki-laki] saya mahasiswa.
+vi | anh trai | [Anh trai] mình là sinh viên.
+
+@ ja-n5 | 姉 | 사람
+ex | [姉]は東京に住んでいます。
+en | older sister | My [older sister] lives in Tokyo.
+ko | 누나, 언니 | 우리 [언니]는 도쿄에 살아요.
+zh | 姐姐 | 我[姐姐]住在东京。
+es | hermana mayor | Mi [hermana mayor] vive en Tokio.
+id | kakak perempuan | [Kakak perempuan] saya tinggal di Tokyo.
+vi | chị gái | [Chị gái] mình sống ở Tokyo.
+
+@ ja-n5 | 弟 | 사람
+ex | [弟]はゲームが好きです。
+en | younger brother | My [younger brother] likes games.
+ko | 남동생 | 제 [남동생]은 게임을 좋아해요.
+zh | 弟弟 | 我[弟弟]喜欢玩游戏。
+es | hermano menor | A mi [hermano menor] le gustan los videojuegos.
+id | adik laki-laki | [Adik laki-laki] saya suka gim.
+vi | em trai | [Em trai] mình thích chơi game.
+
+@ ja-n5 | 妹 | 사람
+ex | [妹]は高校生です。
+en | younger sister | My [younger sister] is in high school.
+ko | 여동생 | 제 [여동생]은 고등학생이에요.
+zh | 妹妹 | 我[妹妹]是高中生。
+es | hermana menor | Mi [hermana menor] está en el instituto.
+id | adik perempuan | [Adik perempuan] saya siswi SMA.
+vi | em gái | [Em gái] mình là học sinh cấp ba.
+
+@ ja-n5 | 男の子 | 사람
+ex | あの[男の子]は誰ですか。
+en | boy | Who is that [boy]?
+ko | 남자아이 | 저 [남자아이]는 누구예요?
+zh | 男孩 | 那个[男孩]是谁？
+es | niño (varón) | ¿Quién es ese [niño]?
+id | anak laki-laki | Siapa [anak laki-laki] itu?
+vi | cậu bé | [Cậu bé] kia là ai vậy?
+
+@ ja-n5 | 大人 | 사람
+ex | 料金は[大人]千円です。
+en | adult | The fee is 1,000 yen per [adult].
+ko | 어른, 성인 | 요금은 [어른]이 천 엔이에요.
+zh | 大人 | 票价[大人]一千日元。
+es | adulto | La entrada son mil yenes por [adulto].
+id | orang dewasa | Tarifnya seribu yen untuk [orang dewasa].
+vi | người lớn | Giá vé [người lớn] là một nghìn yên.
+
+@ ja-n5 | 兄弟 | 사람
+ex | [兄弟]は何人いますか。
+en | siblings, brothers | How many [siblings] do you have?
+ko | 형제 | [형제]가 몇 명이에요?
+zh | 兄弟姐妹 | 你有几个[兄弟姐妹]？
+es | hermanos | ¿Cuántos [hermanos] tienes?
+id | saudara kandung | Berapa jumlah [saudara] Anda?
+vi | anh chị em | Bạn có mấy [anh chị em]?
+
+@ ja-n5 | 留学生 | 회사·공부
+ex | 私のクラスには[留学生]がいます。
+en | international student | There's an [international student] in my class.
+ko | 유학생 | 우리 반에는 [유학생]이 있어요.
+zh | 留学生 | 我们班有[留学生]。
+es | estudiante extranjero | En mi clase hay un [estudiante extranjero].
+id | mahasiswa asing | Di kelas saya ada [mahasiswa asing].
+vi | du học sinh | Lớp mình có [du học sinh].
+
+@ ja-n5 | ご飯 | 음식
+ex | 朝は[ご飯]とみそ汁を食べます。
+en | rice, meal | I have [rice] and miso soup in the morning.
+ko | 밥 | 아침에는 [밥]과 된장국을 먹어요.
+zh | 米饭 | 早上我吃[米饭]和味噌汤。
+es | arroz, comida | Por la mañana como [arroz] y sopa de miso.
+id | nasi | Pagi hari saya makan [nasi] dan sup miso.
+vi | cơm | Buổi sáng mình ăn [cơm] với canh miso.
+
+@ ja-n5 | 肉 | 음식
+ex | 今夜は[肉]が食べたいです。
+en | meat | I want to eat [meat] tonight.
+ko | 고기 | 오늘 밤에는 [고기]가 먹고 싶어요.
+zh | 肉 | 今晚想吃[肉]。
+es | carne | Esta noche me apetece [carne].
+id | daging | Malam ini saya ingin makan [daging].
+vi | thịt | Tối nay mình muốn ăn [thịt].
+
+@ ja-n5 | 魚 | 음식
+ex | この店は[魚]がおいしいです。
+en | fish | The [fish] at this place is great.
+ko | 생선, 물고기 | 이 가게는 [생선]이 맛있어요.
+zh | 鱼 | 这家店的[鱼]很好吃。
+es | pescado | El [pescado] de este local está muy rico.
+id | ikan | [Ikan] di kedai ini enak.
+vi | cá | [Cá] ở quán này ngon.
+
+@ ja-n5 | 野菜 | 음식
+ex | もっと[野菜]を食べてください。
+en | vegetable | Please eat more [vegetables].
+ko | 채소 | [채소]를 더 많이 드세요.
+zh | 蔬菜 | 请多吃点[蔬菜]。
+es | verdura | Come más [verdura].
+id | sayur | Makanlah lebih banyak [sayur].
+vi | rau | Bạn ăn thêm [rau] nhé.
+
+@ ja-n5 | 果物 | 음식
+ex | 好きな[果物]は何ですか。
+en | fruit | What's your favorite [fruit]?
+ko | 과일 | 좋아하는 [과일]이 뭐예요?
+zh | 水果 | 你喜欢什么[水果]？
+es | fruta | ¿Cuál es tu [fruta] favorita?
+id | buah | Apa [buah] kesukaan Anda?
+vi | trái cây | Bạn thích [trái cây] gì?
+
+@ ja-n5 | 卵 | 음식
+ex | 冷蔵庫に[卵]がありません。
+en | egg | There are no [eggs] in the fridge.
+ko | 달걀 | 냉장고에 [달걀]이 없어요.
+zh | 鸡蛋 | 冰箱里没有[鸡蛋]了。
+es | huevo | No quedan [huevos] en la nevera.
+id | telur | Tidak ada [telur] di kulkas.
+vi | trứng | Trong tủ lạnh không còn [trứng].
+
+@ ja-n5 | お茶 | 음식
+ex | 温かい[お茶]をどうぞ。
+en | tea | Here's some hot [tea].
+ko | 차 (마시는) | 따뜻한 [차] 드세요.
+zh | 茶 | 请喝热[茶]。
+es | té | Tome un [té] caliente.
+id | teh | Silakan minum [teh] hangat.
+vi | trà | Mời bạn uống [trà] nóng.
+
+@ ja-n5 | 牛乳 | 음식
+ex | 毎朝、[牛乳]を飲みます。
+en | milk | I drink [milk] every morning.
+ko | 우유 | 매일 아침 [우유]를 마셔요.
+zh | 牛奶 | 我每天早上喝[牛奶]。
+es | leche | Tomo [leche] todas las mañanas.
+id | susu | Setiap pagi saya minum [susu].
+vi | sữa | Sáng nào mình cũng uống [sữa].
+
+@ ja-n5 | お酒 | 음식
+ex | 私は[お酒]を飲みません。
+en | alcohol, liquor | I don't drink [alcohol].
+ko | 술 | 저는 [술]을 안 마셔요.
+zh | 酒 | 我不喝[酒]。
+es | alcohol | No bebo [alcohol].
+id | minuman keras | Saya tidak minum [alkohol].
+vi | rượu | Mình không uống [rượu].
+
+@ ja-n5 | 塩 | 음식
+ex | [塩]を少し入れてください。
+en | salt | Please add a little [salt].
+ko | 소금 | [소금]을 조금 넣어 주세요.
+zh | 盐 | 请放一点[盐]。
+es | sal | Échale un poco de [sal].
+id | garam | Tolong masukkan sedikit [garam].
+vi | muối | Bạn cho một ít [muối] vào nhé.
+
+@ ja-n5 | 砂糖 | 음식
+ex | [砂糖]は入れないでください。
+en | sugar | Please don't add [sugar].
+ko | 설탕 | [설탕]은 넣지 마세요.
+zh | 糖 | 请不要放[糖]。
+es | azúcar | No le ponga [azúcar], por favor.
+id | gula | Tolong jangan pakai [gula].
+vi | đường (ăn) | Đừng cho [đường] nhé.
+
+@ ja-n5 | おいしい | 음식
+ex | このパンは本当に[おいしい]です。
+en | delicious | This bread is really [delicious].
+ko | 맛있다 | 이 빵은 정말 [맛있어요].
+zh | 好吃 | 这个面包真[好吃]。
+es | delicioso | Este pan está [buenísimo].
+id | enak | Roti ini benar-benar [enak].
+vi | ngon | Bánh này [ngon] thật.
+
+@ ja-n5 | 甘い | 음식
+ex | このケーキは[甘い]です。
+en | sweet | This cake is [sweet].
+ko | 달다 | 이 케이크는 [달아요].
+zh | 甜 | 这个蛋糕很[甜]。
+es | dulce | Este pastel está [dulce].
+id | manis | Kue ini [manis].
+vi | ngọt | Bánh này [ngọt].
+
+@ ja-n5 | 辛い | 음식
+ex | この料理は少し[辛い]です。
+en | spicy | This dish is a bit [spicy].
+ko | 맵다 | 이 요리는 조금 [매워요].
+zh | 辣 | 这道菜有点[辣]。
+es | picante | Este plato [pica] un poco.
+id | pedas | Masakan ini agak [pedas].
+vi | cay | Món này hơi [cay].
+
+@ ja-n5 | 熱い | 음식
+ex | スープが[熱い]から気をつけて。
+en | hot (to touch) | Careful, the soup is [hot].
+ko | 뜨겁다 | 국이 [뜨거우니까] 조심해요.
+zh | 烫 | 汤很[烫]，小心点。
+es | caliente (quemar) | Cuidado, la sopa está [caliente].
+id | panas (saat disentuh) | Hati-hati, supnya [panas].
+vi | nóng bỏng | Canh [nóng] đấy, cẩn thận.

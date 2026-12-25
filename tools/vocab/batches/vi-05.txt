@@ -1,0 +1,224 @@
+@ vi | rất | 자주 쓰는 표현
+ex | Phim này [rất] hay.
+en | very | This movie is [very] good.
+ko | 아주, 매우 | 이 영화 [아주] 재미있어요.
+ja | とても | この映画は[とても]面白いです。
+zh | 很 | 这部电影[很]好看。
+es | muy | Esta película es [muy] buena.
+id | sangat | Film ini [sangat] bagus.
+
+@ vi | quá | 자주 쓰는 표현
+ex | Cái áo này rộng [quá].
+en | too, so | This shirt is [too] loose.
+ko | 너무 | 이 옷은 [너무] 커요.
+ja | 〜すぎる | この服は大き[すぎ]ます。
+zh | 太 | 这件衣服[太]肥了。
+es | demasiado | Esta camisa me queda [demasiado] ancha.
+id | terlalu | Baju ini [terlalu] longgar.
+
+@ vi | cũng | 자주 쓰는 표현
+ex | Tôi [cũng] là sinh viên.
+en | also, too | I'm a student [too].
+ko | 또한, ~도 | 저[도] 대학생이에요.
+ja | 〜も | 私[も]学生です。
+zh | 也 | 我[也]是大学生。
+es | también | Yo [también] soy estudiante.
+id | juga | Saya [juga] mahasiswa.
+
+@ vi | chỉ | 자주 쓰는 표현
+ex | Trong ví [chỉ] còn mười nghìn.
+en | only | There's [only] ten thousand left in my wallet.
+ko | 겨우, ~만 | 지갑에 만 동[밖에] 없어요.
+ja | 〜だけ | 財布には一万ドン[しか]残っていません。
+zh | 只 | 钱包里[只]剩一万了。
+es | solo | En la cartera [solo] quedan diez mil.
+id | hanya | Di dompet [hanya] tersisa sepuluh ribu.
+
+@ vi | lại | 자주 쓰는 표현
+ex | Anh nói [lại] được không?
+en | again | Could you say that [again]?
+ko | 다시 | [다시] 말해 주실래요?
+ja | もう一度 | [もう一度]言ってもらえますか。
+zh | 再一次 | 你能[再]说一遍吗？
+es | otra vez | ¿Puede decirlo [otra vez]?
+id | lagi | Bisa diulang [lagi]?
+
+@ vi | cùng | 일상·약속
+ex | Mình đi ăn [cùng] nhé.
+en | together | Let's go eat [together].
+ko | 함께, 같이 | 우리 [같이] 밥 먹으러 가요.
+ja | 一緒に | [一緒に]ご飯に行きましょう。
+zh | 一起 | 我们[一起]去吃饭吧。
+es | juntos | Vamos a comer [juntos].
+id | bersama | Ayo makan [bersama].
+
+@ vi | một | 시간·약속
+ex | Tôi chỉ có [một] em gái.
+en | one | I have only [one] younger sister.
+ko | 하나 | 여동생이 [한] 명뿐이에요.
+ja | 一つ、一 | 妹は[一]人だけです。
+zh | 一 | 我只有[一]个妹妹。
+es | uno | Solo tengo [una] hermana menor.
+id | satu | Saya hanya punya [satu] adik perempuan.
+
+@ vi | hai | 시간·약속
+ex | Cho tôi [hai] bát phở.
+en | two | [Two] bowls of pho, please.
+ko | 둘 | 쌀국수 [두] 그릇 주세요.
+ja | 二つ、二 | フォーを[二]杯ください。
+zh | 二，两 | 来[两]碗河粉。
+es | dos | Póngame [dos] cuencos de pho.
+id | dua | Minta [dua] mangkuk pho.
+
+@ vi | mười | 시간·약속
+ex | Còn [mười] phút nữa thôi.
+en | ten | Only [ten] minutes left.
+ko | 열, 10 | 이제 [10]분 남았어요.
+ja | 十 | あと[十]分しかありません。
+zh | 十 | 只剩[十]分钟了。
+es | diez | Solo quedan [diez] minutos.
+id | sepuluh | Tinggal [sepuluh] menit lagi.
+
+@ vi | trăm | 쇼핑·돈
+ex | Hội trường có một [trăm] chỗ ngồi.
+en | hundred | The hall has one [hundred] seats.
+ko | 백(100) | 강당에는 좌석이 [백] 개 있어요.
+ja | 百 | 講堂には[百]席あります。
+zh | 百 | 礼堂有一[百]个座位。
+es | cien | La sala tiene [cien] asientos.
+id | ratus | Aula ini punya se[ratus] kursi.
+
+@ vi | nghìn | 쇼핑·돈
+ex | Trà đá chỉ năm [nghìn] thôi.
+en | thousand | Iced tea is just five [thousand].
+ko | 천(1000) | 아이스티는 5[천] 동밖에 안 해요.
+ja | 千 | アイスティーはたった五[千]ドンです。
+zh | 千 | 冰茶只要五[千]盾。
+es | mil | El té helado cuesta solo cinco [mil].
+id | ribu | Es teh cuma lima [ribu].
+
+@ vi | bát | 음식
+ex | Con ăn thêm một [bát] nữa đi.
+en | bowl | Have one more [bowl], sweetie.
+ko | 그릇, 공기 | 한 [그릇] 더 먹어요.
+ja | お椀、茶碗 | もう一[杯]食べてください。
+zh | 碗 | 你再吃一[碗]吧。
+es | cuenco, tazón | Cómete otro [tazón], anda.
+id | mangkuk | Makan satu [mangkuk] lagi, Nak.
+
+@ vi | đũa | 음식
+ex | Cho tôi xin đôi [đũa] mới.
+en | chopsticks | Could I have new [chopsticks]?
+ko | 젓가락 | 새 [젓가락] 좀 주세요.
+ja | 箸 | 新しい[お箸]をください。
+zh | 筷子 | 请给我一双新[筷子]。
+es | palillos | ¿Me da unos [palillos] nuevos?
+id | sumpit | Boleh minta [sumpit] baru?
+
+@ vi | thìa | 음식
+ex | Ăn canh thì dùng [thìa].
+en | spoon | Use a [spoon] for the soup.
+ko | 숟가락 | 국은 [숟가락]으로 먹어요.
+ja | スプーン | スープは[スプーン]で飲みます。
+zh | 勺子 | 喝汤要用[勺子]。
+es | cuchara | La sopa se toma con [cuchara].
+id | sendok | Makan sup pakai [sendok].
+
+@ vi | phở | 음식
+ex | Sáng nay tôi ăn [phở] bò.
+en | pho (rice noodle soup) | I had beef [pho] this morning.
+ko | 쌀국수 | 아침에 소고기 [쌀국수]를 먹었어요.
+ja | フォー | 今朝は牛肉の[フォー]を食べました。
+zh | 河粉 | 今天早上我吃了牛肉[河粉]。
+es | pho (sopa de fideos) | Esta mañana he desayunado [pho] de ternera.
+id | pho (mi beras kuah) | Tadi pagi saya makan [pho] sapi.
+
+@ vi | bánh mì | 음식
+ex | Tôi mua [bánh mì] mang đi.
+en | bread, banh mi | I got a [banh mi] to go.
+ko | 빵, 반미 | [반미]를 포장해 왔어요.
+ja | パン、バインミー | [バインミー]を持ち帰りで買いました。
+zh | 面包，法棍三明治 | 我买了个[越式面包]带走。
+es | pan, bocadillo | He pedido un [bocadillo] para llevar.
+id | roti | Saya beli [roti] isi untuk dibawa.
+
+@ vi | thịt | 음식
+ex | Tôi không ăn được [thịt] dê.
+en | meat | I can't eat goat [meat].
+ko | 고기 | 저는 염소 [고기]는 못 먹어요.
+ja | 肉 | ヤギの[肉]は食べられません。
+zh | 肉 | 我吃不了羊[肉]。
+es | carne | No puedo comer [carne] de cabra.
+id | daging | Saya tidak bisa makan [daging] kambing.
+
+@ vi | cá | 음식
+ex | Ở biển thì [cá] tươi lắm.
+en | fish | By the sea, the [fish] is very fresh.
+ko | 생선, 물고기 | 바닷가는 [생선]이 아주 신선해요.
+ja | 魚 | 海の近くは[魚]がとても新鮮です。
+zh | 鱼 | 海边的[鱼]很新鲜。
+es | pescado, pez | En la costa el [pescado] es muy fresco.
+id | ikan | Di pantai [ikan]nya segar sekali.
+
+@ vi | rau | 음식
+ex | Con phải ăn nhiều [rau] vào.
+en | vegetables | You need to eat more [vegetables].
+ko | 채소 | [채소]를 많이 먹어야 해요.
+ja | 野菜 | [野菜]をたくさん食べてください。
+zh | 蔬菜 | 你要多吃[蔬菜]。
+es | verdura | Tienes que comer más [verdura].
+id | sayur | Kamu harus makan banyak [sayur].
+
+@ vi | hoa quả | 음식
+ex | Ăn xong nhà tôi hay ăn [hoa quả].
+en | fruit | After meals we usually have [fruit].
+ko | 과일 | 우리 집은 식후에 [과일]을 자주 먹어요.
+ja | 果物 | うちは食後によく[果物]を食べます。
+zh | 水果 | 我家饭后常吃[水果]。
+es | fruta | En casa solemos tomar [fruta] de postre.
+id | buah-buahan | Habis makan kami biasanya makan [buah].
+
+@ vi | trứng | 음식
+ex | Tủ lạnh hết [trứng] rồi.
+en | egg | We're out of [eggs].
+ko | 달걀 | 냉장고에 [달걀]이 다 떨어졌어요.
+ja | 卵 | 冷蔵庫の[卵]がなくなりました。
+zh | 鸡蛋 | 冰箱里没[鸡蛋]了。
+es | huevo | Ya no quedan [huevos] en la nevera.
+id | telur | [Telur] di kulkas sudah habis.
+
+@ vi | sữa | 음식
+ex | Bé uống [sữa] trước khi ngủ.
+en | milk | The baby drinks [milk] before bed.
+ko | 우유 | 아기는 자기 전에 [우유]를 마셔요.
+ja | 牛乳、ミルク | 赤ちゃんは寝る前に[ミルク]を飲みます。
+zh | 牛奶 | 宝宝睡前喝[奶]。
+es | leche | El niño toma [leche] antes de dormir.
+id | susu | Si kecil minum [susu] sebelum tidur.
+
+@ vi | cà phê | 음식
+ex | Sáng nào tôi cũng pha [cà phê].
+en | coffee | I make [coffee] every morning.
+ko | 커피 | 저는 아침마다 [커피]를 타요.
+ja | コーヒー | 毎朝[コーヒー]をいれます。
+zh | 咖啡 | 我每天早上都泡[咖啡]。
+es | café | Preparo [café] todas las mañanas.
+id | kopi | Setiap pagi saya menyeduh [kopi].
+
+@ vi | chè | 음식
+ex | Người Hà Nội hay uống [chè] xanh.
+en | green tea, sweet dessert soup | People in Hanoi often drink green [tea].
+ko | 차(북부), 단 디저트 | 하노이 사람들은 녹[차]를 자주 마셔요.
+ja | お茶（北部） | ハノイの人はよく緑[茶]を飲みます。
+zh | 茶叶茶，甜汤 | 河内人常喝绿[茶]。
+es | té verde | En Hanói se toma mucho [té] verde.
+id | teh hijau | Orang Hanoi sering minum [teh] hijau.
+
+@ vi | đói | 건강
+ex | Tôi [đói] bụng quá.
+en | hungry | I'm so [hungry].
+ko | 배고프다 | 배가 너무 [고파요].
+ja | お腹がすいた | [お腹がすいて]たまりません。
+zh | 饿 | 我好[饿]。
+es | tener hambre | Tengo muchísima [hambre].
+id | lapar | Saya [lapar] sekali.

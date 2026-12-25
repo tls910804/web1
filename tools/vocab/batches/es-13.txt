@@ -1,0 +1,224 @@
+@ es-delea | semana | 시간·약속
+ex | Voy al gimnasio dos veces por [semana].
+en | week | I go to the gym twice a [week].
+ko | 주, 일주일 | [일주일]에 두 번 헬스장에 가요.
+ja | 週 | [週]に二回ジムに行きます。
+zh | 星期 | 我每[周]去两次健身房。
+id | minggu | Saya ke gym dua kali se[minggu].
+vi | tuần | Mình đi tập mỗi [tuần] hai lần.
+
+@ es-delea | mes | 시간·약속
+ex | El próximo [mes] me voy a Perú.
+en | month | Next [month] I'm going to Peru.
+ko | 달, 개월 | 다음 [달]에 페루에 가요.
+ja | 月 | 来[月]ペルーに行きます。
+zh | 月份 | 下个[月]我去秘鲁。
+id | bulan | [Bulan] depan saya pergi ke Peru.
+vi | tháng | [Tháng] sau mình đi Peru.
+
+@ es-delea | año | 시간·약속
+ex | Este [año] quiero aprender a nadar.
+en | year | This [year] I want to learn to swim.
+ko | 해, 년 | 올[해]는 수영을 배우고 싶어요.
+ja | 年 | 今[年]は水泳を習いたいです。
+zh | 年 | 今[年]我想学游泳。
+id | tahun | [Tahun] ini saya ingin belajar berenang.
+vi | năm | [Năm] nay mình muốn học bơi.
+
+@ es-delea | hora | 시간·약속
+ex | La clase dura una [hora].
+en | hour | The class lasts an [hour].
+ko | 시간 (60분) | 수업은 한 [시간]이에요.
+ja | 時間（長さ） | 授業は一[時間]です。
+zh | 小时 | 一节课上一个[小时]。
+id | jam | Kelasnya satu [jam].
+vi | tiếng, giờ | Buổi học kéo dài một [tiếng].
+
+@ es-delea | minuto | 시간·약속
+ex | Vuelvo en cinco [minutos].
+en | minute | I'll be back in five [minutes].
+ko | 분 | 5[분] 뒤에 돌아올게요.
+ja | 分 | 五[分]で戻ります。
+zh | 分钟 | 我五[分钟]后回来。
+id | menit | Saya kembali lima [menit] lagi.
+vi | phút | Năm [phút] nữa mình quay lại.
+
+@ es-delea | ayer | 시간·약속
+ex | [Ayer] no fui a clase.
+en | yesterday | I didn't go to class [yesterday].
+ko | 어제 | [어제]는 수업에 안 갔어요.
+ja | 昨日 | [昨日]は授業に行きませんでした。
+zh | 昨天 | 我[昨天]没去上课。
+id | kemarin | [Kemarin] saya tidak masuk kelas.
+vi | hôm qua | [Hôm qua] mình không đi học.
+
+@ es-delea | hoy | 시간·약속
+ex | [Hoy] no trabajo.
+en | today | I'm not working [today].
+ko | 오늘 | [오늘]은 일 안 해요.
+ja | 今日 | [今日]は仕事がありません。
+zh | 今天 | [今天]我不上班。
+id | hari ini | [Hari ini] saya tidak kerja.
+vi | hôm nay | [Hôm nay] mình không đi làm.
+
+@ es-delea | tarde | 시간·약속
+ex | Por la [tarde] hago deporte.
+en | afternoon | I do sports in the [afternoon].
+ko | 오후 | [오후]에는 운동을 해요.
+ja | 午後 | [午後]は運動します。
+zh | 下午 | 我[下午]运动。
+id | sore | [Sore] hari saya berolahraga.
+vi | buổi chiều | [Buổi chiều] mình tập thể thao.
+
+@ es-delea | fin de semana | 시간·약속
+ex | ¿Qué haces el [fin de semana]?
+en | weekend | What are you doing this [weekend]?
+ko | 주말 | [주말]에 뭐 해요?
+ja | 週末 | [週末]は何をしますか。
+zh | 周末 | 你[周末]做什么？
+id | akhir pekan | [Akhir pekan] kamu ngapain?
+vi | cuối tuần | [Cuối tuần] bạn làm gì?
+
+@ es-delea | lunes | 시간·약속
+ex | El [lunes] tengo un examen.
+en | Monday | I have an exam on [Monday].
+ko | 월요일 | [월요일]에 시험이 있어요.
+ja | 月曜日 | [月曜日]に試験があります。
+zh | 星期一 | 我[星期一]有考试。
+id | hari Senin | [Hari Senin] saya ada ujian.
+vi | thứ Hai | [Thứ Hai] mình có bài thi.
+
+@ es-delea | domingo | 시간·약속
+ex | Los [domingos] me levanto tarde.
+en | Sunday | I get up late on [Sundays].
+ko | 일요일 | [일요일]에는 늦게 일어나요.
+ja | 日曜日 | [日曜日]は遅く起きます。
+zh | 星期天 | 我[星期天]起得晚。
+id | hari Minggu | [Hari Minggu] saya bangun siang.
+vi | Chủ nhật | [Chủ nhật] mình dậy muộn.
+
+@ es-delea | primavera | 날씨·건강
+ex | En [primavera] hay muchas flores.
+en | spring | There are lots of flowers in [spring].
+ko | 봄 | [봄]에는 꽃이 많이 펴요.
+ja | 春 | [春]は花がたくさん咲きます。
+zh | 春天 | [春天]有很多花。
+id | musim semi | Di [musim semi] banyak bunga.
+vi | mùa xuân | [Mùa xuân] có nhiều hoa.
+
+@ es-delea | otoño | 날씨·건강
+ex | En [otoño] caen las hojas.
+en | autumn, fall | Leaves fall in [autumn].
+ko | 가을 | [가을]에는 낙엽이 져요.
+ja | 秋 | [秋]は葉が落ちます。
+zh | 秋天 | [秋天]树叶会落。
+id | musim gugur | Daun berjatuhan di [musim gugur].
+vi | mùa thu | [Mùa thu] lá rụng.
+
+@ es-delea | pronto | 시간·약속
+ex | Nos vemos [pronto].
+en | soon | See you [soon].
+ko | 곧 | [곧] 만나요.
+ja | すぐに、近いうちに | また[近いうちに]会いましょう。
+zh | 很快，不久 | [回头]见。
+id | segera | Sampai jumpa [segera].
+vi | sớm | Hẹn [sớm] gặp lại.
+
+@ es-delea | temprano | 시간·약속
+ex | Hoy he llegado [temprano].
+en | early | I arrived [early] today.
+ko | 일찍 | 오늘은 [일찍] 왔어요.
+ja | 早く | 今日は[早く]着きました。
+zh | 早 | 我今天到得很[早]。
+id | awal | Hari ini saya datang lebih [awal].
+vi | sớm (giờ giấc) | Hôm nay mình đến [sớm].
+
+@ es-delea | antes | 시간·약속
+ex | Lávate las manos [antes] de comer.
+en | before | Wash your hands [before] eating.
+ko | 전에 | 먹기 [전에] 손을 씻으세요.
+ja | 前に | 食べる[前に]手を洗ってください。
+zh | 以前，之前 | 吃饭[前]要洗手。
+id | sebelum | Cuci tangan [sebelum] makan.
+vi | trước khi | Rửa tay [trước khi] ăn.
+
+@ es-delea | después | 시간·약속
+ex | [Después] de cenar, paseamos.
+en | after | [After] dinner, we take a walk.
+ko | 후에 | 저녁 먹은 [후에] 산책해요.
+ja | 後で | 夕食の[後で]散歩します。
+zh | 之后 | 吃完晚饭[后]我们去散步。
+id | setelah | [Setelah] makan malam, kami jalan-jalan.
+vi | sau khi | [Sau khi] ăn tối, chúng mình đi dạo.
+
+@ es-delea | ahora | 시간·약속
+ex | [Ahora] no puedo hablar.
+en | now | I can't talk [now].
+ko | 지금 | [지금]은 통화를 못 해요.
+ja | 今 | [今]は話せません。
+zh | 现在 | 我[现在]不方便说话。
+id | sekarang | [Sekarang] saya tidak bisa bicara.
+vi | bây giờ | [Bây giờ] mình không nói chuyện được.
+
+@ es-delea | luego | 시간·약속
+ex | Primero estudio y [luego] juego.
+en | then, later | First I study and [then] I play.
+ko | 그다음에 | 먼저 공부하고 [그다음에] 놀아요.
+ja | それから | まず勉強して、[それから]遊びます。
+zh | 然后 | 我先学习，[然后]玩。
+id | lalu | Saya belajar dulu, [lalu] bermain.
+vi | rồi sau đó | Mình học trước [rồi] mới chơi.
+
+@ es-delea | fecha | 시간·약속
+ex | ¿Qué [fecha] es hoy?
+en | date | What's the [date] today?
+ko | 날짜 | 오늘 [날짜]가 어떻게 돼요?
+ja | 日付 | 今日の[日付]は何日ですか。
+zh | 日期 | 今天几[号]？
+id | tanggal | Hari ini [tanggal] berapa?
+vi | ngày tháng | Hôm nay là [ngày] mấy?
+
+@ es-delea | vacaciones | 여행·교통
+ex | Estoy de [vacaciones] en Chile.
+en | vacation, holidays | I'm on [vacation] in Chile.
+ko | 휴가, 방학 | 저는 칠레에서 [휴가] 중이에요.
+ja | 休暇 | チリで[休暇]中です。
+zh | 假期 | 我在智利度[假]。
+id | liburan | Saya sedang [liburan] di Chili.
+vi | kỳ nghỉ | Mình đang [nghỉ phép] ở Chile.
+
+@ es-delea | horario | 시간·약속
+ex | ¿Cuál es el [horario] de la tienda?
+en | schedule, hours | What are the shop's opening [hours]?
+ko | 영업시간, 시간표 | 가게 [영업시간]이 어떻게 돼요?
+ja | 時間割、営業時間 | 店の[営業時間]は何時ですか。
+zh | 营业时间，时间表 | 商店的[营业时间]是什么？
+id | jadwal | Bagaimana [jam buka] tokonya?
+vi | giờ giấc, lịch | [Giờ mở cửa] của tiệm là mấy giờ?
+
+@ es-delea | cita | 일상·약속
+ex | Tengo una [cita] con el dentista.
+en | appointment | I have a dentist's [appointment].
+ko | 예약, 약속 | 치과 [예약]이 있어요.
+ja | 予約 | 歯医者の[予約]があります。
+zh | 预约 | 我[约]了牙医。
+id | janji temu | Saya ada [janji] dengan dokter gigi.
+vi | lịch hẹn | Mình có [hẹn] với nha sĩ.
+
+@ es-delea | próximo | 시간·약속
+ex | La [próxima] clase es el jueves.
+en | next | The [next] class is on Thursday.
+ko | 다음의 | [다음] 수업은 목요일이에요.
+ja | 次の | [次の]授業は木曜日です。
+zh | 下一个 | [下]一节课是星期四。
+id | berikutnya | Kelas [berikutnya] hari Kamis.
+vi | tiếp theo | Buổi học [tiếp theo] là thứ Năm.
+
+@ es-delea | último | 시간·약속
+ex | Es el [último] autobús del día.
+en | last | It's the [last] bus of the day.
+ko | 마지막의 | 오늘 [마지막] 버스예요.
+ja | 最後の | 今日の[最後の]バスです。
+zh | 最后的 | 这是今天的[末]班车。
+id | terakhir | Ini bus [terakhir] hari ini.
+vi | cuối cùng | Đây là chuyến xe [cuối cùng] trong ngày.

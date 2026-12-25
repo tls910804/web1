@@ -1,0 +1,224 @@
+@ en | price | 쇼핑·돈
+ex | What's the [price] of this lamp?
+ko | 가격 | 이 스탠드 [가격]이 얼마예요?
+ja | 値段 | このランプの[値段]はいくらですか。
+zh | 价格 | 这盏灯的[价格]是多少？
+es | precio | ¿Cuál es el [precio] de esta lámpara?
+id | harga | Berapa [harga] lampu ini?
+vi | giá | [Giá] cái đèn này bao nhiêu?
+
+@ en | buy | 쇼핑·돈
+ex | I want to [buy] a new phone.
+ko | 사다 | 새 휴대폰을 [사고] 싶어요.
+ja | 買う | 新しい携帯を[買い]たいです。
+zh | 买 | 我想[买]个新手机。
+es | comprar | Quiero [comprar] un móvil nuevo.
+id | membeli | Saya ingin [membeli] ponsel baru.
+vi | mua | Mình muốn [mua] điện thoại mới.
+
+@ en | sell | 쇼핑·돈
+ex | They [sell] used books here.
+ko | 팔다 | 여기서는 헌책을 [팔아요].
+ja | 売る | ここでは古本を[売って]います。
+zh | 卖 | 这里[卖]二手书。
+es | vender | Aquí [venden] libros usados.
+id | menjual | Di sini [menjual] buku bekas.
+vi | bán | Ở đây [bán] sách cũ.
+
+@ en | pay | 쇼핑·돈
+ex | Can I [pay] by card?
+ko | 지불하다, 내다 | 카드로 [계산]해도 돼요?
+ja | 支払う | カードで[払え]ますか。
+zh | 付款 | 可以刷卡[付款]吗？
+es | pagar | ¿Puedo [pagar] con tarjeta?
+id | membayar | Bisa [bayar] pakai kartu?
+vi | trả tiền | Mình [trả] bằng thẻ được không?
+
+@ en | change money | 쇼핑·돈
+ex | Where can I [change money]?
+ko | 환전하다 | 어디에서 [환전할] 수 있어요?
+ja | 両替する | どこで[両替でき]ますか。
+zh | 换钱 | 在哪里可以[换钱]？
+es | cambiar dinero | ¿Dónde puedo [cambiar dinero]?
+id | menukar uang | Di mana saya bisa [menukar uang]?
+vi | đổi tiền | Mình [đổi tiền] ở đâu được?
+
+@ en | sale | 쇼핑·돈
+ex | These boots were on [sale].
+ko | 할인 판매, 세일 | 이 부츠는 [세일]할 때 샀어요.
+ja | セール | このブーツは[セール]で買いました。
+zh | 大减价 | 这双靴子是[打折]时买的。
+es | rebajas | Estas botas estaban de [rebajas].
+id | obral | Sepatu bot ini dibeli saat [obral].
+vi | đợt giảm giá | Đôi bốt này mua lúc đang [giảm giá].
+
+@ en | try on | 쇼핑·돈
+ex | Can I [try on] this jacket?
+ko | 입어 보다 | 이 재킷 [입어 봐도] 돼요?
+ja | 試着する | このジャケットを[試着して]もいいですか。
+zh | 试穿 | 我可以[试穿]这件夹克吗？
+es | probarse | ¿Puedo [probarme] esta chaqueta?
+id | mencoba pakaian | Boleh saya [coba] jaket ini?
+vi | mặc thử | Mình [mặc thử] áo khoác này được không?
+
+@ en | fit | 쇼핑·돈
+ex | These jeans don't [fit] me.
+ko | (크기가) 맞다 | 이 청바지는 저한테 안 [맞아요].
+ja | サイズが合う | このジーンズは私には[合い]ません。
+zh | 合身 | 这条牛仔裤我穿不[合身]。
+es | quedar bien de talla | Estos vaqueros no me [quedan].
+id | pas di badan | Celana jins ini tidak [pas] di saya.
+vi | vừa (cỡ) | Cái quần jean này mình mặc không [vừa].
+
+@ en | size | 쇼핑·돈
+ex | Do you have a smaller [size]?
+ko | 크기, 치수 | 더 작은 [사이즈] 있어요?
+ja | サイズ | もっと小さい[サイズ]はありますか。
+zh | 尺码 | 有小一点的[尺码]吗？
+es | talla | ¿Tienen una [talla] más pequeña?
+id | ukuran | Ada [ukuran] yang lebih kecil?
+vi | cỡ | Có [cỡ] nhỏ hơn không?
+
+@ en | clothes | 쇼핑·돈
+ex | I need some warm [clothes].
+ko | 옷 | 따뜻한 [옷]이 좀 필요해요.
+ja | 服 | 暖かい[服]が必要です。
+zh | 衣服 | 我需要些暖和的[衣服]。
+es | ropa | Necesito [ropa] de abrigo.
+id | pakaian | Saya perlu [pakaian] hangat.
+vi | quần áo | Mình cần ít [quần áo] ấm.
+
+@ en | shoes | 쇼핑·돈
+ex | Those [shoes] look nice on you.
+ko | 신발 | 그 [신발] 잘 어울려요.
+ja | 靴 | その[靴]、似合っていますね。
+zh | 鞋子 | 那双[鞋]很适合你。
+es | zapatos | Esos [zapatos] te quedan bien.
+id | sepatu | [Sepatu] itu cocok untukmu.
+vi | giày | Đôi [giày] đó hợp với bạn đấy.
+
+@ en | bag | 쇼핑·돈
+ex | Do you need a [bag]?
+ko | 가방, 봉투 | [봉투] 필요하세요?
+ja | 袋, かばん | [袋]はご利用ですか。
+zh | 袋子, 包 | 需要[袋子]吗？
+es | bolsa | ¿Quiere una [bolsa]?
+id | tas, kantong | Perlu [kantong]?
+vi | túi | Bạn có cần [túi] không?
+
+@ en | wrap | 쇼핑·돈
+ex | Could you [wrap] it as a present?
+ko | 포장하다 | 선물용으로 [포장해] 주실래요?
+ja | 包む, 包装する | プレゼント用に[包んで]もらえますか。
+zh | 包装 | 能帮我[包]成礼物吗？
+es | envolver | ¿Me lo puede [envolver] para regalo?
+id | membungkus | Bisa tolong [dibungkus] untuk kado?
+vi | gói | Bạn [gói] quà giúp mình nhé?
+
+@ en | deliver | 쇼핑·돈
+ex | Do you [deliver] to this area?
+ko | 배달하다 | 이 지역도 [배달돼요]?
+ja | 配達する | この地域にも[配達して]いますか。
+zh | 送货 | 这个区域能[送]吗？
+es | repartir a domicilio | ¿[Reparten] en esta zona?
+id | mengantar | Apakah bisa [mengantar] ke daerah ini?
+vi | giao tận nơi | Khu này có [giao] tới không?
+
+@ en | free | 쇼핑·돈
+ex | The app is [free] to use.
+ko | 무료의 | 그 앱은 [무료]로 쓸 수 있어요.
+ja | 無料の | そのアプリは[無料]で使えます。
+zh | 免费 | 这个应用[免费]使用。
+es | gratis | La aplicación es [gratis].
+id | gratis | Aplikasi itu [gratis] dipakai.
+vi | miễn phí | Ứng dụng này dùng [miễn phí].
+
+@ en | money | 쇼핑·돈
+ex | There's no [money] in my wallet.
+ko | 돈 | 지갑에 [돈]이 없어요.
+ja | お金 | 財布に[お金]がありません。
+zh | 钱 | 我钱包里没有[钱]。
+es | dinero | No hay [dinero] en mi cartera.
+id | uang | Tidak ada [uang] di dompet saya.
+vi | tiền | Ví mình không còn [tiền].
+
+@ en | job | 취미·일
+ex | She loves her new [job].
+ko | 직업, 일 | 그녀는 새 [일]을 정말 좋아해요.
+ja | 仕事 | 彼女は新しい[仕事]が大好きです。
+zh | 工作 | 她很喜欢她的新[工作]。
+es | trabajo, empleo | Le encanta su nuevo [trabajo].
+id | pekerjaan | Dia suka [pekerjaan] barunya.
+vi | công việc | Cô ấy rất thích [công việc] mới.
+
+@ en | work from home | 회사·공부
+ex | I [work from home] on Fridays.
+ko | 재택근무하다 | 금요일에는 [재택근무해요].
+ja | 在宅勤務する | 金曜日は[在宅勤務して]います。
+zh | 居家办公 | 我周五[居家办公]。
+es | teletrabajar | Los viernes [teletrabajo].
+id | bekerja dari rumah | Saya [bekerja dari rumah] tiap Jumat.
+vi | làm việc tại nhà | Thứ Sáu mình [làm việc tại nhà].
+
+@ en | break | 회사·공부
+ex | Let's take a short [break].
+ko | 휴식 | 잠깐 [쉬는 시간]을 가져요.
+ja | 休憩 | 少し[休憩し]ましょう。
+zh | 休息时间 | 我们[休息]一下吧。
+es | descanso | Hagamos un [descanso] corto.
+id | istirahat | Ayo [istirahat] sebentar.
+vi | giờ giải lao | Mình [giải lao] chút đi.
+
+@ en | meeting | 회사·공부
+ex | The [meeting] starts in five minutes.
+ko | 회의 | [회의]가 5분 뒤에 시작해요.
+ja | 会議 | [会議]は5分後に始まります。
+zh | 会议 | [会议]五分钟后开始。
+es | reunión | La [reunión] empieza en cinco minutos.
+id | rapat | [Rapat] dimulai lima menit lagi.
+vi | cuộc họp | [Cuộc họp] bắt đầu sau năm phút.
+
+@ en | homework | 회사·공부
+ex | Did you finish your [homework]?
+ko | 숙제 | [숙제] 다 했어요?
+ja | 宿題 | [宿題]は終わりましたか。
+zh | 家庭作业 | 你[作业]做完了吗？
+es | deberes | ¿Has terminado los [deberes]?
+id | pekerjaan rumah | Sudah selesai [pekerjaan rumahnya]?
+vi | bài tập về nhà | Bạn làm xong [bài tập về nhà] chưa?
+
+@ en | class | 회사·공부
+ex | My first [class] is at nine.
+ko | 수업 | 첫 [수업]은 아홉 시예요.
+ja | 授業 | 最初の[授業]は9時です。
+zh | 课 | 我第一节[课]九点开始。
+es | clase | Mi primera [clase] es a las nueve.
+id | kelas | [Kelas] pertama saya jam sembilan.
+vi | tiết học | [Tiết học] đầu của mình lúc chín giờ.
+
+@ en | exam | 회사·공부
+ex | I passed the driving [exam].
+ko | 시험 | 운전 [시험]에 붙었어요.
+ja | 試験 | 運転免許の[試験]に受かりました。
+zh | 考试 | 我通过了驾驶[考试]。
+es | examen | Aprobé el [examen] de conducir.
+id | ujian | Saya lulus [ujian] mengemudi.
+vi | kỳ thi | Mình đậu [kỳ thi] lái xe rồi.
+
+@ en | learn | 회사·공부
+ex | I want to [learn] how to swim.
+ko | 배우다 | 수영을 [배우고] 싶어요.
+ja | 習う | 水泳を[習い]たいです。
+zh | 学 | 我想[学]游泳。
+es | aprender | Quiero [aprender] a nadar.
+id | belajar | Saya ingin [belajar] berenang.
+vi | học | Mình muốn [học] bơi.
+
+@ en | teach | 회사·공부
+ex | Can you [teach] me that song?
+ko | 가르치다 | 그 노래 좀 [가르쳐] 줄래요?
+ja | 教える | その歌を[教えて]くれますか。
+zh | 教 | 你能[教]我那首歌吗？
+es | enseñar (dar clase) | ¿Me [enseñas] esa canción?
+id | mengajari | Bisa [ajari] saya lagu itu?
+vi | dạy | Bạn [dạy] mình bài đó được không?

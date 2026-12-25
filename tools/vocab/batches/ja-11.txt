@@ -1,0 +1,224 @@
+@ ja-n5 | 駅 | 여행·교통
+ex | [駅]まで歩いて五分です。
+en | station | It's a five-minute walk to the [station].
+ko | 역 | [역]까지 걸어서 5분이에요.
+zh | 车站 | 走到[车站]要五分钟。
+es | estación | La [estación] está a cinco minutos a pie.
+id | stasiun | Ke [stasiun] lima menit jalan kaki.
+vi | nhà ga | Đi bộ đến [ga] mất năm phút.
+
+@ ja-n5 | 地下鉄 | 여행·교통
+ex | 会社まで[地下鉄]で行きます。
+en | subway | I go to work by [subway].
+ko | 지하철 | 회사까지 [지하철]로 가요.
+zh | 地铁 | 我坐[地铁]去公司。
+es | metro | Voy al trabajo en [metro].
+id | kereta bawah tanah | Saya ke kantor naik [kereta bawah tanah].
+vi | tàu điện ngầm | Mình đi làm bằng [tàu điện ngầm].
+
+@ ja-n5 | 自転車 | 여행·교통
+ex | 雨の日は[自転車]に乗りません。
+en | bicycle | I don't ride my [bicycle] on rainy days.
+ko | 자전거 | 비 오는 날에는 [자전거]를 안 타요.
+zh | 自行车 | 下雨天我不骑[自行车]。
+es | bicicleta | Los días de lluvia no voy en [bicicleta].
+id | sepeda | Saat hujan saya tidak naik [sepeda].
+vi | xe đạp | Ngày mưa mình không đi [xe đạp].
+
+@ ja-n5 | 飛行機 | 여행·교통
+ex | [飛行機]で二時間かかります。
+en | airplane | It takes two hours by [plane].
+ko | 비행기 | [비행기]로 두 시간 걸려요.
+zh | 飞机 | 坐[飞机]要两个小时。
+es | avión | Se tarda dos horas en [avión].
+id | pesawat | Naik [pesawat] butuh dua jam.
+vi | máy bay | Đi [máy bay] mất hai tiếng.
+
+@ ja-n5 | 信号 | 여행·교통
+ex | [信号]が青になりました。
+en | traffic light | The [light] turned green.
+ko | 신호등 | [신호등]이 초록불이 됐어요.
+zh | 红绿灯 | [红绿灯]变绿了。
+es | semáforo | El [semáforo] se ha puesto en verde.
+id | lampu lalu lintas | [Lampu lalu lintas]nya sudah hijau.
+vi | đèn giao thông | [Đèn] chuyển xanh rồi.
+
+@ ja-n5 | 交差点 | 여행·교통
+ex | 次の[交差点]を右に曲がります。
+en | intersection | Turn right at the next [intersection].
+ko | 교차로, 사거리 | 다음 [사거리]에서 오른쪽으로 돌아요.
+zh | 十字路口 | 在下一个[路口]右转。
+es | cruce | Gira a la derecha en el próximo [cruce].
+id | persimpangan | Belok kanan di [persimpangan] berikutnya.
+vi | ngã tư | Rẽ phải ở [ngã tư] tiếp theo.
+
+@ ja-n5 | 地図 | 여행·교통
+ex | スマホで[地図]を見ます。
+en | map | I check the [map] on my phone.
+ko | 지도 | 휴대폰으로 [지도]를 봐요.
+zh | 地图 | 我用手机看[地图]。
+es | mapa | Miro el [mapa] en el móvil.
+id | peta | Saya melihat [peta] di ponsel.
+vi | bản đồ | Mình xem [bản đồ] trên điện thoại.
+
+@ ja-n5 | 郵便局 | 장소
+ex | [郵便局]は銀行のとなりです。
+en | post office | The [post office] is next to the bank.
+ko | 우체국 | [우체국]은 은행 옆에 있어요.
+zh | 邮局 | [邮局]在银行旁边。
+es | oficina de correos | [Correos] está al lado del banco.
+id | kantor pos | [Kantor pos] ada di sebelah bank.
+vi | bưu điện | [Bưu điện] ở cạnh ngân hàng.
+
+@ ja-n5 | 銀行 | 장소
+ex | [銀行]は三時に閉まります。
+en | bank | The [bank] closes at three.
+ko | 은행 | [은행]은 세 시에 문을 닫아요.
+zh | 银行 | [银行]三点关门。
+es | banco | El [banco] cierra a las tres.
+id | bank | [Bank] tutup jam tiga.
+vi | ngân hàng | [Ngân hàng] đóng cửa lúc ba giờ.
+
+@ ja-n5 | 図書館 | 장소
+ex | [図書館]で本を借ります。
+en | library | I borrow books from the [library].
+ko | 도서관 | [도서관]에서 책을 빌려요.
+zh | 图书馆 | 我在[图书馆]借书。
+es | biblioteca | Saco libros de la [biblioteca].
+id | perpustakaan | Saya meminjam buku di [perpustakaan].
+vi | thư viện | Mình mượn sách ở [thư viện].
+
+@ ja-n5 | 映画館 | 장소
+ex | 駅の前に[映画館]があります。
+en | movie theater | There's a [movie theater] in front of the station.
+ko | 영화관 | 역 앞에 [영화관]이 있어요.
+zh | 电影院 | 车站前面有家[电影院]。
+es | cine | Delante de la estación hay un [cine].
+id | bioskop | Di depan stasiun ada [bioskop].
+vi | rạp chiếu phim | Trước ga có một [rạp phim].
+
+@ ja-n5 | 喫茶店 | 장소
+ex | [喫茶店]でコーヒーを飲みました。
+en | coffee shop | I had coffee at a [coffee shop].
+ko | 카페, 찻집 | [카페]에서 커피를 마셨어요.
+zh | 咖啡馆 | 我在[咖啡馆]喝了咖啡。
+es | cafetería | Tomé un café en una [cafetería].
+id | kedai kopi | Saya minum kopi di [kedai kopi].
+vi | quán cà phê | Mình uống cà phê ở [quán].
+
+@ ja-n5 | 大使館 | 장소
+ex | [大使館]でビザをもらいます。
+en | embassy | I'll get my visa at the [embassy].
+ko | 대사관 | [대사관]에서 비자를 받아요.
+zh | 大使馆 | 在[大使馆]办签证。
+es | embajada | Recogeré el visado en la [embajada].
+id | kedutaan | Saya mengambil visa di [kedutaan].
+vi | đại sứ quán | Mình nhận visa ở [đại sứ quán].
+
+@ ja-n5 | 店 | 장소
+ex | あの[店]は夜十時までです。
+en | shop, store | That [shop] is open until ten at night.
+ko | 가게 | 저 [가게]는 밤 열 시까지 해요.
+zh | 商店 | 那家[店]开到晚上十点。
+es | tienda | Esa [tienda] abre hasta las diez de la noche.
+id | toko | [Toko] itu buka sampai jam sepuluh malam.
+vi | cửa hàng | [Cửa hàng] kia mở đến mười giờ tối.
+
+@ ja-n5 | 会社 | 회사·공부
+ex | 父の[会社]は大阪にあります。
+en | company | My dad's [company] is in Osaka.
+ko | 회사 | 아버지 [회사]는 오사카에 있어요.
+zh | 公司 | 爸爸的[公司]在大阪。
+es | empresa | La [empresa] de mi padre está en Osaka.
+id | perusahaan | [Perusahaan] ayah saya ada di Osaka.
+vi | công ty | [Công ty] của bố mình ở Osaka.
+
+@ ja-n5 | 大学 | 회사·공부
+ex | [大学]で経済を勉強しています。
+en | university | I study economics at [university].
+ko | 대학교 | [대학교]에서 경제를 공부하고 있어요.
+zh | 大学 | 我在[大学]学经济。
+es | universidad | Estudio economía en la [universidad].
+id | universitas | Saya belajar ekonomi di [universitas].
+vi | đại học | Mình học kinh tế ở [đại học].
+
+@ ja-n5 | 教室 | 회사·공부
+ex | [教室]には誰もいません。
+en | classroom | There's no one in the [classroom].
+ko | 교실 | [교실]에는 아무도 없어요.
+zh | 教室 | [教室]里一个人也没有。
+es | aula | No hay nadie en el [aula].
+id | ruang kelas | Tidak ada siapa-siapa di [ruang kelas].
+vi | phòng học | Trong [lớp] không có ai.
+
+@ ja-n5 | 食堂 | 장소
+ex | 昼は学生[食堂]で食べます。
+en | cafeteria | I eat lunch at the student [cafeteria].
+ko | 구내식당 | 점심은 학생 [식당]에서 먹어요.
+zh | 食堂 | 中午我在学生[食堂]吃饭。
+es | comedor | Al mediodía como en el [comedor] de estudiantes.
+id | kantin | Siang saya makan di [kantin] mahasiswa.
+vi | nhà ăn | Buổi trưa mình ăn ở [nhà ăn] sinh viên.
+
+@ ja-n5 | 台所 | 장소
+ex | 母は[台所]にいます。
+en | kitchen | My mom is in the [kitchen].
+ko | 부엌 | 엄마는 [부엌]에 있어요.
+zh | 厨房 | 妈妈在[厨房]。
+es | cocina | Mi madre está en la [cocina].
+id | dapur | Ibu ada di [dapur].
+vi | nhà bếp | Mẹ đang ở trong [bếp].
+
+@ ja-n5 | お風呂 | 일상·약속
+ex | 寝る前に[お風呂]に入ります。
+en | bath | I take a [bath] before bed.
+ko | 목욕, 욕조 | 자기 전에 [목욕]을 해요.
+zh | 澡, 浴缸 | 睡觉前我泡个[澡]。
+es | baño (bañera) | Me doy un [baño] antes de dormir.
+id | mandi berendam | Sebelum tidur saya [berendam].
+vi | bồn tắm | Trước khi ngủ mình ngâm [bồn].
+
+@ ja-n5 | トイレ | 장소
+ex | [トイレ]はどこですか。
+en | restroom, toilet | Where's the [restroom]?
+ko | 화장실 | [화장실]이 어디예요?
+zh | 厕所 | [洗手间]在哪儿？
+es | aseo, servicio | ¿Dónde está el [servicio]?
+id | toilet | [Toilet]nya di mana?
+vi | nhà vệ sinh | [Nhà vệ sinh] ở đâu ạ?
+
+@ ja-n5 | 庭 | 장소
+ex | [庭]に花がたくさんあります。
+en | garden, yard | There are lots of flowers in the [garden].
+ko | 정원, 마당 | [마당]에 꽃이 많아요.
+zh | 院子 | [院子]里有很多花。
+es | jardín | Hay muchas flores en el [jardín].
+id | halaman, kebun | Di [halaman] ada banyak bunga.
+vi | sân vườn | Trong [sân] có nhiều hoa.
+
+@ ja-n5 | 建物 | 장소
+ex | あの高い[建物]は何ですか。
+en | building | What's that tall [building]?
+ko | 건물 | 저 높은 [건물]은 뭐예요?
+zh | 建筑物 | 那座高[楼]是什么？
+es | edificio | ¿Qué es ese [edificio] alto?
+id | gedung | [Gedung] tinggi itu apa?
+vi | tòa nhà | [Tòa nhà] cao kia là gì?
+
+@ ja-n5 | となり | 장소
+ex | 本屋の[となり]にパン屋があります。
+en | next to | There's a bakery [next to] the bookstore.
+ko | 옆 | 서점 [옆]에 빵집이 있어요.
+zh | 隔壁 | 书店[隔壁]有家面包店。
+es | al lado | [Al lado] de la librería hay una panadería.
+id | sebelah | Di [sebelah] toko buku ada toko roti.
+vi | bên cạnh | [Cạnh] hiệu sách có tiệm bánh.
+
+@ ja-n5 | 近く | 장소
+ex | 家の[近く]にコンビニがあります。
+en | nearby | There's a convenience store [near] my house.
+ko | 근처 | 집 [근처]에 편의점이 있어요.
+zh | 附近 | 我家[附近]有便利店。
+es | cerca | [Cerca] de mi casa hay una tienda 24 horas.
+id | dekat | Di [dekat] rumah ada minimarket.
+vi | gần | [Gần] nhà mình có cửa hàng tiện lợi.

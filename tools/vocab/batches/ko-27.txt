@@ -1,0 +1,224 @@
+@ ko | 무릎 | 건강
+ex | [무릎]이 좀 아파요.
+en | knee | My [knee] hurts a bit.
+ja | ひざ | [ひざ]が少し痛いです。
+zh | 膝盖 | 我[膝盖]有点疼。
+es | rodilla | Me duele un poco la [rodilla].
+id | lutut | [Lutut] saya agak sakit.
+vi | đầu gối | [Đầu gối] mình hơi đau.
+
+@ ko | 발 | 건강
+ex | [발]이 시려요.
+en | foot | My [feet] are freezing.
+ja | 足先 | [足]が冷たいです。
+zh | 脚 | 我[脚]冷。
+es | pie | Tengo los [pies] helados.
+id | telapak kaki | [Kaki] saya kedinginan.
+vi | bàn chân | [Bàn chân] mình lạnh cóng.
+
+@ ko | 손가락 | 건강
+ex | [손가락]을 베였어요.
+en | finger | I cut my [finger].
+ja | 指 | [指]を切りました。
+zh | 手指 | 我割到[手指]了。
+es | dedo | Me he cortado el [dedo].
+id | jari | [Jari] saya teriris.
+vi | ngón tay | Mình bị đứt [ngón tay].
+
+@ ko | 열 | 건강
+ex | 아이가 [열]이 나요.
+en | fever | The child has a [fever].
+ja | 熱 | 子供に[熱]があります。
+zh | 发烧，热度 | 孩子[发烧]了。
+es | fiebre | El niño tiene [fiebre].
+id | demam | Anak itu [demam].
+vi | sốt | Đứa bé bị [sốt].
+
+@ ko | 기침 | 건강
+ex | 밤에 [기침]이 심해요.
+en | cough | My [cough] is bad at night.
+ja | せき | 夜は[せき]がひどいです。
+zh | 咳嗽 | 晚上[咳嗽]得厉害。
+es | tos | Por la noche tengo mucha [tos].
+id | batuk | Kalau malam [batuk]nya parah.
+vi | cơn ho | Ban đêm mình [ho] nhiều.
+
+@ ko | 콧물 | 건강
+ex | [콧물]이 계속 나요.
+en | runny nose, snot | My [nose keeps running].
+ja | 鼻水 | [鼻水]が止まりません。
+zh | 鼻涕 | [鼻涕]流个不停。
+es | moquillo, mocos | No paran de caerme los [mocos].
+id | ingus | [Ingus]nya meler terus.
+vi | nước mũi | [Nước mũi] cứ chảy mãi.
+
+@ ko | 두통 | 건강
+ex | [두통]이 있어서 누웠어요.
+en | headache | I lay down because of a [headache].
+ja | 頭痛 | [頭痛]がして横になりました。
+zh | 头痛（病症） | 我[头痛]，躺下了。
+es | jaqueca | Me acosté porque tenía [jaqueca].
+id | sakit kepala | Saya rebahan karena [sakit kepala].
+vi | chứng đau đầu | Mình nằm nghỉ vì [đau đầu].
+
+@ ko | 처방전 | 건강
+ex | [처방전]을 가지고 약국에 가세요.
+en | prescription | Take the [prescription] to a pharmacy.
+ja | 処方箋 | [処方箋]を持って薬局へ行ってください。
+zh | 处方 | 请拿着[处方]去药店。
+es | receta médica | Vaya a la farmacia con la [receta].
+id | resep dokter | Bawa [resep] ke apotek.
+vi | đơn thuốc | Cầm [đơn thuốc] ra hiệu thuốc nhé.
+
+@ ko | 알레르기 | 건강
+ex | 저는 땅콩 [알레르기]가 있어요.
+en | allergy | I have a peanut [allergy].
+ja | アレルギー | 私はピーナッツ[アレルギー]があります。
+zh | 过敏 | 我对花生[过敏]。
+es | alergia | Tengo [alergia] a los cacahuetes.
+id | alergi | Saya [alergi] kacang.
+vi | dị ứng | Mình bị [dị ứng] đậu phộng.
+
+@ ko | 다이어트 | 건강
+ex | 다음 주부터 [다이어트]를 할 거예요.
+en | diet (to lose weight) | I'm going on a [diet] next week.
+ja | ダイエット | 来週から[ダイエット]します。
+zh | 减肥 | 我下周开始[减肥]。
+es | dieta | La semana que viene empiezo una [dieta].
+id | diet | Mulai minggu depan saya [diet].
+vi | ăn kiêng | Tuần sau mình bắt đầu [ăn kiêng].
+
+@ ko | 잠 | 건강
+ex | 어제 [잠]을 못 잤어요.
+en | sleep | I didn't get any [sleep] last night.
+ja | 眠り、睡眠 | 昨日は[睡眠]がとれませんでした。
+zh | 睡眠，觉 | 昨晚我没能睡[觉]。
+es | sueño (dormir) | Anoche no pude conciliar el [sueño].
+id | tidur (kata benda) | Semalam saya tidak bisa [tidur].
+vi | giấc ngủ | Đêm qua mình mất [ngủ].
+
+@ ko | 꿈 | 감정·생각
+ex | 어젯밤에 이상한 [꿈]을 꿨어요.
+en | dream | I had a weird [dream] last night.
+ja | 夢 | ゆうべ変な[夢]を見ました。
+zh | 梦 | 昨晚我做了个怪[梦]。
+es | sueño (soñado) | Anoche tuve un [sueño] raro.
+id | mimpi | Semalam saya [mimpi] aneh.
+vi | giấc mơ | Tối qua mình nằm [mơ] lạ lắm.
+
+@ ko | 마음 | 감정·생각
+ex | [마음]이 편해졌어요.
+en | mind, heart | My [mind] is at ease now.
+ja | 心、気持ち | [気持ち]が楽になりました。
+zh | 心里 | [心里]踏实了。
+es | corazón, ánimo | Me quedo con el [corazón] tranquilo.
+id | hati | [Hati] saya jadi tenang.
+vi | tấm lòng, trong lòng | Trong [lòng] nhẹ nhõm rồi.
+
+@ ko | 생각 | 감정·생각
+ex | 좋은 [생각]이에요.
+en | idea, thought | That's a good [idea].
+ja | 考え | いい[考え]ですね。
+zh | 想法，主意 | 这是个好[主意]。
+es | idea | Es una buena [idea].
+id | ide, pikiran | Itu [ide] bagus.
+vi | ý nghĩ, ý hay | [Ý] hay đấy.
+
+@ ko | 말 | 자주 쓰는 표현
+ex | 그 [말]은 처음 들어요.
+en | words, speech | That's the first time I've heard those [words].
+ja | 言葉、話 | その[話]は初めて聞きました。
+zh | 话 | 这[话]我头一次听。
+es | palabras (lo dicho) | Es la primera vez que oigo esas [palabras].
+id | omongan | Baru kali ini saya dengar [omongan] itu.
+vi | lời nói | Mình mới nghe [lời] đó lần đầu.
+
+@ ko | 이야기 | 자주 쓰는 표현
+ex | 재미있는 [이야기] 해 주세요.
+en | story, talk | Tell me a fun [story].
+ja | 話、物語 | 面白い[話]をしてください。
+zh | 故事 | 给我讲个有意思的[故事]吧。
+es | historia, cuento | Cuéntame una [historia] divertida.
+id | cerita | Ceritakan [cerita] yang seru.
+vi | câu chuyện | Kể [chuyện] gì vui đi.
+
+@ ko | 농담 | 자주 쓰는 표현
+ex | 그냥 [농담]이었어요.
+en | joke | It was just a [joke].
+ja | 冗談 | ただの[冗談]でした。
+zh | 玩笑 | 只是开个[玩笑]。
+es | broma | Era solo una [broma].
+id | candaan | Itu cuma [candaan].
+vi | lời đùa | Chỉ là nói [đùa] thôi.
+
+@ ko | 거짓말 | 자주 쓰는 표현
+ex | [거짓말]을 하면 안 돼요.
+en | lie | You shouldn't tell [lies].
+ja | うそ | [うそ]をついてはいけません。
+zh | 谎话 | 不可以说[谎]。
+es | mentira | No se deben decir [mentiras].
+id | bohong, kebohongan | Tidak boleh [bohong].
+vi | nói dối | Không được [nói dối].
+
+@ ko | 비밀 | 자주 쓰는 표현
+ex | 이건 우리 둘만의 [비밀]이에요.
+en | secret | This is a [secret] just between us.
+ja | 秘密 | これは二人だけの[秘密]です。
+zh | 秘密 | 这是我们俩的[秘密]。
+es | secreto | Es un [secreto] entre tú y yo.
+id | rahasia | Ini [rahasia] kita berdua.
+vi | bí mật | Đây là [bí mật] của hai đứa mình.
+
+@ ko | 약속하다 | 일상·약속
+ex | 다시는 안 늦겠다고 [약속했어요].
+en | to promise | I [promised] not to be late again.
+ja | 約束する | もう遅れないと[約束しました]。
+zh | 答应，保证 | 我[保证]不再迟到了。
+es | prometer | [Prometí] no volver a llegar tarde.
+id | berjanji | Saya [berjanji] tidak telat lagi.
+vi | hứa | Mình đã [hứa] không đến muộn nữa.
+
+@ ko | 인사 | 일상·약속
+ex | 이웃에게 먼저 [인사]를 했어요.
+en | greeting | I offered a [greeting] to my neighbor first.
+ja | あいさつ | ご近所さんに先に[あいさつ]しました。
+zh | 问候，招呼 | 我主动跟邻居打了[招呼]。
+es | saludo | Le di un [saludo] al vecino.
+id | salam, sapaan | Saya lebih dulu memberi [salam] ke tetangga.
+vi | lời chào | Mình gửi [lời chào] tới hàng xóm trước.
+
+@ ko | 부탁 | 일상·약속
+ex | [부탁]이 하나 있어요.
+en | favor, request | I have a [favor] to ask.
+ja | お願い | 一つ[お願い]があります。
+zh | 请求 | 我有个[请求]。
+es | favor | Tengo que pedirte un [favor].
+id | permintaan tolong | Saya ada satu [permintaan].
+vi | việc nhờ | Mình có một [việc nhờ] bạn.
+
+@ ko | 도움 | 일상·약속
+ex | [도움]이 필요하면 말하세요.
+en | help | If you need [help], just say so.
+ja | 助け | [助け]が必要なら言ってください。
+zh | 帮助 | 需要[帮助]就说。
+es | ayuda | Si necesitas [ayuda], dilo.
+id | bantuan | Kalau butuh [bantuan], bilang saja.
+vi | sự giúp đỡ | Cần [sự giúp đỡ] thì cứ nói.
+
+@ ko | 실수 | 자주 쓰는 표현
+ex | 제가 [실수]를 했어요.
+en | mistake | I made a [mistake].
+ja | ミス、間違い | 私が[ミス]をしました。
+zh | 失误，差错 | 是我出了[差错]。
+es | error, fallo | He cometido un [error].
+id | kesalahan | Saya membuat [kesalahan].
+vi | sai sót | Mình đã mắc [sai sót].
+
+@ ko | 사과하다 | 일상·약속
+ex | 친구에게 먼저 [사과했어요].
+en | to apologize | I [apologized] to my friend first.
+ja | 謝る | 友達に先に[謝りました]。
+zh | 道歉 | 我先向朋友[道歉]了。
+es | disculparse | Me [disculpé] primero con mi amigo.
+id | minta maaf | Saya lebih dulu [minta maaf] ke teman.
+vi | xin lỗi (làm hòa) | Mình [xin lỗi] bạn trước.

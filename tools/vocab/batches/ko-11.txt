@@ -1,0 +1,224 @@
+@ ko-topik1 | 정류장 | 여행·교통
+ex | [정류장]에서 십 분 기다렸어요.
+en | bus stop | I waited ten minutes at the [bus stop].
+ja | 停留所 | [停留所]で10分待ちました。
+zh | 车站（公交） | 我在[车站]等了十分钟。
+es | parada | Esperé diez minutos en la [parada].
+id | halte | Saya menunggu sepuluh menit di [halte].
+vi | trạm xe buýt | Mình đợi mười phút ở [trạm].
+
+@ ko-topik1 | 비행기 | 여행·교통
+ex | [비행기]가 늦게 도착했어요.
+en | airplane | The [plane] arrived late.
+ja | 飛行機 | [飛行機]が遅れて着きました。
+zh | 飞机 | [飞机]晚点到了。
+es | avión | El [avión] llegó tarde.
+id | pesawat | [Pesawat]nya terlambat tiba.
+vi | máy bay | [Máy bay] đến muộn.
+
+@ ko-topik1 | 기차 | 여행·교통
+ex | [기차]로 부산에 갔어요.
+en | train | I went to Busan by [train].
+ja | 汽車、列車 | [列車]で釜山に行きました。
+zh | 火车 | 我坐[火车]去了釜山。
+es | tren | Fui a Busan en [tren].
+id | kereta api | Saya ke Busan naik [kereta].
+vi | tàu hỏa | Mình đi Busan bằng [tàu hỏa].
+
+@ ko-topik1 | 배편 | 여행·교통
+ex | 제주도까지 [배편]도 있어요.
+en | ferry service | There's also a [ferry] to Jeju.
+ja | 船便 | 済州島まで[船便]もあります。
+zh | 轮船班次 | 去济州岛也有[轮船]。
+es | servicio de barco | También hay [barco] hasta Jeju.
+id | jalur kapal | Ke Jeju juga ada [kapal].
+vi | chuyến tàu thủy | Đi Jeju cũng có [tàu thủy].
+
+@ ko-topik1 | 자전거 | 여행·교통
+ex | [자전거]를 타고 학교에 가요.
+en | bicycle | I ride my [bicycle] to school.
+ja | 自転車 | [自転車]で学校に行きます。
+zh | 自行车 | 我骑[自行车]上学。
+es | bicicleta | Voy a la escuela en [bicicleta].
+id | sepeda | Saya ke sekolah naik [sepeda].
+vi | xe đạp | Mình đi [xe đạp] đến trường.
+
+@ ko-topik1 | 표 | 여행·교통
+ex | [표] 두 장 주세요.
+en | ticket | Two [tickets], please.
+ja | 切符、チケット | [チケット]を2枚ください。
+zh | 票 | 请给我两张[票]。
+es | entrada, billete | Dos [entradas], por favor.
+id | tiket | Minta dua [tiket].
+vi | vé | Cho mình hai [vé].
+
+@ ko-topik1 | 지도 | 여행·교통
+ex | [지도]를 보고 찾아왔어요.
+en | map | I found my way here with a [map].
+ja | 地図 | [地図]を見て来ました。
+zh | 地图 | 我是看[地图]找来的。
+es | mapa | He llegado mirando el [mapa].
+id | peta | Saya ke sini dengan melihat [peta].
+vi | bản đồ | Mình xem [bản đồ] mà tìm đến.
+
+@ ko-topik1 | 여권 | 여행·교통
+ex | [여권]을 꼭 가져오세요.
+en | passport | Be sure to bring your [passport].
+ja | パスポート | [パスポート]を必ず持ってきてください。
+zh | 护照 | 一定要带[护照]。
+es | pasaporte | No olvides traer el [pasaporte].
+id | paspor | Pastikan bawa [paspor].
+vi | hộ chiếu | Nhớ mang theo [hộ chiếu].
+
+@ ko-topik1 | 왼쪽 | 여행·교통
+ex | [왼쪽]으로 가면 은행이 있어요.
+en | left side | If you go [left], there's a bank.
+ja | 左 | [左]に行くと銀行があります。
+zh | 左边 | 往[左]走有一家银行。
+es | izquierda | Si vas a la [izquierda], hay un banco.
+id | kiri | Kalau ke [kiri], ada bank.
+vi | bên trái | Đi về [bên trái] là có ngân hàng.
+
+@ ko-topik1 | 오른쪽 | 여행·교통
+ex | [오른쪽] 길로 가세요.
+en | right side | Take the road on the [right].
+ja | 右 | [右]の道を行ってください。
+zh | 右边 | 请走[右边]那条路。
+es | derecha | Vaya por el camino de la [derecha].
+id | kanan | Lewat jalan sebelah [kanan].
+vi | bên phải | Đi đường [bên phải] nhé.
+
+@ ko-topik1 | 앞 | 장소
+ex | 학교 [앞]에 서점이 있어요.
+en | front | There's a bookstore in [front] of the school.
+ja | 前 | 学校の[前]に本屋があります。
+zh | 前面 | 学校[前面]有一家书店。
+es | delante | Hay una librería [delante] de la escuela.
+id | depan | Ada toko buku di [depan] sekolah.
+vi | phía trước | [Trước] trường có hiệu sách.
+
+@ ko-topik1 | 뒤 | 장소
+ex | 건물 [뒤]에 주차장이 있어요.
+en | back, behind | There's a parking lot [behind] the building.
+ja | 後ろ | 建物の[後ろ]に駐車場があります。
+zh | 后面 | 楼[后面]有停车场。
+es | detrás | Hay un aparcamiento [detrás] del edificio.
+id | belakang | Ada parkiran di [belakang] gedung.
+vi | phía sau | [Sau] tòa nhà có bãi đỗ xe.
+
+@ ko-topik1 | 위 | 장소
+ex | 책상 [위]에 열쇠가 있어요.
+en | on top, above | The key is [on] the desk.
+ja | 上 | 机の[上]に鍵があります。
+zh | 上面 | 钥匙在桌子[上]。
+es | encima | La llave está [encima] de la mesa.
+id | atas | Kuncinya di [atas] meja.
+vi | phía trên | Chìa khóa ở [trên] bàn.
+
+@ ko-topik1 | 아래 | 장소
+ex | 의자 [아래]에 고양이가 있어요.
+en | below, under | There's a cat [under] the chair.
+ja | 下 | いすの[下]に猫がいます。
+zh | 下面 | 椅子[下面]有只猫。
+es | debajo | Hay un gato [debajo] de la silla.
+id | bawah | Ada kucing di [bawah] kursi.
+vi | phía dưới | [Dưới] ghế có con mèo.
+
+@ ko-topik1 | 안 | 장소
+ex | 가방 [안]에 뭐가 있어요?
+en | inside | What's [inside] the bag?
+ja | 中 | かばんの[中]に何がありますか。
+zh | 里面 | 包[里]有什么？
+es | dentro | ¿Qué hay [dentro] del bolso?
+id | dalam | Ada apa di [dalam] tas?
+vi | bên trong | [Trong] túi có gì thế?
+
+@ ko-topik1 | 밖 | 장소
+ex | [밖]에서 기다릴게요.
+en | outside | I'll wait [outside].
+ja | 外 | [外]で待っています。
+zh | 外面 | 我在[外面]等你。
+es | fuera | Te espero [fuera].
+id | luar | Saya tunggu di [luar].
+vi | bên ngoài | Mình đợi [bên ngoài] nhé.
+
+@ ko-topik1 | 옆 | 장소
+ex | 은행 [옆]에 약국이 있어요.
+en | beside, next to | There's a pharmacy [next to] the bank.
+ja | 隣、横 | 銀行の[隣]に薬局があります。
+zh | 旁边 | 银行[旁边]有药店。
+es | al lado | Hay una farmacia [al lado] del banco.
+id | sebelah | Ada apotek di [sebelah] bank.
+vi | bên cạnh | [Cạnh] ngân hàng có hiệu thuốc.
+
+@ ko-topik1 | 사이 | 장소
+ex | 집과 회사 [사이]에 공원이 있어요.
+en | between | There's a park [between] home and work.
+ja | 間 | 家と会社の[間]に公園があります。
+zh | 中间，之间 | 家和公司[之间]有个公园。
+es | entre, en medio | Hay un parque [entre] casa y el trabajo.
+id | antara | Ada taman di [antara] rumah dan kantor.
+vi | giữa | [Giữa] nhà và công ty có công viên.
+
+@ ko-topik1 | 근처 | 장소
+ex | 이 [근처]에 살아요.
+en | nearby, vicinity | I live [around] here.
+ja | 近所、近く | この[近く]に住んでいます。
+zh | 附近 | 我住在这[附近]。
+es | cerca, alrededores | Vivo por [aquí cerca].
+id | dekat, sekitar | Saya tinggal di [sekitar] sini.
+vi | gần đây | Mình sống [gần] đây.
+
+@ ko-topik1 | 여기 | 장소
+ex | [여기]가 우리 학교예요.
+en | here | [Here] is our school.
+ja | ここ | [ここ]が私たちの学校です。
+zh | 这里 | [这里]是我们学校。
+es | aquí | [Aquí] está nuestra escuela.
+id | sini | [Sini] adalah sekolah kami.
+vi | đây | [Đây] là trường mình.
+
+@ ko-topik1 | 거기 | 장소
+ex | [거기] 날씨는 어때요?
+en | there (near you) | How's the weather [there]?
+ja | そこ | [そこ]の天気はどうですか。
+zh | 那里 | [那里]天气怎么样？
+es | ahí | ¿Qué tiempo hace [ahí]?
+id | situ | Cuaca di [situ] bagaimana?
+vi | đó | Thời tiết ở [đó] thế nào?
+
+@ ko-topik1 | 저기 | 장소
+ex | [저기] 보이는 건물이 병원이에요.
+en | over there | The building you see [over there] is a hospital.
+ja | あそこ | [あそこ]に見える建物が病院です。
+zh | 那边 | [那边]看到的楼是医院。
+es | allí | El edificio que se ve [allí] es un hospital.
+id | sana | Gedung di [sana] itu rumah sakit.
+vi | đằng kia | Tòa nhà [đằng kia] là bệnh viện.
+
+@ ko-topik1 | 달력 | 시간·약속
+ex | [달력]에 생일을 표시했어요.
+en | calendar | I marked the birthday on the [calendar].
+ja | カレンダー | [カレンダー]に誕生日の印をつけました。
+zh | 日历 | 我在[日历]上标了生日。
+es | calendario | Marqué el cumpleaños en el [calendario].
+id | kalender | Saya tandai ulang tahunnya di [kalender].
+vi | lịch | Mình đánh dấu sinh nhật trên [lịch].
+
+@ ko-topik1 | 생일 | 일상·약속
+ex | 내일이 제 [생일]이에요.
+en | birthday | Tomorrow is my [birthday].
+ja | 誕生日 | 明日は私の[誕生日]です。
+zh | 生日 | 明天是我的[生日]。
+es | cumpleaños | Mañana es mi [cumpleaños].
+id | ulang tahun | Besok [ulang tahun] saya.
+vi | sinh nhật | Mai là [sinh nhật] mình.
+
+@ ko-topik1 | 파티 | 일상·약속
+ex | 토요일에 [파티]를 해요.
+en | party | We're having a [party] on Saturday.
+ja | パーティー | 土曜日に[パーティー]をします。
+zh | 聚会，派对 | 我们周六开[派对]。
+es | fiesta | El sábado hacemos una [fiesta].
+id | pesta | Sabtu kami adakan [pesta].
+vi | bữa tiệc | Thứ Bảy tụi mình mở [tiệc].

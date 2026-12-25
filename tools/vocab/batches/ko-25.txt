@@ -1,0 +1,224 @@
+@ ko | 네 | 자주 쓰는 표현
+ex | [네], 맞아요.
+en | yes | [Yes], that's right.
+ja | はい | [はい]、そうです。
+zh | 是，对 | [是的]，没错。
+es | sí | [Sí], así es.
+id | ya | [Ya], betul.
+vi | vâng | [Vâng], đúng rồi.
+
+@ ko | 아니요 | 자주 쓰는 표현
+ex | [아니요], 괜찮아요.
+en | no | [No], I'm fine.
+ja | いいえ | [いいえ]、大丈夫です。
+zh | 不，不是 | [不]，没关系。
+es | no | [No], estoy bien.
+id | tidak | [Tidak], tidak usah.
+vi | không | Dạ [không], không sao ạ.
+
+@ ko | 안녕하세요 | 자주 쓰는 표현
+ex | [안녕하세요], 처음 뵙겠습니다.
+en | hello | [Hello], nice to meet you.
+ja | こんにちは | [こんにちは]、はじめまして。
+zh | 你好 | [您好]，初次见面。
+es | hola | [Hola], encantado de conocerle.
+id | halo | [Halo], salam kenal.
+vi | xin chào | [Xin chào], rất hân hạnh được gặp.
+
+@ ko | 감사합니다 | 자주 쓰는 표현
+ex | 도와주셔서 [감사합니다].
+en | thank you | [Thank you] for your help.
+ja | ありがとうございます | 手伝ってくれて[ありがとうございます]。
+zh | 谢谢 | [谢谢]您的帮助。
+es | gracias | [Gracias] por ayudarme.
+id | terima kasih | [Terima kasih] sudah membantu.
+vi | cảm ơn | [Cảm ơn] bạn đã giúp.
+
+@ ko | 죄송합니다 | 자주 쓰는 표현
+ex | 늦어서 [죄송합니다].
+en | I'm sorry (formal) | [I'm sorry] I'm late.
+ja | 申し訳ありません | 遅れて[申し訳ありません]。
+zh | 很抱歉 | 我来晚了，[很抱歉]。
+es | lo siento | [Lo siento], llego tarde.
+id | mohon maaf | [Mohon maaf], saya terlambat.
+vi | thành thật xin lỗi | [Xin lỗi] vì mình đến muộn.
+
+@ ko | 축하해요 | 자주 쓰는 표현
+ex | 합격을 [축하해요].
+en | congratulations | [Congratulations] on passing!
+ja | おめでとう | 合格[おめでとう]ございます。
+zh | 恭喜 | [恭喜]你考上了。
+es | felicidades | ¡[Felicidades] por aprobar!
+id | selamat | [Selamat] sudah lulus.
+vi | chúc mừng | [Chúc mừng] bạn thi đỗ.
+
+@ ko | 실례합니다 | 자주 쓰는 표현
+ex | [실례합니다], 지나갈게요.
+en | excuse me | [Excuse me], may I get by?
+ja | 失礼します | [失礼します]、通ります。
+zh | 打扰一下 | [打扰一下]，借过。
+es | disculpe | [Disculpe], voy a pasar.
+id | permisi | [Permisi], saya mau lewat.
+vi | xin phép | [Xin phép], cho mình đi qua.
+
+@ ko | 여보세요 | 자주 쓰는 표현
+ex | [여보세요], 누구세요?
+en | hello (on the phone) | [Hello]? Who is this?
+ja | もしもし | [もしもし]、どちら様ですか。
+zh | 喂 | [喂]，哪位？
+es | diga (al teléfono) | ¿[Diga]? ¿Quién es?
+id | halo (di telepon) | [Halo], siapa ini?
+vi | a lô | [A lô], ai đấy ạ?
+
+@ ko | 잠깐 | 시간·약속
+ex | [잠깐] 쉴까요?
+en | a moment | Shall we rest for [a moment]?
+ja | ちょっと | [ちょっと]休みましょうか。
+zh | 一会儿 | 我们休息[一会儿]吧？
+es | un momento | ¿Descansamos [un momento]?
+id | sebentar | Istirahat [sebentar] yuk?
+vi | một lát | Nghỉ [một lát] nhé?
+
+@ ko | 글쎄요 | 자주 쓰는 표현
+ex | [글쎄요], 잘 모르겠네요.
+en | well, I'm not sure | [Well], I don't really know.
+ja | さあ | [さあ]、よく分かりません。
+zh | 这个嘛 | [这个嘛]，我也不清楚。
+es | pues, no sé | [Pues], no lo sé muy bien.
+id | entahlah | [Entahlah], saya kurang tahu.
+vi | để xem..., ừm... | [Để xem...], mình cũng không rõ.
+
+@ ko | 그럼요 | 자주 쓰는 표현
+ex | [그럼요], 도와 드릴게요.
+en | of course | [Of course], I'll help you.
+ja | もちろんです | [もちろんです]、お手伝いします。
+zh | 当然 | [当然]可以，我帮你。
+es | claro que sí | [Claro que sí], te ayudo.
+id | tentu saja | [Tentu saja], saya bantu.
+vi | tất nhiên rồi | [Tất nhiên rồi], mình giúp bạn.
+
+@ ko | 맞아요 | 자주 쓰는 표현
+ex | [맞아요], 그 말이에요.
+en | that's right | [That's right], that's what I mean.
+ja | そのとおりです | [そのとおりです]、そのことです。
+zh | 对，没错 | [对]，就是这个意思。
+es | así es | [Así es], a eso me refiero.
+id | betul | [Betul], itu maksudnya.
+vi | đúng vậy | [Đúng vậy], ý mình là thế.
+
+@ ko | 아이고 | 자주 쓰는 표현
+ex | [아이고], 허리야.
+en | oh dear | [Oh dear], my back.
+ja | やれやれ | [やれやれ]、腰が痛いです。
+zh | 哎哟 | [哎哟]，我的腰。
+es | ¡ay! | [Ay], mi espalda.
+id | aduh | [Aduh], pinggang saya.
+vi | ôi chao | [Ôi trời], cái lưng tôi.
+
+@ ko | 화이팅 | 자주 쓰는 표현
+ex | 시험 잘 봐! [화이팅]!
+en | you've got this! | Good luck on your exam! [You've got this]!
+ja | ファイト | 試験がんばって！[ファイト]！
+zh | 加油 | 好好考！[加油]！
+es | ¡ánimo! | ¡Suerte en el examen! ¡[Ánimo]!
+id | semangat | Semoga sukses ujiannya! [Semangat]!
+vi | cố lên | Thi tốt nhé! [Cố lên]!
+
+@ ko | 대박 | 자주 쓰는 표현
+ex | [대박]! 표를 구했어요.
+en | awesome, no way | [No way]! I got a ticket.
+ja | やばい、すごい | [すごい]！チケットが取れました。
+zh | 太棒了 | [太棒了]！我抢到票了。
+es | ¡qué pasada! | ¡[Qué pasada]! He conseguido entrada.
+id | gila, keren | [Gila]! Saya dapat tiket.
+vi | đỉnh quá | [Đỉnh quá]! Mình mua được vé rồi.
+
+@ ko | 진짜 | 자주 쓰는 표현
+ex | 이거 [진짜] 맛있어요.
+en | really (casual) | This is [seriously] good.
+ja | マジで、本当 | これ、[マジで]おいしいです。
+zh | 真的，超 | 这个[超]好吃。
+es | en serio | Esto está [en serio] buenísimo.
+id | beneran | Ini [beneran] enak.
+vi | thật sự, thiệt | Cái này ngon [thật sự].
+
+@ ko | 얼마 | 쇼핑·돈
+ex | 이거 [얼마]예요?
+en | how much | [How much] is this?
+ja | いくら | これは[いくら]ですか。
+zh | 多少钱 | 这个[多少钱]？
+es | cuánto | ¿[Cuánto] es esto?
+id | berapa (harga) | Ini [berapa]?
+vi | bao nhiêu | Cái này [bao nhiêu] tiền?
+
+@ ko | 몇 | 자주 쓰는 표현
+ex | [몇] 명이에요?
+en | how many | [How many] people?
+ja | 何（数） | [何]名様ですか。
+zh | 几 | 你们[几]位？
+es | cuántos | ¿[Cuántos] son?
+id | berapa (jumlah) | Untuk [berapa] orang?
+vi | mấy | Đi [mấy] người ạ?
+
+@ ko | 어디 | 자주 쓰는 표현
+ex | 지금 [어디]예요?
+en | where | [Where] are you now?
+ja | どこ | 今[どこ]ですか。
+zh | 哪儿 | 你现在在[哪儿]？
+es | dónde | ¿[Dónde] estás ahora?
+id | di mana | Sekarang di [mana]?
+vi | ở đâu | Giờ bạn ở [đâu]?
+
+@ ko | 언제 | 자주 쓰는 표현
+ex | 생일이 [언제]예요?
+en | when | [When] is your birthday?
+ja | いつ | 誕生日は[いつ]ですか。
+zh | 什么时候 | 你的生日是[什么时候]？
+es | cuándo | ¿[Cuándo] es tu cumpleaños?
+id | kapan | Ulang tahunmu [kapan]?
+vi | khi nào | Sinh nhật bạn là [khi nào]?
+
+@ ko | 누구 | 자주 쓰는 표현
+ex | 저 사람은 [누구]예요?
+en | who | [Who] is that person?
+ja | だれ | あの人は[だれ]ですか。
+zh | 谁 | 那个人是[谁]？
+es | quién | ¿[Quién] es esa persona?
+id | siapa | Orang itu [siapa]?
+vi | ai | Người kia là [ai]?
+
+@ ko | 무엇 | 자주 쓰는 표현
+ex | [무엇]을 도와 드릴까요?
+en | what | [What] can I help you with?
+ja | 何 | [何]をお手伝いしましょうか。
+zh | 什么 | 请问需要[什么]帮助？
+es | qué | ¿En [qué] puedo ayudarle?
+id | apa | [Apa] yang bisa saya bantu?
+vi | cái gì | Tôi giúp được [gì] cho bạn?
+
+@ ko | 왜 | 자주 쓰는 표현
+ex | [왜] 안 왔어요?
+en | why | [Why] didn't you come?
+ja | どうして | [どうして]来なかったんですか。
+zh | 为什么 | 你[为什么]没来？
+es | por qué | ¿[Por qué] no viniste?
+id | kenapa | [Kenapa] tidak datang?
+vi | tại sao | [Sao] bạn không đến?
+
+@ ko | 어떻게 | 자주 쓰는 표현
+ex | 이건 [어떻게] 먹어요?
+en | how | [How] do you eat this?
+ja | どうやって | これは[どうやって]食べますか。
+zh | 怎么 | 这个[怎么]吃？
+es | cómo | ¿[Cómo] se come esto?
+id | bagaimana | Ini makannya [bagaimana]?
+vi | thế nào | Cái này ăn [thế nào]?
+
+@ ko | 어느 | 자주 쓰는 표현
+ex | [어느] 쪽이 더 좋아요?
+en | which | [Which] one do you like better?
+ja | どの | [どの]ほうがいいですか。
+zh | 哪个 | 你更喜欢[哪]边？
+es | cuál | ¿[Cuál] te gusta más?
+id | yang mana | Lebih suka yang [mana]?
+vi | nào | Bạn thích bên [nào] hơn?

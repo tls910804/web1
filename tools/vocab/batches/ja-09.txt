@@ -1,0 +1,224 @@
+@ ja-n5 | 会う | 일상·약속
+ex | 駅で友だちに[会い]ます。
+en | to meet | I'm [meeting] a friend at the station.
+ko | 만나다 | 역에서 친구를 [만나요].
+zh | 见面 | 我在车站和朋友[见面]。
+es | encontrarse con | [Quedo] con un amigo en la estación.
+id | bertemu | Saya [bertemu] teman di stasiun.
+vi | gặp | Mình [gặp] bạn ở ga.
+
+@ ja-n5 | 青い | 기본 동사·형용사
+ex | 今日の海はとても[青い]です。
+en | blue | The sea is very [blue] today.
+ko | 파랗다 | 오늘 바다는 아주 [파래요].
+zh | 蓝色的 | 今天的海很[蓝]。
+es | azul | Hoy el mar está muy [azul].
+id | biru | Laut hari ini sangat [biru].
+vi | xanh dương | Hôm nay biển [xanh] lắm.
+
+@ ja-n5 | 赤い | 기본 동사·형용사
+ex | [赤い]かさを買いました。
+en | red | I bought a [red] umbrella.
+ko | 빨갛다 | [빨간] 우산을 샀어요.
+zh | 红色的 | 我买了一把[红]伞。
+es | rojo | Compré un paraguas [rojo].
+id | merah | Saya membeli payung [merah].
+vi | màu đỏ | Mình mua cái ô [đỏ].
+
+@ ja-n5 | 明るい | 기본 동사·형용사
+ex | この部屋は[明るい]です。
+en | bright | This room is [bright].
+ko | 밝다 | 이 방은 [밝아요].
+zh | 明亮 | 这个房间很[亮]。
+es | luminoso | Esta habitación es muy [luminosa].
+id | terang | Kamar ini [terang].
+vi | sáng sủa | Phòng này [sáng].
+
+@ ja-n5 | 秋 | 날씨·건강
+ex | [秋]は果物がおいしいです。
+en | autumn | Fruit is tasty in [autumn].
+ko | 가을 | [가을]에는 과일이 맛있어요.
+zh | 秋天 | [秋天]的水果很好吃。
+es | otoño | En [otoño] la fruta está muy rica.
+id | musim gugur | Buah-buahan enak di [musim gugur].
+vi | mùa thu | [Mùa thu] trái cây rất ngon.
+
+@ ja-n5 | 春 | 날씨·건강
+ex | [春]になると花が咲きます。
+en | spring (season) | Flowers bloom in [spring].
+ko | 봄 | [봄]이 되면 꽃이 펴요.
+zh | 春天 | 到了[春天]花就开了。
+es | primavera | En [primavera] salen las flores.
+id | musim semi | Bunga mekar saat [musim semi].
+vi | mùa xuân | [Mùa xuân] đến là hoa nở.
+
+@ ja-n5 | あさって | 시간·약속
+ex | [あさって]は休みです。
+en | the day after tomorrow | I'm off [the day after tomorrow].
+ko | 모레 | [모레]는 쉬는 날이에요.
+zh | 后天 | [后天]我休息。
+es | pasado mañana | [Pasado mañana] tengo libre.
+id | lusa | [Lusa] saya libur.
+vi | ngày kia | [Ngày kia] mình được nghỉ.
+
+@ ja-n5 | 明日 | 시간·약속
+ex | [明日]また来ます。
+en | tomorrow | I'll come again [tomorrow].
+ko | 내일 | [내일] 또 올게요.
+zh | 明天 | 我[明天]再来。
+es | mañana (día siguiente) | [Mañana] vuelvo.
+id | besok | [Besok] saya datang lagi.
+vi | ngày mai | [Mai] mình lại đến.
+
+@ ja-n5 | 昨日 | 시간·약속
+ex | [昨日]は早く寝ました。
+en | yesterday | I went to bed early [yesterday].
+ko | 어제 | [어제]는 일찍 잤어요.
+zh | 昨天 | [昨天]我睡得很早。
+es | ayer | [Ayer] me acosté temprano.
+id | kemarin | [Kemarin] saya tidur cepat.
+vi | hôm qua | [Hôm qua] mình ngủ sớm.
+
+@ ja-n5 | 今日 | 시간·약속
+ex | [今日]は日曜日です。
+en | today | [Today] is Sunday.
+ko | 오늘 | [오늘]은 일요일이에요.
+zh | 今天 | [今天]是星期天。
+es | hoy | [Hoy] es domingo.
+id | hari ini | [Hari ini] hari Minggu.
+vi | hôm nay | [Hôm nay] là Chủ nhật.
+
+@ ja-n5 | 毎朝 | 시간·약속
+ex | [毎朝]六時に起きます。
+en | every morning | I get up at six [every morning].
+ko | 매일 아침 | [매일 아침] 여섯 시에 일어나요.
+zh | 每天早上 | 我[每天早上]六点起床。
+es | cada mañana | [Todas las mañanas] me levanto a las seis.
+id | setiap pagi | [Setiap pagi] saya bangun jam enam.
+vi | mỗi sáng | [Sáng nào] mình cũng dậy lúc sáu giờ.
+
+@ ja-n5 | 今週 | 시간·약속
+ex | [今週]はとても忙しいです。
+en | this week | I'm very busy [this week].
+ko | 이번 주 | [이번 주]는 아주 바빠요.
+zh | 这周 | [这周]很忙。
+es | esta semana | [Esta semana] estoy muy ocupado.
+id | minggu ini | [Minggu ini] saya sibuk sekali.
+vi | tuần này | [Tuần này] mình bận lắm.
+
+@ ja-n5 | 来月 | 시간·약속
+ex | [来月]、引っ越します。
+en | next month | I'm moving [next month].
+ko | 다음 달 | [다음 달]에 이사해요.
+zh | 下个月 | 我[下个月]搬家。
+es | el mes que viene | [El mes que viene] me mudo.
+id | bulan depan | [Bulan depan] saya pindah rumah.
+vi | tháng sau | [Tháng sau] mình chuyển nhà.
+
+@ ja-n5 | 去年 | 시간·약속
+ex | [去年]、日本へ行きました。
+en | last year | I went to Japan [last year].
+ko | 작년 | [작년]에 일본에 갔어요.
+zh | 去年 | 我[去年]去了日本。
+es | el año pasado | Fui a Japón [el año pasado].
+id | tahun lalu | [Tahun lalu] saya pergi ke Jepang.
+vi | năm ngoái | [Năm ngoái] mình đã đi Nhật.
+
+@ ja-n5 | 午前 | 시간·약속
+ex | 会議は[午前]十時からです。
+en | a.m., morning | The meeting starts at ten [in the morning].
+ko | 오전 | 회의는 [오전] 열 시부터예요.
+zh | 上午 | 会议从[上午]十点开始。
+es | antes del mediodía | La reunión empieza a las diez [de la mañana].
+id | sebelum tengah hari | Rapat mulai jam sepuluh [pagi].
+vi | buổi sáng (trước trưa) | Họp bắt đầu từ mười giờ [sáng].
+
+@ ja-n5 | 午後 | 시간·약속
+ex | [午後]は雨が降ります。
+en | afternoon | It'll rain in the [afternoon].
+ko | 오후 | [오후]에는 비가 와요.
+zh | 下午 | [下午]会下雨。
+es | tarde (después del mediodía) | Por la [tarde] va a llover.
+id | sore, siang | [Sore] nanti akan hujan.
+vi | buổi chiều | [Buổi chiều] trời sẽ mưa.
+
+@ ja-n5 | 半 | 시간·약속
+ex | 今、三時[半]です。
+en | half | It's [half] past three now.
+ko | 반, 30분 | 지금 세 시 [반]이에요.
+zh | 半 | 现在三点[半]。
+es | y media | Son las tres [y media].
+id | setengah, lewat 30 menit | Sekarang jam tiga [lewat tiga puluh].
+vi | rưỡi | Bây giờ là ba giờ [rưỡi].
+
+@ ja-n5 | 毎週 | 시간·약속
+ex | [毎週]金曜日に泳ぎます。
+en | every week | I swim on Fridays [every week].
+ko | 매주 | [매주] 금요일에 수영해요.
+zh | 每周 | 我[每周]周五游泳。
+es | cada semana | Nado [cada semana] los viernes.
+id | setiap minggu | [Setiap minggu] saya berenang hari Jumat.
+vi | hằng tuần | [Hằng tuần] mình đi bơi vào thứ Sáu.
+
+@ ja-n5 | 頭 | 건강
+ex | [頭]が少し痛いです。
+en | head | My [head] hurts a little.
+ko | 머리 | [머리]가 조금 아파요.
+zh | 头 | [头]有点疼。
+es | cabeza | Me duele un poco la [cabeza].
+id | kepala | [Kepala] saya agak sakit.
+vi | đầu | Mình hơi đau [đầu].
+
+@ ja-n5 | お腹 | 건강
+ex | [お腹]がすきました。
+en | stomach, belly | My [stomach] is empty, I'm hungry.
+ko | 배 (몸) | [배]가 고파요.
+zh | 肚子 | [肚子]饿了。
+es | barriga, estómago | Tengo el [estómago] vacío.
+id | perut | [Perut] saya lapar.
+vi | bụng | Đói [bụng] rồi.
+
+@ ja-n5 | 歯 | 건강
+ex | 寝る前に[歯]をみがきます。
+en | tooth | I brush my [teeth] before bed.
+ko | 이, 치아 | 자기 전에 [이]를 닦아요.
+zh | 牙齿 | 睡觉前我刷[牙]。
+es | diente | Me lavo los [dientes] antes de dormir.
+id | gigi | Saya menyikat [gigi] sebelum tidur.
+vi | răng | Mình đánh [răng] trước khi ngủ.
+
+@ ja-n5 | 耳 | 건강
+ex | うさぎは[耳]が長いです。
+en | ear | Rabbits have long [ears].
+ko | 귀 | 토끼는 [귀]가 길어요.
+zh | 耳朵 | 兔子的[耳朵]很长。
+es | oreja | Los conejos tienen las [orejas] largas.
+id | telinga | Kelinci [telinga]nya panjang.
+vi | tai | Thỏ có [tai] dài.
+
+@ ja-n5 | 鼻 | 건강
+ex | 寒くて[鼻]が赤いです。
+en | nose | My [nose] is red from the cold.
+ko | 코 | 추워서 [코]가 빨개요.
+zh | 鼻子 | 天冷，[鼻子]都红了。
+es | nariz | Tengo la [nariz] roja del frío.
+id | hidung | [Hidung] saya merah karena dingin.
+vi | mũi | Lạnh quá nên [mũi] đỏ ửng.
+
+@ ja-n5 | 風邪 | 건강
+ex | [風邪]をひきました。
+en | cold (illness) | I caught a [cold].
+ko | 감기 | [감기]에 걸렸어요.
+zh | 感冒 | 我得了[感冒]。
+es | resfriado | He pillado un [resfriado].
+id | masuk angin, pilek | Saya kena [pilek].
+vi | cảm lạnh | Mình bị [cảm] rồi.
+
+@ ja-n5 | 元気 | 건강
+ex | 祖母はとても[元気]です。
+en | healthy, lively | My grandmother is very [well].
+ko | 건강하다, 활기차다 | 할머니는 아주 [건강하세요].
+zh | 精神好, 健康 | 奶奶身体很[硬朗]。
+es | animado, con salud | Mi abuela está muy [bien] de salud.
+id | sehat, bersemangat | Nenek saya sangat [sehat].
+vi | khỏe mạnh | Bà mình rất [khỏe].

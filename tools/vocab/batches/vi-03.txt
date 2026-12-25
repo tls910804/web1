@@ -1,0 +1,224 @@
+@ vi | gia đình | 사람
+ex | [Gia đình] tôi có bốn người.
+en | family | There are four people in my [family].
+ko | 가족 | 우리 [가족]은 네 명이에요.
+ja | 家族 | うちは四人[家族]です。
+zh | 家庭，家人 | 我[家]有四口人。
+es | familia | En mi [familia] somos cuatro.
+id | keluarga | [Keluarga] saya ada empat orang.
+
+@ vi | người | 사람
+ex | Ngoài quán có nhiều [người] quá.
+en | person, people | There are so many [people] at the shop.
+ko | 사람 | 가게에 [사람]이 너무 많아요.
+ja | 人 | お店に[人]がとても多いです。
+zh | 人 | 店里[人]太多了。
+es | persona, gente | Hay muchísima [gente] en el local.
+id | orang | Di warung banyak sekali [orang].
+
+@ vi | tên | 사람
+ex | [Tên] bạn viết thế nào?
+en | name | How do you spell your [name]?
+ko | 이름 | [이름]을 어떻게 써요?
+ja | 名前 | お[名前]はどう書きますか。
+zh | 名字 | 你的[名字]怎么写？
+es | nombre | ¿Cómo se escribe tu [nombre]?
+id | nama | [Nama] kamu ditulis bagaimana?
+
+@ vi | gì | 자주 쓰는 표현
+ex | Cái này là [gì]?
+en | what | [What] is this?
+ko | 무엇 | 이건 [뭐]예요?
+ja | 何 | これは[何]ですか。
+zh | 什么 | 这是[什么]？
+es | qué | ¿[Qué] es esto?
+id | apa | Ini [apa]?
+
+@ vi | ai | 자주 쓰는 표현
+ex | [Ai] gọi điện cho em thế?
+en | who | [Who] called you?
+ko | 누구 | [누가] 전화했어요?
+ja | 誰 | [誰]から電話があったのですか。
+zh | 谁 | [谁]给你打的电话？
+es | quién | ¿[Quién] te ha llamado?
+id | siapa | [Siapa] yang menelepon kamu?
+
+@ vi | ở đâu | 자주 쓰는 표현
+ex | Nhà vệ sinh [ở đâu] ạ?
+en | where | [Where] is the restroom?
+ko | 어디(에) | 화장실이 [어디에] 있어요?
+ja | どこ | お手洗いは[どこ]ですか。
+zh | 在哪里 | 请问洗手间[在哪里]？
+es | dónde | ¿[Dónde] está el baño?
+id | di mana | Toiletnya [di mana], ya?
+
+@ vi | khi nào | 자주 쓰는 표현
+ex | [Khi nào] bạn về nước?
+en | when | [When] are you going back to your country?
+ko | 언제 | [언제] 귀국해요?
+ja | いつ | [いつ]帰国しますか。
+zh | 什么时候 | 你[什么时候]回国？
+es | cuándo | ¿[Cuándo] vuelves a tu país?
+id | kapan | [Kapan] kamu pulang ke negaramu?
+
+@ vi | tại sao | 자주 쓰는 표현
+ex | [Tại sao] bạn không ăn?
+en | why | [Why] aren't you eating?
+ko | 왜 | [왜] 안 먹어요?
+ja | なぜ、どうして | [どうして]食べないんですか。
+zh | 为什么 | 你[为什么]不吃？
+es | por qué | ¿[Por qué] no comes?
+id | kenapa | [Kenapa] kamu tidak makan?
+
+@ vi | thế nào | 자주 쓰는 표현
+ex | Dạo này công việc [thế nào]?
+en | how | [How] is work these days?
+ko | 어떻게, 어때 | 요즘 일은 [어때요]?
+ja | どう | 最近、仕事は[どう]ですか。
+zh | 怎么样 | 最近工作[怎么样]？
+es | cómo, qué tal | ¿[Qué tal] el trabajo últimamente?
+id | bagaimana | Akhir-akhir ini pekerjaanmu [bagaimana]?
+
+@ vi | bao nhiêu | 쇼핑·돈
+ex | Cái mũ này [bao nhiêu] tiền?
+en | how much, how many | [How much] is this hat?
+ko | 얼마, 몇 | 이 모자 [얼마]예요?
+ja | いくら、どれくらい | この帽子は[いくら]ですか。
+zh | 多少 | 这顶帽子[多少]钱？
+es | cuánto | ¿[Cuánto] cuesta este gorro?
+id | berapa | Topi ini harganya [berapa]?
+
+@ vi | đắt | 쇼핑·돈
+ex | Ở sân bay cái gì cũng [đắt].
+en | expensive | Everything is [expensive] at the airport.
+ko | 비싸다 | 공항에서는 뭐든 [비싸요].
+ja | （値段が）高い | 空港では何でも[高い]です。
+zh | 贵 | 机场里什么都[贵]。
+es | caro | En el aeropuerto todo es [caro].
+id | mahal | Di bandara semuanya [mahal].
+
+@ vi | rẻ | 쇼핑·돈
+ex | Hoa quả ở chợ này [rẻ] lắm.
+en | cheap | Fruit is very [cheap] at this market.
+ko | 싸다 | 이 시장은 과일이 아주 [싸요].
+ja | 安い | この市場の果物はとても[安い]です。
+zh | 便宜 | 这个市场的水果很[便宜]。
+es | barato | La fruta de este mercado es muy [barata].
+id | murah | Buah di pasar ini [murah] sekali.
+
+@ vi | chợ | 장소
+ex | Sáng nào bà tôi cũng đi [chợ].
+en | market | My grandma goes to the [market] every morning.
+ko | 시장 | 할머니는 아침마다 [시장]에 가세요.
+ja | 市場 | 祖母は毎朝[市場]へ行きます。
+zh | 市场，菜市场 | 我奶奶每天早上去[菜市场]。
+es | mercado | Mi abuela va al [mercado] todas las mañanas.
+id | pasar | Nenek saya ke [pasar] setiap pagi.
+
+@ vi | siêu thị | 장소
+ex | Gần đây có [siêu thị] không?
+en | supermarket | Is there a [supermarket] near here?
+ko | 마트, 슈퍼마켓 | 근처에 [마트] 있어요?
+ja | スーパー | この近くに[スーパー]はありますか。
+zh | 超市 | 附近有[超市]吗？
+es | supermercado | ¿Hay algún [supermercado] por aquí?
+id | supermarket | Apa ada [supermarket] dekat sini?
+
+@ vi | cửa hàng | 장소
+ex | [Cửa hàng] này mở đến mười giờ.
+en | store, shop | This [store] is open until ten.
+ko | 가게, 매장 | 이 [가게]는 열 시까지 해요.
+ja | 店 | この[店]は十時まで開いています。
+zh | 商店 | 这家[商店]开到十点。
+es | tienda | Esta [tienda] abre hasta las diez.
+id | toko | [Toko] ini buka sampai jam sepuluh.
+
+@ vi | quán | 장소
+ex | Gần trường có một [quán] bún rất ngon.
+en | eatery, café | There's a great noodle [place] near the school.
+ko | 식당, 가게(음식) | 학교 근처에 맛있는 분 [가게]가 있어요.
+ja | 食堂、飲食店 | 学校の近くにおいしい麺の[店]があります。
+zh | 小店，小馆子 | 学校附近有一家很好吃的米粉[店]。
+es | local, puesto de comida | Cerca de la escuela hay un [local] de fideos muy bueno.
+id | warung | Dekat sekolah ada [warung] bihun yang enak.
+
+@ vi | đường | 여행·교통
+ex | [Đường] này lúc nào cũng đông.
+en | road, street | This [road] is always crowded.
+ko | 길, 도로 | 이 [길]은 늘 붐벼요.
+ja | 道 | この[道]はいつも混んでいます。
+zh | 路 | 这条[路]总是很堵。
+es | calle, camino | Esta [calle] siempre está llena.
+id | jalan | [Jalan] ini selalu ramai.
+
+@ vi | xe máy | 여행·교통
+ex | Tôi đi làm bằng [xe máy].
+en | motorbike | I go to work by [motorbike].
+ko | 오토바이 | 저는 [오토바이]로 출근해요.
+ja | バイク | [バイク]で通勤しています。
+zh | 摩托车 | 我骑[摩托车]上班。
+es | moto | Voy al trabajo en [moto].
+id | sepeda motor | Saya berangkat kerja naik [motor].
+
+@ vi | ô tô | 여행·교통
+ex | Nhà tôi chưa có [ô tô].
+en | car | We don't have a [car] yet.
+ko | 자동차 | 우리 집은 아직 [차]가 없어요.
+ja | 車 | うちはまだ[車]がありません。
+zh | 汽车 | 我家还没有[汽车]。
+es | coche | En casa todavía no tenemos [coche].
+id | mobil | Keluarga saya belum punya [mobil].
+
+@ vi | xe buýt | 여행·교통
+ex | [Xe buýt] số ba đến rồi.
+en | bus | The number three [bus] is here.
+ko | 버스 | 3번 [버스]가 왔어요.
+ja | バス | 三番の[バス]が来ました。
+zh | 公交车 | 三路[公交车]来了。
+es | autobús | Ya llegó el [autobús] número tres.
+id | bus | [Bus] nomor tiga sudah datang.
+
+@ vi | máy bay | 여행·교통
+ex | [Máy bay] bị chậm một tiếng.
+en | airplane | The [plane] is delayed by an hour.
+ko | 비행기 | [비행기]가 한 시간 늦어졌어요.
+ja | 飛行機 | [飛行機]が一時間遅れています。
+zh | 飞机 | [飞机]晚点了一个小时。
+es | avión | El [avión] lleva una hora de retraso.
+id | pesawat | [Pesawat]nya terlambat satu jam.
+
+@ vi | sân bay | 여행·교통
+ex | Từ đây ra [sân bay] mất bao lâu?
+en | airport | How long does it take to get to the [airport]?
+ko | 공항 | 여기서 [공항]까지 얼마나 걸려요?
+ja | 空港 | ここから[空港]までどのくらいかかりますか。
+zh | 机场 | 从这里到[机场]要多久？
+es | aeropuerto | ¿Cuánto se tarda de aquí al [aeropuerto]?
+id | bandara | Dari sini ke [bandara] berapa lama?
+
+@ vi | vé | 여행·교통
+ex | Cho tôi hai [vé] đi Sa Pa.
+en | ticket | Two [tickets] to Sa Pa, please.
+ko | 표, 티켓 | 사파 가는 [표] 두 장 주세요.
+ja | 切符、チケット | サパ行きの[切符]を二枚ください。
+zh | 票 | 给我两张去沙坝的[票]。
+es | billete, entrada | Deme dos [billetes] para Sa Pa.
+id | tiket | Minta dua [tiket] ke Sa Pa.
+
+@ vi | khách sạn | 여행·교통
+ex | [Khách sạn] này ở ngay trung tâm.
+en | hotel | This [hotel] is right in the center.
+ko | 호텔 | 이 [호텔]은 시내 한복판에 있어요.
+ja | ホテル | この[ホテル]は街の中心にあります。
+zh | 酒店 | 这家[酒店]就在市中心。
+es | hotel | Este [hotel] está en pleno centro.
+id | hotel | [Hotel] ini persis di pusat kota.
+
+@ vi | phòng | 장소
+ex | [Phòng] này có cửa sổ lớn.
+en | room | This [room] has a big window.
+ko | 방 | 이 [방]은 창문이 커요.
+ja | 部屋 | この[部屋]は窓が大きいです。
+zh | 房间 | 这个[房间]有一扇大窗户。
+es | habitación | Esta [habitación] tiene una ventana grande.
+id | kamar | [Kamar] ini jendelanya besar.

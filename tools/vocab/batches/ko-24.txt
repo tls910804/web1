@@ -1,0 +1,224 @@
+@ ko-topik2 | 맡기다 | 기본 동사·형용사
+ex | 호텔에 짐을 [맡겼어요].
+en | to leave (in someone's care) | I [left] my luggage at the hotel.
+ja | 預ける | ホテルに荷物を[預けました]。
+zh | 寄存 | 我把行李[寄存]在酒店了。
+es | dejar en custodia | [Dejé] el equipaje en el hotel.
+id | menitipkan | Saya [menitipkan] koper di hotel.
+vi | gửi giữ | Mình [gửi] hành lý ở khách sạn.
+
+@ ko-topik2 | 맡다 | 기본 동사·형용사
+ex | 이번 행사는 제가 [맡았어요].
+en | to take charge of | I [took charge of] this event.
+ja | 担当する | 今回の行事は私が[担当しました]。
+zh | 负责，承担 | 这次活动由我[负责]。
+es | encargarse | Me he [encargado] de este evento.
+id | memegang tanggung jawab | Acara kali ini saya yang [memegang tanggung jawab].
+vi | đảm nhận | Sự kiện lần này mình [đảm nhận].
+
+@ ko-topik2 | 미루다 | 기본 동사·형용사
+ex | 약속을 다음 주로 [미뤘어요].
+en | to postpone | We [put off] the meeting until next week.
+ja | 延期する | 約束を来週に[延ばしました]。
+zh | 推迟 | 约会[推迟]到下周了。
+es | aplazar | Hemos [aplazado] la cita a la semana que viene.
+id | menunda | Kami [menunda] janji ke minggu depan.
+vi | hoãn lại | Tụi mình [hoãn] hẹn sang tuần sau.
+
+@ ko-topik2 | 서두르다 | 기본 동사·형용사
+ex | 늦었으니까 [서두릅시다].
+en | to hurry | We're late, so let's [hurry].
+ja | 急ぐ | 遅いので[急ぎましょう]。
+zh | 抓紧，赶紧 | 要晚了，[抓紧]吧。
+es | darse prisa | Es tarde, [démonos prisa].
+id | bergegas | Sudah telat, ayo [bergegas].
+vi | khẩn trương | Muộn rồi, [khẩn trương] lên.
+
+@ ko-topik2 | 챙기다 | 기본 동사·형용사
+ex | 우산 꼭 [챙기세요].
+en | to take along, not forget | Don't forget to [take] your umbrella.
+ja | 忘れずに持つ | 傘を[忘れずに持って]ください。
+zh | 带好 | 记得把伞[带好]。
+es | no olvidar llevar | [No olvides llevar] el paraguas.
+id | membawa serta (jangan lupa) | Jangan lupa [bawa] payung.
+vi | mang theo cho chắc | Nhớ [mang] ô theo nhé.
+
+@ ko-topik2 | 모으다 | 기본 동사·형용사
+ex | 여행비를 [모으고] 있어요.
+en | to save up, collect | I'm [saving up] for a trip.
+ja | ためる、集める | 旅行の費用を[ためて]います。
+zh | 攒，收集 | 我在[攒]旅费。
+es | juntar, ahorrar | Estoy [juntando] dinero para viajar.
+id | mengumpulkan | Saya sedang [mengumpulkan] biaya liburan.
+vi | gom góp | Mình đang [gom] tiền đi du lịch.
+
+@ ko-topik2 | 나누다 | 기본 동사·형용사
+ex | 피자를 여섯 조각으로 [나눴어요].
+en | to divide, share | I [cut] the pizza into six slices.
+ja | 分ける | ピザを6切れに[分けました]。
+zh | 分 | 我把比萨[分]成了六块。
+es | repartir, dividir | [Partí] la pizza en seis trozos.
+id | membagi | Saya [membagi] pizza jadi enam potong.
+vi | chia | Mình [chia] bánh pizza làm sáu miếng.
+
+@ ko-topik2 | 섞다 | 기본 동사·형용사
+ex | 잘 [섞어서] 드세요.
+en | to mix | [Mix] it well before eating.
+ja | 混ぜる | よく[混ぜて]召し上がってください。
+zh | 搅拌，混合 | 请[拌]匀后食用。
+es | mezclar | [Mézclelo] bien antes de comer.
+id | mencampur | [Campur] rata sebelum dimakan.
+vi | trộn | [Trộn] đều rồi ăn nhé.
+
+@ ko-topik2 | 끓이다 | 기본 동사·형용사
+ex | 라면 물을 [끓이고] 있어요.
+en | to boil (something) | I'm [boiling] water for ramen.
+ja | 沸かす | ラーメンのお湯を[沸かして]います。
+zh | 烧开，煮 | 我在[烧]煮面的水。
+es | hervir | Estoy [hirviendo] agua para el ramen.
+id | merebus | Saya sedang [merebus] air untuk mi.
+vi | đun sôi | Mình đang [đun] nước nấu mì.
+
+@ ko-topik2 | 굽다 | 기본 동사·형용사
+ex | 삼겹살을 [구워] 먹었어요.
+en | to grill, bake | We [grilled] pork belly and ate it.
+ja | 焼く | サムギョプサルを[焼いて]食べました。
+zh | 烤 | 我们[烤]五花肉吃了。
+es | asar | [Asamos] panceta y la comimos.
+id | memanggang | Kami [memanggang] daging perut.
+vi | nướng | Tụi mình [nướng] thịt ba chỉ ăn.
+
+@ ko-topik2 | 볶다 | 기본 동사·형용사
+ex | 김치를 기름에 [볶았어요].
+en | to stir-fry | I [stir-fried] the kimchi in oil.
+ja | 炒める | キムチを油で[炒めました]。
+zh | 炒 | 我用油[炒]了泡菜。
+es | saltear | [Salteé] el kimchi en aceite.
+id | menumis | Saya [menumis] kimchi dengan minyak.
+vi | xào | Mình [xào] kim chi với dầu.
+
+@ ko-topik2 | 썰다 | 기본 동사·형용사
+ex | 양파를 얇게 [썰어] 주세요.
+en | to chop, slice | Please [slice] the onion thinly.
+ja | 刻む | 玉ねぎを薄く[刻んで]ください。
+zh | 切（丝、片） | 请把洋葱[切]薄一点。
+es | cortar en rodajas | [Corta] la cebolla fina.
+id | mengiris | Tolong [iris] bawangnya tipis.
+vi | thái | [Thái] hành tây mỏng giúp mình.
+
+@ ko-topik2 | 갈다 | 기본 동사·형용사
+ex | 전구를 새 것으로 [갈았어요].
+en | to replace, change (a part) | I [replaced] the light bulb.
+ja | 取り替える | 電球を新しいのに[取り替えました]。
+zh | 更换 | 我把灯泡[换]了新的。
+es | reemplazar | He [reemplazado] la bombilla.
+id | mengganti | Saya [mengganti] bohlamnya.
+vi | thay | Mình đã [thay] bóng đèn mới.
+
+@ ko-topik2 | 붙이다 | 기본 동사·형용사
+ex | 봉투에 우표를 [붙였어요].
+en | to stick, attach | I [stuck] a stamp on the envelope.
+ja | 貼る | 封筒に切手を[貼りました]。
+zh | 贴 | 我在信封上[贴]了邮票。
+es | pegar | [Pegué] un sello en el sobre.
+id | menempelkan | Saya [menempelkan] prangko di amplop.
+vi | dán | Mình [dán] tem lên phong bì.
+
+@ ko-topik2 | 떼다 | 기본 동사·형용사
+ex | 벽에서 포스터를 [뗐어요].
+en | to take off, remove | I [took down] the poster from the wall.
+ja | はがす | 壁からポスターを[はがしました]。
+zh | 揭下 | 我把墙上的海报[揭]下来了。
+es | despegar | [Despegué] el póster de la pared.
+id | mencopot | Saya [mencopot] poster dari dinding.
+vi | gỡ ra | Mình [gỡ] tấm áp phích khỏi tường.
+
+@ ko-topik2 | 깨지다 | 기본 동사·형용사
+ex | 컵이 떨어져서 [깨졌어요].
+en | to break (shatter) | The cup fell and [broke].
+ja | 割れる | コップが落ちて[割れました]。
+zh | 碎了 | 杯子掉下来[碎]了。
+es | romperse (hacerse añicos) | La taza se cayó y se [rompió].
+id | pecah | Gelasnya jatuh dan [pecah].
+vi | bị vỡ | Cái cốc rơi [vỡ] mất.
+
+@ ko-topik2 | 넘어지다 | 기본 동사·형용사
+ex | 계단에서 [넘어졌어요].
+en | to fall down | I [fell] on the stairs.
+ja | 転ぶ | 階段で[転びました]。
+zh | 摔倒 | 我在楼梯上[摔倒]了。
+es | caerse | Me [caí] en las escaleras.
+id | terjatuh | Saya [jatuh] di tangga.
+vi | bị ngã | Mình bị [ngã] ở cầu thang.
+
+@ ko-topik2 | 다치다 | 건강
+ex | 넘어져서 무릎을 [다쳤어요].
+en | to get hurt | I fell and [hurt] my knee.
+ja | けがをする | 転んでひざを[けがしました]。
+zh | 受伤 | 我摔倒[伤]了膝盖。
+es | lastimarse | Me caí y me [lastimé] la rodilla.
+id | terluka | Saya jatuh dan lutut saya [terluka].
+vi | bị thương | Mình ngã nên [bị thương] đầu gối.
+
+@ ko-topik2 | 잃어버리다 | 기본 동사·형용사
+ex | 지하철에서 지갑을 [잃어버렸어요].
+en | to lose | I [lost] my wallet on the subway.
+ja | なくす | 地下鉄で財布を[なくしました]。
+zh | 丢失 | 我在地铁上把钱包[丢]了。
+es | perder | [Perdí] la cartera en el metro.
+id | kehilangan | Saya [kehilangan] dompet di kereta.
+vi | làm mất | Mình [làm mất] ví trên tàu điện.
+
+@ ko-topik2 | 지키다 | 기본 동사·형용사
+ex | 약속을 꼭 [지킬게요].
+en | to keep, protect | I'll [keep] my promise.
+ja | 守る | 約束は必ず[守ります]。
+zh | 遵守，保护 | 我一定[遵守]约定。
+es | cumplir, proteger | Voy a [cumplir] mi promesa.
+id | menepati, menjaga | Saya pasti [tepati] janji.
+vi | giữ gìn, giữ lời | Mình sẽ [giữ] lời hứa.
+
+@ ko-topik2 | 어기다 | 기본 동사·형용사
+ex | 그는 규칙을 [어겼어요].
+en | to break (a rule) | He [broke] the rules.
+ja | 破る | 彼は規則を[破りました]。
+zh | 违反 | 他[违反]了规定。
+es | infringir | Él [infringió] las normas.
+id | melanggar | Dia [melanggar] aturan.
+vi | vi phạm | Anh ấy đã [vi phạm] quy định.
+
+@ ko-topik2 | 늘어나다 | 기본 동사·형용사
+ex | 외국인 관광객이 [늘어났어요].
+en | to grow in number | The number of foreign tourists has [grown].
+ja | 増加する | 外国人観光客が[増加しました]。
+zh | 增多 | 外国游客[增多]了。
+es | incrementarse | Se han [incrementado] los turistas extranjeros.
+id | bertambah banyak | Turis asing [bertambah] banyak.
+vi | gia tăng | Du khách nước ngoài [gia tăng].
+
+@ ko-topik2 | 떨어지다 | 기본 동사·형용사
+ex | 나뭇잎이 바닥에 [떨어졌어요].
+en | to fall, drop | Leaves [fell] to the ground.
+ja | 落ちる | 木の葉が地面に[落ちました]。
+zh | 掉落 | 树叶[掉]到了地上。
+es | caer | Las hojas han [caído] al suelo.
+id | jatuh, rontok | Daun [berjatuhan] ke tanah.
+vi | rơi | Lá cây [rơi] xuống đất.
+
+@ ko-topik2 | 망가지다 | 기본 동사·형용사
+ex | 장난감이 [망가졌어요].
+en | to get broken, ruined | The toy got [broken].
+ja | 壊れる | おもちゃが[壊れました]。
+zh | 损坏 | 玩具[损坏]了。
+es | estropearse | El juguete se ha [estropeado].
+id | menjadi rusak | Mainannya [rusak].
+vi | bị hỏng | Đồ chơi [hỏng] mất rồi.
+
+@ ko-topik2 | 꾸준히 | 자주 쓰는 표현
+ex | 매일 [꾸준히] 연습하고 있어요.
+en | steadily, consistently | I practice [consistently] every day.
+ja | こつこつと | 毎日[こつこつ]練習しています。
+zh | 坚持不懈地 | 我每天[坚持]练习。
+es | con constancia | Practico [con constancia] cada día.
+id | secara konsisten | Saya berlatih [secara konsisten] setiap hari.
+vi | đều đặn | Ngày nào mình cũng [đều đặn] luyện tập.

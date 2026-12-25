@@ -1,0 +1,224 @@
+@ vi | cái bàn | 자주 쓰는 표현
+ex | Để chìa khóa trên [cái bàn] nhé.
+en | table, desk | Put the key on the [table].
+ko | 책상, 탁자 | 열쇠는 [탁자] 위에 둬요.
+ja | 机、テーブル | 鍵は[テーブル]の上に置いてください。
+zh | 桌子 | 钥匙放在[桌子]上吧。
+es | mesa | Deja la llave en la [mesa].
+id | meja | Taruh kuncinya di atas [meja].
+
+@ vi | ghế | 자주 쓰는 표현
+ex | Còn [ghế] trống không anh?
+en | chair, seat | Is there a free [seat]?
+ko | 의자, 자리 | 빈 [자리] 있어요?
+ja | 椅子、席 | 空いている[席]はありますか。
+zh | 椅子，座位 | 还有空[座位]吗？
+es | silla, asiento | ¿Queda algún [asiento] libre?
+id | kursi | Masih ada [kursi] kosong?
+
+@ vi | giường | 자주 쓰는 표현
+ex | Em bé ngủ trên [giường].
+en | bed | The baby is sleeping on the [bed].
+ko | 침대 | 아기가 [침대]에서 자요.
+ja | ベッド | 赤ちゃんは[ベッド]で寝ています。
+zh | 床 | 宝宝在[床]上睡觉。
+es | cama | El bebé duerme en la [cama].
+id | tempat tidur | Bayinya tidur di [tempat tidur].
+
+@ vi | tủ | 자주 쓰는 표현
+ex | Áo sạch ở trong [tủ].
+en | cabinet, wardrobe | The clean shirts are in the [wardrobe].
+ko | 장, 옷장 | 깨끗한 옷은 [옷장]에 있어요.
+ja | たんす、戸棚 | きれいな服は[たんす]の中です。
+zh | 柜子 | 干净衣服在[柜子]里。
+es | armario | La ropa limpia está en el [armario].
+id | lemari | Baju bersih ada di [lemari].
+
+@ vi | cửa | 장소
+ex | Ai đang gõ [cửa] đấy?
+en | door | Who's knocking on the [door]?
+ko | 문 | 누가 [문]을 두드려요?
+ja | ドア、戸 | [ドア]をノックしているのは誰ですか。
+zh | 门 | 谁在敲[门]？
+es | puerta | ¿Quién está llamando a la [puerta]?
+id | pintu | Siapa yang mengetuk [pintu]?
+
+@ vi | cửa sổ | 장소
+ex | Tôi muốn ngồi cạnh [cửa sổ].
+en | window | I want to sit by the [window].
+ko | 창문, 창가 | [창가]에 앉고 싶어요.
+ja | 窓 | [窓]際に座りたいです。
+zh | 窗户 | 我想坐[窗]边。
+es | ventana | Quiero sentarme junto a la [ventana].
+id | jendela | Saya mau duduk dekat [jendela].
+
+@ vi | bếp | 장소
+ex | Trong [bếp] thơm mùi phở.
+en | kitchen | The [kitchen] smells of pho.
+ko | 부엌 | [부엌]에서 쌀국수 냄새가 나요.
+ja | 台所 | [台所]からフォーのいい香りがします。
+zh | 厨房 | [厨房]里飘着河粉的香味。
+es | cocina | La [cocina] huele a pho.
+id | dapur | [Dapur]nya harum aroma pho.
+
+@ vi | đèn | 자주 쓰는 표현
+ex | [Đèn] phòng khách bị cháy rồi.
+en | lamp, light | The living room [light] has burned out.
+ko | 전등, 불 | 거실 [전등]이 나갔어요.
+ja | 電気、ライト | リビングの[電気]が切れました。
+zh | 灯 | 客厅的[灯]坏了。
+es | lámpara, luz | Se ha fundido la [luz] del salón.
+id | lampu | [Lampu] ruang tamu putus.
+
+@ vi | quạt | 날씨·건강
+ex | Bật [quạt] cho đỡ nóng.
+en | electric fan | Turn on the [fan] to cool down.
+ko | 선풍기 | 덜 덥게 [선풍기]를 켜요.
+ja | 扇風機 | 暑いので[扇風機]をつけてください。
+zh | 风扇 | 开[风扇]凉快一下。
+es | ventilador | Enciende el [ventilador] para refrescar.
+id | kipas angin | Nyalakan [kipas angin] biar tidak gerah.
+
+@ vi | gương | 자주 쓰는 표현
+ex | Cô ấy đang soi [gương].
+en | mirror | She's looking in the [mirror].
+ko | 거울 | 그녀는 [거울]을 보고 있어요.
+ja | 鏡 | 彼女は[鏡]を見ています。
+zh | 镜子 | 她正在照[镜子]。
+es | espejo | Se está mirando en el [espejo].
+id | cermin | Dia sedang [bercermin].
+
+@ vi | khăn | 자주 쓰는 표현
+ex | Cho tôi xin cái [khăn] sạch.
+en | towel | Could I have a clean [towel]?
+ko | 수건 | 깨끗한 [수건] 하나 주세요.
+ja | タオル | きれいな[タオル]をください。
+zh | 毛巾 | 请给我一条干净的[毛巾]。
+es | toalla | ¿Me da una [toalla] limpia?
+id | handuk | Boleh minta [handuk] bersih?
+
+@ vi | xà phòng | 자주 쓰는 표현
+ex | Rửa tay bằng [xà phòng] nhé.
+en | soap | Wash your hands with [soap].
+ko | 비누 | [비누]로 손 씻어요.
+ja | 石けん | [石けん]で手を洗ってください。
+zh | 肥皂 | 用[肥皂]洗手哦。
+es | jabón | Lávate las manos con [jabón].
+id | sabun | Cuci tangan pakai [sabun], ya.
+
+@ vi | túi | 쇼핑·돈
+ex | Cho tôi thêm một cái [túi].
+en | bag | Could I have an extra [bag]?
+ko | 봉지, 가방 | [봉지] 하나만 더 주세요.
+ja | 袋、かばん | [袋]をもう一枚ください。
+zh | 袋子，包 | 再给我一个[袋子]。
+es | bolsa | Deme otra [bolsa], por favor.
+id | tas, kantong | Minta satu [kantong] lagi.
+
+@ vi | ví | 쇼핑·돈
+ex | Tôi để [ví] ở trên xe.
+en | wallet | I left my [wallet] in the car.
+ko | 지갑 | [지갑]을 차에 뒀어요.
+ja | 財布 | [財布]を車に置いてきました。
+zh | 钱包 | 我把[钱包]落在车上了。
+es | cartera (billetera) | Me dejé la [cartera] en el coche.
+id | dompet | [Dompet] saya tertinggal di mobil.
+
+@ vi | đồng hồ | 시간·약속
+ex | [Đồng hồ] của anh chạy nhanh rồi.
+en | watch, clock | Your [watch] is running fast.
+ko | 시계 | 당신 [시계]는 빨라요.
+ja | 時計 | あなたの[時計]は進んでいますよ。
+zh | 手表，钟 | 你的[表]走快了。
+es | reloj | Tu [reloj] va adelantado.
+id | jam tangan | [Jam tangan]mu kecepatan.
+
+@ vi | kính | 쇼핑·돈
+ex | Không đeo [kính] thì tôi chẳng thấy gì.
+en | glasses | Without my [glasses] I can't see a thing.
+ko | 안경 | [안경]을 안 쓰면 아무것도 안 보여요.
+ja | 眼鏡 | [眼鏡]がないと何も見えません。
+zh | 眼镜 | 不戴[眼镜]我什么都看不见。
+es | gafas | Sin [gafas] no veo nada.
+id | kacamata | Tanpa [kacamata] saya tidak bisa lihat apa-apa.
+
+@ vi | váy | 쇼핑·돈
+ex | Em mặc cái [váy] này xinh lắm.
+en | dress, skirt | You look lovely in this [dress].
+ko | 치마, 원피스 | 이 [원피스] 입으니까 정말 예뻐요.
+ja | スカート、ワンピース | この[ワンピース]、とてもお似合いです。
+zh | 裙子 | 你穿这条[裙子]很好看。
+es | vestido, falda | Te queda precioso este [vestido].
+id | rok, gaun | Kamu cantik sekali pakai [gaun] ini.
+
+@ vi | tất | 쇼핑·돈
+ex | Trời rét nhớ đi [tất] vào.
+en | socks | It's freezing, so put on [socks].
+ko | 양말 | 추우니까 [양말] 꼭 신어요.
+ja | 靴下 | 寒いので[靴下]をはいてください。
+zh | 袜子 | 天冷记得穿[袜子]。
+es | calcetines | Con este frío, ponte [calcetines].
+id | kaus kaki | Dingin begini, pakai [kaus kaki].
+
+@ vi | áo khoác | 쇼핑·돈
+ex | Ra ngoài nhớ mặc [áo khoác].
+en | jacket, coat | Wear a [jacket] when you go out.
+ko | 겉옷, 외투 | 나갈 땐 [외투] 입어요.
+ja | コート、ジャケット | 外出するなら[コート]を着てください。
+zh | 外套 | 出门记得穿[外套]。
+es | chaqueta, abrigo | Ponte la [chaqueta] para salir.
+id | jaket | Kalau keluar, pakai [jaket].
+
+@ vi | mặc | 일상·약속
+ex | Mai đi phỏng vấn nên [mặc] gì?
+en | to wear | What should I [wear] to the interview tomorrow?
+ko | 입다 | 내일 면접에 뭘 [입어야] 할까요?
+ja | 着る | 明日の面接は何を[着れば]いいですか。
+zh | 穿 | 明天面试该[穿]什么？
+es | ponerse, vestir | ¿Qué me [pongo] mañana para la entrevista?
+id | memakai baju | Besok wawancara sebaiknya [pakai baju] apa?
+
+@ vi | đội | 일상·약속
+ex | Đi xe máy phải [đội] mũ bảo hiểm.
+en | to wear (on the head) | You must [wear] a helmet on a motorbike.
+ko | (머리에) 쓰다 | 오토바이를 탈 땐 헬멧을 [써야] 해요.
+ja | かぶる | バイクではヘルメットを[かぶら]なければなりません。
+zh | 戴（帽子） | 骑摩托车必须[戴]头盔。
+es | llevar puesto (en la cabeza) | En moto hay que [llevar] casco.
+id | mengenakan di kepala | Naik motor harus [pakai] helm.
+
+@ vi | cởi | 일상·약속
+ex | Vào nhà nhớ [cởi] giày.
+en | to take off (clothes) | [Take off] your shoes when you come in.
+ko | 벗다 | 집에 들어올 땐 신발을 [벗어요].
+ja | 脱ぐ | 家に上がるときは靴を[脱いで]ください。
+zh | 脱 | 进屋记得[脱]鞋。
+es | quitarse | [Quítate] los zapatos al entrar en casa.
+id | melepas | Masuk rumah, [lepas] sepatunya, ya.
+
+@ vi | cắt | 기본 동사·형용사
+ex | Anh [cắt] giúp em quả xoài.
+en | to cut | Please [cut] the mango for me.
+ko | 자르다, 깎다 | 망고 좀 [잘라] 줘요.
+ja | 切る | マンゴーを[切って]もらえますか。
+zh | 切，剪 | 帮我[切]一下芒果。
+es | cortar | [Córtame] el mango, porfa.
+id | memotong | Tolong [potongkan] mangganya.
+
+@ vi | cầm | 기본 동사·형용사
+ex | Em [cầm] giúp chị cái túi.
+en | to hold | Please [hold] the bag for me.
+ko | 들다, 쥐다 | 가방 좀 [들어] 주세요.
+ja | 持つ | ちょっとかばんを[持って]いてください。
+zh | 拿着 | 帮我[拿着]包。
+es | sujetar | [Sujétame] el bolso, por favor.
+id | memegang | Tolong [pegang]kan tasku.
+
+@ vi | đặt xuống | 기본 동사·형용사
+ex | Nặng quá, [đặt xuống] đi.
+en | to put down | It's heavy; [put it down].
+ko | 내려놓다 | 무거우니까 [내려놓으세요].
+ja | 下ろす、置く | 重いので[下ろして]ください。
+zh | 放下 | 太重了，[放下]吧。
+es | dejar en el suelo | Pesa mucho, [déjalo].
+id | meletakkan | Berat sekali, [taruh] saja.

@@ -1,0 +1,224 @@
+@ ja | 空港 | 여행·교통
+ex | [空港]までバスで行きます。
+en | airport | I'm going to the [airport] by bus.
+ko | 공항 | [공항]까지 버스로 가요.
+zh | 机场 | 我坐巴士去[机场]。
+es | aeropuerto | Voy al [aeropuerto] en autobús.
+id | bandara | Saya ke [bandara] naik bus.
+vi | sân bay | Mình ra [sân bay] bằng xe buýt.
+
+@ ja | パスポート | 여행·교통
+ex | [パスポート]を見せてください。
+en | passport | May I see your [passport]?
+ko | 여권 | [여권]을 보여 주세요.
+zh | 护照 | 请出示您的[护照]。
+es | pasaporte | Enséñeme el [pasaporte], por favor.
+id | paspor | Tolong tunjukkan [paspor] Anda.
+vi | hộ chiếu | Cho tôi xem [hộ chiếu].
+
+@ ja | 席 | 여행·교통
+ex | この[席]は空いていますか。
+en | seat | Is this [seat] free?
+ko | 자리, 좌석 | 이 [자리] 비어 있어요?
+zh | 座位 | 这个[座位]有人吗？
+es | asiento | ¿Está libre este [asiento]?
+id | tempat duduk | Apakah [kursi] ini kosong?
+vi | chỗ ngồi | [Chỗ] này còn trống không?
+
+@ ja | 曲がる | 여행·교통
+ex | 角を左に[曲がっ]てください。
+en | to turn | Please [turn] left at the corner.
+ko | (길을) 돌다 | 모퉁이에서 왼쪽으로 [도세요].
+zh | 拐弯 | 请在拐角处向左[拐]。
+es | girar | [Gire] a la izquierda en la esquina.
+id | belok | [Belok] kiri di tikungan.
+vi | rẽ | Bạn [rẽ] trái ở góc đường.
+
+@ ja | まっすぐ | 여행·교통
+ex | この先を[まっすぐ]です。
+en | straight ahead | It's [straight ahead] from here.
+ko | 곧장, 똑바로 | 여기서 [쭉] 가면 돼요.
+zh | 一直 | 从这儿[一直]走。
+es | recto, todo seguido | Siga todo [recto].
+id | lurus | Dari sini [lurus] saja.
+vi | thẳng | Cứ đi [thẳng] phía trước.
+
+@ ja | 右 | 여행·교통
+ex | [右]に郵便ポストがあります。
+en | right (side) | There's a mailbox on the [right].
+ko | 오른쪽 | [오른쪽]에 우체통이 있어요.
+zh | 右边 | [右边]有个邮筒。
+es | derecha | A la [derecha] hay un buzón.
+id | kanan | Di sebelah [kanan] ada kotak pos.
+vi | bên phải | [Bên phải] có hòm thư.
+
+@ ja | 左 | 여행·교통
+ex | [左]の建物が市役所です。
+en | left (side) | The building on the [left] is city hall.
+ko | 왼쪽 | [왼쪽] 건물이 시청이에요.
+zh | 左边 | [左边]那栋楼是市政府。
+es | izquierda | El edificio de la [izquierda] es el ayuntamiento.
+id | kiri | Gedung di sebelah [kiri] adalah balai kota.
+vi | bên trái | Tòa nhà [bên trái] là tòa thị chính.
+
+@ ja | 前 | 장소
+ex | ポストは店の[前]にあります。
+en | front | The mailbox is in [front] of the shop.
+ko | 앞 | 우체통은 가게 [앞]에 있어요.
+zh | 前面 | 邮筒在店[前面]。
+es | delante | El buzón está [delante] de la tienda.
+id | depan | Kotak pos ada di [depan] toko.
+vi | phía trước | Hòm thư ở [trước] cửa hàng.
+
+@ ja | 後ろ | 장소
+ex | 車の[後ろ]に猫がいます。
+en | behind, back | There's a cat [behind] the car.
+ko | 뒤 | 차 [뒤]에 고양이가 있어요.
+zh | 后面 | 车[后面]有只猫。
+es | detrás | Hay un gato [detrás] del coche.
+id | belakang | Ada kucing di [belakang] mobil.
+vi | phía sau | Có con mèo ở [sau] xe.
+
+@ ja | 上 | 장소
+ex | 机の[上]に本があります。
+en | on top, above | There's a book [on] the desk.
+ko | 위 | 책상 [위]에 책이 있어요.
+zh | 上面 | 桌子[上]有本书。
+es | encima | Hay un libro [encima] de la mesa.
+id | atas | Ada buku di [atas] meja.
+vi | bên trên | Có quyển sách [trên] bàn.
+
+@ ja | 下 | 장소
+ex | いすの[下]にかぎがありました。
+en | under, below | The key was [under] the chair.
+ko | 아래, 밑 | 의자 [밑]에 열쇠가 있었어요.
+zh | 下面 | 钥匙在椅子[下面]。
+es | debajo | La llave estaba [debajo] de la silla.
+id | bawah | Kuncinya ada di [bawah] kursi.
+vi | bên dưới | Chìa khóa ở [dưới] ghế.
+
+@ ja | 中 | 장소
+ex | かばんの[中]を見てください。
+en | inside | Look [inside] your bag.
+ko | 안, 속 | 가방 [안]을 보세요.
+zh | 里面 | 请看看包[里]。
+es | dentro | Mira [dentro] del bolso.
+id | dalam | Coba lihat di [dalam] tas.
+vi | bên trong | Bạn xem [trong] túi đi.
+
+@ ja | 外 | 장소
+ex | [外]で食べましょう。
+en | outside | Let's eat [outside].
+ko | 밖 | [밖]에서 먹어요.
+zh | 外面 | 我们在[外面]吃吧。
+es | fuera | Comamos [fuera].
+id | luar | Ayo makan di [luar].
+vi | bên ngoài | Mình ăn ở [ngoài] đi.
+
+@ ja | ここ | 장소
+ex | [ここ]で写真を撮りましょう。
+en | here | Let's take a picture [here].
+ko | 여기 | [여기]서 사진 찍어요.
+zh | 这里 | 我们在[这里]拍照吧。
+es | aquí | Hagamos una foto [aquí].
+id | sini | Ayo foto di [sini].
+vi | chỗ này | Mình chụp ảnh [ở đây] đi.
+
+@ ja | どこ | 자주 쓰는 표현
+ex | 傘は[どこ]に置きますか。
+en | where | [Where] do I put my umbrella?
+ko | 어디 | 우산은 [어디]에 둬요?
+zh | 哪里 | 雨伞放在[哪里]？
+es | dónde | ¿[Dónde] dejo el paraguas?
+id | mana | Payungnya ditaruh di [mana]?
+vi | ở đâu | Để ô [ở đâu]?
+
+@ ja | いつ | 자주 쓰는 표현
+ex | 夏休みは[いつ]からですか。
+en | when | [When] does the summer break start?
+ko | 언제 | 여름 방학은 [언제]부터예요?
+zh | 什么时候 | 暑假从[什么时候]开始？
+es | cuándo | ¿Desde [cuándo] empiezan las vacaciones?
+id | kapan | [Kapan] libur musim panasnya mulai?
+vi | khi nào | [Khi nào] bắt đầu nghỉ hè?
+
+@ ja | 誰 | 자주 쓰는 표현
+ex | この傘は[誰]のですか。
+en | who | [Whose] umbrella is this?
+ko | 누구 | 이 우산은 [누구] 거예요?
+zh | 谁 | 这把伞是[谁]的？
+es | quién | ¿De [quién] es este paraguas?
+id | siapa | Payung ini punya [siapa]?
+vi | ai | Cái ô này của [ai]?
+
+@ ja | 何 | 자주 쓰는 표현
+ex | これは[何]で作りましたか。
+en | what | [What] is this made of?
+ko | 무엇 | 이건 [뭐]로 만들었어요?
+zh | 什么 | 这是用[什么]做的？
+es | qué | ¿De [qué] está hecho esto?
+id | apa | Ini dibuat dari [apa]?
+vi | cái gì | Cái này làm bằng [gì]?
+
+@ ja | どうして | 자주 쓰는 표현
+ex | [どうして]泣いているんですか。
+en | why | [Why] are you crying?
+ko | 왜 | [왜] 울고 있어요?
+zh | 为什么 | 你[为什么]哭？
+es | por qué | ¿[Por qué] lloras?
+id | mengapa | [Kenapa] menangis?
+vi | tại sao | [Sao] bạn khóc?
+
+@ ja | どうやって | 자주 쓰는 표현
+ex | 駅まで[どうやって]行きますか。
+en | how | [How] do I get to the station?
+ko | 어떻게 | 역까지 [어떻게] 가요?
+zh | 怎么 | 到车站[怎么]走？
+es | cómo | ¿[Cómo] se llega a la estación?
+id | bagaimana | [Bagaimana] caranya ke stasiun?
+vi | làm thế nào | Đến ga đi [thế nào]?
+
+@ ja | いくら | 쇼핑·돈
+ex | このシャツは[いくら]ですか。
+en | how much | [How much] is this shirt?
+ko | 얼마 | 이 셔츠 [얼마]예요?
+zh | 多少钱 | 这件衬衫[多少钱]？
+es | cuánto | ¿[Cuánto] cuesta esta camisa?
+id | berapa harga | [Berapa] kemeja ini?
+vi | bao nhiêu tiền | Cái áo này [bao nhiêu]?
+
+@ ja | いくつ | 자주 쓰는 표현
+ex | りんごは[いくつ]ありますか。
+en | how many | [How many] apples are there?
+ko | 몇 개 | 사과가 [몇 개] 있어요?
+zh | 几个 | 苹果有[几个]？
+es | cuántos | ¿[Cuántas] manzanas hay?
+id | berapa buah | Apelnya ada [berapa]?
+vi | mấy cái | Có [mấy] quả táo?
+
+@ ja | これ | 자주 쓰는 표현
+ex | [これ]をください。
+en | this one | I'll take [this one].
+ko | 이것 | [이거] 주세요.
+zh | 这个 | 请给我[这个]。
+es | esto | Deme [esto], por favor.
+id | ini | Minta yang [ini].
+vi | cái này | Cho mình [cái này].
+
+@ ja | それ | 자주 쓰는 표현
+ex | [それ]はいい考えです。
+en | that | [That]'s a good idea.
+ko | 그것 | [그거] 좋은 생각이에요.
+zh | 那个 | [那]是个好主意。
+es | eso | [Eso] es buena idea.
+id | itu | [Itu] ide bagus.
+vi | điều đó | [Đó] là ý hay.
+
+@ ja | 自分 | 사람
+ex | [自分]で料理を作ります。
+en | oneself | I cook for [myself].
+ko | 자기, 스스로 | [스스로] 요리를 만들어요.
+zh | 自己 | 我[自己]做饭。
+es | uno mismo | Cocino yo [mismo].
+id | diri sendiri | Saya memasak [sendiri].
+vi | bản thân | Mình [tự] nấu ăn.

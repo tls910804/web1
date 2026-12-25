@@ -1,0 +1,224 @@
+@ en-toeic | invoice | 회사·공부
+ex | Please send the [invoice] by Friday.
+ko | 청구서 | 금요일까지 [청구서]를 보내 주세요.
+ja | 請求書(取引) | 金曜日までに[請求書]を送ってください。
+zh | 发票 | 请在周五前把[发票]寄来。
+es | factura | Envíe la [factura] antes del viernes.
+id | faktur | Tolong kirim [fakturnya] sebelum Jumat.
+vi | hóa đơn | Vui lòng gửi [hóa đơn] trước thứ Sáu.
+
+@ en-toeic | warranty | 쇼핑·돈
+ex | The printer is still under [warranty].
+ko | 품질 보증 | 그 프린터는 아직 [품질 보증] 기간이에요.
+ja | 保証 | そのプリンターはまだ[保証]期間中です。
+zh | 保修 | 这台打印机还在[保修]期内。
+es | garantía | La impresora todavía está en [garantía].
+id | garansi | Printer itu masih dalam [garansi].
+vi | bảo hành | Máy in vẫn còn [bảo hành].
+
+@ en-toeic | inventory | 회사·공부
+ex | We need to check the [inventory] today.
+ko | 재고 | 오늘 [재고]를 확인해야 해요.
+ja | 在庫 | 今日は[在庫]を確認する必要があります。
+zh | 库存 | 今天我们需要盘点[库存]。
+es | inventario | Hoy tenemos que revisar el [inventario].
+id | stok | Kita perlu mengecek [stok] hari ini.
+vi | hàng tồn kho | Hôm nay chúng ta cần kiểm [hàng tồn kho].
+
+@ en-toeic | applicant | 회사·공부
+ex | Each [applicant] will have a short interview.
+ko | 지원자 | 모든 [지원자]는 짧은 면접을 봐요.
+ja | 応募者 | [応募者]は全員、短い面接を受けます。
+zh | 应聘者, 申请人 | 每位[应聘者]都要参加简短的面试。
+es | solicitante | Cada [solicitante] tendrá una entrevista corta.
+id | pelamar | Setiap [pelamar] akan diwawancarai singkat.
+vi | người nộp đơn | Mỗi [người nộp đơn] sẽ được phỏng vấn ngắn.
+
+@ en-toeic | itinerary | 여행·교통
+ex | I emailed you the [itinerary] for the trip.
+ko | 여행 일정표 | 출장 [일정표]를 이메일로 보냈어요.
+ja | 旅程表 | 出張の[旅程表]をメールで送りました。
+zh | 行程表 | 我把出差的[行程表]发到你邮箱了。
+es | itinerario | Te envié el [itinerario] del viaje por correo.
+id | rencana perjalanan | Saya sudah mengirim [rencana perjalanan] lewat email.
+vi | lịch trình chuyến đi | Tôi đã gửi [lịch trình] chuyến đi qua email.
+
+@ en-toeic | reimburse | 쇼핑·돈
+ex | The company will [reimburse] your travel costs.
+ko | 비용을 돌려주다 | 회사가 출장비를 [돌려줄] 거예요.
+ja | 払い戻す | 会社が交通費を[払い戻し]ます。
+zh | 报销 | 公司会给你[报销]差旅费。
+es | reembolsar | La empresa te va a [reembolsar] los gastos del viaje.
+id | mengganti biaya | Perusahaan akan [mengganti] biaya perjalananmu.
+vi | hoàn trả chi phí | Công ty sẽ [hoàn trả] chi phí đi lại cho bạn.
+
+@ en-toeic | supervisor | 사람
+ex | Please ask your [supervisor] first.
+ko | 상사, 관리자 | 먼저 [상사]에게 물어보세요.
+ja | 監督者, 直属の上司 | まず[直属の上司]に聞いてください。
+zh | 主管 | 请先问一下你的[主管]。
+es | supervisor | Pregúntele primero a su [supervisor].
+id | penyelia | Tanyakan dulu kepada [penyelia] Anda.
+vi | người giám sát | Hãy hỏi [người giám sát] của bạn trước.
+
+@ en-toeic | headquarters | 장소
+ex | Our [headquarters] is in Seoul.
+ko | 본사 | 우리 [본사]는 서울에 있어요.
+ja | 本社 | うちの[本社]はソウルにあります。
+zh | 总部 | 我们的[总部]在首尔。
+es | sede central | Nuestra [sede central] está en Seúl.
+id | kantor pusat | [Kantor pusat] kami ada di Seoul.
+vi | trụ sở chính | [Trụ sở chính] của chúng tôi ở Seoul.
+
+@ en-toeic | branch | 장소
+ex | The bank opened a new [branch] downtown.
+ko | 지점 | 그 은행은 시내에 새 [지점]을 열었어요.
+ja | 支店 | その銀行は中心街に新しい[支店]を開きました。
+zh | 分行, 分店 | 那家银行在市中心开了一家新[分行]。
+es | sucursal | El banco abrió una nueva [sucursal] en el centro.
+id | cabang | Bank itu membuka [cabang] baru di pusat kota.
+vi | chi nhánh | Ngân hàng đã mở [chi nhánh] mới ở trung tâm.
+
+@ en-toeic | merger | 회사·공부
+ex | The [merger] will be announced next week.
+ko | 합병 | [합병]은 다음 주에 발표될 거예요.
+ja | 合併 | [合併]は来週発表されます。
+zh | 合并 | [合并]消息下周公布。
+es | fusión | La [fusión] se anunciará la próxima semana.
+id | penggabungan usaha | [Penggabungan usaha] itu akan diumumkan minggu depan.
+vi | sáp nhập | Việc [sáp nhập] sẽ được công bố tuần sau.
+
+@ en-toeic | quarterly | 회사·공부
+ex | We hold a [quarterly] sales meeting.
+ko | 분기별의 | 우리는 [분기별] 영업 회의를 해요.
+ja | 四半期ごとの | 私たちは[四半期ごとの]営業会議を開きます。
+zh | 季度的 | 我们召开[季度]销售会议。
+es | trimestral | Celebramos una reunión de ventas [trimestral].
+id | triwulanan | Kami mengadakan rapat penjualan [triwulanan].
+vi | hằng quý | Chúng tôi họp doanh số [hằng quý].
+
+@ en-toeic | revenue | 쇼핑·돈
+ex | Our [revenue] grew by ten percent this year.
+ko | 매출, 수익 | 올해 우리 [매출]이 10퍼센트 늘었어요.
+ja | 収益, 売上 | 今年は[売上]が10パーセント伸びました。
+zh | 营业收入 | 今年我们的[营业收入]增长了百分之十。
+es | ingresos | Nuestros [ingresos] crecieron un diez por ciento este año.
+id | pendapatan | [Pendapatan] kami naik sepuluh persen tahun ini.
+vi | doanh thu | [Doanh thu] năm nay tăng mười phần trăm.
+
+@ en-toeic | budget | 쇼핑·돈
+ex | We are over [budget] on this project.
+ko | 예산 | 이 프로젝트는 [예산]을 넘었어요.
+ja | 予算 | このプロジェクトは[予算]を超えています。
+zh | 预算 | 这个项目超出了[预算]。
+es | presupuesto | En este proyecto nos pasamos del [presupuesto].
+id | anggaran | Proyek ini melebihi [anggaran].
+vi | ngân sách | Dự án này đã vượt [ngân sách].
+
+@ en-toeic | estimate | 쇼핑·돈
+ex | Can you give me an [estimate] for the repair?
+ko | 견적 | 수리 [견적]을 내 주실 수 있나요?
+ja | 見積もり | 修理の[見積もり]を出してもらえますか。
+zh | 估价, 报价 | 能给我一个维修[报价]吗？
+es | estimación | ¿Me puede dar una [estimación] del costo de la reparación?
+id | perkiraan biaya | Bisa beri saya [perkiraan biaya] perbaikannya?
+vi | báo giá | Anh có thể [báo giá] sửa chữa không?
+
+@ en-toeic | contract | 회사·공부
+ex | Please sign the [contract] here.
+ko | 계약(서) | 여기 [계약서]에 서명해 주세요.
+ja | 契約書 | こちらの[契約書]に署名してください。
+zh | 合同 | 请在这份[合同]上签字。
+es | contrato | Firme el [contrato] aquí, por favor.
+id | kontrak | Silakan tanda tangani [kontrak] di sini.
+vi | hợp đồng | Vui lòng ký [hợp đồng] ở đây.
+
+@ en-toeic | negotiate | 회사·공부
+ex | We [negotiated] a lower price.
+ko | 협상하다 | 우리는 더 낮은 가격으로 [협상했어요].
+ja | 交渉する | 私たちは値下げを[交渉しました]。
+zh | 谈判, 协商 | 我们[谈]到了更低的价格。
+es | negociar | [Negociamos] un precio más bajo.
+id | bernegosiasi | Kami [bernegosiasi] dan dapat harga lebih murah.
+vi | thương lượng | Chúng tôi đã [thương lượng] được giá thấp hơn.
+
+@ en-toeic | shipment | 여행·교통
+ex | The [shipment] arrived this morning.
+ko | 배송품, 발송 | [배송품]이 오늘 아침에 도착했어요.
+ja | 出荷, 積み荷 | [出荷された荷物]は今朝届きました。
+zh | 货物, 发货 | 这批[货]今天早上到了。
+es | envío, cargamento | El [cargamento] llegó esta mañana.
+id | kiriman | [Kiriman] itu sampai pagi ini.
+vi | lô hàng | [Lô hàng] đã đến sáng nay.
+
+@ en-toeic | delivery | 쇼핑·돈
+ex | Free [delivery] is available for large orders.
+ko | 배달 | 많이 주문하면 [배달]이 무료예요.
+ja | 配達, 配送 | 大口注文は[配送]が無料です。
+zh | 送货, 配送 | 大额订单可以免费[送货]。
+es | entrega a domicilio | Los pedidos grandes tienen [entrega] gratis.
+id | pengiriman | [Pengiriman] gratis untuk pesanan besar.
+vi | giao hàng | Đơn lớn được [giao hàng] miễn phí.
+
+@ en-toeic | brochure | 회사·공부
+ex | Take a [brochure] at the front desk.
+ko | 안내 책자 | 안내 데스크에서 [안내 책자]를 가져가세요.
+ja | パンフレット | 受付で[パンフレット]をお取りください。
+zh | 宣传册 | 请在前台拿一本[宣传册]。
+es | folleto | Tome un [folleto] en la recepción.
+id | brosur | Silakan ambil [brosur] di meja depan.
+vi | tờ giới thiệu | Hãy lấy một [tờ giới thiệu] ở quầy lễ tân.
+
+@ en-toeic | registration | 회사·공부
+ex | Online [registration] closes at noon.
+ko | 등록 | 온라인 [등록]은 정오에 마감돼요.
+ja | 登録, 申し込み | オンライン[登録]は正午に締め切ります。
+zh | 注册, 报名 | 网上[报名]中午截止。
+es | inscripción | La [inscripción] en línea cierra al mediodía.
+id | pendaftaran | [Pendaftaran] daring ditutup tengah hari.
+vi | đăng ký | Việc [đăng ký] trực tuyến đóng lúc trưa.
+
+@ en-toeic | conference | 회사·공부
+ex | She is speaking at a [conference] in Tokyo.
+ko | 학회, 큰 회의 | 그녀는 도쿄 [학회]에서 발표해요.
+ja | 学会, 会議 | 彼女は東京の[学会]で発表します。
+zh | 大会, 研讨会 | 她要在东京的一个[研讨会]上发言。
+es | congreso | Ella da una charla en un [congreso] en Tokio.
+id | konferensi | Dia akan berbicara di sebuah [konferensi] di Tokyo.
+vi | hội nghị | Cô ấy sẽ phát biểu tại một [hội nghị] ở Tokyo.
+
+@ en-toeic | agenda | 회사·공부
+ex | The first item on the [agenda] is the budget.
+ko | 회의 안건 | [안건]의 첫 번째는 예산이에요.
+ja | 議題 | 最初の[議題]は予算です。
+zh | 议程 | [议程]上的第一项是预算。
+es | orden del día | El primer punto del [orden del día] es el presupuesto.
+id | agenda rapat | Hal pertama di [agenda] rapat adalah anggaran.
+vi | chương trình nghị sự | Mục đầu tiên trong [chương trình nghị sự] là ngân sách.
+
+@ en-toeic | presentation | 회사·공부
+ex | I have a [presentation] at ten.
+ko | 발표 | 열 시에 [발표]가 있어요.
+ja | プレゼン, 発表 | 10時に[プレゼン]があります。
+zh | 报告, 演示 | 我十点要做一个[报告]。
+es | presentación | Tengo una [presentación] a las diez.
+id | presentasi | Saya ada [presentasi] jam sepuluh.
+vi | bài thuyết trình | Tôi có [bài thuyết trình] lúc mười giờ.
+
+@ en-toeic | promote | 회사·공부
+ex | She was [promoted] to manager.
+ko | 승진시키다 | 그녀는 매니저로 [승진했어요].
+ja | 昇進させる | 彼女はマネージャーに[昇進しました]。
+zh | 提拔, 晋升为 | 她被[提拔]为经理了。
+es | ascender | La [ascendieron] a gerente.
+id | mempromosikan | Dia [dipromosikan] menjadi manajer.
+vi | đề bạt | Cô ấy được [đề bạt] làm quản lý.
+
+@ en-toeic | resign | 회사·공부
+ex | He [resigned] last month.
+ko | 사직하다 | 그는 지난달에 [사직했어요].
+ja | 辞職する | 彼は先月[辞職しました]。
+zh | 辞去职务 | 他上个月[辞职]了。
+es | dimitir, renunciar | Él [renunció] el mes pasado.
+id | mengundurkan diri | Dia [mengundurkan diri] bulan lalu.
+vi | từ chức | Anh ấy đã [từ chức] tháng trước.

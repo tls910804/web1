@@ -1,0 +1,224 @@
+@ es | qué | 자주 쓰는 표현
+ex | ¿[Qué] quieres cenar?
+en | what | [What] do you want for dinner?
+ko | 무엇 | 저녁에 [뭐] 먹고 싶어요?
+ja | 何 | 夕食に[何]を食べたいですか。
+zh | 什么 | 晚饭你想吃[什么]？
+id | apa | Mau makan malam [apa]?
+vi | cái gì | Tối bạn muốn ăn [gì]?
+
+@ es | quién | 사람
+ex | ¿[Quién] es esa mujer?
+en | who | [Who] is that woman?
+ko | 누구 | 저 여자분은 [누구]예요?
+ja | 誰 | あの女の人は[誰]ですか。
+zh | 谁 | 那个女人是[谁]？
+id | siapa | [Siapa] wanita itu?
+vi | ai | Người phụ nữ đó là [ai]?
+
+@ es | dónde | 장소
+ex | ¿[Dónde] vives ahora?
+en | where | [Where] do you live now?
+ko | 어디 | 지금 [어디] 살아요?
+ja | どこ | 今[どこ]に住んでいますか。
+zh | 哪里 | 你现在住在[哪儿]？
+id | di mana | Sekarang tinggal [di mana]?
+vi | ở đâu | Giờ bạn sống [ở đâu]?
+
+@ es | cuándo | 시간·약속
+ex | ¿[Cuándo] vuelves?
+en | when | [When] are you coming back?
+ko | 언제 | [언제] 돌아와요?
+ja | いつ | [いつ]帰りますか。
+zh | 什么时候 | 你[什么时候]回来？
+id | kapan | [Kapan] kamu pulang?
+vi | khi nào | [Khi nào] bạn về?
+
+@ es | cómo | 자주 쓰는 표현
+ex | ¿[Cómo] se dice esto en español?
+en | how | [How] do you say this in Spanish?
+ko | 어떻게 | 이건 스페인어로 [어떻게] 말해요?
+ja | どうやって、どう | これはスペイン語で[どう]言いますか。
+zh | 怎么 | 这个用西班牙语[怎么]说？
+id | bagaimana | [Bagaimana] mengatakan ini dalam bahasa Spanyol?
+vi | như thế nào | Cái này tiếng Tây Ban Nha nói [thế nào]?
+
+@ es | cuánto | 쇼핑·돈
+ex | ¿[Cuánto] es todo?
+en | how much | [How much] is it all?
+ko | 얼마 | 전부 [얼마]예요?
+ja | いくら | 全部で[いくら]ですか。
+zh | 多少 | 一共[多少]钱？
+id | berapa | Semuanya [berapa]?
+vi | bao nhiêu | Tất cả [bao nhiêu]?
+
+@ es | cuál | 자주 쓰는 표현
+ex | ¿[Cuál] te gusta más?
+en | which one | [Which one] do you like more?
+ko | 어느 것 | [어느 게] 더 좋아요?
+ja | どれ、どちら | [どちら]が好きですか。
+zh | 哪个 | 你更喜欢[哪个]？
+id | yang mana | Kamu lebih suka [yang mana]?
+vi | cái nào | Bạn thích [cái nào] hơn?
+
+@ es | por qué | 자주 쓰는 표현
+ex | ¿[Por qué] estás tan serio?
+en | why | [Why] are you so serious?
+ko | 왜 | [왜] 그렇게 심각해요?
+ja | なぜ | [どうして]そんなに真剣なんですか。
+zh | 为什么 | 你[为什么]这么严肃？
+id | kenapa | [Kenapa] kamu serius sekali?
+vi | tại sao | [Sao] bạn nghiêm túc thế?
+
+@ es | aquí | 장소
+ex | Espérame [aquí].
+en | here | Wait for me [here].
+ko | 여기 | [여기]서 기다리세요.
+ja | ここ | [ここ]で待っていてください。
+zh | 这里 | 在[这儿]等我。
+id | di sini | Tunggu saya [di sini].
+vi | ở đây | Đợi mình [ở đây].
+
+@ es | allí | 장소
+ex | El baño está [allí], al fondo.
+en | there | The bathroom is over [there] at the back.
+ko | 저기 | 화장실은 [저기] 끝에 있어요.
+ja | あそこ | お手洗いは[あそこ]の奥です。
+zh | 那里 | 洗手间在[那边]尽头。
+id | di sana | Toiletnya [di sana], di ujung.
+vi | ở đằng kia | Nhà vệ sinh ở [đằng kia], cuối dãy.
+
+@ es | arriba | 장소
+ex | Mi cuarto está [arriba].
+en | upstairs | My room is [upstairs].
+ko | 위층에 | 제 방은 [위층]에 있어요.
+ja | 上の階に | 私の部屋は[上の階]です。
+zh | 楼上 | 我的房间在[楼上]。
+id | di lantai atas | Kamar saya ada [di atas].
+vi | ở trên lầu | Phòng mình [ở trên].
+
+@ es | abajo | 장소
+ex | Te espero [abajo].
+en | downstairs | I'll wait for you [downstairs].
+ko | 아래층에 | [아래층]에서 기다릴게요.
+ja | 下の階に | [下の階]で待っています。
+zh | 楼下 | 我在[楼下]等你。
+id | di lantai bawah | Saya tunggu [di bawah].
+vi | ở tầng dưới | Mình đợi [ở dưới].
+
+@ es | dentro | 장소
+ex | Las llaves están [dentro] del bolso.
+en | inside | The keys are [inside] the bag.
+ko | 안에 | 열쇠는 가방 [안에] 있어요.
+ja | 中に | 鍵はかばんの[中]にあります。
+zh | 里面 | 钥匙在包[里面]。
+id | di dalam | Kuncinya ada [di dalam] tas.
+vi | bên trong | Chìa khóa ở [trong] túi.
+
+@ es | fuera | 장소
+ex | Hoy comemos [fuera].
+en | outside, out | We're eating [out] today.
+ko | 밖에서 | 오늘은 [밖에서] 먹어요.
+ja | 外で | 今日は[外]で食べましょう。
+zh | 外面 | 今天我们在[外面]吃。
+id | di luar | Hari ini kita makan [di luar].
+vi | ở ngoài | Hôm nay mình ăn [ngoài].
+
+@ es | delante | 장소
+ex | No te pongas [delante], que no veo.
+en | in front | Don't stand [in front], I can't see.
+ko | 앞에 | [앞에] 서지 마세요, 안 보여요.
+ja | 前に | [前]に立たないでください、見えません。
+zh | 前面 | 别挡在[前面]，我看不见。
+id | di depan | Jangan berdiri [di depan], saya tidak bisa lihat.
+vi | đằng trước | Đừng đứng [đằng trước], mình không thấy.
+
+@ es | detrás | 장소
+ex | El parque está [detrás] del banco.
+en | behind | The park is [behind] the bank.
+ko | 뒤에 | 공원은 은행 [뒤에] 있어요.
+ja | 後ろに | 公園は銀行の[裏]にあります。
+zh | 后面 | 公园在银行[后面]。
+id | di belakang | Tamannya ada [di belakang] bank.
+vi | đằng sau | Công viên ở [sau] ngân hàng.
+
+@ es | al lado | 장소
+ex | Siéntate [al lado] de mí.
+en | next to, beside | Sit [next to] me.
+ko | 옆에 | 제 [옆에] 앉으세요.
+ja | 隣に | 私の[隣]に座ってください。
+zh | 旁边 | 坐我[旁边]。
+id | di samping | Duduk [di samping] saya.
+vi | bên cạnh | Ngồi [cạnh] mình đi.
+
+@ es | encima | 장소
+ex | Deja el libro [encima] de la mesa.
+en | on top of | Leave the book [on top of] the table.
+ko | …위에 | 책은 탁자 [위에] 두세요.
+ja | 〜の上に | 本はテーブルの[上]に置いてください。
+zh | …上面 | 把书放在桌子[上]。
+id | di atas permukaan | Taruh bukunya [di atas] meja.
+vi | bên trên | Để sách [lên trên] bàn.
+
+@ es | debajo | 장소
+ex | El gato está [debajo] de la cama.
+en | under | The cat is [under] the bed.
+ko | …밑에 | 고양이는 침대 [밑에] 있어요.
+ja | 〜の下に | 猫はベッドの[下]にいます。
+zh | …下面 | 猫在床[底下]。
+id | di kolong | Kucingnya ada [di bawah] tempat tidur.
+vi | bên dưới | Con mèo ở [dưới] giường.
+
+@ es | entre | 장소
+ex | El cine está [entre] dos bancos.
+en | between | The cinema is [between] two banks.
+ko | 사이에 | 영화관은 두 은행 [사이에] 있어요.
+ja | 間に | 映画館は二つの銀行の[間]にあります。
+zh | 之间 | 电影院在两家银行[中间]。
+id | di antara | Bioskopnya ada [di antara] dua bank.
+vi | ở giữa | Rạp phim nằm [giữa] hai ngân hàng.
+
+@ es | enfrente | 장소
+ex | La farmacia está [enfrente].
+en | across the street, opposite | The pharmacy is [across the street].
+ko | 맞은편에 | 약국은 [맞은편]에 있어요.
+ja | 向かいに | 薬局は[向かい]にあります。
+zh | 对面 | 药店在[对面]。
+id | di seberang | Apoteknya ada [di seberang].
+vi | đối diện | Hiệu thuốc ở [đối diện].
+
+@ es | mucho | 자주 쓰는 표현
+ex | Me gusta [mucho] este lugar.
+en | a lot | I like this place [a lot].
+ko | 많이 | 저는 여기가 [많이] 좋아요.
+ja | たくさん、すごく | ここが[すごく]好きです。
+zh | 很多 | 我[特别]喜欢这个地方。
+id | banyak | Saya suka [sekali] tempat ini.
+vi | nhiều | Mình thích chỗ này [lắm].
+
+@ es | poco | 자주 쓰는 표현
+ex | Anoche dormí muy [poco].
+en | little, not much | I slept very [little] last night.
+ko | 조금, 적게 | 어젯밤에 아주 [조금] 잤어요.
+ja | 少し（しか） | ゆうべは[少し]しか寝ていません。
+zh | 少 | 昨晚我睡得很[少]。
+id | sedikit | Semalam saya tidur [sedikit] sekali.
+vi | ít | Đêm qua mình ngủ rất [ít].
+
+@ es | demasiado | 자주 쓰는 표현
+ex | Has trabajado [demasiado].
+en | too much | You've worked [too much].
+ko | 너무 (지나치게) | 일을 [너무] 많이 했어요.
+ja | 〜すぎる | 働き[すぎ]ですよ。
+zh | 太多，过度 | 你工作得[过度]了。
+id | terlalu | Kamu sudah [terlalu] banyak bekerja.
+vi | quá mức | Bạn làm việc [quá nhiều] rồi.
+
+@ es | casi | 자주 쓰는 표현
+ex | Son [casi] las doce.
+en | almost | It's [almost] twelve.
+ko | 거의 | [거의] 열두 시예요.
+ja | ほぼ、もうすぐ | [もうすぐ]十二時です。
+zh | 差不多 | [快]十二点了。
+id | hampir | Sudah [hampir] jam dua belas.
+vi | gần như | [Gần] mười hai giờ rồi.

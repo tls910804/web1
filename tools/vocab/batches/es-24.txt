@@ -1,0 +1,224 @@
+@ es-deleb | orgulloso | 감정·생각
+ex | Estoy [orgulloso] de ti.
+en | proud | I'm [proud] of you.
+ko | 자랑스러워하는 | 네가 [자랑스러워요].
+ja | 誇らしい | あなたを[誇らしく]思います。
+zh | 骄傲的 | 我为你感到[骄傲]。
+id | bangga | Saya [bangga] padamu.
+vi | tự hào | Mình [tự hào] về bạn.
+
+@ es-deleb | tímido | 사람
+ex | De niño era muy [tímido].
+en | shy | As a child I was very [shy].
+ko | 수줍음이 많은 | 어릴 때는 [수줍음이 많았어요].
+ja | 内気な | 子どものころはとても[内気]でした。
+zh | 腼腆 | 我小时候很[腼腆]。
+id | pemalu | Waktu kecil saya sangat [pemalu].
+vi | nhút nhát | Hồi nhỏ mình rất [nhút nhát].
+
+@ es-deleb | generoso | 사람
+ex | Es un hombre muy [generoso].
+en | generous | He is a very [generous] man.
+ko | 너그러운, 후한 | 그는 아주 [인심이 좋은] 사람이에요.
+ja | 気前がいい | 彼はとても[気前がいい]人です。
+zh | 大方 | 他是个很[大方]的人。
+id | dermawan | Dia orang yang sangat [murah hati].
+vi | hào phóng | Ông ấy rất [hào phóng].
+
+@ es-deleb | tacaño | 사람
+ex | No seas tan [tacaño].
+en | stingy | Don't be so [stingy].
+ko | 인색한, 짠 | 그렇게 [짜게] 굴지 마세요.
+ja | けちな | そんなに[けち]にならないでください。
+zh | 小气 | 别那么[抠门]。
+id | pelit | Jangan [pelit] begitu.
+vi | keo kiệt | Đừng [keo kiệt] thế.
+
+@ es-deleb | egoísta | 사람
+ex | A veces soy un poco [egoísta].
+en | selfish | Sometimes I'm a bit [selfish].
+ko | 이기적인 | 저는 가끔 좀 [이기적이에요].
+ja | わがままな | 私は時々少し[自分勝手]です。
+zh | 自私 | 我有时有点[自私]。
+id | egois | Kadang saya agak [egois].
+vi | ích kỷ | Đôi khi mình hơi [ích kỷ].
+
+@ es-deleb | terco | 사람
+ex | Mi padre es muy [terco].
+en | stubborn | My father is very [stubborn].
+ko | 고집이 센 | 우리 아버지는 [고집이 세요].
+ja | 頑固な | 父はとても[頑固]です。
+zh | 固执 | 我爸很[固执]。
+id | keras kepala | Ayah saya sangat [keras kepala].
+vi | bướng bỉnh | Bố mình rất [bướng].
+
+@ es-deleb | sincero | 사람
+ex | Quiero que seas [sincero].
+en | honest, sincere | I want you to be [honest].
+ko | 솔직한, 진실한 | 당신이 [솔직했으면] 좋겠어요.
+ja | 誠実な、正直な | [正直]に言ってほしいです。
+zh | 真诚 | 我希望你[坦诚]一点。
+id | jujur | Saya ingin kamu [jujur].
+vi | chân thành | Mình muốn bạn [thành thật].
+
+@ es-deleb | educado | 사람
+ex | Los niños son muy [educados].
+en | polite | The children are very [polite].
+ko | 예의 바른 | 아이들이 아주 [예의 발라요].
+ja | 礼儀正しい | 子どもたちはとても[礼儀正しい]です。
+zh | 有礼貌 | 孩子们很[有礼貌]。
+id | sopan | Anak-anaknya sangat [sopan].
+vi | lễ phép | Bọn trẻ rất [lễ phép].
+
+@ es-deleb | responsable | 사람
+ex | Es una persona muy [responsable].
+en | responsible | She is a very [responsible] person.
+ko | 책임감 있는 | 그분은 아주 [책임감 있는] 사람이에요.
+ja | 責任感のある | あの人はとても[責任感がある]人です。
+zh | 负责任 | 她是个很[负责]的人。
+id | bertanggung jawab | Dia orang yang sangat [bertanggung jawab].
+vi | có trách nhiệm | Chị ấy là người rất [có trách nhiệm].
+
+@ es-deleb | exigente | 회사·공부
+ex | Mi profesora es bastante [exigente].
+en | demanding, strict | My teacher is quite [demanding].
+ko | 까다로운, 요구가 많은 | 우리 선생님은 꽤 [깐깐해요].
+ja | 厳しい | 先生はかなり[厳しい]です。
+zh | 要求严格 | 我的老师要求很[严]。
+id | banyak menuntut | Guru saya cukup [menuntut].
+vi | khắt khe | Cô giáo mình khá [khắt khe].
+
+@ es-deleb | cómodo | 일상·약속
+ex | Este sillón es muy [cómodo].
+en | comfortable | This armchair is very [comfortable].
+ko | 편안한 | 이 안락의자는 정말 [편해요].
+ja | 快適な | このひじ掛け椅子はとても[楽です]。
+zh | 舒服 | 这把扶手椅很[舒服]。
+id | nyaman | Kursi ini sangat [nyaman].
+vi | thoải mái | Cái ghế bành này rất [dễ chịu].
+
+@ es-deleb | incómodo | 감정·생각
+ex | Hubo un silencio [incómodo].
+en | uncomfortable, awkward | There was an [awkward] silence.
+ko | 불편한, 어색한 | [어색한] 침묵이 흘렀어요.
+ja | 気まずい | [気まずい]沈黙がありました。
+zh | 尴尬 | 出现了一阵[尴尬]的沉默。
+id | canggung | Suasana hening yang [canggung].
+vi | ngượng ngập | Có một khoảng lặng [khó xử].
+
+@ es-deleb | útil | 회사·공부
+ex | Este consejo es muy [útil].
+en | useful | This advice is very [useful].
+ko | 유용한 | 이 조언은 아주 [쓸모 있어요].
+ja | 役に立つ | この助言はとても[役に立ちます]。
+zh | 有用 | 这个建议很[有用]。
+id | berguna | Saran ini sangat [berguna].
+vi | hữu ích | Lời khuyên này rất [hữu ích].
+
+@ es-deleb | imprescindible | 회사·공부
+ex | El inglés es [imprescindible] aquí.
+en | essential | English is [essential] here.
+ko | 필수적인 | 여기서는 영어가 [필수예요].
+ja | 不可欠な | ここでは英語が[必須]です。
+zh | 必不可少 | 在这里英语是[必备]的。
+id | wajib ada, mutlak perlu | Bahasa Inggris itu [mutlak perlu] di sini.
+vi | không thể thiếu | Ở đây tiếng Anh là [bắt buộc].
+
+@ es-deleb | disponible | 일상·약속
+ex | No hay habitaciones [disponibles].
+en | available | There are no rooms [available].
+ko | 이용 가능한 | [남은] 방이 없어요.
+ja | 利用できる | [空き]部屋はありません。
+zh | 可用的，有空的 | 没有[空]房间了。
+id | tersedia | Tidak ada kamar yang [tersedia].
+vi | còn trống | Không còn phòng [trống].
+
+@ es-deleb | gratuito | 쇼핑·돈
+ex | La entrada es [gratuita].
+en | free of charge | Admission is [free].
+ko | 무료의 | 입장은 [무료예요].
+ja | 無料の | 入場は[無料]です。
+zh | 免费 | 门票[免费]。
+id | gratis | Tiket masuknya [gratis].
+vi | miễn phí | Vào cửa [miễn phí].
+
+@ es-deleb | actual | 시간·약속
+ex | Mi trabajo [actual] me gusta.
+en | current | I like my [current] job.
+ko | 현재의 | 저는 [지금] 하는 일이 좋아요.
+ja | 現在の | [今の]仕事が気に入っています。
+zh | 目前的 | 我喜欢[现在]的工作。
+id | saat ini | Saya suka pekerjaan saya [sekarang].
+vi | hiện tại | Mình thích công việc [hiện tại].
+
+@ es-deleb | cotidiano | 일상·약속
+ex | El móvil es parte de la vida [cotidiana].
+en | daily, everyday | Phones are part of [daily] life.
+ko | 일상의 | 휴대폰은 [일상]생활의 일부예요.
+ja | 日常の | 携帯は[日常]生活の一部です。
+zh | 日常的 | 手机是[日常]生活的一部分。
+id | sehari-hari | Ponsel bagian dari hidup [sehari-hari].
+vi | hằng ngày | Điện thoại là một phần cuộc sống [thường ngày].
+
+@ es-deleb | sin embargo | 자주 쓰는 표현
+ex | Es caro; [sin embargo], merece la pena.
+en | however | It's expensive; [however], it's worth it.
+ko | 그러나, 그렇지만 | 비싸요. [하지만] 그만한 값을 해요.
+ja | しかし | 高いです。[しかし]、価値はあります。
+zh | 然而 | 很贵，[不过]很值。
+id | namun | Mahal; [namun], sepadan.
+vi | tuy nhiên | Đắt thật, [tuy vậy] rất đáng.
+
+@ es-deleb | aunque | 자주 쓰는 표현
+ex | Voy a salir [aunque] llueva.
+en | even if, although | I'm going out [even if] it rains.
+ko | …라 해도, 비록 | 비가 [와도] 나갈 거예요.
+ja | たとえ〜でも | 雨が[降っても]出かけます。
+zh | 即使，虽然 | [就算]下雨我也要出去。
+id | walaupun | Saya akan keluar [walaupun] hujan.
+vi | dù cho | [Dù] mưa mình vẫn ra ngoài.
+
+@ es-deleb | además | 자주 쓰는 표현
+ex | Es rápido y, [además], barato.
+en | besides, moreover | It's fast and, [besides], cheap.
+ko | 게다가 | 빠르고 [게다가] 싸요.
+ja | その上 | 速いし、[その上]安いです。
+zh | 而且 | 又快，[而且]便宜。
+id | selain itu | Cepat dan, [selain itu], murah.
+vi | hơn nữa | Nhanh, [lại còn] rẻ.
+
+@ es-deleb | por lo tanto | 자주 쓰는 표현
+ex | Está cerrado; [por lo tanto], volvemos mañana.
+en | therefore | It's closed; [therefore], we'll come back tomorrow.
+ko | 따라서 | 문을 닫았어요. [그러니] 내일 다시 와요.
+ja | したがって | 閉まっています。[ですから]明日また来ます。
+zh | 因此 | 关门了，[因此]我们明天再来。
+id | oleh karena itu | Sudah tutup; [jadi], kita kembali besok.
+vi | do đó | Đóng cửa rồi, [vì vậy] mai mình quay lại.
+
+@ es-deleb | mientras | 자주 쓰는 표현
+ex | Escucho la radio [mientras] cocino.
+en | while | I listen to the radio [while] I cook.
+ko | …하는 동안 | 요리하는 [동안] 라디오를 들어요.
+ja | 〜しながら、〜の間 | 料理し[ながら]ラジオを聞きます。
+zh | 一边…一边，当…时 | 我做饭的[时候]听广播。
+id | sambil | Saya mendengar radio [sambil] memasak.
+vi | trong khi | Mình nghe đài [trong khi] nấu ăn.
+
+@ es-deleb | apenas | 자주 쓰는 표현
+ex | [Apenas] tengo tiempo libre.
+en | hardly, barely | I [hardly] have any free time.
+ko | 거의 …않다 | 자유 시간이 [거의] 없어요.
+ja | ほとんど〜ない | 自由な時間は[ほとんど]ありません。
+zh | 几乎不 | 我[几乎]没有空闲时间。
+id | hampir tidak | Saya [hampir tidak] punya waktu luang.
+vi | hầu như không | Mình [hầu như không] có thời gian rảnh.
+
+@ es-deleb | a pesar de | 자주 쓰는 표현
+ex | Salió [a pesar de] la nieve.
+en | despite | He went out [despite] the snow.
+ko | …에도 불구하고 | 눈이 오는데[도] 그는 나갔어요.
+ja | 〜にもかかわらず | 雪[にもかかわらず]出かけました。
+zh | 尽管 | [尽管]下雪，他还是出门了。
+id | meskipun ada | Dia keluar [meskipun] turun salju.
+vi | bất chấp | Anh ấy vẫn đi [bất chấp] tuyết rơi.

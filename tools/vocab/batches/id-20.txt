@@ -1,0 +1,224 @@
+@ id | melihat | 기본 동사·형용사
+ex | Saya [melihat] burung di pohon.
+en | see | I [saw] a bird in the tree.
+ko | 보다 | 나무에 있는 새를 [봤어요].
+ja | 見る, 見かける | 木の上の鳥を[見ました]。
+zh | 看见 | 我[看见]树上有只鸟。
+es | ver, mirar | [Vi] un pájaro en el árbol.
+vi | nhìn thấy | Mình [thấy] con chim trên cây.
+
+@ id | menemukan | 기본 동사·형용사
+ex | Akhirnya saya [menemukan] dompetnya.
+en | find | I finally [found] the wallet.
+ko | 발견하다, 찾아내다 | 드디어 지갑을 [찾았어요].
+ja | 見つける | やっと財布を[見つけました]。
+zh | 找到, 发现 | 我终于[找到]钱包了。
+es | encontrar | Por fin [encontré] la cartera.
+vi | tìm thấy | Cuối cùng mình [tìm thấy] cái ví.
+
+@ id | mengambil | 기본 동사·형용사
+ex | Saya mau [mengambil] tas dulu.
+en | take, get | Let me [get] my bag first.
+ko | 가져오다, 집다 | 먼저 가방 좀 [가져올게요].
+ja | 取る | 先にかばんを[取ってきます]。
+zh | 拿, 取 | 我先去[拿]一下包。
+es | recoger, coger | Voy a [coger] la mochila primero.
+vi | lấy | Để mình đi [lấy] túi đã.
+
+@ id | meminta | 일상·약속
+ex | Dia [meminta] nomor telepon saya.
+en | ask for, request | He [asked for] my phone number.
+ko | 요청하다, 달라고 하다 | 그 사람이 제 전화번호를 [달라고 했어요].
+ja | 求める, 頼む | 彼は私の電話番号を[求めました]。
+zh | 要, 请求 | 他向我[要]电话号码。
+es | pedir (solicitar) | Me [pidió] mi número de teléfono.
+vi | xin, yêu cầu | Anh ấy [xin] số điện thoại của mình.
+
+@ id | mengatakan | 일상·약속
+ex | Dia tidak [mengatakan] apa-apa.
+en | say | She didn't [say] anything.
+ko | 말하다, ~라고 하다 | 그 사람은 아무 [말도 안 했어요].
+ja | 言う | 彼は何も[言いませんでした]。
+zh | 说出 | 他什么也没[说]。
+es | decir | No [dijo] nada.
+vi | nói ra | Cô ấy không [nói] gì cả.
+
+@ id | bercerita | 일상·약속
+ex | Nenek suka [bercerita] tentang masa lalu.
+en | tell a story | Grandma likes to [tell stories] about the past.
+ko | 이야기하다 | 할머니는 옛날 [이야기하는] 걸 좋아하세요.
+ja | 語る | 祖母は昔の話を[語る]のが好きです。
+zh | 讲述 | 奶奶喜欢[讲]以前的事。
+es | contar (relatar) | A la abuela le gusta [contar] cosas del pasado.
+vi | kể chuyện | Bà thích [kể chuyện] ngày xưa.
+
+@ id | memanggil | 일상·약속
+ex | Ibu [memanggil] kita untuk makan.
+en | call (out to) | Mom is [calling] us to eat.
+ko | 부르다 (사람을) | 어머니가 밥 먹으라고 [부르세요].
+ja | 呼ぶ | 母がご飯だと[呼んでいます]。
+zh | 叫, 喊 | 妈妈[叫]我们吃饭。
+es | llamar (a voces) | Mamá nos [llama] para comer.
+vi | gọi (ai) | Mẹ [gọi] chúng mình ra ăn cơm.
+
+@ id | mengikuti | 회사·공부
+ex | Saya [mengikuti] kursus memasak.
+en | follow, attend | I'm [taking] a cooking course.
+ko | 따르다, 참여하다 | 요리 수업을 [듣고 있어요].
+ja | 参加する, ついていく | 料理教室に[通っています]。
+zh | 参加, 跟随 | 我在[上]烹饪班。
+es | seguir, asistir | Estoy [haciendo] un curso de cocina.
+vi | tham gia, đi theo | Mình đang [theo học] lớp nấu ăn.
+
+@ id | meninggalkan | 일상·약속
+ex | Jangan [meninggalkan] barang di sini.
+en | leave behind | Don't [leave] your things here.
+ko | 두고 가다, 남기다 | 여기에 물건을 [두고 가]지 마세요.
+ja | 置いていく, 残す | ここに荷物を[置いていか]ないでください。
+zh | 留下 | 别把东西[留]在这里。
+es | dejar (olvidar) | No [deje] sus cosas aquí.
+vi | bỏ lại | Đừng [để lại] đồ ở đây.
+
+@ id | menemani | 일상·약속
+ex | Saya akan [menemani] kamu ke dokter.
+en | accompany | I'll [go with] you to the doctor.
+ko | 함께 있어 주다, 동행하다 | 병원에 [같이 가 줄게요].
+ja | 付き添う | 病院に[付き添います]。
+zh | 陪 | 我[陪]你去看医生。
+es | acompañar | Te voy a [acompañar] al médico.
+vi | đi cùng, ở bên | Mình sẽ [đi cùng] bạn đến bác sĩ.
+
+@ id | mengantar | 여행·교통
+ex | Ayah [mengantar] saya ke sekolah.
+en | take, drop off | Dad [takes] me to school.
+ko | 데려다주다 | 아버지가 학교에 [데려다주세요].
+ja | 送っていく | 父が学校まで[送ってくれます]。
+zh | 送 | 爸爸[送]我上学。
+es | llevar (a alguien) | Mi padre me [lleva] a la escuela.
+vi | đưa, chở | Bố [chở] mình đến trường.
+
+@ id | menjemput | 여행·교통
+ex | Kakak akan [menjemput] saya di bandara.
+en | pick up | My brother will [pick me up] at the airport.
+ko | 마중 나가다, 데리러 가다 | 형이 공항으로 [데리러 올] 거예요.
+ja | 迎えに行く | 兄が空港に[迎えに来ます]。
+zh | 接 | 哥哥会去机场[接]我。
+es | ir a buscar | Mi hermano vendrá a [buscarme] al aeropuerto.
+vi | đón | Anh mình sẽ [đón] mình ở sân bay.
+
+@ id | pindah | 일상·약속
+ex | Kami [pindah] ke Bandung tahun lalu.
+en | move (house) | We [moved] to Bandung last year.
+ko | 이사하다, 옮기다 | 작년에 반둥으로 [이사했어요].
+ja | 引っ越す | 去年バンドンに[引っ越しました]。
+zh | 搬家 | 我们去年[搬]到了万隆。
+es | mudarse | Nos [mudamos] a Bandung el año pasado.
+vi | chuyển nhà | Năm ngoái chúng mình [chuyển] đến Bandung.
+
+@ id | jatuh | 건강
+ex | Anak itu [jatuh] dari sepeda.
+en | fall | The child [fell] off the bike.
+ko | 떨어지다, 넘어지다 | 아이가 자전거에서 [떨어졌어요].
+ja | 落ちる, 転ぶ | 子どもが自転車から[落ちました]。
+zh | 摔下, 掉 | 那个孩子从自行车上[摔]下来了。
+es | caerse | El niño se [cayó] de la bici.
+vi | ngã, rơi | Đứa bé [ngã] khỏi xe đạp.
+
+@ id | hilang | 일상·약속
+ex | Kunci saya [hilang].
+en | missing, lost | My key is [missing].
+ko | 없어지다, 사라지다 | 열쇠가 [없어졌어요].
+ja | なくなる | 鍵が[なくなりました]。
+zh | 不见了 | 我的钥匙[不见了]。
+es | desaparecer | Mi llave ha [desaparecido].
+vi | mất | Chìa khóa của mình [mất] rồi.
+
+@ id | rusak | 일상·약속
+ex | AC di kamar saya [rusak].
+en | broken, out of order | The air conditioner in my room is [broken].
+ko | 고장 나다 | 방 에어컨이 [고장 났어요].
+ja | 壊れる | 部屋のエアコンが[壊れています]。
+zh | 坏了 | 我房间的空调[坏了]。
+es | estropeado | El aire acondicionado de mi cuarto está [estropeado].
+vi | hỏng | Máy lạnh phòng mình [hỏng] rồi.
+
+@ id | habis | 쇼핑·돈
+ex | Maaf, tiketnya sudah [habis].
+en | sold out, used up | Sorry, the tickets are [sold out].
+ko | 다 떨어지다, 매진되다 | 죄송하지만 표가 [매진됐어요].
+ja | 売り切れる | すみません、チケットは[売り切れました]。
+zh | 卖完, 用完 | 不好意思，票[卖完]了。
+es | agotado | Lo siento, las entradas están [agotadas].
+vi | hết | Xin lỗi, vé [hết] rồi.
+
+@ id | penuh | 기본 동사·형용사
+ex | Kereta pagi selalu [penuh].
+en | full (filled) | The morning train is always [full].
+ko | 가득 차다 | 아침 기차는 늘 [꽉 차요].
+ja | いっぱいだ, 満員だ | 朝の電車はいつも[満員です]。
+zh | 满 | 早上的火车总是很[满]。
+es | lleno | El tren de la mañana siempre va [lleno].
+vi | đầy, chật kín | Tàu buổi sáng lúc nào cũng [đầy].
+
+@ id | kosong | 기본 동사·형용사
+ex | Kursi ini [kosong]?
+en | empty, vacant | Is this seat [vacant]?
+ko | 비어 있다 | 이 자리 [비었어요]?
+ja | 空いている, 空だ | この席は[空いています]か。
+zh | 空 | 这个座位是[空]的吗？
+es | libre, vacío | ¿Está [libre] este asiento?
+vi | trống | Ghế này còn [trống] không?
+
+@ id | basah | 날씨·건강
+ex | Baju saya [basah] kena hujan.
+en | wet | My clothes got [wet] in the rain.
+ko | 젖다 | 비를 맞아 옷이 [젖었어요].
+ja | 濡れる | 雨で服が[濡れました]。
+zh | 湿 | 我的衣服被雨淋[湿]了。
+es | mojado | Tengo la ropa [mojada] por la lluvia.
+vi | ướt | Quần áo mình bị mưa [ướt] hết.
+
+@ id | kering | 날씨·건강
+ex | Cuciannya sudah [kering].
+en | dry | The laundry is [dry] now.
+ko | 마르다, 건조하다 | 빨래가 다 [말랐어요].
+ja | 乾く | 洗濯物はもう[乾きました]。
+zh | 干了 | 衣服已经[干]了。
+es | seco | La ropa ya está [seca].
+vi | khô | Đồ giặt [khô] rồi.
+
+@ id | keras | 기본 동사·형용사
+ex | Roti ini sudah [keras].
+en | hard (not soft) | This bread has gone [hard].
+ko | 딱딱하다 | 이 빵은 [딱딱해졌어요].
+ja | 硬い | このパンはもう[硬いです]。
+zh | 硬 | 这个面包已经[硬]了。
+es | duro | Este pan ya está [duro].
+vi | cứng | Bánh mì này [cứng] rồi.
+
+@ id | lembut | 기본 동사·형용사
+ex | Kulit bayi sangat [lembut].
+en | soft, gentle | A baby's skin is very [soft].
+ko | 부드럽다 | 아기 피부는 아주 [부드러워요].
+ja | 柔らかい | 赤ちゃんの肌はとても[柔らかいです]。
+zh | 柔软 | 婴儿的皮肤很[柔软]。
+es | suave | La piel del bebé es muy [suave].
+vi | mềm mại | Da em bé rất [mềm].
+
+@ id | kuat | 건강
+ex | Kakak saya sangat [kuat].
+en | strong | My older brother is very [strong].
+ko | 힘세다, 강하다 | 우리 형은 [힘이 아주 세요].
+ja | 強い | 兄はとても[力が強いです]。
+zh | 力气大, 强壮 | 我哥哥很[强壮]。
+es | fuerte | Mi hermano mayor es muy [fuerte].
+vi | khỏe (sức mạnh) | Anh mình rất [khỏe].
+
+@ id | lemah | 건강
+ex | Badannya masih [lemah].
+en | weak | His body is still [weak].
+ko | 약하다 | 그 사람은 아직 몸에 [힘이 없어요].
+ja | 弱い | 彼はまだ体が[弱っています]。
+zh | 虚弱 | 他身体还很[虚弱]。
+es | débil | Todavía está [débil].
+vi | yếu | Người anh ấy vẫn còn [yếu].

@@ -1,0 +1,224 @@
+@ zh-hsk4 | 复杂 | 기본 동사·형용사
+ex | 这个问题比我想的[复杂]。
+en | complicated | This is more [complicated] than I thought.
+ko | 복잡하다 | 이 문제는 생각보다 [복잡해요].
+ja | 複雑 | この問題は思ったより[複雑です]。
+es | complicado | El problema es más [complicado] de lo que creía.
+id | rumit | Masalah ini lebih [rumit] dari dugaan saya.
+vi | phức tạp | Chuyện này [phức tạp] hơn mình tưởng.
+
+@ zh-hsk4 | 改变 | 감정·생각
+ex | 那次旅行[改变]了我的想法。
+en | to change, transform | That trip [changed] the way I think.
+ko | 달라지게 하다, 변화시키다 | 그 여행은 제 생각을 [바꿔 놓았어요].
+ja | 変える, 変化させる | あの旅行は私の考え方を[変え]ました。
+es | transformar | Aquel viaje [transformó] mi forma de pensar.
+id | mengubah | Perjalanan itu [mengubah] cara pikir saya.
+vi | làm thay đổi | Chuyến đi đó đã [thay đổi] suy nghĩ của mình.
+
+@ zh-hsk4 | 感动 | 감정·생각
+ex | 他的话让我很[感动]。
+en | moved, touched | His words really [touched] me.
+ko | 감동하다 | 그의 말에 정말 [감동했어요].
+ja | 感動する | 彼の言葉に[感動し]ました。
+es | conmover, emocionar | Sus palabras me [conmovieron].
+id | terharu | Saya sangat [terharu] dengan kata-katanya.
+vi | cảm động | Lời anh ấy làm mình [cảm động].
+
+@ zh-hsk4 | 感谢 | 자주 쓰는 표현
+ex | 我很[感谢]你的照顾。
+en | to be grateful | I'm very [grateful] for your care.
+ko | 감사하다 | 돌봐 주셔서 정말 [감사해요].
+ja | 感謝する | お世話になり[感謝して]います。
+es | agradecer | Te [agradezco] mucho tus cuidados.
+id | berterima kasih | Saya sangat [berterima kasih] atas perhatianmu.
+vi | biết ơn | Mình rất [biết ơn] sự quan tâm của bạn.
+
+@ zh-hsk4 | 工资 | 쇼핑·돈
+ex | 这个月的[工资]还没发。
+en | salary, wages | This month's [salary] hasn't been paid yet.
+ko | 월급 | 이번 달 [월급]이 아직 안 나왔어요.
+ja | 給料 | 今月の[給料]はまだ出ていません。
+es | sueldo | Todavía no han pagado el [sueldo] de este mes.
+id | gaji | [Gaji] bulan ini belum cair.
+vi | tiền lương | [Lương] tháng này chưa phát.
+
+@ zh-hsk4 | 鼓励 | 감정·생각
+ex | 老师常常[鼓励]我们提问。
+en | to encourage | The teacher often [encourages] us to ask questions.
+ko | 격려하다, 북돋우다 | 선생님은 질문하라고 자주 [격려해요].
+ja | 励ます | 先生はよく質問するように[励まして]くれます。
+es | animar | El profesor nos [anima] a preguntar.
+id | menyemangati, mendorong | Guru sering [mendorong] kami bertanya.
+vi | khích lệ | Thầy hay [khích lệ] chúng mình đặt câu hỏi.
+
+@ zh-hsk4 | 故意 | 감정·생각
+ex | 对不起，我不是[故意]的。
+en | on purpose | Sorry, I didn't do it [on purpose].
+ko | 일부러, 고의 | 미안해요, [일부러] 그런 건 아니에요.
+ja | わざと | ごめんなさい、[わざと]じゃないんです。
+es | a propósito | Perdón, no lo he hecho [a propósito].
+id | sengaja | Maaf, saya tidak [sengaja].
+vi | cố ý | Xin lỗi, mình không [cố ý].
+
+@ zh-hsk4 | 逛 | 취미·일
+ex | 周末我喜欢去[逛]书店。
+en | to browse, stroll around | I like [browsing] bookstores on weekends.
+ko | 구경 다니다, 둘러보다 | 주말에는 서점 [구경하는] 걸 좋아해요.
+ja | ぶらぶら見て回る | 週末は本屋を[ぶらぶらする]のが好きです。
+es | dar una vuelta | Me gusta [curiosear] por librerías el finde.
+id | jalan-jalan melihat-lihat | Akhir pekan saya suka [jalan-jalan] ke toko buku.
+vi | dạo xem | Cuối tuần mình thích đi [dạo] hiệu sách.
+
+@ zh-hsk4 | 规定 | 회사·공부
+ex | 公司[规定]九点上班。
+en | rule, to stipulate | Company [rules] say work starts at nine.
+ko | 규정, 정하다 | 회사는 아홉 시 출근으로 [정해] 놨어요.
+ja | 定める, 規則 | 会社は九時出勤と[定めて]います。
+es | establecer, norma | La empresa [establece] que se entra a las nueve.
+id | menetapkan aturan | Kantor [menetapkan] masuk jam sembilan.
+vi | quy định | Công ty [quy định] chín giờ vào làm.
+
+@ zh-hsk4 | 害羞 | 사람
+ex | 这孩子见到生人很[害羞]。
+en | shy | This child is [shy] with strangers.
+ko | 수줍어하다 | 이 아이는 낯선 사람을 보면 [부끄러워해요].
+ja | 恥ずかしがる | この子は知らない人に会うと[恥ずかしがり]ます。
+es | tímido | El niño es muy [tímido] con los desconocidos.
+id | pemalu | Anak ini [pemalu] kalau bertemu orang asing.
+vi | ngại ngùng | Bé này gặp người lạ là [ngại] lắm.
+
+@ zh-hsk4 | 航班 | 여행·교통
+ex | 因为大雨，[航班]取消了。
+en | flight | The [flight] was canceled due to heavy rain.
+ko | 항공편 | 폭우 때문에 [항공편]이 취소됐어요.
+ja | 便, フライト | 大雨で[フライト]が欠航になりました。
+es | vuelo | Han cancelado el [vuelo] por la lluvia.
+id | penerbangan | [Penerbangan] dibatalkan karena hujan deras.
+vi | chuyến bay | [Chuyến bay] bị hủy vì mưa to.
+
+@ zh-hsk4 | 好像 | 자주 쓰는 표현
+ex | 他[好像]不太高兴。
+en | to seem | He [seems] a bit unhappy.
+ko | ~인 것 같다 | 그는 기분이 별로 안 좋은 [것 같아요].
+ja | ～のようだ | 彼は機嫌が悪い[ようです]。
+es | parecer que | [Parece] que no está muy contento.
+id | sepertinya | [Sepertinya] dia kurang senang.
+vi | hình như | [Hình như] anh ấy không vui lắm.
+
+@ zh-hsk4 | 合适 | 쇼핑·돈
+ex | 这个大小对我很[合适]。
+en | suitable, to fit | This size [fits] me well.
+ko | 알맞다, 적당하다 | 이 크기가 저한테 딱 [맞아요].
+ja | ちょうどいい, 適している | このサイズは私に[ぴったりです]。
+es | adecuado | Esta talla me va [perfecta].
+id | cocok, pas | Ukuran ini [pas] untuk saya.
+vi | phù hợp | Cỡ này [vừa] với mình.
+
+@ zh-hsk4 | 后悔 | 감정·생각
+ex | 我[后悔]没早点学游泳。
+en | to regret | I [regret] not learning to swim earlier.
+ko | 후회하다 | 수영을 더 일찍 안 배운 게 [후회돼요].
+ja | 後悔する | もっと早く水泳を習わなかったことを[後悔して]います。
+es | arrepentirse | [Me arrepiento] de no haber aprendido a nadar antes.
+id | menyesal | Saya [menyesal] tidak belajar renang dari dulu.
+vi | hối hận | Mình [hối hận] vì không học bơi sớm.
+
+@ zh-hsk4 | 互相 | 사람
+ex | 朋友之间应该[互相]帮助。
+en | each other, mutually | Friends should help [each other].
+ko | 서로 | 친구끼리는 [서로] 도와야 해요.
+ja | お互いに | 友達は[お互いに]助け合うべきです。
+es | mutuamente | Los amigos deben ayudarse [mutuamente].
+id | saling | Sesama teman harus [saling] membantu.
+vi | lẫn nhau | Bạn bè nên giúp đỡ [lẫn nhau].
+
+@ zh-hsk4 | 怀疑 | 감정·생각
+ex | 我[怀疑]自己记错了时间。
+en | to suspect, doubt | I [suspect] I got the time wrong.
+ko | 의심하다 | 제가 시간을 잘못 기억한 게 아닌지 [의심돼요].
+ja | 疑う | 時間を覚え違えたのではと[疑って]います。
+es | sospechar, dudar | [Sospecho] que me equivoqué de hora.
+id | curiga, ragu | Saya [curiga] salah ingat jamnya.
+vi | nghi ngờ | Mình [nghi] là mình nhớ nhầm giờ.
+
+@ zh-hsk4 | 回忆 | 감정·생각
+ex | 那是一段美好的[回忆]。
+en | memory, recollection | That's a lovely [memory].
+ko | 추억 | 그건 아름다운 [추억]이에요.
+ja | 思い出 | それは素敵な[思い出]です。
+es | recuerdo | Es un [recuerdo] precioso.
+id | kenangan | Itu [kenangan] yang indah.
+vi | kỷ niệm | Đó là một [kỷ niệm] đẹp.
+
+@ zh-hsk4 | 积极 | 사람
+ex | 他工作态度很[积极]。
+en | positive, proactive | He has a very [proactive] attitude at work.
+ko | 적극적이다 | 그는 일하는 태도가 아주 [적극적이에요].
+ja | 積極的 | 彼の仕事ぶりはとても[積極的です]。
+es | activo, proactivo | Tiene una actitud muy [proactiva] en el trabajo.
+id | proaktif | Sikap kerjanya sangat [proaktif].
+vi | tích cực | Thái độ làm việc của anh ấy rất [tích cực].
+
+@ zh-hsk4 | 及时 | 시간·약속
+ex | 有问题请[及时]告诉我。
+en | promptly, in time | Tell me [promptly] if there's a problem.
+ko | 바로바로, 제때에 | 문제가 있으면 [바로] 알려 주세요.
+ja | 早めに, すぐに | 問題があれば[早めに]知らせてください。
+es | sin demora | Si hay algún problema, avísame [sin demora].
+id | segera (tanpa tunda) | Kalau ada masalah, [langsung] beri tahu.
+vi | kịp thời | Có vấn đề thì báo mình [kịp thời].
+
+@ zh-hsk4 | 坚持 | 취미·일
+ex | 他每天[坚持]跑步。
+en | to persist, keep at | He [keeps] running every single day.
+ko | 꾸준히 하다 | 그는 매일 [꾸준히] 달려요.
+ja | 続ける, 頑張り通す | 彼は毎日ジョギングを[続けて]います。
+es | perseverar, mantener | [Mantiene] el hábito de correr cada día.
+id | konsisten, tekun | Dia [rutin] berlari setiap hari.
+vi | kiên trì | Ngày nào anh ấy cũng [kiên trì] chạy bộ.
+
+@ zh-hsk4 | 减肥 | 건강
+ex | 为了[减肥]，我晚上不吃饭。
+en | to lose weight, diet | To [lose weight], I skip dinner.
+ko | 살 빼다, 다이어트하다 | [살 빼려고] 저녁은 안 먹어요.
+ja | ダイエットする | [ダイエットの]ため、夜は食べません。
+es | adelgazar, hacer dieta | Para [bajar de peso] no ceno.
+id | diet, menurunkan berat badan | Demi [diet], saya tidak makan malam.
+vi | giảm cân | Để [giảm cân], mình không ăn tối.
+
+@ zh-hsk4 | 建议 | 감정·생각
+ex | 医生[建议]我多喝水。
+en | to suggest, advice | The doctor [advised] me to drink more water.
+ko | 권하다, 제안하다 | 의사가 물을 많이 마시라고 [권했어요].
+ja | 勧める, 提案 | 医者は水をもっと飲むよう[勧め]ました。
+es | aconsejar | El médico me [aconsejó] beber más agua.
+id | menyarankan | Dokter [menyarankan] saya banyak minum.
+vi | khuyên | Bác sĩ [khuyên] mình uống nhiều nước.
+
+@ zh-hsk4 | 将来 | 시간·약속
+ex | 你[将来]想做什么工作？
+en | the future | What job do you want in the [future]?
+ko | 장래, 미래 | [장래에] 어떤 일을 하고 싶어요?
+ja | 将来 | [将来]どんな仕事がしたいですか。
+es | futuro | ¿En qué quieres trabajar en el [futuro]?
+id | masa depan | Di [masa depan] kamu mau kerja apa?
+vi | tương lai | [Tương lai] bạn muốn làm nghề gì?
+
+@ zh-hsk4 | 交流 | 사람
+ex | 我想多跟中国人[交流]。
+en | to communicate, exchange | I want to [interact] more with Chinese people.
+ko | 교류하다, 소통하다 | 중국 사람들과 더 [소통하고] 싶어요.
+ja | 交流する | 中国の人ともっと[交流し]たいです。
+es | intercambiar, comunicarse | Quiero [comunicarme] más con gente china.
+id | berinteraksi | Saya ingin lebih banyak [berinteraksi] dengan orang Tiongkok.
+vi | giao lưu | Mình muốn [giao lưu] nhiều hơn với người Trung Quốc.
+
+@ zh-hsk4 | 骄傲 | 감정·생각
+ex | 父母为我感到[骄傲]。
+en | proud | My parents are [proud] of me.
+ko | 자랑스럽다, 거만하다 | 부모님은 저를 [자랑스러워하세요].
+ja | 誇らしい | 両親は私を[誇りに]思っています。
+es | orgulloso | Mis padres están [orgullosos] de mí.
+id | bangga | Orang tua saya [bangga] pada saya.
+vi | tự hào | Bố mẹ [tự hào] về mình.

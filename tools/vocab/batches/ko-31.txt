@@ -1,0 +1,215 @@
+@ ko | 올해 | 시간·약속
+ex | [올해] 운동을 시작했어요.
+en | this year | I started exercising [this year].
+ja | 今年 | [今年]運動を始めました。
+zh | 今年 | 我[今年]开始运动了。
+es | este año | [Este año] he empezado a hacer deporte.
+id | tahun ini | [Tahun ini] saya mulai berolahraga.
+vi | năm nay | [Năm nay] mình bắt đầu tập thể dục.
+
+@ ko | 작년 | 시간·약속
+ex | [작년]에 한국에 왔어요.
+en | last year | I came to Korea [last year].
+ja | 去年 | [去年]韓国に来ました。
+zh | 去年 | 我[去年]来的韩国。
+es | el año pasado | Vine a Corea [el año pasado].
+id | tahun lalu | [Tahun lalu] saya datang ke Korea.
+vi | năm ngoái | [Năm ngoái] mình đến Hàn Quốc.
+
+@ ko | 내년 | 시간·약속
+ex | [내년]에 대학을 졸업해요.
+en | next year | I graduate from college [next year].
+ja | 来年 | [来年]大学を卒業します。
+zh | 明年 | 我[明年]大学毕业。
+es | el año que viene | [El año que viene] termino la universidad.
+id | tahun depan | [Tahun depan] saya lulus kuliah.
+vi | năm sau | [Năm sau] mình tốt nghiệp đại học.
+
+@ ko | 이번 | 시간·약속
+ex | [이번] 주는 바빠요.
+en | this (time) | I'm busy [this] week.
+ja | 今、今回の | [今]週は忙しいです。
+zh | 这次，这个 | 我[这个]星期很忙。
+es | este (periodo) | [Esta] semana estoy ocupado.
+id | kali ini, ... ini | Minggu [ini] saya sibuk.
+vi | lần này, ... này | Tuần [này] mình bận.
+
+@ ko | 지난주 | 시간·약속
+ex | [지난주]에 이사했어요.
+en | last week | I moved [last week].
+ja | 先週 | [先週]引っ越しました。
+zh | 上周 | 我[上周]搬家了。
+es | la semana pasada | Me mudé [la semana pasada].
+id | minggu lalu | Saya pindah rumah [minggu lalu].
+vi | tuần trước | [Tuần trước] mình chuyển nhà.
+
+@ ko | 다음 달 | 시간·약속
+ex | [다음 달]에 여행을 가요.
+en | next month | I'm going on a trip [next month].
+ja | 来月 | [来月]旅行に行きます。
+zh | 下个月 | 我[下个月]去旅行。
+es | el mes que viene | [El mes que viene] me voy de viaje.
+id | bulan depan | [Bulan depan] saya pergi liburan.
+vi | tháng sau | [Tháng sau] mình đi du lịch.
+
+@ ko | 모레 | 시간·약속
+ex | [모레]까지 시간이 있어요.
+en | the day after tomorrow | We have until [the day after tomorrow].
+ja | 明後日 | [明後日]まで時間があります。
+zh | 后天 | [后天]之前都有时间。
+es | pasado mañana | Tenemos tiempo hasta [pasado mañana].
+id | lusa | Masih ada waktu sampai [lusa].
+vi | ngày kia | Còn thời gian đến [ngày kia].
+
+@ ko | 그저께 | 시간·약속
+ex | [그저께] 친구를 만났어요.
+en | the day before yesterday | I met a friend [the day before yesterday].
+ja | 一昨日 | [一昨日]友達に会いました。
+zh | 前天 | 我[前天]见了朋友。
+es | anteayer | [Anteayer] quedé con un amigo.
+id | kemarin lusa | [Kemarin lusa] saya bertemu teman.
+vi | hôm kia | [Hôm kia] mình gặp bạn.
+
+@ ko | 새벽 | 시간·약속
+ex | [새벽]에 잠이 깼어요.
+en | dawn, early hours | I woke up in the [early hours].
+ja | 明け方 | [明け方]に目が覚めました。
+zh | 凌晨 | 我[凌晨]就醒了。
+es | madrugada | Me desperté de [madrugada].
+id | dini hari | Saya terbangun [dini hari].
+vi | rạng sáng | [Rạng sáng] mình đã tỉnh giấc.
+
+@ ko | 낮 | 시간·약속
+ex | [낮]에는 따뜻해요.
+en | daytime | It's warm during the [daytime].
+ja | 昼間 | [昼間]は暖かいです。
+zh | 白天 | [白天]很暖和。
+es | de día | [De día] hace calorcito.
+id | siang hari | [Siang hari] hangat.
+vi | ban ngày | [Ban ngày] trời ấm.
+
+@ ko | 오전 | 시간·약속
+ex | [오전]에 회의가 있어요.
+en | morning, a.m. | I have a meeting in the [morning].
+ja | 午前 | [午前]中に会議があります。
+zh | 上午 | 我[上午]有个会。
+es | la mañana (a. m.) | Tengo una reunión por la [mañana].
+id | pagi (sebelum pukul 12) | [Pagi] ini ada rapat.
+vi | buổi sáng (trước trưa) | [Buổi sáng] mình có họp.
+
+@ ko | 오후 | 시간·약속
+ex | [오후] 두 시에 만나요.
+en | afternoon, p.m. | Let's meet at two in the [afternoon].
+ja | 午後 | [午後]2時に会いましょう。
+zh | 下午 | 我们[下午]两点见。
+es | la tarde (p. m.) | Quedamos a las dos de la [tarde].
+id | siang, sore | Ketemu jam dua [siang].
+vi | buổi chiều | Gặp lúc hai giờ [chiều] nhé.
+
+@ ko | 월요일 | 시간·약속
+ex | [월요일]은 늘 피곤해요.
+en | Monday | I'm always tired on [Monday].
+ja | 月曜日 | [月曜日]はいつも疲れます。
+zh | 星期一 | [星期一]总是很累。
+es | lunes | Los [lunes] siempre estoy cansado.
+id | hari Senin | [Hari Senin] selalu capek.
+vi | thứ Hai | [Thứ Hai] lúc nào cũng mệt.
+
+@ ko | 금요일 | 시간·약속
+ex | [금요일] 저녁에 뭐 해요?
+en | Friday | What are you doing [Friday] evening?
+ja | 金曜日 | [金曜日]の夜は何をしますか。
+zh | 星期五 | [星期五]晚上你干什么？
+es | viernes | ¿Qué haces el [viernes] por la noche?
+id | hari Jumat | [Jumat] malam mau apa?
+vi | thứ Sáu | Tối [thứ Sáu] bạn làm gì?
+
+@ ko | 일요일 | 시간·약속
+ex | [일요일]에는 늦잠을 자요.
+en | Sunday | I sleep in on [Sundays].
+ja | 日曜日 | [日曜日]は朝寝坊します。
+zh | 星期天 | 我[星期天]睡懒觉。
+es | domingo | Los [domingos] me levanto tarde.
+id | hari Minggu | [Hari Minggu] saya bangun siang.
+vi | Chủ nhật | [Chủ nhật] mình ngủ nướng.
+
+@ ko | 날짜 | 시간·약속
+ex | 시험 [날짜]를 확인하세요.
+en | date | Check the exam [date].
+ja | 日付 | 試験の[日付]を確認してください。
+zh | 日期 | 请确认考试[日期]。
+es | fecha | Compruebe la [fecha] del examen.
+id | tanggal | Cek [tanggal] ujiannya.
+vi | ngày (lịch) | Hãy xem lại [ngày] thi.
+
+@ ko | 동안 | 시간·약속
+ex | 한 시간 [동안] 걸었어요.
+en | for, during | I walked [for] an hour.
+ja | 間（期間） | 1時間の[間]歩きました。
+zh | 期间 | 一个小时[期间]我一直在走路。
+es | durante | Caminé [durante] una hora.
+id | selama | Saya berjalan [selama] satu jam.
+vi | trong suốt | Mình đi bộ [suốt] một tiếng.
+
+@ ko | 처음 | 시간·약속
+ex | 이 음식은 [처음] 먹어요.
+en | first time | This is my [first time] eating this.
+ja | 初めて | この料理は[初めて]食べます。
+zh | 第一次 | 这个菜我[第一次]吃。
+es | primera vez | Es la [primera vez] que como esto.
+id | pertama kali | Baru [pertama kali] saya makan ini.
+vi | lần đầu | Món này mình ăn [lần đầu].
+
+@ ko | 마지막 | 시간·약속
+ex | 오늘이 [마지막] 날이에요.
+en | last, final | Today is the [last] day.
+ja | 最後 | 今日が[最後]の日です。
+zh | 最后 | 今天是[最后]一天。
+es | último | Hoy es el [último] día.
+id | terakhir | Hari ini hari [terakhir].
+vi | cuối cùng (sau chót) | Hôm nay là ngày [cuối].
+
+@ ko | 벌다 | 기본 동사·형용사
+ex | 아르바이트로 돈을 [벌어요].
+en | to earn | I [earn] money with a part-time job.
+ja | 稼ぐ | アルバイトでお金を[稼いでいます]。
+zh | 挣 | 我打工[挣]钱。
+es | ganar (dinero) | [Gano] dinero con un trabajo por horas.
+id | menghasilkan (uang) | Saya [menghasilkan] uang dari kerja paruh waktu.
+vi | kiếm (tiền) | Mình đi làm thêm [kiếm] tiền.
+
+@ ko | 쓰이다 | 기본 동사·형용사
+ex | 이 말은 자주 [쓰여요].
+en | to be used | This expression [is used] often.
+ja | 使われる | この言葉はよく[使われます]。
+zh | 被使用 | 这个词经常[用到]。
+es | usarse | Esta expresión [se usa] mucho.
+id | dipakai | Ungkapan ini sering [dipakai].
+vi | được dùng | Câu này hay [được dùng].
+
+@ ko | 내다 | 쇼핑·돈
+ex | 점심값은 제가 [낼게요].
+en | to pay, hand in | I'll [pay] for lunch.
+ja | 払う、出す | 昼食代は私が[払います]。
+zh | 付（钱），交 | 午饭钱我来[付]。
+es | pagar, entregar | [Pago] yo la comida.
+id | membayar, menyerahkan | Makan siangnya saya yang [bayar].
+vi | trả, nộp | Tiền trưa để mình [trả].
+
+@ ko | 갚다 | 쇼핑·돈
+ex | 빌린 돈을 다 [갚았어요].
+en | to pay back | I've [paid back] all the money I borrowed.
+ja | 返済する | 借りたお金を全部[返済しました]。
+zh | 偿还 | 借的钱我都[还清]了。
+es | saldar (una deuda) | He [saldado] toda mi deuda.
+id | melunasi | Saya sudah [melunasi] utang.
+vi | trả nợ | Mình đã [trả] hết tiền mượn.
+
+@ ko | 깎다 | 쇼핑·돈
+ex | 조금만 [깎아] 주세요.
+en | to give a discount, to peel | Please [knock] a little off.
+ja | まける、削る | 少し[まけて]ください。
+zh | 削，少算（钱） | [少算]一点吧。
+es | rebajar, pelar | [Rebájeme] un poco.
+id | memberi diskon, mengupas | Beri [diskon] sedikit ya.
+vi | bớt giá, gọt | [Bớt] cho mình chút đi.

@@ -1603,6 +1603,8 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .vb-mk.no{background:var(--try)}
 .vb-opts button .vb-mk{position:absolute;left:14px;top:calc(50% - 12px)}
 .vb-opts button.ok,.vb-opts button.no{padding-left:56px;padding-right:56px}
+/* 정답 표시는 뜻 옆에 자리를 따로 둬서, 뜻이 길어도 글자를 덮지 않아요 */
+.vb-opts button>span{flex:1;min-width:0}.vb-opts button.ok:has(.vb-tag){padding-left:48px;padding-right:12px}.vb-opts button .vb-tag{position:static;transform:none;flex:none}
 .vb-mk svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 @keyframes vb-mk{from{transform:scale(.8);opacity:0}}
 .vb-res2{display:flex;align-items:center;justify-content:center;gap:8px;min-height:22px;margin:0 0 4px;font-size:16px;font-weight:700;color:var(--try-ink)}

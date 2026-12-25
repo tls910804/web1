@@ -1,0 +1,224 @@
+@ vi | muốn | 감정·생각
+ex | Cuối năm tôi [muốn] đi du lịch.
+en | to want | I [want] to travel at the end of the year.
+ko | 원하다, ~하고 싶다 | 연말에 여행 가고 [싶어요].
+ja | 〜したい、欲しい | 年末は旅行に行き[たい]です。
+zh | 想，想要 | 年底我[想]去旅行。
+es | querer | A fin de año [quiero] viajar.
+id | ingin | Akhir tahun saya [ingin] jalan-jalan.
+
+@ vi | cần | 기본 동사·형용사
+ex | Tôi [cần] thêm thời gian.
+en | to need | I [need] more time.
+ko | 필요하다 | 시간이 더 [필요해요].
+ja | 必要だ | もう少し時間が[必要です]。
+zh | 需要 | 我[需要]更多时间。
+es | necesitar | [Necesito] más tiempo.
+id | perlu, butuh | Saya [butuh] waktu lagi.
+
+@ vi | thích | 감정·생각
+ex | Con gái tôi rất [thích] mèo.
+en | to like | My daughter really [likes] cats.
+ko | 좋아하다 | 우리 딸은 고양이를 아주 [좋아해요].
+ja | 好きだ | 娘は猫が大[好き]です。
+zh | 喜欢 | 我女儿很[喜欢]猫。
+es | gustar | A mi hija le [gustan] mucho los gatos.
+id | suka | Anak perempuan saya sangat [suka] kucing.
+
+@ vi | yêu | 감정·생각
+ex | Mẹ [yêu] con nhiều lắm.
+en | to love | Mom [loves] you very much.
+ko | 사랑하다 | 엄마는 너를 정말 [사랑해요].
+ja | 愛する | お母さんはあなたを[愛して]いますよ。
+zh | 爱 | 妈妈很[爱]你。
+es | amar | Mamá te [quiere] muchísimo.
+id | sayang, cinta | Ibu [sayang] sekali sama kamu.
+
+@ vi | biết | 기본 동사·형용사
+ex | Bạn có [biết] bơi không?
+en | to know (how) | Do you [know how] to swim?
+ko | 알다, 할 줄 알다 | 수영할 줄 [알아요]?
+ja | 知る、できる | 泳ぐことは[できますか]。
+zh | 知道，会 | 你[会]游泳吗？
+es | saber | ¿[Sabes] nadar?
+id | tahu, bisa | Kamu [bisa] berenang?
+
+@ vi | hiểu | 감정·생각
+ex | Tôi chưa [hiểu] câu này.
+en | to understand | I don't [understand] this sentence yet.
+ko | 이해하다 | 이 문장은 아직 [이해가] 안 돼요.
+ja | 理解する、分かる | この文はまだ[分かり]ません。
+zh | 懂，理解 | 这句话我还没[懂]。
+es | entender | Todavía no [entiendo] esta frase.
+id | mengerti | Saya belum [mengerti] kalimat ini.
+
+@ vi | nói | 기본 동사·형용사
+ex | Anh có thể [nói] chậm hơn không?
+en | to speak, to say | Could you [speak] more slowly?
+ko | 말하다 | 좀 더 천천히 [말해] 주실래요?
+ja | 話す、言う | もっとゆっくり[話して]いただけますか。
+zh | 说 | 你能[说]慢一点吗？
+es | hablar, decir | ¿Puede [hablar] más despacio?
+id | bicara, berkata | Bisa [bicara] lebih pelan?
+
+@ vi | nghe | 기본 동사·형용사
+ex | Tôi thích [nghe] nhạc khi nấu ăn.
+en | to listen | I like to [listen] to music while cooking.
+ko | 듣다 | 요리할 때 음악 [듣는] 걸 좋아해요.
+ja | 聞く | 料理しながら音楽を[聞く]のが好きです。
+zh | 听 | 我喜欢做饭时[听]音乐。
+es | escuchar | Me gusta [escuchar] música mientras cocino.
+id | mendengarkan | Saya suka [mendengarkan] musik sambil memasak.
+
+@ vi | đọc | 회사·공부
+ex | Ông tôi ngày nào cũng [đọc] báo.
+en | to read | My grandpa [reads] the newspaper every day.
+ko | 읽다 | 할아버지는 매일 신문을 [읽으세요].
+ja | 読む | 祖父は毎日新聞を[読んで]います。
+zh | 读，看 | 我爷爷每天[看]报纸。
+es | leer | Mi abuelo [lee] el periódico todos los días.
+id | membaca | Kakek saya [membaca] koran setiap hari.
+
+@ vi | viết | 회사·공부
+ex | Em [viết] địa chỉ vào đây nhé.
+en | to write | [Write] your address here, please.
+ko | 쓰다(글) | 여기에 주소를 [써] 주세요.
+ja | 書く | ここに住所を[書いて]ください。
+zh | 写 | 你把地址[写]在这儿吧。
+es | escribir | [Escribe] aquí tu dirección, por favor.
+id | menulis | [Tulis] alamatmu di sini, ya.
+
+@ vi | xem | 취미·일
+ex | Tối nào bố cũng [xem] bóng đá.
+en | to watch, to see | Dad [watches] football every night.
+ko | 보다(시청) | 아빠는 밤마다 축구를 [보세요].
+ja | 見る | 父は毎晩サッカーを[見て]います。
+zh | 看 | 爸爸每天晚上[看]足球。
+es | ver, mirar | Mi padre [ve] fútbol todas las noches.
+id | menonton | Ayah [menonton] bola setiap malam.
+
+@ vi | chơi | 취미·일
+ex | Bọn trẻ đang [chơi] ngoài sân.
+en | to play | The kids are [playing] in the yard.
+ko | 놀다 | 아이들이 마당에서 [놀고] 있어요.
+ja | 遊ぶ | 子どもたちが庭で[遊んで]います。
+zh | 玩 | 孩子们在院子里[玩]。
+es | jugar | Los niños están [jugando] en el patio.
+id | bermain | Anak-anak sedang [bermain] di halaman.
+
+@ vi | gặp | 일상·약속
+ex | Chiều nay tôi [gặp] bạn cũ.
+en | to meet | I'm [meeting] an old friend this afternoon.
+ko | 만나다 | 오늘 오후에 옛 친구를 [만나요].
+ja | 会う | 今日の午後、昔の友達に[会い]ます。
+zh | 见面，遇见 | 今天下午我要[见]一个老朋友。
+es | quedar con, encontrarse con | Esta tarde he [quedado] con un viejo amigo.
+id | bertemu | Sore ini saya [bertemu] teman lama.
+
+@ vi | chờ | 일상·약속
+ex | [Chờ] tôi năm phút nhé.
+en | to wait | [Wait] for me five minutes, okay?
+ko | 기다리다 | 5분만 [기다려] 줘요.
+ja | 待つ | 五分[待って]ください。
+zh | 等 | [等]我五分钟。
+es | esperar | [Espérame] cinco minutos.
+id | menunggu | [Tunggu] saya lima menit, ya.
+
+@ vi | hỏi | 기본 동사·형용사
+ex | Cho tôi [hỏi] một chút ạ.
+en | to ask | May I [ask] you something?
+ko | 묻다, 질문하다 | 뭐 좀 [여쭤볼게요].
+ja | 尋ねる | ちょっと[お尋ねし]たいんですが。
+zh | 问 | 请[问]一下。
+es | preguntar | ¿Le puedo [preguntar] una cosa?
+id | bertanya | Boleh saya [bertanya] sebentar?
+
+@ vi | trả lời | 기본 동사·형용사
+ex | Cô ấy chưa [trả lời] tin nhắn.
+en | to reply, to answer | She hasn't [replied] to the message yet.
+ko | 대답하다, 답장하다 | 그녀는 아직 메시지에 [답장] 안 했어요.
+ja | 返事する、答える | 彼女はまだメッセージに[返事して]いません。
+zh | 回答，回复 | 她还没[回复]消息。
+es | responder | Ella todavía no ha [respondido] al mensaje.
+id | menjawab, membalas | Dia belum [membalas] pesannya.
+
+@ vi | cho | 기본 동사·형용사
+ex | Bà [cho] cháu một quả cam.
+en | to give | Grandma [gave] me an orange.
+ko | 주다 | 할머니가 저에게 오렌지를 [주셨어요].
+ja | 与える、くれる | おばあちゃんが私にみかんを[くれ]ました。
+zh | 给 | 奶奶[给]了我一个橙子。
+es | dar | La abuela me [dio] una naranja.
+id | memberi | Nenek [memberi] saya sebuah jeruk.
+
+@ vi | lấy | 기본 동사·형용사
+ex | Anh [lấy] giúp tôi cái ghế.
+en | to take, to get | Could you [get] me that chair?
+ko | 가져오다, 가지다 | 의자 좀 [가져다] 주세요.
+ja | 取る | その椅子を[取って]もらえますか。
+zh | 拿 | 帮我[拿]一下椅子。
+es | coger, traer | [Tráeme] esa silla, por favor.
+id | mengambil | Tolong [ambilkan] kursi itu.
+
+@ vi | có | 기본 동사·형용사
+ex | Tôi [có] một con chó.
+en | to have, there is | I [have] a dog.
+ko | 있다, 가지고 있다 | 저는 개 한 마리가 [있어요].
+ja | ある、持っている | 私は犬を一匹[飼って]います。
+zh | 有 | 我[有]一条狗。
+es | tener, haber | [Tengo] un perro.
+id | punya, ada | Saya [punya] seekor anjing.
+
+@ vi | là | 기본 동사·형용사
+ex | Chị ấy [là] bác sĩ.
+en | to be | She [is] a doctor.
+ko | ~이다 | 그녀는 의사[예요].
+ja | 〜です | 彼女は医者[です]。
+zh | 是 | 她[是]医生。
+es | ser | Ella [es] médica.
+id | adalah | Dia [adalah] seorang dokter.
+
+@ vi | được | 자주 쓰는 표현
+ex | Ngày mai đi [được] không?
+en | possible, allowed | Would tomorrow be [okay]?
+ko | 가능하다, 돼요(허락) | 내일 가도 [돼요]?
+ja | いい、可能だ | 明日行っても[いい]ですか。
+zh | 可以，行 | 明天去[行]吗？
+es | poder ser, valer | ¿[Puede ser] mañana?
+id | bisa, boleh | Besok [bisa] tidak?
+
+@ vi | phải | 기본 동사·형용사
+ex | Tôi [phải] dậy sớm.
+en | must, to have to | I [have to] get up early.
+ko | ~해야 하다 | 일찍 일어나[야 해요].
+ja | 〜しなければならない | 早く起き[なければなりません]。
+zh | 必须，得 | 我[得]早起。
+es | tener que | [Tengo que] madrugar.
+id | harus | Saya [harus] bangun pagi.
+
+@ vi | đang | 시간·약속
+ex | Tôi [đang] ăn cơm, lát gọi lại nhé.
+en | (in progress marker) | I'm [in the middle of] eating; I'll call back.
+ko | ~하는 중 | 밥 먹는 [중]이에요, 이따 전화할게요.
+ja | 〜している最中 | 今ご飯を食べている[ところ]なので、後でかけ直します。
+zh | 正在 | 我[正在]吃饭，等会儿打给你。
+es | estar (haciendo) | [Estoy] comiendo, luego te llamo.
+id | sedang | Saya [sedang] makan, nanti saya telepon lagi.
+
+@ vi | đã | 시간·약속
+ex | Con [đã] làm xong bài rồi.
+en | already | I've [already] finished my homework.
+ko | 이미, 벌써 | 숙제 [벌써] 다 했어요.
+ja | もう | 宿題は[もう]終わりました。
+zh | 已经 | 我作业[已经]做完了。
+es | ya | [Ya] he terminado los deberes.
+id | sudah | PR saya [sudah] selesai.
+
+@ vi | sẽ | 시간·약속
+ex | Tôi [sẽ] gọi cho bạn sau.
+en | will | I [will] call you later.
+ko | ~할 것이다 | 나중에 전화[할게요].
+ja | 〜するつもりだ | 後で電話[します]。
+zh | 将，会 | 我之后[会]给你打电话。
+es | (marca de futuro) | Luego te [llamaré].
+id | akan | Nanti saya [akan] meneleponmu.

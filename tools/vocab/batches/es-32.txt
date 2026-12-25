@@ -1,0 +1,224 @@
+@ es | mejor | 기본 동사·형용사
+ex | Hoy me siento [mejor].
+en | better | I feel [better] today.
+ko | 더 낫다 | 오늘은 몸이 [나아요].
+ja | より良い | 今日は体調が[良くなりました]。
+zh | 更好 | 我今天感觉[好多了]。
+id | lebih baik | Hari ini saya merasa [lebih baik].
+vi | tốt hơn | Hôm nay mình thấy [đỡ hơn].
+
+@ es | peor | 기본 동사·형용사
+ex | La segunda parte es [peor].
+en | worse | The second part is [worse].
+ko | 더 나쁘다 | 2편이 [더 별로예요].
+ja | より悪い | 続編のほうが[ひどいです]。
+zh | 更差 | 第二部[更差]。
+id | lebih buruk | Bagian keduanya [lebih buruk].
+vi | tệ hơn | Phần hai [dở hơn].
+
+@ es | famoso | 사람
+ex | Este plato es muy [famoso].
+en | famous | This dish is very [famous].
+ko | 유명하다 | 이 요리는 아주 [유명해요].
+ja | 有名だ | この料理はとても[有名です]。
+zh | 有名 | 这道菜很[有名]。
+id | terkenal | Masakan ini sangat [terkenal].
+vi | nổi tiếng | Món này rất [nổi tiếng].
+
+@ es | tranquilo | 감정·생각
+ex | Es un hombre muy [tranquilo].
+en | calm, quiet | He is a very [calm] man.
+ko | 차분하다, 조용하다 | 그는 아주 [차분한] 사람이에요.
+ja | 穏やかだ | 彼はとても[穏やかな]人です。
+zh | 平静，安静 | 他是个很[沉稳]的人。
+id | tenang | Dia orang yang sangat [tenang].
+vi | điềm tĩnh | Anh ấy là người rất [điềm đạm].
+
+@ es | raro | 감정·생각
+ex | Oigo un ruido [raro].
+en | strange | I hear a [strange] noise.
+ko | 이상하다 | [이상한] 소리가 들려요.
+ja | 変だ | [変な]音がします。
+zh | 奇怪 | 我听到一个[奇怪]的声音。
+id | aneh | Saya mendengar suara [aneh].
+vi | kỳ lạ | Mình nghe tiếng gì [lạ].
+
+@ es | normal | 자주 쓰는 표현
+ex | Es [normal] estar nervioso.
+en | normal | It's [normal] to be nervous.
+ko | 당연하다, 보통이다 | 긴장되는 건 [당연해요].
+ja | 普通だ | 緊張するのは[普通です]。
+zh | 正常 | 紧张很[正常]。
+id | wajar | [Wajar] kalau gugup.
+vi | bình thường | Hồi hộp là chuyện [bình thường].
+
+@ es | importante | 자주 쓰는 표현
+ex | Tengo una llamada [importante].
+en | important | I have an [important] call.
+ko | 중요하다 | [중요한] 전화가 있어요.
+ja | 大事だ | [大事な]電話があります。
+zh | 重要 | 我有个[重要]的电话。
+id | penting | Saya ada telepon [penting].
+vi | quan trọng | Mình có cuộc gọi [quan trọng].
+
+@ es | posible | 자주 쓰는 표현
+ex | ¿Es [posible] pagar después?
+en | possible | Is it [possible] to pay later?
+ko | 가능하다 | 나중에 내는 것도 [가능해요]?
+ja | 可能だ | 後払いは[できます]か。
+zh | 可能 | [可以]以后再付吗？
+id | mungkin bisa | [Bisakah] bayar belakangan?
+vi | khả thi | Trả sau có [được] không?
+
+@ es | imposible | 자주 쓰는 표현
+ex | Es [imposible] aparcar aquí.
+en | impossible | It's [impossible] to park here.
+ko | 불가능하다 | 여기 주차하는 건 [불가능해요].
+ja | 不可能だ | ここに駐車するのは[無理です]。
+zh | 不可能 | 这里[根本没法]停车。
+id | mustahil | [Mustahil] parkir di sini.
+vi | không thể được | Đỗ xe ở đây là [không thể].
+
+@ es | cierto | 자주 쓰는 표현
+ex | Eso no es [cierto].
+en | true | That's not [true].
+ko | 사실이다 | 그건 [사실]이 아니에요.
+ja | 本当だ | それは[本当]ではありません。
+zh | 属实 | 那不是[真的]。
+id | benar | Itu tidak [benar].
+vi | đúng sự thật | Chuyện đó không [đúng].
+
+@ es | falso | 자주 쓰는 표현
+ex | Esa noticia es [falsa].
+en | false, fake | That news is [fake].
+ko | 거짓이다, 가짜다 | 그 소식은 [가짜예요].
+ja | うそだ、偽りだ | そのニュースは[うそです]。
+zh | 假的 | 那条新闻是[假]的。
+id | palsu | Berita itu [palsu].
+vi | giả | Tin đó là [giả].
+
+@ es | fuerte | 기본 동사·형용사
+ex | Mi abuelo todavía está [fuerte].
+en | strong | My grandpa is still [strong].
+ko | 튼튼하다, 강하다 | 할아버지는 아직 [정정하세요].
+ja | 強い、丈夫だ | 祖父はまだ[丈夫です]。
+zh | 强壮 | 我爷爷身体还很[硬朗]。
+id | kuat | Kakek saya masih [kuat].
+vi | khỏe mạnh | Ông mình vẫn còn [khỏe].
+
+@ es | débil | 기본 동사·형용사
+ex | Después de la fiebre estoy [débil].
+en | weak | I'm [weak] after the fever.
+ko | 약하다 | 열이 내린 뒤 기운이 [없어요].
+ja | 弱い | 熱の後で体が[弱っています]。
+zh | 虚弱 | 发烧以后我很[虚弱]。
+id | lemah | Setelah demam saya masih [lemah].
+vi | yếu | Sau trận sốt mình còn [yếu].
+
+@ es | duro | 기본 동사·형용사
+ex | El pan está [duro].
+en | hard | The bread is [hard].
+ko | 딱딱하다 | 빵이 [딱딱해요].
+ja | 硬い | パンが[硬いです]。
+zh | 硬 | 面包[硬]了。
+id | keras | Rotinya [keras].
+vi | cứng | Bánh mì [cứng] rồi.
+
+@ es | suave | 기본 동사·형용사
+ex | Esta toalla es muy [suave].
+en | soft | This towel is very [soft].
+ko | 부드럽다 | 이 수건은 아주 [부드러워요].
+ja | 柔らかい | このタオルはとても[柔らかいです]。
+zh | 柔软 | 这条毛巾很[软]。
+id | lembut | Handuk ini sangat [lembut].
+vi | mềm mại | Cái khăn này [mềm] lắm.
+
+@ es | oscuro | 장소
+ex | El pasillo está muy [oscuro].
+en | dark | The hallway is very [dark].
+ko | 어둡다 | 복도가 아주 [어두워요].
+ja | 暗い | 廊下はとても[暗いです]。
+zh | 黑暗 | 走廊很[暗]。
+id | gelap | Lorongnya [gelap] sekali.
+vi | tối | Hành lang [tối] quá.
+
+@ es | blanco | 쇼핑·돈
+ex | Las paredes son [blancas].
+en | white | The walls are [white].
+ko | 하얗다 | 벽이 [하얘요].
+ja | 白い | 壁は[白いです]。
+zh | 白色 | 墙是[白]的。
+id | putih | Dindingnya [putih].
+vi | màu trắng | Tường màu [trắng].
+
+@ es | negro | 쇼핑·돈
+ex | Busco un bolso [negro].
+en | black | I'm looking for a [black] bag.
+ko | 까맣다 | [검은색] 가방을 찾고 있어요.
+ja | 黒い | [黒い]かばんを探しています。
+zh | 黑色 | 我在找一个[黑]包。
+id | hitam | Saya mencari tas [hitam].
+vi | màu đen | Mình đang tìm túi [đen].
+
+@ es | verde | 쇼핑·돈
+ex | El semáforo está en [verde].
+en | green | The light is [green].
+ko | 초록색이다 | 신호가 [초록불]이에요.
+ja | 緑だ | 信号は[青]です。
+zh | 绿色 | 现在是[绿]灯。
+id | hijau | Lampunya sudah [hijau].
+vi | màu xanh lá | Đèn đang [xanh].
+
+@ es | amarillo | 쇼핑·돈
+ex | Lleva un chubasquero [amarillo].
+en | yellow | She's wearing a [yellow] raincoat.
+ko | 노랗다 | 그녀는 [노란] 비옷을 입었어요.
+ja | 黄色い | 彼女は[黄色い]レインコートを着ています。
+zh | 黄色 | 她穿着一件[黄]雨衣。
+id | kuning | Dia memakai jas hujan [kuning].
+vi | màu vàng | Cô ấy mặc áo mưa [vàng].
+
+@ es | ancho | 장소
+ex | El río es muy [ancho] aquí.
+en | wide | The river is very [wide] here.
+ko | 넓다 (폭) | 여기는 강폭이 [넓어요].
+ja | 幅が広い | この辺の川は[幅が広いです]。
+zh | 宽 | 这里的河很[宽]。
+id | lebar | Sungai di sini sangat [lebar].
+vi | rộng ngang | Sông ở đây rất [rộng].
+
+@ es | estrecho | 장소
+ex | Este pasillo es muy [estrecho].
+en | narrow | This hallway is very [narrow].
+ko | 좁다 | 이 복도는 아주 [좁아요].
+ja | 狭い | この廊下はとても[狭いです]。
+zh | 窄 | 这条走廊很[窄]。
+id | sempit | Lorong ini [sempit] sekali.
+vi | hẹp | Hành lang này [hẹp] quá.
+
+@ es | perezoso | 사람
+ex | Los domingos soy muy [perezoso].
+en | lazy | On Sundays I'm very [lazy].
+ko | 게으르다 | 일요일에는 아주 [게을러져요].
+ja | 怠け者だ | 日曜日はとても[だらけています]。
+zh | 懒 | 星期天我很[懒]。
+id | malas | Hari Minggu saya [malas] sekali.
+vi | lười | Chủ nhật mình [lười] lắm.
+
+@ es | nervioso | 감정·생각
+ex | Estoy [nervioso] por el examen.
+en | nervous | I'm [nervous] about the exam.
+ko | 긴장되다 | 시험 때문에 [긴장돼요].
+ja | 緊張している | 試験で[緊張しています]。
+zh | 紧张 | 我因为考试很[紧张]。
+id | gugup | Saya [gugup] karena ujian.
+vi | hồi hộp | Mình [hồi hộp] vì bài thi.
+
+@ es | libre | 시간·약속
+ex | ¿Está [libre] este asiento?
+en | free, vacant | Is this seat [free]?
+ko | 비어 있다, 한가하다 | 이 자리 [비었어요]?
+ja | 空いている | この席は[空いています]か。
+zh | 空闲，没人占 | 这个座位[空着]吗？
+id | kosong, luang | Kursi ini [kosong]?
+vi | rảnh, còn trống | Chỗ này [trống] không ạ?

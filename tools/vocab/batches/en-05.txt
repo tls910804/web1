@@ -1,0 +1,224 @@
+@ en | neighbor | 사람
+ex | Our [neighbor] is very kind.
+ko | 이웃 | 우리 [이웃]은 아주 친절해요.
+ja | 隣人 | うちの[隣人]はとても親切です。
+zh | 邻居 | 我们的[邻居]很友善。
+es | vecino | Nuestro [vecino] es muy amable.
+id | tetangga | [Tetangga] kami sangat baik.
+vi | hàng xóm | [Hàng xóm] của chúng tôi rất tốt bụng.
+
+@ en | boss | 사람
+ex | My [boss] is very busy.
+ko | 상사 | 제 [상사]는 아주 바빠요.
+ja | 上司 | 私の[上司]はとても忙しいです。
+zh | 老板, 上司 | 我的[老板]很忙。
+es | jefe | Mi [jefe] está muy ocupado.
+id | atasan | [Atasan] saya sangat sibuk.
+vi | sếp | [Sếp] của tôi rất bận.
+
+@ en | customer | 사람
+ex | There are many [customers] in the store.
+ko | 손님 | 가게에 [손님]이 많아요.
+ja | 客 | 店には[客]がたくさんいます。
+zh | 顾客 | 店里有很多[顾客]。
+es | cliente (de tienda) | Hay muchos [clientes] en la tienda.
+id | pembeli | Ada banyak [pembeli] di toko.
+vi | khách hàng | Trong cửa hàng có nhiều [khách hàng].
+
+@ en | experience | 회사·공부
+ex | I have [experience] working abroad.
+ko | 경험 | 저는 해외에서 일한 [경험]이 있어요.
+ja | 経験 | 海外で働いた[経験]があります。
+zh | 经验 | 我有在国外工作的[经验]。
+es | experiencia | Tengo [experiencia] trabajando en el extranjero.
+id | pengalaman | Saya punya [pengalaman] bekerja di luar negeri.
+vi | kinh nghiệm | Tôi có [kinh nghiệm] làm việc ở nước ngoài.
+
+@ en | chance | 감정·생각
+ex | This is a good [chance].
+ko | 기회 | 이번이 좋은 [기회]예요.
+ja | チャンス, 機会 | これはいい[チャンス]です。
+zh | 机会 | 这是个好[机会]。
+es | oportunidad | Esta es una buena [oportunidad].
+id | kesempatan | Ini [kesempatan] yang bagus.
+vi | cơ hội | Đây là một [cơ hội] tốt.
+
+@ en | reason | 감정·생각
+ex | Please tell me the [reason] you were late.
+ko | 이유 | 늦은 [이유]를 말해 주세요.
+ja | 理由 | 遅れた[理由]を教えてください。
+zh | 理由, 原因 | 请告诉我你迟到的[原因]。
+es | razón, motivo | Dígame la [razón] de su retraso.
+id | alasan | Tolong beri tahu [alasan] kamu terlambat.
+vi | lý do | Hãy cho tôi biết [lý do] bạn đến muộn.
+
+@ en | result | 회사·공부
+ex | The test [results] are out.
+ko | 결과 | 시험 [결과]가 나왔어요.
+ja | 結果 | 試験の[結果]が出ました。
+zh | 结果, 成绩 | 考试[结果]出来了。
+es | resultado | Ya salieron los [resultados] del examen.
+id | hasil | [Hasil] ujiannya sudah keluar.
+vi | kết quả | [Kết quả] thi đã có.
+
+@ en | plan | 일상·약속
+ex | I have a [plan] for the summer vacation.
+ko | 계획 | 여름 휴가 [계획]이 있어요.
+ja | 計画 | 夏休みの[計画]があります。
+zh | 计划 | 我有一个暑假[计划]。
+es | plan | Tengo un [plan] para las vacaciones de verano.
+id | rencana | Saya punya [rencana] untuk liburan musim panas.
+vi | kế hoạch | Mình có [kế hoạch] cho kỳ nghỉ hè.
+
+@ en | medicine | 건강
+ex | Take this [medicine] three times a day.
+ko | 약 | 이 [약]을 하루에 세 번 드세요.
+ja | 薬 | この[薬]は1日3回飲んでください。
+zh | 药 | 这个[药]一天吃三次。
+es | medicamento | Tome este [medicamento] tres veces al día.
+id | obat | Minum [obat] ini tiga kali sehari.
+vi | thuốc | Uống [thuốc] này ngày ba lần.
+
+@ en | voice | 사람
+ex | She has a beautiful [voice].
+ko | 목소리 | 그녀는 [목소리]가 예뻐요.
+ja | 声 | 彼女は[声]がきれいです。
+zh | 声音, 嗓音 | 她的[声音]很好听。
+es | voz | Ella tiene una [voz] preciosa.
+id | suara | [Suaranya] indah.
+vi | giọng nói | Cô ấy có [giọng nói] rất hay.
+
+@ en | face | 건강
+ex | Your [face] looks good today.
+ko | 얼굴 | 오늘은 [얼굴]이 좋아 보여요.
+ja | 顔 | 今日は[顔]色がいいですね。
+zh | 脸, 气色 | 你今天[气色]很好。
+es | cara | Hoy se te ve muy buena [cara].
+id | wajah | [Wajahmu] terlihat segar hari ini.
+vi | khuôn mặt | Hôm nay [khuôn mặt] bạn trông tươi tắn.
+
+@ en | hand | 건강
+ex | Please wash your [hands].
+ko | 손 | [손]을 깨끗이 씻으세요.
+ja | 手 | [手]をきれいに洗ってください。
+zh | 手 | 请把[手]洗干净。
+es | mano | Lávese las [manos], por favor.
+id | tangan | Tolong cuci [tangan] Anda.
+vi | bàn tay | Hãy rửa sạch [tay].
+
+@ en | eye | 건강
+ex | My [eyes] hurt.
+ko | 눈 (몸) | [눈]이 아파요.
+ja | 目 | [目]が痛いです。
+zh | 眼睛 | 我[眼睛]疼。
+es | ojo | Me duelen los [ojos].
+id | mata | [Mata] saya sakit.
+vi | mắt | [Mắt] tôi bị đau.
+
+@ en | mouth | 건강
+ex | Open your [mouth] wide.
+ko | 입 | [입]을 크게 벌려 보세요.
+ja | 口 | [口]を大きく開けてください。
+zh | 嘴 | 把[嘴]张大。
+es | boca | Abra bien la [boca].
+id | mulut | Buka [mulut] lebar-lebar.
+vi | miệng | Há [miệng] to ra.
+
+@ en | leg | 건강
+ex | My [legs] hurt.
+ko | 다리 | [다리]가 아파요.
+ja | 脚 | [脚]が痛いです。
+zh | 腿 | 我[腿]疼。
+es | pierna | Me duelen las [piernas].
+id | kaki | [Kaki] saya sakit.
+vi | chân | [Chân] tôi bị đau.
+
+@ en | room | 장소
+ex | My [room] is very small.
+ko | 방 | 제 [방]은 아주 작아요.
+ja | 部屋 | 私の[部屋]はとても狭いです。
+zh | 房间 | 我的[房间]很小。
+es | habitación | Mi [habitación] es muy pequeña.
+id | kamar | [Kamar] saya sangat kecil.
+vi | phòng | [Phòng] của tôi rất nhỏ.
+
+@ en | window | 장소
+ex | Can I open the [window]?
+ko | 창문 | [창문]을 열어도 돼요?
+ja | 窓 | [窓]を開けてもいいですか。
+zh | 窗户 | 我可以开[窗户]吗？
+es | ventana | ¿Puedo abrir la [ventana]?
+id | jendela | Boleh saya buka [jendelanya]?
+vi | cửa sổ | Tôi mở [cửa sổ] được không?
+
+@ en | door | 장소
+ex | The [door] is locked.
+ko | 문 | [문]이 잠겨 있어요.
+ja | ドア | [ドア]に鍵がかかっています。
+zh | 门 | [门]锁着。
+es | puerta | La [puerta] está cerrada con llave.
+id | pintu | [Pintunya] terkunci.
+vi | cửa ra vào | [Cửa] đang khóa.
+
+@ en | stairs | 장소
+ex | The [stairs] are very steep.
+ko | 계단 | [계단]이 아주 가팔라요.
+ja | 階段 | [階段]がとても急です。
+zh | 楼梯 | [楼梯]很陡。
+es | escaleras | Las [escaleras] son muy empinadas.
+id | tangga | [Tangganya] sangat curam.
+vi | cầu thang | [Cầu thang] rất dốc.
+
+@ en | elevator | 장소
+ex | The [elevator] is broken.
+ko | 엘리베이터 | [엘리베이터]가 고장 났어요.
+ja | エレベーター | [エレベーター]が故障しています。
+zh | 电梯 | [电梯]坏了。
+es | ascensor | El [ascensor] está averiado.
+id | lift | [Lift] rusak.
+vi | thang máy | [Thang máy] bị hỏng.
+
+@ en | wallet | 쇼핑·돈
+ex | I left my [wallet] at home.
+ko | 지갑 | [지갑]을 두고 왔어요.
+ja | 財布 | [財布]を家に置いてきました。
+zh | 钱包 | 我把[钱包]忘在家里了。
+es | cartera | Me dejé la [cartera] en casa.
+id | dompet | [Dompet] saya tertinggal di rumah.
+vi | ví tiền | Tôi để quên [ví] ở nhà.
+
+@ en | watch | 쇼핑·돈
+ex | I got this [watch] as a gift.
+ko | 시계 | 이 [시계]는 선물 받았어요.
+ja | 腕時計 | この[腕時計]はプレゼントでもらいました。
+zh | 手表 | 这块[手表]是别人送我的。
+es | reloj | Este [reloj] me lo regalaron.
+id | jam tangan | [Jam tangan] ini hadiah.
+vi | đồng hồ đeo tay | Cái [đồng hồ] này là quà tặng.
+
+@ en | glasses | 쇼핑·돈
+ex | I'm wearing [glasses].
+ko | 안경 | [안경]을 쓰고 있어요.
+ja | 眼鏡 | [眼鏡]をかけています。
+zh | 眼镜 | 我戴着[眼镜]。
+es | gafas | Llevo [gafas].
+id | kacamata | Saya memakai [kacamata].
+vi | kính mắt | Tôi đang đeo [kính].
+
+@ en | bed | 장소
+ex | The [bed] is very comfortable.
+ko | 침대 | [침대]가 아주 편해요.
+ja | ベッド | [ベッド]はとても快適です。
+zh | 床 | 这张[床]很舒服。
+es | cama | La [cama] es muy cómoda.
+id | tempat tidur | [Tempat tidurnya] sangat nyaman.
+vi | giường | [Giường] rất êm.
+
+@ en | chair | 장소
+ex | Please sit in this [chair].
+ko | 의자 | 이 [의자]에 앉으세요.
+ja | 椅子 | この[椅子]に座ってください。
+zh | 椅子 | 请坐这把[椅子]。
+es | silla | Siéntese en esta [silla].
+id | kursi | Silakan duduk di [kursi] ini.
+vi | ghế | Mời ngồi vào [ghế] này.

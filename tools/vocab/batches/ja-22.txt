@@ -1,0 +1,224 @@
+@ ja-n3 | 改善 | 회사·공부
+ex | 仕事のやり方を[改善]しました。
+en | improvement | We [improved] the way we work.
+ko | 개선 | 업무 방식을 [개선]했어요.
+zh | 改善 | 我们[改善]了工作方法。
+es | mejora | [Mejoramos] la forma de trabajar.
+id | perbaikan | Kami [memperbaiki] cara kerja.
+vi | cải thiện | Bọn mình đã [cải tiến] cách làm việc.
+
+@ ja-n3 | 解決 | 회사·공부
+ex | 話し合いで問題を[解決]しました。
+en | solution, resolving | We [resolved] the problem by talking.
+ko | 해결 | 대화로 문제를 [해결]했어요.
+zh | 解决 | 我们通过商量[解决]了问题。
+es | solución | [Resolvimos] el problema hablando.
+id | penyelesaian | Kami [menyelesaikan] masalah lewat diskusi.
+vi | giải quyết | Bọn mình [giải quyết] vấn đề bằng trao đổi.
+
+@ ja-n3 | 価値 | 쇼핑·돈
+ex | この古い切手は[価値]があります。
+en | value, worth | This old stamp has [value].
+ko | 가치 | 이 오래된 우표는 [가치]가 있어요.
+zh | 价值 | 这枚旧邮票很有[价值]。
+es | valor | Este sello antiguo tiene [valor].
+id | nilai | Perangko lama ini punya [nilai].
+vi | giá trị | Con tem cũ này có [giá trị].
+
+@ ja-n3 | 我慢 | 감정·생각
+ex | 歯が痛いのを[我慢]しました。
+en | endurance, putting up with | I [put up with] the toothache.
+ko | 참음, 인내 | 이가 아픈 걸 [참았어요].
+zh | 忍耐 | 我[忍]着牙疼。
+es | aguante | [Aguanté] el dolor de muelas.
+id | menahan diri | Saya [menahan] sakit gigi.
+vi | chịu đựng | Mình [cố chịu] cơn đau răng.
+
+@ ja-n3 | 観光 | 여행·교통
+ex | 京都は[観光]客が多いです。
+en | tourism, sightseeing | Kyoto has many [tourists].
+ko | 관광 | 교토는 [관광]객이 많아요.
+zh | 观光, 旅游 | 京都[游]客很多。
+es | turismo | En Kioto hay muchos [turistas].
+id | pariwisata | Di Kyoto banyak [wisatawan].
+vi | du lịch tham quan | Kyoto đông [khách du lịch].
+
+@ ja-n3 | 感謝 | 감정·생각
+ex | 皆さんに心から[感謝]しています。
+en | gratitude | I'm sincerely [grateful] to you all.
+ko | 감사, 고마움 | 여러분께 진심으로 [감사]드려요.
+zh | 感谢 | 我衷心[感谢]大家。
+es | agradecimiento | [Agradezco] de corazón a todos.
+id | rasa syukur, terima kasih | Saya sangat [berterima kasih] kepada semuanya.
+vi | lòng biết ơn | Mình thật lòng [biết ơn] mọi người.
+
+@ ja-n3 | 完全 | 자주 쓰는 표현
+ex | まだ風邪が[完全]には治っていません。
+en | complete | My cold hasn't [completely] gone yet.
+ko | 완전 | 감기가 아직 [완전]히 낫지 않았어요.
+zh | 完全 | 感冒还没[完全]好。
+es | completo | El resfriado aún no se ha curado del [todo].
+id | sepenuhnya | Pilek saya belum [sepenuhnya] sembuh.
+vi | hoàn toàn | Mình chưa khỏi cảm [hoàn toàn].
+
+@ ja-n3 | 記憶 | 감정·생각
+ex | 子どものころの[記憶]があまりありません。
+en | memory | I don't have many [memories] of childhood.
+ko | 기억 | 어릴 때 [기억]이 별로 없어요.
+zh | 记忆 | 小时候的[记忆]不多。
+es | recuerdo, memoria | No tengo muchos [recuerdos] de mi infancia.
+id | ingatan | Saya tidak punya banyak [ingatan] masa kecil.
+vi | ký ức | Mình không nhiều [ký ức] thời bé.
+
+@ ja-n3 | 期待 | 감정·생각
+ex | 新人の活躍に[期待]しています。
+en | expectation | We have high [expectations] for the newcomer.
+ko | 기대 | 신입의 활약에 [기대]하고 있어요.
+zh | 期望 | 我们[期望]新人大显身手。
+es | expectativa | Tenemos grandes [expectativas] puestas en el nuevo.
+id | harapan | Kami menaruh [harapan] pada karyawan baru.
+vi | kỳ vọng | Bọn mình [kỳ vọng] vào người mới.
+
+@ ja-n3 | 希望 | 감정·생각
+ex | 東京で働くことを[希望]しています。
+en | hope, wish | I [hope] to work in Tokyo.
+ko | 희망 | 도쿄에서 일하기를 [희망]해요.
+zh | 希望 | 我[希望]在东京工作。
+es | esperanza, deseo | [Deseo] trabajar en Tokio.
+id | keinginan | Saya [berharap] bisa bekerja di Tokyo.
+vi | nguyện vọng | Mình [mong muốn] làm việc ở Tokyo.
+
+@ ja-n3 | 給料 | 쇼핑·돈
+ex | [給料]は毎月二十五日に出ます。
+en | salary | [Salary] is paid on the 25th every month.
+ko | 월급, 급여 | [월급]은 매달 25일에 나와요.
+zh | 工资 | [工资]每月二十五号发。
+es | sueldo | El [sueldo] se cobra el día 25 de cada mes.
+id | gaji | [Gaji] dibayar tiap tanggal 25.
+vi | lương | [Lương] trả ngày 25 hằng tháng.
+
+@ ja-n3 | 協力 | 회사·공부
+ex | 調査にご[協力]ください。
+en | cooperation | Please [cooperate] with our survey.
+ko | 협력, 협조 | 조사에 [협조]해 주세요.
+zh | 协助, 合作 | 请[协助]我们做调查。
+es | colaboración | Les pedimos su [colaboración] en la encuesta.
+id | kerja sama | Mohon [kerja sama] Anda dalam survei.
+vi | hợp tác | Mong bạn [hợp tác] trả lời khảo sát.
+
+@ ja-n3 | 苦労 | 감정·생각
+ex | 家を探すのに[苦労]しました。
+en | hardship, trouble | I had [trouble] finding a place to live.
+ko | 고생 | 집 구하느라 [고생]했어요.
+zh | 费力, 辛劳 | 找房子费了很大[劲]。
+es | dificultad, penuria | Me costó mucho [trabajo] encontrar casa.
+id | jerih payah, kesulitan | Saya [kesulitan] mencari rumah.
+vi | vất vả, khổ công | Mình [vất vả] mới tìm được nhà.
+
+@ ja-n3 | 景気 | 쇼핑·돈
+ex | 最近は[景気]がよくないです。
+en | business conditions, economy | The [economy] isn't doing well lately.
+ko | 경기 (경제) | 요즘은 [경기]가 안 좋아요.
+zh | 景气 | 最近[经济形势]不好。
+es | coyuntura económica | Últimamente la [economía] no va bien.
+id | kondisi ekonomi | Belakangan [kondisi ekonomi] kurang baik.
+vi | tình hình kinh tế | Dạo này [kinh tế] không khả quan.
+
+@ ja-n3 | 原因 | 회사·공부
+ex | 事故の[原因]を調べています。
+en | cause | They're looking into the [cause] of the accident.
+ko | 원인 | 사고 [원인]을 조사하고 있어요.
+zh | 原因 | 正在调查事故[原因]。
+es | causa | Están investigando la [causa] del accidente.
+id | penyebab | [Penyebab] kecelakaan sedang diselidiki.
+vi | nguyên nhân | Người ta đang điều tra [nguyên nhân] tai nạn.
+
+@ ja-n3 | 効果 | 건강
+ex | この薬はすぐに[効果]が出ます。
+en | effect | This medicine takes [effect] quickly.
+ko | 효과 | 이 약은 금방 [효과]가 나요.
+zh | 效果 | 这药很快见[效]。
+es | efecto | Esta medicina hace [efecto] enseguida.
+id | khasiat, efek | Obat ini cepat terasa [khasiat]nya.
+vi | hiệu quả | Thuốc này có [tác dụng] nhanh.
+
+@ ja-n3 | 個人 | 사람
+ex | これは[個人]の問題です。
+en | individual, personal | This is a [personal] matter.
+ko | 개인 | 이건 [개인]의 문제예요.
+zh | 个人 | 这是[个人]问题。
+es | individuo, personal | Es un asunto [personal].
+id | pribadi, individu | Ini masalah [pribadi].
+vi | cá nhân | Đây là chuyện [cá nhân].
+
+@ ja-n3 | 参加 | 취미·일
+ex | 週末のイベントに[参加]します。
+en | participation | I'll [take part] in the weekend event.
+ko | 참가 | 주말 행사에 [참가]해요.
+zh | 参加 | 我[参加]周末的活动。
+es | participación | Voy a [participar] en el evento del finde.
+id | partisipasi | Saya akan [ikut serta] di acara akhir pekan.
+vi | tham gia | Mình sẽ [tham gia] sự kiện cuối tuần.
+
+@ ja-n3 | 事情 | 일상·약속
+ex | 家の[事情]で帰らなければなりません。
+en | circumstances | I have to go home due to family [circumstances].
+ko | 사정 | 집안 [사정]으로 돌아가야 해요.
+zh | 缘故, 情况 | 因为家里有[事]，我得回去。
+es | circunstancias | Por [circunstancias] familiares tengo que volver.
+id | urusan, alasan | Karena [urusan] keluarga, saya harus pulang.
+vi | hoàn cảnh, việc riêng | Nhà có [việc] nên mình phải về.
+
+@ ja-n3 | 実際 | 자주 쓰는 표현
+ex | 写真より[実際]の方がきれいです。
+en | actual, reality | The [real] thing is prettier than the photo.
+ko | 실제 | 사진보다 [실제]가 더 예뻐요.
+zh | 实际 | [实物]比照片漂亮。
+es | realidad | En la [realidad] es más bonito que en la foto.
+id | kenyataan, aslinya | [Aslinya] lebih cantik daripada fotonya.
+vi | thực tế | Ngoài [thực tế] đẹp hơn trong ảnh.
+
+@ ja-n3 | 自信 | 감정·생각
+ex | 料理には[自信]があります。
+en | confidence | I'm [confident] in my cooking.
+ko | 자신감, 자신 | 요리에는 [자신] 있어요.
+zh | 自信, 把握 | 我对做菜很有[信心]。
+es | confianza en uno mismo | Tengo [confianza] en mi cocina.
+id | percaya diri | Saya [percaya diri] soal memasak.
+vi | tự tin | Mình [tự tin] về nấu ăn.
+
+@ ja-n3 | 締め切り | 회사·공부
+ex | レポートの[締め切り]は明日です。
+en | deadline | The report [deadline] is tomorrow.
+ko | 마감 | 보고서 [마감]은 내일이에요.
+zh | 截止日期 | 报告明天[截止]。
+es | fecha límite | La [fecha límite] del informe es mañana.
+id | tenggat | [Tenggat] laporannya besok.
+vi | hạn chót | [Hạn] nộp báo cáo là ngày mai.
+
+@ ja-n3 | 状態 | 쇼핑·돈
+ex | この車は中古ですが[状態]がいいです。
+en | state, condition | This used car is in good [condition].
+ko | 상태 | 이 차는 중고지만 [상태]가 좋아요.
+zh | 状态, 车况 | 这车虽是二手，但[状况]很好。
+es | condición | El coche es usado, pero está en buen [estado].
+id | keadaan | Mobil ini bekas, tapi [keadaan]nya bagus.
+vi | trạng thái | Xe cũ nhưng [tình trạng] tốt.
+
+@ ja-n3 | 信頼 | 사람
+ex | 彼は上司に[信頼]されています。
+en | trust | He is [trusted] by his boss.
+ko | 신뢰 | 그는 상사에게 [신뢰]받고 있어요.
+zh | 信赖 | 他很受上司[信任]。
+es | confianza (en otro) | Su jefe [confía] en él.
+id | kepercayaan | Dia [dipercaya] atasannya.
+vi | sự tin cậy | Anh ấy được sếp [tin tưởng].
+
+@ ja-n3 | 成長 | 감정·생각
+ex | 子どもの[成長]は早いです。
+en | growth | Children's [growth] is fast.
+ko | 성장 | 아이들의 [성장]은 빨라요.
+zh | 成长 | 孩子[长]得真快。
+es | crecimiento | El [crecimiento] de los niños es muy rápido.
+id | pertumbuhan | [Pertumbuhan] anak itu cepat.
+vi | sự trưởng thành | Trẻ con [lớn] nhanh thật.

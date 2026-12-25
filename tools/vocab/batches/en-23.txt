@@ -1,0 +1,224 @@
+@ en-toefl | diminish | 기본 동사·형용사
+ex | The noise will [diminish] as you walk away.
+ko | 점점 줄어들다 | 멀어질수록 소음이 [점점 작아질] 거예요.
+ja | 次第に弱まる | 離れるにつれて音は[小さくなります]。
+zh | 减弱, 减小 | 走远后噪音会[减弱]。
+es | atenuarse | El ruido va a [atenuarse] al alejarte.
+id | berkurang | Kebisingan akan [berkurang] saat Anda menjauh.
+vi | giảm dần | Tiếng ồn sẽ [giảm dần] khi bạn đi xa.
+
+@ en-toefl | enhance | 기본 동사·형용사
+ex | Lemon can [enhance] the flavor.
+ko | (질·가치를) 높이다 | 레몬은 풍미를 [살려 줄] 수 있어요.
+ja | 高める, 引き立てる | レモンは風味を[引き立てます]。
+zh | 增强, 提升 | 柠檬能[提升]风味。
+es | realzar | El limón puede [realzar] el sabor.
+id | menambah kualitas | Lemon bisa [memperkaya] rasanya.
+vi | làm tăng | Chanh có thể [làm tăng] hương vị.
+
+@ en-toefl | facilitate | 회사·공부
+ex | Maps [facilitate] the planning of a trip.
+ko | 수월하게 하다 | 지도는 여행 계획을 [수월하게 해 줘요].
+ja | 容易にする, 促進する | 地図があると旅の計画が[楽になります]。
+zh | 使便利, 使容易 | 地图让旅行规划[更容易]。
+es | facilitar | Los mapas [facilitan] la planificación del viaje.
+id | mempermudah | Peta [mempermudah] perencanaan perjalanan.
+vi | tạo thuận lợi | Bản đồ [giúp dễ dàng] lên kế hoạch chuyến đi.
+
+@ en-toefl | inhibit | 건강
+ex | Cold can [inhibit] the growth of plants.
+ko | 억제하다 | 추위는 식물의 성장을 [억제할] 수 있어요.
+ja | 抑制する | 寒さは植物の成長を[妨げる]ことがあります。
+zh | 抑制 | 低温会[抑制]植物生长。
+es | inhibir | El frío puede [inhibir] el crecimiento de las plantas.
+id | menghambat | Udara dingin bisa [menghambat] pertumbuhan tanaman.
+vi | ức chế | Trời lạnh có thể [ức chế] cây phát triển.
+
+@ en-toefl | stimulate | 건강
+ex | Sunlight can [stimulate] the growth of seedlings.
+ko | 자극하다, 촉진하다 | 햇빛은 새싹의 성장을 [촉진할] 수 있어요.
+ja | 刺激する | 日光は苗の成長を[刺激します]。
+zh | 刺激, 促进 | 阳光能[促进]幼苗生长。
+es | estimular | La luz solar puede [estimular] el crecimiento de los brotes.
+id | merangsang | Sinar matahari dapat [merangsang] pertumbuhan bibit.
+vi | kích thích | Ánh nắng có thể [kích thích] cây non phát triển.
+
+@ en-toefl | sustain | 날씨·건강
+ex | This land cannot [sustain] so many cattle.
+ko | (계속) 지탱하다, 부양하다 | 이 땅은 그렇게 많은 소를 [먹여 살릴] 수 없어요.
+ja | 支える, 維持する | この土地はそんなに多くの牛を[養えません]。
+zh | 维持, 供养 | 这片土地[养]不活这么多牛。
+es | sustentar | Esta tierra no puede [sustentar] tanto ganado.
+id | menopang | Lahan ini tidak sanggup [menopang] ternak sebanyak itu.
+vi | nuôi sống, duy trì | Đất này không thể [nuôi nổi] nhiều bò như vậy.
+
+@ en-toefl | sustainable | 날씨·건강
+ex | We need [sustainable] ways to fish.
+ko | 지속 가능한 | [지속 가능한] 어업 방식이 필요해요.
+ja | 持続可能な | [持続可能な]漁の方法が必要です。
+zh | 可持续的 | 我们需要[可持续的]捕鱼方式。
+es | sostenible | Necesitamos formas [sostenibles] de pescar.
+id | berkelanjutan | Kita butuh cara menangkap ikan yang [berkelanjutan].
+vi | bền vững | Chúng ta cần cách đánh cá [bền vững].
+
+@ en-toefl | renewable | 날씨·건강
+ex | Wind is a [renewable] energy source.
+ko | 재생 가능한 | 바람은 [재생 가능한] 에너지원이에요.
+ja | 再生可能な | 風は[再生可能な]エネルギー源です。
+zh | 可再生的 | 风是[可再生]能源。
+es | renovable | El viento es una fuente de energía [renovable].
+id | terbarukan | Angin adalah sumber energi [terbarukan].
+vi | tái tạo | Gió là nguồn năng lượng [tái tạo].
+
+@ en-toefl | pollution | 날씨·건강
+ex | Air [pollution] is worse in winter.
+ko | 오염 | 대기 [오염]은 겨울에 더 심해요.
+ja | 汚染 | 大気[汚染]は冬の方がひどいです。
+zh | 污染 | 冬天空气[污染]更严重。
+es | contaminación | La [contaminación] del aire es peor en invierno.
+id | polusi | [Polusi] udara lebih parah di musim dingin.
+vi | ô nhiễm | [Ô nhiễm] không khí nặng hơn vào mùa đông.
+
+@ en-toefl | emission | 날씨·건강
+ex | The city wants to cut car [emissions].
+ko | 배출(물) | 그 도시는 차량 [배출가스]를 줄이려고 해요.
+ja | 排出(物) | 市は車の[排出ガス]を減らしたいと考えています。
+zh | 排放物 | 该市希望减少汽车[尾气排放]。
+es | emisión | La ciudad quiere reducir las [emisiones] de los coches.
+id | emisi | Kota itu ingin memangkas [emisi] mobil.
+vi | khí thải | Thành phố muốn cắt giảm [khí thải] xe.
+
+@ en-toefl | conservation | 날씨·건강
+ex | She works in forest [conservation].
+ko | (자연) 보호 | 그녀는 산림 [보호] 일을 해요.
+ja | (自然)保護 | 彼女は森林[保護]の仕事をしています。
+zh | (自然)保护 | 她从事森林[保护]工作。
+es | conservación | Ella trabaja en la [conservación] de bosques.
+id | konservasi | Dia bekerja di bidang [konservasi] hutan.
+vi | công tác bảo vệ | Cô ấy làm [công tác bảo vệ] rừng.
+
+@ en-toefl | deforestation | 날씨·건강
+ex | [Deforestation] leaves animals without a home.
+ko | 삼림 벌채 | [삼림 벌채]로 동물들이 살 곳을 잃어요.
+ja | 森林伐採 | [森林伐採]で動物はすみかを失います。
+zh | 森林砍伐 | [森林砍伐]让动物无家可归。
+es | deforestación | La [deforestación] deja a los animales sin hogar.
+id | penggundulan hutan | [Penggundulan hutan] membuat hewan kehilangan rumah.
+vi | nạn phá rừng | [Nạn phá rừng] khiến động vật mất chỗ ở.
+
+@ en-toefl | earthquake | 날씨·건강
+ex | A strong [earthquake] shook the region.
+ko | 지진 | 강한 [지진]이 그 지역을 흔들었어요.
+ja | 地震 | 強い[地震]がその地域を揺らしました。
+zh | 地震 | 一场强烈[地震]震动了该地区。
+es | terremoto | Un fuerte [terremoto] sacudió la región.
+id | gempa bumi | [Gempa bumi] kuat mengguncang daerah itu.
+vi | động đất | Một trận [động đất] mạnh làm rung chuyển vùng.
+
+@ en-toefl | eruption | 날씨·건강
+ex | Ash from the [eruption] covered the town.
+ko | (화산) 분출 | [분출]에서 나온 재가 마을을 덮었어요.
+ja | 噴火 | [噴火]の灰が町を覆いました。
+zh | 喷发 | [喷发]的火山灰覆盖了小镇。
+es | erupción | La ceniza de la [erupción] cubrió el pueblo.
+id | letusan | Abu [letusan] menutupi kota itu.
+vi | đợt phun trào | Tro từ [đợt phun trào] phủ kín thị trấn.
+
+@ en-toefl | crust | 회사·공부
+ex | The earth's [crust] is thinner under the ocean.
+ko | (지구의) 지각 | 지구의 [지각]은 바다 밑이 더 얇아요.
+ja | 地殻 | 地球の[地殻]は海の下の方が薄いです。
+zh | 地壳 | 海洋下面的[地壳]更薄。
+es | corteza | La [corteza] terrestre es más fina bajo el océano.
+id | kerak bumi | [Kerak bumi] lebih tipis di bawah laut.
+vi | lớp vỏ | [Lớp vỏ] Trái Đất dưới đại dương mỏng hơn.
+
+@ en-toefl | continent | 장소
+ex | Africa is a huge [continent].
+ko | 대륙 | 아프리카는 거대한 [대륙]이에요.
+ja | 大陸 | アフリカは巨大な[大陸]です。
+zh | 大陆, 洲 | 非洲是一块巨大的[大陆]。
+es | continente | África es un [continente] enorme.
+id | benua | Afrika adalah [benua] yang sangat besar.
+vi | lục địa | Châu Phi là một [lục địa] rộng lớn.
+
+@ en-toefl | peninsula | 장소
+ex | The town is at the tip of a [peninsula].
+ko | 반도 | 그 마을은 [반도] 끝에 있어요.
+ja | 半島 | その町は[半島]の先端にあります。
+zh | 半岛 | 这个小镇在[半岛]的尖端。
+es | península | El pueblo está en la punta de una [península].
+id | semenanjung | Kota itu ada di ujung [semenanjung].
+vi | bán đảo | Thị trấn nằm ở mũi [bán đảo].
+
+@ en-toefl | terrain | 장소
+ex | Trucks cannot cross this rough [terrain].
+ko | 지형 | 트럭은 이 험한 [지형]을 지나갈 수 없어요.
+ja | 地形 | トラックはこの険しい[地形]を通れません。
+zh | 地形 | 卡车过不了这种崎岖[地形]。
+es | terreno | Los camiones no pueden cruzar este [terreno] difícil.
+id | medan | Truk tidak bisa melewati [medan] berat ini.
+vi | địa hình | Xe tải không qua được [địa hình] hiểm trở này.
+
+@ en-toefl | altitude | 날씨·건강
+ex | It gets colder at higher [altitude].
+ko | 고도 | [고도]가 높아질수록 추워져요.
+ja | 高度, 標高 | [標高]が高いほど寒くなります。
+zh | 海拔 | [海拔]越高越冷。
+es | altitud | Hace más frío a mayor [altitud].
+id | ketinggian | Makin tinggi [ketinggian], makin dingin.
+vi | độ cao | Càng ở [độ cao] lớn càng lạnh.
+
+@ en-toefl | latitude | 장소
+ex | The two cities are at the same [latitude].
+ko | 위도 | 두 도시는 [위도]가 같아요.
+ja | 緯度 | 二つの都市は同じ[緯度]にあります。
+zh | 纬度 | 这两座城市[纬度]相同。
+es | latitud | Las dos ciudades están a la misma [latitud].
+id | garis lintang | Kedua kota berada di [garis lintang] yang sama.
+vi | vĩ độ | Hai thành phố nằm cùng [vĩ độ].
+
+@ en-toefl | density | 회사·공부
+ex | Oil floats because of its lower [density].
+ko | 밀도 | 기름은 [밀도]가 낮아서 떠요.
+ja | 密度 | 油は[密度]が小さいので浮きます。
+zh | 密度 | 油的[密度]较低，所以能浮起来。
+es | densidad | El aceite flota por su menor [densidad].
+id | massa jenis | Minyak mengapung karena [massa jenisnya] lebih rendah.
+vi | khối lượng riêng | Dầu nổi vì [khối lượng riêng] nhỏ hơn.
+
+@ en-toefl | volume | 회사·공부
+ex | Heating a gas increases its [volume].
+ko | 부피 | 기체를 가열하면 [부피]가 커져요.
+ja | 体積 | 気体を熱すると[体積]が増えます。
+zh | 体积 | 加热气体会使它的[体积]增大。
+es | volumen | Al calentar un gas aumenta su [volumen].
+id | volume | Memanaskan gas menambah [volumenya].
+vi | thể tích | Đun nóng chất khí làm tăng [thể tích].
+
+@ en-toefl | velocity | 회사·공부
+ex | The ball's [velocity] changes as it falls.
+ko | 속도 | 공은 떨어지면서 [속도]가 변해요.
+ja | 速度 | ボールの[速度]は落ちるにつれて変わります。
+zh | 速度 | 球下落时[速度]不断变化。
+es | velocidad | La [velocidad] de la pelota cambia al caer.
+id | kecepatan | [Kecepatan] bola berubah saat jatuh.
+vi | vận tốc | [Vận tốc] quả bóng thay đổi khi rơi.
+
+@ en-toefl | friction | 회사·공부
+ex | [Friction] slows down the sliding box.
+ko | 마찰 | [마찰] 때문에 미끄러지는 상자가 느려져요.
+ja | 摩擦 | [摩擦]で滑る箱は遅くなります。
+zh | 摩擦力 | [摩擦力]让滑动的箱子慢下来。
+es | fricción | La [fricción] frena la caja que se desliza.
+id | gesekan | [Gesekan] memperlambat kotak yang meluncur.
+vi | ma sát | [Ma sát] làm chiếc hộp đang trượt chậm lại.
+
+@ en-toefl | overlap | 기본 동사·형용사
+ex | The two study areas [overlap] a little.
+ko | 겹치다 | 두 연구 분야는 조금 [겹쳐요].
+ja | 重なる | 二つの研究分野は少し[重なって]います。
+zh | 重叠, 交叉 | 这两个研究领域有点[重叠]。
+es | solaparse | Las dos áreas de estudio [se solapan] un poco.
+id | tumpang tindih | Kedua bidang kajian itu sedikit [tumpang tindih].
+vi | chồng lấn | Hai lĩnh vực nghiên cứu này hơi [chồng lấn].

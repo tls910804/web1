@@ -1,0 +1,224 @@
+@ ja | 人 | 사람
+ex | あの[人]は有名な歌手です。
+en | person | That [person] is a famous singer.
+ko | 사람 | 저 [사람]은 유명한 가수예요.
+zh | 人 | 那个[人]是有名的歌手。
+es | persona | Esa [persona] es un cantante famoso.
+id | orang | [Orang] itu penyanyi terkenal.
+vi | người | [Người] kia là ca sĩ nổi tiếng.
+
+@ ja | 男 | 사람
+ex | 知らない[男]の人が来ました。
+en | man, male | A strange [man] came by.
+ko | 남자 | 모르는 [남자]가 왔어요.
+zh | 男人 | 来了个不认识的[男人]。
+es | hombre | Ha venido un [hombre] desconocido.
+id | laki-laki | Ada [laki-laki] tak dikenal datang.
+vi | đàn ông | Có một người [đàn ông] lạ đến.
+
+@ ja | 女 | 사람
+ex | [女]の人に道を聞かれました。
+en | woman, female | A [woman] asked me for directions.
+ko | 여자 | [여자]분이 길을 물어봤어요.
+zh | 女人, 女性 | 有位[女士]向我问路。
+es | mujer | Una [mujer] me preguntó el camino.
+id | perempuan | Seorang [perempuan] bertanya jalan kepada saya.
+vi | phụ nữ | Một người [phụ nữ] hỏi đường mình.
+
+@ ja | 子ども | 사람
+ex | [子ども]が公園で遊んでいます。
+en | child | A [child] is playing in the park.
+ko | 아이 | [아이]가 공원에서 놀고 있어요.
+zh | 孩子 | [孩子]在公园里玩。
+es | niño | Un [niño] juega en el parque.
+id | anak | [Anak] itu bermain di taman.
+vi | trẻ con | [Đứa trẻ] đang chơi ở công viên.
+
+@ ja | 赤ちゃん | 사람
+ex | [赤ちゃん]がやっと寝ました。
+en | baby | The [baby] finally fell asleep.
+ko | 아기 | [아기]가 드디어 잠들었어요.
+zh | 婴儿, 宝宝 | [宝宝]总算睡着了。
+es | bebé | El [bebé] por fin se ha dormido.
+id | bayi | [Bayi]nya akhirnya tidur.
+vi | em bé | [Em bé] cuối cùng cũng ngủ.
+
+@ ja | 両親 | 사람
+ex | [両親]は田舎にいます。
+en | parents | My [parents] are in the countryside.
+ko | 부모님 | [부모님]은 시골에 계세요.
+zh | 父母 | 我[父母]在乡下。
+es | padres | Mis [padres] están en el pueblo.
+id | orang tua | [Orang tua] saya ada di desa.
+vi | bố mẹ | [Bố mẹ] mình ở quê.
+
+@ ja | 夫 | 사람
+ex | [夫]は料理が好きです。
+en | (my) husband | My [husband] likes cooking.
+ko | 남편 | [남편]은 요리를 좋아해요.
+zh | 丈夫 | 我[丈夫]喜欢做菜。
+es | marido | A mi [marido] le gusta cocinar.
+id | suami | [Suami] saya suka memasak.
+vi | chồng | [Chồng] mình thích nấu ăn.
+
+@ ja | 妻 | 사람
+ex | [妻]は先生をしています。
+en | (my) wife | My [wife] is a teacher.
+ko | 아내 | [아내]는 선생님이에요.
+zh | 妻子 | 我[妻子]是老师。
+es | esposa | Mi [esposa] es profesora.
+id | istri | [Istri] saya seorang guru.
+vi | vợ | [Vợ] mình làm giáo viên.
+
+@ ja | 息子 | 사람
+ex | [息子]は小学生です。
+en | son | My [son] is in elementary school.
+ko | 아들 | [아들]은 초등학생이에요.
+zh | 儿子 | 我[儿子]是小学生。
+es | hijo | Mi [hijo] va a primaria.
+id | anak laki-laki (saya) | [Putra] saya masih SD.
+vi | con trai | [Con trai] mình học tiểu học.
+
+@ ja | 娘 | 사람
+ex | [娘]はピアノを習っています。
+en | daughter | My [daughter] takes piano lessons.
+ko | 딸 | [딸]은 피아노를 배워요.
+zh | 女儿 | 我[女儿]在学钢琴。
+es | hija | Mi [hija] aprende piano.
+id | anak perempuan (saya) | [Putri] saya belajar piano.
+vi | con gái | [Con gái] mình học piano.
+
+@ ja | おじいさん | 사람
+ex | 親切な[おじいさん]に会いました。
+en | grandfather, old man | I met a kind [old man].
+ko | 할아버지 | 친절한 [할아버지]를 만났어요.
+zh | 爷爷, 老大爷 | 我遇到一位亲切的[老爷爷]。
+es | abuelo, señor mayor | Conocí a un [señor mayor] muy amable.
+id | kakek | Saya bertemu [kakek] yang baik hati.
+vi | ông cụ | Mình gặp một [ông cụ] tốt bụng.
+
+@ ja | おばあさん | 사람
+ex | [おばあさん]に席を譲りました。
+en | grandmother, old woman | I gave my seat to an [old lady].
+ko | 할머니 | [할머니]께 자리를 양보했어요.
+zh | 奶奶, 老大娘 | 我给[老奶奶]让了座。
+es | abuela, señora mayor | Le cedí el asiento a una [señora mayor].
+id | nenek | Saya memberikan tempat duduk kepada [nenek] itu.
+vi | bà cụ | Mình nhường ghế cho [bà cụ].
+
+@ ja | 恋人 | 사람
+ex | [恋人]と水族館に行きました。
+en | boyfriend or girlfriend | I went to the aquarium with my [partner].
+ko | 애인, 연인 | [애인]이랑 수족관에 갔어요.
+zh | 恋人 | 我和[恋人]去了水族馆。
+es | pareja, novio | Fui al acuario con mi [pareja].
+id | pacar | Saya ke akuarium bersama [pacar].
+vi | người yêu | Mình đi thủy cung với [người yêu].
+
+@ ja | 同僚 | 회사·공부
+ex | [同僚]と昼ご飯を食べました。
+en | colleague | I had lunch with a [colleague].
+ko | 동료 | [동료]랑 점심을 먹었어요.
+zh | 同事 | 我和[同事]吃了午饭。
+es | compañero de trabajo | Comí con un [compañero].
+id | rekan kerja | Saya makan siang dengan [rekan kerja].
+vi | đồng nghiệp | Mình ăn trưa với [đồng nghiệp].
+
+@ ja | 先輩 | 회사·공부
+ex | [先輩]が仕事を教えてくれました。
+en | senior (at work, school) | A [senior colleague] showed me the job.
+ko | 선배 | [선배]가 일을 가르쳐 줬어요.
+zh | 前辈 | [前辈]教我怎么做工作。
+es | veterano | Un [veterano] me enseñó el trabajo.
+id | senior | [Senior] mengajari saya pekerjaannya.
+vi | đàn anh, đàn chị | [Tiền bối] đã chỉ việc cho mình.
+
+@ ja | 後輩 | 회사·공부
+ex | [後輩]にコーヒーをおごりました。
+en | junior (at work, school) | I treated a [junior colleague] to coffee.
+ko | 후배 | [후배]에게 커피를 사 줬어요.
+zh | 后辈, 学弟学妹 | 我请[后辈]喝了咖啡。
+es | novato | Invité a un café a un [novato].
+id | junior | Saya mentraktir [junior] kopi.
+vi | đàn em | Mình mời [đàn em] cà phê.
+
+@ ja | 名前 | 사람
+ex | お[名前]は何ですか。
+en | name | What's your [name]?
+ko | 이름, 성함 | [성함]이 어떻게 되세요?
+zh | 名字 | 请问您叫什么[名字]？
+es | nombre | ¿Cuál es su [nombre]?
+id | nama | Siapa [nama] Anda?
+vi | tên | Bạn [tên] gì ạ?
+
+@ ja | 住所 | 일상·약속
+ex | ここに[住所]を書いてください。
+en | address | Please write your [address] here.
+ko | 주소 | 여기에 [주소]를 써 주세요.
+zh | 地址 | 请在这里写[地址]。
+es | dirección | Escriba aquí su [dirección].
+id | alamat | Tulis [alamat] di sini.
+vi | địa chỉ | Bạn ghi [địa chỉ] vào đây.
+
+@ ja | 年 | 시간·약속
+ex | とてもいい[年]でした。
+en | year | It was a very good [year].
+ko | 해, 년 | 정말 좋은 [해]였어요.
+zh | 年 | 这是很好的一[年]。
+es | año | Ha sido un [año] muy bueno.
+id | tahun | Ini [tahun] yang sangat baik.
+vi | năm | Đó là một [năm] rất tốt.
+
+@ ja | 月 | 날씨·건강
+ex | 今夜は[月]がきれいです。
+en | moon | The [moon] is beautiful tonight.
+ko | 달 (하늘) | 오늘 밤은 [달]이 예뻐요.
+zh | 月亮 | 今晚[月亮]真美。
+es | luna | Esta noche la [luna] está preciosa.
+id | bulan (di langit) | [Bulan] malam ini indah.
+vi | mặt trăng | Tối nay [trăng] đẹp quá.
+
+@ ja | 星 | 날씨·건강
+ex | 山では[星]がよく見えます。
+en | star | You can see the [stars] well in the mountains.
+ko | 별 | 산에서는 [별]이 잘 보여요.
+zh | 星星 | 在山上能清楚地看到[星星]。
+es | estrella | En la montaña se ven bien las [estrellas].
+id | bintang | Di gunung [bintang] terlihat jelas.
+vi | ngôi sao | Trên núi nhìn rõ [sao].
+
+@ ja | 太陽 | 날씨·건강
+ex | [太陽]がまぶしいです。
+en | sun | The [sun] is dazzling.
+ko | 태양, 해 | [해]가 눈부셔요.
+zh | 太阳 | [太阳]很刺眼。
+es | sol | El [sol] deslumbra.
+id | matahari | [Matahari]nya menyilaukan.
+vi | mặt trời | [Mặt trời] chói quá.
+
+@ ja | 気温 | 날씨·건강
+ex | 明日は[気温]が下がります。
+en | temperature (air) | The [temperature] will drop tomorrow.
+ko | 기온 | 내일은 [기온]이 내려가요.
+zh | 气温 | 明天[气温]下降。
+es | temperatura | Mañana bajará la [temperatura].
+id | suhu udara | Besok [suhu udara] turun.
+vi | nhiệt độ | Mai [nhiệt độ] giảm.
+
+@ ja | 天気予報 | 날씨·건강
+ex | [天気予報]によると、午後は雨です。
+en | weather forecast | The [forecast] says rain this afternoon.
+ko | 일기예보 | [일기예보]로는 오후에 비가 온대요.
+zh | 天气预报 | [天气预报]说下午有雨。
+es | pronóstico del tiempo | Según el [pronóstico], lloverá por la tarde.
+id | prakiraan cuaca | Menurut [prakiraan cuaca], sore nanti hujan.
+vi | dự báo thời tiết | [Dự báo thời tiết] nói chiều có mưa.
+
+@ ja | 蒸し暑い | 날씨·건강
+ex | 日本の夏は[蒸し暑い]です。
+en | humid and hot | Japanese summers are [hot and humid].
+ko | 후덥지근하다, 무덥다 | 일본의 여름은 [후덥지근해요].
+zh | 闷热 | 日本的夏天很[闷热]。
+es | bochornoso | El verano japonés es [bochornoso].
+id | panas lembap | Musim panas di Jepang [panas dan lembap].
+vi | oi bức | Mùa hè Nhật [oi bức].

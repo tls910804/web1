@@ -1,0 +1,224 @@
+@ ja-n4 | 挨拶 | 일상·약속
+ex | 近所の人に[挨拶]しました。
+en | greeting | I [greeted] my neighbor.
+ko | 인사 | 이웃에게 [인사]했어요.
+zh | 问候, 打招呼 | 我跟邻居[打了招呼]。
+es | saludo | [Saludé] a un vecino.
+id | salam, sapaan | Saya [menyapa] tetangga.
+vi | lời chào | Mình [chào] người hàng xóm.
+
+@ ja-n4 | 案内 | 여행·교통
+ex | 友だちに町を[案内]しました。
+en | guidance, showing around | I [showed] my friend around town.
+ko | 안내 | 친구에게 동네를 [안내]해 줬어요.
+zh | 向导, 带路 | 我[带]朋友逛了逛这座城。
+es | guiar | Le [enseñé] la ciudad a mi amigo.
+id | memandu | Saya [memandu] teman berkeliling kota.
+vi | hướng dẫn | Mình [dẫn] bạn đi tham quan phố.
+
+@ ja-n4 | 安心 | 감정·생각
+ex | 声を聞いて[安心]しました。
+en | relief | I felt [relieved] to hear your voice.
+ko | 안심 | 목소리를 들으니 [안심]됐어요.
+zh | 放心 | 听到声音我就[放心]了。
+es | tranquilidad | Me quedé [tranquilo] al oír tu voz.
+id | lega | Saya [lega] setelah mendengar suaranya.
+vi | yên tâm | Nghe giọng bạn mình [yên tâm] rồi.
+
+@ ja-n4 | 以上 | 자주 쓰는 표현
+ex | 十八歳[以上]なら入れます。
+en | or more, above | You can enter if you're eighteen [or older].
+ko | 이상 | 18세 [이상]이면 들어갈 수 있어요.
+zh | 以上 | 十八岁[以上]可以进入。
+es | o más | Puedes entrar si tienes dieciocho años [o más].
+id | ke atas | Usia delapan belas [ke atas] boleh masuk.
+vi | trở lên | Từ mười tám tuổi [trở lên] được vào.
+
+@ ja-n4 | 以外 | 자주 쓰는 표현
+ex | 月曜日[以外]は開いています。
+en | except | We're open every day [except] Monday.
+ko | 이외, 제외 | 월요일 [이외]에는 문을 열어요.
+zh | 以外 | 除星期一[以外]都营业。
+es | excepto | Abrimos todos los días [excepto] los lunes.
+id | selain | [Selain] hari Senin kami buka.
+vi | ngoại trừ | [Trừ] thứ Hai ra, ngày nào cũng mở.
+
+@ ja-n4 | 意見 | 감정·생각
+ex | みんなの[意見]を聞きたいです。
+en | opinion | I want to hear everyone's [opinion].
+ko | 의견 | 모두의 [의견]을 듣고 싶어요.
+zh | 意见 | 我想听听大家的[意见]。
+es | opinión | Quiero oír la [opinión] de todos.
+id | pendapat | Saya ingin mendengar [pendapat] semuanya.
+vi | ý kiến | Mình muốn nghe [ý kiến] của mọi người.
+
+@ ja-n4 | 急ぐ | 시간·약속
+ex | 時間がないから[急ぎ]ましょう。
+en | to hurry | We're out of time, so let's [hurry].
+ko | 서두르다 | 시간이 없으니까 [서두릅시다].
+zh | 赶紧 | 没时间了，[快点]吧。
+es | darse prisa | No hay tiempo, [démonos prisa].
+id | bergegas | Waktunya mepet, ayo [bergegas].
+vi | vội, khẩn trương | Hết giờ rồi, [nhanh] lên nào.
+
+@ ja-n4 | 植える | 취미·일
+ex | 庭に木を[植え]ました。
+en | to plant | I [planted] a tree in the garden.
+ko | 심다 | 마당에 나무를 [심었어요].
+zh | 种植 | 我在院子里[种]了一棵树。
+es | plantar | [Planté] un árbol en el jardín.
+id | menanam | Saya [menanam] pohon di halaman.
+vi | trồng | Mình đã [trồng] cây ngoài sân.
+
+@ ja-n4 | 受付 | 장소
+ex | [受付]で名前を言ってください。
+en | reception desk | Give your name at the [reception desk].
+ko | 접수처 | [접수처]에서 이름을 말해 주세요.
+zh | 接待处 | 请在[前台]报姓名。
+es | recepción | Diga su nombre en [recepción].
+id | resepsionis | Sebutkan nama di [resepsionis].
+vi | quầy lễ tân | Bạn nói tên ở [quầy lễ tân] nhé.
+
+@ ja-n4 | 受ける | 회사·공부
+ex | 来週、試験を[受け]ます。
+en | to take (an exam) | I'm [taking] an exam next week.
+ko | (시험을) 보다 | 다음 주에 시험을 [봐요].
+zh | 参加（考试） | 下周我要[参加]考试。
+es | presentarse a, hacer (examen) | La semana que viene [hago] un examen.
+id | mengikuti (ujian) | Minggu depan saya [ikut] ujian.
+vi | dự (thi) | Tuần sau mình [thi].
+
+@ ja-n4 | 動く | 기본 동사·형용사
+ex | エレベーターが[動き]ません。
+en | to move | The elevator won't [move].
+ko | 움직이다 | 엘리베이터가 [움직이지] 않아요.
+zh | 动 | 电梯不[动]了。
+es | moverse, funcionar | El ascensor no [se mueve].
+id | bergerak | Liftnya tidak [bergerak].
+vi | chuyển động | Thang máy không [chạy].
+
+@ ja-n4 | 打つ | 회사·공부
+ex | メールを速く[打ち]ます。
+en | to type, hit | I [type] emails fast.
+ko | (자판을) 치다 | 메일을 빨리 [쳐요].
+zh | 打（字） | 我[打]邮件很快。
+es | teclear, golpear | [Tecleo] los correos muy rápido.
+id | mengetik | Saya [mengetik] email dengan cepat.
+vi | gõ, đánh | Mình [gõ] thư nhanh.
+
+@ ja-n4 | 美しい | 기본 동사·형용사
+ex | 山の夕日は[美しい]です。
+en | beautiful (scenery) | The mountain sunset is [beautiful].
+ko | 아름답다 | 산의 노을은 [아름다워요].
+zh | 美丽 | 山上的夕阳很[美丽]。
+es | hermoso | El atardecer en la montaña es [hermoso].
+id | elok, indah | Matahari terbenam di gunung sangat [indah].
+vi | tươi đẹp | Hoàng hôn trên núi thật [đẹp].
+
+@ ja-n4 | 移る | 일상·약속
+ex | 来月、新しい部署に[移り]ます。
+en | to move, transfer | I'm [moving] to a new department next month.
+ko | 옮기다 | 다음 달에 새 부서로 [옮겨요].
+zh | 调动 | 下个月我[调]到新部门。
+es | trasladarse | El mes que viene me [traslado] a otro departamento.
+id | pindah | Bulan depan saya [pindah] ke bagian baru.
+vi | chuyển sang | Tháng sau mình [chuyển] sang phòng mới.
+
+@ ja-n4 | 腕 | 건강
+ex | 重い物を持って[腕]が痛いです。
+en | arm | My [arm] hurts from carrying heavy things.
+ko | 팔 | 무거운 걸 들었더니 [팔]이 아파요.
+zh | 胳膊 | 拿了重东西，[胳膊]疼。
+es | brazo | Me duele el [brazo] de cargar peso.
+id | lengan | [Lengan] saya sakit karena membawa barang berat.
+vi | cánh tay | Xách đồ nặng nên [tay] mỏi.
+
+@ ja-n4 | 贈り物 | 쇼핑·돈
+ex | 結婚の[贈り物]を選びました。
+en | gift (formal) | I picked out a wedding [gift].
+ko | 선물, 증정품 | 결혼 [선물]을 골랐어요.
+zh | 赠礼 | 我挑了一份结婚[贺礼]。
+es | obsequio | Elegí un [obsequio] de boda.
+id | kado | Saya memilih [kado] pernikahan.
+vi | món quà biếu | Mình đã chọn [quà] cưới.
+
+@ ja-n4 | お祝い | 일상·약속
+ex | 合格の[お祝い]に食事をしました。
+en | celebration | We had a meal to [celebrate] passing.
+ko | 축하 | 합격 [축하]로 식사를 했어요.
+zh | 庆祝 | 为了[庆祝]考上，我们吃了顿饭。
+es | celebración | Comimos juntos para [celebrar] el aprobado.
+id | perayaan | Kami makan bersama untuk [merayakan] kelulusan.
+vi | sự chúc mừng | Bọn mình đi ăn [mừng] thi đậu.
+
+@ ja-n4 | お礼 | 일상·약속
+ex | 手伝ってくれた[お礼]にお菓子を渡しました。
+en | thanks, return gift | I gave sweets as [thanks] for the help.
+ko | 감사 인사, 답례 | 도와준 [답례]로 과자를 줬어요.
+zh | 谢礼 | 为了[答谢]帮忙，我送了点心。
+es | agradecimiento | Le di unos dulces en [agradecimiento] por la ayuda.
+id | ucapan terima kasih | Saya memberi kue sebagai [tanda terima kasih].
+vi | lời cảm ơn, đáp lễ | Mình tặng bánh để [cảm ơn] vì đã giúp.
+
+@ ja-n4 | お見舞い | 건강
+ex | 入院した友だちの[お見舞い]に行きます。
+en | visiting the sick | I'm going to [visit] my friend in hospital.
+ko | 병문안 | 입원한 친구 [병문안]을 가요.
+zh | 探病 | 我去[探望]住院的朋友。
+es | visita a un enfermo | Voy a [visitar] a mi amigo ingresado.
+id | menjenguk | Saya akan [menjenguk] teman yang dirawat.
+vi | thăm bệnh | Mình đi [thăm] bạn đang nằm viện.
+
+@ ja-n4 | 思い出す | 감정·생각
+ex | この歌を聞くと学生時代を[思い出し]ます。
+en | to recall | This song makes me [remember] my school days.
+ko | 생각나다, 떠올리다 | 이 노래를 들으면 학창 시절이 [생각나요].
+zh | 想起 | 听到这首歌就[想起]学生时代。
+es | acordarse de | Con esta canción me [acuerdo] de mis años de estudiante.
+id | teringat | Lagu ini membuat saya [teringat] masa sekolah.
+vi | nhớ lại | Nghe bài này mình [nhớ lại] thời đi học.
+
+@ ja-n4 | 表 | 회사·공부
+ex | 紙の[表]に名前を書きます。
+en | front side | Write your name on the [front] of the paper.
+ko | 겉면, 앞면 | 종이 [앞면]에 이름을 써요.
+zh | 正面 | 在纸的[正面]写名字。
+es | anverso | Escriba el nombre en el [anverso] de la hoja.
+id | bagian depan (kertas) | Tulis nama di [bagian depan] kertas.
+vi | mặt trước | Ghi tên ở [mặt trước] tờ giấy.
+
+@ ja-n4 | 裏 | 회사·공부
+ex | 写真の[裏]に日付があります。
+en | back side | There's a date on the [back] of the photo.
+ko | 뒷면 | 사진 [뒷면]에 날짜가 있어요.
+zh | 背面 | 照片[背面]写着日期。
+es | reverso | En el [reverso] de la foto hay una fecha.
+id | bagian belakang (foto) | Di [bagian belakang] foto ada tanggal.
+vi | mặt sau | [Mặt sau] tấm ảnh có ghi ngày.
+
+@ ja-n4 | 嬉しい | 감정·생각
+ex | プレゼントをもらって[嬉しい]です。
+en | glad, happy | I'm [glad] to get a present.
+ko | 기쁘다 | 선물을 받아서 [기뻐요].
+zh | 高兴 | 收到礼物我很[高兴]。
+es | contento | Estoy [contento] con el regalo.
+id | senang | Saya [senang] dapat hadiah.
+vi | vui mừng | Được tặng quà mình [vui] lắm.
+
+@ ja-n4 | 運転手 | 사람
+ex | バスの[運転手]に道を聞きました。
+en | driver | I asked the bus [driver] for directions.
+ko | 운전기사 | 버스 [기사]님께 길을 물었어요.
+zh | 司机 | 我向公交[司机]问了路。
+es | conductor | Le pregunté el camino al [conductor] del autobús.
+id | sopir | Saya bertanya jalan kepada [sopir] bus.
+vi | tài xế | Mình hỏi đường [tài xế] xe buýt.
+
+@ ja-n4 | 遠慮 | 감정·생각
+ex | どうぞ[遠慮]しないで食べてください。
+en | holding back | Please don't [hold back], eat up.
+ko | 사양, 눈치 | [사양]하지 말고 드세요.
+zh | 客气 | 请别[客气]，快吃吧。
+es | reparo, cortesía | Coma sin [reparo], por favor.
+id | sungkan | Silakan makan, jangan [sungkan].
+vi | khách sáo | Bạn đừng [ngại], ăn đi.

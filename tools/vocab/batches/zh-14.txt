@@ -1,0 +1,224 @@
+@ zh-hsk12 | 黑 | 기본 동사·형용사
+ex | 天已经[黑]了。
+en | black, dark | It's already [dark] out.
+ko | 검다, 어둡다 | 벌써 [어두워]졌어요.
+ja | 黒い, 暗い | もう[暗く]なりました。
+es | negro, oscuro | Ya se ha hecho [oscuro].
+id | hitam, gelap | Hari sudah [gelap].
+vi | đen, tối | Trời [tối] rồi.
+
+@ zh-hsk12 | 很 | 자주 쓰는 표현
+ex | 今天我[很]开心。
+en | very | I'm [very] happy today.
+ko | 아주, 매우 | 오늘은 [아주] 즐거워요.
+ja | とても | 今日は[とても]楽しいです。
+es | muy | Hoy estoy [muy] contento.
+id | sangat | Hari ini saya [sangat] senang.
+vi | rất | Hôm nay mình [rất] vui.
+
+@ zh-hsk12 | 太 | 자주 쓰는 표현
+ex | 这件衣服[太]大了。
+en | too | This top is [too] big.
+ko | 너무 | 이 옷은 [너무] 커요.
+ja | ～すぎる | この服は大き[すぎます]。
+es | demasiado | Esta prenda es [demasiado] grande.
+id | terlalu | Baju ini [terlalu] besar.
+vi | quá | Cái áo này rộng [quá].
+
+@ zh-hsk12 | 不 | 자주 쓰는 표현
+ex | 我[不]喝酒。
+en | not, no | I do [not] drink alcohol.
+ko | 안, 아니 | 저는 술을 [안] 마셔요.
+ja | ～ない | お酒は飲み[ません]。
+es | no | Yo [no] bebo alcohol.
+id | tidak | Saya [tidak] minum alkohol.
+vi | không | Mình [không] uống rượu.
+
+@ zh-hsk12 | 都 | 자주 쓰는 표현
+ex | 我们[都]是学生。
+en | all, both | We are [all] students.
+ko | 다, 전부 | 우리는 [다] 학생이에요.
+ja | みんな, すべて | 私たちは[みんな]学生です。
+es | todos (sin excepción) | [Todos] somos estudiantes.
+id | semua | Kami [semua] pelajar.
+vi | đều | Chúng mình [đều] là sinh viên.
+
+@ zh-hsk12 | 也 | 자주 쓰는 표현
+ex | 我[也]喜欢喝茶。
+en | also, as well | I like tea [as well].
+ko | ~도, 역시 | 저[도] 차를 좋아해요.
+ja | ～も | 私[も]お茶が好きです。
+es | también | A mí [también] me gusta el té.
+id | juga | Saya [juga] suka minum teh.
+vi | cũng | Mình [cũng] thích uống trà.
+
+@ zh-hsk12 | 再 | 자주 쓰는 표현
+ex | 请[再]说一遍。
+en | again | Please say that [again].
+ko | 다시 | [다시] 한번 말해 주세요.
+ja | もう一度 | [もう一度]言ってください。
+es | otra vez | Dígalo [otra vez], por favor.
+id | lagi | Tolong katakan sekali [lagi].
+vi | lại (lần nữa) | Bạn nói [lại] lần nữa nhé.
+
+@ zh-hsk12 | 最 | 자주 쓰는 표현
+ex | 我[最]喜欢春天。
+en | most | I like spring the [most].
+ko | 가장, 제일 | 저는 봄을 [제일] 좋아해요.
+ja | 一番 | 春が[一番]好きです。
+es | lo que más | La primavera es la que [más] me gusta.
+id | paling | Saya [paling] suka musim semi.
+vi | nhất | Mình thích mùa xuân [nhất].
+
+@ zh-hsk12 | 非常 | 자주 쓰는 표현
+ex | [非常]感谢你的帮助。
+en | extremely | Thank you [so much] for your help.
+ko | 대단히, 정말로 | 도와주셔서 [대단히] 감사합니다.
+ja | 非常に, 本当に | お手伝い[本当に]ありがとうございます。
+es | muchísimas | [Muchísimas] gracias por tu ayuda.
+id | amat | Saya [amat] berterima kasih atas bantuanmu.
+vi | vô cùng | [Vô cùng] cảm ơn bạn đã giúp.
+
+@ zh-hsk12 | 正在 | 시간·약속
+ex | 他[正在]开会。
+en | in the middle of | He's [currently] in a meeting.
+ko | ~하는 중이다 | 그는 회의 [중이에요].
+ja | ～している最中 | 彼は会議[中です]。
+es | estar haciendo | Ahora [está] reunido.
+id | sedang | Dia [sedang] rapat.
+vi | đang | Anh ấy [đang] họp.
+
+@ zh-hsk12 | 别 | 자주 쓰는 표현
+ex | 上课时[别]说话。
+en | don't | [Don't] talk during class.
+ko | ~하지 마 | 수업 중에 말하[지 마세요].
+ja | ～するな | 授業中は話さ[ないで]ください。
+es | no (prohibición) | [No] hables en clase.
+id | jangan | [Jangan] bicara saat pelajaran.
+vi | đừng | [Đừng] nói chuyện trong giờ học.
+
+@ zh-hsk12 | 所以 | 자주 쓰는 표현
+ex | 下雨了，[所以]我没出门。
+en | so, therefore | It rained, [so] I didn't go out.
+ko | 그래서 | 비가 왔어요. [그래서] 안 나갔어요.
+ja | だから | 雨だった[ので]、出かけませんでした。
+es | por eso | Llovía, [por eso] no salí.
+id | jadi, oleh karena itu | Hujan, [jadi] saya tidak keluar.
+vi | cho nên | Trời mưa [nên] mình không ra ngoài.
+
+@ zh-hsk12 | 但是 | 자주 쓰는 표현
+ex | 我想去，[但是]没有时间。
+en | but | I'd like to go, [but] I don't have time.
+ko | 하지만 | 가고 싶어요. [하지만] 시간이 없어요.
+ja | しかし, でも | 行きたい[けれど]、時間がありません。
+es | pero | Quiero ir, [pero] no tengo tiempo.
+id | tetapi | Saya mau pergi, [tapi] tidak ada waktu.
+vi | nhưng | Mình muốn đi [nhưng] không có thời gian.
+
+@ zh-hsk12 | 比 | 자주 쓰는 표현
+ex | 今天[比]昨天暖和。
+en | than | Today is warmer [than] yesterday.
+ko | ~보다 | 오늘은 어제[보다] 따뜻해요.
+ja | ～より | 今日は昨日[より]暖かいです。
+es | que (comparación) | Hoy hace más calor [que] ayer.
+id | daripada | Hari ini lebih hangat [daripada] kemarin.
+vi | hơn (so với) | Hôm nay ấm [hơn] hôm qua.
+
+@ zh-hsk12 | 前面 | 장소
+ex | 银行就在[前面]。
+en | in front, ahead | The bank is just [ahead].
+ko | 앞, 앞쪽 | 은행은 바로 [앞]에 있어요.
+ja | 前 | 銀行はすぐ[前]にあります。
+es | delante | El banco está justo [ahí delante].
+id | depan | Banknya ada di [depan].
+vi | phía trước | Ngân hàng ở ngay [phía trước].
+
+@ zh-hsk12 | 后面 | 장소
+ex | 学校[后面]有一座小山。
+en | behind | There's a small hill [behind] the school.
+ko | 뒤, 뒤쪽 | 학교 [뒤]에 작은 산이 있어요.
+ja | 後ろ | 学校の[裏]に小さな山があります。
+es | detrás | [Detrás] de la escuela hay una colina.
+id | belakang | Di [belakang] sekolah ada bukit kecil.
+vi | phía sau | [Sau] trường có một ngọn đồi nhỏ.
+
+@ zh-hsk12 | 旁边 | 장소
+ex | 请坐在我[旁边]。
+en | beside, next to | Please sit [next to] me.
+ko | 옆 | 제 [옆]에 앉으세요.
+ja | 隣, そば | 私の[隣]に座ってください。
+es | al lado | Siéntate a mi [lado].
+id | samping | Silakan duduk di [samping] saya.
+vi | bên cạnh | Bạn ngồi [cạnh] mình đi.
+
+@ zh-hsk12 | 里 | 장소
+ex | 包[里]有什么？
+en | inside | What's [inside] the bag?
+ko | 속, 안쪽 | 가방 [속]에 뭐가 있어요?
+ja | 中 | かばんの[中]に何がありますか。
+es | dentro | ¿Qué hay [dentro] del bolso?
+id | dalam | Di [dalam] tas ada apa?
+vi | bên trong | [Trong] túi có gì vậy?
+
+@ zh-hsk12 | 左边 | 여행·교통
+ex | 洗手间在[左边]。
+en | left side | The restroom is on the [left].
+ko | 왼쪽 | 화장실은 [왼쪽]에 있어요.
+ja | 左側 | お手洗いは[左側]です。
+es | a la izquierda | El baño está [a la izquierda].
+id | sebelah kiri | Toiletnya di [sebelah kiri].
+vi | bên trái | Nhà vệ sinh ở [bên trái].
+
+@ zh-hsk12 | 对不起 | 자주 쓰는 표현
+ex | [对不起]，我来晚了。
+en | sorry | [Sorry] I'm late.
+ko | 미안하다 | 늦어서 [미안해요].
+ja | ごめんなさい | 遅くなって[ごめんなさい]。
+es | perdón | [Perdón] por llegar tarde.
+id | maaf | [Maaf], saya terlambat.
+vi | xin lỗi | [Xin lỗi], mình đến muộn.
+
+@ zh-hsk12 | 没关系 | 자주 쓰는 표현
+ex | [没关系]，我们还有时间。
+en | it's all right | [It's okay], we still have time.
+ko | 괜찮다 | [괜찮아요], 아직 시간 있어요.
+ja | 大丈夫 | [大丈夫]です、まだ時間はあります。
+es | no pasa nada | [No pasa nada], aún hay tiempo.
+id | tidak apa-apa | [Tidak apa-apa], masih ada waktu.
+vi | không sao | [Không sao], mình vẫn còn thời gian.
+
+@ zh-hsk12 | 谢谢 | 자주 쓰는 표현
+ex | [谢谢]你送我回家。
+en | thank you | [Thank you] for taking me home.
+ko | 고맙다 | 집까지 데려다줘서 [고마워요].
+ja | ありがとう | 家まで送ってくれて[ありがとう]。
+es | gracias | [Gracias] por llevarme a casa.
+id | terima kasih | [Terima kasih] sudah mengantar saya pulang.
+vi | cảm ơn | [Cảm ơn] bạn đã đưa mình về.
+
+@ zh-hsk12 | 再见 | 자주 쓰는 표현
+ex | 我走了，[再见]！
+en | goodbye | I'm off, [goodbye]!
+ko | 안녕 (헤어질 때) | 저 갈게요. [안녕히 계세요]!
+ja | さようなら | 行きますね。[さようなら]。
+es | adiós | Me voy, ¡[adiós]!
+id | sampai jumpa | Saya pergi dulu, [sampai jumpa]!
+vi | tạm biệt | Mình đi đây, [tạm biệt]!
+
+@ zh-hsk12 | 零 | 날씨·건강
+ex | 今天气温是[零]度。
+en | zero | It's [zero] degrees today.
+ko | 영, 0 | 오늘 기온은 [영] 도예요.
+ja | 零, ゼロ | 今日の気温は[零]度です。
+es | cero | Hoy estamos a [cero] grados.
+id | nol | Suhu hari ini [nol] derajat.
+vi | số không | Hôm nay nhiệt độ là [không] độ.
+
+@ zh-hsk12 | 问好 | 사람
+ex | 请代我向你父母[问好]。
+en | to send regards | Please [say hello] to your parents for me.
+ko | 안부를 전하다 | 부모님께 [안부 전해] 주세요.
+ja | よろしく伝える | ご両親に[よろしくお伝え]ください。
+es | dar recuerdos | [Dale recuerdos] a tus padres.
+id | menyampaikan salam | Tolong [sampaikan salam] untuk orang tuamu.
+vi | gửi lời hỏi thăm | Cho mình [gửi lời hỏi thăm] bố mẹ bạn.

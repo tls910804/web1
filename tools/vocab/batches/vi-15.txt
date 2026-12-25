@@ -1,0 +1,224 @@
+@ vi-nltv | bưu điện | 장소
+ex | [Bưu điện] mở cửa từ tám giờ.
+en | post office | The [post office] opens at eight.
+ko | 우체국 | [우체국]은 여덟 시부터 열어요.
+ja | 郵便局 | [郵便局]は八時から開いています。
+zh | 邮局 | [邮局]八点开门。
+es | oficina de correos | La [oficina de correos] abre a las ocho.
+id | kantor pos | [Kantor pos] buka mulai jam delapan.
+
+@ vi-nltv | thư viện | 장소
+ex | Ở [thư viện] phải giữ yên lặng.
+en | library | You must be quiet in the [library].
+ko | 도서관 | [도서관]에서는 조용히 해야 해요.
+ja | 図書館 | [図書館]では静かにしてください。
+zh | 图书馆 | 在[图书馆]要保持安静。
+es | biblioteca | En la [biblioteca] hay que guardar silencio.
+id | perpustakaan | Di [perpustakaan] harus tenang.
+
+@ vi-nltv | bảo tàng | 장소
+ex | [Bảo tàng] đóng cửa vào thứ Hai.
+en | museum | The [museum] is closed on Mondays.
+ko | 박물관 | [박물관]은 월요일에 문을 닫아요.
+ja | 博物館 | [博物館]は月曜が休館です。
+zh | 博物馆 | [博物馆]周一闭馆。
+es | museo | El [museo] cierra los lunes.
+id | museum | [Museum] tutup setiap hari Senin.
+
+@ vi-nltv | hiệu thuốc | 장소
+ex | Đầu ngõ có một [hiệu thuốc].
+en | pharmacy | There's a [pharmacy] at the end of the lane.
+ko | 약국 | 골목 입구에 [약국]이 있어요.
+ja | 薬局 | 路地の入口に[薬局]があります。
+zh | 药店 | 巷口有一家[药店]。
+es | farmacia | A la entrada del callejón hay una [farmacia].
+id | apotek | Di ujung gang ada [apotek].
+
+@ vi-nltv | đồn công an | 장소
+ex | Mất ví thì ra [đồn công an] báo.
+en | police station | If you lose your wallet, report it at the [police station].
+ko | 파출소, 경찰서 | 지갑을 잃어버리면 [파출소]에 신고해요.
+ja | 交番、警察署 | 財布をなくしたら[交番]に届けてください。
+zh | 派出所 | 钱包丢了就去[派出所]报案。
+es | comisaría | Si pierdes la cartera, avisa en la [comisaría].
+id | kantor polisi | Kalau dompet hilang, lapor ke [kantor polisi].
+
+@ vi-nltv | trung tâm | 장소
+ex | Khách sạn nằm ở [trung tâm] thành phố.
+en | center | The hotel is in the city [center].
+ko | 중심, 센터 | 호텔은 시내 [중심]에 있어요.
+ja | 中心 | ホテルは市の[中心]にあります。
+zh | 中心 | 酒店位于市[中心]。
+es | centro | El hotel está en el [centro] de la ciudad.
+id | pusat | Hotelnya ada di [pusat] kota.
+
+@ vi-nltv | ngoại ô | 장소
+ex | Gia đình tôi sống ở [ngoại ô].
+en | suburbs | My family lives in the [suburbs].
+ko | 교외, 변두리 | 우리 가족은 [교외]에 살아요.
+ja | 郊外 | 家族は[郊外]に住んでいます。
+zh | 郊区 | 我家住在[郊区]。
+es | afueras | Mi familia vive en las [afueras].
+id | pinggiran kota | Keluarga saya tinggal di [pinggiran kota].
+
+@ vi-nltv | nông thôn | 장소
+ex | Ở [nông thôn] không khí yên bình.
+en | countryside | Life in the [countryside] is peaceful.
+ko | 농촌 | [농촌]은 분위기가 평화로워요.
+ja | 農村 | [農村]はのどかな雰囲気です。
+zh | 农村 | [农村]气氛很宁静。
+es | campo | En el [campo] se respira tranquilidad.
+id | pedesaan | Suasana di [pedesaan] damai.
+
+@ vi-nltv | dân số | 장소
+ex | [Dân số] thành phố này tăng nhanh.
+en | population | The [population] of this city is growing fast.
+ko | 인구 | 이 도시의 [인구]는 빠르게 늘어요.
+ja | 人口 | この市の[人口]は急速に増えています。
+zh | 人口 | 这个城市的[人口]增长很快。
+es | población | La [población] de esta ciudad crece rápido.
+id | jumlah penduduk | [Jumlah penduduk] kota ini naik cepat.
+
+@ vi-nltv | khu vực | 장소
+ex | [Khu vực] này cấm đỗ xe.
+en | area, zone | Parking is banned in this [area].
+ko | 구역, 지역 | 이 [구역]은 주차 금지예요.
+ja | 区域、エリア | この[区域]は駐車禁止です。
+zh | 区域 | 这个[区域]禁止停车。
+es | zona | En esta [zona] está prohibido aparcar.
+id | kawasan | [Kawasan] ini dilarang parkir.
+
+@ vi-nltv | cấm | 자주 쓰는 표현
+ex | Ở đây [cấm] hút thuốc.
+en | to forbid, prohibited | Smoking is [prohibited] here.
+ko | 금지하다 | 여기는 흡연 [금지]예요.
+ja | 禁止する | ここは喫煙[禁止]です。
+zh | 禁止 | 这里[禁止]吸烟。
+es | prohibido | Aquí está [prohibido] fumar.
+id | dilarang | Di sini [dilarang] merokok.
+
+@ vi-nltv | cho phép | 자주 쓰는 표현
+ex | Bảo vệ không [cho phép] chụp ảnh.
+en | to allow, permit | The guard doesn't [allow] photos.
+ko | 허용하다 | 경비원이 사진 촬영을 [허용하지] 않아요.
+ja | 許可する | 警備員は撮影を[許可して]いません。
+zh | 允许 | 保安不[允许]拍照。
+es | permitir | El vigilante no [permite] hacer fotos.
+id | mengizinkan | Satpam tidak [mengizinkan] ambil foto.
+
+@ vi-nltv | quy định | 회사·공부
+ex | Công ty có [quy định] về giờ làm.
+en | rule, regulation | The company has [rules] on working hours.
+ko | 규정 | 회사에는 근무 시간 [규정]이 있어요.
+ja | 規定、規則 | 会社には勤務時間の[規定]があります。
+zh | 规定 | 公司对上班时间有[规定]。
+es | norma | La empresa tiene [normas] sobre el horario.
+id | peraturan | Kantor punya [aturan] soal jam kerja.
+
+@ vi-nltv | trách nhiệm | 회사·공부
+ex | Anh ấy làm việc rất có [trách nhiệm].
+en | responsibility | He works with real [responsibility].
+ko | 책임, 책임감 | 그는 [책임감] 있게 일해요.
+ja | 責任 | 彼は[責任]感を持って働きます。
+zh | 责任，责任心 | 他工作很有[责任]心。
+es | responsabilidad | Trabaja con mucha [responsabilidad].
+id | tanggung jawab | Dia bekerja penuh [tanggung jawab].
+
+@ vi-nltv | cơ hội | 회사·공부
+ex | Đây là [cơ hội] tốt để học hỏi.
+en | opportunity | This is a great [opportunity] to learn.
+ko | 기회 | 배울 수 있는 좋은 [기회]예요.
+ja | 機会、チャンス | 学ぶいい[機会]です。
+zh | 机会 | 这是学习的好[机会]。
+es | oportunidad | Es una buena [oportunidad] para aprender.
+id | kesempatan | Ini [kesempatan] bagus untuk belajar.
+
+@ vi-nltv | vấn đề | 감정·생각
+ex | Máy in lại có [vấn đề] rồi.
+en | problem, issue | The printer has a [problem] again.
+ko | 문제, 사안 | 프린터에 또 [문제]가 생겼어요.
+ja | 問題 | プリンターにまた[問題]が出ました。
+zh | 问题（毛病） | 打印机又出[问题]了。
+es | problema | La impresora vuelve a dar [problemas].
+id | masalah | Printernya [bermasalah] lagi.
+
+@ vi-nltv | giải quyết | 회사·공부
+ex | Chuyện này để tôi [giải quyết].
+en | to solve, to handle | Let me [handle] this.
+ko | 해결하다 | 이 일은 제가 [해결할게요].
+ja | 解決する | この件は私が[解決し]ます。
+zh | 解决 | 这事我来[解决]。
+es | resolver | Déjame [resolver] esto a mí.
+id | menyelesaikan masalah | Urusan ini biar saya yang [bereskan].
+
+@ vi-nltv | nguyên nhân | 회사·공부
+ex | Chưa rõ [nguyên nhân] bị mất điện.
+en | cause | The [cause] of the power cut is unclear.
+ko | 원인 | 정전 [원인]은 아직 몰라요.
+ja | 原因 | 停電の[原因]はまだ分かりません。
+zh | 原因 | 停电的[原因]还不清楚。
+es | causa | Aún no se sabe la [causa] del apagón.
+id | penyebab | [Penyebab] listrik padam belum jelas.
+
+@ vi-nltv | ảnh hưởng | 회사·공부
+ex | Thức khuya [ảnh hưởng] đến da.
+en | to affect, influence | Staying up late [affects] your skin.
+ko | 영향을 주다 | 늦게 자면 피부에 [영향을 줘요].
+ja | 影響する | 夜更かしは肌に[影響し]ます。
+zh | 影响 | 熬夜会[影响]皮肤。
+es | afectar | Trasnochar [afecta] a la piel.
+id | memengaruhi | Begadang [berpengaruh] ke kulit.
+
+@ vi-nltv | phát triển | 회사·공부
+ex | Du lịch ở đây đang [phát triển] mạnh.
+en | to develop, to grow | Tourism here is [growing] fast.
+ko | 발전하다 | 이곳 관광은 빠르게 [발전하고] 있어요.
+ja | 発展する | ここの観光は急速に[発展して]います。
+zh | 发展 | 这里的旅游业正在大力[发展]。
+es | desarrollarse | El turismo aquí se está [desarrollando] mucho.
+id | berkembang | Pariwisata di sini sedang [berkembang] pesat.
+
+@ vi-nltv | tăng | 회사·공부
+ex | Giá xăng lại [tăng] rồi.
+en | to increase | Gas prices have [gone up] again.
+ko | 오르다, 늘다 | 기름값이 또 [올랐어요].
+ja | 上がる、増える | ガソリン代がまた[上がり]ました。
+zh | 上涨 | 油价又[涨]了。
+es | subir | La gasolina ha vuelto a [subir].
+id | naik | Harga bensin [naik] lagi.
+
+@ vi-nltv | giảm | 회사·공부
+ex | Tôi muốn [giảm] ba cân.
+en | to reduce, to lose | I want to [lose] three kilos.
+ko | 줄이다, 빼다 | 3킬로 [빼고] 싶어요.
+ja | 減らす | 三キロ[落とし]たいです。
+zh | 减少 | 我想[减]三公斤。
+es | bajar, reducir | Quiero [bajar] tres kilos.
+id | menurunkan | Saya mau [turun] tiga kilo.
+
+@ vi-nltv | so sánh | 회사·공부
+ex | Đừng [so sánh] con với người khác.
+en | to compare | Don't [compare] your child with others.
+ko | 비교하다 | 아이를 남과 [비교하지] 마세요.
+ja | 比べる、比較する | 子どもを他人と[比べ]ないでください。
+zh | 比较 | 别拿孩子跟别人[比较]。
+es | comparar | No [compares] a tu hijo con otros.
+id | membandingkan | Jangan [bandingkan] anak dengan orang lain.
+
+@ vi-nltv | tham gia | 취미·일
+ex | Bạn có [tham gia] câu lạc bộ không?
+en | to participate, to join | Are you [joining] the club?
+ko | 참가하다 | 동아리에 [참여해요]?
+ja | 参加する | クラブに[参加し]ていますか。
+zh | 参加 | 你[参加]社团吗？
+es | participar | ¿[Participas] en el club?
+id | ikut serta | Kamu [ikut] klub?
+
+@ vi-nltv | tổ chức | 일상·약속
+ex | Lớp tôi [tổ chức] tiệc chia tay.
+en | to organize, to hold | Our class is [holding] a farewell party.
+ko | 열다(행사), 개최하다 | 우리 반은 송별회를 [열어요].
+ja | 開催する、催す | クラスで送別会を[開き]ます。
+zh | 举办 | 我们班[举办]告别会。
+es | organizar | Mi clase [organiza] una despedida.
+id | mengadakan | Kelas saya [mengadakan] pesta perpisahan.

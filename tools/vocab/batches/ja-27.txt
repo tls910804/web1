@@ -1,0 +1,224 @@
+@ ja | おはよう | 자주 쓰는 표현
+ex | [おはよう]、よく眠れましたか。
+en | good morning | [Good morning], did you sleep well?
+ko | 좋은 아침 | [좋은 아침]이에요, 잘 잤어요?
+zh | 早上好 | [早]，睡得好吗？
+es | buenos días | [Buenos días], ¿has dormido bien?
+id | selamat pagi | [Selamat pagi], tidurmu nyenyak?
+vi | chào buổi sáng | [Chào buổi sáng], ngủ ngon không?
+
+@ ja | こんにちは | 자주 쓰는 표현
+ex | [こんにちは]、いい天気ですね。
+en | hello, good afternoon | [Hello], lovely weather, isn't it?
+ko | 안녕하세요 | [안녕하세요], 날씨가 좋네요.
+zh | 你好 | [你好]，天气真好啊。
+es | hola, buenas tardes | [Hola], qué buen tiempo, ¿verdad?
+id | halo, selamat siang | [Halo], cuacanya bagus, ya.
+vi | xin chào | [Xin chào], trời đẹp nhỉ.
+
+@ ja | こんばんは | 자주 쓰는 표현
+ex | [こんばんは]、遅くにすみません。
+en | good evening | [Good evening], sorry to bother you so late.
+ko | 안녕하세요 (저녁) | [안녕하세요], 밤늦게 죄송해요.
+zh | 晚上好 | [晚上好]，这么晚打扰了。
+es | buenas noches (al llegar) | [Buenas noches], perdone la hora.
+id | selamat malam | [Selamat malam], maaf mengganggu malam-malam.
+vi | chào buổi tối | [Chào buổi tối], xin lỗi vì làm phiền muộn.
+
+@ ja | おやすみ | 자주 쓰는 표현
+ex | 眠いので先に寝ます。[おやすみ]。
+en | good night | I'm sleepy, off to bed. [Good night].
+ko | 잘 자요 | 졸려서 먼저 잘게요. [잘 자요].
+zh | 晚安 | 我困了，先睡了。[晚安]。
+es | que descanses | Tengo sueño, me voy a la cama. [Que descanses].
+id | selamat tidur | Ngantuk, saya tidur dulu. [Selamat tidur].
+vi | chúc ngủ ngon | Buồn ngủ rồi, mình đi ngủ. [Ngủ ngon].
+
+@ ja | さようなら | 자주 쓰는 표현
+ex | 先生、[さようなら]。
+en | goodbye | [Goodbye], teacher.
+ko | 안녕히 계세요 | 선생님, [안녕히 계세요].
+zh | 再见 | 老师，[再见]。
+es | adiós | [Adiós], profesor.
+id | selamat tinggal | [Selamat tinggal], Pak Guru.
+vi | tạm biệt | Em chào [tạm biệt] thầy.
+
+@ ja | お疲れ様 | 자주 쓰는 표현
+ex | 今日も一日[お疲れ様]でした。
+en | good work today | [Great work] today.
+ko | 수고하셨습니다 | 오늘도 하루 [수고하셨어요].
+zh | 辛苦了 | 今天一天[辛苦了]。
+es | buen trabajo | [Buen trabajo] hoy.
+id | terima kasih atas kerja kerasnya | [Terima kasih atas kerja kerasnya] hari ini.
+vi | bạn vất vả rồi | Hôm nay [bạn vất vả rồi].
+
+@ ja | はじめまして | 자주 쓰는 표현
+ex | [はじめまして]、キムです。
+en | nice to meet you | [Nice to meet you], I'm Kim.
+ko | 처음 뵙겠습니다 | [처음 뵙겠습니다], 김이에요.
+zh | 初次见面 | [初次见面]，我姓金。
+es | encantado | [Encantado], soy Kim.
+id | salam kenal | [Salam kenal], saya Kim.
+vi | rất vui được gặp | [Rất vui được gặp], mình là Kim.
+
+@ ja | もちろん | 자주 쓰는 표현
+ex | [もちろん]、いいですよ。
+en | of course | [Of course], that's fine.
+ko | 물론 | [물론] 좋아요.
+zh | 当然 | [当然]可以。
+es | por supuesto | [Por supuesto], está bien.
+id | tentu saja | [Tentu saja], boleh.
+vi | tất nhiên | [Tất nhiên] là được.
+
+@ ja | 本当 | 자주 쓰는 표현
+ex | その話は[本当]ですか。
+en | true, really | Is that story [true]?
+ko | 정말, 사실 | 그 얘기 [정말]이에요?
+zh | 真的 | 那事是[真的]吗？
+es | verdad | ¿Es [verdad] eso?
+id | benar-benar, sungguh | Apakah cerita itu [sungguhan]?
+vi | thật | Chuyện đó có [thật] không?
+
+@ ja | ちょっと | 자주 쓰는 표현
+ex | [ちょっと]寒いですね。
+en | a little | It's [a little] cold, isn't it?
+ko | 좀, 약간 | [좀] 춥네요.
+zh | 有点 | [有点]冷啊。
+es | un poco | Hace [un poco] de frío, ¿no?
+id | agak | [Agak] dingin, ya.
+vi | hơi, một chút | Trời [hơi] lạnh nhỉ.
+
+@ ja | もっと | 자주 쓰는 표현
+ex | [もっと]ゆっくり食べてください。
+en | more | Please eat [more] slowly.
+ko | 더 | [더] 천천히 드세요.
+zh | 更, 再 | 请吃得[再]慢一点。
+es | más | Coma [más] despacio.
+id | lebih | Makan [lebih] pelan, ya.
+vi | hơn nữa | Bạn ăn chậm [hơn] đi.
+
+@ ja | 全部 | 자주 쓰는 표현
+ex | [全部]でいくらですか。
+en | all, total | How much is it [altogether]?
+ko | 전부 | [전부] 얼마예요?
+zh | 全部 | [一共]多少钱？
+es | todo | ¿Cuánto es [todo]?
+id | semua | [Semua]nya berapa?
+vi | tất cả | [Tất cả] bao nhiêu tiền?
+
+@ ja | 少し | 자주 쓰는 표현
+ex | 日本語は[少し]できます。
+en | a small amount | I speak [a bit] of Japanese.
+ko | 조금 (적은 양) | 일본어는 [조금] 해요.
+zh | 少许, 一点儿 | 日语我会[一点]。
+es | poco, un poquito | Hablo [un poquito] de japonés.
+id | sedikit | Saya bisa bahasa Jepang [sedikit].
+vi | một ít | Mình biết [một ít] tiếng Nhật.
+
+@ ja | たくさん | 자주 쓰는 표현
+ex | 野菜を[たくさん]食べます。
+en | a lot | I eat [a lot of] vegetables.
+ko | 많이 | 채소를 [많이] 먹어요.
+zh | 很多 | 我吃[很多]蔬菜。
+es | mucho | Como [mucha] verdura.
+id | banyak | Saya makan [banyak] sayur.
+vi | nhiều | Mình ăn [nhiều] rau.
+
+@ ja | すぐ | 시간·약속
+ex | [すぐ]行きます。
+en | right away | I'm coming [right away].
+ko | 곧, 바로 | [바로] 갈게요.
+zh | 马上 | 我[马上]去。
+es | enseguida | Voy [enseguida].
+id | segera | Saya [segera] ke sana.
+vi | ngay | Mình đến [ngay].
+
+@ ja | あとで | 시간·약속
+ex | [あとで]また話しましょう。
+en | later | Let's talk again [later].
+ko | 나중에 | [나중에] 또 얘기해요.
+zh | 回头, 之后 | [回头]再聊。
+es | luego | Hablamos [luego].
+id | nanti | [Nanti] kita bicara lagi.
+vi | lát nữa | [Lát nữa] nói chuyện tiếp nhé.
+
+@ ja | 先に | 시간·약속
+ex | [先に]帰りますね。
+en | first, ahead | I'll head home [first].
+ko | 먼저 | [먼저] 갈게요.
+zh | 先 | 我[先]回去了。
+es | antes (que los demás) | Me voy [antes], ¿vale?
+id | duluan | Saya pulang [duluan], ya.
+vi | trước | Mình về [trước] nhé.
+
+@ ja | 今度 | 시간·약속
+ex | [今度]ご飯でも行きましょう。
+en | next time | Let's get a meal [sometime soon].
+ko | 다음번, 언제 | [언제] 밥이나 먹으러 가요.
+zh | 下次, 改天 | [改天]一起吃个饭吧。
+es | la próxima, un día de estos | [Un día de estos] vamos a comer.
+id | kapan-kapan | [Kapan-kapan] makan bareng, yuk.
+vi | lần tới, hôm nào | [Hôm nào] đi ăn nhé.
+
+@ ja | 今朝 | 시간·약속
+ex | [今朝]は何も食べませんでした。
+en | this morning | I didn't eat anything [this morning].
+ko | 오늘 아침 | [오늘 아침]에는 아무것도 안 먹었어요.
+zh | 今早 | [今早]我什么都没吃。
+es | esta mañana | [Esta mañana] no he comido nada.
+id | tadi pagi | [Tadi pagi] saya tidak makan apa-apa.
+vi | sáng nay | [Sáng nay] mình chưa ăn gì.
+
+@ ja | 今晩 | 시간·약속
+ex | [今晩]は空いていますか。
+en | this evening | Are you free [this evening]?
+ko | 오늘 저녁 | [오늘 저녁]에 시간 있어요?
+zh | 今晚 | [今晚]你有空吗？
+es | esta noche | ¿Estás libre [esta noche]?
+id | malam ini | [Malam ini] Anda kosong?
+vi | tối nay | [Tối nay] bạn rảnh không?
+
+@ ja | 毎日 | 시간·약속
+ex | [毎日]三十分運動します。
+en | every day | I exercise thirty minutes [every day].
+ko | 매일 | [매일] 30분 운동해요.
+zh | 每天 | 我[每天]运动三十分钟。
+es | todos los días | [Todos los días] hago treinta minutos de ejercicio.
+id | setiap hari | [Setiap hari] saya olahraga tiga puluh menit.
+vi | mỗi ngày | [Mỗi ngày] mình tập ba mươi phút.
+
+@ ja | 週末 | 시간·약속
+ex | [週末]は何をしますか。
+en | weekend | What are you doing this [weekend]?
+ko | 주말 | [주말]에는 뭐 해요?
+zh | 周末 | [周末]你干什么？
+es | fin de semana | ¿Qué haces el [fin de semana]?
+id | akhir pekan | [Akhir pekan] mau apa?
+vi | cuối tuần | [Cuối tuần] bạn làm gì?
+
+@ ja | 平日 | 시간·약속
+ex | [平日]は道がすいています。
+en | weekday | The roads are empty on [weekdays].
+ko | 평일 | [평일]에는 길이 한산해요.
+zh | 工作日 | [工作日]路上很空。
+es | día laborable | Los [días laborables] las calles están despejadas.
+id | hari kerja | Di [hari kerja] jalanan lengang.
+vi | ngày thường | [Ngày thường] đường vắng.
+
+@ ja | 遅刻 | 시간·약속
+ex | 寝坊して[遅刻]しました。
+en | being late | I overslept and was [late].
+ko | 지각 | 늦잠 자서 [지각]했어요.
+zh | 迟到 | 我睡过头[迟到]了。
+es | retraso, llegar tarde | Me dormí y llegué [tarde].
+id | terlambat datang | Saya kesiangan sehingga [terlambat].
+vi | đi muộn | Mình ngủ quên nên [đi muộn].
+
+@ ja | 早く | 시간·약속
+ex | [早く]寝たほうがいいですよ。
+en | early, soon | You'd better go to bed [early].
+ko | 일찍, 빨리 | [일찍] 자는 게 좋아요.
+zh | 早点 | 你最好[早点]睡。
+es | temprano, pronto | Es mejor que te acuestes [pronto].
+id | cepat-cepat | Lebih baik tidur [cepat].
+vi | sớm | Bạn nên ngủ [sớm].

@@ -1,0 +1,224 @@
+@ es-deleb | orgullo | 감정·생각
+ex | Sus padres sienten mucho [orgullo].
+en | pride | His parents feel great [pride].
+ko | 자랑스러움, 자부심 | 부모님은 무척 [자랑스러워]해요.
+ja | 誇り | ご両親はとても[誇り]に思っています。
+zh | 自豪 | 他父母很[自豪]。
+id | kebanggaan | Orang tuanya merasa sangat [bangga].
+vi | niềm tự hào | Bố mẹ anh ấy rất [tự hào].
+
+@ es-deleb | vergüenza | 감정·생각
+ex | Me da [vergüenza] hablar en público.
+en | embarrassment, shame | Speaking in public makes me feel [embarrassed].
+ko | 부끄러움, 창피 | 사람들 앞에서 말하는 게 [창피해요].
+ja | 恥ずかしさ | 人前で話すのは[恥ずかしい]です。
+zh | 害羞，难为情 | 当众讲话我觉得[难为情]。
+id | rasa malu | Saya [malu] bicara di depan umum.
+vi | sự xấu hổ | Mình [ngại] nói trước đám đông.
+
+@ es-deleb | miedo | 감정·생각
+ex | Tengo [miedo] a las alturas.
+en | fear | I have a [fear] of heights.
+ko | 두려움 | 저는 높은 곳이 [무서워요].
+ja | 恐怖 | 高い所が[怖い]です。
+zh | 害怕 | 我[怕]高。
+id | rasa takut | Saya [takut] ketinggian.
+vi | nỗi sợ | Mình [sợ] độ cao.
+
+@ es-deleb | esperanza | 감정·생각
+ex | No hay que perder la [esperanza].
+en | hope | We mustn't lose [hope].
+ko | 희망 | [희망]을 잃으면 안 돼요.
+ja | 希望 | [希望]を失ってはいけません。
+zh | 希望 | 不能失去[希望]。
+id | harapan | Jangan kehilangan [harapan].
+vi | hy vọng | Đừng đánh mất [hy vọng].
+
+@ es-deleb | confianza | 감정·생각
+ex | Tengo mucha [confianza] en ti.
+en | trust, confidence | I have a lot of [confidence] in you.
+ko | 신뢰, 믿음 | 저는 당신을 많이 [믿어요].
+ja | 信頼 | あなたをとても[信頼]しています。
+zh | 信任 | 我很[信任]你。
+id | kepercayaan | Saya sangat [percaya] padamu.
+vi | niềm tin | Mình rất [tin tưởng] bạn.
+
+@ es-deleb | duda | 감정·생각
+ex | Tengo una [duda] sobre el examen.
+en | doubt, question | I have a [question] about the exam.
+ko | 의문, 궁금한 점 | 시험에 관해 [궁금한 점]이 있어요.
+ja | 疑問 | 試験について[疑問]があります。
+zh | 疑问 | 关于考试我有个[疑问]。
+id | keraguan | Saya ada [pertanyaan] soal ujiannya.
+vi | thắc mắc | Mình có một [thắc mắc] về bài thi.
+
+@ es-deleb | alegría | 감정·생각
+ex | ¡Qué [alegría] verte otra vez!
+en | joy | What a [joy] to see you again!
+ko | 기쁨, 반가움 | 다시 만나서 정말 [반가워요]!
+ja | 喜び | また会えて本当に[うれしいです]！
+zh | 喜悦 | 又见到你，真[高兴]！
+id | kegembiraan | [Senang] sekali bertemu kamu lagi!
+vi | niềm vui | [Vui] quá, lại gặp bạn rồi!
+
+@ es-deleb | tristeza | 감정·생각
+ex | La noticia me causó mucha [tristeza].
+en | sadness | The news filled me with [sadness].
+ko | 슬픔 | 그 소식에 무척 [슬펐어요].
+ja | 悲しみ | その知らせはとても[悲しかった]です。
+zh | 悲伤 | 这个消息让我很[伤心]。
+id | kesedihan | Kabar itu membuat saya sangat [sedih].
+vi | nỗi buồn | Tin đó làm mình rất [buồn].
+
+@ es-deleb | enfado | 감정·생각
+ex | Se le pasó el [enfado] enseguida.
+en | anger, annoyance | His [anger] passed quickly.
+ko | 화, 노여움 | 그는 [화]가 금방 풀렸어요.
+ja | 怒り | 彼の[怒り]はすぐ収まりました。
+zh | 怒气 | 他的[气]很快就消了。
+id | kemarahan | [Marah]nya cepat reda.
+vi | cơn giận | [Cơn giận] của anh ấy qua nhanh.
+
+@ es-deleb | sorpresa | 감정·생각
+ex | Te hemos preparado una [sorpresa].
+en | surprise | We've prepared a [surprise] for you.
+ko | 깜짝 선물, 놀라움 | 당신을 위해 [깜짝 선물]을 준비했어요.
+ja | 驚き、サプライズ | あなたに[サプライズ]を用意しました。
+zh | 惊喜 | 我们给你准备了个[惊喜]。
+id | kejutan | Kami menyiapkan [kejutan] untukmu.
+vi | điều bất ngờ | Tụi mình chuẩn bị cho bạn một [bất ngờ].
+
+@ es-deleb | preocupación | 감정·생각
+ex | Mi mayor [preocupación] es el dinero.
+en | worry, concern | My biggest [worry] is money.
+ko | 걱정거리 | 제일 큰 [걱정]은 돈이에요.
+ja | 心配事 | 一番の[悩み]はお金です。
+zh | 忧虑 | 我最大的[担忧]是钱。
+id | kekhawatiran | [Kekhawatiran] terbesar saya soal uang.
+vi | mối lo | [Mối lo] lớn nhất của mình là tiền.
+
+@ es-deleb | nostalgia | 감정·생각
+ex | Siento [nostalgia] de mi infancia.
+en | nostalgia | I feel [nostalgia] for my childhood.
+ko | 그리움, 향수 | 어린 시절이 [그리워요].
+ja | 懐かしさ | 子ども時代が[懐かしい]です。
+zh | 怀念 | 我很[怀念]童年。
+id | kerinduan | Saya [rindu] masa kecil.
+vi | nỗi nhớ | Mình [nhớ] tuổi thơ da diết.
+
+@ es-deleb | envidia | 감정·생각
+ex | Tu jardín me da [envidia].
+en | envy | Your garden makes me [envious].
+ko | 부러움, 질투 | 정원이 정말 [부러워요].
+ja | うらやましさ | あなたの庭が[うらやましい]です。
+zh | 羡慕，嫉妒 | 你的花园真让人[羡慕]。
+id | rasa iri | Kebunmu bikin saya [iri].
+vi | sự ghen tị | Khu vườn của bạn làm mình [ghen tị].
+
+@ es-deleb | ánimo | 감정·생각
+ex | Hoy no tengo [ánimo] para salir.
+en | spirits, mood | I'm not in the [mood] to go out today.
+ko | 기운, 의욕 | 오늘은 나갈 [기분]이 아니에요.
+ja | 気力 | 今日は出かける[元気]がありません。
+zh | 心情，劲头 | 今天我没[心情]出门。
+id | semangat | Hari ini saya tidak [semangat] keluar.
+vi | tâm trạng, tinh thần | Hôm nay mình không có [hứng] ra ngoài.
+
+@ es-deleb | actitud | 감정·생각
+ex | Me gusta tu [actitud] positiva.
+en | attitude | I like your positive [attitude].
+ko | 태도 | 당신의 긍정적인 [태도]가 좋아요.
+ja | 態度 | あなたの前向きな[姿勢]が好きです。
+zh | 态度 | 我喜欢你积极的[态度]。
+id | sikap | Saya suka [sikap] positifmu.
+vi | thái độ | Mình thích [thái độ] tích cực của bạn.
+
+@ es-deleb | opinión | 감정·생각
+ex | En mi [opinión], es demasiado caro.
+en | opinion | In my [opinion], it's too expensive.
+ko | 의견 | 제 [생각]에는 너무 비싸요.
+ja | 意見 | 私の[意見]では高すぎます。
+zh | 看法，意见 | 在我[看来]太贵了。
+id | pendapat | Menurut [pendapat] saya, itu terlalu mahal.
+vi | ý kiến | Theo [ý] mình thì đắt quá.
+
+@ es-deleb | ventaja | 감정·생각
+ex | Vivir aquí tiene una gran [ventaja].
+en | advantage | Living here has one big [advantage].
+ko | 장점 | 여기 살면 큰 [장점]이 하나 있어요.
+ja | 利点 | ここに住むと大きな[利点]があります。
+zh | 优势，好处 | 住在这里有个很大的[好处]。
+id | keuntungan | Tinggal di sini ada satu [kelebihan] besar.
+vi | ưu điểm | Sống ở đây có một [lợi thế] lớn.
+
+@ es-deleb | desventaja | 감정·생각
+ex | La única [desventaja] es el ruido.
+en | disadvantage | The only [disadvantage] is the noise.
+ko | 단점 | 유일한 [단점]은 소음이에요.
+ja | 欠点 | 唯一の[欠点]は騒音です。
+zh | 缺点 | 唯一的[缺点]是吵。
+id | kekurangan | Satu-satunya [kekurangan]nya berisik.
+vi | nhược điểm | [Nhược điểm] duy nhất là ồn.
+
+@ es-deleb | consejo | 감정·생각
+ex | ¿Me das un [consejo]?
+en | advice | Can you give me some [advice]?
+ko | 조언, 충고 | [조언] 좀 해 줄래요?
+ja | 助言 | [アドバイス]をもらえますか。
+zh | 忠告 | 能给我点[建议]吗？
+id | nasihat | Bisa beri saya [nasihat]?
+vi | lời khuyên | Cho mình xin [lời khuyên] nhé?
+
+@ es-deleb | costumbre | 일상·약속
+ex | Es una [costumbre] muy bonita.
+en | custom, habit | It's a lovely [custom].
+ko | 관습, 풍습 | 정말 보기 좋은 [풍습]이에요.
+ja | 習慣、風習 | とてもすてきな[風習]です。
+zh | 习俗 | 这是个很美的[习俗]。
+id | kebiasaan, adat | Itu [adat] yang indah.
+vi | phong tục | Đó là một [phong tục] rất đẹp.
+
+@ es-deleb | recuerdo | 감정·생각
+ex | Guardo un buen [recuerdo] de ese viaje.
+en | memory | I have a good [memory] of that trip.
+ko | 추억 | 그 여행은 좋은 [추억]으로 남아 있어요.
+ja | 思い出 | その旅はいい[思い出]です。
+zh | 回忆 | 那次旅行给我留下了美好的[回忆]。
+id | kenangan | Saya punya [kenangan] indah dari perjalanan itu.
+vi | kỷ niệm | Mình có [kỷ niệm] đẹp về chuyến đi đó.
+
+@ es-deleb | sueño | 감정·생각
+ex | Mi [sueño] es abrir una cafetería.
+en | dream | My [dream] is to open a café.
+ko | 꿈 | 제 [꿈]은 카페를 여는 거예요.
+ja | 夢 | 私の[夢]はカフェを開くことです。
+zh | 梦想 | 我的[梦想]是开一家咖啡馆。
+id | impian | [Impian] saya membuka kafe.
+vi | ước mơ | [Ước mơ] của mình là mở quán cà phê.
+
+@ es-deleb | carácter | 사람
+ex | Mi hermana tiene un [carácter] fuerte.
+en | character, personality | My sister has a strong [personality].
+ko | 성격 | 제 여동생은 [성격]이 강해요.
+ja | 性格 | 妹は[性格]が強いです。
+zh | 性格 | 我妹妹[性格]很强。
+id | watak | Adik saya [watak]nya keras.
+vi | tính cách | Em gái mình [cá tính] mạnh.
+
+@ es-deleb | paciencia | 감정·생각
+ex | Ten un poco de [paciencia].
+en | patience | Have a little [patience].
+ko | 인내심, 참을성 | 조금만 [참아] 보세요.
+ja | 忍耐 | 少し[辛抱]してください。
+zh | 耐心 | 有点[耐心]嘛。
+id | kesabaran | [Sabar] sedikit, ya.
+vi | sự kiên nhẫn | [Kiên nhẫn] một chút nào.
+
+@ es-deleb | respeto | 감정·생각
+ex | Hay que tratar a todos con [respeto].
+en | respect | We should treat everyone with [respect].
+ko | 존중, 존경 | 모두를 [존중]하며 대해야 해요.
+ja | 敬意 | 誰に対しても[敬意]を持って接するべきです。
+zh | 尊重 | 对每个人都要[尊重]。
+id | rasa hormat | Semua orang harus diperlakukan dengan [hormat].
+vi | sự tôn trọng | Phải đối xử với mọi người bằng sự [tôn trọng].

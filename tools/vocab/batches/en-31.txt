@@ -1,0 +1,224 @@
+@ en | happy | 감정·생각
+ex | I'm so [happy] for you.
+ko | 기쁜, 행복한 | 제 일처럼 [기뻐요].
+ja | うれしい | 私も本当に[うれしい]です。
+zh | 高兴 | 我真为你[高兴]。
+es | feliz | Me siento muy [feliz] por ti.
+id | senang | Saya ikut [senang].
+vi | vui | Mình [vui] cho bạn lắm.
+
+@ en | sad | 감정·생각
+ex | Why do you look so [sad]?
+ko | 슬픈 | 왜 그렇게 [슬퍼] 보여요?
+ja | 悲しい | どうしてそんなに[悲し]そうなんですか。
+zh | 难过 | 你怎么看起来这么[难过]？
+es | triste | ¿Por qué pareces tan [triste]?
+id | sedih | Kenapa kamu kelihatan [sedih]?
+vi | buồn | Sao trông bạn [buồn] thế?
+
+@ en | angry | 감정·생각
+ex | Are you [angry] with me?
+ko | 화난 | 저한테 [화났어요]?
+ja | 怒っている | 私に[怒って]いますか。
+zh | 生气 | 你在生我的[气]吗？
+es | enfadado | ¿Estás [enfadado] conmigo?
+id | marah | Kamu [marah] sama saya?
+vi | giận | Bạn [giận] mình à?
+
+@ en | scared | 감정·생각
+ex | I'm [scared] of big dogs.
+ko | 무서워하는 | 저는 큰 개가 [무서워요].
+ja | 怖がっている | 大きい犬が[怖い]です。
+zh | 害怕 | 我[怕]大狗。
+es | asustado, con miedo | Me dan [miedo] los perros grandes.
+id | takut | Saya [takut] anjing besar.
+vi | sợ | Mình [sợ] chó to.
+
+@ en | surprised | 감정·생각
+ex | I was [surprised] to hear that.
+ko | 놀란 | 그 말을 듣고 [놀랐어요].
+ja | 驚いた | それを聞いて[驚きました]。
+zh | 吃惊, 惊讶 | 听到这事我很[惊讶]。
+es | sorprendido | Me quedé [sorprendido] al oírlo.
+id | terkejut | Saya [terkejut] mendengarnya.
+vi | ngạc nhiên | Nghe vậy mình [ngạc nhiên] lắm.
+
+@ en | bored | 감정·생각
+ex | The kids are getting [bored].
+ko | 지루해하는, 심심한 | 아이들이 [심심해해요].
+ja | 退屈している | 子どもたちが[退屈して]きました。
+zh | 无聊 | 孩子们开始觉得[无聊]了。
+es | aburrido | Los niños se están quedando [aburridos].
+id | bosan | Anak-anak mulai [bosan].
+vi | chán | Bọn trẻ bắt đầu [chán] rồi.
+
+@ en | interesting | 감정·생각
+ex | That's an [interesting] idea.
+ko | 흥미로운 | 그거 [흥미로운] 생각이네요.
+ja | 興味深い, 面白い | それは[面白い]考えですね。
+zh | 有趣的 | 这个想法很[有意思]。
+es | interesante | Es una idea [interesante].
+id | menarik (bikin penasaran) | Itu ide yang [menarik].
+vi | thú vị | Ý đó [thú vị] đấy.
+
+@ en | funny | 감정·생각
+ex | He told a [funny] story.
+ko | 웃긴 | 그는 [웃긴] 이야기를 했어요.
+ja | おかしい, 笑える | 彼は[おかしい]話をしました。
+zh | 好笑的 | 他讲了个[好笑的]故事。
+es | gracioso | Contó una historia [graciosa].
+id | lucu | Dia menceritakan kisah yang [lucu].
+vi | buồn cười | Anh ấy kể chuyện [buồn cười] lắm.
+
+@ en | serious | 감정·생각
+ex | Are you [serious]?
+ko | 진지한, 진심인 | [진심]이에요?
+ja | 本気の | [本気]ですか。
+zh | 认真 | 你是[认真的]吗？
+es | en serio, serio | ¿Hablas en [serio]?
+id | serius | Kamu [serius]?
+vi | nghiêm túc | Bạn [nghiêm túc] đấy à?
+
+@ en | sure | 감정·생각
+ex | Are you [sure] about this?
+ko | 확신하는 | 이거 [확실해요]?
+ja | 確かな, 自信がある | これは[確か]ですか。
+zh | 确定 | 这事你[确定]吗？
+es | seguro (convencido) | ¿Estás [seguro] de esto?
+id | yakin | Kamu [yakin] soal ini?
+vi | chắc chắn | Bạn [chắc] chưa?
+
+@ en | think | 감정·생각
+ex | I [think] you're right.
+ko | 생각하다 | 당신 말이 맞다고 [생각해요].
+ja | 思う | あなたの言う通りだと[思います]。
+zh | 认为, 想 | 我[觉得]你说得对。
+es | pensar | [Pienso] que tienes razón.
+id | berpikir | Saya [pikir] kamu benar.
+vi | nghĩ | Mình [nghĩ] bạn đúng.
+
+@ en | know | 감정·생각
+ex | Do you [know] his number?
+ko | 알다 | 그 사람 번호를 [알아요]?
+ja | 知っている | 彼の番号を[知って]いますか。
+zh | 知道 | 你[知道]他的号码吗？
+es | saber | ¿[Sabes] su número?
+id | tahu | Kamu [tahu] nomornya?
+vi | biết | Bạn [biết] số anh ấy không?
+
+@ en | understand | 감정·생각
+ex | I don't [understand] this word.
+ko | 이해하다 | 이 단어는 [이해가] 안 돼요.
+ja | 理解する, わかる | この単語の意味が[わかり]ません。
+zh | 理解, 懂 | 这个词我不[懂]。
+es | entender | No [entiendo] esta palabra.
+id | mengerti | Saya tidak [mengerti] kata ini.
+vi | hiểu | Mình không [hiểu] từ này.
+
+@ en | hope | 감정·생각
+ex | I [hope] you feel better soon.
+ko | 바라다 | 빨리 낫기를 [바라요].
+ja | 願う | 早く良くなるよう[願って]います。
+zh | 希望 | [希望]你早日康复。
+es | esperar (desear) | [Espero] que te mejores pronto.
+id | berharap | Saya [berharap] kamu lekas sembuh.
+vi | hy vọng | [Hy vọng] bạn sớm khỏe.
+
+@ en | wish | 감정·생각
+ex | I [wish] I could fly.
+ko | (~하면) 좋겠다 | 날 수 있으면 [좋겠어요].
+ja | 〜だったらいいと思う | 空を飛べたら[いいのに]と思います。
+zh | 但愿 | 我[真希望]自己会飞。
+es | ojalá | [Ojalá] pudiera volar.
+id | seandainya | [Seandainya] saya bisa terbang.
+vi | ước | [Ước] gì mình biết bay.
+
+@ en | like | 감정·생각
+ex | I [like] your new haircut.
+ko | 좋아하다, 마음에 들다 | 새로 자른 머리 [마음에 들어요].
+ja | 気に入る, 好き | その新しい髪型、[好き]です。
+zh | 喜欢 | 我[喜欢]你的新发型。
+es | gustar | Me [gusta] tu nuevo corte de pelo.
+id | suka | Saya [suka] potongan rambut barumu.
+vi | thích | Mình [thích] kiểu tóc mới của bạn.
+
+@ en | hate | 감정·생각
+ex | I [hate] waking up early.
+ko | 싫어하다 | 일찍 일어나는 건 정말 [싫어요].
+ja | 嫌う, 大嫌い | 早起きは[大嫌い]です。
+zh | 讨厌 | 我[讨厌]早起。
+es | odiar | [Odio] madrugar.
+id | benci | Saya [benci] bangun pagi.
+vi | ghét | Mình [ghét] dậy sớm.
+
+@ en | mind | 감정·생각
+ex | Do you [mind] if I sit here?
+ko | 꺼리다, 신경 쓰다 | 여기 앉아도 [괜찮을까요]?
+ja | 気にする, 嫌がる | ここに座っても[かまい]ませんか。
+zh | 介意 | 你[介意]我坐这儿吗？
+es | importar (molestar) | ¿Te [importa] si me siento aquí?
+id | keberatan | Apakah kamu [keberatan] kalau saya duduk di sini?
+vi | phiền | Mình ngồi đây có [phiền] không?
+
+@ en | miss you | 감정·생각
+ex | I really [miss you].
+ko | 보고 싶다, 그립다 | 정말 [보고 싶어요].
+ja | 恋しい, 会いたい | 本当に[会いたい]です。
+zh | 想念你 | 我真的很[想你]。
+es | echarte de menos | De verdad [te echo de menos].
+id | merindukanmu | Saya sangat [merindukanmu].
+vi | nhớ bạn | Mình [nhớ bạn] lắm.
+
+@ en | feel | 감정·생각
+ex | I [feel] much better now.
+ko | 느끼다 | 이제 기분이 훨씬 좋게 [느껴져요].
+ja | 感じる | 今はずっと良くなった[感じ]がします。
+zh | 感觉 | 我现在[感觉]好多了。
+es | sentirse | Ahora [me siento] mucho mejor.
+id | merasa | Sekarang saya [merasa] jauh lebih baik.
+vi | cảm thấy | Giờ mình [thấy] đỡ nhiều rồi.
+
+@ en | mistake | 감정·생각
+ex | Everyone makes a [mistake] sometimes.
+ko | 실수 | 누구나 가끔 [실수]를 해요.
+ja | 間違い, ミス | 誰でもたまには[ミス]をします。
+zh | 错误 | 谁都有[犯错]的时候。
+es | error | Todo el mundo comete un [error] a veces.
+id | kesalahan | Semua orang kadang berbuat [kesalahan].
+vi | lỗi lầm | Ai cũng có lúc mắc [lỗi].
+
+@ en | secret | 감정·생각
+ex | Can you keep a [secret]?
+ko | 비밀 | [비밀] 지킬 수 있어요?
+ja | 秘密 | [秘密]を守れますか。
+zh | 秘密 | 你能保守[秘密]吗？
+es | secreto | ¿Puedes guardar un [secreto]?
+id | rahasia | Bisa jaga [rahasia]?
+vi | bí mật | Bạn giữ [bí mật] được không?
+
+@ en | dream | 감정·생각
+ex | My [dream] is to open a bakery.
+ko | 꿈 | 제 [꿈]은 빵집을 여는 거예요.
+ja | 夢 | 私の[夢]はパン屋を開くことです。
+zh | 梦想 | 我的[梦想]是开一家面包店。
+es | sueño (ilusión) | Mi [sueño] es abrir una panadería.
+id | impian | [Impian] saya membuka toko roti.
+vi | ước mơ | [Ước mơ] của mình là mở tiệm bánh.
+
+@ en | memory | 감정·생각
+ex | That trip is a happy [memory].
+ko | 추억, 기억 | 그 여행은 행복한 [추억]이에요.
+ja | 思い出 | あの旅行は楽しい[思い出]です。
+zh | 回忆 | 那次旅行是美好的[回忆]。
+es | recuerdo (vivencia) | Ese viaje es un [recuerdo] feliz.
+id | kenangan | Perjalanan itu [kenangan] indah.
+vi | kỷ niệm | Chuyến đi đó là [kỷ niệm] đẹp.
+
+@ en | advice | 감정·생각
+ex | Can you give me some [advice]?
+ko | 조언 | [조언] 좀 해 주실래요?
+ja | 助言, アドバイス | [アドバイス]をもらえますか。
+zh | 建议(忠告) | 你能给我点[建议]吗？
+es | consejo | ¿Me das un [consejo]?
+id | saran | Bisa beri saya [saran]?
+vi | lời khuyên | Cho mình xin [lời khuyên] được không?

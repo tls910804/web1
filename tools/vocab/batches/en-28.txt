@@ -1,0 +1,224 @@
+@ en | runny nose | 건강
+ex | The kid has a [runny nose].
+ko | 콧물 | 아이가 [콧물]을 흘려요.
+ja | 鼻水 | 子どもが[鼻水]を出しています。
+zh | 流鼻涕 | 孩子在[流鼻涕]。
+es | moqueo | El niño tiene [moqueo].
+id | pilek | Anak itu [pilek].
+vi | sổ mũi | Bé bị [sổ mũi].
+
+@ en | sore throat | 건강
+ex | I woke up with a [sore throat].
+ko | 목 통증 | 일어나니 [목이 아팠어요].
+ja | 喉の痛み | 起きたら[喉が痛かった]です。
+zh | 嗓子疼 | 我醒来就[嗓子疼]。
+es | dolor de garganta | Me desperté con [dolor de garganta].
+id | sakit tenggorokan | Saya bangun dengan [sakit tenggorokan].
+vi | đau họng | Mình ngủ dậy thì bị [đau họng].
+
+@ en | hurt | 건강
+ex | My back [hurts].
+ko | 아프다 | 허리가 [아파요].
+ja | 痛む | 腰が[痛みます]。
+zh | 疼 | 我后背[疼]。
+es | doler | Me [duele] la espalda.
+id | terasa sakit | Punggung saya [terasa sakit].
+vi | đau | Lưng mình [đau].
+
+@ en | injury | 건강
+ex | He missed the game with an [injury].
+ko | 부상 | 그는 [부상]으로 경기에 못 나갔어요.
+ja | けが | 彼は[けが]で試合を休みました。
+zh | 受伤, 伤病 | 他因[伤]缺席了比赛。
+es | lesión | Se perdió el partido por una [lesión].
+id | cedera | Dia absen karena [cedera].
+vi | chấn thương | Anh ấy nghỉ trận vì [chấn thương].
+
+@ en | pharmacy | 장소
+ex | Is there a [pharmacy] nearby?
+ko | 약국 | 근처에 [약국]이 있나요?
+ja | 薬局 | 近くに[薬局]はありますか。
+zh | 药店 | 附近有[药店]吗？
+es | farmacia | ¿Hay una [farmacia] cerca?
+id | apotek | Ada [apotek] di dekat sini?
+vi | hiệu thuốc | Gần đây có [hiệu thuốc] không?
+
+@ en | hospital | 장소
+ex | She's still in the [hospital].
+ko | 병원 | 그녀는 아직 [병원]에 있어요.
+ja | 病院 | 彼女はまだ[病院]にいます。
+zh | 医院 | 她还在[医院]。
+es | hospital | Ella sigue en el [hospital].
+id | rumah sakit | Dia masih di [rumah sakit].
+vi | bệnh viện | Cô ấy vẫn ở [bệnh viện].
+
+@ en | clinic | 장소
+ex | I went to a skin [clinic].
+ko | (전문) 의원 | 피부과 [의원]에 갔어요.
+ja | クリニック | 皮膚科の[クリニック]に行きました。
+zh | 诊所 | 我去了皮肤[诊所]。
+es | clínica | Fui a una [clínica] de la piel.
+id | klinik | Saya pergi ke [klinik] kulit.
+vi | phòng khám | Mình đi [phòng khám] da liễu.
+
+@ en | patient | 감정·생각
+ex | Please be [patient] with me.
+ko | 참을성 있는 | 조금만 [참고] 기다려 주세요.
+ja | 忍耐強い, 辛抱強い | もう少し[辛抱]してください。
+zh | 有耐心的 | 请对我[耐心]点。
+es | paciente | Por favor, sé [paciente] conmigo.
+id | sabar | Tolong [sabar] ya.
+vi | kiên nhẫn | Xin [kiên nhẫn] với mình nhé.
+
+@ en | healthy | 건강
+ex | Try to eat [healthy] food.
+ko | 건강에 좋은 | [건강에 좋은] 음식을 먹으려고 해 보세요.
+ja | 健康的な | [健康的な]食事を心がけてください。
+zh | 健康的 | 尽量吃[健康的]食物。
+es | saludable | Intenta comer comida [saludable].
+id | sehat | Cobalah makan makanan [sehat].
+vi | lành mạnh | Cố ăn đồ [lành mạnh] nhé.
+
+@ en | sick | 건강
+ex | I felt [sick] on the boat.
+ko | (몸이) 안 좋은, 메스꺼운 | 배에서 속이 [메스꺼웠어요].
+ja | 気分が悪い | 船で[気分が悪く]なりました。
+zh | 恶心, 不舒服 | 我在船上觉得[恶心]。
+es | mareado, mal | Me sentí [mal] en el barco.
+id | mual | Saya merasa [mual] di kapal.
+vi | buồn nôn, khó ở | Mình thấy [buồn nôn] khi đi tàu.
+
+@ en | diet | 건강
+ex | I'm on a [diet] these days.
+ko | 다이어트, 식단 | 요즘 [다이어트] 중이에요.
+ja | ダイエット, 食事制限 | 最近[ダイエット]中です。
+zh | 节食 | 我最近在[节食]。
+es | dieta | Estos días estoy a [dieta].
+id | diet | Akhir-akhir ini saya sedang [diet].
+vi | ăn kiêng | Dạo này mình đang [ăn kiêng].
+
+@ en | stretch | 건강
+ex | I [stretch] before running.
+ko | 스트레칭하다 | 뛰기 전에 [스트레칭해요].
+ja | ストレッチする | 走る前に[ストレッチします]。
+zh | 拉伸 | 跑步前我会[拉伸]。
+es | estirar | [Estiro] antes de correr.
+id | meregangkan badan | Saya [meregangkan badan] sebelum lari.
+vi | giãn cơ | Mình [giãn cơ] trước khi chạy.
+
+@ en | gym | 장소
+ex | I go to the [gym] after work.
+ko | 헬스장 | 퇴근 후에 [헬스장]에 가요.
+ja | ジム | 仕事の後に[ジム]に行きます。
+zh | 健身房 | 下班后我去[健身房]。
+es | gimnasio | Voy al [gimnasio] después del trabajo.
+id | pusat kebugaran | Saya ke [pusat kebugaran] sepulang kerja.
+vi | phòng tập | Tan làm mình đi [phòng tập].
+
+@ en | hobby | 취미·일
+ex | Gardening is my new [hobby].
+ko | 취미 | 정원 가꾸기가 새 [취미]예요.
+ja | 趣味 | ガーデニングは私の新しい[趣味]です。
+zh | 爱好 | 园艺是我的新[爱好]。
+es | afición | La jardinería es mi nueva [afición].
+id | hobi | Berkebun adalah [hobi] baru saya.
+vi | sở thích | Làm vườn là [sở thích] mới của mình.
+
+@ en | enjoy | 취미·일
+ex | I really [enjoy] cooking.
+ko | 즐기다 | 저는 요리를 정말 [즐겨요].
+ja | 楽しむ | 料理を本当に[楽しんで]います。
+zh | 享受, 喜欢做 | 我很[喜欢]做饭。
+es | disfrutar | [Disfruto] mucho cocinando.
+id | menikmati | Saya sangat [menikmati] memasak.
+vi | thích thú | Mình rất [thích thú] khi nấu ăn.
+
+@ en | join | 취미·일
+ex | Why don't you [join] us?
+ko | 함께하다, 합류하다 | 우리랑 [같이 할래요]?
+ja | 加わる | 私たちに[加わり]ませんか。
+zh | 加入 | 要不要[加入]我们？
+es | unirse | ¿Por qué no [te unes] a nosotros?
+id | bergabung | Kenapa tidak [bergabung] dengan kami?
+vi | tham gia cùng | Bạn [tham gia cùng] bọn mình đi?
+
+@ en | movie | 취미·일
+ex | Let's watch a [movie] tonight.
+ko | 영화 | 오늘 밤에 [영화] 봐요.
+ja | 映画 | 今夜は[映画]を見ましょう。
+zh | 电影 | 今晚看[电影]吧。
+es | película | Veamos una [película] esta noche.
+id | film | Ayo nonton [film] malam ini.
+vi | phim | Tối nay xem [phim] đi.
+
+@ en | concert | 취미·일
+ex | The [concert] starts at seven.
+ko | 콘서트, 연주회 | [콘서트]는 일곱 시에 시작해요.
+ja | コンサート | [コンサート]は7時に始まります。
+zh | 音乐会, 演唱会 | [演唱会]七点开始。
+es | concierto | El [concierto] empieza a las siete.
+id | konser | [Konsernya] mulai jam tujuh.
+vi | buổi hòa nhạc | [Buổi hòa nhạc] bắt đầu lúc bảy giờ.
+
+@ en | ticket | 여행·교통
+ex | I booked the [tickets] online.
+ko | 표, 티켓 | [표]는 온라인으로 예매했어요.
+ja | チケット, 切符 | [チケット]はネットで予約しました。
+zh | 票 | [票]我在网上订好了。
+es | entrada, billete | Reservé las [entradas] por internet.
+id | tiket | Saya sudah memesan [tiket] secara daring.
+vi | vé | Mình đã đặt [vé] trên mạng.
+
+@ en | museum | 장소
+ex | The [museum] is closed on Mondays.
+ko | 박물관 | 그 [박물관]은 월요일에 쉬어요.
+ja | 博物館 | その[博物館]は月曜日が休みです。
+zh | 博物馆 | [博物馆]周一闭馆。
+es | museo | El [museo] cierra los lunes.
+id | museum | [Museum] itu tutup hari Senin.
+vi | bảo tàng | [Bảo tàng] đóng cửa thứ Hai.
+
+@ en | library | 장소
+ex | I study at the [library].
+ko | 도서관 | 저는 [도서관]에서 공부해요.
+ja | 図書館 | [図書館]で勉強しています。
+zh | 图书馆 | 我在[图书馆]学习。
+es | biblioteca | Estudio en la [biblioteca].
+id | perpustakaan | Saya belajar di [perpustakaan].
+vi | thư viện | Mình học ở [thư viện].
+
+@ en | swimming | 취미·일
+ex | [Swimming] is good exercise.
+ko | 수영 | [수영]은 좋은 운동이에요.
+ja | 水泳 | [水泳]はいい運動です。
+zh | 游泳 | [游泳]是很好的运动。
+es | natación | La [natación] es un buen ejercicio.
+id | berenang | [Berenang] itu olahraga yang bagus.
+vi | bơi lội | [Bơi] là môn thể dục tốt.
+
+@ en | hiking | 취미·일
+ex | We go [hiking] every autumn.
+ko | 등산 | 우리는 가을마다 [등산]을 가요.
+ja | ハイキング, 山歩き | 毎年秋に[ハイキング]に行きます。
+zh | 徒步, 爬山 | 每年秋天我们都去[徒步]。
+es | senderismo | Cada otoño hacemos [senderismo].
+id | mendaki | Kami pergi [mendaki] tiap musim gugur.
+vi | leo núi | Thu nào bọn mình cũng đi [leo núi].
+
+@ en | photo | 취미·일
+ex | Can you take a [photo] of us?
+ko | 사진 | 저희 [사진] 좀 찍어 주실래요?
+ja | 写真 | 私たちの[写真]を撮ってもらえますか。
+zh | 照片 | 能帮我们拍张[照]吗？
+es | foto | ¿Nos puede hacer una [foto]?
+id | foto | Bisa tolong [fotokan] kami?
+vi | ảnh | Chụp giúp bọn mình tấm [ảnh] nhé?
+
+@ en | picnic | 취미·일
+ex | Let's have a [picnic] by the lake.
+ko | 소풍 | 호숫가로 [소풍] 가요.
+ja | ピクニック | 湖のそばで[ピクニック]をしましょう。
+zh | 野餐 | 我们去湖边[野餐]吧。
+es | pícnic | Hagamos un [pícnic] junto al lago.
+id | piknik | Ayo [piknik] di tepi danau.
+vi | dã ngoại | Ra bờ hồ [dã ngoại] đi.

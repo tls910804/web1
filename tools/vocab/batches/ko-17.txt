@@ -1,0 +1,224 @@
+@ ko-topik2 | 환경 | 장소
+ex | 새 [환경]에 금방 익숙해졌어요.
+en | environment, surroundings | I soon got used to the new [environment].
+ja | 環境 | 新しい[環境]にすぐ慣れました。
+zh | 环境 | 我很快就适应了新[环境]。
+es | entorno, medio ambiente | Me acostumbré pronto al nuevo [entorno].
+id | lingkungan | Saya cepat terbiasa dengan [lingkungan] baru.
+vi | môi trường | Mình quen [môi trường] mới rất nhanh.
+
+@ ko-topik2 | 사회 | 회사·공부
+ex | [사회]가 빠르게 변하고 있어요.
+en | society | [Society] is changing fast.
+ja | 社会 | [社会]が急速に変わっています。
+zh | 社会 | [社会]变化得很快。
+es | sociedad | La [sociedad] está cambiando rápido.
+id | masyarakat | [Masyarakat] berubah dengan cepat.
+vi | xã hội | [Xã hội] đang thay đổi nhanh.
+
+@ ko-topik2 | 문화 | 취미·일
+ex | 그 나라의 [문화]가 궁금해요.
+en | culture | I'm curious about that country's [culture].
+ja | 文化 | その国の[文化]が気になります。
+zh | 文化 | 我对那个国家的[文化]很好奇。
+es | cultura | Tengo curiosidad por la [cultura] de ese país.
+id | budaya | Saya penasaran dengan [budaya] negara itu.
+vi | văn hóa | Mình tò mò về [văn hóa] nước đó.
+
+@ ko-topik2 | 경제 | 쇼핑·돈
+ex | 요즘 [경제]가 좋지 않아요.
+en | economy | The [economy] isn't good these days.
+ja | 経済 | 最近[経済]がよくありません。
+zh | 经济 | 最近[经济]不景气。
+es | economía | Últimamente la [economía] no va bien.
+id | ekonomi | Akhir-akhir ini [ekonomi] kurang baik.
+vi | kinh tế | Dạo này [kinh tế] không tốt.
+
+@ ko-topik2 | 교육 | 회사·공부
+ex | 아이 [교육]에 관심이 많아요.
+en | education | I'm very interested in children's [education].
+ja | 教育 | 子供の[教育]に関心があります。
+zh | 教育 | 我很关心孩子的[教育]。
+es | educación | Me interesa mucho la [educación] infantil.
+id | pendidikan | Saya sangat peduli pada [pendidikan] anak.
+vi | giáo dục | Mình rất quan tâm đến [giáo dục] trẻ em.
+
+@ ko-topik2 | 정보 | 회사·공부
+ex | 인터넷에서 [정보]를 찾았어요.
+en | information | I found the [information] online.
+ja | 情報 | インターネットで[情報]を見つけました。
+zh | 信息 | 我在网上查到了[信息]。
+es | información | Encontré la [información] en internet.
+id | informasi | Saya menemukan [informasi]nya di internet.
+vi | thông tin | Mình tìm được [thông tin] trên mạng.
+
+@ ko-topik2 | 기술 | 회사·공부
+ex | 이 일에는 [기술]이 필요해요.
+en | skill, technology | This job requires [skill].
+ja | 技術 | この仕事には[技術]が必要です。
+zh | 技术 | 这个工作需要[技术]。
+es | técnica, tecnología | Este trabajo requiere [técnica].
+id | teknologi, keterampilan | Pekerjaan ini butuh [keterampilan].
+vi | kỹ thuật | Việc này cần [kỹ thuật].
+
+@ ko-topik2 | 방법 | 자주 쓰는 표현
+ex | 더 좋은 [방법]이 있을까요?
+en | method, way | Is there a better [way]?
+ja | 方法 | もっといい[方法]はありますか。
+zh | 方法 | 有没有更好的[方法]？
+es | método, manera | ¿Habrá una [manera] mejor?
+id | cara | Apa ada [cara] yang lebih baik?
+vi | cách | Có [cách] nào hay hơn không?
+
+@ ko-topik2 | 문제 | 회사·공부
+ex | 컴퓨터에 [문제]가 생겼어요.
+en | problem | There's a [problem] with my computer.
+ja | 問題 | パソコンに[問題]が起きました。
+zh | 问题，毛病 | 电脑出[问题]了。
+es | problema | Ha surgido un [problema] con el ordenador.
+id | masalah | Komputer saya ada [masalah].
+vi | vấn đề | Máy tính bị [trục trặc] rồi.
+
+@ ko-topik2 | 해결 | 회사·공부
+ex | [해결] 방법을 같이 찾아봐요.
+en | solution, resolution | Let's look for a [solution] together.
+ja | 解決 | 一緒に[解決]方法を探しましょう。
+zh | 解决 | 我们一起找[解决]办法吧。
+es | solución | Busquemos juntos una [solución].
+id | penyelesaian | Mari cari cara [penyelesaian]nya bersama.
+vi | sự giải quyết | Mình cùng tìm cách [giải quyết] nhé.
+
+@ ko-topik2 | 상황 | 회사·공부
+ex | 지금 [상황]을 설명해 주세요.
+en | situation | Please explain the current [situation].
+ja | 状況 | 今の[状況]を説明してください。
+zh | 情况 | 请说明一下现在的[情况]。
+es | situación | Explíqueme la [situación] actual.
+id | situasi | Tolong jelaskan [situasi]nya sekarang.
+vi | tình hình | Hãy giải thích [tình hình] hiện tại.
+
+@ ko-topik2 | 관계 | 사람
+ex | 동료들과 [관계]가 좋아요.
+en | relationship | I have a good [relationship] with my coworkers.
+ja | 関係 | 同僚との[関係]は良好です。
+zh | 关系 | 我和同事们[关系]很好。
+es | relación | Tengo buena [relación] con mis compañeros.
+id | hubungan | [Hubungan] saya dengan rekan kerja baik.
+vi | mối quan hệ | [Quan hệ] của mình với đồng nghiệp rất tốt.
+
+@ ko-topik2 | 성격 | 사람
+ex | 제 친구는 [성격]이 밝아요.
+en | personality | My friend has a cheerful [personality].
+ja | 性格 | 私の友達は[性格]が明るいです。
+zh | 性格 | 我朋友[性格]很开朗。
+es | carácter | Mi amigo tiene un [carácter] alegre.
+id | sifat, watak | Teman saya [sifat]nya ceria.
+vi | tính cách | Bạn mình [tính] vui vẻ.
+
+@ ko-topik2 | 습관 | 건강
+ex | 일찍 일어나는 [습관]을 들였어요.
+en | habit | I built a [habit] of getting up early.
+ja | 習慣 | 早起きの[習慣]をつけました。
+zh | 习惯 | 我养成了早起的[习惯]。
+es | hábito | He adquirido el [hábito] de madrugar.
+id | kebiasaan | Saya membentuk [kebiasaan] bangun pagi.
+vi | thói quen | Mình đã tạo [thói quen] dậy sớm.
+
+@ ko-topik2 | 태도 | 감정·생각
+ex | 그 직원은 [태도]가 좋아요.
+en | attitude | That employee has a good [attitude].
+ja | 態度 | あの社員は[態度]がいいです。
+zh | 态度 | 那个职员[态度]很好。
+es | actitud | Ese empleado tiene buena [actitud].
+id | sikap | [Sikap] karyawan itu baik.
+vi | thái độ | Nhân viên đó [thái độ] tốt.
+
+@ ko-topik2 | 능력 | 회사·공부
+ex | 그는 일하는 [능력]이 뛰어나요.
+en | ability | He has outstanding work [ability].
+ja | 能力 | 彼は仕事の[能力]が高いです。
+zh | 能力 | 他的工作[能力]很强。
+es | capacidad | Él tiene una gran [capacidad] de trabajo.
+id | kemampuan | [Kemampuan] kerjanya hebat.
+vi | năng lực | [Năng lực] làm việc của anh ấy rất giỏi.
+
+@ ko-topik2 | 노력 | 회사·공부
+ex | [노력]한 만큼 결과가 나왔어요.
+en | effort | The result matched my [effort].
+ja | 努力 | [努力]した分の結果が出ました。
+zh | 努力 | 结果没有辜负我的[努力]。
+es | esfuerzo | El resultado fue fruto del [esfuerzo].
+id | usaha | Hasilnya sepadan dengan [usaha].
+vi | nỗ lực | Kết quả xứng với sự [nỗ lực].
+
+@ ko-topik2 | 목표 | 회사·공부
+ex | 올해 [목표]를 세웠어요.
+en | goal, target | I set my [goals] for this year.
+ja | 目標 | 今年の[目標]を立てました。
+zh | 目标 | 我定了今年的[目标]。
+es | objetivo, meta | Me he fijado las [metas] de este año.
+id | target | Saya sudah menetapkan [target] tahun ini.
+vi | mục tiêu | Mình đã đặt [mục tiêu] năm nay.
+
+@ ko-topik2 | 성공 | 회사·공부
+ex | 새 가게가 [성공]을 거뒀어요.
+en | success | The new shop was a [success].
+ja | 成功 | 新しい店は[成功]を収めました。
+zh | 成功 | 新店取得了[成功]。
+es | éxito | La nueva tienda ha sido un [éxito].
+id | kesuksesan | Toko baru itu meraih [kesuksesan].
+vi | thành công | Cửa hàng mới đã [thành công].
+
+@ ko-topik2 | 실패 | 회사·공부
+ex | [실패]를 두려워하지 마세요.
+en | failure | Don't be afraid of [failure].
+ja | 失敗 | [失敗]を恐れないでください。
+zh | 失败 | 不要害怕[失败]。
+es | fracaso | No tengas miedo al [fracaso].
+id | kegagalan | Jangan takut [kegagalan].
+vi | thất bại | Đừng sợ [thất bại].
+
+@ ko-topik2 | 선택 | 자주 쓰는 표현
+ex | 어려운 [선택]이었어요.
+en | choice | It was a tough [choice].
+ja | 選択 | 難しい[選択]でした。
+zh | 选择 | 那是个艰难的[选择]。
+es | elección, decisión | Fue una [elección] difícil.
+id | pilihan | Itu [pilihan] yang sulit.
+vi | lựa chọn | Đó là một [lựa chọn] khó.
+
+@ ko-topik2 | 결정 | 회사·공부
+ex | 아직 [결정]을 못 했어요.
+en | decision | I haven't made a [decision] yet.
+ja | 決定、決断 | まだ[決断]できていません。
+zh | 决定 | 我还没做[决定]。
+es | decisión | Aún no he tomado una [decisión].
+id | keputusan | Saya belum membuat [keputusan].
+vi | quyết định | Mình chưa đưa ra [quyết định].
+
+@ ko-topik2 | 준비 | 회사·공부
+ex | 발표 [준비]를 하고 있어요.
+en | preparation | I'm doing [preparation] for my presentation.
+ja | 準備 | 発表の[準備]をしています。
+zh | 准备 | 我在做发表的[准备]。
+es | preparación | Estoy con la [preparación] de la presentación.
+id | persiapan | Saya sedang melakukan [persiapan] presentasi.
+vi | sự chuẩn bị | Mình đang [chuẩn bị] thuyết trình.
+
+@ ko-topik2 | 참여 | 회사·공부
+ex | 여러분의 [참여]를 기다려요.
+en | participation | We look forward to your [participation].
+ja | 参加 | 皆さんの[参加]をお待ちしています。
+zh | 参与 | 期待大家的[参与]。
+es | participación | Esperamos vuestra [participación].
+id | partisipasi | Kami menantikan [partisipasi] Anda.
+vi | sự tham gia | Rất mong các bạn [tham gia].
+
+@ ko-topik2 | 신청 | 회사·공부
+ex | 온라인으로 [신청]을 했어요.
+en | application, sign-up | I submitted my [application] online.
+ja | 申し込み | オンラインで[申し込み]をしました。
+zh | 申请，报名 | 我在网上[报名]了。
+es | solicitud, inscripción | Hice la [inscripción] en línea.
+id | pendaftaran | Saya sudah [mendaftar] online.
+vi | sự đăng ký | Mình đã [đăng ký] trên mạng.

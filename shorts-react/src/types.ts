@@ -90,7 +90,7 @@ export interface AppState {
   sfx: boolean;
   /** 무료 새 단어 사용량 (lib/vocab.ts freeLeft) */
   vocabFree: { n: number };
-  vocabRun: { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[]; knewIt?: number[]; newly?: number[] };
+  vocabRun: { code: string; ids: number[]; done: number[]; miss: number[]; knew: number[]; knewIt?: number[]; newly?: number[]; /** ids의 단어들. 단어가 늘어 번호가 밀려도 이어서 하게 (lib/vocab.ts restoreRun) */ words?: string[] };
   /** 문장 묶음 공부를 멈춘 곳: 다음에 할 카드와 지금까지 한 문장 수. id가 ''이면 없음 */
   studyAt: { id: string; n: number };
   /** 마지막에 본 문단과 다 들은 문단들 (lib/paraOrder.ts paraKey) */

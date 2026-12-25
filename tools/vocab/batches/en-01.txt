@@ -1,0 +1,224 @@
+@ en | appointment | 일상·약속
+ex | I have a doctor's [appointment] at three.
+ko | 약속, 예약 | 세 시에 병원 [예약]이 있어요.
+ja | 予約 | 3時に病院の[予約]があります。
+zh | 预约 | 我三点有个医生[预约]。
+es | cita | Tengo [cita] con el médico a las tres.
+id | janji temu | Saya punya [janji temu] dengan dokter jam tiga.
+vi | cuộc hẹn, lịch hẹn | Mình có [lịch hẹn] bác sĩ lúc ba giờ.
+
+@ en | available | 일상·약속
+ex | Are you [available] on Friday?
+ko | 시간이 되는, 이용 가능한 | 금요일에 [시간 돼요]?
+ja | 都合がつく, 利用できる | 金曜日は[都合がつきます]か。
+zh | 有空, 可用的 | 你周五[有空]吗？
+es | disponible | ¿Estás [disponible] el viernes?
+id | ada waktu, tersedia | Apakah kamu [ada waktu] hari Jumat?
+vi | rảnh, có sẵn | Thứ Sáu bạn [rảnh không]?
+
+@ en | borrow | 일상·약속
+ex | Can I [borrow] your charger?
+ko | 빌리다 | 충전기 좀 [빌려도] 돼요?
+ja | 借りる | 充電器を[借りて]もいいですか。
+zh | 借入, 借用 | 我能[借]一下你的充电器吗？
+es | pedir prestado | ¿Me [prestas] tu cargador?
+id | meminjam | Boleh aku [pinjam] pengisi dayamu?
+vi | mượn | Cho mình [mượn] cục sạc được không?
+
+@ en | lend | 일상·약속
+ex | Could you [lend] me a pen?
+ko | 빌려주다 | 펜 좀 [빌려]주시겠어요?
+ja | 貸す | ペンを[貸して]くれませんか。
+zh | 借给 | 能[借]我一支笔吗？
+es | prestar | ¿Me podrías [prestar] un bolígrafo?
+id | meminjamkan | Bisakah kamu [meminjamkan] aku pulpen?
+vi | cho mượn | [Cho] mình mượn cây bút được không?
+
+@ en | receipt | 쇼핑·돈
+ex | Do you need a [receipt]?
+ko | 영수증 | [영수증] 필요하세요?
+ja | レシート, 領収書 | [レシート]はご利用ですか。
+zh | 收据, 小票 | 您需要[小票]吗？
+es | recibo | ¿Necesita el [recibo]?
+id | struk | Apakah perlu [struk]?
+vi | biên lai | Quý khách cần [biên lai] không?
+
+@ en | refund | 쇼핑·돈
+ex | I'd like a [refund], please.
+ko | 환불 | [환불]해 주세요.
+ja | 返金 | [返金]してほしいのですが。
+zh | 退款 | 我想[退款]。
+es | reembolso | Quisiera un [reembolso], por favor.
+id | pengembalian uang | Saya minta [pengembalian uang].
+vi | hoàn tiền | Cho tôi [hoàn tiền] ạ.
+
+@ en | exchange | 쇼핑·돈
+ex | Can I [exchange] this for a bigger size?
+ko | 교환하다 | 더 큰 사이즈로 [교환]할 수 있나요?
+ja | 交換する | もっと大きいサイズに[交換]できますか。
+zh | 换货, 更换 | 我能[换]一个大一号的吗？
+es | cambiar (un producto) | ¿Puedo [cambiarlo] por una talla más grande?
+id | menukar | Bisa saya [tukar] dengan ukuran lebih besar?
+vi | đổi hàng | Tôi [đổi] sang cỡ lớn hơn được không?
+
+@ en | reservation | 일상·약속
+ex | I made a [reservation] for two.
+ko | 예약 | 두 명 [예약]했어요.
+ja | 予約(席・宿) | 二人で[予約]しました。
+zh | 预订 | 我[订]了两个人的位子。
+es | reserva | Hice una [reserva] para dos.
+id | reservasi | Saya sudah membuat [reservasi] untuk dua orang.
+vi | đặt chỗ | Tôi đã [đặt chỗ] cho hai người.
+
+@ en | deadline | 일상·약속
+ex | The [deadline] is next Monday.
+ko | 마감일 | [마감일]은 다음 주 월요일이에요.
+ja | 締め切り | [締め切り]は来週の月曜日です。
+zh | 截止日期 | [截止日期]是下周一。
+es | fecha límite | La [fecha límite] es el próximo lunes.
+id | tenggat waktu | [Tenggat waktunya] Senin depan.
+vi | hạn chót | [Hạn chót] là thứ Hai tuần sau.
+
+@ en | schedule | 일상·약속
+ex | My [schedule] is full today.
+ko | 일정 | 오늘은 [일정]이 꽉 찼어요.
+ja | 予定, スケジュール | 今日は[予定]がいっぱいです。
+zh | 日程 | 我今天的[日程]排满了。
+es | agenda, horario | Hoy tengo la [agenda] llena.
+id | jadwal | [Jadwalku] hari ini penuh.
+vi | lịch trình | Hôm nay [lịch] kín rồi.
+
+@ en | postpone | 일상·약속
+ex | We had to [postpone] the meeting.
+ko | 연기하다 | 회의를 [연기]해야 했어요.
+ja | 延期する | 会議を[延期]しなければなりませんでした。
+zh | 推迟 | 我们不得不[推迟]会议。
+es | aplazar | Tuvimos que [aplazar] la reunión.
+id | menunda | Kami terpaksa [menunda] rapat.
+vi | hoãn lại | Chúng tôi đã phải [hoãn] cuộc họp.
+
+@ en | cancel | 일상·약속
+ex | I need to [cancel] my order.
+ko | 취소하다 | 주문을 [취소]해야 해요.
+ja | 取り消す, キャンセルする | 注文を[キャンセル]しないといけません。
+zh | 取消 | 我需要[取消]订单。
+es | cancelar | Necesito [cancelar] mi pedido.
+id | membatalkan | Saya perlu [membatalkan] pesanan.
+vi | hủy | Tôi cần [hủy] đơn hàng.
+
+@ en | confirm | 일상·약속
+ex | Please [confirm] your email address.
+ko | 확인하다 | 이메일 주소를 [확인]해 주세요.
+ja | 確認する | メールアドレスをご[確認]ください。
+zh | 确认 | 请[确认]您的邮箱地址。
+es | confirmar | Por favor, [confirme] su correo electrónico.
+id | mengonfirmasi | Mohon [konfirmasi] alamat email Anda.
+vi | xác nhận | Vui lòng [xác nhận] địa chỉ email.
+
+@ en | recommend | 감정·생각
+ex | What do you [recommend]?
+ko | 추천하다 | 뭘 [추천]하세요?
+ja | おすすめする | [おすすめ]は何ですか。
+zh | 推荐 | 你[推荐]什么？
+es | recomendar | ¿Qué me [recomiendas]?
+id | merekomendasikan | Apa yang Anda [rekomendasikan]?
+vi | gợi ý, giới thiệu | Bạn [gợi ý] món gì?
+
+@ en | prefer | 감정·생각
+ex | I [prefer] tea to coffee.
+ko | 더 좋아하다 | 저는 커피보다 차가 [더 좋아요].
+ja | 〜の方が好き | 私はコーヒーよりお茶の[方が好き]です。
+zh | 更喜欢 | 比起咖啡，我[更喜欢]茶。
+es | preferir | [Prefiero] el té al café.
+id | lebih suka | Saya [lebih suka] teh daripada kopi.
+vi | thích hơn | Mình [thích] trà hơn cà phê.
+
+@ en | decide | 감정·생각
+ex | I can't [decide] what to eat.
+ko | 결정하다 | 뭘 먹을지 못 [정하겠어요].
+ja | 決める | 何を食べるか[決められません]。
+zh | 决定 | 我[决定]不了吃什么。
+es | decidir | No puedo [decidir] qué comer.
+id | memutuskan | Saya tidak bisa [memutuskan] mau makan apa.
+vi | quyết định | Mình không [quyết] được ăn gì.
+
+@ en | suggest | 감정·생각
+ex | I [suggest] we leave early.
+ko | 제안하다 | 일찍 출발하자고 [제안]해요.
+ja | 提案する | 早めに出ることを[提案]します。
+zh | 建议 | 我[建议]早点出发。
+es | sugerir | [Sugiero] que salgamos temprano.
+id | menyarankan | Saya [menyarankan] kita berangkat lebih awal.
+vi | đề xuất | Mình [đề xuất] đi sớm.
+
+@ en | agree | 감정·생각
+ex | I totally [agree] with you.
+ko | 동의하다 | 당신 말에 완전히 [동의]해요.
+ja | 賛成する, 同意する | まったく[同意]します。
+zh | 同意 | 我完全[同意]你的看法。
+es | estar de acuerdo | Estoy totalmente [de acuerdo] contigo.
+id | setuju | Saya sangat [setuju] denganmu.
+vi | đồng ý | Mình hoàn toàn [đồng ý] với bạn.
+
+@ en | apologize | 감정·생각
+ex | I want to [apologize] for being late.
+ko | 사과하다 | 늦어서 [사과]드리고 싶어요.
+ja | 謝る | 遅れたことを[謝り]たいです。
+zh | 道歉 | 我想为迟到[道歉]。
+es | disculparse | Quiero [disculparme] por llegar tarde.
+id | meminta maaf | Saya ingin [meminta maaf] karena terlambat.
+vi | xin lỗi | Mình muốn [xin lỗi] vì đến trễ.
+
+@ en | complain | 감정·생각
+ex | He never [complains] about work.
+ko | 불평하다 | 그는 일 [불평]을 절대 안 해요.
+ja | 不満を言う | 彼は仕事の[不満を言い]ません。
+zh | 抱怨 | 他从不[抱怨]工作。
+es | quejarse | Él nunca [se queja] del trabajo.
+id | mengeluh | Dia tidak pernah [mengeluh] soal pekerjaan.
+vi | phàn nàn | Anh ấy không bao giờ [phàn nàn] về công việc.
+
+@ en | improve | 회사·공부
+ex | I want to [improve] my English.
+ko | 나아지다, 향상시키다 | 영어 실력을 [늘리고] 싶어요.
+ja | 上達させる, 向上する | 英語を[上達させ]たいです。
+zh | 提高, 改善 | 我想[提高]英语水平。
+es | mejorar | Quiero [mejorar] mi inglés.
+id | meningkatkan | Saya ingin [meningkatkan] bahasa Inggris saya.
+vi | cải thiện, tiến bộ | Mình muốn [cải thiện] tiếng Anh.
+
+@ en | practice | 회사·공부
+ex | I [practice] speaking every day.
+ko | 연습하다 | 매일 말하기를 [연습]해요.
+ja | 練習する | 毎日話す[練習をして]います。
+zh | 练习 | 我每天[练习]口语。
+es | practicar | [Practico] la conversación todos los días.
+id | berlatih | Saya [berlatih] berbicara setiap hari.
+vi | luyện tập | Mình [luyện] nói mỗi ngày.
+
+@ en | remember | 일상·약속
+ex | I can't [remember] her name.
+ko | 기억하다 | 그녀 이름이 [기억나]지 않아요.
+ja | 覚えている, 思い出す | 彼女の名前が[思い出せ]ません。
+zh | 记得, 想起 | 我想不[起]她的名字了。
+es | recordar | No puedo [recordar] su nombre.
+id | mengingat | Saya tidak bisa [mengingat] namanya.
+vi | nhớ | Mình không [nhớ] nổi tên cô ấy.
+
+@ en | forget | 일상·약속
+ex | Don't [forget] your passport.
+ko | 잊다 | 여권 [잊지] 마세요.
+ja | 忘れる | パスポートを[忘れ]ないでください。
+zh | 忘记 | 别[忘了]带护照。
+es | olvidar | No [olvides] tu pasaporte.
+id | lupa | Jangan [lupa] paspormu.
+vi | quên | Đừng [quên] hộ chiếu.
+
+@ en | remind | 일상·약속
+ex | [Remind] me to call mom.
+ko | 상기시키다 | 엄마한테 전화하라고 [알려 주세요].
+ja | 思い出させる | 母に電話するように[リマインドして]ください。
+zh | 提醒 | [提醒]我给妈妈打电话。
+es | recordarle a alguien | [Recuérdame] llamar a mamá.
+id | mengingatkan | [Ingatkan] saya untuk menelepon ibu.
+vi | nhắc nhở | [Nhắc] mình gọi cho mẹ nhé.

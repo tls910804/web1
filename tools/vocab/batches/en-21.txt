@@ -1,0 +1,224 @@
+@ en-toefl | tribe | 사람
+ex | The [tribe] shares its food equally.
+ko | 부족(사람 집단) | 그 [부족]은 음식을 똑같이 나눠요.
+ja | 部族 | その[部族]は食べ物を平等に分けます。
+zh | 部落 | 这个[部落]平均分配食物。
+es | tribu | La [tribu] reparte la comida por igual.
+id | suku | [Suku] itu membagi makanan secara merata.
+vi | bộ lạc | [Bộ lạc] chia đều thức ăn.
+
+@ en-toefl | ancestor | 사람
+ex | Our [ancestors] used stone tools.
+ko | 조상 | 우리 [조상]은 돌 도구를 썼어요.
+ja | 祖先 | 私たちの[祖先]は石の道具を使っていました。
+zh | 祖先 | 我们的[祖先]使用石器。
+es | antepasado | Nuestros [antepasados] usaban herramientas de piedra.
+id | leluhur | [Leluhur] kita memakai perkakas batu.
+vi | tổ tiên | [Tổ tiên] ta dùng công cụ bằng đá.
+
+@ en-toefl | descendant | 사람
+ex | She is a [descendant] of a famous painter.
+ko | 후손 | 그녀는 유명한 화가의 [후손]이에요.
+ja | 子孫 | 彼女は有名な画家の[子孫]です。
+zh | 后代, 后裔 | 她是一位著名画家的[后代]。
+es | descendiente | Ella es [descendiente] de un pintor famoso.
+id | keturunan | Dia [keturunan] seorang pelukis terkenal.
+vi | hậu duệ | Cô ấy là [hậu duệ] của một họa sĩ nổi tiếng.
+
+@ en-toefl | empire | 회사·공부
+ex | The [empire] built long stone roads.
+ko | 제국 | 그 [제국]은 긴 돌길을 만들었어요.
+ja | 帝国 | その[帝国]は長い石の道を造りました。
+zh | 帝国 | 这个[帝国]修建了长长的石路。
+es | imperio | El [imperio] construyó largos caminos de piedra.
+id | kekaisaran | [Kekaisaran] itu membangun jalan batu yang panjang.
+vi | đế chế | [Đế chế] đó xây những con đường đá dài.
+
+@ en-toefl | dynasty | 회사·공부
+ex | The [dynasty] lasted for five hundred years.
+ko | 왕조 | 그 [왕조]는 500년 동안 이어졌어요.
+ja | 王朝 | その[王朝]は500年続きました。
+zh | 王朝 | 这个[王朝]延续了五百年。
+es | dinastía | La [dinastía] duró quinientos años.
+id | dinasti | [Dinasti] itu bertahan lima ratus tahun.
+vi | triều đại | [Triều đại] ấy kéo dài năm trăm năm.
+
+@ en-toefl | archaeologist | 사람
+ex | An [archaeologist] dug up the old pot.
+ko | 고고학자 | 한 [고고학자]가 그 옛 항아리를 파냈어요.
+ja | 考古学者 | [考古学者]がその古い壺を掘り出しました。
+zh | 考古学家 | 一位[考古学家]挖出了那只古罐。
+es | arqueólogo | Un [arqueólogo] desenterró la vasija antigua.
+id | arkeolog | Seorang [arkeolog] menggali periuk tua itu.
+vi | nhà khảo cổ | Một [nhà khảo cổ] đào được chiếc bình cổ.
+
+@ en-toefl | excavate | 회사·공부
+ex | They will [excavate] the site next year.
+ko | 발굴하다 | 내년에 그 터를 [발굴할] 거예요.
+ja | 発掘する | 来年その遺跡を[発掘します]。
+zh | 挖掘, 发掘 | 他们明年将[发掘]这处遗址。
+es | excavar | Van a [excavar] el yacimiento el año que viene.
+id | mengekskavasi | Mereka akan [mengekskavasi] situs itu tahun depan.
+vi | khai quật | Năm sau họ sẽ [khai quật] di chỉ.
+
+@ en-toefl | ruins | 장소
+ex | We walked through the [ruins] of a temple.
+ko | 유적, 폐허 | 우리는 사원 [유적]을 걸었어요.
+ja | 遺跡 | 寺院の[遺跡]を歩きました。
+zh | 废墟, 遗址 | 我们走过一座神庙的[遗址]。
+es | ruinas | Caminamos entre las [ruinas] de un templo.
+id | reruntuhan | Kami berjalan di [reruntuhan] sebuah kuil.
+vi | tàn tích | Chúng tôi đi giữa [tàn tích] một ngôi đền.
+
+@ en-toefl | preserve | 회사·공부
+ex | Cold weather helps [preserve] the old wood.
+ko | 보존하다 | 추운 날씨는 오래된 나무를 [보존하는] 데 도움이 돼요.
+ja | 保存する | 寒さは古い木材を[保存する]のに役立ちます。
+zh | 保存 | 寒冷天气有助于[保存]古木。
+es | conservar | El frío ayuda a [conservar] la madera antigua.
+id | mengawetkan | Cuaca dingin membantu [mengawetkan] kayu tua.
+vi | bảo tồn | Trời lạnh giúp [bảo tồn] gỗ cổ.
+
+@ en-toefl | sculpture | 취미·일
+ex | This [sculpture] is carved from marble.
+ko | 조각품 | 이 [조각품]은 대리석을 깎아 만들었어요.
+ja | 彫刻 | この[彫刻]は大理石でできています。
+zh | 雕塑 | 这座[雕塑]是用大理石雕成的。
+es | escultura | Esta [escultura] está tallada en mármol.
+id | patung | [Patung] ini dipahat dari marmer.
+vi | tác phẩm điêu khắc | [Tác phẩm điêu khắc] này tạc từ cẩm thạch.
+
+@ en-toefl | architecture | 장소
+ex | I love the [architecture] of this old library.
+ko | 건축 양식 | 저는 이 오래된 도서관의 [건축 양식]이 좋아요.
+ja | 建築(様式) | この古い図書館の[建築]が大好きです。
+zh | 建筑风格 | 我很喜欢这座老图书馆的[建筑风格]。
+es | arquitectura | Me encanta la [arquitectura] de esta vieja biblioteca.
+id | arsitektur | Saya suka [arsitektur] perpustakaan tua ini.
+vi | kiến trúc | Tôi thích [kiến trúc] của thư viện cổ này.
+
+@ en-toefl | literature | 취미·일
+ex | She studies English [literature].
+ko | 문학 | 그녀는 영[문학]을 공부해요.
+ja | 文学 | 彼女は英[文学]を勉強しています。
+zh | 文学 | 她学习英国[文学]。
+es | literatura | Ella estudia [literatura] inglesa.
+id | sastra | Dia belajar [sastra] Inggris.
+vi | văn học | Cô ấy học [văn học] Anh.
+
+@ en-toefl | poetry | 취미·일
+ex | He reads [poetry] before bed.
+ko | 시(운문) | 그는 자기 전에 [시]를 읽어요.
+ja | 詩 | 彼は寝る前に[詩]を読みます。
+zh | 诗歌 | 他睡前读[诗]。
+es | poesía | Lee [poesía] antes de dormir.
+id | puisi | Dia membaca [puisi] sebelum tidur.
+vi | thơ ca | Anh ấy đọc [thơ] trước khi ngủ.
+
+@ en-toefl | narrative | 회사·공부
+ex | The [narrative] moves between two families.
+ko | 이야기 전개, 서사 | [이야기]는 두 가족을 오가며 펼쳐져요.
+ja | 物語, 語り | [物語]は二つの家族の間を行き来します。
+zh | 叙事, 叙述 | 这段[叙事]在两个家庭之间切换。
+es | narración | La [narración] alterna entre dos familias.
+id | narasi | [Narasinya] berpindah antara dua keluarga.
+vi | lối kể chuyện | [Mạch truyện] chuyển qua lại giữa hai gia đình.
+
+@ en-toefl | author | 사람
+ex | The [author] wrote the book in one year.
+ko | 저자 | [저자]는 그 책을 1년 만에 썼어요.
+ja | 著者 | [著者]はその本を1年で書きました。
+zh | 作者 | [作者]用一年写完了这本书。
+es | autor | El [autor] escribió el libro en un año.
+id | pengarang | [Pengarang] menulis buku itu dalam setahun.
+vi | tác giả | [Tác giả] viết cuốn sách trong một năm.
+
+@ en-toefl | philosophy | 감정·생각
+ex | I am taking a [philosophy] class.
+ko | 철학 | 저는 [철학] 수업을 듣고 있어요.
+ja | 哲学 | [哲学]の授業を取っています。
+zh | 哲学 | 我在上一门[哲学]课。
+es | filosofía | Estoy haciendo un curso de [filosofía].
+id | filsafat | Saya mengambil mata kuliah [filsafat].
+vi | triết học | Tôi đang học lớp [triết học].
+
+@ en-toefl | psychology | 감정·생각
+ex | [Psychology] studies how people think.
+ko | 심리학 | [심리학]은 사람이 어떻게 생각하는지 연구해요.
+ja | 心理学 | [心理学]は人の考え方を研究します。
+zh | 心理学 | [心理学]研究人们如何思考。
+es | psicología | La [psicología] estudia cómo piensa la gente.
+id | psikologi | [Psikologi] mempelajari cara orang berpikir.
+vi | tâm lý học | [Tâm lý học] nghiên cứu cách con người suy nghĩ.
+
+@ en-toefl | sociology | 사람
+ex | [Sociology] looks at how groups behave.
+ko | 사회학 | [사회학]은 집단이 어떻게 행동하는지 살펴요.
+ja | 社会学 | [社会学]は集団の行動を研究します。
+zh | 社会学 | [社会学]研究群体的行为。
+es | sociología | La [sociología] observa cómo actúan los grupos.
+id | sosiologi | [Sosiologi] melihat perilaku kelompok.
+vi | xã hội học | [Xã hội học] xem xét hành vi của các nhóm.
+
+@ en-toefl | anthropology | 사람
+ex | [Anthropology] is the study of human cultures.
+ko | 인류학 | [인류학]은 인간의 문화를 연구해요.
+ja | 人類学 | [人類学]は人間の文化を研究する学問です。
+zh | 人类学 | [人类学]是研究人类文化的学科。
+es | antropología | La [antropología] estudia las culturas humanas.
+id | antropologi | [Antropologi] adalah studi budaya manusia.
+vi | nhân học | [Nhân học] là ngành nghiên cứu văn hóa loài người.
+
+@ en-toefl | economics | 쇼핑·돈
+ex | He majored in [economics].
+ko | 경제학 | 그는 [경제학]을 전공했어요.
+ja | 経済学 | 彼は[経済学]を専攻しました。
+zh | 经济学 | 他主修[经济学]。
+es | economía | Se especializó en [economía].
+id | ilmu ekonomi | Dia mengambil jurusan [ilmu ekonomi].
+vi | kinh tế học | Anh ấy học chuyên ngành [kinh tế học].
+
+@ en-toefl | geology | 회사·공부
+ex | [Geology] explains how mountains form.
+ko | 지질학 | [지질학]은 산이 어떻게 생기는지 설명해요.
+ja | 地質学 | [地質学]は山のでき方を説明します。
+zh | 地质学 | [地质学]解释山脉如何形成。
+es | geología | La [geología] explica cómo se forman las montañas.
+id | geologi | [Geologi] menjelaskan cara gunung terbentuk.
+vi | địa chất học | [Địa chất học] giải thích núi hình thành ra sao.
+
+@ en-toefl | biology | 회사·공부
+ex | My favorite subject is [biology].
+ko | 생물학 | 제가 가장 좋아하는 과목은 [생물학]이에요.
+ja | 生物学 | 一番好きな科目は[生物学]です。
+zh | 生物学 | 我最喜欢的科目是[生物]。
+es | biología | Mi asignatura favorita es [biología].
+id | biologi | Mata pelajaran favorit saya [biologi].
+vi | sinh học | Môn tôi thích nhất là [sinh học].
+
+@ en-toefl | chemistry | 회사·공부
+ex | We wear goggles in [chemistry] class.
+ko | 화학 | [화학] 시간에는 보안경을 써요.
+ja | 化学 | [化学]の授業ではゴーグルをつけます。
+zh | 化学 | 上[化学]课时我们戴护目镜。
+es | química | En clase de [química] usamos gafas protectoras.
+id | kimia | Kami memakai kacamata pelindung di kelas [kimia].
+vi | hóa học | Trong giờ [hóa] chúng tôi đeo kính bảo hộ.
+
+@ en-toefl | physics | 회사·공부
+ex | [Physics] uses a lot of math.
+ko | 물리학 | [물리학]에는 수학이 많이 쓰여요.
+ja | 物理学 | [物理学]では数学をたくさん使います。
+zh | 物理学 | [物理]用到很多数学。
+es | física | La [física] usa muchas matemáticas.
+id | fisika | [Fisika] banyak memakai matematika.
+vi | vật lý | [Vật lý] dùng nhiều toán.
+
+@ en-toefl | curriculum | 회사·공부
+ex | Music is part of the school [curriculum].
+ko | 교육 과정 | 음악은 학교 [교육 과정]에 들어 있어요.
+ja | カリキュラム, 教育課程 | 音楽は学校の[カリキュラム]の一部です。
+zh | 课程设置 | 音乐是学校[课程]的一部分。
+es | plan de estudios | La música está en el [plan de estudios].
+id | kurikulum | Musik bagian dari [kurikulum] sekolah.
+vi | chương trình học | Âm nhạc nằm trong [chương trình học] của trường.

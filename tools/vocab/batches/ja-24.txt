@@ -1,0 +1,224 @@
+@ ja-n3 | 役割 | 회사·공부
+ex | 会議で司会の[役割]をしました。
+en | role | I played the [role] of chair at the meeting.
+ko | 역할 | 회의에서 사회자 [역할]을 했어요.
+zh | 角色 | 会上我担任主持的[角色]。
+es | papel, función | Hice el [papel] de moderador en la reunión.
+id | peran | Saya mengambil [peran] moderator di rapat.
+vi | vai trò | Mình giữ [vai trò] chủ trì cuộc họp.
+
+@ ja-n3 | 許す | 감정·생각
+ex | 友だちの失敗を[許し]ました。
+en | to forgive, allow | I [forgave] my friend's mistake.
+ko | 용서하다, 허락하다 | 친구의 실수를 [용서했어요].
+zh | 原谅 | 我[原谅]了朋友的过失。
+es | perdonar | [Perdoné] el error de mi amigo.
+id | memaafkan | Saya [memaafkan] kesalahan teman.
+vi | tha thứ | Mình đã [tha thứ] lỗi của bạn.
+
+@ ja-n3 | 要求 | 회사·공부
+ex | 客の[要求]に応えるのは大変です。
+en | demand, request | Meeting customer [demands] is tough.
+ko | 요구 | 손님의 [요구]에 맞추기는 힘들어요.
+zh | 要求 | 满足客人的[要求]很不容易。
+es | exigencia | Atender las [exigencias] de los clientes es duro.
+id | permintaan, tuntutan | Memenuhi [permintaan] pelanggan itu berat.
+vi | yêu cầu | Đáp ứng [yêu cầu] của khách thật vất vả.
+
+@ ja-n3 | 様子 | 일상·약속
+ex | 赤ちゃんの[様子]を見てきます。
+en | how things are, state | I'll go see how the baby is [doing].
+ko | 모습, 형편 | 아기가 [어떤지] 보고 올게요.
+zh | 情形, 样子 | 我去看看宝宝的[情况]。
+es | cómo está, situación | Voy a ver [cómo está] el bebé.
+id | keadaan (terlihat) | Saya lihat [keadaan] bayinya dulu.
+vi | tình hình, dáng vẻ | Mình đi xem em bé [thế nào].
+
+@ ja-n3 | 喜び | 감정·생각
+ex | 合格の[喜び]を家族に伝えました。
+en | joy | I shared the [joy] of passing with my family.
+ko | 기쁨 | 합격의 [기쁨]을 가족에게 전했어요.
+zh | 喜悦 | 我把考上的[喜悦]告诉了家人。
+es | alegría | Compartí con mi familia la [alegría] del aprobado.
+id | kegembiraan | Saya berbagi [kegembiraan] kelulusan dengan keluarga.
+vi | niềm vui | Mình báo [niềm vui] thi đậu cho gia đình.
+
+@ ja-n3 | 流行 | 쇼핑·돈
+ex | この服は今[流行]しています。
+en | trend, fashion | These clothes are in [fashion] now.
+ko | 유행 | 이 옷은 지금 [유행]이에요.
+zh | 流行 | 这种衣服现在很[流行]。
+es | moda, tendencia | Esta ropa está de [moda].
+id | tren | Baju ini sedang jadi [tren].
+vi | thịnh hành | Kiểu áo này đang [thịnh hành].
+
+@ ja-n3 | 理解 | 회사·공부
+ex | この説明は[理解]しやすいです。
+en | comprehension | This explanation is easy to [understand].
+ko | 이해 | 이 설명은 [이해]하기 쉬워요.
+zh | 理解 | 这个说明很容易[理解]。
+es | comprensión | Esta explicación es fácil de [comprender].
+id | pemahaman | Penjelasan ini mudah [dipahami].
+vi | sự thấu hiểu | Lời giải thích này dễ [hiểu].
+
+@ ja-n3 | 列 | 쇼핑·돈
+ex | 店の前に長い[列]ができています。
+en | line, queue | There's a long [line] outside the shop.
+ko | 줄 (대기) | 가게 앞에 긴 [줄]이 생겼어요.
+zh | 队伍 | 店门口排起了长[队]。
+es | cola, fila | Hay una [cola] larga delante de la tienda.
+id | antrean | Ada [antrean] panjang di depan toko.
+vi | hàng người | Trước tiệm có [hàng] dài.
+
+@ ja-n3 | 現れる | 감정·생각
+ex | 雲の間から月が[現れ]ました。
+en | to appear | The moon [appeared] from between the clouds.
+ko | 나타나다 | 구름 사이로 달이 [나타났어요].
+zh | 出现 | 月亮从云缝里[露出来]了。
+es | asomar, surgir | La luna [asomó] entre las nubes.
+id | muncul | Bulan [muncul] dari balik awan.
+vi | xuất hiện | Trăng [hiện ra] giữa đám mây.
+
+@ ja-n3 | 失う | 감정·생각
+ex | 彼は突然仕事を[失い]ました。
+en | to lose (something important) | He suddenly [lost] his job.
+ko | 잃다 | 그는 갑자기 일자리를 [잃었어요].
+zh | 失去 | 他突然[丢]了工作。
+es | quedarse sin | De repente [se quedó sin] trabajo.
+id | kehilangan (pekerjaan) | Dia tiba-tiba [kehilangan] pekerjaan.
+vi | mất đi | Anh ấy đột nhiên [mất] việc.
+
+@ ja-n3 | 恐れる | 감정·생각
+ex | 失敗を[恐れ]ないでください。
+en | to fear | Don't [fear] failure.
+ko | 두려워하다 | 실패를 [두려워하지] 마세요.
+zh | 害怕 | 不要[害怕]失败。
+es | temer | No [temas] al fracaso.
+id | takut | Jangan [takut] gagal.
+vi | sợ hãi | Đừng [sợ] thất bại.
+
+@ ja-n3 | 重ねる | 일상·약속
+ex | 皿を[重ね]て片づけます。
+en | to stack | I [stack] the plates and clear them away.
+ko | 포개다, 겹치다 | 접시를 [포개서] 치워요.
+zh | 叠放 | 我把盘子[摞]起来收拾。
+es | apilar | [Apilo] los platos para recogerlos.
+id | menumpuk | Saya [menumpuk] piring lalu membereskannya.
+vi | xếp chồng | Mình [chồng] đĩa lại rồi dọn.
+
+@ ja-n3 | 数える | 회사·공부
+ex | 参加者の人数を[数え]てください。
+en | to count | Please [count] the participants.
+ko | 세다 | 참가자 수를 [세어] 주세요.
+zh | 数, 清点 | 请[数]一下参加人数。
+es | contar | [Cuente] a los participantes.
+id | menghitung | Tolong [hitung] jumlah peserta.
+vi | đếm | Bạn [đếm] số người tham gia nhé.
+
+@ ja-n3 | 限る | 건강
+ex | 疲れた時は寝るに[限り]ます。
+en | to be best, limit | When you're tired, sleep is [best].
+ko | ~가 제일이다, 한정하다 | 피곤할 땐 자는 게 [제일이에요].
+zh | 最好, 限于 | 累的时候[最好]睡觉。
+es | ser lo mejor, limitar | Cuando estás cansado, [lo mejor] es dormir.
+id | paling baik | Saat lelah, tidur itu [paling baik].
+vi | là tốt nhất | Lúc mệt thì ngủ [là nhất].
+
+@ ja-n3 | 暮らす | 일상·약속
+ex | 祖父母は田舎で[暮らし]ています。
+en | to live (a life) | My grandparents [live] in the countryside.
+ko | 지내다, 생활하다 | 조부모님은 시골에서 [지내세요].
+zh | 过日子, 生活 | 爷爷奶奶在乡下[生活]。
+es | llevar una vida | Mis abuelos [viven] tranquilos en el campo.
+id | hidup, menetap | Kakek nenek [hidup] di desa.
+vi | sinh sống | Ông bà mình [sinh sống] ở quê.
+
+@ ja-n3 | 加える | 음식
+ex | 最後に塩を少し[加え]ます。
+en | to add | Finally, [add] a little salt.
+ko | 더하다, 넣다 | 마지막에 소금을 조금 [더해요].
+zh | 加入 | 最后[加]一点盐。
+es | añadir | Al final [añade] un poco de sal.
+id | menambahkan | Terakhir, [tambahkan] sedikit garam.
+vi | thêm vào | Cuối cùng [thêm] chút muối.
+
+@ ja-n3 | 超える | 날씨·건강
+ex | 気温が三十五度を[超え]ました。
+en | to exceed | The temperature [went over] 35 degrees.
+ko | 넘다, 초과하다 | 기온이 35도를 [넘었어요].
+zh | 超过 | 气温[超过]了三十五度。
+es | superar | La temperatura [superó] los 35 grados.
+id | melebihi | Suhu [melebihi] 35 derajat.
+vi | vượt quá | Nhiệt độ đã [vượt] 35 độ.
+
+@ ja-n3 | 従う | 회사·공부
+ex | 係の人の指示に[従っ]てください。
+en | to follow, obey | Please [follow] the staff's instructions.
+ko | 따르다 | 담당자의 안내에 [따라] 주세요.
+zh | 服从, 听从 | 请[听从]工作人员的指挥。
+es | obedecer, seguir | [Siga] las indicaciones del personal.
+id | mengikuti, menaati | Harap [ikuti] arahan petugas.
+vi | làm theo | Xin [làm theo] hướng dẫn của nhân viên.
+
+@ ja-n3 | 救う | 건강
+ex | 医者が多くの命を[救い]ました。
+en | to save, rescue | The doctor [saved] many lives.
+ko | 구하다, 살리다 | 의사가 많은 생명을 [구했어요].
+zh | 拯救 | 医生[救]了很多人的命。
+es | salvar | El médico [salvó] muchas vidas.
+id | menyelamatkan | Dokter itu [menyelamatkan] banyak nyawa.
+vi | cứu | Bác sĩ đã [cứu] nhiều mạng người.
+
+@ ja-n3 | 助ける | 일상·약속
+ex | 川に落ちた犬を[助け]ました。
+en | to help out | I [rescued] a dog that fell into the river.
+ko | 도와주다, 구조하다 | 강에 빠진 개를 [구해 줬어요].
+zh | 帮助, 救助 | 我[搭救]了掉进河里的狗。
+es | socorrer | [Socorrí] a un perro caído al río.
+id | menolong | Saya [menolong] anjing yang jatuh ke sungai.
+vi | giúp đỡ | Mình đã [cứu] con chó rơi xuống sông.
+
+@ ja-n3 | 戦う | 건강
+ex | 彼は長い間病気と[戦い]ました。
+en | to fight | He [fought] the illness for a long time.
+ko | 싸우다, 맞서다 | 그는 오랫동안 병과 [싸웠어요].
+zh | 战斗, 抗争 | 他和病魔[抗争]了很久。
+es | luchar | [Luchó] mucho tiempo contra la enfermedad.
+id | berjuang melawan | Dia lama [berjuang melawan] penyakit.
+vi | chiến đấu | Ông ấy đã [chiến đấu] với bệnh tật rất lâu.
+
+@ ja-n3 | 伝える | 일상·약속
+ex | 母によろしく[伝え]てください。
+en | to convey, tell | Please [tell] your mother I said hello.
+ko | 전하다 | 어머니께 안부 [전해] 주세요.
+zh | 转达 | 请向你妈妈[转达]问候。
+es | transmitir | [Transmítele] saludos a tu madre.
+id | menyampaikan | Tolong [sampaikan] salam untuk ibu Anda.
+vi | chuyển lời | Bạn [chuyển lời] hỏi thăm mẹ nhé.
+
+@ ja-n3 | 努める | 회사·공부
+ex | サービスの向上に[努め]ています。
+en | to strive | We [strive] to improve our service.
+ko | 힘쓰다 | 서비스 향상에 [힘쓰고] 있어요.
+zh | 致力 | 我们[致力]于改进服务。
+es | empeñarse en | Nos [empeñamos en] mejorar el servicio.
+id | mengupayakan | Kami [mengupayakan] peningkatan layanan.
+vi | gắng sức | Bọn mình đang [cố gắng] nâng cao dịch vụ.
+
+@ ja-n3 | 任せる | 회사·공부
+ex | この仕事は私に[任せ]てください。
+en | to leave it to, entrust | [Leave] this job to me.
+ko | 일임하다, 믿고 맡기다 | 이 일은 저한테 [맡겨] 주세요.
+zh | 交给, 委托 | 这项工作就[交给]我吧。
+es | encargar, confiar | [Déjame] este trabajo a mí.
+id | menyerahkan | [Serahkan] pekerjaan ini kepada saya.
+vi | giao phó | Việc này cứ [giao] cho mình.
+
+@ ja-n3 | 求める | 회사·공부
+ex | 会社は経験のある人を[求め]ています。
+en | to seek | The company is [seeking] experienced people.
+ko | 찾다, 필요로 하다 | 회사는 경험 있는 사람을 [찾고] 있어요.
+zh | 寻求, 需求 | 公司正在[寻找]有经验的人。
+es | requerir, solicitar | La empresa [solicita] gente con experiencia.
+id | membutuhkan, mencari | Perusahaan [mencari] orang berpengalaman.
+vi | tìm kiếm | Công ty đang [tìm] người có kinh nghiệm.

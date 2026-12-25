@@ -1,0 +1,224 @@
+@ zh-hsk12 | 我 | 사람
+ex | [我]是韩国人。
+en | I, me | [I] am Korean.
+ko | 나, 저 | [저]는 한국 사람이에요.
+ja | 私 | [私]は韓国人です。
+es | yo | [Yo] soy coreano.
+id | saya | [Saya] orang Korea.
+vi | tôi | [Tôi] là người Hàn Quốc.
+
+@ zh-hsk12 | 你 | 사람
+ex | [你]叫什么名字？
+en | you | What's [your] name?
+ko | 너, 당신 | [당신] 이름이 뭐예요?
+ja | あなた | [あなた]のお名前は何ですか。
+es | tú | ¿Cómo te llamas [tú]?
+id | kamu | Siapa nama [kamu]?
+vi | bạn | [Bạn] tên là gì?
+
+@ zh-hsk12 | 他 | 사람
+ex | [他]是我哥哥。
+en | he, him | [He] is my older brother.
+ko | 그, 그 남자 | [그 사람]은 우리 형이에요.
+ja | 彼 | [彼]は私の兄です。
+es | él | [Él] es mi hermano mayor.
+id | dia (laki-laki) | [Dia] kakak laki-laki saya.
+vi | anh ấy | [Anh ấy] là anh trai mình.
+
+@ zh-hsk12 | 她 | 사람
+ex | [她]今天很高兴。
+en | she, her | [She] is very happy today.
+ko | 그녀 | [그녀]는 오늘 아주 기뻐해요.
+ja | 彼女 | [彼女]は今日とても嬉しそうです。
+es | ella | [Ella] está muy contenta hoy.
+id | dia (perempuan) | [Dia] sangat senang hari ini.
+vi | cô ấy | Hôm nay [cô ấy] rất vui.
+
+@ zh-hsk12 | 我们 | 사람
+ex | [我们]是好朋友。
+en | we, us | [We] are good friends.
+ko | 우리 | [우리]는 좋은 친구예요.
+ja | 私たち | [私たち]は仲のいい友達です。
+es | nosotros | [Nosotros] somos buenos amigos.
+id | kami, kita | [Kami] berteman baik.
+vi | chúng tôi | [Chúng tôi] là bạn thân.
+
+@ zh-hsk12 | 大家 | 사람
+ex | [大家]好，我叫小明。
+en | everyone | Hi [everyone], I'm Xiaoming.
+ko | 여러분, 모두 | [여러분], 안녕하세요. 저는 샤오밍이에요.
+ja | 皆さん | [皆さん]こんにちは、シャオミンです。
+es | todos | Hola a [todos], me llamo Xiaoming.
+id | semuanya | Halo [semuanya], nama saya Xiaoming.
+vi | mọi người | Chào [mọi người], mình là Tiểu Minh.
+
+@ zh-hsk12 | 这 | 자주 쓰는 표현
+ex | [这]是我的手机。
+en | this | [This] is my phone.
+ko | 이것, 이 | [이것]은 제 휴대폰이에요.
+ja | これ | [これ]は私の携帯です。
+es | esto | [Esto] es mi móvil.
+id | ini | [Ini] ponsel saya.
+vi | đây, này | [Đây] là điện thoại của mình.
+
+@ zh-hsk12 | 那 | 자주 쓰는 표현
+ex | [那]是我们的学校。
+en | that | [That] is our school.
+ko | 저것, 그것 | [저것]이 우리 학교예요.
+ja | あれ, それ | [あれ]は私たちの学校です。
+es | eso, aquello | [Aquello] es nuestra escuela.
+id | itu | [Itu] sekolah kami.
+vi | đó, kia | [Kia] là trường của chúng mình.
+
+@ zh-hsk12 | 哪儿 | 장소
+ex | 你要去[哪儿]？
+en | where | [Where] are you going?
+ko | 어디 | [어디] 가려고 해요?
+ja | どこ | [どこ]へ行くんですか。
+es | dónde | ¿[Adónde] vas?
+id | mana | Kamu mau ke [mana]?
+vi | đâu | Bạn định đi [đâu]?
+
+@ zh-hsk12 | 谁 | 사람
+ex | 那个人是[谁]？
+en | who | [Who] is that person?
+ko | 누구 | 저 사람은 [누구]예요?
+ja | 誰 | あの人は[誰]ですか。
+es | quién | ¿[Quién] es esa persona?
+id | siapa | Orang itu [siapa]?
+vi | ai | Người đó là [ai]?
+
+@ zh-hsk12 | 什么 | 자주 쓰는 표현
+ex | 你想吃[什么]？
+en | what | [What] do you want to eat?
+ko | 무엇 | [뭐] 먹고 싶어요?
+ja | 何 | [何]が食べたいですか。
+es | qué | ¿[Qué] quieres comer?
+id | apa | Kamu mau makan [apa]?
+vi | gì, cái gì | Bạn muốn ăn [gì]?
+
+@ zh-hsk12 | 多少 | 쇼핑·돈
+ex | 这件衣服[多少]钱？
+en | how much, how many | [How much] is this piece of clothing?
+ko | 얼마 | 이 옷은 [얼마]예요?
+ja | いくら | この服は[いくら]ですか。
+es | cuánto | ¿[Cuánto] cuesta esta ropa?
+id | berapa | Baju ini harganya [berapa]?
+vi | bao nhiêu | Cái áo này [bao nhiêu] tiền?
+
+@ zh-hsk12 | 怎么 | 자주 쓰는 표현
+ex | 这个字[怎么]写？
+en | how (to do) | [How] do you write this character?
+ko | 어떻게 | 이 글자는 [어떻게] 써요?
+ja | どうやって | この字は[どうやって]書きますか。
+es | cómo | ¿[Cómo] se escribe este carácter?
+id | bagaimana cara | [Bagaimana] menulis huruf ini?
+vi | thế nào (cách làm) | Chữ này viết [thế nào]?
+
+@ zh-hsk12 | 怎么样 | 자주 쓰는 표현
+ex | 你今天[怎么样]？
+en | how about, how is it | [How] are you doing today?
+ko | 어때요, 어떠하다 | 오늘 [어때요]?
+ja | どうですか | 今日の調子は[どうですか]。
+es | qué tal | ¿[Qué tal] estás hoy?
+id | bagaimana kabarnya | [Bagaimana kabarmu] hari ini?
+vi | ra sao | Hôm nay bạn [thế nào]?
+
+@ zh-hsk12 | 两 | 시간·약속
+ex | 我们有[两]个孩子。
+en | two (of something) | We have [two] children.
+ko | 둘, 두 | 우리는 아이가 [두] 명 있어요.
+ja | 二つの, 二人 | 私たちには子供が[二人]います。
+es | dos | Tenemos [dos] hijos.
+id | dua | Kami punya [dua] anak.
+vi | hai | Chúng mình có [hai] đứa con.
+
+@ zh-hsk12 | 百 | 쇼핑·돈
+ex | 这本书一[百]块钱。
+en | hundred | This book costs one [hundred] yuan.
+ko | 백 | 이 책은 일[백] 위안이에요.
+ja | 百 | この本は[百]元です。
+es | cien | Este libro cuesta [cien] yuanes.
+id | ratus | Buku ini harganya se[ratus] yuan.
+vi | trăm | Quyển sách này một [trăm] tệ.
+
+@ zh-hsk12 | 个 | 자주 쓰는 표현
+ex | 我买了三[个]苹果。
+en | (general counter word) | I bought three [individual] apples.
+ko | 개 (세는 말) | 사과를 세 [개] 샀어요.
+ja | 個 | りんごを三[個]買いました。
+es | unidad (clasificador) | Compré tres [unidades] de manzana.
+id | buah (kata penggolong) | Saya membeli tiga [buah] apel.
+vi | cái, quả | Mình mua ba [quả] táo.
+
+@ zh-hsk12 | 岁 | 사람
+ex | 我儿子今年五[岁]。
+en | years old | My son is five [years old] this year.
+ko | 살 (나이) | 제 아들은 올해 다섯 [살]이에요.
+ja | 歳 | 息子は今年五[歳]です。
+es | años de edad | Mi hijo tiene cinco [años] este año.
+id | tahun (umur) | Anak saya berumur lima [tahun].
+vi | tuổi | Con trai mình năm nay năm [tuổi].
+
+@ zh-hsk12 | 次 | 시간·약속
+ex | 我去过两[次]中国。
+en | time (occurrence) | I've been to China two [times].
+ko | 번 (횟수) | 중국에 두 [번] 가 봤어요.
+ja | 回 | 中国へ二[回]行ったことがあります。
+es | vez | He estado en China dos [veces].
+id | kali | Saya sudah dua [kali] ke Tiongkok.
+vi | lần | Mình đi Trung Quốc hai [lần] rồi.
+
+@ zh-hsk12 | 爸爸 | 사람
+ex | 我[爸爸]是医生。
+en | dad | My [dad] is a doctor.
+ko | 아빠 | 우리 [아빠]는 의사예요.
+ja | お父さん | 私の[父]は医者です。
+es | papá | Mi [papá] es médico.
+id | ayah | [Ayah] saya dokter.
+vi | bố | [Bố] mình là bác sĩ.
+
+@ zh-hsk12 | 妈妈 | 사람
+ex | [妈妈]在做晚饭。
+en | mom | [Mom] is making dinner.
+ko | 엄마 | [엄마]는 저녁을 만들고 있어요.
+ja | お母さん | [お母さん]は夕ご飯を作っています。
+es | mamá | [Mamá] está preparando la cena.
+id | ibu | [Ibu] sedang memasak makan malam.
+vi | mẹ | [Mẹ] đang nấu bữa tối.
+
+@ zh-hsk12 | 儿子 | 사람
+ex | 他[儿子]很喜欢足球。
+en | son | His [son] loves soccer.
+ko | 아들 | 그의 [아들]은 축구를 아주 좋아해요.
+ja | 息子 | 彼の[息子]さんはサッカーが大好きです。
+es | hijo | A su [hijo] le encanta el fútbol.
+id | anak laki-laki | [Anak laki-lakinya] suka sekali sepak bola.
+vi | con trai | [Con trai] anh ấy rất thích bóng đá.
+
+@ zh-hsk12 | 女儿 | 사람
+ex | 我[女儿]上小学。
+en | daughter | My [daughter] is in elementary school.
+ko | 딸 | 제 [딸]은 초등학교에 다녀요.
+ja | 娘 | [娘]は小学生です。
+es | hija | Mi [hija] va a primaria.
+id | anak perempuan | [Anak perempuan] saya masih SD.
+vi | con gái | [Con gái] mình học tiểu học.
+
+@ zh-hsk12 | 哥哥 | 사람
+ex | 我[哥哥]在北京工作。
+en | older brother | My [older brother] works in Beijing.
+ko | 형, 오빠 | 우리 [형]은 베이징에서 일해요.
+ja | お兄さん | [兄]は北京で働いています。
+es | hermano mayor | Mi [hermano mayor] trabaja en Pekín.
+id | kakak laki-laki | [Kakak laki-laki] saya bekerja di Beijing.
+vi | anh trai | [Anh trai] mình làm việc ở Bắc Kinh.
+
+@ zh-hsk12 | 姐姐 | 사람
+ex | [姐姐]比我大三岁。
+en | older sister | My [older sister] is three years older than me.
+ko | 누나, 언니 | [언니]는 저보다 세 살 많아요.
+ja | お姉さん | [姉]は私より三歳年上です。
+es | hermana mayor | Mi [hermana mayor] me lleva tres años.
+id | kakak perempuan | [Kakak perempuan] saya tiga tahun lebih tua.
+vi | chị gái | [Chị gái] hơn mình ba tuổi.

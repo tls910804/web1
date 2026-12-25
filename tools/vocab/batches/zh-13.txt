@@ -1,0 +1,224 @@
+@ zh-hsk12 | 是 | 기본 동사·형용사
+ex | 他[是]一名司机。
+en | to be | He [is] a driver.
+ko | ~이다 | 그는 운전기사[예요].
+ja | ～である | 彼は運転手[です]。
+es | ser | Él [es] conductor.
+id | adalah | Dia [adalah] seorang sopir.
+vi | là | Anh ấy [là] tài xế.
+
+@ zh-hsk12 | 起床 | 일상·약속
+ex | 我每天七点[起床]。
+en | to get up | I [get up] at seven every day.
+ko | 일어나다 | 저는 매일 일곱 시에 [일어나요].
+ja | 起きる | 毎朝七時に[起きます]。
+es | levantarse | [Me levanto] a las siete cada día.
+id | bangun tidur | Saya [bangun] jam tujuh setiap hari.
+vi | thức dậy | Ngày nào mình cũng [dậy] lúc bảy giờ.
+
+@ zh-hsk12 | 运动 | 건강
+ex | 你应该多[运动]。
+en | to exercise | You should [exercise] more.
+ko | 운동하다 | 더 많이 [운동해야] 해요.
+ja | 運動する | もっと[運動した]ほうがいいですよ。
+es | hacer ejercicio | Deberías [hacer más ejercicio].
+id | berolahraga | Kamu harus lebih banyak [berolahraga].
+vi | tập thể dục | Bạn nên [vận động] nhiều hơn.
+
+@ zh-hsk12 | 游泳 | 취미·일
+ex | 夏天我常去[游泳]。
+en | to swim | I often go [swimming] in summer.
+ko | 수영하다 | 여름에는 자주 [수영하러] 가요.
+ja | 泳ぐ | 夏はよく[泳ぎ]に行きます。
+es | nadar | En verano voy mucho a [nadar].
+id | berenang | Musim panas saya sering [berenang].
+vi | bơi | Mùa hè mình hay đi [bơi].
+
+@ zh-hsk12 | 踢足球 | 취미·일
+ex | 他们在操场上[踢足球]。
+en | to play soccer | They're [playing soccer] on the field.
+ko | 축구하다 | 그들은 운동장에서 [축구를 해요].
+ja | サッカーをする | 彼らは運動場で[サッカーをしています]。
+es | jugar al fútbol | Están [jugando al fútbol] en el campo.
+id | bermain sepak bola | Mereka [bermain bola] di lapangan.
+vi | đá bóng | Họ đang [đá bóng] ở sân.
+
+@ zh-hsk12 | 唱歌 | 취미·일
+ex | 她很喜欢[唱歌]。
+en | to sing songs | She loves [singing].
+ko | 노래하다 | 그녀는 [노래하는] 걸 아주 좋아해요.
+ja | 歌を歌う | 彼女は[歌う]のが大好きです。
+es | cantar canciones | Le encanta [cantar].
+id | bernyanyi | Dia suka sekali [bernyanyi].
+vi | ca hát | Cô ấy rất thích [hát].
+
+@ zh-hsk12 | 介绍 | 사람
+ex | 我来[介绍]一下自己。
+en | to introduce | Let me [introduce] myself.
+ko | 소개하다 | 제 [소개를 할게요].
+ja | 紹介する | 自己[紹介します]。
+es | presentar | Permítanme [presentarme].
+id | memperkenalkan | Izinkan saya [memperkenalkan] diri.
+vi | giới thiệu | Mình xin [giới thiệu] về bản thân.
+
+@ zh-hsk12 | 告诉 | 일상·약속
+ex | 请[告诉]我你的电话号码。
+en | to tell | Please [tell] me your phone number.
+ko | 알려 주다 | 전화번호를 [알려] 주세요.
+ja | 知らせる, 伝える | 電話番号を[教えて]ください。
+es | decir, informar | [Dígame] su número de teléfono.
+id | memberi tahu | Tolong [beri tahu] nomor teleponmu.
+vi | nói cho biết | Bạn [nói cho] mình số điện thoại nhé.
+
+@ zh-hsk12 | 懂 | 감정·생각
+ex | 这个词我不[懂]。
+en | to get, understand | I don't [get] this word.
+ko | 알아듣다, 알다 (뜻) | 이 단어는 잘 [모르겠어요].
+ja | 分かる | この単語は[分かりません]。
+es | comprender | Esta palabra no la [comprendo].
+id | paham | Saya tidak [paham] kata ini.
+vi | hiểu được | Từ này mình không [hiểu].
+
+@ zh-hsk12 | 觉得 | 감정·생각
+ex | 我[觉得]这个很好。
+en | to feel, think | I [think] this one is nice.
+ko | ~라고 느끼다, 여기다 | 저는 이게 괜찮다고 [느껴요].
+ja | ～と思う, 感じる | これはいいと[思います]。
+es | parecer (opinar) | Me [parece] que este está bien.
+id | merasa | Saya [rasa] ini bagus.
+vi | cảm thấy | Mình [thấy] cái này hay đấy.
+
+@ zh-hsk12 | 希望 | 감정·생각
+ex | [希望]你喜欢这个礼物。
+en | to hope | I [hope] you like this gift.
+ko | 바라다, 희망하다 | 선물이 마음에 들면 [좋겠어요].
+ja | 願う, 望む | 気に入ってもらえることを[願っています]。
+es | esperar, desear | [Espero] que te guste el regalo.
+id | berharap | [Semoga] kamu suka hadiahnya.
+vi | hy vọng | [Hy vọng] bạn thích món quà này.
+
+@ zh-hsk12 | 让 | 일상·약속
+ex | 妈妈[让]我早点回家。
+en | to let, make (someone do) | Mom [told] me to come home early.
+ko | ~하게 하다, 시키다 | 엄마가 일찍 [들어오라고] 했어요.
+ja | ～させる | 母は私を早く[帰らせます]。
+es | hacer que | Mamá me [hace] volver pronto.
+id | menyuruh | Ibu [menyuruh] saya pulang cepat.
+vi | để cho, bắt | Mẹ [bắt] mình về nhà sớm.
+
+@ zh-hsk12 | 送 | 일상·약속
+ex | 我[送]你去车站吧。
+en | to take, see someone off | Let me [take] you to the station.
+ko | 데려다주다, 바래다주다 | 역까지 [데려다줄게요].
+ja | 見送る | 駅まで[送ります]よ。
+es | acompañar | Te [acompaño] a la estación.
+id | mengantar | Saya [antar] kamu ke stasiun.
+vi | đưa, tiễn | Để mình [đưa] bạn ra bến.
+
+@ zh-hsk12 | 走 | 일상·약속
+ex | 时间不早了，我先[走]了。
+en | to head off | It's getting late, I'll [head off] now.
+ko | (자리를) 뜨다, 먼저 가다 | 늦었으니까 먼저 [갈게요].
+ja | おいとまする | もう遅いので、お先に[失礼します]。
+es | irse | Se hace tarde, [me voy] ya.
+id | pamit | Sudah malam, saya [pamit] dulu.
+vi | đi về | Muộn rồi, mình [về] trước nhé.
+
+@ zh-hsk12 | 高兴 | 감정·생각
+ex | 见到你我很[高兴]。
+en | glad | I'm very [glad] to see you.
+ko | 기쁘다, 반갑다 | 만나서 정말 [반가워요].
+ja | 嬉しい | 会えて[嬉しいです]。
+es | contento | Estoy muy [contento] de verte.
+id | senang | Saya [senang] sekali bertemu kamu.
+vi | vui mừng | Gặp được bạn mình [vui] lắm.
+
+@ zh-hsk12 | 多 | 기본 동사·형용사
+ex | 周末街上人很[多]。
+en | many, much | There are [a lot of] people out on weekends.
+ko | 많다 | 주말에는 거리에 사람이 [많아요].
+ja | 多い | 週末は町に人が[多いです]。
+es | mucho | Los fines de semana hay [mucha] gente.
+id | banyak | Akhir pekan jalanan [banyak] orang.
+vi | nhiều | Cuối tuần ngoài đường [đông] người.
+
+@ zh-hsk12 | 少 | 기본 동사·형용사
+ex | 这里人很[少]。
+en | few, little | There are very [few] people here.
+ko | 적다 | 여기는 사람이 [적어요].
+ja | 少ない | ここは人が[少ないです]。
+es | poco | Aquí hay muy [poca] gente.
+id | sedikit | Di sini orangnya [sedikit].
+vi | ít | Ở đây [ít] người lắm.
+
+@ zh-hsk12 | 高 | 기본 동사·형용사
+ex | 我哥哥很[高]。
+en | tall, high | My older brother is very [tall].
+ko | 크다 (키), 높다 | 우리 형은 키가 아주 [커요].
+ja | 背が高い | 兄はとても[背が高いです]。
+es | alto | Mi hermano es muy [alto].
+id | tinggi | Kakak saya [tinggi] sekali.
+vi | cao | Anh mình [cao] lắm.
+
+@ zh-hsk12 | 长 | 기본 동사·형용사
+ex | 她的头发很[长]。
+en | long | Her hair is very [long].
+ko | 길다 | 그녀는 머리가 아주 [길어요].
+ja | 長い | 彼女の髪はとても[長いです]。
+es | largo | Tiene el pelo muy [largo].
+id | panjang | Rambutnya [panjang] sekali.
+vi | dài | Tóc cô ấy [dài] lắm.
+
+@ zh-hsk12 | 远 | 여행·교통
+ex | 我家离公司很[远]。
+en | far | My home is [far] from work.
+ko | 멀다 | 우리 집은 회사에서 [멀어요].
+ja | 遠い | 家は会社から[遠いです]。
+es | lejos | Mi casa está muy [lejos] del trabajo.
+id | jauh | Rumah saya [jauh] dari kantor.
+vi | xa | Nhà mình [xa] công ty lắm.
+
+@ zh-hsk12 | 近 | 여행·교통
+ex | 超市很[近]，走路就到。
+en | near | The supermarket is [near], you can walk.
+ko | 가깝다 | 마트가 [가까워서] 걸어가면 돼요.
+ja | 近い | スーパーは[近い]ので歩いて行けます。
+es | cerca | El súper está [cerca], se va andando.
+id | dekat | Supermarketnya [dekat], jalan kaki saja.
+vi | gần | Siêu thị [gần] lắm, đi bộ là tới.
+
+@ zh-hsk12 | 好吃 | 음식
+ex | 这个蛋糕真[好吃]。
+en | tasty | This cake is really [tasty].
+ko | 맛있다 | 이 케이크 정말 [맛있어요].
+ja | おいしい | このケーキは本当に[おいしいです]。
+es | rico, sabroso | Este pastel está muy [rico].
+id | enak | Kue ini [enak] sekali.
+vi | ngon | Bánh này [ngon] thật.
+
+@ zh-hsk12 | 漂亮 | 기본 동사·형용사
+ex | 你的裙子很[漂亮]。
+en | pretty | Your skirt is very [pretty].
+ko | 예쁘다 | 치마가 정말 [예뻐요].
+ja | きれい, かわいい | そのスカートは[すてきです]ね。
+es | bonito | Tu falda es muy [bonita].
+id | cantik | Rokmu [cantik] sekali.
+vi | xinh đẹp | Váy của bạn [xinh] quá.
+
+@ zh-hsk12 | 生病 | 건강
+ex | 他[生病]了，没来上课。
+en | to get sick | He [got sick] and missed class.
+ko | 아프다, 병이 나다 | 그는 [아파서] 수업에 안 왔어요.
+ja | 病気になる | 彼は[病気になって]授業を休みました。
+es | enfermarse | [Se ha puesto enfermo] y no vino a clase.
+id | sakit | Dia [sakit], jadi tidak masuk kelas.
+vi | bị ốm | Anh ấy [bị ốm] nên không đi học.
+
+@ zh-hsk12 | 红 | 기본 동사·형용사
+ex | 他的脸[红]了。
+en | red | His face turned [red].
+ko | 빨갛다 | 그의 얼굴이 [빨개졌어요].
+ja | 赤い | 彼の顔が[赤く]なりました。
+es | rojo | Se le puso la cara [roja].
+id | merah | Wajahnya jadi [merah].
+vi | đỏ | Mặt anh ấy [đỏ] lên.

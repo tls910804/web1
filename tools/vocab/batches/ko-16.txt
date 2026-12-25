@@ -1,0 +1,224 @@
+@ ko-topik1 | 짜다 | 음식
+ex | 국물이 좀 [짜요].
+en | to be salty | The broth is a bit [salty].
+ja | しょっぱい | スープがちょっと[しょっぱい]です。
+zh | 咸 | 汤有点[咸]。
+es | salado | El caldo está un poco [salado].
+id | asin | Kuahnya agak [asin].
+vi | mặn | Nước dùng hơi [mặn].
+
+@ ko-topik1 | 어렵다 | 기본 동사·형용사
+ex | 한국어 발음은 [어려워요].
+en | to be difficult | Korean pronunciation is [difficult].
+ja | 難しい | 韓国語の発音は[難しい]です。
+zh | 难 | 韩语发音很[难]。
+es | difícil | La pronunciación coreana es [difícil].
+id | sulit | Pelafalan bahasa Korea [sulit].
+vi | khó | Phát âm tiếng Hàn [khó].
+
+@ ko-topik1 | 쉽다 | 기본 동사·형용사
+ex | 이번 시험은 [쉬웠어요].
+en | to be easy | This exam was [easy].
+ja | 易しい | 今回の試験は[易しかったです]。
+zh | 容易 | 这次考试很[容易]。
+es | fácil | Este examen ha sido [fácil].
+id | mudah | Ujian kali ini [mudah].
+vi | dễ | Bài thi lần này [dễ].
+
+@ ko-topik1 | 멀다 | 여행·교통
+ex | 우리 집은 학교에서 [멀어요].
+en | to be far | My house is [far] from school.
+ja | 遠い | 私の家は学校から[遠い]です。
+zh | 远 | 我家离学校很[远]。
+es | lejos | Mi casa está [lejos] de la escuela.
+id | jauh | Rumah saya [jauh] dari sekolah.
+vi | xa | Nhà mình [xa] trường.
+
+@ ko-topik1 | 가깝다 | 여행·교통
+ex | 역에서 아주 [가까워요].
+en | to be near | It's very [close] to the station.
+ja | 近い | 駅からとても[近い]です。
+zh | 近 | 离车站很[近]。
+es | cerca (estar) | Está muy [cerca] de la estación.
+id | dekat | [Dekat] sekali dari stasiun.
+vi | gần | Cách ga rất [gần].
+
+@ ko-topik1 | 늦다 | 시간·약속
+ex | [늦어서] 미안해요.
+en | to be late | Sorry I'm [late].
+ja | 遅れる | [遅れて]すみません。
+zh | 迟，晚 | 对不起，我来[晚]了。
+es | tarde (llegar) | Perdón por llegar [tarde].
+id | terlambat | Maaf saya [terlambat].
+vi | muộn | Xin lỗi mình đến [muộn].
+
+@ ko-topik1 | 이르다 | 시간·약속
+ex | 아직 시간이 [일러요].
+en | to be early | It's still [early].
+ja | 早い（時刻） | まだ時間が[早い]です。
+zh | 早 | 现在还[早]。
+es | temprano | Todavía es [temprano].
+id | masih pagi, dini | Waktunya masih [terlalu dini].
+vi | sớm | Vẫn còn [sớm].
+
+@ ko-topik1 | 예쁘다 | 기본 동사·형용사
+ex | 그 원피스 정말 [예뻐요].
+en | to be pretty | That dress is really [pretty].
+ja | きれいだ | そのワンピース、本当に[きれい]です。
+zh | 漂亮 | 那条连衣裙真[漂亮]。
+es | bonito | Ese vestido es muy [bonito].
+id | cantik | Gaun itu [cantik] sekali.
+vi | xinh | Cái váy đó [xinh] thật.
+
+@ ko-topik1 | 멋있다 | 기본 동사·형용사
+ex | 그 모자 [멋있어요].
+en | to be cool, stylish | That hat looks [cool].
+ja | かっこいい | その帽子、[かっこいい]です。
+zh | 帅，有型 | 那顶帽子很[帅]。
+es | elegante, chulo | Ese sombrero está muy [chulo].
+id | keren | Topi itu [keren].
+vi | ngầu, bảnh | Cái mũ đó [ngầu] đấy.
+
+@ ko-topik1 | 귀엽다 | 기본 동사·형용사
+ex | 강아지가 너무 [귀여워요].
+en | to be cute | The puppy is so [cute].
+ja | かわいらしい | 子犬がとても[愛らしい]です。
+zh | 可爱 | 小狗太[可爱]了。
+es | mono, tierno | El cachorro es muy [mono].
+id | lucu, imut | Anak anjingnya [lucu] sekali.
+vi | dễ thương | Chó con [dễ thương] quá.
+
+@ ko-topik1 | 젊다 | 사람
+ex | 그분은 아직 [젊어요].
+en | to be young | That person is still [young].
+ja | 若い | あの方はまだ[若い]です。
+zh | 年轻 | 那位还很[年轻]。
+es | joven | Esa persona todavía es [joven].
+id | muda | Beliau masih [muda].
+vi | trẻ | Người đó còn [trẻ].
+
+@ ko-topik1 | 조용하다 | 기본 동사·형용사
+ex | 도서관은 아주 [조용해요].
+en | to be quiet | The library is very [quiet].
+ja | 静かだ | 図書館はとても[静かです]。
+zh | 安静 | 图书馆很[安静]。
+es | silencioso, tranquilo | La biblioteca está muy [tranquila].
+id | sunyi, tenang | Perpustakaan sangat [tenang].
+vi | yên tĩnh | Thư viện rất [yên tĩnh].
+
+@ ko-topik1 | 유명하다 | 기본 동사·형용사
+ex | 이 가게는 빵으로 [유명해요].
+en | to be famous | This shop is [famous] for its bread.
+ja | 有名だ | この店はパンで[有名です]。
+zh | 有名 | 这家店以面包[出名]。
+es | famoso | Esta tienda es [famosa] por su pan.
+id | terkenal | Toko ini [terkenal] karena rotinya.
+vi | nổi tiếng | Tiệm này [nổi tiếng] về bánh mì.
+
+@ ko-topik1 | 편하다 | 기본 동사·형용사
+ex | 이 소파는 정말 [편해요].
+en | to be comfortable | This sofa is really [comfortable].
+ja | 楽だ | このソファは本当に[楽です]。
+zh | 舒服 | 这个沙发真[舒服]。
+es | cómodo | Este sofá es muy [cómodo].
+id | nyaman | Sofa ini [nyaman] sekali.
+vi | thoải mái | Ghế sô pha này [thoải mái] thật.
+
+@ ko-topik1 | 불편하다 | 기본 동사·형용사
+ex | 새 신발이 좀 [불편해요].
+en | to be uncomfortable | The new shoes are a bit [uncomfortable].
+ja | 不便だ、楽でない | 新しい靴が少し[きついです]。
+zh | 不舒服，不方便 | 新鞋有点[不舒服]。
+es | incómodo | Los zapatos nuevos son algo [incómodos].
+id | tidak nyaman | Sepatu barunya agak [tidak nyaman].
+vi | khó chịu, bất tiện | Giày mới hơi [khó chịu].
+
+@ ko-topik1 | 복잡하다 | 기본 동사·형용사
+ex | 퇴근 시간에는 길이 [복잡해요].
+en | to be crowded, complicated | The roads are [packed] at rush hour.
+ja | 混んでいる、複雑だ | 退勤時間は道が[混みます]。
+zh | 拥挤，复杂 | 下班时间路上很[堵]。
+es | abarrotado, complicado | A la hora punta las calles están [abarrotadas].
+id | padat, rumit | Jam pulang kantor jalanan [padat].
+vi | đông đúc, phức tạp | Giờ tan tầm đường rất [đông].
+
+@ ko-topik1 | 간단하다 | 기본 동사·형용사
+ex | 요리 방법은 [간단해요].
+en | to be simple | The recipe is [simple].
+ja | 簡単だ | 作り方は[簡単です]。
+zh | 简单 | 做法很[简单]。
+es | sencillo | La receta es [sencilla].
+id | sederhana | Cara memasaknya [sederhana].
+vi | đơn giản | Cách nấu [đơn giản].
+
+@ ko-topik1 | 중요하다 | 기본 동사·형용사
+ex | 이건 아주 [중요해요].
+en | to be important | This is very [important].
+ja | 大切だ、重要だ | これはとても[大切です]。
+zh | 重要 | 这个很[重要]。
+es | importante | Esto es muy [importante].
+id | penting | Ini sangat [penting].
+vi | quan trọng | Cái này rất [quan trọng].
+
+@ ko-topik1 | 이상하다 | 기본 동사·형용사
+ex | 컴퓨터 소리가 [이상해요].
+en | to be strange | The computer sounds [strange].
+ja | 変だ | パソコンの音が[変です]。
+zh | 奇怪 | 电脑的声音很[奇怪]。
+es | raro | El ordenador suena [raro].
+id | aneh | Suara komputernya [aneh].
+vi | lạ, kỳ | Máy tính kêu [lạ] lắm.
+
+@ ko-topik1 | 심심하다 | 감정·생각
+ex | 주말에 혼자 있으면 [심심해요].
+en | to be bored | I get [bored] alone on weekends.
+ja | 退屈だ | 週末一人だと[退屈です]。
+zh | 无聊 | 周末一个人很[无聊]。
+es | aburrido (estar) | Me [aburro] solo los fines de semana.
+id | bosan | Akhir pekan sendirian itu [bosan].
+vi | buồn chán | Cuối tuần một mình [chán] lắm.
+
+@ ko-topik1 | 무섭다 | 감정·생각
+ex | 밤길은 조금 [무서워요].
+en | to be scary, afraid | Walking at night is a bit [scary].
+ja | 怖い | 夜道は少し[怖い]です。
+zh | 害怕，可怕 | 走夜路有点[害怕]。
+es | dar miedo | La calle de noche da un poco de [miedo].
+id | takut, menakutkan | Jalan malam agak [menakutkan].
+vi | sợ | Đi đường đêm hơi [sợ].
+
+@ ko-topik1 | 부끄럽다 | 감정·생각
+ex | 노래하는 게 [부끄러워요].
+en | to be shy, embarrassed | I'm [shy] about singing.
+ja | 恥ずかしい | 歌うのが[恥ずかしい]です。
+zh | 害羞，难为情 | 唱歌我很[害羞]。
+es | dar vergüenza | Me da [vergüenza] cantar.
+id | malu | Saya [malu] bernyanyi.
+vi | xấu hổ, ngại | Mình [ngại] hát lắm.
+
+@ ko-topik1 | 신선하다 | 음식
+ex | 이 생선은 아주 [신선해요].
+en | to be fresh | This fish is very [fresh].
+ja | 新鮮だ | この魚はとても[新鮮です]。
+zh | 新鲜 | 这鱼很[新鲜]。
+es | fresco (alimento) | Este pescado está muy [fresco].
+id | segar | Ikan ini sangat [segar].
+vi | tươi | Con cá này rất [tươi].
+
+@ ko-topik1 | 흐리다 | 날씨·건강
+ex | 오늘은 하루 종일 [흐려요].
+en | to be cloudy | It's [cloudy] all day today.
+ja | 曇っている | 今日は一日中[曇り]です。
+zh | 阴天 | 今天一整天都[阴]着。
+es | estar nublado | Hoy está [nublado] todo el día.
+id | mendung | Hari ini [mendung] seharian.
+vi | âm u | Hôm nay trời [âm u] cả ngày.
+
+@ ko-topik1 | 따다 | 기본 동사·형용사
+ex | 작년에 운전면허를 [땄어요].
+en | to earn (a license), to pick | I [got] my driver's license last year.
+ja | 取る（資格を） | 去年、運転免許を[取りました]。
+zh | 考取，摘 | 我去年[考]了驾照。
+es | sacarse (un título) | El año pasado me [saqué] el carné de conducir.
+id | memperoleh (lisensi) | Tahun lalu saya [mendapat] SIM.
+vi | thi lấy (bằng) | Năm ngoái mình đã [thi lấy] bằng lái.

@@ -1,0 +1,224 @@
+@ ja-n3 | 預ける | 여행·교통
+ex | 駅に荷物を[預け]ました。
+en | to leave in someone's care | I [left] my bags at the station.
+ko | 맡기다 | 역에 짐을 [맡겼어요].
+zh | 寄存 | 我把行李[寄存]在车站了。
+es | dejar en consigna | [Dejé en consigna] el equipaje en la estación.
+id | menitipkan | Saya [menitipkan] barang di stasiun.
+vi | gửi giữ | Mình [gửi] hành lý ở ga.
+
+@ ja-n3 | 傷 | 쇼핑·돈
+ex | 新しい携帯に[傷]がつきました。
+en | scratch, wound | My new phone got a [scratch].
+ko | 흠집, 상처 | 새 휴대폰에 [흠집]이 났어요.
+zh | 划痕, 伤痕 | 新手机[划]了一道。
+es | arañazo | Mi móvil nuevo tiene un [arañazo].
+id | goresan, luka | Ponsel baru saya ada [goresan].
+vi | vết xước | Điện thoại mới bị [xước].
+
+@ ja-n3 | 断る | 일상·약속
+ex | 飲み会の誘いを[断り]ました。
+en | to decline, refuse | I [turned down] the invitation to drinks.
+ko | 거절하다 | 회식 초대를 [거절했어요].
+zh | 拒绝 | 我[回绝]了聚餐的邀请。
+es | rechazar | [Rechacé] la invitación a tomar algo.
+id | menolak | Saya [menolak] ajakan minum.
+vi | từ chối | Mình đã [từ chối] lời rủ đi nhậu.
+
+@ ja-n3 | 支える | 사람
+ex | 家族が私を[支え]てくれました。
+en | to support | My family [supported] me.
+ko | 지탱하다, 뒷받침하다 | 가족이 저를 [받쳐 줬어요].
+zh | 支撑 | 家人一直[支撑]着我。
+es | sostener, respaldar | Mi familia me [respaldó].
+id | menopang | Keluarga [menopang] saya.
+vi | nâng đỡ | Gia đình đã [nâng đỡ] mình.
+
+@ ja-n3 | 偶然 | 일상·약속
+ex | 駅で[偶然]先輩に会いました。
+en | by chance | I met a senior [by chance] at the station.
+ko | 우연히 | 역에서 [우연히] 선배를 만났어요.
+zh | 偶然 | 我在车站[偶然]遇到了前辈。
+es | por casualidad | Me encontré a un veterano [por casualidad] en la estación.
+id | kebetulan | [Kebetulan] saya bertemu senior di stasiun.
+vi | tình cờ | Mình [tình cờ] gặp đàn anh ở ga.
+
+@ ja-n3 | 詳しい | 회사·공부
+ex | 兄はパソコンに[詳しい]です。
+en | knowledgeable, detailed | My brother [knows a lot] about computers.
+ko | 잘 알다, 자세하다 | 형은 컴퓨터를 [잘 알아요].
+zh | 熟悉, 详细 | 哥哥对电脑很[在行]。
+es | entendido, detallado | Mi hermano [sabe mucho] de ordenadores.
+id | paham betul, terperinci | Kakak [paham betul] soal komputer.
+vi | rành, chi tiết | Anh mình rất [rành] máy tính.
+
+@ ja-n3 | 無駄 | 쇼핑·돈
+ex | 時間を[無駄]にしたくありません。
+en | waste | I don't want to [waste] time.
+ko | 낭비, 헛됨 | 시간을 [낭비]하고 싶지 않아요.
+zh | 浪费, 白费 | 我不想[浪费]时间。
+es | desperdicio | No quiero [desperdiciar] el tiempo.
+id | sia-sia | Saya tidak mau waktu terbuang [sia-sia].
+vi | lãng phí | Mình không muốn [lãng phí] thời gian.
+
+@ ja-n3 | 主に | 자주 쓰는 표현
+ex | 週末は[主に]掃除をします。
+en | mainly | On weekends I [mainly] clean.
+ko | 주로 | 주말에는 [주로] 청소를 해요.
+zh | 主要 | 周末我[主要]打扫卫生。
+es | principalmente | Los fines de semana [principalmente] limpio.
+id | terutama (sebagian besar) | Akhir pekan saya [kebanyakan] bersih-bersih.
+vi | chủ yếu | Cuối tuần mình [chủ yếu] dọn dẹp.
+
+@ ja | お箸 | 음식
+ex | [お箸]を一膳つけてください。
+en | chopsticks (polite) | Please include a pair of [chopsticks].
+ko | 젓가락 (정중) | [젓가락] 한 벌 넣어 주세요.
+zh | 筷子 | 请给我配一双[筷子]。
+es | palillos | Póngame unos [palillos], por favor.
+id | sumpit | Tolong sertakan sepasang [sumpit].
+vi | đôi đũa | Cho mình một đôi [đũa] nhé.
+
+@ ja | 袋 | 쇼핑·돈
+ex | [袋]はいりません。
+en | plastic bag | I don't need a [bag].
+ko | 봉투, 봉지 | [봉투]는 필요 없어요.
+zh | 袋子 | 不用[袋子]。
+es | bolsa | No necesito [bolsa].
+id | kantong | Tidak perlu [kantong].
+vi | cái túi (nilon) | Mình không cần [túi].
+
+@ ja | レシート | 쇼핑·돈
+ex | [レシート]をもらえますか。
+en | receipt | Can I have a [receipt]?
+ko | 영수증 | [영수증] 받을 수 있어요?
+zh | 小票, 收据 | 可以给我[小票]吗？
+es | recibo, tique | ¿Me da el [tique]?
+id | struk | Boleh minta [struk]nya?
+vi | hóa đơn | Cho mình xin [hóa đơn] được không?
+
+@ ja | 会計 | 쇼핑·돈
+ex | すみません、[会計]をお願いします。
+en | bill, checkout | Excuse me, the [bill], please.
+ko | 계산 | 저기요, [계산]해 주세요.
+zh | 结账 | 你好，请[结账]。
+es | la cuenta | Perdone, la [cuenta], por favor.
+id | pembayaran, bon | Permisi, minta [bon]nya.
+vi | tính tiền | Anh ơi, cho mình [tính tiền].
+
+@ ja | お釣り | 쇼핑·돈
+ex | [お釣り]は三百円です。
+en | change (money) | Your [change] is 300 yen.
+ko | 거스름돈 | [거스름돈]은 300엔이에요.
+zh | 找零 | [找零]是三百日元。
+es | cambio, vuelta | Su [cambio] son 300 yenes.
+id | uang kembalian | [Kembalian]nya tiga ratus yen.
+vi | tiền thừa | [Tiền thừa] của bạn là ba trăm yên.
+
+@ ja | 割引 | 쇼핑·돈
+ex | 学生は[割引]があります。
+en | discount | There's a [discount] for students.
+ko | 할인 | 학생은 [할인]이 돼요.
+zh | 折扣, 优惠 | 学生有[优惠]。
+es | descuento | Hay [descuento] para estudiantes.
+id | diskon | Ada [diskon] untuk pelajar.
+vi | giảm giá | Học sinh được [giảm giá].
+
+@ ja | 無料 | 쇼핑·돈
+ex | 子どもは入場[無料]です。
+en | free of charge | Admission is [free] for children.
+ko | 무료 | 어린이는 입장이 [무료]예요.
+zh | 免费 | 儿童[免费]入场。
+es | gratis | La entrada es [gratis] para los niños.
+id | gratis | Anak-anak masuk [gratis].
+vi | miễn phí | Trẻ em vào cửa [miễn phí].
+
+@ ja | 現金 | 쇼핑·돈
+ex | この店は[現金]だけです。
+en | cash | This shop only takes [cash].
+ko | 현금 | 이 가게는 [현금]만 돼요.
+zh | 现金 | 这家店只收[现金]。
+es | efectivo | En esta tienda solo se paga en [efectivo].
+id | uang tunai | Toko ini hanya terima [tunai].
+vi | tiền mặt | Quán này chỉ nhận [tiền mặt].
+
+@ ja | 返品 | 쇼핑·돈
+ex | この服は[返品]できますか。
+en | return (of goods) | Can I [return] these clothes?
+ko | 반품 | 이 옷 [반품]할 수 있어요?
+zh | 退货 | 这件衣服可以[退货]吗？
+es | devolución | ¿Se puede hacer la [devolución] de esta prenda?
+id | pengembalian barang | Apakah baju ini bisa [diretur]?
+vi | trả hàng | Áo này [trả hàng] được không?
+
+@ ja | 試着 | 쇼핑·돈
+ex | [試着]してもいいですか。
+en | trying on | May I [try this on]?
+ko | 입어 보기 | [입어 봐도] 돼요?
+zh | 试穿 | 可以[试穿]吗？
+es | probarse | ¿Puedo [probármelo]?
+id | mencoba pakaian | Boleh saya [coba]?
+vi | mặc thử | Mình [mặc thử] được không?
+
+@ ja | サイズ | 쇼핑·돈
+ex | もっと大きい[サイズ]はありますか。
+en | size | Do you have a bigger [size]?
+ko | 사이즈 | 더 큰 [사이즈] 있어요?
+zh | 尺码 | 有大一点的[尺码]吗？
+es | talla | ¿Tiene una [talla] más grande?
+id | ukuran | Ada [ukuran] yang lebih besar?
+vi | cỡ | Có [cỡ] lớn hơn không?
+
+@ ja | 色 | 쇼핑·돈
+ex | この靴の[色]がいいですね。
+en | color | I like the [color] of these shoes.
+ko | 색, 색깔 | 이 신발 [색깔]이 예쁘네요.
+zh | 颜色 | 这双鞋[颜色]不错。
+es | color | Me gusta el [color] de estos zapatos.
+id | warna | [Warna] sepatu ini bagus.
+vi | màu sắc | [Màu] đôi giày này đẹp nhỉ.
+
+@ ja | 並ぶ | 일상·약속
+ex | 人気の店の前に三十分[並び]ました。
+en | to line up | I [queued] for thirty minutes outside a popular shop.
+ko | 줄을 서다 | 인기 가게 앞에 30분 [줄 섰어요].
+zh | 排队 | 我在人气店门口[排]了三十分钟队。
+es | hacer cola | [Hice cola] treinta minutos ante una tienda de moda.
+id | mengantre | Saya [mengantre] tiga puluh menit di depan toko populer.
+vi | xếp hàng | Mình [xếp hàng] ba mươi phút trước quán đông khách.
+
+@ ja | 注文 | 음식
+ex | [注文]は決まりましたか。
+en | order | Are you ready to [order]?
+ko | 주문 | [주문] 정하셨어요?
+zh | 点餐, 订单 | 您决定[点]什么了吗？
+es | pedido | ¿Ya sabe qué va a [pedir]?
+id | pesanan | Sudah tentukan [pesanan]?
+vi | gọi món | Bạn [gọi món] xong chưa?
+
+@ ja | おかわり | 음식
+ex | ご飯の[おかわり]は無料です。
+en | refill, second helping | Rice [refills] are free.
+ko | 리필, 한 그릇 더 | 밥 [리필]은 무료예요.
+zh | 续碗, 添饭 | 米饭可以免费[续碗]。
+es | repetir, ración extra | [Repetir] arroz es gratis.
+id | tambah porsi | [Tambah] nasi gratis.
+vi | thêm phần | [Thêm] cơm không mất tiền.
+
+@ ja | 持ち帰り | 음식
+ex | コーヒーを[持ち帰り]でお願いします。
+en | takeout | A coffee [to go], please.
+ko | 포장, 테이크아웃 | 커피는 [포장]해 주세요.
+zh | 打包带走, 外带 | 咖啡请[打包]。
+es | para llevar | Un café [para llevar], por favor.
+id | dibawa pulang | Kopinya [dibawa pulang], ya.
+vi | mang về | Cho mình cà phê [mang về].
+
+@ ja | 出前 | 음식
+ex | 今夜はそばの[出前]を取りましょう。
+en | food delivery | Let's get soba [delivered] tonight.
+ko | 배달 음식 | 오늘 밤은 메밀국수를 [배달]시킵시다.
+zh | 外卖 | 今晚叫荞麦面[外卖]吧。
+es | comida a domicilio | Esta noche pidamos soba [a domicilio].
+id | pesan antar | Malam ini pesan soba [antar] saja.
+vi | đồ ăn giao tận nhà | Tối nay gọi mì soba [giao tận nhà] đi.

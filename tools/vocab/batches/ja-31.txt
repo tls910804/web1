@@ -1,0 +1,224 @@
+@ ja | テレビ | 취미·일
+ex | [テレビ]をつけてください。
+en | television | Turn on the [TV], please.
+ko | 텔레비전 | [텔레비전] 좀 켜 주세요.
+zh | 电视 | 请打开[电视]。
+es | televisión | Enciende la [tele], por favor.
+id | televisi | Tolong nyalakan [TV].
+vi | ti vi | Bật [ti vi] giúp mình.
+
+@ ja | 携帯 | 일상·약속
+ex | [携帯]の電池がありません。
+en | cell phone | My [phone] battery is dead.
+ko | 휴대폰 | [휴대폰] 배터리가 없어요.
+zh | 手机 | [手机]没电了。
+es | móvil | El [móvil] no tiene batería.
+id | ponsel | Baterai [HP] saya habis.
+vi | di động | [Điện thoại di động] hết pin rồi.
+
+@ ja | 充電 | 일상·약속
+ex | ここで[充電]してもいいですか。
+en | charging | May I [charge] it here?
+ko | 충전 | 여기서 [충전]해도 돼요?
+zh | 充电 | 可以在这里[充电]吗？
+es | carga de batería | ¿Puedo [cargarlo] aquí?
+id | mengisi daya | Boleh [cas] di sini?
+vi | sạc pin | Mình [sạc] ở đây được không?
+
+@ ja | 画面 | 일상·약속
+ex | 携帯の[画面]が割れました。
+en | screen | My phone [screen] cracked.
+ko | 화면, 액정 | 휴대폰 [액정]이 깨졌어요.
+zh | 屏幕 | 手机[屏幕]碎了。
+es | pantalla | Se me rompió la [pantalla] del móvil.
+id | layar | [Layar] ponsel saya retak.
+vi | màn hình | [Màn hình] điện thoại bị vỡ.
+
+@ ja | 予定 | 시간·약속
+ex | 明日は何か[予定]がありますか。
+en | plans, schedule | Do you have any [plans] tomorrow?
+ko | 예정, 일정 | 내일 무슨 [일정] 있어요?
+zh | 安排 | 你明天有什么[安排]吗？
+es | planes, agenda | ¿Tienes [planes] mañana?
+id | agenda | Besok ada [agenda]?
+vi | lịch trình | Mai bạn có [lịch] gì không?
+
+@ ja | 用事 | 일상·약속
+ex | [用事]があるので先に失礼します。
+en | errand, something to do | I have an [errand], so I'll leave first.
+ko | 볼일 | [볼일]이 있어서 먼저 가 볼게요.
+zh | 事情 | 我有[事]，先告辞了。
+es | recado, asunto pendiente | Tengo un [recado], me voy antes.
+id | keperluan | Saya ada [keperluan], pamit duluan.
+vi | việc bận | Mình có [việc] nên xin về trước.
+
+@ ja | 返事 | 일상·약속
+ex | 早く[返事]をください。
+en | reply | Please send me a [reply] soon.
+ko | 답장 | 빨리 [답장] 주세요.
+zh | 回复 | 请尽快[回复]。
+es | contestación | Dame una [contestación] pronto.
+id | balasan | Tolong beri [balasan] segera.
+vi | hồi âm | Bạn [trả lời] sớm nhé.
+
+@ ja | 秘密 | 감정·생각
+ex | これは二人だけの[秘密]です。
+en | secret | This is our little [secret].
+ko | 비밀 | 이건 우리 둘만의 [비밀]이에요.
+zh | 秘密 | 这是我们两个人的[秘密]。
+es | secreto | Es un [secreto] entre los dos.
+id | rahasia | Ini [rahasia] kita berdua.
+vi | bí mật | Đây là [bí mật] của hai đứa mình.
+
+@ ja | うそ | 감정·생각
+ex | [うそ]をつかないでください。
+en | lie | Please don't tell [lies].
+ko | 거짓말 | [거짓말]하지 마세요.
+zh | 谎话 | 请别说[谎]。
+es | mentira | No digas [mentiras].
+id | bohong | Jangan [bohong].
+vi | lời nói dối | Đừng [nói dối].
+
+@ ja | けんか | 사람
+ex | 弟と[けんか]しました。
+en | fight, quarrel | I had a [fight] with my brother.
+ko | 싸움, 다툼 | 동생이랑 [싸웠어요].
+zh | 吵架 | 我和弟弟[吵架]了。
+es | pelea | Tuve una [pelea] con mi hermano.
+id | pertengkaran | Saya [bertengkar] dengan adik.
+vi | cãi nhau | Mình [cãi nhau] với em.
+
+@ ja | 仲良し | 사람
+ex | あの二人は[仲良し]です。
+en | close friends | Those two are [close friends].
+ko | 단짝, 친한 사이 | 저 둘은 [단짝]이에요.
+zh | 好朋友, 要好 | 那两个人很[要好]。
+es | uña y carne | Esos dos son [uña y carne].
+id | akrab | Mereka berdua sangat [akrab].
+vi | thân thiết | Hai người đó rất [thân].
+
+@ ja | 紹介状 | 건강
+ex | 病院の[紹介状]を持ってきました。
+en | referral letter | I brought the [referral letter] from the clinic.
+ko | 진료 의뢰서, 소개장 | 병원 [소개장]을 가져왔어요.
+zh | 介绍信, 转诊单 | 我带来了医院的[转诊单]。
+es | volante médico | He traído el [volante] del médico.
+id | surat rujukan | Saya membawa [surat rujukan] dari klinik.
+vi | giấy giới thiệu | Mình mang theo [giấy giới thiệu] của phòng khám.
+
+@ ja | 鍵をかける | 일상·약속
+ex | 寝る前に[鍵をかけ]ます。
+en | to lock | I [lock the door] before bed.
+ko | 잠그다 | 자기 전에 문을 [잠가요].
+zh | 上锁 | 睡觉前我[锁门]。
+es | cerrar con llave | [Cierro con llave] antes de dormir.
+id | mengunci | Saya [mengunci pintu] sebelum tidur.
+vi | khóa cửa | Trước khi ngủ mình [khóa cửa].
+
+@ ja | ごみ | 일상·약속
+ex | 朝、[ごみ]を出します。
+en | garbage | I take out the [trash] in the morning.
+ko | 쓰레기 | 아침에 [쓰레기]를 내놔요.
+zh | 垃圾 | 早上我扔[垃圾]。
+es | basura | Saco la [basura] por la mañana.
+id | sampah | Pagi hari saya buang [sampah].
+vi | rác | Buổi sáng mình đem [rác] ra.
+
+@ ja | 捨てる | 일상·약속
+ex | 古い雑誌を[捨て]ます。
+en | to throw away | I'll [throw away] the old magazines.
+ko | 버리다 | 낡은 잡지를 [버려요].
+zh | 丢弃 | 我把旧杂志[扔]了。
+es | tirar (a la basura) | Voy a [tirar] las revistas viejas.
+id | membuang | Saya akan [membuang] majalah lama.
+vi | vứt bỏ | Mình [vứt] mấy tạp chí cũ.
+
+@ ja | 片づける | 일상·약속
+ex | 机の上を[片づけ]てください。
+en | to tidy up | Please [tidy up] your desk.
+ko | 치우다, 정리하다 | 책상 위를 [치워] 주세요.
+zh | 收拾 | 请把桌面[收拾]一下。
+es | ordenar, recoger | [Recoge] el escritorio, por favor.
+id | membereskan | Tolong [bereskan] meja.
+vi | thu dọn | Bạn [dọn] bàn nhé.
+
+@ ja | 手伝い | 일상·약속
+ex | 引っ越しの[手伝い]に行きます。
+en | help, assistance | I'm going to give a [hand] with the move.
+ko | 도움, 일손 | 이사 [도우러] 가요.
+zh | 帮手, 帮忙 | 我去[帮忙]搬家。
+es | ayuda | Voy a echar una [mano] con la mudanza.
+id | bantuan | Saya pergi memberi [bantuan] pindahan.
+vi | sự giúp một tay | Mình đi [phụ] chuyển nhà.
+
+@ ja | 目覚まし時計 | 일상·약속
+ex | [目覚まし時計]が鳴りませんでした。
+en | alarm clock | My [alarm clock] didn't go off.
+ko | 자명종, 알람 시계 | [알람 시계]가 안 울렸어요.
+zh | 闹钟 | [闹钟]没响。
+es | despertador | No sonó el [despertador].
+id | jam weker | [Weker]nya tidak bunyi.
+vi | đồng hồ báo thức | [Đồng hồ báo thức] không kêu.
+
+@ ja | シャワー | 일상·약속
+ex | 朝、[シャワー]を浴びます。
+en | shower | I take a [shower] in the morning.
+ko | 샤워 | 아침에 [샤워]를 해요.
+zh | 淋浴 | 早上我冲[澡]。
+es | ducha | Me doy una [ducha] por la mañana.
+id | mandi pancuran | Pagi hari saya [mandi pancuran].
+vi | vòi sen | Buổi sáng mình tắm [vòi sen].
+
+@ ja | タオル | 일상·약속
+ex | 新しい[タオル]を使ってください。
+en | towel | Please use a fresh [towel].
+ko | 수건 | 새 [수건]을 쓰세요.
+zh | 毛巾 | 请用新[毛巾]。
+es | toalla | Use una [toalla] limpia.
+id | handuk | Silakan pakai [handuk] baru.
+vi | khăn tắm | Bạn dùng [khăn] mới nhé.
+
+@ ja | 歯ブラシ | 일상·약속
+ex | 旅行に[歯ブラシ]を持っていきます。
+en | toothbrush | I take a [toothbrush] when I travel.
+ko | 칫솔 | 여행에 [칫솔]을 챙겨 가요.
+zh | 牙刷 | 旅行时我带[牙刷]。
+es | cepillo de dientes | Me llevo el [cepillo de dientes] de viaje.
+id | sikat gigi | Saya membawa [sikat gigi] saat bepergian.
+vi | bàn chải đánh răng | Đi du lịch mình mang [bàn chải].
+
+@ ja | 布団 | 일상·약속
+ex | 天気がいいから[布団]を干します。
+en | futon, bedding | It's sunny, so I'll air the [futon].
+ko | 이불 | 날씨가 좋으니까 [이불]을 널어요.
+zh | 被褥 | 天气好，我晒[被子]。
+es | futón, edredón | Hace sol, voy a airear el [futón].
+id | kasur lipat, selimut | Cuacanya bagus, saya jemur [futon].
+vi | chăn đệm | Trời đẹp nên mình phơi [chăn].
+
+@ ja | まくら | 일상·약속
+ex | この[まくら]は柔らかいです。
+en | pillow | This [pillow] is soft.
+ko | 베개 | 이 [베개]는 푹신해요.
+zh | 枕头 | 这个[枕头]很软。
+es | almohada | Esta [almohada] es blanda.
+id | bantal | [Bantal] ini empuk.
+vi | cái gối | Cái [gối] này mềm.
+
+@ ja | 電気代 | 쇼핑·돈
+ex | 今月は[電気代]が高いです。
+en | electricity bill | The [electricity bill] is high this month.
+ko | 전기 요금 | 이번 달은 [전기 요금]이 많이 나왔어요.
+zh | 电费 | 这个月[电费]很贵。
+es | factura de la luz | Este mes la [factura de la luz] es alta.
+id | tagihan listrik | [Tagihan listrik] bulan ini mahal.
+vi | tiền điện | Tháng này [tiền điện] cao.
+
+@ ja | 家賃 | 쇼핑·돈
+ex | [家賃]は月末に払います。
+en | rent | I pay the [rent] at the end of the month.
+ko | 집세, 월세 | [월세]는 월말에 내요.
+zh | 房租 | [房租]月底交。
+es | alquiler | Pago el [alquiler] a fin de mes.
+id | uang sewa | [Uang sewa] dibayar akhir bulan.
+vi | tiền thuê nhà | [Tiền nhà] trả cuối tháng.

@@ -1,0 +1,224 @@
+@ ja-n4 | 眠い | 건강
+ex | 昼ご飯の後は[眠い]です。
+en | sleepy | I get [sleepy] after lunch.
+ko | 졸리다 | 점심 먹고 나면 [졸려요].
+zh | 困 | 午饭后很[困]。
+es | tener sueño | Después de comer me da [sueño].
+id | mengantuk | Setelah makan siang saya [mengantuk].
+vi | buồn ngủ | Ăn trưa xong thấy [buồn ngủ].
+
+@ ja-n4 | 運ぶ | 일상·약속
+ex | 机を二階に[運び]ます。
+en | to carry, transport | I'll [carry] the desk upstairs.
+ko | 나르다, 옮기다 | 책상을 2층으로 [날라요].
+zh | 搬运 | 我把桌子[搬]到二楼。
+es | transportar | Voy a [subir] el escritorio a la segunda planta.
+id | mengangkut | Saya [angkut] meja ke lantai dua.
+vi | khuân, chuyển | Mình [khiêng] bàn lên tầng hai.
+
+@ ja-n4 | 恥ずかしい | 감정·생각
+ex | 名前を間違えて[恥ずかしい]です。
+en | embarrassed, shy | I'm [embarrassed] that I got the name wrong.
+ko | 부끄럽다, 창피하다 | 이름을 틀려서 [창피해요].
+zh | 难为情 | 叫错名字，真[不好意思]。
+es | avergonzado | Me da [vergüenza] haberme equivocado de nombre.
+id | malu | Saya [malu] salah sebut nama.
+vi | xấu hổ | Gọi nhầm tên, [ngượng] quá.
+
+@ ja-n4 | 払う | 쇼핑·돈
+ex | カードで[払っ]てもいいですか。
+en | to pay | May I [pay] by card?
+ko | 지불하다, 내다 | 카드로 [계산해도] 돼요?
+zh | 支付 | 可以刷卡[付]款吗？
+es | pagar | ¿Puedo [pagar] con tarjeta?
+id | membayar | Boleh [bayar] pakai kartu?
+vi | trả tiền | Mình [trả] bằng thẻ được không?
+
+@ ja-n4 | 冷える | 날씨·건강
+ex | 夜は少し[冷え]ます。
+en | to get chilly | It gets a bit [chilly] at night.
+ko | 쌀쌀해지다, 차가워지다 | 밤에는 좀 [쌀쌀해져요].
+zh | 变冷, 变凉 | 晚上会有点[凉]。
+es | refrescar | Por la noche [refresca] un poco.
+id | menjadi dingin | Malam hari agak [dingin].
+vi | se lạnh | Về đêm trời hơi [se lạnh].
+
+@ ja-n4 | 光る | 날씨·건강
+ex | 夜空で星が[光って]います。
+en | to shine | The stars are [shining] in the night sky.
+ko | 빛나다 | 밤하늘에 별이 [빛나요].
+zh | 发光, 闪耀 | 夜空中星星在[闪]。
+es | brillar | Las estrellas [brillan] en el cielo nocturno.
+id | bersinar | Bintang [bersinar] di langit malam.
+vi | tỏa sáng | Sao đang [lấp lánh] trên trời đêm.
+
+@ ja-n4 | 引っ越す | 일상·약속
+ex | 春に大阪へ[引っ越し]ます。
+en | to move house | I'm [moving] to Osaka in spring.
+ko | 이사하다 | 봄에 오사카로 [이사해요].
+zh | 搬家 | 我春天[搬]去大阪。
+es | mudarse | En primavera me [mudo] a Osaka.
+id | pindah rumah | Musim semi saya [pindah] ke Osaka.
+vi | chuyển nhà | Mùa xuân mình [chuyển] đến Osaka.
+
+@ ja-n4 | 拾う | 일상·약속
+ex | 道で財布を[拾い]ました。
+en | to pick up | I [picked up] a wallet on the street.
+ko | 줍다 | 길에서 지갑을 [주웠어요].
+zh | 捡到 | 我在路上[捡]到一个钱包。
+es | recoger (del suelo) | Me [encontré] una cartera en la calle.
+id | memungut | Saya [memungut] dompet di jalan.
+vi | nhặt được | Mình [nhặt] được cái ví trên đường.
+
+@ ja-n4 | 増える | 회사·공부
+ex | この町は外国人が[増え]ました。
+en | to increase | The number of foreigners here has [increased].
+ko | 늘다, 늘어나다 | 이 동네는 외국인이 [늘었어요].
+zh | 增加 | 这个城镇的外国人[增加]了。
+es | aumentar | En esta ciudad han [aumentado] los extranjeros.
+id | bertambah | Orang asing di kota ini [bertambah].
+vi | tăng lên | Người nước ngoài ở đây đã [tăng].
+
+@ ja-n4 | 太る | 건강
+ex | 冬休みに少し[太り]ました。
+en | to gain weight | I [gained] a bit of weight over winter break.
+ko | 살찌다 | 겨울 방학에 살이 좀 [쪘어요].
+zh | 发胖 | 寒假我[胖]了一点。
+es | engordar | En las vacaciones de invierno [engordé] un poco.
+id | menjadi gemuk | Saya agak [gemuk] selama libur musim dingin.
+vi | tăng cân, béo lên | Kỳ nghỉ đông mình hơi [béo] lên.
+
+@ ja-n4 | 踏む | 일상·약속
+ex | 電車で足を[踏まれ]ました。
+en | to step on | Someone [stepped] on my foot on the train.
+ko | 밟다 | 전철에서 발을 [밟혔어요].
+zh | 踩 | 我在电车上被人[踩]了脚。
+es | pisar | Me [pisaron] el pie en el tren.
+id | menginjak | Kaki saya [terinjak] di kereta.
+vi | giẫm lên | Trên tàu mình bị [giẫm] vào chân.
+
+@ ja-n4 | 褒める | 감정·생각
+ex | 母に料理を[褒められ]ました。
+en | to praise | My mom [praised] my cooking.
+ko | 칭찬하다 | 엄마한테 요리를 [칭찬받았어요].
+zh | 表扬, 夸奖 | 妈妈[夸]我菜做得好。
+es | elogiar | Mi madre [elogió] mi comida.
+id | memuji | Masakan saya [dipuji] ibu.
+vi | khen | Mình được mẹ [khen] nấu ngon.
+
+@ ja-n4 | 負ける | 취미·일
+ex | 試合に[負け]てしまいました。
+en | to lose (a game) | We [lost] the match.
+ko | 지다, 패하다 | 시합에서 [지고] 말았어요.
+zh | 输 | 比赛[输]了。
+es | perder (un partido) | [Perdimos] el partido.
+id | kalah | Kami [kalah] dalam pertandingan.
+vi | thua | Bọn mình [thua] trận rồi.
+
+@ ja-n4 | 勝つ | 취미·일
+ex | 今日の試合は絶対に[勝ち]たいです。
+en | to win | I really want to [win] today's match.
+ko | 이기다 | 오늘 시합은 꼭 [이기고] 싶어요.
+zh | 赢 | 今天的比赛一定想[赢]。
+es | ganar | Quiero [ganar] el partido de hoy sí o sí.
+id | menang | Saya ingin sekali [menang] hari ini.
+vi | thắng | Trận hôm nay mình muốn [thắng] bằng được.
+
+@ ja-n4 | 回る | 여행·교통
+ex | 一日で町を[回り]ました。
+en | to go around | We [went around] the town in a day.
+ko | 돌다, 돌아다니다 | 하루 만에 시내를 [돌았어요].
+zh | 转, 逛遍 | 我们一天[逛]遍了全城。
+es | recorrer | [Recorrimos] la ciudad en un día.
+id | berkeliling | Kami [berkeliling] kota dalam sehari.
+vi | đi vòng quanh | Bọn mình [đi một vòng] thành phố trong ngày.
+
+@ ja-n4 | 見つかる | 일상·약속
+ex | なくしたかぎが[見つかり]ました。
+en | to be found | The lost key was [found].
+ko | 발견되다, 찾게 되다 | 잃어버린 열쇠를 [찾았어요].
+zh | 找到了, 被发现 | 丢的钥匙[找到]了。
+es | aparecer | Ha [aparecido] la llave perdida.
+id | ditemukan | Kunci yang hilang sudah [ketemu].
+vi | được tìm thấy | Chìa khóa mất đã [tìm thấy].
+
+@ ja-n4 | 迎える | 일상·약속
+ex | 空港で両親を[迎え]ます。
+en | to meet, pick up | I'll [pick up] my parents at the airport.
+ko | 맞이하다, 마중하다 | 공항에서 부모님을 [마중해요].
+zh | 迎接 | 我去机场[接]父母。
+es | recibir, ir a buscar | Voy a [recibir] a mis padres al aeropuerto.
+id | menjemput | Saya akan [menjemput] orang tua di bandara.
+vi | đón | Mình ra sân bay [đón] bố mẹ.
+
+@ ja-n4 | 焼く | 음식
+ex | 魚を[焼い]ています。
+en | to grill, bake | I'm [grilling] fish.
+ko | 굽다 | 생선을 [굽고] 있어요.
+zh | 烤 | 我在[烤]鱼。
+es | asar, hornear | Estoy [asando] pescado.
+id | memanggang | Saya sedang [memanggang] ikan.
+vi | nướng | Mình đang [nướng] cá.
+
+@ ja-n4 | 沸かす | 음식
+ex | お湯を[沸かし]てください。
+en | to boil (water) | Please [boil] some water.
+ko | (물을) 끓이다 | 물 좀 [끓여] 주세요.
+zh | 烧开 | 请[烧]点开水。
+es | hervir | [Hierve] agua, por favor.
+id | merebus (air) | Tolong [rebus] air.
+vi | đun sôi | Bạn [đun] nước giúp mình.
+
+@ ja-n4 | 割れる | 일상·약속
+ex | コップが落ちて[割れ]ました。
+en | to break (shatter) | The glass fell and [broke].
+ko | 깨지다 | 컵이 떨어져 [깨졌어요].
+zh | 打碎, 破裂 | 杯子掉下来[碎]了。
+es | romperse | El vaso se cayó y se [rompió].
+id | pecah | Gelasnya jatuh dan [pecah].
+vi | vỡ | Cái cốc rơi [vỡ] rồi.
+
+@ ja-n4 | 珍しい | 감정·생각
+ex | 彼が遅刻するのは[珍しい]です。
+en | rare, unusual | It's [unusual] for him to be late.
+ko | 드물다, 희한하다 | 그가 지각하다니 [드문] 일이에요.
+zh | 少见 | 他迟到很[少见]。
+es | raro, poco común | Es [raro] que él llegue tarde.
+id | jarang, langka | [Jarang] sekali dia terlambat.
+vi | hiếm thấy | Anh ấy đi muộn là chuyện [hiếm].
+
+@ ja-n4 | 正しい | 회사·공부
+ex | この答えは[正しい]です。
+en | correct, right | This answer is [correct].
+ko | 옳다, 맞다 | 이 답은 [맞아요].
+zh | 正确 | 这个答案是[正确]的。
+es | correcto | Esta respuesta es [correcta].
+id | benar | Jawaban ini [benar].
+vi | đúng | Câu trả lời này [đúng].
+
+@ ja-n4 | 丁寧 | 사람
+ex | 店員の説明はとても[丁寧]でした。
+en | polite, careful | The clerk's explanation was very [careful].
+ko | 정중하다, 꼼꼼하다 | 점원의 설명은 아주 [꼼꼼했어요].
+zh | 细心, 礼貌 | 店员讲解得很[细心]。
+es | atento, esmerado | La explicación del dependiente fue muy [atenta].
+id | sopan, teliti | Penjelasan pegawainya sangat [teliti].
+vi | chu đáo, lịch sự | Nhân viên giải thích rất [chu đáo].
+
+@ ja-n4 | 特に | 자주 쓰는 표현
+ex | 果物の中で[特に]りんごが好きです。
+en | especially | Of all fruit, I [especially] like apples.
+ko | 특히 | 과일 중에서 [특히] 사과를 좋아해요.
+zh | 尤其 | 水果里我[尤其]喜欢苹果。
+es | especialmente | De las frutas me gustan [especialmente] las manzanas.
+id | terutama | Di antara buah, saya [terutama] suka apel.
+vi | đặc biệt là | Trong các loại quả mình [đặc biệt] thích táo.
+
+@ ja-n4 | 必ず | 자주 쓰는 표현
+ex | 明日は[必ず]来てください。
+en | without fail | Please be sure to come tomorrow [without fail].
+ko | 반드시, 꼭 | 내일은 [꼭] 오세요.
+zh | 一定 | 明天请[一定]来。
+es | sin falta | Venga mañana [sin falta].
+id | pasti, harus | Besok [harus] datang, ya.
+vi | nhất định | Mai bạn [nhất định] đến nhé.

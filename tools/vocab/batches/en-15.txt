@@ -1,0 +1,224 @@
+@ en-toeic | memo | 회사·공부
+ex | Did you read the [memo] about lunch hours?
+ko | 사내 메모 | 점심시간 관련 [메모] 읽었어요?
+ja | 社内メモ | 昼休みについての[社内メモ]は読みましたか。
+zh | 内部通知 | 你看了关于午休时间的[通知]吗？
+es | circular, memorando | ¿Leíste la [circular] sobre el horario de comida?
+id | memo | Sudah baca [memo] soal jam makan siang?
+vi | thông báo nội bộ | Bạn đã đọc [thông báo] về giờ ăn trưa chưa?
+
+@ en-toeic | newsletter | 회사·공부
+ex | The monthly [newsletter] comes by email.
+ko | 소식지 | 월간 [소식지]는 이메일로 와요.
+ja | 会報, ニュースレター | 月刊の[ニュースレター]はメールで届きます。
+zh | 简报, 电子报 | 每月[简报]通过邮件发送。
+es | boletín | El [boletín] mensual llega por correo.
+id | buletin | [Buletin] bulanan dikirim lewat email.
+vi | bản tin | [Bản tin] hằng tháng được gửi qua email.
+
+@ en-toeic | correspondence | 회사·공부
+ex | Keep all [correspondence] with the client.
+ko | 주고받은 서신 | 고객과 [주고받은 서신]은 모두 보관하세요.
+ja | やり取りした文書 | 顧客との[やり取り]はすべて保管してください。
+zh | 往来函件 | 请保存与客户的全部[往来函件]。
+es | correspondencia | Guarde toda la [correspondencia] con el cliente.
+id | surat-menyurat | Simpan semua [surat-menyurat] dengan klien.
+vi | thư từ trao đổi | Hãy lưu mọi [thư từ] với khách hàng.
+
+@ en-toeic | recipient | 회사·공부
+ex | Check the [recipient] before you send.
+ko | 받는 사람 | 보내기 전에 [받는 사람]을 확인하세요.
+ja | 受信者, 受取人 | 送る前に[受信者]を確認してください。
+zh | 收件人 | 发送前请核对[收件人]。
+es | destinatario | Revisa el [destinatario] antes de enviar.
+id | penerima | Cek [penerimanya] sebelum mengirim.
+vi | người nhận | Hãy kiểm tra [người nhận] trước khi gửi.
+
+@ en-toeic | attendee | 회사·공부
+ex | Each [attendee] gets a name tag.
+ko | 참석자 | [참석자]마다 이름표를 받아요.
+ja | 出席者, 参加者 | [参加者]には名札が配られます。
+zh | 与会者 | 每位[与会者]都有一个胸牌。
+es | asistente (participante) | Cada [asistente] recibe una etiqueta con su nombre.
+id | peserta | Setiap [peserta] mendapat kartu nama.
+vi | người tham dự | Mỗi [người tham dự] được phát bảng tên.
+
+@ en-toeic | participate | 회사·공부
+ex | Over fifty people will [participate] in the workshop.
+ko | 참가하다 | 50명 넘게 워크숍에 [참가할] 거예요.
+ja | 参加する | 50人以上が研修会に[参加し]ます。
+zh | 参加 | 有五十多人[参加]研讨会。
+es | participar | Más de cincuenta personas van a [participar] en el taller.
+id | berpartisipasi | Lebih dari lima puluh orang akan [berpartisipasi] dalam lokakarya.
+vi | tham gia | Hơn năm mươi người sẽ [tham gia] buổi hội thảo.
+
+@ en-toeic | workshop | 회사·공부
+ex | The safety [workshop] is on Friday.
+ko | 워크숍, 실습 교육 | 안전 [워크숍]은 금요일이에요.
+ja | 研修会, ワークショップ | 安全[研修会]は金曜日です。
+zh | 培训班, 工作坊 | 安全[培训班]在周五。
+es | taller | El [taller] de seguridad es el viernes.
+id | lokakarya | [Lokakarya] keselamatan diadakan hari Jumat.
+vi | buổi tập huấn | [Buổi tập huấn] an toàn vào thứ Sáu.
+
+@ en-toeic | sign up | 회사·공부
+ex | You can [sign up] for the seminar now.
+ko | 신청하다 | 이제 세미나를 [신청할] 수 있어요.
+ja | 申し込む | 今、セミナーに[申し込めます]。
+zh | 报名参加 | 现在可以[报名]参加研讨会了。
+es | apuntarse | Ya puedes [apuntarte] al seminario.
+id | ikut mendaftar | Sekarang Anda bisa [ikut mendaftar] seminarnya.
+vi | đăng ký tham gia | Giờ bạn có thể [đăng ký tham gia] hội thảo.
+
+@ en-toeic | keynote | 회사·공부
+ex | She gave the [keynote] speech.
+ko | 기조연설의 | 그녀가 [기조] 연설을 했어요.
+ja | 基調の | 彼女が[基調]講演をしました。
+zh | 主旨的, 主题的 | 她做了[主旨]演讲。
+es | principal, inaugural | Ella dio el discurso [inaugural].
+id | utama (pidato) | Dia menyampaikan pidato [utama].
+vi | đề dẫn | Cô ấy đọc bài phát biểu [đề dẫn].
+
+@ en-toeic | banquet | 음식
+ex | The company [banquet] is in December.
+ko | 연회 | 회사 [연회]는 12월에 있어요.
+ja | 宴会 | 会社の[宴会]は12月にあります。
+zh | 宴会 | 公司[宴会]在十二月举行。
+es | banquete | El [banquete] de la empresa es en diciembre.
+id | jamuan makan | [Jamuan] perusahaan diadakan bulan Desember.
+vi | tiệc chiêu đãi | [Tiệc] công ty tổ chức vào tháng Mười hai.
+
+@ en-toeic | catering | 음식
+ex | We ordered [catering] for the meeting.
+ko | 출장 음식 서비스 | 회의용으로 [출장 음식]을 주문했어요.
+ja | ケータリング | 会議に[ケータリング]を頼みました。
+zh | 餐饮外送服务 | 我们为会议订了[餐饮服务]。
+es | servicio de comida | Pedimos [servicio de comida] para la reunión.
+id | katering | Kami memesan [katering] untuk rapat.
+vi | dịch vụ tiệc | Chúng tôi đặt [dịch vụ tiệc] cho cuộc họp.
+
+@ en-toeic | accommodation | 여행·교통
+ex | The price includes flights and [accommodation].
+ko | 숙박 | 가격에는 항공권과 [숙박]이 포함돼요.
+ja | 宿泊先 | 料金には航空券と[宿泊]が含まれます。
+zh | 住宿 | 价格包含机票和[住宿]。
+es | alojamiento | El precio incluye vuelos y [alojamiento].
+id | akomodasi | Harga sudah termasuk tiket dan [akomodasi].
+vi | chỗ ở | Giá bao gồm vé máy bay và [chỗ ở].
+
+@ en-toeic | amenity | 장소
+ex | The hotel's [amenities] include a gym.
+ko | 편의 시설 | 그 호텔 [편의 시설]에는 헬스장도 있어요.
+ja | (ホテルなどの)設備, アメニティ | ホテルの[設備]にはジムもあります。
+zh | 便利设施 | 酒店的[设施]包括健身房。
+es | comodidad, servicio | Las [comodidades] del hotel incluyen un gimnasio.
+id | fasilitas penunjang | [Fasilitas] hotel ini termasuk pusat kebugaran.
+vi | tiện nghi | [Tiện nghi] của khách sạn có cả phòng tập.
+
+@ en-toeic | vacant | 장소
+ex | Is there a [vacant] room tonight?
+ko | 비어 있는 | 오늘 밤에 [빈] 방이 있나요?
+ja | 空いている(部屋) | 今夜[空いている]部屋はありますか。
+zh | 空着的 | 今晚有[空]房吗？
+es | libre, desocupado | ¿Hay una habitación [libre] esta noche?
+id | kosong | Ada kamar [kosong] malam ini?
+vi | còn trống | Tối nay còn phòng [trống] không?
+
+@ en-toeic | fare | 여행·교통
+ex | The bus [fare] went up again.
+ko | (교통) 요금 | 버스 [요금]이 또 올랐어요.
+ja | 運賃 | バスの[運賃]がまた上がりました。
+zh | 车费, 票价 | 公交[车费]又涨了。
+es | pasaje, precio del billete | El [pasaje] del autobús subió otra vez.
+id | ongkos | [Ongkos] bus naik lagi.
+vi | giá vé xe | [Giá vé] xe buýt lại tăng.
+
+@ en-toeic | boarding pass | 여행·교통
+ex | Please show your [boarding pass].
+ko | 탑승권 | [탑승권]을 보여 주세요.
+ja | 搭乗券 | [搭乗券]を見せてください。
+zh | 登机牌 | 请出示您的[登机牌]。
+es | tarjeta de embarque | Muestre su [tarjeta de embarque].
+id | pas naik | Tolong tunjukkan [pas naik] Anda.
+vi | thẻ lên máy bay | Vui lòng cho xem [thẻ lên máy bay].
+
+@ en-toeic | aisle | 여행·교통
+ex | I'd like an [aisle] seat, please.
+ko | 통로 | [통로] 쪽 자리로 주세요.
+ja | 通路 | [通路]側の席をお願いします。
+zh | 过道 | 请给我靠[过道]的座位。
+es | pasillo | Quisiera un asiento de [pasillo].
+id | lorong | Saya minta kursi dekat [lorong].
+vi | lối đi | Cho tôi ghế cạnh [lối đi].
+
+@ en-toeic | shuttle | 여행·교통
+ex | A free [shuttle] runs to the airport.
+ko | 셔틀버스 | 공항까지 무료 [셔틀버스]가 다녀요.
+ja | シャトルバス | 空港まで無料の[シャトルバス]があります。
+zh | 班车, 摆渡车 | 有免费[班车]开往机场。
+es | autobús de enlace | Hay un [autobús de enlace] gratis al aeropuerto.
+id | bus antar-jemput | Ada [bus antar-jemput] gratis ke bandara.
+vi | xe đưa đón | Có [xe đưa đón] miễn phí ra sân bay.
+
+@ en-toeic | detour | 여행·교통
+ex | Road work forced us to take a [detour].
+ko | 우회로 | 도로 공사 때문에 [우회로]로 갔어요.
+ja | 迂回路, 回り道 | 道路工事で[回り道]をしました。
+zh | 绕行路线 | 因为修路我们只好[绕道]。
+es | desvío | Las obras nos obligaron a tomar un [desvío].
+id | jalan memutar | Perbaikan jalan memaksa kami lewat [jalan memutar].
+vi | đường vòng | Vì sửa đường nên chúng tôi phải đi [đường vòng].
+
+@ en-toeic | parking lot | 여행·교통
+ex | The [parking lot] is full.
+ko | 주차장 | [주차장]이 꽉 찼어요.
+ja | 駐車場 | [駐車場]は満車です。
+zh | 停车场 | [停车场]满了。
+es | estacionamiento | El [estacionamiento] está lleno.
+id | tempat parkir | [Tempat parkirnya] penuh.
+vi | bãi đỗ xe | [Bãi đỗ xe] đã đầy.
+
+@ en-toeic | pedestrian | 여행·교통
+ex | Drivers must stop for a [pedestrian].
+ko | 보행자 | 운전자는 [보행자]를 보면 멈춰야 해요.
+ja | 歩行者 | 運転者は[歩行者]がいたら止まらなければなりません。
+zh | 行人 | 司机必须礼让[行人]。
+es | peatón | Los conductores deben parar ante un [peatón].
+id | pejalan kaki | Pengemudi harus berhenti untuk [pejalan kaki].
+vi | người đi bộ | Tài xế phải dừng nhường [người đi bộ].
+
+@ en-toeic | vehicle | 여행·교통
+ex | Please move your [vehicle].
+ko | 차량 | [차량]을 옮겨 주세요.
+ja | 車両 | [お車]を移動してください。
+zh | 车辆 | 请挪一下您的[车辆]。
+es | vehículo | Mueva su [vehículo], por favor.
+id | kendaraan | Tolong pindahkan [kendaraan] Anda.
+vi | phương tiện | Vui lòng di chuyển [xe] của bạn.
+
+@ en-toeic | appliance | 쇼핑·돈
+ex | The store sells kitchen [appliances].
+ko | 가전제품 | 그 가게는 주방 [가전제품]을 팔아요.
+ja | 家電製品 | その店ではキッチン[家電]を売っています。
+zh | 电器 | 那家店卖厨房[电器]。
+es | electrodoméstico | La tienda vende [electrodomésticos] de cocina.
+id | peralatan elektronik rumah | Toko itu menjual [peralatan] dapur elektronik.
+vi | đồ gia dụng | Cửa hàng bán [đồ gia dụng] nhà bếp.
+
+@ en-toeic | furniture | 쇼핑·돈
+ex | The new office [furniture] arrives today.
+ko | 가구 | 새 사무실 [가구]가 오늘 도착해요.
+ja | 家具 | 新しいオフィス[家具]が今日届きます。
+zh | 家具 | 新的办公[家具]今天到。
+es | muebles | Hoy llegan los [muebles] nuevos de la oficina.
+id | perabot | [Perabot] kantor yang baru datang hari ini.
+vi | đồ nội thất | [Nội thất] văn phòng mới đến hôm nay.
+
+@ en-toeic | stationery | 쇼핑·돈
+ex | We are running low on [stationery].
+ko | 문구류 | [문구류]가 거의 다 떨어졌어요.
+ja | 文房具 | [文房具]が残り少なくなっています。
+zh | 文具 | [文具]快用完了。
+es | artículos de papelería | Nos quedan pocos [artículos de papelería].
+id | alat tulis | [Alat tulis] kita hampir habis.
+vi | văn phòng phẩm | [Văn phòng phẩm] sắp hết rồi.

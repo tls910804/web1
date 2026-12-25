@@ -1,0 +1,224 @@
+@ ja | 体 | 건강
+ex | [体]に気をつけてください。
+en | body | Take care of your [body].
+ko | 몸 | [몸] 조심하세요.
+zh | 身体 | 请保重[身体]。
+es | cuerpo | Cuide su [cuerpo].
+id | badan | Jaga [badan] baik-baik.
+vi | cơ thể | Bạn chú ý giữ gìn [thân thể] nhé.
+
+@ ja | 背 | 사람
+ex | 弟は[背]が高いです。
+en | height, stature | My brother's [height] is above average.
+ko | 키 | 동생은 [키]가 커요.
+zh | 个子 | 弟弟[个子]很高。
+es | estatura | Mi hermano es de buena [estatura].
+id | tinggi badan | Adik saya [badannya] tinggi.
+vi | chiều cao, vóc dáng | Em mình [người] cao.
+
+@ ja | 髪 | 사람
+ex | [髪]を短く切りました。
+en | hair | I cut my [hair] short.
+ko | 머리카락 | [머리]를 짧게 잘랐어요.
+zh | 头发 | 我把[头发]剪短了。
+es | pelo | Me corté el [pelo].
+id | rambut | Saya memotong [rambut] pendek.
+vi | tóc | Mình cắt [tóc] ngắn.
+
+@ ja | 肩 | 건강
+ex | 仕事で[肩]がこりました。
+en | shoulder | My [shoulders] are stiff from work.
+ko | 어깨 | 일해서 [어깨]가 뭉쳤어요.
+zh | 肩膀 | 工作得[肩膀]僵硬了。
+es | hombro | Tengo los [hombros] cargados del trabajo.
+id | bahu | [Bahu] saya pegal karena kerja.
+vi | vai | Làm việc nên [vai] mỏi nhừ.
+
+@ ja | 背中 | 건강
+ex | [背中]がかゆいです。
+en | back (body) | My [back] is itchy.
+ko | 등 | [등]이 가려워요.
+zh | 后背 | [后背]痒。
+es | espalda | Me pica la [espalda].
+id | punggung | [Punggung] saya gatal.
+vi | lưng | [Lưng] mình ngứa.
+
+@ ja | 指 | 건강
+ex | 包丁で[指]を切りました。
+en | finger | I cut my [finger] with a kitchen knife.
+ko | 손가락 | 칼에 [손가락]을 베었어요.
+zh | 手指 | 我用菜刀切到了[手指]。
+es | dedo | Me corté el [dedo] con el cuchillo.
+id | jari | [Jari] saya teriris pisau.
+vi | ngón tay | Mình bị dao cắt vào [ngón tay].
+
+@ ja | のど | 건강
+ex | [のど]が渇きました。
+en | throat | My [throat] is dry, I'm thirsty.
+ko | 목구멍, 목 (안) | [목]이 말라요.
+zh | 喉咙, 嗓子 | [嗓子]干了。
+es | garganta | Tengo la [garganta] seca.
+id | tenggorokan | [Tenggorokan] saya kering.
+vi | cổ họng | Mình khát khô [cổ họng].
+
+@ ja | せき | 건강
+ex | 夜になると[せき]が出ます。
+en | cough | I get a [cough] at night.
+ko | 기침 | 밤만 되면 [기침]이 나요.
+zh | 咳嗽 | 一到晚上就[咳嗽]。
+es | tos | Por la noche me da [tos].
+id | batuk | Kalau malam saya [batuk].
+vi | cơn ho | Đêm đến là mình bị [ho].
+
+@ ja | 痛み | 건강
+ex | 腰の[痛み]がなくなりました。
+en | pain | The [pain] in my lower back is gone.
+ko | 통증 | 허리 [통증]이 없어졌어요.
+zh | 疼痛 | 腰[痛]消失了。
+es | dolor | Se me ha ido el [dolor] de espalda.
+id | rasa sakit | [Rasa sakit] di pinggang sudah hilang.
+vi | cơn đau | [Cơn đau] lưng đã hết.
+
+@ ja | 治る | 건강
+ex | 風邪はもう[治り]ました。
+en | to get well | My cold has [gone away].
+ko | 낫다 | 감기는 이제 [나았어요].
+zh | 痊愈 | 感冒已经[好]了。
+es | curarse | El resfriado ya se me ha [curado].
+id | sembuh | Pilek saya sudah [sembuh].
+vi | khỏi bệnh | Mình [khỏi] cảm rồi.
+
+@ ja | 運動 | 건강
+ex | 毎日軽い[運動]をしています。
+en | exercise | I do light [exercise] every day.
+ko | 운동 | 매일 가벼운 [운동]을 해요.
+zh | 运动 | 我每天做轻度[运动]。
+es | ejercicio | Hago [ejercicio] suave a diario.
+id | olahraga | Saya [berolahraga] ringan setiap hari.
+vi | vận động | Ngày nào mình cũng [vận động] nhẹ.
+
+@ ja | 健康 | 건강
+ex | [健康]のために歩いています。
+en | health | I walk for my [health].
+ko | 건강 | [건강]을 위해 걷고 있어요.
+zh | 健康 | 为了[健康]我坚持走路。
+es | salud | Camino por [salud].
+id | kesehatan | Saya berjalan demi [kesehatan].
+vi | sức khỏe | Mình đi bộ vì [sức khỏe].
+
+@ ja | 歯医者 | 건강
+ex | 午後、[歯医者]に行きます。
+en | dentist | I'm going to the [dentist] this afternoon.
+ko | 치과 | 오후에 [치과]에 가요.
+zh | 牙医 | 下午我去看[牙医]。
+es | dentista | Por la tarde voy al [dentista].
+id | dokter gigi | Siang nanti saya ke [dokter gigi].
+vi | nha sĩ | Chiều mình đi [nha sĩ].
+
+@ ja | 薬局 | 건강
+ex | [薬局]で目薬を買いました。
+en | pharmacy | I bought eye drops at the [pharmacy].
+ko | 약국 | [약국]에서 안약을 샀어요.
+zh | 药店 | 我在[药店]买了眼药水。
+es | farmacia | Compré colirio en la [farmacia].
+id | apotek | Saya beli obat tetes mata di [apotek].
+vi | hiệu thuốc | Mình mua thuốc nhỏ mắt ở [hiệu thuốc].
+
+@ ja | 気持ち | 감정·생각
+ex | あなたの[気持ち]はよく分かります。
+en | feelings | I understand your [feelings] well.
+ko | 마음, 기분 | 그 [마음] 잘 알아요.
+zh | 心情 | 你的[心情]我很理解。
+es | sentimiento | Entiendo bien tus [sentimientos].
+id | perasaan | Saya sangat paham [perasaan] Anda.
+vi | cảm xúc | Mình hiểu [cảm xúc] của bạn.
+
+@ ja | 楽しい | 감정·생각
+ex | 昨日のパーティーは[楽しかっ]たです。
+en | fun, enjoyable | Yesterday's party was [fun].
+ko | 즐겁다 | 어제 파티는 [즐거웠어요].
+zh | 开心 | 昨天的派对很[开心]。
+es | divertido | La fiesta de ayer fue muy [divertida].
+id | menyenangkan | Pesta kemarin [menyenangkan].
+vi | vui vẻ | Tiệc hôm qua [vui] lắm.
+
+@ ja | 悲しい | 감정·생각
+ex | 友だちが引っ越して[悲しい]です。
+en | sad | I'm [sad] my friend moved away.
+ko | 슬프다 | 친구가 이사 가서 [슬퍼요].
+zh | 难过, 伤心 | 朋友搬走了，我很[难过]。
+es | triste | Estoy [triste] porque mi amigo se mudó.
+id | sedih | Saya [sedih] teman saya pindah.
+vi | buồn | Bạn chuyển nhà nên mình [buồn].
+
+@ ja | 寂しい | 감정·생각
+ex | 一人の夜は[寂しい]です。
+en | lonely | Nights alone are [lonely].
+ko | 외롭다 | 혼자 있는 밤은 [외로워요].
+zh | 寂寞, 孤单 | 一个人的夜晚很[寂寞]。
+es | sentirse solo | Las noches a solas me siento [solo].
+id | kesepian | Malam sendirian terasa [sepi].
+vi | cô đơn | Đêm một mình thấy [cô đơn].
+
+@ ja | 怖い | 감정·생각
+ex | 私は犬が少し[怖い]です。
+en | scary, afraid | I'm a bit [afraid] of dogs.
+ko | 무섭다 | 저는 개가 조금 [무서워요].
+zh | 害怕, 可怕 | 我有点[怕]狗。
+es | dar miedo | Me dan un poco de [miedo] los perros.
+id | takut (pada) | Saya agak [takut] anjing.
+vi | sợ | Mình hơi [sợ] chó.
+
+@ ja | 面白い | 취미·일
+ex | この漫画はとても[面白い]です。
+en | interesting, funny | This comic is really [funny].
+ko | 재미있다 | 이 만화는 아주 [재미있어요].
+zh | 有意思 | 这本漫画很[有意思]。
+es | entretenido, gracioso | Este cómic es muy [gracioso].
+id | seru, lucu | Komik ini sangat [seru].
+vi | thú vị | Truyện này rất [thú vị].
+
+@ ja | つまらない | 취미·일
+ex | あの番組は[つまらない]です。
+en | boring | That show is [boring].
+ko | 재미없다, 지루하다 | 그 프로는 [재미없어요].
+zh | 无聊 | 那个节目很[无聊]。
+es | aburrido | Ese programa es [aburrido].
+id | membosankan | Acara itu [membosankan].
+vi | chán | Chương trình đó [chán].
+
+@ ja | 残念 | 감정·생각
+ex | 行けなくて[残念]です。
+en | too bad, regrettable | It's [a shame] I can't go.
+ko | 아쉽다 | 못 가서 [아쉬워요].
+zh | 遗憾 | 不能去真[遗憾]。
+es | una pena | Es una [pena] no poder ir.
+id | sayang sekali | [Sayang sekali] saya tidak bisa pergi.
+vi | tiếc | Không đi được, [tiếc] quá.
+
+@ ja | びっくりする | 감정·생각
+ex | 値段を見て[びっくり]しました。
+en | to be shocked | I was [shocked] when I saw the price.
+ko | 깜짝 놀라다 | 가격을 보고 [깜짝 놀랐어요].
+zh | 吓一跳 | 看到价格我[吓了一跳]。
+es | quedarse de piedra | Me quedé [de piedra] al ver el precio.
+id | kaget | Saya [kaget] melihat harganya.
+vi | hết hồn | Nhìn giá mà [hết hồn].
+
+@ ja | がんばる | 회사·공부
+ex | 試験、[がんばっ]てください。
+en | to do one's best | [Do your best] on the exam.
+ko | 힘내다, 열심히 하다 | 시험 [힘내세요].
+zh | 加油 | 考试[加油]！
+es | esforzarse | ¡[Ánimo] con el examen!
+id | semangat, berjuang | [Semangat] ujiannya!
+vi | cố gắng | Thi [cố gắng] nhé.
+
+@ ja | 続ける | 취미·일
+ex | 毎朝の運動を[続け]ています。
+en | to continue | I [keep up] my morning exercise.
+ko | 계속하다 | 아침 운동을 [계속하고] 있어요.
+zh | 坚持 | 我一直[坚持]晨练。
+es | continuar | [Sigo] con el ejercicio de cada mañana.
+id | melanjutkan | Saya [melanjutkan] olahraga pagi.
+vi | tiếp tục | Mình vẫn [duy trì] tập buổi sáng.

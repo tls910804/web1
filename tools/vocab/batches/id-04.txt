@@ -1,0 +1,224 @@
+@ id | besar | 기본 동사·형용사
+ex | Kamar ini sangat [besar].
+en | big, large | This room is very [big].
+ko | 크다 | 이 방은 정말 [커요].
+ja | 大きい | この部屋はとても[大きいです]。
+zh | 大 | 这个房间很[大]。
+es | grande | Esta habitación es muy [grande].
+vi | to, lớn | Phòng này rất [rộng].
+
+@ id | kecil | 기본 동사·형용사
+ex | Sepatu ini terlalu [kecil].
+en | small | These shoes are too [small].
+ko | 작다 | 이 신발은 너무 [작아요].
+ja | 小さい | この靴は[小さ]すぎます。
+zh | 小 | 这双鞋太[小]了。
+es | pequeño | Estos zapatos me quedan demasiado [pequeños].
+vi | nhỏ, chật | Đôi giày này [chật] quá.
+
+@ id | baru | 기본 동사·형용사
+ex | Saya punya teman [baru].
+en | new | I have a [new] friend.
+ko | 새롭다, 새 | 저는 [새] 친구가 생겼어요.
+ja | 新しい | [新しい]友達ができました。
+zh | 新 | 我交了一个[新]朋友。
+es | nuevo | Tengo un amigo [nuevo].
+vi | mới | Mình có bạn [mới].
+
+@ id | tua | 기본 동사·형용사
+ex | Gedung ini sangat [tua].
+en | old | This building is very [old].
+ko | 오래되다 | 이 건물은 아주 [오래됐어요].
+ja | 古い | この建物はとても[古いです]。
+zh | 老, 古老 | 这栋楼很[老]了。
+es | antiguo, viejo | Este edificio es muy [antiguo].
+vi | cũ, già | Tòa nhà này rất [cũ].
+
+@ id | bagus | 기본 동사·형용사
+ex | Film ini [bagus].
+en | good | This movie is [good].
+ko | 좋다 | 이 영화는 [좋아요].
+ja | 良い | この映画は[いいです]。
+zh | 好 | 这部电影不错，很[好看]。
+es | bueno | Esta película es [buena].
+vi | hay, tốt | Phim này [hay].
+
+@ id | buruk | 기본 동사·형용사
+ex | Cuaca kemarin [buruk].
+en | bad | The weather was [bad] yesterday.
+ko | 나쁘다 | 어제 날씨는 [나빴어요].
+ja | 悪い | 昨日は天気が[悪かったです]。
+zh | 糟糕 | 昨天天气很[差]。
+es | malo | Ayer hizo [mal] tiempo.
+vi | xấu, tệ | Hôm qua thời tiết [xấu].
+
+@ id | mahal | 쇼핑·돈
+ex | Tas ini terlalu [mahal].
+en | expensive | This bag is too [expensive].
+ko | 비싸다 | 이 가방은 너무 [비싸요].
+ja | 高い（値段） | このかばんは[高]すぎます。
+zh | 贵 | 这个包太[贵]了。
+es | caro | Este bolso es demasiado [caro].
+vi | đắt | Cái túi này [đắt] quá.
+
+@ id | murah | 쇼핑·돈
+ex | Di sini [murah].
+en | cheap | It's [cheap] here.
+ko | 싸다 | 여기는 값이 [싸요].
+ja | 安い | ここは[安いです]。
+zh | 便宜 | 这里很[便宜]。
+es | barato | Aquí es [barato].
+vi | rẻ | Ở đây [rẻ].
+
+@ id | mudah | 기본 동사·형용사
+ex | Soal ini [mudah].
+en | easy | This question is [easy].
+ko | 쉽다 | 이 문제는 [쉬워요].
+ja | 簡単だ, 易しい | この問題は[簡単です]。
+zh | 容易 | 这道题很[简单]。
+es | fácil | Este ejercicio es [fácil].
+vi | dễ | Bài này [dễ].
+
+@ id | sulit | 기본 동사·형용사
+ex | Bahasa Korea agak [sulit].
+en | difficult, hard | Korean is a bit [difficult].
+ko | 어렵다 | 한국어는 조금 [어려워요].
+ja | 難しい | 韓国語は少し[難しいです]。
+zh | 难 | 韩语有点[难]。
+es | difícil | El coreano es un poco [difícil].
+vi | khó | Tiếng Hàn hơi [khó].
+
+@ id | indah | 감정·생각
+ex | Ini pemandangan yang sangat [indah].
+en | beautiful | This is a really [beautiful] view.
+ko | 아름답다 | 정말 [아름다운] 풍경이에요.
+ja | 美しい | とても[美しい]景色です。
+zh | 美丽 | 这风景真[美]。
+es | precioso | Es un paisaje [precioso].
+vi | đẹp | Phong cảnh này [đẹp] quá.
+
+@ id | lelah | 건강
+ex | Hari ini saya sangat [lelah].
+en | tired | I'm very [tired] today.
+ko | 피곤하다 | 저는 오늘 너무 [피곤해요].
+ja | 疲れる | 今日はとても[疲れました]。
+zh | 累 | 我今天好[累]。
+es | cansado | Hoy estoy muy [cansado].
+vi | mệt | Hôm nay mình [mệt] quá.
+
+@ id | bahagia | 감정·생각
+ex | Sekarang saya sangat [bahagia].
+en | happy | I'm very [happy] now.
+ko | 행복하다 | 저는 지금 정말 [행복해요].
+ja | 幸せだ | 今はとても[幸せです]。
+zh | 幸福 | 我现在很[幸福]。
+es | feliz | Ahora soy muy [feliz].
+vi | hạnh phúc | Bây giờ mình rất [hạnh phúc].
+
+@ id | sibuk | 회사·공부
+ex | Akhir-akhir ini saya sangat [sibuk].
+en | busy | I've been very [busy] lately.
+ko | 바쁘다 | 요즘 많이 [바빠요].
+ja | 忙しい | 最近はとても[忙しいです]。
+zh | 忙 | 我最近很[忙]。
+es | ocupado | Últimamente estoy muy [ocupado].
+vi | bận | Dạo này mình [bận] lắm.
+
+@ id | siap | 일상·약속
+ex | Saya sudah [siap].
+en | ready | I'm [ready].
+ko | 준비되다 | 저는 [준비됐어요].
+ja | 準備ができた | もう[準備できました]。
+zh | 准备好 | 我已经[准备好]了。
+es | listo | Ya estoy [listo].
+vi | sẵn sàng | Mình [sẵn sàng] rồi.
+
+@ id | selalu | 시간·약속
+ex | Saya [selalu] bangun pagi.
+en | always | I [always] get up early.
+ko | 항상 | 저는 [항상] 일찍 일어나요.
+ja | いつも | 私は[いつも]早起きします。
+zh | 总是 | 我[总是]早起。
+es | siempre | [Siempre] me levanto temprano.
+vi | luôn luôn | Mình [luôn] dậy sớm.
+
+@ id | tidak pernah | 시간·약속
+ex | Saya [tidak pernah] terlambat.
+en | never | I'm [never] late.
+ko | 절대(~않다) | 저는 [절대] 늦지 않아요.
+ja | 決して（～ない） | 私は[決して]遅刻しません。
+zh | 从不 | 我[从不]迟到。
+es | nunca | [Nunca] llego tarde.
+vi | không bao giờ | Mình [không bao giờ] đến muộn.
+
+@ id | kadang-kadang | 시간·약속
+ex | [Kadang-kadang] saya menonton film.
+en | sometimes | [Sometimes] I watch movies.
+ko | 가끔 | 저는 [가끔] 영화를 봐요.
+ja | 時々 | [時々]映画を見ます。
+zh | 有时候 | 我[有时候]看电影。
+es | a veces | [A veces] veo películas.
+vi | thỉnh thoảng | [Thỉnh thoảng] mình xem phim.
+
+@ id | sudah | 시간·약속
+ex | Saya [sudah] makan.
+en | already | I've [already] eaten.
+ko | 이미 | 저는 [이미] 밥을 먹었어요.
+ja | もう | [もう]ご飯を食べました。
+zh | 已经 | 我[已经]吃过饭了。
+es | ya | [Ya] he comido.
+vi | đã, rồi | Mình ăn [rồi].
+
+@ id | masih | 시간·약속
+ex | Dia [masih] belum datang.
+en | still | He [still] hasn't come.
+ko | 아직 | 그는 [아직] 안 왔어요.
+ja | まだ | 彼は[まだ]来ていません。
+zh | 还 | 他[还]没来。
+es | todavía | Él [todavía] no ha venido.
+vi | vẫn còn | Anh ấy [vẫn] chưa đến.
+
+@ id | mungkin | 감정·생각
+ex | [Mungkin] besok akan hujan.
+en | maybe, probably | It will [probably] rain tomorrow.
+ko | 아마 | [아마] 내일 비가 올 거예요.
+ja | たぶん | [たぶん]明日は雨です。
+zh | 可能, 大概 | 明天[可能]会下雨。
+es | quizá | [Quizá] mañana llueva.
+vi | có lẽ | [Có lẽ] mai trời mưa.
+
+@ id | bersama | 일상·약속
+ex | Ayo kita pergi [bersama].
+en | together | Let's go [together].
+ko | 함께 | 우리 [함께] 가요.
+ja | 一緒に | [一緒に]行きましょう。
+zh | 一起 | 我们[一起]去吧。
+es | juntos | Vamos [juntos].
+vi | cùng nhau | Mình đi [cùng nhau] đi.
+
+@ id | cukup | 자주 쓰는 표현
+ex | Segini sudah [cukup].
+en | enough | This much is [enough].
+ko | 충분히 | 이 정도면 [충분해요].
+ja | 十分だ | これくらいで[十分です]。
+zh | 足够 | 这些就[够]了。
+es | suficiente | Con esto es [suficiente].
+vi | đủ | Chừng này là [đủ] rồi.
+
+@ id | karena | 자주 쓰는 표현
+ex | Saya lelah [karena] tidur larut.
+en | because | I'm tired [because] I went to bed late.
+ko | 왜냐하면, ~때문에 | 늦게 잤기 [때문에] 피곤해요.
+ja | ～なので, なぜなら | 寝るのが遅かった[ので]疲れています。
+zh | 因为 | 我很累，[因为]睡得晚。
+es | porque | Estoy cansado [porque] me acosté tarde.
+vi | vì | Mình mệt [vì] ngủ muộn.
+
+@ id | sangat | 자주 쓰는 표현
+ex | Film ini [sangat] lucu.
+en | very, really | This movie is [very] funny.
+ko | 정말, 아주 | 이 영화는 [정말] 재미있어요.
+ja | とても | この映画は[とても]面白いです。
+zh | 非常 | 这部电影[非常]搞笑。
+es | muy | Esta película es [muy] divertida.
+vi | rất | Phim này [rất] vui.

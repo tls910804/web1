@@ -1,0 +1,224 @@
+@ zh-hsk3 | 办公室 | 회사·공부
+ex | 经理在[办公室]等你。
+en | office | The manager is waiting for you in the [office].
+ko | 사무실 | 부장님이 [사무실]에서 기다려요.
+ja | 事務所, オフィス | 部長が[オフィス]で待っています。
+es | oficina | El jefe te espera en la [oficina].
+id | ruang kantor | Manajer menunggumu di [ruang kantor].
+vi | văn phòng | Quản lý đang đợi bạn ở [văn phòng].
+
+@ zh-hsk3 | 办法 | 감정·생각
+ex | 我们一定能想出[办法]。
+en | way, solution | We're sure to think of a [way].
+ko | 방법 | 분명히 [방법]을 찾을 수 있을 거예요.
+ja | 方法 | きっと[方法]が見つかります。
+es | manera, solución | Seguro que se nos ocurre una [manera].
+id | cara | Kita pasti bisa menemukan [caranya].
+vi | cách giải quyết | Chắc chắn mình sẽ nghĩ ra [cách].
+
+@ zh-hsk3 | 搬 | 일상·약속
+ex | 我们下个月[搬]家。
+en | to move (house, things) | We're [moving] next month.
+ko | 옮기다, 이사하다 | 우리는 다음 달에 [이사해요].
+ja | 引っ越す, 運ぶ | 来月[引っ越し]ます。
+es | mudar, trasladar | El mes que viene nos [mudamos].
+id | pindah, memindahkan | Bulan depan kami [pindah] rumah.
+vi | chuyển, dọn | Tháng sau nhà mình [chuyển] nhà.
+
+@ zh-hsk3 | 帮忙 | 일상·약속
+ex | 谢谢你过来[帮忙]。
+en | to lend a hand | Thanks for coming over to [help out].
+ko | 거들다, 일을 돕다 | 와서 [도와줘서] 고마워요.
+ja | 手助けする | [手伝い]に来てくれてありがとう。
+es | echar una mano | Gracias por venir a [echar una mano].
+id | membantu (turun tangan) | Terima kasih sudah datang [membantu].
+vi | giúp một tay | Cảm ơn bạn đã qua [giúp một tay].
+
+@ zh-hsk3 | 比较 | 자주 쓰는 표현
+ex | 这里冬天[比较]冷。
+en | relatively, fairly | Winters here are [fairly] cold.
+ko | 비교적, 꽤 | 여기는 겨울이 [꽤] 추워요.
+ja | わりと, 比較的 | ここの冬は[わりと]寒いです。
+es | bastante | Aquí el invierno es [bastante] frío.
+id | agak, lumayan | Musim dingin di sini [lumayan] dingin.
+vi | tương đối | Mùa đông ở đây [khá] lạnh.
+
+@ zh-hsk3 | 比赛 | 취미·일
+ex | 昨天的足球[比赛]很精彩。
+en | match, competition | Yesterday's soccer [match] was great.
+ko | 경기, 대회 | 어제 축구 [경기]는 정말 재미있었어요.
+ja | 試合 | 昨日のサッカーの[試合]はすごかったです。
+es | partido, competición | El [partido] de ayer fue estupendo.
+id | pertandingan | [Pertandingan] bola kemarin seru sekali.
+vi | trận đấu | [Trận] bóng hôm qua hay lắm.
+
+@ zh-hsk3 | 笔记本 | 회사·공부
+ex | 我把电话号码写在[笔记本]上。
+en | notebook, laptop | I wrote the number in my [notebook].
+ko | 공책, 노트북 | 전화번호를 [공책]에 적었어요.
+ja | ノート | 電話番号を[ノート]に書きました。
+es | cuaderno | Apunté el número en mi [cuaderno].
+id | buku catatan | Saya menulis nomornya di [buku catatan].
+vi | sổ tay | Mình ghi số điện thoại vào [sổ].
+
+@ zh-hsk3 | 必须 | 자주 쓰는 표현
+ex | 明天你[必须]早点来。
+en | must | You [must] come early tomorrow.
+ko | 반드시 ~해야 한다 | 내일은 [꼭] 일찍 와야 해요.
+ja | 必ず～しなければならない | 明日は[必ず]早く来てください。
+es | tener que | Mañana [tienes que] venir pronto.
+id | harus | Besok kamu [harus] datang lebih awal.
+vi | bắt buộc phải | Mai bạn [phải] đến sớm đấy.
+
+@ zh-hsk3 | 变化 | 감정·생각
+ex | 这几年家乡的[变化]很大。
+en | change | My hometown has seen big [changes] lately.
+ko | 변화 | 몇 년 사이에 고향에 큰 [변화]가 있었어요.
+ja | 変化 | ここ数年、故郷の[変化]は大きいです。
+es | cambio | Mi pueblo ha tenido muchos [cambios] estos años.
+id | perubahan | [Perubahan] kampung halaman saya besar sekali.
+vi | sự thay đổi | Mấy năm nay quê mình [thay đổi] nhiều.
+
+@ zh-hsk3 | 别人 | 사람
+ex | 不要总是跟[别人]比。
+en | other people | Don't always compare yourself with [others].
+ko | 다른 사람, 남 | 늘 [남]하고 비교하지 마세요.
+ja | 他人 | いつも[人]と比べないでください。
+es | los demás | No te compares siempre con [los demás].
+id | orang lain | Jangan selalu membandingkan diri dengan [orang lain].
+vi | người khác | Đừng lúc nào cũng so với [người khác].
+
+@ zh-hsk3 | 冰箱 | 일상·약속
+ex | 牛奶放在[冰箱]里了。
+en | refrigerator | The milk is in the [fridge].
+ko | 냉장고 | 우유는 [냉장고]에 넣어 뒀어요.
+ja | 冷蔵庫 | 牛乳は[冷蔵庫]に入れました。
+es | nevera | La leche está en la [nevera].
+id | kulkas | Susunya ada di [kulkas].
+vi | tủ lạnh | Sữa để trong [tủ lạnh] rồi.
+
+@ zh-hsk3 | 才 | 시간·약속
+ex | 他十点[才]起床。
+en | not until, only then | He [didn't] get up until ten.
+ko | ~이 되어서야 | 그는 열 시[에야] 일어났어요.
+ja | やっと, ～になって初めて | 彼は十時に[なってやっと]起きました。
+es | no antes de | [No se levantó hasta] las diez.
+id | baru | Dia jam sepuluh [baru] bangun.
+vi | mãi mới | Mười giờ anh ấy [mới] dậy.
+
+@ zh-hsk3 | 菜单 | 음식
+ex | 请给我看一下[菜单]。
+en | menu | Could I see the [menu]?
+ko | 메뉴판 | [메뉴판] 좀 보여 주세요.
+ja | メニュー | [メニュー]を見せてください。
+es | la carta | ¿Me trae [la carta], por favor?
+id | daftar menu | Boleh lihat [menunya]?
+vi | thực đơn | Cho mình xem [thực đơn] nhé.
+
+@ zh-hsk3 | 参加 | 일상·약속
+ex | 你想[参加]这次活动吗？
+en | to take part, join | Do you want to [join] this event?
+ko | 참가하다, 참석하다 | 이번 행사에 [참가하고] 싶어요?
+ja | 参加する | 今回のイベントに[参加し]たいですか。
+es | participar | ¿Quieres [participar] en esta actividad?
+id | ikut serta | Kamu mau [ikut] acara ini?
+vi | tham gia | Bạn muốn [tham gia] hoạt động này không?
+
+@ zh-hsk3 | 层 | 장소
+ex | 我家住在六[层]。
+en | floor, story | We live on the sixth [floor].
+ko | 층 | 우리 집은 6[층]이에요.
+ja | 階 | 私の家は六[階]です。
+es | piso, planta | Vivimos en el sexto [piso].
+id | lantai | Rumah saya di [lantai] enam.
+vi | tầng | Nhà mình ở [tầng] sáu.
+
+@ zh-hsk3 | 超市 | 쇼핑·돈
+ex | 楼下有一个小[超市]。
+en | supermarket | There's a small [supermarket] downstairs.
+ko | 마트, 슈퍼마켓 | 아래에 작은 [마트]가 있어요.
+ja | スーパー | 下に小さな[スーパー]があります。
+es | supermercado | Abajo hay un [supermercado] pequeño.
+id | swalayan | Di bawah ada [swalayan] kecil.
+vi | siêu thị | Dưới nhà có một [siêu thị] nhỏ.
+
+@ zh-hsk3 | 衬衫 | 쇼핑·돈
+ex | 这件白[衬衫]很适合你。
+en | shirt | This white [shirt] suits you.
+ko | 셔츠, 와이셔츠 | 이 하얀 [셔츠] 잘 어울려요.
+ja | シャツ | この白い[シャツ]はよく似合います。
+es | camisa | Esta [camisa] blanca te queda muy bien.
+id | kemeja | [Kemeja] putih ini cocok buatmu.
+vi | áo sơ mi | Chiếc [sơ mi] trắng này hợp với bạn.
+
+@ zh-hsk3 | 成绩 | 회사·공부
+ex | 这次考试我的[成绩]不错。
+en | score, results | My [score] on this test was good.
+ko | 성적 | 이번 시험은 [성적]이 괜찮아요.
+ja | 成績 | 今回の試験は[成績]がよかったです。
+es | nota | He sacado buena [nota] en este examen.
+id | nilai | [Nilai] ujian saya kali ini bagus.
+vi | điểm số | Lần thi này [điểm] mình khá tốt.
+
+@ zh-hsk3 | 迟到 | 시간·약속
+ex | 对不起，我[迟到]了。
+en | to be late | Sorry, I'm [late].
+ko | 늦다, 지각하다 | 미안해요, [늦었어요].
+ja | 遅刻する | すみません、[遅刻し]ました。
+es | llegar tarde | Perdón, he [llegado tarde].
+id | terlambat | Maaf, saya [telat].
+vi | đến muộn | Xin lỗi, mình [đến muộn].
+
+@ zh-hsk3 | 除了 | 자주 쓰는 표현
+ex | [除了]星期一，我都有空。
+en | except, besides | I'm free every day [except] Monday.
+ko | ~을 빼고, ~말고 | 월요일[만 빼고] 다 시간 돼요.
+ja | ～を除いて | 月曜日[以外]は空いています。
+es | excepto | [Excepto] los lunes, estoy libre.
+id | selain, kecuali | [Selain] hari Senin, saya luang.
+vi | ngoại trừ | [Trừ] thứ Hai ra, mình đều rảnh.
+
+@ zh-hsk3 | 船 | 여행·교통
+ex | 我们坐[船]去那个小岛。
+en | boat, ship | We're taking a [boat] to the island.
+ko | 배 | [배]를 타고 그 섬에 가요.
+ja | 船 | [船]でその島へ行きます。
+es | barco | Vamos en [barco] a la isla.
+id | kapal | Kami naik [kapal] ke pulau itu.
+vi | thuyền, tàu thủy | Chúng mình đi [thuyền] ra đảo.
+
+@ zh-hsk3 | 春天 | 날씨·건강
+ex | [春天]到了，花都开了。
+en | spring | [Spring] is here and the flowers are out.
+ko | 봄 | [봄]이 와서 꽃이 다 피었어요.
+ja | 春 | [春]になって花が咲きました。
+es | primavera | Ya es [primavera] y todo ha florecido.
+id | musim semi | [Musim semi] tiba, bunga bermekaran.
+vi | mùa xuân | [Mùa xuân] đến, hoa nở khắp nơi.
+
+@ zh-hsk3 | 词典 | 회사·공부
+ex | 不认识的词可以查[词典]。
+en | dictionary | Look up new words in a [dictionary].
+ko | 사전 | 모르는 단어는 [사전]을 찾아보면 돼요.
+ja | 辞書 | 知らない言葉は[辞書]で調べられます。
+es | diccionario | Busca en el [diccionario] las palabras nuevas.
+id | kamus | Kata yang tidak diketahui bisa dicari di [kamus].
+vi | từ điển | Từ nào không biết thì tra [từ điển].
+
+@ zh-hsk3 | 打算 | 일상·약속
+ex | 周末你[打算]做什么？
+en | to plan to | What are you [planning] to do this weekend?
+ko | ~할 생각이다, 예정하다 | 주말에 뭐 할 [생각이에요]?
+ja | ～するつもり | 週末は何をする[つもり]ですか。
+es | pensar hacer | ¿Qué [piensas] hacer este finde?
+id | berencana | Akhir pekan kamu [berencana] apa?
+vi | dự định | Cuối tuần bạn [định] làm gì?
+
+@ zh-hsk3 | 蛋糕 | 음식
+ex | 她亲手做了一个生日[蛋糕]。
+en | cake | She made a birthday [cake] herself.
+ko | 케이크 | 그녀는 직접 생일 [케이크]를 만들었어요.
+ja | ケーキ | 彼女は手作りの誕生日[ケーキ]を作りました。
+es | pastel, tarta | Ella misma hizo una [tarta] de cumpleaños.
+id | kue tar | Dia membuat sendiri [kue] ulang tahun.
+vi | bánh kem | Cô ấy tự làm một cái [bánh] sinh nhật.

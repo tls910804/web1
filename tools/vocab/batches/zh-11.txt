@@ -1,0 +1,224 @@
+@ zh-hsk12 | 中国 | 장소
+ex | 我想去[中国]看看。
+en | China | I want to visit [China].
+ko | 중국 | [중국]에 한번 가 보고 싶어요.
+ja | 中国 | [中国]に行ってみたいです。
+es | China | Quiero conocer [China].
+id | Tiongkok | Saya ingin pergi ke [Tiongkok].
+vi | Trung Quốc | Mình muốn đến [Trung Quốc] xem sao.
+
+@ zh-hsk12 | 商店 | 장소
+ex | 那个[商店]九点开门。
+en | shop, store | That [store] opens at nine.
+ko | 가게, 상점 | 그 [가게]는 아홉 시에 열어요.
+ja | 店 | あの[店]は九時に開きます。
+es | tienda | Esa [tienda] abre a las nueve.
+id | toko | [Toko] itu buka jam sembilan.
+vi | cửa hàng | [Cửa hàng] đó mở lúc chín giờ.
+
+@ zh-hsk12 | 机场 | 여행·교통
+ex | 我去[机场]接朋友。
+en | airport | I'm going to the [airport] to pick up a friend.
+ko | 공항 | 친구를 마중하러 [공항]에 가요.
+ja | 空港 | 友達を迎えに[空港]へ行きます。
+es | aeropuerto | Voy al [aeropuerto] a recoger a un amigo.
+id | bandara | Saya ke [bandara] menjemput teman.
+vi | sân bay | Mình ra [sân bay] đón bạn.
+
+@ zh-hsk12 | 车站 | 여행·교통
+ex | [车站]离这里很近。
+en | station, stop | The [station] is close to here.
+ko | 역, 정류장 | [역]은 여기서 가까워요.
+ja | 駅 | [駅]はここから近いです。
+es | estación | La [estación] está muy cerca de aquí.
+id | stasiun | [Stasiunnya] dekat dari sini.
+vi | bến xe, nhà ga | [Bến xe] gần đây lắm.
+
+@ zh-hsk12 | 公司 | 회사·공부
+ex | 我们[公司]在市中心。
+en | company | Our [company] is downtown.
+ko | 회사 | 우리 [회사]는 시내에 있어요.
+ja | 会社 | うちの[会社]は中心街にあります。
+es | empresa | Nuestra [empresa] está en el centro.
+id | perusahaan | [Kantor] kami ada di pusat kota.
+vi | công ty | [Công ty] mình ở trung tâm thành phố.
+
+@ zh-hsk12 | 房子 | 장소
+ex | 他们买了一套新[房子]。
+en | house, apartment | They bought a new [house].
+ko | 집 (건물) | 그들은 새 [집]을 샀어요.
+ja | 家, 住宅 | 二人は新しい[家]を買いました。
+es | vivienda | Han comprado una [casa] nueva.
+id | rumah (bangunan) | Mereka membeli [rumah] baru.
+vi | căn nhà | Họ mua một [căn nhà] mới.
+
+@ zh-hsk12 | 地方 | 장소
+ex | 这个[地方]很漂亮。
+en | place | This [place] is really pretty.
+ko | 곳, 장소 | 이 [곳]은 정말 예뻐요.
+ja | 所, 場所 | この[場所]はとてもきれいです。
+es | lugar | Este [lugar] es muy bonito.
+id | tempat | [Tempat] ini cantik sekali.
+vi | nơi, chỗ | [Chỗ] này đẹp quá.
+
+@ zh-hsk12 | 米饭 | 음식
+ex | 我每天都吃[米饭]。
+en | cooked rice | I eat [rice] every day.
+ko | 밥, 쌀밥 | 저는 매일 [밥]을 먹어요.
+ja | ご飯 | 毎日[ご飯]を食べます。
+es | arroz cocido | Como [arroz] todos los días.
+id | nasi | Saya makan [nasi] setiap hari.
+vi | cơm | Ngày nào mình cũng ăn [cơm].
+
+@ zh-hsk12 | 菜 | 음식
+ex | 妈妈做的[菜]很好吃。
+en | dish, vegetables | Mom's [cooking] is delicious.
+ko | 요리, 반찬 | 엄마가 만든 [요리]는 정말 맛있어요.
+ja | 料理, おかず | 母の[料理]はおいしいです。
+es | plato (comida) | Los [platos] de mi madre están riquísimos.
+id | masakan | [Masakan] Ibu enak sekali.
+vi | món ăn | [Món] mẹ nấu ngon lắm.
+
+@ zh-hsk12 | 茶 | 음식
+ex | 您喝[茶]还是喝水？
+en | tea | Would you like [tea] or water?
+ko | 차 (마시는) | [차] 드릴까요, 물 드릴까요?
+ja | お茶 | [お茶]とお水、どちらにしますか。
+es | té | ¿Quiere [té] o agua?
+id | teh | Mau minum [teh] atau air?
+vi | trà | Bác uống [trà] hay nước ạ?
+
+@ zh-hsk12 | 苹果 | 음식
+ex | 这个[苹果]很甜。
+en | apple | This [apple] is very sweet.
+ko | 사과 | 이 [사과]는 아주 달아요.
+ja | りんご | この[りんご]はとても甘いです。
+es | manzana | Esta [manzana] está muy dulce.
+id | apel | [Apel] ini manis sekali.
+vi | quả táo | Quả [táo] này ngọt lắm.
+
+@ zh-hsk12 | 鸡蛋 | 음식
+ex | 早饭我吃了一个[鸡蛋]。
+en | egg | I had an [egg] for breakfast.
+ko | 달걀 | 아침에 [달걀] 하나를 먹었어요.
+ja | 卵 | 朝ご飯に[卵]を一つ食べました。
+es | huevo | Desayuné un [huevo].
+id | telur | Saya sarapan satu [telur].
+vi | trứng | Bữa sáng mình ăn một quả [trứng].
+
+@ zh-hsk12 | 羊肉 | 음식
+ex | 这家店的[羊肉]很有名。
+en | lamb, mutton | This place is famous for its [lamb].
+ko | 양고기 | 이 집은 [양고기]가 유명해요.
+ja | 羊肉 | この店は[羊肉]が有名です。
+es | cordero | El [cordero] de este sitio es famoso.
+id | daging kambing | [Daging kambing] di sini terkenal.
+vi | thịt cừu | [Thịt cừu] quán này nổi tiếng lắm.
+
+@ zh-hsk12 | 牛奶 | 음식
+ex | 睡觉前喝点[牛奶]吧。
+en | milk | Have some [milk] before bed.
+ko | 우유 | 자기 전에 [우유] 좀 마셔요.
+ja | 牛乳 | 寝る前に[牛乳]を少し飲んでくださいね。
+es | leche | Bebe un poco de [leche] antes de dormir.
+id | susu | Minum [susu] sedikit sebelum tidur.
+vi | sữa | Uống chút [sữa] trước khi ngủ đi.
+
+@ zh-hsk12 | 鱼 | 음식
+ex | 你喜欢吃[鱼]吗？
+en | fish | Do you like eating [fish]?
+ko | 생선, 물고기 | [생선] 좋아해요?
+ja | 魚 | [魚]は好きですか。
+es | pescado | ¿Te gusta el [pescado]?
+id | ikan | Kamu suka makan [ikan]?
+vi | cá | Bạn thích ăn [cá] không?
+
+@ zh-hsk12 | 面条 | 음식
+ex | 中午我想吃[面条]。
+en | noodles | I feel like [noodles] for lunch.
+ko | 국수 | 점심에는 [국수]를 먹고 싶어요.
+ja | 麺 | 昼は[麺]が食べたいです。
+es | fideos | Al mediodía me apetecen [fideos].
+id | mi | Siang ini saya ingin makan [mi].
+vi | mì sợi | Trưa nay mình muốn ăn [mì].
+
+@ zh-hsk12 | 咖啡 | 음식
+ex | 我想要一杯热[咖啡]。
+en | coffee | I'd like a hot [coffee].
+ko | 커피 | 따뜻한 [커피] 한 잔 주세요.
+ja | コーヒー | ホット[コーヒー]を一杯ください。
+es | café | Quiero un [café] caliente.
+id | kopi | Saya mau secangkir [kopi] panas.
+vi | cà phê | Cho mình một cốc [cà phê] nóng.
+
+@ zh-hsk12 | 杯子 | 일상·약속
+ex | 这个[杯子]是谁的？
+en | cup, glass | Whose [cup] is this?
+ko | 컵 | 이 [컵]은 누구 거예요?
+ja | コップ | この[コップ]は誰のですか。
+es | vaso, taza | ¿De quién es este [vaso]?
+id | gelas | [Gelas] ini punya siapa?
+vi | cái cốc | Cái [cốc] này của ai?
+
+@ zh-hsk12 | 衣服 | 쇼핑·돈
+ex | 我想买几件新[衣服]。
+en | clothes | I want to buy some new [clothes].
+ko | 옷 | 새 [옷]을 몇 벌 사고 싶어요.
+ja | 服 | 新しい[服]を何着か買いたいです。
+es | ropa | Quiero comprarme [ropa] nueva.
+id | baju | Saya ingin membeli beberapa [baju] baru.
+vi | quần áo | Mình muốn mua mấy bộ [quần áo] mới.
+
+@ zh-hsk12 | 东西 | 쇼핑·돈
+ex | 我去超市买点[东西]。
+en | thing, stuff | I'm going to the supermarket to get some [things].
+ko | 물건, 것 | 마트에 [물건] 좀 사러 가요.
+ja | 物 | スーパーへ[物]を少し買いに行きます。
+es | cosas | Voy al súper a comprar unas [cosas].
+id | barang | Saya ke supermarket beli beberapa [barang].
+vi | đồ đạc | Mình đi siêu thị mua ít [đồ].
+
+@ zh-hsk12 | 电视 | 취미·일
+ex | 爷爷喜欢看[电视]。
+en | TV | Grandpa likes watching [TV].
+ko | 텔레비전 | 할아버지는 [텔레비전] 보는 걸 좋아하세요.
+ja | テレビ | 祖父は[テレビ]を見るのが好きです。
+es | televisión | A mi abuelo le gusta ver la [tele].
+id | televisi | Kakek suka menonton [TV].
+vi | ti vi | Ông thích xem [ti vi].
+
+@ zh-hsk12 | 手机 | 일상·약속
+ex | 我的[手机]没电了。
+en | cell phone | My [phone] is out of battery.
+ko | 휴대폰 | 제 [휴대폰] 배터리가 다 됐어요.
+ja | 携帯電話 | [携帯]の電池が切れました。
+es | móvil | Mi [móvil] se ha quedado sin batería.
+id | ponsel | Baterai [HP] saya habis.
+vi | điện thoại di động | [Điện thoại] mình hết pin rồi.
+
+@ zh-hsk12 | 自行车 | 여행·교통
+ex | 我骑[自行车]上学。
+en | bicycle | I ride my [bike] to school.
+ko | 자전거 | [자전거]를 타고 학교에 가요.
+ja | 自転車 | [自転車]で学校へ通っています。
+es | bicicleta | Voy a clase en [bicicleta].
+id | sepeda | Saya naik [sepeda] ke sekolah.
+vi | xe đạp | Mình đi [xe đạp] đến trường.
+
+@ zh-hsk12 | 飞机 | 여행·교통
+ex | [飞机]几点起飞？
+en | airplane | What time does the [plane] take off?
+ko | 비행기 | [비행기]는 몇 시에 출발해요?
+ja | 飛行機 | [飛行機]は何時に出ますか。
+es | avión | ¿A qué hora sale el [avión]?
+id | pesawat | [Pesawatnya] berangkat jam berapa?
+vi | máy bay | Mấy giờ [máy bay] cất cánh?
+
+@ zh-hsk12 | 出租车 | 여행·교통
+ex | 我们坐[出租车]去吧。
+en | taxi | Let's take a [taxi].
+ko | 택시 | [택시] 타고 가요.
+ja | タクシー | [タクシー]で行きましょう。
+es | taxi | Vamos en [taxi].
+id | taksi | Kita naik [taksi] saja.
+vi | taxi | Mình đi [taxi] nhé.

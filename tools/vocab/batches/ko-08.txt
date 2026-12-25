@@ -1,0 +1,224 @@
+@ ko | 잡다 | 기본 동사·형용사
+ex | 제 손을 [잡으세요].
+en | to hold, to catch | Please [hold] my hand.
+ja | つかむ、握る | 私の手を[握って]ください。
+zh | 抓住，握 | 请[抓住]我的手。
+es | agarrar | [Agarre] mi mano.
+id | memegang | [Pegang] tangan saya.
+vi | nắm lấy | Hãy [nắm] tay mình.
+
+@ ko | 밀다 | 기본 동사·형용사
+ex | 문을 [미세요].
+en | to push | Please [push] the door.
+ja | 押す | ドアを[押して]ください。
+zh | 推 | 请[推]门。
+es | empujar | [Empuje] la puerta.
+id | mendorong | [Dorong] pintunya.
+vi | đẩy | Hãy [đẩy] cửa.
+
+@ ko | 당기다 | 기본 동사·형용사
+ex | 문을 [당기세요].
+en | to pull | Please [pull] the door.
+ja | 引く | ドアを[引いて]ください。
+zh | 拉 | 请[拉]门。
+es | tirar | [Tire] de la puerta.
+id | menarik | [Tarik] pintunya.
+vi | kéo | Hãy [kéo] cửa.
+
+@ ko | 믿다 | 감정·생각
+ex | 저는 그 말을 [믿어요].
+en | to believe | I [believe] that.
+ja | 信じる | 私はその話を[信じます]。
+zh | 相信 | 我[相信]那句话。
+es | creer | Yo [creo] eso.
+id | percaya | Saya [percaya] kata-kata itu.
+vi | tin tưởng | Mình [tin] lời đó.
+
+@ ko | 걱정하다 | 감정·생각
+ex | 너무 [걱정하지] 마세요.
+en | to worry | Please don't [worry] too much.
+ja | 心配する | あまり[心配し]ないでください。
+zh | 担心 | 请不要太[担心]。
+es | preocuparse | No [se preocupe] demasiado.
+id | khawatir | Jangan terlalu [khawatir].
+vi | lo lắng | Đừng [lo] quá.
+
+@ ko | 사랑하다 | 감정·생각
+ex | 저는 가족을 [사랑해요].
+en | to love | I [love] my family.
+ja | 愛する | 私は家族を[愛しています]。
+zh | 爱 | 我[爱]我的家人。
+es | amar | [Amo] a mi familia.
+id | mencintai | Saya [mencintai] keluarga saya.
+vi | yêu | Mình [yêu] gia đình.
+
+@ ko | 결혼하다 | 사람
+ex | 그들은 내년에 [결혼해요].
+en | to marry | They will [marry] next year.
+ja | 結婚する | 二人は来年[結婚します]。
+zh | 结婚 | 他们明年[结婚]。
+es | casarse | Ellos [se casan] el año que viene.
+id | menikah | Mereka [menikah] tahun depan.
+vi | kết hôn | Họ sẽ [cưới] vào năm sau.
+
+@ ko | 태어나다 | 사람
+ex | 저는 부산에서 [태어났어요].
+en | to be born | I was [born] in Busan.
+ja | 生まれる | 私は釜山で[生まれました]。
+zh | 出生 | 我[出生]在釜山。
+es | nacer | [Nací] en Busan.
+id | lahir | Saya [lahir] di Busan.
+vi | được sinh ra | Mình [sinh] ra ở Busan.
+
+@ ko | 살다 | 사람
+ex | 저는 서울에 [살아요].
+en | to live | I [live] in Seoul.
+ja | 住む、暮らす | 私はソウルに[住んで]います。
+zh | 居住 | 我[住]在首尔。
+es | vivir | [Vivo] en Seúl.
+id | tinggal | Saya [tinggal] di Seoul.
+vi | sinh sống | Mình [sống] ở Seoul.
+
+@ ko | 보여 주다 | 기본 동사·형용사
+ex | 사진을 [보여] 주세요.
+en | to show | Please [show] me the photo.
+ja | 見せる | 写真を[見せて]ください。
+zh | 给…看 | 请把照片[给我看看]。
+es | mostrar, enseñar | [Enséñeme] la foto, por favor.
+id | memperlihatkan | Tolong [perlihatkan] fotonya.
+vi | cho xem | [Cho] mình xem ảnh với.
+
+@ ko | 무겁다 | 기본 동사·형용사
+ex | 이 가방은 너무 [무거워요].
+en | to be heavy | This bag is too [heavy].
+ja | 重い | このかばんは[重]すぎます。
+zh | 重 | 这个包太[重]了。
+es | pesado | Este bolso es demasiado [pesado].
+id | berat | Tas ini terlalu [berat].
+vi | nặng | Cái túi này [nặng] quá.
+
+@ ko | 가볍다 | 기본 동사·형용사
+ex | 이 노트북은 아주 [가벼워요].
+en | to be light | This laptop is very [light].
+ja | 軽い | このノートパソコンはとても[軽い]です。
+zh | 轻 | 这台笔记本很[轻]。
+es | ligero | Este portátil es muy [ligero].
+id | ringan | Laptop ini [ringan] sekali.
+vi | nhẹ | Cái laptop này rất [nhẹ].
+
+@ ko | 빠르다 | 여행·교통
+ex | 이 기차는 [빨라요].
+en | to be fast | This train is [fast].
+ja | 速い | この列車は[速い]です。
+zh | 快 | 这趟火车很[快]。
+es | rápido | Este tren es [rápido].
+id | cepat | Kereta ini [cepat].
+vi | nhanh | Chuyến tàu này [nhanh].
+
+@ ko | 느리다 | 기본 동사·형용사
+ex | 인터넷이 너무 [느려요].
+en | to be slow | The internet is too [slow].
+ja | 遅い（速度） | インターネットが[遅]すぎます。
+zh | 慢 | 网速太[慢]了。
+es | lento | El internet va demasiado [lento].
+id | lambat | Internetnya terlalu [lambat].
+vi | chậm | Mạng [chậm] quá.
+
+@ ko | 덥다 | 날씨·건강
+ex | 오늘은 정말 [더워요].
+en | to be hot | It is really [hot] today.
+ja | 暑い | 今日は本当に[暑い]です。
+zh | 热 | 今天真[热]。
+es | caluroso | Hoy hace mucho [calor].
+id | panas | Hari ini [panas] sekali.
+vi | nóng | Hôm nay [nóng] thật.
+
+@ ko | 춥다 | 날씨·건강
+ex | 밖은 아주 [추워요].
+en | to be cold | It is very [cold] outside.
+ja | 寒い | 外はとても[寒い]です。
+zh | 冷 | 外面很[冷]。
+es | frío | Fuera hace mucho [frío].
+id | dingin | Di luar [dingin] sekali.
+vi | lạnh | Bên ngoài [lạnh] lắm.
+
+@ ko | 시원하다 | 날씨·건강
+ex | 바람이 [시원해요].
+en | to be cool | The wind is [cool].
+ja | 涼しい | 風が[涼しい]です。
+zh | 凉快 | 风很[凉快]。
+es | fresco | El viento está [fresco].
+id | sejuk | Anginnya [sejuk].
+vi | mát mẻ | Gió [mát] quá.
+
+@ ko | 따뜻하다 | 날씨·건강
+ex | 이 방은 [따뜻해요].
+en | to be warm | This room is [warm].
+ja | 暖かい | この部屋は[暖かい]です。
+zh | 暖和 | 这个房间很[暖和]。
+es | cálido | Esta habitación está [cálida].
+id | hangat | Kamar ini [hangat].
+vi | ấm áp | Phòng này [ấm].
+
+@ ko | 깨끗하다 | 기본 동사·형용사
+ex | 방이 아주 [깨끗해요].
+en | to be clean | The room is very [clean].
+ja | きれいだ、清潔だ | 部屋がとても[きれい]です。
+zh | 干净 | 房间很[干净]。
+es | limpio | La habitación está muy [limpia].
+id | bersih | Kamarnya [bersih] sekali.
+vi | sạch sẽ | Phòng rất [sạch].
+
+@ ko | 더럽다 | 기본 동사·형용사
+ex | 손이 [더러워요].
+en | to be dirty | My hands are [dirty].
+ja | 汚い | 手が[汚い]です。
+zh | 脏 | 我的手很[脏]。
+es | sucio | Tengo las manos [sucias].
+id | kotor | Tangan saya [kotor].
+vi | bẩn | Tay mình [bẩn].
+
+@ ko | 위험하다 | 감정·생각
+ex | 이 길은 [위험해요].
+en | to be dangerous | This road is [dangerous].
+ja | 危ない、危険だ | この道は[危ない]です。
+zh | 危险 | 这条路很[危险]。
+es | peligroso | Este camino es [peligroso].
+id | berbahaya | Jalan ini [berbahaya].
+vi | nguy hiểm | Con đường này [nguy hiểm].
+
+@ ko | 안전하다 | 장소
+ex | 이 동네는 [안전해요].
+en | to be safe | This neighborhood is [safe].
+ja | 安全だ | この町は[安全]です。
+zh | 安全 | 这一带很[安全]。
+es | seguro | Este barrio es [seguro].
+id | aman | Lingkungan ini [aman].
+vi | an toàn | Khu này [an toàn].
+
+@ ko | 시끄럽다 | 기본 동사·형용사
+ex | 밖이 너무 [시끄러워요].
+en | to be noisy | It is too [noisy] outside.
+ja | うるさい | 外がとても[うるさい]です。
+zh | 吵 | 外面太[吵]了。
+es | ruidoso | Hay demasiado [ruido] fuera.
+id | berisik | Di luar [berisik] sekali.
+vi | ồn ào | Bên ngoài [ồn] quá.
+
+@ ko | 똑똑하다 | 사람
+ex | 그 아이는 아주 [똑똑해요].
+en | to be smart | That child is very [smart].
+ja | 賢い、頭がいい | あの子はとても[賢い]です。
+zh | 聪明 | 那个孩子很[聪明]。
+es | listo, inteligente | Ese niño es muy [listo].
+id | pintar | Anak itu [pintar] sekali.
+vi | thông minh | Đứa bé đó rất [thông minh].
+
+@ ko | 친절하다 | 사람
+ex | 점원이 아주 [친절해요].
+en | to be kind | The clerk is very [kind].
+ja | 親切だ | 店員さんがとても[親切]です。
+zh | 热情，亲切 | 店员很[热情]。
+es | amable | El dependiente es muy [amable].
+id | ramah | Pegawainya [ramah] sekali.
+vi | tử tế | Nhân viên rất [nhiệt tình].

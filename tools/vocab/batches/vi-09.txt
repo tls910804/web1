@@ -1,0 +1,224 @@
+@ vi-nltv | nghề nghiệp | 회사·공부
+ex | [Nghề nghiệp] của anh là gì?
+en | occupation | What is your [occupation]?
+ko | 직업 | [직업]이 뭐예요?
+ja | 職業 | ご[職業]は何ですか。
+zh | 职业 | 你的[职业]是什么？
+es | profesión | ¿Cuál es su [profesión]?
+id | profesi | Apa [profesi] Anda?
+
+@ vi-nltv | quốc tịch | 사람
+ex | Xin ghi rõ [quốc tịch] vào đây.
+en | nationality | Please write your [nationality] here.
+ko | 국적 | 여기에 [국적]을 적어 주세요.
+ja | 国籍 | こちらに[国籍]をご記入ください。
+zh | 国籍 | 请在这里写明[国籍]。
+es | nacionalidad | Indique aquí su [nacionalidad], por favor.
+id | kewarganegaraan | Silakan tulis [kewarganegaraan] di sini.
+
+@ vi-nltv | địa chỉ | 장소
+ex | Anh gửi cho tôi [địa chỉ] nhé.
+en | address | Send me the [address], please.
+ko | 주소 | [주소] 좀 보내 주세요.
+ja | 住所 | [住所]を送ってください。
+zh | 地址 | 你把[地址]发给我吧。
+es | dirección | Mándame la [dirección], por favor.
+id | alamat | Tolong kirimkan [alamat]nya.
+
+@ vi-nltv | sinh viên | 회사·공부
+ex | [Sinh viên] được giảm nửa giá vé.
+en | university student | [Students] get half-price tickets.
+ko | 대학생 | [대학생]은 표가 반값이에요.
+ja | 大学生 | [学生]はチケットが半額です。
+zh | 大学生 | [大学生]门票半价。
+es | universitario | Los [universitarios] pagan la mitad de la entrada.
+id | mahasiswa | [Mahasiswa] dapat tiket setengah harga.
+
+@ vi-nltv | giáo viên | 회사·공부
+ex | Chị tôi là [giáo viên] tiểu học.
+en | teacher | My sister is an elementary school [teacher].
+ko | 교사, 선생님 | 우리 언니는 초등학교 [교사]예요.
+ja | 教師、先生 | 姉は小学校の[先生]です。
+zh | 教师，老师 | 我姐姐是小学[老师]。
+es | profesor | Mi hermana es [maestra] de primaria.
+id | guru | Kakak saya [guru] SD.
+
+@ vi-nltv | nhân viên | 회사·공부
+ex | [Nhân viên] ở đây rất nhiệt tình.
+en | staff, employee | The [staff] here are very helpful.
+ko | 직원 | 여기 [직원]들은 아주 친절해요.
+ja | 店員、職員 | ここの[スタッフ]はとても親切です。
+zh | 员工，店员 | 这里的[店员]很热情。
+es | empleado | Los [empleados] de aquí son muy atentos.
+id | karyawan | [Karyawan] di sini sangat ramah.
+
+@ vi-nltv | đồng nghiệp | 회사·공부
+ex | Tôi đi ăn trưa với [đồng nghiệp].
+en | colleague | I'm having lunch with my [colleagues].
+ko | 동료 | [동료]들이랑 점심 먹으러 가요.
+ja | 同僚 | [同僚]とお昼を食べに行きます。
+zh | 同事 | 我跟[同事]去吃午饭。
+es | compañero de trabajo | Voy a comer con mis [compañeros].
+id | rekan kerja | Saya makan siang dengan [rekan kerja].
+
+@ vi-nltv | cuộc họp | 회사·공부
+ex | [Cuộc họp] bắt đầu lúc chín giờ.
+en | meeting | The [meeting] starts at nine.
+ko | 회의 | [회의]는 아홉 시에 시작해요.
+ja | 会議 | [会議]は九時に始まります。
+zh | 会议 | [会议]九点开始。
+es | reunión | La [reunión] empieza a las nueve.
+id | rapat | [Rapat] mulai jam sembilan.
+
+@ vi-nltv | lịch | 시간·약속
+ex | Tuần này [lịch] của tôi kín rồi.
+en | schedule, calendar | My [schedule] is full this week.
+ko | 일정, 달력 | 이번 주는 [일정]이 꽉 찼어요.
+ja | 予定 | 今週は[予定]がいっぱいです。
+zh | 日程 | 我这周[日程]排满了。
+es | agenda | Esta semana tengo la [agenda] llena.
+id | jadwal | Minggu ini [jadwal] saya penuh.
+
+@ vi-nltv | hẹn | 일상·약속
+ex | Mình [hẹn] nhau ở cổng trường nhé.
+en | to arrange to meet | Let's [arrange to meet] at the school gate.
+ko | 약속하다 | 교문에서 만나기로 [약속해요].
+ja | 待ち合わせる | 校門で[待ち合わせ]しましょう。
+zh | 约 | 我们[约]在校门口吧。
+es | quedar | Vamos a [quedar] en la puerta del colegio.
+id | janjian | Kita [janjian] di gerbang sekolah, ya.
+
+@ vi-nltv | hủy | 일상·약속
+ex | Tôi muốn [hủy] đặt phòng.
+en | to cancel | I'd like to [cancel] my room booking.
+ko | 취소하다 | 객실 예약을 [취소하고] 싶어요.
+ja | キャンセルする | 部屋の予約を[キャンセルし]たいです。
+zh | 取消 | 我想[取消]订房。
+es | cancelar | Quiero [cancelar] la reserva de la habitación.
+id | membatalkan | Saya mau [membatalkan] pesanan kamar.
+
+@ vi-nltv | đặt | 여행·교통
+ex | Tôi đã [đặt] bàn cho hai người.
+en | to book, to reserve | I've [booked] a table for two.
+ko | 예약하다 | 두 명 자리를 [예약해] 놨어요.
+ja | 予約する | 二人で席を[予約して]あります。
+zh | 预订 | 我[订]了一张两人桌。
+es | reservar | He [reservado] mesa para dos.
+id | memesan | Saya sudah [pesan] meja untuk dua orang.
+
+@ vi-nltv | thay đổi | 일상·약속
+ex | Chúng tôi phải [thay đổi] kế hoạch.
+en | to change | We have to [change] our plans.
+ko | 바꾸다, 변경하다 | 우리는 계획을 [바꿔야] 해요.
+ja | 変更する | 計画を[変更し]なければなりません。
+zh | 改变 | 我们得[改变]计划。
+es | cambiar, modificar | Tenemos que [cambiar] de planes.
+id | mengubah | Kami harus [mengubah] rencana.
+
+@ vi-nltv | kế hoạch | 일상·약속
+ex | Cuối tuần bạn có [kế hoạch] gì?
+en | plan | Do you have any [plans] this weekend?
+ko | 계획 | 주말에 무슨 [계획] 있어요?
+ja | 計画、予定 | 週末は何か[計画]がありますか。
+zh | 计划 | 你周末有什么[计划]？
+es | plan | ¿Tienes algún [plan] para el fin de semana?
+id | rencana | Akhir pekan ada [rencana] apa?
+
+@ vi-nltv | chuẩn bị | 일상·약속
+ex | Tôi đang [chuẩn bị] bữa tối.
+en | to prepare | I'm [preparing] dinner.
+ko | 준비하다 | 저녁을 [준비하고] 있어요.
+ja | 準備する | 夕食を[準備して]います。
+zh | 准备 | 我正在[准备]晚饭。
+es | preparar | Estoy [preparando] la cena.
+id | menyiapkan | Saya sedang [menyiapkan] makan malam.
+
+@ vi-nltv | bắt đầu | 기본 동사·형용사
+ex | Lớp học [bắt đầu] từ tháng sau.
+en | to begin | The class [starts] next month.
+ko | 시작하다 | 수업은 다음 달부터 [시작해요].
+ja | 始まる | 授業は来月から[始まり]ます。
+zh | 开始 | 课从下个月[开始]。
+es | empezar | El curso [empieza] el mes que viene.
+id | mulai | Kelasnya [mulai] bulan depan.
+
+@ vi-nltv | kết thúc | 기본 동사·형용사
+ex | Trận đấu [kết thúc] lúc mười giờ.
+en | to end | The match [ended] at ten.
+ko | 끝나다 | 경기는 열 시에 [끝났어요].
+ja | 終わる | 試合は十時に[終わり]ました。
+zh | 结束 | 比赛十点[结束]了。
+es | terminar | El partido [terminó] a las diez.
+id | berakhir | Pertandingannya [berakhir] jam sepuluh.
+
+@ vi-nltv | tiếp tục | 기본 동사·형용사
+ex | Nghỉ một lát rồi [tiếp tục] nhé.
+en | to continue | Let's take a break and then [continue].
+ko | 계속하다 | 잠깐 쉬고 [계속합시다].
+ja | 続ける | 少し休んでから[続け]ましょう。
+zh | 继续 | 休息一下再[继续]吧。
+es | continuar | Descansamos un poco y [seguimos].
+id | melanjutkan | Istirahat sebentar lalu [lanjut], ya.
+
+@ vi-nltv | hoàn thành | 회사·공부
+ex | Tôi vừa [hoàn thành] báo cáo.
+en | to complete | I've just [completed] the report.
+ko | 완성하다, 끝마치다 | 방금 보고서를 [끝냈어요].
+ja | 完成させる | ちょうど報告書を[仕上げ]ました。
+zh | 完成 | 我刚[完成]报告。
+es | completar | Acabo de [terminar] el informe.
+id | menyelesaikan | Saya baru saja [menyelesaikan] laporan.
+
+@ vi-nltv | giải thích | 회사·공부
+ex | Thầy [giải thích] bài rất dễ hiểu.
+en | to explain | The teacher [explains] the lesson very clearly.
+ko | 설명하다 | 선생님은 수업을 아주 쉽게 [설명해] 주세요.
+ja | 説明する | 先生はとても分かりやすく[説明して]くれます。
+zh | 解释，讲解 | 老师[讲解]得很好懂。
+es | explicar | El profesor [explica] la lección muy claro.
+id | menjelaskan | Pak Guru [menjelaskan] pelajaran dengan jelas.
+
+@ vi-nltv | luyện tập | 회사·공부
+ex | Muốn nói giỏi phải [luyện tập] nhiều.
+en | to practice | To speak well you must [practice] a lot.
+ko | 연습하다 | 말을 잘하려면 많이 [연습해야] 해요.
+ja | 練習する | 上手に話すにはたくさん[練習し]なければなりません。
+zh | 练习 | 想说得好就得多[练习]。
+es | practicar | Para hablar bien hay que [practicar] mucho.
+id | berlatih | Biar lancar bicara harus banyak [berlatih].
+
+@ vi-nltv | kỳ thi | 회사·공부
+ex | [Kỳ thi] sắp đến nên em lo lắm.
+en | exam period, examination | The [exam] is coming, so I'm anxious.
+ko | 시험 | [시험]이 다가와서 걱정돼요.
+ja | 試験 | [試験]が近いのでとても心配です。
+zh | 考试 | [考试]快到了，我很担心。
+es | examen | Se acerca el [examen] y estoy preocupado.
+id | ujian | [Ujian] sudah dekat, jadi saya cemas.
+
+@ vi-nltv | kết quả | 회사·공부
+ex | Bao giờ có [kết quả] thi?
+en | result | When will the exam [results] be out?
+ko | 결과 | 시험 [결과]는 언제 나와요?
+ja | 結果 | 試験の[結果]はいつ出ますか。
+zh | 结果，成绩 | 考试[结果]什么时候出来？
+es | resultado | ¿Cuándo salen los [resultados] del examen?
+id | hasil | Kapan [hasil] ujiannya keluar?
+
+@ vi-nltv | câu hỏi | 회사·공부
+ex | Ai có [câu hỏi] thì giơ tay.
+en | question | Raise your hand if you have a [question].
+ko | 질문 | [질문] 있는 사람은 손 드세요.
+ja | 質問 | [質問]がある人は手を挙げてください。
+zh | 问题（提问） | 有[问题]的请举手。
+es | pregunta | Quien tenga una [pregunta], que levante la mano.
+id | pertanyaan | Yang punya [pertanyaan], angkat tangan.
+
+@ vi-nltv | ví dụ | 회사·공부
+ex | Cô cho một [ví dụ] được không ạ?
+en | example | Could you give an [example]?
+ko | 예, 예시 | [예]를 하나 들어 주실래요?
+ja | 例 | [例]を一つ挙げていただけますか。
+zh | 例子 | 您能举个[例子]吗？
+es | ejemplo | ¿Puede poner un [ejemplo]?
+id | contoh | Bisa beri satu [contoh], Bu?

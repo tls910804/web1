@@ -1,0 +1,224 @@
+@ ja | ビール | 음식
+ex | とりあえず[ビール]をください。
+en | beer | A [beer] to start, please.
+ko | 맥주 | 우선 [맥주] 주세요.
+zh | 啤酒 | 先来杯[啤酒]。
+es | cerveza | Para empezar, una [cerveza].
+id | bir | [Bir] dulu, ya.
+vi | bia | Trước mắt cho mình [bia].
+
+@ ja | 氷 | 음식
+ex | [氷]は入れないでください。
+en | ice | No [ice], please.
+ko | 얼음 | [얼음]은 빼 주세요.
+zh | 冰块 | 请不要加[冰]。
+es | hielo | Sin [hielo], por favor.
+id | es batu | Tanpa [es batu], ya.
+vi | đá lạnh | Đừng cho [đá] nhé.
+
+@ ja | お湯 | 음식
+ex | [お湯]を少しもらえますか。
+en | hot water | Could I have some [hot water]?
+ko | 뜨거운 물 | [뜨거운 물] 좀 주실 수 있어요?
+zh | 热水 | 能给我一点[热水]吗？
+es | agua caliente | ¿Me da un poco de [agua caliente]?
+id | air panas | Boleh minta sedikit [air panas]?
+vi | nước nóng | Cho mình xin ít [nước nóng].
+
+@ ja | しょうゆ | 음식
+ex | [しょうゆ]をつけすぎないでください。
+en | soy sauce | Don't use too much [soy sauce].
+ko | 간장 | [간장]을 너무 많이 찍지 마세요.
+zh | 酱油 | 别蘸太多[酱油]。
+es | salsa de soja | No le pongas demasiada [salsa de soja].
+id | kecap asin | Jangan terlalu banyak [kecap asin].
+vi | nước tương | Đừng chấm nhiều [nước tương] quá.
+
+@ ja | みそ汁 | 음식
+ex | 温かい[みそ汁]は体にいいです。
+en | miso soup | Warm [miso soup] is good for you.
+ko | 된장국 | 따뜻한 [된장국]은 몸에 좋아요.
+zh | 味噌汤 | 热[味噌汤]对身体好。
+es | sopa de miso | La [sopa de miso] caliente sienta bien.
+id | sup miso | [Sup miso] hangat baik untuk tubuh.
+vi | canh miso | [Canh miso] nóng tốt cho người.
+
+@ ja | おにぎり | 음식
+ex | コンビニで[おにぎり]を買いました。
+en | rice ball | I bought a [rice ball] at the convenience store.
+ko | 주먹밥 | 편의점에서 [주먹밥]을 샀어요.
+zh | 饭团 | 我在便利店买了[饭团]。
+es | bola de arroz | Compré una [bola de arroz] en la tienda.
+id | nasi kepal | Saya beli [onigiri] di minimarket.
+vi | cơm nắm | Mình mua [cơm nắm] ở cửa hàng tiện lợi.
+
+@ ja | 麺 | 음식
+ex | この店の[麺]は太いです。
+en | noodles | The [noodles] here are thick.
+ko | 면 (국수) | 이 집 [면]은 굵어요.
+zh | 面条 | 这家的[面]很粗。
+es | fideos | Los [fideos] de aquí son gruesos.
+id | mi | [Mi] di kedai ini tebal.
+vi | sợi mì | [Sợi mì] quán này to.
+
+@ ja | 豚肉 | 음식
+ex | [豚肉]と野菜を炒めました。
+en | pork | I stir-fried [pork] and vegetables.
+ko | 돼지고기 | [돼지고기]와 채소를 볶았어요.
+zh | 猪肉 | 我把[猪肉]和蔬菜炒了。
+es | cerdo | Salteé [cerdo] con verduras.
+id | daging babi | Saya menumis [daging babi] dengan sayur.
+vi | thịt lợn | Mình xào [thịt lợn] với rau.
+
+@ ja | 鶏肉 | 음식
+ex | 今夜は[鶏肉]のスープです。
+en | chicken (meat) | Tonight it's [chicken] soup.
+ko | 닭고기 | 오늘 밤은 [닭고기] 수프예요.
+zh | 鸡肉 | 今晚喝[鸡肉]汤。
+es | pollo | Esta noche hay sopa de [pollo].
+id | daging ayam | Malam ini sup [ayam].
+vi | thịt gà | Tối nay ăn canh [gà].
+
+@ ja | 牛肉 | 음식
+ex | [牛肉]は少し高いです。
+en | beef | [Beef] is a bit pricey.
+ko | 소고기 | [소고기]는 좀 비싸요.
+zh | 牛肉 | [牛肉]有点贵。
+es | carne de ternera | La [ternera] es un poco cara.
+id | daging sapi | [Daging sapi] agak mahal.
+vi | thịt bò | [Thịt bò] hơi đắt.
+
+@ ja | りんご | 음식
+ex | 朝に[りんご]を食べます。
+en | apple | I eat an [apple] in the morning.
+ko | 사과 | 아침에 [사과]를 먹어요.
+zh | 苹果 | 早上我吃个[苹果]。
+es | manzana | Por la mañana como una [manzana].
+id | apel | Pagi-pagi saya makan [apel].
+vi | táo | Buổi sáng mình ăn [táo].
+
+@ ja | みかん | 음식
+ex | 冬は[みかん]がおいしいです。
+en | mandarin orange | [Mandarins] are delicious in winter.
+ko | 귤 | 겨울에는 [귤]이 맛있어요.
+zh | 橘子 | 冬天的[橘子]很好吃。
+es | mandarina | En invierno las [mandarinas] están muy ricas.
+id | jeruk mandarin | [Jeruk mandarin] enak di musim dingin.
+vi | quýt | Mùa đông [quýt] ngon lắm.
+
+@ ja | いちご | 음식
+ex | [いちご]のケーキが食べたいです。
+en | strawberry | I want to eat [strawberry] cake.
+ko | 딸기 | [딸기] 케이크가 먹고 싶어요.
+zh | 草莓 | 我想吃[草莓]蛋糕。
+es | fresa | Me apetece tarta de [fresa].
+id | stroberi | Saya ingin makan kue [stroberi].
+vi | dâu tây | Mình muốn ăn bánh [dâu].
+
+@ ja | 朝ご飯 | 음식
+ex | [朝ご飯]は食べましたか。
+en | breakfast | Did you eat [breakfast]?
+ko | 아침밥 | [아침밥]은 먹었어요?
+zh | 早饭 | 你吃[早饭]了吗？
+es | desayuno | ¿Has tomado el [desayuno]?
+id | sarapan | Sudah [sarapan]?
+vi | bữa sáng | Bạn ăn [bữa sáng] chưa?
+
+@ ja | 昼ご飯 | 음식
+ex | [昼ご飯]を一緒にどうですか。
+en | lunch | How about [lunch] together?
+ko | 점심밥 | [점심] 같이 어때요?
+zh | 午饭 | 一起吃[午饭]怎么样？
+es | almuerzo | ¿Qué tal si [almorzamos] juntos?
+id | makan siang | Bagaimana kalau [makan siang] bareng?
+vi | bữa trưa | Đi ăn [trưa] cùng nhau nhé?
+
+@ ja | 晩ご飯 | 음식
+ex | [晩ご飯]は何がいいですか。
+en | dinner | What would you like for [dinner]?
+ko | 저녁밥 | [저녁]은 뭐가 좋아요?
+zh | 晚饭 | [晚饭]想吃什么？
+es | cena | ¿Qué quieres de [cena]?
+id | makan malam | Mau apa untuk [makan malam]?
+vi | bữa tối | [Bữa tối] bạn muốn ăn gì?
+
+@ ja | おやつ | 음식
+ex | 三時の[おやつ]にしましょう。
+en | snack | Let's have a three o'clock [snack].
+ko | 간식 | 세 시 [간식] 먹읍시다.
+zh | 点心, 零食 | 三点了，吃点[点心]吧。
+es | merienda | Vamos a tomar la [merienda] de las tres.
+id | camilan | Ayo [ngemil] jam tiga.
+vi | bữa phụ, đồ ăn vặt | Ăn [bữa xế] lúc ba giờ đi.
+
+@ ja | お菓子 | 음식
+ex | 会社に[お菓子]を持っていきます。
+en | sweets, snacks | I'm taking some [sweets] to the office.
+ko | 과자 | 회사에 [과자]를 가져갈게요.
+zh | 糕点, 零食 | 我带点[糕点]去公司。
+es | dulces | Voy a llevar [dulces] a la oficina.
+id | kue-kue | Saya bawa [kue] ke kantor.
+vi | bánh kẹo | Mình mang [bánh kẹo] đến công ty.
+
+@ ja | お腹いっぱい | 자주 쓰는 표현
+ex | もう[お腹いっぱい]です。
+en | full (stomach) | I'm already [full].
+ko | 배부르다 | 벌써 [배불러요].
+zh | 吃饱了 | 我已经[饱]了。
+es | estar lleno | Ya estoy [lleno].
+id | kenyang | Saya sudah [kenyang].
+vi | no bụng | Mình [no] rồi.
+
+@ ja | いただきます | 자주 쓰는 표현
+ex | では、[いただきます]。
+en | said before eating | Well, [let's eat].
+ko | 잘 먹겠습니다 | 그럼 [잘 먹겠습니다].
+zh | 我开动了 | 那我[开动了]。
+es | buen provecho (antes de comer) | Bueno, [a comer].
+id | selamat makan (sebelum makan) | Baiklah, [selamat makan].
+vi | mời cơm | Vậy [mình ăn nhé].
+
+@ ja | ごちそうさま | 자주 쓰는 표현
+ex | [ごちそうさま]、おいしかったです。
+en | said after eating | [Thanks for the meal], it was great.
+ko | 잘 먹었습니다 | [잘 먹었습니다], 맛있었어요.
+zh | 多谢款待 | [多谢款待]，很好吃。
+es | gracias por la comida | [Gracias por la comida], estaba riquísima.
+id | terima kasih atas makanannya | [Terima kasih atas makanannya], enak sekali.
+vi | cảm ơn vì bữa ăn | [Cảm ơn vì bữa ăn], ngon lắm ạ.
+
+@ ja | ありがとう | 자주 쓰는 표현
+ex | 手伝ってくれて[ありがとう]。
+en | thank you | [Thank you] for helping.
+ko | 고마워요 | 도와줘서 [고마워요].
+zh | 谢谢 | [谢谢]你帮我。
+es | gracias | [Gracias] por ayudarme.
+id | terima kasih | [Terima kasih] sudah membantu.
+vi | cảm ơn | [Cảm ơn] bạn đã giúp.
+
+@ ja | すみません | 자주 쓰는 표현
+ex | [すみません]、駅はどこですか。
+en | excuse me | [Excuse me], where's the station?
+ko | 저기요, 실례합니다 | [저기요], 역이 어디예요?
+zh | 不好意思 | [不好意思]，车站在哪儿？
+es | perdone | [Perdone], ¿dónde está la estación?
+id | permisi | [Permisi], stasiun di mana?
+vi | xin lỗi cho hỏi | [Xin lỗi], nhà ga ở đâu ạ?
+
+@ ja | ごめんなさい | 자주 쓰는 표현
+ex | 遅れて[ごめんなさい]。
+en | I'm sorry | [I'm sorry] I'm late.
+ko | 미안해요 | 늦어서 [미안해요].
+zh | 对不起 | 来晚了，[对不起]。
+es | lo siento | [Lo siento], llego tarde.
+id | maaf | [Maaf] saya terlambat.
+vi | mình xin lỗi | [Xin lỗi] vì đến muộn.
+
+@ ja | お願いします | 자주 쓰는 표현
+ex | これをもう一つ[お願いします]。
+en | please (request) | One more of these, [please].
+ko | 부탁합니다 | 이거 하나 더 [부탁해요].
+zh | 拜托了 | 这个再来一份，[麻烦了]。
+es | por favor | Otro de estos, [por favor].
+id | tolong (minta) | Satu lagi yang ini, [tolong ya].
+vi | làm ơn, nhờ bạn | Cho thêm một cái này [nhé ạ].

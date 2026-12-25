@@ -1,0 +1,200 @@
+es | amigo |  | Mi amigo vive en Seúl. | amigo | 친구 | 내 [친구]는 서울에 살아요.
+es | familia |  | Ceno con mi familia. | familia | 가족 | [가족]과 함께 저녁을 먹어요.
+es | casa |  | Ahora estoy en casa. | casa | 집 | 저는 지금 [집]에 있어요.
+es | trabajo |  | Hoy tengo mucho trabajo. | trabajo | 일 | 오늘은 [일]이 많아요.
+es | dinero |  | No tengo dinero. | dinero | 돈 | 저는 [돈]이 없어요.
+es | tiempo |  | ¿Tienes tiempo ahora? | tiempo | 시간 | 지금 [시간] 있어요?
+es | día |  | Hoy es un buen día. | día | 날 | 오늘은 좋은 [날]이에요.
+es | noche |  | De noche todo está tranquilo. | noche | 밤 | [밤]에는 조용해요.
+es | agua |  | Un vaso de agua, por favor. | agua | 물 | [물] 한 잔 주세요.
+es | comida |  | Esta comida está muy rica. | comida | 음식 | 이 [음식]은 정말 맛있어요.
+es | ciudad |  | Seúl es una ciudad grande. | ciudad | 도시 | 서울은 큰 [도시]예요.
+es | calle |  | Siga por esta calle. | calle | 길 | 이 [길]로 쭉 가세요.
+es | coche |  | Mi padre compró un coche nuevo. | coche | 자동차 | 아버지는 새 [자동차]를 샀어요.
+es | tren |  | El tren sale pronto. | tren | 기차 | [기차]가 곧 출발해요.
+es | billete |  | Dos billetes, por favor. | billete | 표 | [표] 두 장 주세요.
+es | hotel |  | Nos alojamos en un hotel. | hotel | 호텔 | 우리는 [호텔]에서 묵어요.
+es | restaurante |  | Este restaurante es muy popular. | restaurante | 식당 | 이 [식당]은 인기가 많아요.
+es | escuela |  | Los niños van a la escuela. | escuela | 학교 | 아이들은 [학교]에 가요.
+es | profesor |  | Nuestro profesor es amable. | profesor | 선생님 | 우리 [선생님]은 친절해요.
+es | libro |  | Estoy leyendo un libro. | libro | 책 | 저는 [책]을 읽고 있어요.
+es | teléfono |  | Mi teléfono está sonando. | teléfono | 전화 | 제 [전화]가 울려요.
+es | ordenador |  | El ordenador se ha estropeado. | ordenador | 컴퓨터 | [컴퓨터]가 고장 났어요.
+es | clima |  | Hoy el clima es bueno. | clima | 날씨 | 오늘은 [날씨]가 좋아요.
+es | lluvia |  | La lluvia no para. | lluvia | 비 | [비]가 그치지 않아요.
+es | música |  | Escucho música a menudo. | música | 음악 | 저는 [음악]을 자주 들어요.
+es | película |  | Esta noche vemos una película. | película | 영화 | 오늘 밤에 [영화]를 봐요.
+es | regalo |  | Compré un regalo para mi amigo. | regalo | 선물 | 친구에게 줄 [선물]을 샀어요.
+es | problema |  | Tenemos un gran problema. | problema | 문제 | 큰 [문제]가 생겼어요.
+es | respuesta |  | Esa respuesta es correcta. | respuesta | 대답 | 그 [대답]은 맞아요.
+es | pregunta |  | ¿Puedo hacer una pregunta? | pregunta | 질문 | [질문]을 하나 해도 돼요?
+es | idea |  | ¡Es una buena idea! | idea | 생각, 아이디어 | 좋은 [생각]이에요!
+es | historia |  | Escuché una historia divertida. | historia | 이야기 | 재미있는 [이야기]를 들었어요.
+es | precio |  | El precio es muy alto. | precio | 가격 | [가격]이 너무 비싸요.
+es | médico |  | Tengo que ir al médico. | médico | 의사 | 저는 [의사]를 만나야 해요.
+es | hospital |  | ¿Dónde está el hospital? | hospital | 병원 | [병원]은 어디에 있어요?
+es | fiesta |  | El sábado hay una fiesta. | fiesta | 파티 | 토요일에 [파티]가 있어요.
+es | viaje |  | Tengo ganas de hacer este viaje. | viaje | 여행 | 이번 [여행]이 기대돼요.
+es | mochila |  | Mi mochila pesa mucho. | mochila | 가방 | 제 [가방]이 무거워요.
+es | llave |  | ¿Dónde dejaste la llave? | llave | 열쇠 | [열쇠]를 어디에 뒀어요?
+es | mañana |  | Por la mañana tomo café. | mañana | 아침 | 저는 [아침]에 커피를 마셔요.
+es | querer |  | Quiero un teléfono nuevo. | Quiero | 원하다 | 저는 새 휴대폰을 [원해요].
+es | necesitar |  | Necesito ayuda. | Necesito | 필요하다 | 저는 도움이 [필요해요].
+es | comprar |  | Quiero comprar pan. | comprar | 사다 | 빵을 [사고] 싶어요.
+es | vender |  | Él vende coches usados. | vende | 팔다 | 그는 중고차를 [팔아요].
+es | comer |  | Comemos juntos al mediodía. | Comemos | 먹다 | 우리는 같이 점심을 [먹어요].
+es | beber |  | Bebo agua todos los días. | Bebo | 마시다 | 저는 매일 물을 [마셔요].
+es | dormir |  | Duermo a las once. | Duermo | 자다 | 저는 열한 시에 [자요].
+es | trabajar |  | Ella trabaja en un banco. | trabaja | 일하다 | 그녀는 은행에서 [일해요].
+es | estudiar |  | Estudio inglés todos los días. | Estudio | 공부하다 | 저는 매일 영어를 [공부해요].
+es | enseñar |  | Él enseña inglés a los estudiantes. | enseña | 가르치다 | 그는 학생들에게 영어를 [가르쳐요].
+es | hablar |  | Hable más despacio, por favor. | Hable | 말하다 | 천천히 [말해] 주세요.
+es | escuchar |  | Escuche bien, por favor. | Escuche | 듣다 | 잘 [들어] 보세요.
+es | entender |  | Entiendo lo que dices. | Entiendo | 이해하다 | 저는 그 말을 [이해해요].
+es | saber |  | ¿Sabes su nombre? | Sabes | 알다 | 그 사람 이름을 [알아요]?
+es | pensar |  | Yo pienso eso. | pienso | 생각하다 | 저는 그렇게 [생각해요].
+es | ayudar |  | ¿Me puedes ayudar? | ayudar | 돕다 | 저를 좀 [도와]줄래요?
+es | preguntar |  | Voy a preguntar el camino. | preguntar | 묻다 | 길을 [물어]볼게요.
+es | responder |  | Él respondió enseguida. | respondió | 대답하다 | 그는 바로 [대답했어요].
+es | llamar |  | Te llamo luego. | llamo | 전화하다 | 나중에 [전화할게요].
+es | esperar |  | Espere un momento, por favor. | Espere | 기다리다 | 잠깐만 [기다려] 주세요.
+es | llegar |  | El tren llega a las diez. | llega | 도착하다 | 기차가 열 시에 [도착해요].
+es | salir |  | Salimos mañana. | Salimos | 떠나다 | 우리는 내일 [떠나요].
+es | abrir |  | Abra la ventana, por favor. | Abra | 열다 | 창문을 [열어] 주세요.
+es | cerrar |  | Cierre la puerta, por favor. | Cierre | 닫다 | 문을 [닫아] 주세요.
+es | dar |  | Le doy este libro a mi amigo. | doy | 주다 | 이 책을 친구에게 [줄게요].
+es | llevar |  | Lleve el paraguas. | Lleve | 가져가다 | 우산을 [가져가세요].
+es | buscar |  | Estoy buscando mi llave. | buscando | 찾다 | 제 열쇠를 [찾고] 있어요.
+es | perder |  | Perdí mi cartera. | Perdí | 잃어버리다 | 지갑을 [잃어버렸어요].
+es | intentar |  | Lo intentaré otra vez. | intentaré | 시도하다 | 다시 한번 [해 볼게요].
+es | usar |  | ¿Puedo usar este bolígrafo? | usar | 사용하다 | 이 펜을 [써도] 돼요?
+es | empezar |  | La clase empieza pronto. | empieza | 시작하다 | 수업이 곧 [시작해요].
+es | terminar |  | La reunión terminó. | terminó | 끝나다 | 회의가 [끝났어요].
+es | olvidar |  | Olvidé la contraseña. | Olvidé | 잊다 | 비밀번호를 [잊어버렸어요].
+es | recordar |  | Recuerdo ese día. | Recuerdo | 기억하다 | 저는 그날을 [기억해요].
+es | viajar |  | Me gusta viajar solo. | viajar | 여행하다 | 저는 혼자 [여행하는] 것을 좋아해요.
+es | grande |  | Esta habitación es muy grande. | grande | 크다 | 이 방은 정말 [커요].
+es | pequeño |  | Estos zapatos son muy pequeños. | pequeños | 작다 | 이 신발은 너무 [작아요].
+es | nuevo |  | Tengo un amigo nuevo. | nuevo | 새롭다 | 저는 [새] 친구가 생겼어요.
+es | viejo |  | Este edificio es muy viejo. | viejo | 오래되다 | 이 건물은 아주 [오래됐어요].
+es | bueno |  | Esta película es muy buena. | buena | 좋다 | 이 영화는 [좋아요].
+es | malo |  | El tiempo fue malo ayer. | malo | 나쁘다 | 어제 날씨는 [나빴어요].
+es | caro |  | Este bolso es muy caro. | caro | 비싸다 | 이 가방은 너무 [비싸요].
+es | barato |  | Aquí es muy barato. | barato | 싸다 | 여기는 값이 [싸요].
+es | fácil |  | Este problema es fácil. | fácil | 쉽다 | 이 문제는 [쉬워요].
+es | difícil |  | El coreano es un poco difícil. | difícil | 어렵다 | 한국어는 조금 [어려워요].
+es | hermoso |  | Es un paisaje muy hermoso. | hermoso | 아름답다 | 정말 [아름다운] 풍경이에요.
+es | cansado |  | Hoy estoy muy cansado. | cansado | 피곤하다 | 저는 오늘 너무 [피곤해요].
+es | feliz |  | Ahora soy muy feliz. | feliz | 행복하다 | 저는 지금 정말 [행복해요].
+es | ocupado |  | Últimamente estoy muy ocupado. | ocupado | 바쁘다 | 요즘 많이 [바빠요].
+es | listo |  | Estoy listo. | listo | 준비되다 | 저는 [준비됐어요].
+es | siempre |  | Siempre me levanto temprano. | siempre | 항상 | 저는 [항상] 일찍 일어나요.
+es | nunca |  | Nunca llego tarde. | nunca | 절대 | 저는 [절대] 늦지 않아요.
+es | a veces |  | A veces veo películas. | a veces | 가끔 | 저는 [가끔] 영화를 봐요.
+es | ya |  | Ya comí. | ya | 이미 | 저는 [이미] 밥을 먹었어요.
+es | todavía |  | Él todavía no ha llegado. | todavía | 아직 | 그는 [아직] 안 왔어요.
+es | quizás |  | Quizás llueva mañana. | quizás | 아마 | [아마] 내일 비가 올 거예요.
+es | juntos |  | Vamos juntos. | juntos | 함께 | 우리 [함께] 가요.
+es | suficiente |  | Con esto es suficiente. | suficiente | 충분히 | 이 정도면 [충분해요].
+es | porque |  | Estoy cansado porque dormí tarde. | porque | 왜냐하면 | 저는 피곤해요, [왜냐하면] 늦게 잤어요.
+es | muy |  | Esta película es muy divertida. | muy | 정말 | 이 영화는 [정말] 재미있어요.
+es | vecino |  | Nuestro vecino es muy amable. | vecino | 이웃 | 우리 [이웃]은 아주 친절해요.
+es | jefe |  | Mi jefe está muy ocupado. | jefe | 상사 | 제 [상사]는 아주 바빠요.
+es | cliente |  | Hay muchos clientes en la tienda. | clientes | 손님 | 가게에 [손님]이 많아요.
+es | experiencia |  | Tengo experiencia trabajando en el extranjero. | experiencia | 경험 | 저는 해외에서 일한 [경험]이 있어요.
+es | oportunidad |  | Esta es una buena oportunidad. | oportunidad | 기회 | 이번이 좋은 [기회]예요.
+es | razón |  | Dime la razón por la que llegaste tarde. | razón | 이유 | 늦은 [이유]를 말해 주세요.
+es | resultado |  | Ya salió el resultado del examen. | resultado | 결과 | 시험 [결과]가 나왔어요.
+es | plan |  | Tengo un plan para las vacaciones de verano. | plan | 계획 | 여름 휴가 [계획]이 있어요.
+es | medicina |  | Tome esta medicina tres veces al día. | medicina | 약 | 이 [약]을 하루에 세 번 드세요.
+es | voz |  | Ella tiene una voz muy bonita. | voz | 목소리 | 그녀는 [목소리]가 예뻐요.
+es | cara |  | Hoy tienes buena cara. | cara | 얼굴 | 오늘은 [얼굴]이 좋아 보여요.
+es | mano |  | Lávese bien las manos. | manos | 손 | [손]을 깨끗이 씻으세요.
+es | ojo |  | Me duelen los ojos. | ojos | 눈 (몸) | [눈]이 아파요.
+es | boca |  | Abra bien la boca. | boca | 입 | [입]을 크게 벌려 보세요.
+es | pierna |  | Me duelen las piernas. | piernas | 다리 | [다리]가 아파요.
+es | habitación |  | Mi habitación es muy pequeña. | habitación | 방 | 제 [방]은 아주 작아요.
+es | ventana |  | ¿Puedo abrir la ventana? | ventana | 창문 | [창문]을 열어도 돼요?
+es | puerta |  | La puerta está cerrada con llave. | puerta | 문 | [문]이 잠겨 있어요.
+es | escalera |  | La escalera es muy empinada. | escalera | 계단 | [계단]이 아주 가팔라요.
+es | ascensor |  | El ascensor está averiado. | ascensor | 엘리베이터 | [엘리베이터]가 고장 났어요.
+es | cartera |  | Dejé la cartera en casa. | cartera | 지갑 | [지갑]을 두고 왔어요.
+es | reloj |  | Me regalaron este reloj. | reloj | 시계 | 이 [시계]는 선물 받았어요.
+es | gafas |  | Llevo gafas. | gafas | 안경 | [안경]을 쓰고 있어요.
+es | cama |  | La cama es muy cómoda. | cama | 침대 | [침대]가 아주 편해요.
+es | silla |  | Siéntese en esta silla. | silla | 의자 | 이 [의자]에 앉으세요.
+es | mesa |  | He reservado una mesa. | mesa | 테이블 | [테이블]을 예약했어요.
+es | periódico |  | Mi padre lee el periódico todos los días. | periódico | 신문 | 아버지는 매일 [신문]을 읽어요.
+es | carta |  | Le escribí una carta a mi abuela. | carta | 편지 | 할머니께 [편지]를 썼어요.
+es | noticia |  | Tengo una buena noticia. | noticia | 소식 | 좋은 [소식]이 있어요.
+es | país |  | Quiero visitar otro país. | país | 나라 | 저는 다른 [나라]에 가 보고 싶어요.
+es | pueblo |  | Crecí en un pueblo pequeño. | pueblo | 마을 | 저는 작은 [마을]에서 자랐어요.
+es | parque |  | Los fines de semana paseo por el parque. | parque | 공원 | 주말에 [공원]에서 산책해요.
+es | mar |  | En verano vamos al mar. | mar | 바다 | 여름에는 [바다]에 가요.
+es | montaña |  | Subimos a la montaña. | montaña | 산 | 우리는 [산]에 올라갔어요.
+es | flor |  | Esta flor huele muy bien. | flor | 꽃 | 이 [꽃]은 향기가 좋아요.
+es | árbol |  | Hay un árbol grande frente a mi casa. | árbol | 나무 | 집 앞에 큰 [나무]가 있어요.
+es | cielo |  | Hoy el cielo está despejado. | cielo | 하늘 | 오늘은 [하늘]이 맑아요.
+es | viento |  | Hoy sopla mucho viento. | viento | 바람 | 오늘은 [바람]이 세게 불어요.
+es | invierno |  | Me gusta el invierno. | invierno | 겨울 | 저는 [겨울]을 좋아해요.
+es | verano |  | En verano hace mucho calor. | verano | 여름 | [여름]에는 정말 더워요.
+es | caminar |  | Camino una hora todos los días. | Camino | 걷다 | 저는 매일 한 시간 [걸어요].
+es | correr |  | Él corre por el parque. | corre | 달리다 | 그는 공원에서 [달려요].
+es | sentarse |  | Siéntese aquí, por favor. | Siéntese | 앉다 | 여기에 [앉으세요].
+es | parar |  | El autobús paró en la parada. | paró | 서다 | 버스가 정류장에 [섰어요].
+es | entrar |  | Entre en la habitación, por favor. | Entre | 들어가다 | 방에 [들어가세요].
+es | ir afuera |  | Ahora voy afuera. | voy afuera | 나가다 | 저는 지금 밖에 [나가요].
+es | subir |  | Suba por las escaleras, por favor. | Suba | 올라가다 | 계단으로 [올라가세요].
+es | bajar |  | Baje despacio, por favor. | Baje | 내려가다 | 천천히 [내려가세요].
+es | tomar |  | Tomo el autobús. | Tomo | 타다 | 저는 버스를 [타요].
+es | bajarse |  | Me bajo en la próxima estación. | bajo | 내리다 | 다음 역에서 [내려요].
+es | hacer transbordo |  | Haga transbordo en la estación de Seúl. | Haga transbordo | 갈아타다 | 서울역에서 [갈아타세요].
+es | colgar |  | Colgué un cuadro en la pared. | Colgué | 걸다 | 벽에 그림을 [걸었어요].
+es | lavar |  | Me lavo las manos antes de comer. | lavo | 씻다 | 밥 먹기 전에 손을 [씻어요].
+es | ponerse |  | Hoy me pongo un abrigo. | pongo | 입다 | 오늘은 코트를 [입어요].
+es | quitarse |  | Quítese los zapatos, por favor. | Quítese | 벗다 | 신발을 [벗어] 주세요.
+es | escribir |  | Escriba su nombre aquí, por favor. | Escriba | 쓰다 | 이름을 여기에 [써] 주세요.
+es | dibujar |  | Él dibuja cuadros. | dibuja | 그리다 | 그는 그림을 [그려요].
+es | cantar |  | Ella canta una canción. | canta | 부르다 | 그녀는 노래를 [불러요].
+es | bailar |  | Bailamos juntos. | Bailamos | 춤추다 | 우리는 같이 [춤춰요].
+es | reír |  | Él se ríe a menudo. | ríe | 웃다 | 그는 자주 [웃어요].
+es | llorar |  | El bebé está llorando. | llorando | 울다 | 아기가 [울어요].
+es | jugar |  | Los niños juegan afuera. | juegan | 놀다 | 아이들이 밖에서 [놀아요].
+es | descansar |  | Hoy quiero descansar en casa. | descansar | 쉬다 | 오늘은 집에서 [쉬고] 싶어요.
+es | conducir |  | Conduzco el coche todos los días. | Conduzco | 운전하다 | 저는 매일 차를 [운전해요].
+es | cocinar |  | Yo cocino la cena. | cocino | 요리하다 | 저는 저녁을 [요리해요].
+es | limpiar |  | Limpio mi habitación los fines de semana. | Limpio | 청소하다 | 주말에 방을 [청소해요].
+es | enviar |  | Le envié un mensaje a mi amigo. | envié | 보내다 | 친구에게 메시지를 [보냈어요].
+es | recibir |  | Hoy recibí un regalo. | recibí | 받다 | 오늘 선물을 [받았어요].
+es | cambiar |  | Cambié mi plan. | Cambié | 바꾸다 | 계획을 [바꿨어요].
+es | elegir |  | Elijo el que me gusta. | Elijo | 고르다 | 마음에 드는 것을 [골라요].
+es | hacer |  | Hago un pastel. | Hago | 만들다 | 저는 케이크를 [만들어요].
+es | arreglar |  | Arreglé el reloj. | Arreglé | 고치다 | 시계를 [고쳤어요].
+es | poner |  | Ponga la bolsa aquí, por favor. | Ponga | 놓다 | 가방을 여기에 [놓으세요].
+es | cargar |  | Cargue esta caja, por favor. | Cargue | 들다 | 이 상자를 [들어] 주세요.
+es | lanzar |  | Lanzo la pelota. | Lanzo | 던지다 | 공을 [던져요].
+es | agarrar |  | Agarre mi mano. | Agarre | 잡다 | 제 손을 [잡으세요].
+es | empujar |  | Empuje la puerta, por favor. | Empuje | 밀다 | 문을 [미세요].
+es | tirar |  | Tire de la puerta, por favor. | Tire | 당기다 | 문을 [당기세요].
+es | creer |  | Yo creo eso. | creo | 믿다 | 저는 그 말을 [믿어요].
+es | preocuparse |  | No se preocupe demasiado. | preocupe | 걱정하다 | 너무 [걱정하지] 마세요.
+es | amar |  | Amo a mi familia. | Amo | 사랑하다 | 저는 가족을 [사랑해요].
+es | casarse |  | Se casan el año que viene. | casan | 결혼하다 | 그들은 내년에 [결혼해요].
+es | nacer |  | Nací en Busan. | Nací | 태어나다 | 저는 부산에서 [태어났어요].
+es | vivir |  | Vivo en Seúl. | Vivo | 살다 | 저는 서울에 [살아요].
+es | mostrar |  | Muéstreme la foto, por favor. | Muéstreme | 보여 주다 | 사진을 [보여] 주세요.
+es | pesado |  | Este bolso es demasiado pesado. | pesado | 무겁다 | 이 가방은 너무 [무거워요].
+es | ligero |  | Esta computadora es muy ligera. | ligera | 가볍다 | 이 노트북은 아주 [가벼워요].
+es | rápido |  | Este tren es rápido. | rápido | 빠르다 | 이 기차는 [빨라요].
+es | lento |  | El internet es demasiado lento. | lento | 느리다 | 인터넷이 너무 [느려요].
+es | calor |  | Hoy hace mucho calor. | calor | 덥다 | 오늘은 정말 [더워요].
+es | frío |  | Afuera hace mucho frío. | frío | 춥다 | 밖은 아주 [추워요].
+es | fresco |  | El viento es fresco. | fresco | 시원하다 | 바람이 [시원해요].
+es | cálido |  | Esta habitación es cálida. | cálida | 따뜻하다 | 이 방은 [따뜻해요].
+es | limpio |  | La habitación está muy limpia. | limpia | 깨끗하다 | 방이 아주 [깨끗해요].
+es | sucio |  | Tengo las manos sucias. | sucias | 더럽다 | 손이 [더러워요].
+es | peligroso |  | Este camino es peligroso. | peligroso | 위험하다 | 이 길은 [위험해요].
+es | seguro |  | Este barrio es seguro. | seguro | 안전하다 | 이 동네는 [안전해요].
+es | ruidoso |  | Afuera está muy ruidoso. | ruidoso | 시끄럽다 | 밖이 너무 [시끄러워요].
+es | inteligente |  | Ese niño es muy inteligente. | inteligente | 똑똑하다 | 그 아이는 아주 [똑똑해요].
+es | amable |  | La dependienta es muy amable. | amable | 친절하다 | 점원이 아주 [친절해요].

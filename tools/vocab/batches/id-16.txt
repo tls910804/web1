@@ -1,0 +1,224 @@
+@ id-bipa | bangun | 일상·약속
+ex | Saya [bangun] jam enam.
+en | wake up, get up | I [get up] at six.
+ko | 일어나다 | 저는 여섯 시에 [일어나요].
+ja | 起きる | 私は六時に[起きます]。
+zh | 起床 | 我六点[起床]。
+es | despertarse, levantarse | Me [levanto] a las seis.
+vi | thức dậy | Mình [dậy] lúc sáu giờ.
+
+@ id-bipa | mandi | 일상·약속
+ex | Orang di sini [mandi] dua kali sehari.
+en | bathe, take a shower | People here [shower] twice a day.
+ko | 씻다, 목욕하다 | 여기 사람들은 하루에 두 번 [목욕해요].
+ja | 水浴びする, 風呂に入る | ここの人は一日二回[水浴びします]。
+zh | 洗澡 | 这里的人一天[洗]两次澡。
+es | bañarse, ducharse | Aquí la gente se [ducha] dos veces al día.
+vi | tắm | Người ở đây [tắm] ngày hai lần.
+
+@ id-bipa | meminjam | 일상·약속
+ex | Boleh saya [meminjam] sepedamu?
+en | borrow | May I [borrow] your bike?
+ko | 빌리다 | 자전거 좀 [빌려도] 돼요?
+ja | 借りる | 自転車を[借りて]もいいですか。
+zh | 借用 | 我可以[借用]一下你的自行车吗？
+es | tomar prestado | ¿Puedo [tomar prestada] tu bici?
+vi | mượn | Mình [mượn] xe đạp của bạn được không?
+
+@ id-bipa | mengembalikan | 일상·약속
+ex | Saya harus [mengembalikan] buku ini.
+en | give back, return | I have to [return] this book.
+ko | 돌려주다, 반납하다 | 이 책을 [돌려줘]야 해요.
+ja | 返す | この本を[返さ]なければなりません。
+zh | 归还 | 我得[归还]这本书。
+es | devolver | Tengo que [devolver] este libro.
+vi | trả lại | Mình phải [trả lại] cuốn sách này.
+
+@ id-bipa | bertemu | 일상·약속
+ex | Senang [bertemu] dengan Anda.
+en | meet | Nice to [meet] you.
+ko | 만나다 | [만나서] 반가워요.
+ja | 会う | [お会いでき]てうれしいです。
+zh | 见面 | 很高兴[见到]您。
+es | conocer, encontrarse | Encantado de [conocerle].
+vi | gặp | Rất vui được [gặp] bạn.
+
+@ id-bipa | mengundang | 일상·약속
+ex | Kami ingin [mengundang] Anda ke rumah.
+en | invite | We'd like to [invite] you to our home.
+ko | 초대하다 | 우리 집에 [초대하]고 싶어요.
+ja | 招待する | 家に[ご招待し]たいです。
+zh | 邀请 | 我们想[邀请]您来家里。
+es | invitar | Queremos [invitarle] a casa.
+vi | mời | Chúng mình muốn [mời] bạn đến nhà.
+
+@ id-bipa | menjelaskan | 회사·공부
+ex | Bisa [menjelaskan] sekali lagi?
+en | explain | Could you [explain] it again?
+ko | 설명하다 | 한 번 더 [설명해] 주시겠어요?
+ja | 説明する | もう一度[説明して]もらえますか。
+zh | 解释 | 可以再[解释]一遍吗？
+es | explicar | ¿Puede [explicarlo] otra vez?
+vi | giải thích | Bạn [giải thích] lại lần nữa được không?
+
+@ id-bipa | berlatih | 회사·공부
+ex | Kita harus [berlatih] berbicara.
+en | practice | We need to [practice] speaking.
+ko | 연습하다 | 말하기를 [연습해]야 해요.
+ja | 練習する | 話す[練習をし]なければなりません。
+zh | 练习 | 我们得[练习]口语。
+es | practicar | Tenemos que [practicar] la conversación.
+vi | luyện tập | Mình phải [luyện tập] nói.
+
+@ id-bipa | tugas | 회사·공부
+ex | [Tugas] ini harus selesai besok.
+en | task, assignment | This [assignment] is due tomorrow.
+ko | 과제, 업무 | 이 [과제]는 내일까지 끝내야 해요.
+ja | 課題, 任務 | この[課題]は明日までです。
+zh | 任务, 作业 | 这项[作业]明天得完成。
+es | tarea | Esta [tarea] tiene que estar para mañana.
+vi | nhiệm vụ, bài tập | [Bài tập] này mai phải xong.
+
+@ id-bipa | ujian | 회사·공부
+ex | Minggu depan ada [ujian].
+en | exam, test | There's an [exam] next week.
+ko | 시험 | 다음 주에 [시험]이 있어요.
+ja | 試験 | 来週[試験]があります。
+zh | 考试 | 下周有[考试]。
+es | examen | La semana que viene hay un [examen].
+vi | kỳ thi | Tuần sau có [kỳ thi].
+
+@ id-bipa | rapat | 회사·공부
+ex | [Rapat] dimulai jam dua.
+en | meeting | The [meeting] starts at two.
+ko | 회의 | [회의]는 두 시에 시작해요.
+ja | 会議 | [会議]は二時に始まります。
+zh | 会议 | [会议]两点开始。
+es | reunión | La [reunión] empieza a las dos.
+vi | cuộc họp | [Cuộc họp] bắt đầu lúc hai giờ.
+
+@ id-bipa | gaji | 회사·공부
+ex | [Gaji] dibayar setiap akhir bulan.
+en | salary | The [salary] is paid at the end of each month.
+ko | 월급 | [월급]은 매달 말에 나와요.
+ja | 給料 | [給料]は毎月末に支払われます。
+zh | 工资 | [工资]每月月底发。
+es | sueldo | El [sueldo] se paga a fin de mes.
+vi | lương | [Lương] trả vào cuối tháng.
+
+@ id-bipa | karyawan | 사람
+ex | Ada seratus [karyawan] di sini.
+en | employee | There are a hundred [employees] here.
+ko | 직원 | 여기에는 [직원]이 백 명 있어요.
+ja | 社員, 従業員 | ここには[社員]が百人います。
+zh | 员工 | 这里有一百名[员工]。
+es | empleado | Aquí hay cien [empleados].
+vi | nhân viên | Ở đây có một trăm [nhân viên].
+
+@ id-bipa | perusahaan | 회사·공부
+ex | Dia bekerja di [perusahaan] asing.
+en | company | She works for a foreign [company].
+ko | 기업 | 그 사람은 외국 [기업]에서 일해요.
+ja | 企業 | 彼は外資系の[企業]で働いています。
+zh | 公司 | 他在一家外国[公司]工作。
+es | empresa | Trabaja en una [empresa] extranjera.
+vi | công ty | Cô ấy làm ở [công ty] nước ngoài.
+
+@ id-bipa | lowongan | 회사·공부
+ex | Ada [lowongan] kerja di hotel itu.
+en | job opening | There's a job [opening] at that hotel.
+ko | 일자리, 채용 공고 | 그 호텔에 [일자리]가 났어요.
+ja | 求人 | あのホテルに[求人]があります。
+zh | 招聘, 空缺 | 那家酒店有[招聘]岗位。
+es | vacante | Hay una [vacante] en ese hotel.
+vi | chỗ tuyển dụng | Khách sạn đó đang có [chỗ tuyển dụng].
+
+@ id-bipa | wawancara | 회사·공부
+ex | Besok saya ada [wawancara] kerja.
+en | interview | I have a job [interview] tomorrow.
+ko | 면접 | 내일 [면접]이 있어요.
+ja | 面接 | 明日は就職の[面接]があります。
+zh | 面试 | 我明天有工作[面试]。
+es | entrevista | Mañana tengo una [entrevista] de trabajo.
+vi | phỏng vấn | Mai mình có buổi [phỏng vấn] xin việc.
+
+@ id-bipa | cita-cita | 감정·생각
+ex | [Cita-cita] saya menjadi guru.
+en | dream, ambition | My [dream] is to be a teacher.
+ko | 꿈, 장래 희망 | 제 [꿈]은 선생님이 되는 거예요.
+ja | 夢 | 私の[夢]は先生になることです。
+zh | 理想, 志向 | 我的[理想]是当老师。
+es | sueño, aspiración | Mi [sueño] es ser profesor.
+vi | ước mơ | [Ước mơ] của mình là làm giáo viên.
+
+@ id-bipa | jurusan | 회사·공부
+ex | Kamu mengambil [jurusan] apa?
+en | major | What's your [major]?
+ko | 전공 | [전공]이 뭐예요?
+ja | 専攻 | [専攻]は何ですか。
+zh | 专业 | 你读什么[专业]？
+es | carrera, especialidad | ¿Qué [carrera] estudias?
+vi | chuyên ngành | Bạn học [chuyên ngành] gì?
+
+@ id-bipa | lingkungan | 장소
+ex | Kita harus menjaga [lingkungan].
+en | environment | We must protect the [environment].
+ko | 환경 | [환경]을 지켜야 해요.
+ja | 環境 | [環境]を守らなければなりません。
+zh | 环境 | 我们要保护[环境]。
+es | medio ambiente | Debemos cuidar el [medio ambiente].
+vi | môi trường | Chúng ta phải giữ gìn [môi trường].
+
+@ id-bipa | sampah | 장소
+ex | Jangan buang [sampah] sembarangan.
+en | garbage, trash | Don't litter [trash] around.
+ko | 쓰레기 | [쓰레기]를 아무 데나 버리지 마세요.
+ja | ごみ | [ごみ]をあちこちに捨てないでください。
+zh | 垃圾 | 别乱扔[垃圾]。
+es | basura | No tires [basura] en cualquier sitio.
+vi | rác | Đừng vứt [rác] bừa bãi.
+
+@ id-bipa | banjir | 날씨·건강
+ex | Daerah ini sering [banjir].
+en | flood | This area often [floods].
+ko | 홍수, 물난리 | 이 지역은 [홍수]가 자주 나요.
+ja | 洪水 | この地域はよく[洪水]になります。
+zh | 洪水, 淹水 | 这一带经常发[洪水]。
+es | inundación | Esta zona sufre [inundaciones] a menudo.
+vi | lũ lụt | Khu này hay bị [lũ lụt].
+
+@ id-bipa | musim hujan | 날씨·건강
+ex | [Musim hujan] mulai bulan November.
+en | rainy season | The [rainy season] starts in November.
+ko | 우기 | [우기]는 11월에 시작해요.
+ja | 雨季 | [雨季]は十一月に始まります。
+zh | 雨季 | [雨季]十一月开始。
+es | temporada de lluvias | La [temporada de lluvias] empieza en noviembre.
+vi | mùa mưa | [Mùa mưa] bắt đầu từ tháng Mười một.
+
+@ id-bipa | musim kemarau | 날씨·건강
+ex | Saat [musim kemarau], air sulit didapat.
+en | dry season | In the [dry season], water is hard to get.
+ko | 건기 | [건기]에는 물을 구하기 어려워요.
+ja | 乾季 | [乾季]には水が手に入りにくいです。
+zh | 旱季 | [旱季]很难取到水。
+es | estación seca | En la [estación seca] cuesta conseguir agua.
+vi | mùa khô | [Mùa khô] thì khó có nước.
+
+@ id-bipa | udara | 날씨·건강
+ex | [Udara] di desa sangat segar.
+en | air | The [air] in the village is very fresh.
+ko | 공기 | 시골 [공기]는 아주 상쾌해요.
+ja | 空気 | 村の[空気]はとても新鮮です。
+zh | 空气 | 乡下的[空气]很清新。
+es | aire | El [aire] del pueblo es muy puro.
+vi | không khí | [Không khí] ở quê rất trong lành.
+
+@ id-bipa | hutan | 장소
+ex | Banyak hewan tinggal di [hutan].
+en | forest | Many animals live in the [forest].
+ko | 숲 | [숲]에는 동물이 많이 살아요.
+ja | 森 | [森]にはたくさんの動物が住んでいます。
+zh | 森林 | [森林]里住着很多动物。
+es | bosque | En el [bosque] viven muchos animales.
+vi | rừng | Nhiều loài vật sống trong [rừng].

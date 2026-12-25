@@ -1,4 +1,4 @@
-"""단어장(words.json)의 단어와 예문 음성을 Edge TTS로 만들어 manifest에 더해요. 이미 있는 음성은 건드리지 않아요.
+"""단어장(src/data/vocab)의 단어와 예문 음성을 Edge TTS로 만들어 manifest에 더해요. 이미 있는 음성은 건드리지 않아요.
 
 사용: python3 tools/audio/gen_words.py [--limit 3]
   느리게 듣기는 앱이 재생 속도(0.8×, 0.6×)로 처리해서 느린 파일은 만들지 않아요.
@@ -20,9 +20,10 @@ async def main():
     os.makedirs(OUT, exist_ok=True)
     mpath = ROOT + '/public/audio/manifest.json'
     manifest = json.load(open(mpath))
-    book = json.load(open(ROOT + '/src/data/words.json'))
     jobs = []
-    for lang, rows in book.items():
+    for lang in VOICES:
+        # 단어와 예문은 내 언어가 달라도 같아서 아무 파일이나 하나만 봐요
+        rows = [w for ws in json.load(open(f"{ROOT}/src/data/vocab/{lang}-{'ko' if lang == 'en' else 'en'}.json")).values() for w in ws]
         texts = [t for w in rows for t in (w[0], w[2])]
         new = [t for t in dict.fromkeys(texts) if f'{lang}|{t}' not in manifest]
         jobs += [(lang, t) for t in (new[:LIMIT] if LIMIT else new)]

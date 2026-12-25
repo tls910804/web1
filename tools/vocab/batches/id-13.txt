@@ -1,0 +1,224 @@
+@ id-bipa | memesan | 음식
+ex | Saya mau [memesan] makanan.
+en | order | I'd like to [order] some food.
+ko | 주문하다 | 음식을 [주문하]려고 해요.
+ja | 注文する | 料理を[注文し]たいです。
+zh | 点餐, 预订 | 我想[点]菜。
+es | pedir (encargar) | Quiero [pedir] comida.
+vi | gọi món | Mình muốn [gọi] đồ ăn.
+
+@ id-bipa | membayar | 쇼핑·돈
+ex | Saya [membayar] di kasir.
+en | pay | I [pay] at the cashier.
+ko | 내다, 계산하다 | 계산대에서 [계산해요].
+ja | 払う | レジで[払います]。
+zh | 付钱 | 我在收银台[付款]。
+es | pagar | [Pago] en la caja.
+vi | trả tiền | Mình [trả tiền] ở quầy.
+
+@ id-bipa | menawar | 쇼핑·돈
+ex | Di pasar kita boleh [menawar].
+en | bargain, haggle | You can [haggle] at the market.
+ko | 흥정하다 | 시장에서는 [흥정해]도 돼요.
+ja | 値切る | 市場では[値切って]もいいです。
+zh | 讲价 | 在市场可以[讲价]。
+es | regatear | En el mercado se puede [regatear].
+vi | mặc cả | Ở chợ mình được [trả giá].
+
+@ id-bipa | diskon | 쇼핑·돈
+ex | Ada [diskon] untuk pelajar.
+en | discount | There's a student [discount].
+ko | 할인 | 학생 [할인]이 있어요.
+ja | 割引 | 学生[割引]があります。
+zh | 折扣 | 学生有[折扣]。
+es | descuento | Hay [descuento] para estudiantes.
+vi | giảm giá | Có [giảm giá] cho học sinh.
+
+@ id-bipa | kembalian | 쇼핑·돈
+ex | Ini [kembalian] Anda.
+en | change (money back) | Here's your [change].
+ko | 거스름돈 | 여기 [거스름돈]이에요.
+ja | お釣り | こちら[お釣り]です。
+zh | 找零 | 这是您的[找零]。
+es | cambio, vuelta | Aquí tiene su [cambio].
+vi | tiền thối | Đây là [tiền thối] của bạn.
+
+@ id-bipa | kartu | 쇼핑·돈
+ex | Bisa bayar pakai [kartu]?
+en | card | Can I pay by [card]?
+ko | 카드 | [카드]로 계산할 수 있어요?
+ja | カード | [カード]で払えますか。
+zh | 卡 | 可以刷[卡]吗？
+es | tarjeta | ¿Se puede pagar con [tarjeta]?
+vi | thẻ | Trả bằng [thẻ] được không?
+
+@ id-bipa | ukuran | 쇼핑·돈
+ex | [Ukuran] baju ini terlalu besar.
+en | size | This shirt [size] is too big.
+ko | 크기, 사이즈 | 이 옷은 [사이즈]가 너무 커요.
+ja | サイズ | この服は[サイズ]が大きすぎます。
+zh | 尺码 | 这件衣服[尺码]太大了。
+es | talla | La [talla] de esta camisa es demasiado grande.
+vi | kích cỡ | [Cỡ] áo này to quá.
+
+@ id-bipa | warna | 쇼핑·돈
+ex | Saya suka [warna] ini.
+en | color | I like this [color].
+ko | 색깔 | 저는 이 [색깔]이 좋아요.
+ja | 色 | この[色]が好きです。
+zh | 颜色 | 我喜欢这个[颜色]。
+es | color | Me gusta este [color].
+vi | màu sắc | Mình thích [màu] này.
+
+@ id-bipa | merah | 쇼핑·돈
+ex | Dia memakai tas [merah].
+en | red | She carries a [red] bag.
+ko | 빨갛다, 빨간색 | 그 사람은 [빨간] 가방을 들어요.
+ja | 赤い | 彼女は[赤い]かばんを使っています。
+zh | 红色 | 她背着一个[红色]的包。
+es | rojo | Ella lleva un bolso [rojo].
+vi | đỏ | Cô ấy đeo túi [đỏ].
+
+@ id-bipa | putih | 쇼핑·돈
+ex | Kemeja [putih] itu bagus.
+en | white | That [white] shirt is nice.
+ko | 하얗다, 흰색 | 그 [하얀] 셔츠 멋져요.
+ja | 白い | その[白い]シャツはすてきです。
+zh | 白色 | 那件[白]衬衫很好看。
+es | blanco | Esa camisa [blanca] es bonita.
+vi | trắng | Cái áo sơ mi [trắng] đó đẹp.
+
+@ id-bipa | hitam | 쇼핑·돈
+ex | Saya mencari sepatu [hitam].
+en | black | I'm looking for [black] shoes.
+ko | 검다, 검은색 | [검은색] 신발을 찾고 있어요.
+ja | 黒い | [黒い]靴を探しています。
+zh | 黑色 | 我在找[黑]鞋。
+es | negro | Busco unos zapatos [negros].
+vi | đen | Mình đang tìm giày [đen].
+
+@ id-bipa | biru | 쇼핑·돈
+ex | Laut itu berwarna [biru].
+en | blue | The sea is [blue].
+ko | 파랗다, 파란색 | 바다가 [파란색]이에요.
+ja | 青い | 海は[青い]です。
+zh | 蓝色 | 大海是[蓝色]的。
+es | azul | El mar es [azul].
+vi | xanh dương | Biển màu [xanh].
+
+@ id-bipa | hijau | 쇼핑·돈
+ex | Lampunya sudah [hijau].
+en | green | The light has turned [green].
+ko | 초록색 | 신호가 [초록색]으로 바뀌었어요.
+ja | 緑 | 信号の色が[緑]になりました。
+zh | 绿色 | 灯已经[绿]了。
+es | verde | El semáforo ya está en [verde].
+vi | xanh lá | Đèn [xanh] rồi.
+
+@ id-bipa | kuning | 쇼핑·돈
+ex | Bunga [kuning] itu cantik.
+en | yellow | Those [yellow] flowers are pretty.
+ko | 노랗다, 노란색 | 그 [노란] 꽃 예뻐요.
+ja | 黄色い | あの[黄色い]花はきれいです。
+zh | 黄色 | 那些[黄]花很漂亮。
+es | amarillo | Esas flores [amarillas] son bonitas.
+vi | vàng | Bông hoa [vàng] đó xinh.
+
+@ id-bipa | baju | 쇼핑·돈
+ex | Saya mau membeli [baju] baru.
+en | clothes, shirt | I want to buy new [clothes].
+ko | 옷 | 새 [옷]을 사려고 해요.
+ja | 服 | 新しい[服]を買いたいです。
+zh | 衣服 | 我想买新[衣服]。
+es | ropa | Quiero comprar [ropa] nueva.
+vi | quần áo | Mình muốn mua [áo] mới.
+
+@ id-bipa | celana | 쇼핑·돈
+ex | [Celana] ini terlalu panjang.
+en | pants, trousers | These [pants] are too long.
+ko | 바지 | 이 [바지]는 너무 길어요.
+ja | ズボン | この[ズボン]は長すぎます。
+zh | 裤子 | 这条[裤子]太长了。
+es | pantalones | Estos [pantalones] son demasiado largos.
+vi | cái quần | Cái [quần] này dài quá.
+
+@ id-bipa | sepatu | 쇼핑·돈
+ex | [Sepatu] itu pas di kaki saya.
+en | shoes | Those [shoes] fit me well.
+ko | 신발 | 그 [신발]은 발에 딱 맞아요.
+ja | 靴 | その[靴]は私の足にぴったりです。
+zh | 鞋 | 那双[鞋]我穿正合脚。
+es | zapatos | Esos [zapatos] me quedan bien.
+vi | giày | Đôi [giày] đó vừa chân mình.
+
+@ id-bipa | topi | 쇼핑·돈
+ex | Pakai [topi] karena panas sekali.
+en | hat, cap | Wear a [hat]; it's very hot.
+ko | 모자 | 아주 더우니까 [모자]를 쓰세요.
+ja | 帽子 | とても暑いので[帽子]をかぶってください。
+zh | 帽子 | 天很热，戴上[帽子]吧。
+es | sombrero, gorra | Ponte un [sombrero], hace mucho calor.
+vi | mũ | Đội [mũ] vào đi, nóng lắm.
+
+@ id-bipa | payung | 날씨·건강
+ex | Saya lupa membawa [payung].
+en | umbrella | I forgot to bring an [umbrella].
+ko | 우산 | [우산]을 안 가져왔어요.
+ja | 傘 | [傘]を持ってくるのを忘れました。
+zh | 雨伞 | 我忘了带[伞]。
+es | paraguas | He olvidado traer el [paraguas].
+vi | cái ô | Mình quên mang [ô].
+
+@ id-bipa | sandal | 쇼핑·돈
+ex | Di dalam rumah kami memakai [sandal].
+en | sandals, slippers | We wear [slippers] indoors.
+ko | 슬리퍼, 샌들 | 집 안에서는 [슬리퍼]를 신어요.
+ja | サンダル, スリッパ | 家の中では[スリッパ]を履きます。
+zh | 拖鞋, 凉鞋 | 在家里我们穿[拖鞋]。
+es | sandalias, chanclas | Dentro de casa usamos [chanclas].
+vi | dép | Trong nhà chúng mình đi [dép].
+
+@ id-bipa | jaket | 쇼핑·돈
+ex | Bawa [jaket], di sana dingin.
+en | jacket | Bring a [jacket]; it's cold there.
+ko | 재킷, 겉옷 | 거기는 추우니까 [겉옷]을 챙기세요.
+ja | ジャケット, 上着 | あちらは寒いので[上着]を持って行ってください。
+zh | 外套 | 带件[外套]，那边冷。
+es | chaqueta | Lleva una [chaqueta], allí hace frío.
+vi | áo khoác | Mang [áo khoác] đi, ở đó lạnh.
+
+@ id-bipa | kemeja | 쇼핑·돈
+ex | Ayah memakai [kemeja] ke kantor.
+en | dress shirt | Dad wears a [shirt] to the office.
+ko | 셔츠 | 아버지는 회사에 [셔츠]를 입고 가세요.
+ja | ワイシャツ | 父は会社に[ワイシャツ]を着て行きます。
+zh | 衬衫 | 爸爸穿[衬衫]上班。
+es | camisa | Papá va a la oficina con [camisa].
+vi | áo sơ mi | Bố mặc [áo sơ mi] đi làm.
+
+@ id-bipa | cantik | 사람
+ex | Kakak saya sangat [cantik].
+en | pretty | My older sister is very [pretty].
+ko | 예쁘다 | 우리 언니는 정말 [예뻐요].
+ja | きれいな（人） | 姉はとても[美人です]。
+zh | 漂亮 | 我姐姐很[漂亮]。
+es | guapa | Mi hermana es muy [guapa].
+vi | xinh | Chị mình rất [xinh].
+
+@ id-bipa | tampan | 사람
+ex | Aktor itu sangat [tampan].
+en | handsome | That actor is very [handsome].
+ko | 잘생기다 | 그 배우는 정말 [잘생겼어요].
+ja | ハンサムだ, かっこいい | あの俳優はとても[かっこいいです]。
+zh | 帅 | 那个演员很[帅]。
+es | guapo, apuesto | Ese actor es muy [guapo].
+vi | đẹp trai | Diễn viên đó rất [đẹp trai].
+
+@ id-bipa | panjang | 기본 동사·형용사
+ex | Rambutnya [panjang] sekali.
+en | long | Her hair is very [long].
+ko | 길다 | 그 사람은 머리가 아주 [길어요].
+ja | 長い | 彼女の髪はとても[長いです]。
+zh | 长 | 她的头发很[长]。
+es | largo | Tiene el pelo muy [largo].
+vi | dài | Tóc cô ấy [dài] lắm.

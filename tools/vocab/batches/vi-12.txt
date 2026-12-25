@@ -1,0 +1,224 @@
+@ vi-nltv | tính cách | 사람
+ex | Hai anh em có [tính cách] trái ngược.
+en | personality | The two brothers have opposite [personalities].
+ko | 성격 | 두 형제는 [성격]이 정반대예요.
+ja | 性格 | 兄弟二人は[性格]が正反対です。
+zh | 性格 | 兄弟俩[性格]完全相反。
+es | carácter | Los dos hermanos tienen un [carácter] opuesto.
+id | sifat | Kedua kakak beradik itu [sifat]nya bertolak belakang.
+
+@ vi-nltv | hiền | 사람
+ex | Bà ngoại tôi [hiền] lắm.
+en | gentle | My grandma is very [gentle].
+ko | 온순하다, 인자하다 | 우리 외할머니는 아주 [인자하세요].
+ja | 優しい、温和だ | 祖母はとても[温和]な人です。
+zh | 和善 | 我外婆很[和善]。
+es | bondadoso, manso | Mi abuela es muy [bondadosa].
+id | lemah lembut | Nenek saya orangnya [lembut] sekali.
+
+@ vi-nltv | chăm chỉ | 사람
+ex | Em ấy học rất [chăm chỉ].
+en | diligent, hard-working | She studies very [hard].
+ko | 부지런하다, 열심이다 | 그 애는 아주 [열심히] 공부해요.
+ja | 勤勉だ、まじめだ | あの子はとても[まじめに]勉強します。
+zh | 勤奋 | 她学习很[用功]。
+es | aplicado, trabajador | Ella estudia de forma muy [aplicada].
+id | rajin | Anak itu belajarnya sangat [rajin].
+
+@ vi-nltv | lười | 사람
+ex | Chủ nhật tôi [lười] ra ngoài lắm.
+en | lazy | On Sundays I'm too [lazy] to go out.
+ko | 게으르다, 귀찮아하다 | 일요일엔 밖에 나가기가 정말 [귀찮아요].
+ja | 怠けた、面倒くさい | 日曜は出かけるのが本当に[面倒くさい]です。
+zh | 懒 | 星期天我[懒]得出门。
+es | perezoso | Los domingos me da mucha [pereza] salir.
+id | malas | Hari Minggu saya [malas] sekali keluar.
+
+@ vi-nltv | thông minh | 사람
+ex | Con bé [thông minh] và nhanh nhẹn.
+en | intelligent | The girl is [smart] and quick.
+ko | 똑똑하다, 영리하다 | 그 애는 [똑똑하고] 재빨라요.
+ja | 賢い | あの子は[賢くて]機敏です。
+zh | 聪明 | 这孩子又[聪明]又机灵。
+es | inteligente | La niña es [lista] y despierta.
+id | pintar, cerdas | Anak itu [pintar] dan cekatan.
+
+@ vi-nltv | nhiệt tình | 사람
+ex | Người dân ở đây rất [nhiệt tình].
+en | warm, enthusiastic | People here are very [warm] and helpful.
+ko | 열성적이다, 적극적이다 | 여기 사람들은 아주 [적극적으로] 도와줘요.
+ja | 熱心だ | ここの人はとても[熱心に]助けてくれます。
+zh | 热情 | 这里的人很[热情]。
+es | atento, entusiasta | La gente de aquí es muy [servicial].
+id | antusias, ringan tangan | Warga sini sangat [antusias] membantu.
+
+@ vi-nltv | lịch sự | 사람
+ex | Anh ta nói chuyện rất [lịch sự].
+en | polite | He speaks very [politely].
+ko | 예의 바르다, 정중하다 | 그는 아주 [예의 바르게] 말해요.
+ja | 礼儀正しい | 彼はとても[丁寧に]話します。
+zh | 有礼貌 | 他说话很[有礼貌]。
+es | educado | Él habla de forma muy [educada].
+id | sopan | Dia bicaranya sangat [sopan].
+
+@ vi-nltv | thân thiện | 사람
+ex | Hàng xóm mới rất [thân thiện].
+en | friendly | Our new neighbors are very [friendly].
+ko | 상냥하다, 친근하다 | 새 이웃은 아주 [상냥해요].
+ja | 気さくだ、友好的だ | 新しいお隣さんはとても[気さく]です。
+zh | 友好，和气 | 新邻居很[和气]。
+es | amable, cordial | Los nuevos vecinos son muy [amables].
+id | ramah | Tetangga baru itu sangat [ramah].
+
+@ vi-nltv | hạnh phúc | 감정·생각
+ex | Chúc hai bạn luôn [hạnh phúc].
+en | happiness, happy | I wish you both lasting [happiness].
+ko | 행복하다 | 두 사람 늘 [행복하길] 바라요.
+ja | 幸せだ | お二人がいつまでも[幸せ]でありますように。
+zh | 幸福 | 祝你们俩永远[幸福]。
+es | feliz | Os deseo que seáis siempre [felices].
+id | bahagia | Semoga kalian berdua selalu [bahagia].
+
+@ vi-nltv | hài lòng | 감정·생각
+ex | Khách rất [hài lòng] với dịch vụ.
+en | satisfied | The customers are [satisfied] with the service.
+ko | 만족하다 | 손님들은 서비스에 [만족해요].
+ja | 満足する | お客様はサービスに[満足して]います。
+zh | 满意 | 客人对服务很[满意]。
+es | satisfecho | Los clientes están [satisfechos] con el servicio.
+id | puas | Pelanggan sangat [puas] dengan layanannya.
+
+@ vi-nltv | thất vọng | 감정·생각
+ex | Tôi hơi [thất vọng] về bộ phim.
+en | disappointed | I was a bit [disappointed] with the movie.
+ko | 실망하다 | 그 영화는 좀 [실망이었어요].
+ja | がっかりする | あの映画には少し[がっかりし]ました。
+zh | 失望 | 那部电影让我有点[失望]。
+es | decepcionado | La película me dejó algo [decepcionado].
+id | kecewa | Saya agak [kecewa] sama filmnya.
+
+@ vi-nltv | lo lắng | 감정·생각
+ex | Đừng quá [lo lắng] về điểm số.
+en | anxious, to be worried | Don't be too [anxious] about your grades.
+ko | 염려하다, 불안해하다 | 성적을 너무 [염려하지] 마세요.
+ja | 不安になる | 成績のことで[不安になり]すぎないでください。
+zh | 焦虑，担忧 | 别太为分数[焦虑]。
+es | agobiarse, inquietarse | No te [agobies] tanto por las notas.
+id | cemas | Jangan terlalu [cemas] soal nilai.
+
+@ vi-nltv | hồi hộp | 감정·생각
+ex | Trước khi lên sân khấu tôi [hồi hộp] lắm.
+en | nervous | I'm really [nervous] before going on stage.
+ko | 떨리다, 긴장되다 | 무대에 오르기 전엔 정말 [떨려요].
+ja | どきどきする | 舞台に上がる前はとても[緊張し]ます。
+zh | 紧张 | 上台前我特别[紧张]。
+es | nervioso | Antes de salir al escenario estoy muy [nervioso].
+id | deg-degan | Sebelum naik panggung saya [deg-degan] sekali.
+
+@ vi-nltv | ngạc nhiên | 감정·생각
+ex | Tôi rất [ngạc nhiên] khi gặp anh ấy.
+en | surprised | I was very [surprised] to run into him.
+ko | 놀라다 | 그를 만나서 깜짝 [놀랐어요].
+ja | 驚く | 彼に会ってとても[驚き]ました。
+zh | 惊讶 | 遇到他我很[惊讶]。
+es | sorprendido | Me quedé muy [sorprendido] al verlo.
+id | kaget, heran | Saya [kaget] sekali bertemu dia.
+
+@ vi-nltv | xấu hổ | 감정·생각
+ex | Nói sai trước lớp, em [xấu hổ] quá.
+en | embarrassed, ashamed | I was so [embarrassed] to make a mistake in class.
+ko | 부끄럽다 | 반 앞에서 틀리게 말해서 너무 [부끄러웠어요].
+ja | 恥ずかしい | クラスの前で言い間違えて[恥ずかし]かったです。
+zh | 害羞，丢脸 | 在全班面前说错了，好[丢脸]。
+es | avergonzado | Me equivoqué delante de la clase y pasé mucha [vergüenza].
+id | malu | Salah ngomong di depan kelas, saya [malu] sekali.
+
+@ vi-nltv | tin | 감정·생각
+ex | Tôi [tin] bạn sẽ làm được.
+en | to believe, to trust | I [believe] you can do it.
+ko | 믿다 | 당신은 해낼 거라고 [믿어요].
+ja | 信じる | あなたならできると[信じて]います。
+zh | 相信 | 我[相信]你能做到。
+es | confiar, creer | [Confío] en que lo lograrás.
+id | percaya | Saya [percaya] kamu pasti bisa.
+
+@ vi-nltv | hy vọng | 감정·생각
+ex | Tôi [hy vọng] sớm được gặp lại.
+en | to hope | I [hope] we'll meet again soon.
+ko | 희망하다, 바라다 | 곧 다시 만나길 [바라요].
+ja | 願う、期待する | また近いうちに会えることを[願って]います。
+zh | 希望 | [希望]我们很快能再见。
+es | esperar (con ilusión) | [Espero] que volvamos a vernos pronto.
+id | berharap | Saya [berharap] bisa bertemu lagi segera.
+
+@ vi-nltv | quyết định | 감정·생각
+ex | Anh ấy [quyết định] nghỉ việc.
+en | to decide | He [decided] to quit his job.
+ko | 결정하다, 결심하다 | 그는 일을 그만두기로 [결정했어요].
+ja | 決める | 彼は仕事を辞めることに[決め]ました。
+zh | 决定 | 他[决定]辞职。
+es | decidir | Él [decidió] dejar el trabajo.
+id | memutuskan | Dia [memutuskan] berhenti kerja.
+
+@ vi-nltv | lựa chọn | 감정·생각
+ex | Bạn có nhiều [lựa chọn] đấy.
+en | choice, option | You have plenty of [options].
+ko | 선택, 선택지 | [선택]할 수 있는 게 많아요.
+ja | 選択肢 | あなたには[選択肢]がたくさんあります。
+zh | 选择 | 你有很多[选择]。
+es | opción | Tienes muchas [opciones].
+id | pilihan | Kamu punya banyak [pilihan].
+
+@ vi-nltv | ý kiến | 감정·생각
+ex | [Ý kiến] của bạn rất hay.
+en | opinion, idea | Your [idea] is very good.
+ko | 의견 | 당신의 [의견]은 아주 좋아요.
+ja | 意見 | あなたの[意見]はとてもいいです。
+zh | 意见 | 你的[意见]很好。
+es | opinión | Tu [opinión] es muy interesante.
+id | pendapat | [Pendapat]mu bagus sekali.
+
+@ vi-nltv | đồng ý | 감정·생각
+ex | Bố mẹ [đồng ý] cho tôi đi.
+en | to agree, to consent | My parents [agreed] to let me go.
+ko | 동의하다, 승낙하다 | 부모님이 가도 좋다고 [승낙하셨어요].
+ja | 同意する | 両親は行くことに[同意して]くれました。
+zh | 同意 | 爸妈[同意]让我去。
+es | estar de acuerdo, aceptar | Mis padres han [aceptado] dejarme ir.
+id | setuju | Orang tua [setuju] saya pergi.
+
+@ vi-nltv | từ chối | 감정·생각
+ex | Cô ấy khéo léo [từ chối] lời mời.
+en | to refuse, to decline | She tactfully [declined] the invitation.
+ko | 거절하다 | 그녀는 초대를 부드럽게 [거절했어요].
+ja | 断る | 彼女はやんわりと招待を[断り]ました。
+zh | 拒绝 | 她委婉地[拒绝]了邀请。
+es | rechazar | Ella [rechazó] la invitación con tacto.
+id | menolak | Dia [menolak] undangan itu dengan halus.
+
+@ vi-nltv | thói quen | 일상·약속
+ex | Đọc sách là [thói quen] của tôi.
+en | habit | Reading is a [habit] of mine.
+ko | 습관, 버릇 | 독서는 제 [습관]이에요.
+ja | 習慣 | 読書は私の[習慣]です。
+zh | 习惯 | 看书是我的[习惯]。
+es | costumbre, hábito | Leer es una [costumbre] mía.
+id | kebiasaan | Membaca itu [kebiasaan] saya.
+
+@ vi-nltv | sở thích | 취미·일
+ex | [Sở thích] của tôi là trồng hoa.
+en | hobby | My [hobby] is growing flowers.
+ko | 취미 | 제 [취미]는 꽃 가꾸기예요.
+ja | 趣味 | 私の[趣味]は花を育てることです。
+zh | 爱好 | 我的[爱好]是种花。
+es | afición | Mi [afición] es cultivar flores.
+id | hobi | [Hobi] saya menanam bunga.
+
+@ vi-nltv | thể thao | 취미·일
+ex | Cậu thích môn [thể thao] nào?
+en | sport | Which [sport] do you like?
+ko | 스포츠, 운동 | 어떤 [운동]을 좋아해요?
+ja | スポーツ | どんな[スポーツ]が好きですか。
+zh | 体育运动 | 你喜欢哪项[运动]？
+es | deporte | ¿Qué [deporte] te gusta?
+id | olahraga | Kamu suka [olahraga] apa?

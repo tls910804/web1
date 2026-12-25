@@ -1,0 +1,224 @@
+@ en-toefl | analyze | 회사·공부
+ex | We will [analyze] the results together.
+ko | 분석하다 | 결과를 함께 [분석할] 거예요.
+ja | 分析する | 結果を一緒に[分析し]ます。
+zh | 分析 | 我们会一起[分析]结果。
+es | analizar | Vamos a [analizar] los resultados juntos.
+id | menganalisis | Kita akan [menganalisis] hasilnya bersama.
+vi | phân tích | Chúng ta sẽ cùng [phân tích] kết quả.
+
+@ en-toefl | conclude | 회사·공부
+ex | The authors [conclude] that sleep helps memory.
+ko | 결론 내리다 | 저자들은 잠이 기억에 도움이 된다고 [결론 내려요].
+ja | 結論づける | 著者たちは睡眠が記憶を助けると[結論づけて]います。
+zh | 得出结论 | 作者[得出结论]：睡眠有助于记忆。
+es | concluir | Los autores [concluyen] que dormir ayuda a la memoria.
+id | menyimpulkan | Para penulis [menyimpulkan] bahwa tidur membantu ingatan.
+vi | kết luận | Các tác giả [kết luận] rằng ngủ giúp trí nhớ.
+
+@ en-toefl | demonstration | 회사·공부
+ex | The teacher gave a [demonstration] with magnets.
+ko | 시범, 실증 | 선생님이 자석으로 [시범]을 보였어요.
+ja | 実演(授業) | 先生が磁石を使って[実演]しました。
+zh | 示范 | 老师用磁铁做了[示范]。
+es | demostración | El profesor hizo una [demostración] con imanes.
+id | peragaan | Guru memberi [peragaan] dengan magnet.
+vi | phần làm mẫu | Thầy giáo [làm mẫu] bằng nam châm.
+
+@ en-toefl | interpret | 회사·공부
+ex | Scientists [interpret] the data in different ways.
+ko | 해석하다 | 과학자들은 그 자료를 다르게 [해석해요].
+ja | 解釈する | 科学者はそのデータを違うように[解釈します]。
+zh | 解读, 诠释 | 科学家对这些数据有不同的[解读]。
+es | interpretar | Los científicos [interpretan] los datos de distintas formas.
+id | menafsirkan | Ilmuwan [menafsirkan] data itu secara berbeda.
+vi | diễn giải | Các nhà khoa học [diễn giải] dữ liệu theo nhiều cách.
+
+@ en-toefl | observe | 회사·공부
+ex | We [observed] the birds for a week.
+ko | 관찰하다 | 우리는 일주일 동안 새를 [관찰했어요].
+ja | 観察する | 私たちは1週間鳥を[観察しました]。
+zh | 观察 | 我们[观察]了这些鸟一个星期。
+es | observar | [Observamos] las aves durante una semana.
+id | mengamati | Kami [mengamati] burung-burung itu selama seminggu.
+vi | quan sát | Chúng tôi [quan sát] đàn chim suốt một tuần.
+
+@ en-toefl | measure | 회사·공부
+ex | [Measure] the water before you heat it.
+ko | 측정하다, 재다 | 데우기 전에 물의 양을 [재세요].
+ja | 測る | 温める前に水を[測って]ください。
+zh | 测量, 量 | 加热前先[量]一下水。
+es | medir | [Mide] el agua antes de calentarla.
+id | mengukur | [Ukur] airnya sebelum dipanaskan.
+vi | đo | Hãy [đo] nước trước khi đun.
+
+@ en-toefl | approximate | 회사·공부
+ex | We can only [approximate] the age of the rock.
+ko | 어림잡다 | 그 바위의 나이는 [어림잡을] 수밖에 없어요.
+ja | おおよそ見積もる | その岩の年代は[おおよそ見積もる]しかありません。
+zh | 粗略估算 | 我们只能[粗略估算]这块岩石的年龄。
+es | aproximar | Solo podemos [aproximar] la edad de la roca.
+id | mengira-ngira | Kita hanya bisa [mengira-ngira] umur batu itu.
+vi | ước chừng | Ta chỉ có thể [ước chừng] tuổi của tảng đá.
+
+@ en-toefl | research | 회사·공부
+ex | Her [research] is about ocean plants.
+ko | 연구, 조사 | 그녀의 [연구]는 바다 식물에 관한 거예요.
+ja | 研究 | 彼女の[研究]は海の植物についてです。
+zh | 研究 | 她的[研究]是关于海洋植物的。
+es | investigación | Su [investigación] trata de las plantas marinas.
+id | penelitian | [Penelitiannya] tentang tumbuhan laut.
+vi | nghiên cứu | [Nghiên cứu] của cô ấy về thực vật biển.
+
+@ en-toefl | method | 회사·공부
+ex | This [method] saves a lot of time.
+ko | 방법 | 이 [방법]은 시간을 많이 아껴 줘요.
+ja | 方法 | この[方法]は時間を大きく節約できます。
+zh | 方法 | 这个[方法]很省时间。
+es | método | Este [método] ahorra mucho tiempo.
+id | metode | [Metode] ini menghemat banyak waktu.
+vi | phương pháp | [Phương pháp] này tiết kiệm nhiều thời gian.
+
+@ en-toefl | approach | 회사·공부
+ex | We need a new [approach] to this problem.
+ko | 접근법 | 이 문제에는 새로운 [접근법]이 필요해요.
+ja | 取り組み方 | この問題には新しい[取り組み方]が必要です。
+zh | 思路, 方法 | 这个问题需要新的[思路]。
+es | enfoque | Necesitamos un nuevo [enfoque] para este problema.
+id | pendekatan | Kita butuh [pendekatan] baru untuk masalah ini.
+vi | cách tiếp cận | Vấn đề này cần một [cách tiếp cận] mới.
+
+@ en-toefl | factor | 회사·공부
+ex | Price is only one [factor].
+ko | 요인 | 가격은 하나의 [요인]일 뿐이에요.
+ja | 要因 | 価格は一つの[要因]にすぎません。
+zh | 因素 | 价格只是其中一个[因素]。
+es | factor | El precio es solo un [factor].
+id | faktor | Harga hanyalah satu [faktor].
+vi | yếu tố | Giá chỉ là một [yếu tố].
+
+@ en-toefl | source | 회사·공부
+ex | The sun is our main [source] of energy.
+ko | 원천, 출처 | 태양은 우리의 주된 에너지 [원천]이에요.
+ja | 源 | 太陽は私たちの主なエネルギー[源]です。
+zh | 来源 | 太阳是我们主要的能量[来源]。
+es | fuente | El sol es nuestra principal [fuente] de energía.
+id | sumber | Matahari adalah [sumber] energi utama kita.
+vi | nguồn | Mặt trời là [nguồn] năng lượng chính của chúng ta.
+
+@ en-toefl | resource | 회사·공부
+ex | Water is a precious [resource].
+ko | 자원 | 물은 귀한 [자원]이에요.
+ja | 資源 | 水は貴重な[資源]です。
+zh | 资源 | 水是宝贵的[资源]。
+es | recurso | El agua es un [recurso] muy valioso.
+id | sumber daya | Air adalah [sumber daya] yang berharga.
+vi | tài nguyên | Nước là [tài nguyên] quý giá.
+
+@ en-toefl | environment | 날씨·건강
+ex | Plastic harms the [environment].
+ko | 환경 | 플라스틱은 [환경]을 해쳐요.
+ja | 環境 | プラスチックは[環境]に害を与えます。
+zh | 环境 | 塑料危害[环境]。
+es | medio ambiente | El plástico daña el [medio ambiente].
+id | lingkungan hidup | Plastik merusak [lingkungan].
+vi | môi trường | Nhựa gây hại cho [môi trường].
+
+@ en-toefl | climate | 날씨·건강
+ex | This plant likes a warm [climate].
+ko | 기후 | 이 식물은 따뜻한 [기후]를 좋아해요.
+ja | 気候 | この植物は暖かい[気候]を好みます。
+zh | 气候 | 这种植物喜欢温暖的[气候]。
+es | clima | A esta planta le gusta el [clima] cálido.
+id | iklim | Tanaman ini suka [iklim] hangat.
+vi | khí hậu | Loại cây này ưa [khí hậu] ấm.
+
+@ en-toefl | temperature | 날씨·건강
+ex | The [temperature] drops at night.
+ko | 기온, 온도 | 밤에는 [기온]이 떨어져요.
+ja | 気温, 温度 | 夜は[気温]が下がります。
+zh | 温度, 气温 | 夜里[气温]下降。
+es | temperatura | La [temperatura] baja por la noche.
+id | suhu | [Suhu] turun di malam hari.
+vi | nhiệt độ | Ban đêm [nhiệt độ] giảm.
+
+@ en-toefl | precipitation | 날씨·건강
+ex | Deserts get very little [precipitation].
+ko | 강수량 | 사막은 [강수량]이 아주 적어요.
+ja | 降水量 | 砂漠は[降水量]がとても少ないです。
+zh | 降水量 | 沙漠的[降水量]很少。
+es | precipitaciones | Los desiertos reciben muy pocas [precipitaciones].
+id | curah hujan | Gurun mendapat sangat sedikit [curah hujan].
+vi | lượng mưa | Sa mạc có [lượng mưa] rất ít.
+
+@ en-toefl | evaporate | 날씨·건강
+ex | The puddle will [evaporate] by noon.
+ko | 증발하다 | 그 웅덩이는 점심때면 [증발할] 거예요.
+ja | 蒸発する | 水たまりは昼までに[蒸発する]でしょう。
+zh | 蒸发 | 这摊水中午前就会[蒸发]掉。
+es | evaporarse | El charco se va a [evaporar] antes del mediodía.
+id | menguap | Genangan itu akan [menguap] sebelum siang.
+vi | bay hơi | Vũng nước sẽ [bay hơi] trước buổi trưa.
+
+@ en-toefl | condense | 날씨·건강
+ex | Steam will [condense] on the cold window.
+ko | 응결하다 | 수증기는 차가운 창문에 [맺혀요].
+ja | 結露する, 凝結する | 湯気は冷たい窓で[結露し]ます。
+zh | 凝结 | 水汽会在冷玻璃上[凝结]。
+es | condensarse | El vapor se va a [condensar] en la ventana fría.
+id | mengembun | Uap akan [mengembun] di jendela yang dingin.
+vi | ngưng tụ | Hơi nước sẽ [ngưng tụ] trên cửa kính lạnh.
+
+@ en-toefl | dissolve | 음식
+ex | Sugar will [dissolve] in hot water.
+ko | 녹다, 용해되다 | 설탕은 뜨거운 물에 [녹아요].
+ja | 溶ける | 砂糖はお湯に[溶けます]。
+zh | 溶解 | 糖会在热水里[溶解]。
+es | disolverse | El azúcar se va a [disolver] en agua caliente.
+id | larut | Gula akan [larut] dalam air panas.
+vi | hòa tan | Đường sẽ [hòa tan] trong nước nóng.
+
+@ en-toefl | absorb | 회사·공부
+ex | Black clothes [absorb] more heat.
+ko | 흡수하다 | 검은 옷은 열을 더 [흡수해요].
+ja | 吸収する | 黒い服はより多くの熱を[吸収します]。
+zh | 吸收 | 黑衣服[吸收]更多热量。
+es | absorber | La ropa negra [absorbe] más calor.
+id | menyerap | Baju hitam [menyerap] lebih banyak panas.
+vi | hấp thụ | Áo đen [hấp thụ] nhiều nhiệt hơn.
+
+@ en-toefl | reflect | 회사·공부
+ex | Snow can [reflect] a lot of sunlight.
+ko | 반사하다 | 눈은 햇빛을 많이 [반사해요].
+ja | 反射する | 雪は日光を多く[反射します]。
+zh | 反射 | 雪能[反射]大量阳光。
+es | reflejar | La nieve puede [reflejar] mucha luz del sol.
+id | memantulkan | Salju bisa [memantulkan] banyak sinar matahari.
+vi | phản xạ | Tuyết có thể [phản xạ] nhiều ánh nắng.
+
+@ en-toefl | thermal expansion | 회사·공부
+ex | [Thermal expansion] can crack a concrete road.
+ko | 열팽창 | [열팽창] 때문에 콘크리트 도로가 갈라질 수 있어요.
+ja | 熱膨張 | [熱膨張]でコンクリートの道路にひびが入ることがあります。
+zh | 热膨胀 | [热膨胀]会让水泥路开裂。
+es | dilatación térmica | La [dilatación térmica] puede agrietar una carretera de hormigón.
+id | pemuaian | [Pemuaian] bisa membuat jalan beton retak.
+vi | sự giãn nở vì nhiệt | [Giãn nở vì nhiệt] có thể làm nứt đường bê tông.
+
+@ en-toefl | shrink | 회사·공부
+ex | Wool can [shrink] in hot water.
+ko | 줄어들다 | 울은 뜨거운 물에서 [줄어들] 수 있어요.
+ja | 縮む | ウールはお湯で[縮む]ことがあります。
+zh | 缩水, 缩小 | 羊毛在热水里会[缩水]。
+es | encoger | La lana puede [encoger] con agua caliente.
+id | menyusut | Wol bisa [menyusut] di air panas.
+vi | co rút | Len có thể [co rút] trong nước nóng.
+
+@ en-toefl | fluctuate | 기본 동사·형용사
+ex | Prices [fluctuate] from season to season.
+ko | 오르내리다, 변동하다 | 가격은 계절마다 [오르내려요].
+ja | 変動する | 価格は季節によって[変動します]。
+zh | 波动 | 价格随季节[波动]。
+es | fluctuar | Los precios [fluctúan] según la temporada.
+id | berfluktuasi | Harga [berfluktuasi] dari musim ke musim.
+vi | dao động | Giá cả [dao động] theo mùa.

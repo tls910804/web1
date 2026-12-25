@@ -2,61 +2,63 @@ import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode
 import { tt, uiLang } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
-import WORDS from '../data/words.json';
-import WORDS_VI from '../data/words_vi.json';
-import WORDS_TOEIC from '../data/words_toeic.json';
-import WORDS_TOEFL from '../data/words_toefl.json';
-import TOPIC_DATA from '../data/word-topics.json';
+import { ON_LANGS } from '../data';
+import { hasVocab, loadVocab, TOPICS, vocabOf, type Word } from '../data/vocab';
 import { langName, langTag } from '../lib/text';
 import { ding, thud } from './Exercise';
-import { buildSteps, cloze, exampleWords, dueAt, hintShape, KNOWN, knownLog, nextBox, pickSession, placementIds, todayCount, freeLeft, SESSION, dayOf, weekOf, why, vocabCounts, type Op, type Step } from '../lib/vocab';
+import { buildSteps, cloze, exampleWords, interleave, restoreRun, sameMeaning, dueAt, hintShape, KNOWN, knownLog, nextBox, pickSession, placementIds, todayCount, freeLeft, SESSION, dayOf, weekOf, why, vocabCounts, type Op, type Step } from '../lib/vocab';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import { useActions } from '../lib/useActions';
 import { NO_SPACE } from '../constants';
 import type { AppState, Card } from '../types';
 
-// [단어, 뜻, 예문, 예문 뜻, 예문 속 모양(활용형일 때만)]. 영어 단어의 뜻은 한국어, 한국어 단어의 뜻은 영어
-// shortcut: 앱에 묶어 둠. 몇천 개가 되면 언어별 파일로 나눠 받기
-type Word = [string, string, string, string, string?];
-// 단어장 id: 일상 회화는 언어 코드('en'), 다른 단어장은 '언어-종류'('en-toeic')
-const BOOK = { ...WORDS, ...WORDS_TOEIC, ...WORDS_TOEFL } as unknown as Record<string, Word[]>;
-// words_vi.json은 words.json과 같은 순서의 [뜻, 예문 해석]
-const BOOK_VI = Object.fromEntries(Object.entries(WORDS_VI as Record<string, string[][]>).map(([c, v]) =>
-  [c, BOOK[c].map((w, i): Word => (v[i] ? [w[0], v[i][0], w[2], v[i][1], w[4]] : w))]));  // shortcut: 베트남어 뜻이 없는 단어(101~200번)는 원래 뜻으로
-// shortcut: 토익 단어 뜻은 한국어만 있어서 베트남어 화면에서도 한국어로 보여요
-const plainOf = (code: string) => (uiLang() === 'vi' && BOOK_VI[code]) || BOOK[code];
 /** 단어장 id의 언어 (듣기·글자 모양용) */
 const langOf = (book: string) => book.split('-')[0];
 const MIX = 'mix';
-/** 한 언어의 '모두 섞기'를 뺀 진짜 단어장 id들 */
-const realBooks = (lang: string) => Object.keys(BOOK).filter((k) => langOf(k) === lang);
-// 모두 섞기: 단어장들을 한 단어씩 번갈아 이어 붙여요. 기록은 원래 단어장 것을 그대로 써요
-const mixCache = new Map<string, Word[]>();
+const isMix = (code: string) => code.endsWith(`-${MIX}`);
+// 아래는 단어를 받은 뒤(Vocab이 확인)에만 불러요. 화면 언어(uiLang)가 곧 내 언어예요
+const booksOf = (lang: string) => vocabOf(lang, uiLang())!;
+/** 한 언어의 '모든 단어'를 뺀 진짜 단어장 id들 */
+const realBooks = (lang: string) => Object.keys(booksOf(lang));
+// 모든 단어: 단어장들을 한 단어씩 번갈아 이어 붙여요. 기록은 원래 단어장 것을 그대로 써요. from: 단어 → 원래 단어장 (겹치는 단어는 없어요)
+const mixCache = new Map<string, { words: Word[]; from: Map<string, string> }>();
 const mixOf = (lang: string) => {
   const ck = `${uiLang()}:${lang}`;
   if (!mixCache.has(ck)) {
-    const lists = realBooks(lang).map(plainOf), out: Word[] = [];
-    for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) out.push(l[i]);
-    mixCache.set(ck, out);
+    const books = Object.entries(booksOf(lang));
+    mixCache.set(ck, { words: interleave(books.map(([, ws]) => ws)), from: new Map(books.flatMap(([k, ws]) => ws.map((w) => [w[0], k] as const))) });
   }
   return mixCache.get(ck)!;
 };
-const isMix = (code: string) => code.endsWith(`-${MIX}`);
-const bookOf = (code: string) => (isMix(code) ? mixOf(langOf(code)) : plainOf(code));
-// 단어 → 원래 단어장 ('en:invoice' → 'en-toeic'). 단어장끼리 겹치는 단어는 없어요
-const ORIGIN = new Map(Object.entries(BOOK).flatMap(([k, ws]) => ws.map((w) => [`${langOf(k)}:${w[0]}`, k] as const)));
+const bookOf = (code: string) => (isMix(code) ? mixOf(langOf(code)).words : booksOf(langOf(code))[code]);
 /** 언어마다 고를 수 있는 단어장. 단어가 있는 것만 보여요 */
-const SHELF = [
+const SHELF: { id: string; emoji: string; bg: string; title: string; n?: string; desc?: string }[] = [
   { id: '', emoji: '💬', bg: '#e8f3ff', title: '일상 회화', desc: '친구·가게·여행에서 매일 쓰는 말' },
   { id: 'toeic', emoji: '💼', bg: '#fff3e0', title: '토익', desc: '회사·이메일·회의에 나오는 말' },
   { id: 'toefl', emoji: '🎓', bg: '#e8f8ef', title: '토플', desc: '강의·캠퍼스·과학 글에 나오는 말' },
-  { id: MIX, emoji: '🔀', bg: '#fdeef4', title: '모든 단어', desc: '일상·토익·토플 단어를 섞어서 배워요' },
+  { id: 'topik1', emoji: '🌱', bg: '#e8f8ef', title: 'TOPIK I' },
+  { id: 'topik2', emoji: '🎓', bg: '#fff3e0', title: 'TOPIK II' },
+  { id: 'n5', emoji: '🌱', bg: '#e8f8ef', title: 'JLPT N5' },
+  { id: 'n4', emoji: '📘', bg: '#e8f3ff', title: 'JLPT N4' },
+  { id: 'n3', emoji: '🎓', bg: '#fff3e0', title: 'JLPT N3' },
+  { id: 'hsk12', emoji: '🌱', bg: '#e8f8ef', title: 'HSK {n}급', n: '1–2' },
+  { id: 'hsk3', emoji: '📘', bg: '#e8f3ff', title: 'HSK {n}급', n: '3' },
+  { id: 'hsk4', emoji: '🎓', bg: '#fff3e0', title: 'HSK {n}급', n: '4' },
+  { id: 'delea', emoji: '🌱', bg: '#e8f8ef', title: 'DELE A1–A2' },
+  { id: 'deleb', emoji: '🎓', bg: '#fff3e0', title: 'DELE B1–B2' },
+  { id: 'bipa', emoji: '🎓', bg: '#fff3e0', title: 'BIPA', desc: '외국인을 위한 인도네시아어 시험 대비' },
+  { id: 'nltv', emoji: '🎓', bg: '#fff3e0', title: 'NLTV', desc: '외국인을 위한 베트남어 능력시험 대비' },
+  { id: MIX, emoji: '🔀', bg: '#fdeef4', title: '모든 단어' },
 ];
+// '모든 단어' 설명에 넣을 시험 이름 (영어는 토익·토플 두 가지라 따로 써요)
+const EXAM: Record<string, string> = { ko: 'TOPIK', ja: 'JLPT', zh: 'HSK', es: 'DELE', id: 'BIPA', vi: 'NLTV' };
+const titleOf = (b: (typeof SHELF)[number]) => tt(b.title, b.n ? { n: b.n } : undefined);
+const descOf = (b: (typeof SHELF)[number], lang: string) => (b.desc ? tt(b.desc)
+  : b.id !== MIX ? tt('{e} 대비', { e: titleOf(b) })
+  : lang === 'en' ? tt('일상·토익·토플 단어를 섞어서 배워요') : tt('일상·{e} 단어를 섞어서 배워요', { e: EXAM[lang] }));
 const bookId = (code: string, id: string) => (id ? `${code}-${id}` : code);
-const keyOf = (code: string, w: Word) => `${isMix(code) ? ORIGIN.get(`${langOf(code)}:${w[0]}`) ?? code : code}:${w[0]}`;
-// 주제 → 단어들. 주제 이름은 tt()로 번역해요
-const TOPICS = TOPIC_DATA as Record<string, Record<string, string[]>>;
+const keyOf = (code: string, w: Word) => `${isMix(code) ? mixOf(langOf(code)).from.get(w[0]) ?? code : code}:${w[0]}`;
 // 아는 단어 고르기를 한 번 지나갔다는 표시 (단어 키와 겹치지 않게 '#')
 const startKey = (code: string) => `${code}#start`;
 const EMOJI: Record<string, string> = {
@@ -69,13 +71,43 @@ type Mode = 'learn' | 'review' | 'hard' | 'quick';
 const ROWS = 6; // 내 단어에서 처음에 보여 주는 줄 수
 const NO_RUN = { code: '', ids: [], done: [], miss: [], knew: [] };
 
+/** 배우는 언어 × 내 언어의 단어를 받고 나서 단어장을 열어요 */
 export function Vocab() {
+  const { state } = useStore();
+  const native = state.native;
+  const codes = ON_LANGS.filter((c) => c !== native && hasVocab(c, native));
+  const [picked, setPicked] = useState('');
+  const code = [picked, ...state.learn].find((c) => codes.includes(c)) ?? codes[0];
+  const [failed, setFailed] = useState(false);
+  const [tries, setTries] = useState(0);
+  const ready = !!vocabOf(code, native);
+  useEffect(() => {
+    if (vocabOf(code, native)) return;
+    let on = true;
+    setFailed(false);
+    loadVocab(code, native).then(() => { if (on) setTries((n) => n + 1); }, () => { if (on) setFailed(true); });
+    return () => { on = false; };
+  }, [code, native, tries]);
+
+  // 언어를 바꿔서 다시 열 때는 수준 테스트가 아니라 고르던 첫 화면 그대로
+  if (ready) return <Books key={`${code}-${native}`} code={code} codes={codes} onPick={setPicked} home={!!picked} />;
+  return (
+    <section className="screen">
+      <div className="empty" role="status">
+        {!failed ? tt('단어를 불러오고 있어요') : <>
+          <b style={{ color: 'var(--ink)', fontSize: 16 }}>{tt('단어를 불러오지 못했어요')}</b>
+          {tt('인터넷 연결을 확인하고 다시 시도해 주세요.')}
+          <Button kind="line" auto style={{ marginTop: 12, minHeight: 44, fontSize: 14 }} onClick={() => setTries((n) => n + 1)}>{tt('다시 시도')}</Button>
+        </>}
+      </div>
+    </section>
+  );
+}
+
+function Books({ code, codes, onPick, home }: { code: string; codes: string[]; onPick: (c: string) => void; home: boolean }) {
   const { state, set } = useStore();
   const { speak, toast, openDialog, openSheet } = useUi();
-  const codes = Object.keys(BOOK).filter((c) => !c.includes('-') && c !== state.native);
-  const [picked, setPicked] = useState(() => state.learn.find((c) => codes.includes(c)) ?? codes[0]);
-  const code = codes.includes(picked) ? picked : codes[0];
-  const shelf = SHELF.filter((b) => (b.id === MIX ? realBooks(code).length > 1 : BOOK[bookId(code, b.id)]));
+  const shelf = SHELF.filter((b) => (b.id === MIX ? realBooks(code).length > 1 : booksOf(code)[bookId(code, b.id)]));
   const shelfId = shelf.some((b) => b.id === state.vocabBook[code]) ? state.vocabBook[code] : '';
   const book = bookId(code, shelfId);
   const words = bookOf(book);
@@ -93,11 +125,13 @@ export function Vocab() {
     return [...q, ...pickSession(keys, log, Date.now(), SESSION - q.length, (i) => !inTopic(i), left - usedNew)];
   };
   const pick = () => pickFrom(state.vocab);
-  // 하다 만 판이 있으면 거기서 이어서 (단어 목록이 바뀌었으면 버려요)
-  const run = state.vocabRun;
-  const live = run.code === book && run.done.length < run.ids.length && run.ids.every((i) => i < words.length);
+  // 하다 만 판이 있으면 거기서 이어서 (그 단어가 없어졌으면 버려요)
+  const run = (state.vocabRun.code === book && restoreRun(state.vocabRun, words.map((w) => w[0]), Object.values(booksOf(code)).map((ws) => ws.map((w) => w[0])))) || NO_RUN;
+  const live = run.done.length < run.ids.length;
+  // 모든 단어는 다른 단어장을 하나라도 시작했으면 수준 테스트 없이 바로
+  const started = !!state.vocab[startKey(book)] || (isMix(book) && realBooks(code).some((k) => state.vocab[startKey(k)]));
   // 처음엔 수준 테스트, 그다음부터는 숫자 3개가 있는 첫 화면
-  const [view, setView] = useState<'pick' | 'study' | 'home' | 'list'>(() => (!state.vocab[startKey(book)] ? 'pick' : 'home'));
+  const [view, setView] = useState<'pick' | 'study' | 'home' | 'list'>(() => (!home && !started ? 'pick' : 'home'));
   const [mode, setMode] = useState<Mode>('learn');
   const [queue, setQueue] = useState<number[]>(() => (live ? run.ids : pick()));
   // 내 단어: 고른 탭, 전체 보기
@@ -191,7 +225,7 @@ export function Vocab() {
   const openList = (g: Group) => { setTab(g); setAll(false); setView('list'); };
   const langPick = codes.length > 1 && (
     <label className="vb-lang">
-      <select value={code} onChange={(e) => setPicked(e.target.value)} aria-label={tt('배울 언어')}>
+      <select value={code} onChange={(e) => onPick(e.target.value)} aria-label={tt('배울 언어')}>
         {codes.map((c) => <option key={c} value={c}>{langName(c)}</option>)}
       </select>
       <span aria-hidden>{langName(code)} ▾</span>
@@ -201,13 +235,10 @@ export function Vocab() {
   // 첫 화면 (Figma 1204:431): 단어장 카드 목록. 고른 카드가 펼쳐져 숫자 3개가 보이고, 숫자를 누르면 내 단어가 열려요
   if (view === 'home') {
     const c = vocabCounts(keys, state.vocab), noRec = c.seen === 0;
-    // 모두 섞기는 다른 단어장을 하나라도 시작했으면 수준 테스트 없이 바로
-    const started = !!state.vocab[startKey(book)] || (isMix(book) && realBooks(code).some((k) => state.vocab[startKey(k)]));
     const done = dayDone && !noRec;
     const unitC = tt('{n}장', { n: '' }).trim(), unitW = tt('{n}개', { n: '' }).trim();
     const num = (n: number, u: string) => <span className="n"><b>{n}</b><small>{u}</small></span>;
     const choose = (id: string) => { set({ vocabBook: { ...state.vocabBook, [code]: id } }); setAll(false); };
-    const title = (b: (typeof SHELF)[number]) => tt(b.title);
     const cur = shelf.find((b) => b.id === shelfId) ?? shelf[0];
     return (
       <section className="screen">
@@ -220,7 +251,7 @@ export function Vocab() {
               const head = (
                 <span className="vb-bk-top">
                   <i className="vb-bk-ico" style={{ background: b.bg }} aria-hidden>{b.emoji}</i>
-                  <span><b>{title(b)}</b><small>{tt(b.desc)}</small></span>
+                  <span><b>{titleOf(b)}</b><small>{descOf(b, code)}</small></span>
                   <i className={`vb-radio${on ? ' on' : ''}`} aria-hidden>{on && <Icon name="check" />}</i>
                 </span>
               );
@@ -243,12 +274,12 @@ export function Vocab() {
           </div>
           {done && <p className="vb-done">{tt('오늘 할 단어를 다 했어요')}{dueSoon > 0 && ` · ${tt('내일 복습 {n}개가 기다려요', { n: dueSoon })}`}</p>}
           {!started ? (
-            <button className="vb-home-cta" onClick={() => setView('pick')}>{tt('{b} 시작하기', { b: title(cur) })}</button>
+            <button className="vb-home-cta" onClick={() => setView('pick')}>{tt('{b} 시작하기', { b: titleOf(cur) })}</button>
           ) : done ? (<>
             <button className="vb-home-cta" onClick={() => open('quick', shuffle(seenIds).slice(0, SESSION))}>{tt('빠른 복습 하기 · 1분')}</button>
             {(next.length > 0 || locked) && <button className="vb-home-link" onClick={more}>{tt('새 단어 {n}개 더 배우기', { n: next.length || SESSION })}</button>}
           </>) : (<>
-            {(live || next.length > 0) && <button className="vb-home-cta" onClick={() => (live ? open('learn', run.ids) : start())}>{tt('{b} 이어서 공부하기', { b: title(cur) })}</button>}
+            {(live || next.length > 0) && <button className="vb-home-cta" onClick={() => (live ? open('learn', run.ids) : start())}>{tt('{b} 이어서 공부하기', { b: titleOf(cur) })}</button>}
             {noRec && <button className="vb-home-link" onClick={() => openList('new')}>{tt('내 단어')} ›</button>}
           </>)}
         </div>
@@ -394,7 +425,7 @@ function Placement({ code, words, keys, chips, onDone }: { code: string; words: 
   const [opts, setOpts] = useState<number[]>([]);
   useEffect(() => {
     if (i === undefined) return;
-    setOpts(shuffle([i, ...shuffle(words.map((_, k) => k).filter((k) => k !== i)).slice(0, 3)]));
+    setOpts(shuffle([i, ...shuffle(words.map((_, k) => k).filter((k) => k !== i && !sameMeaning(words[k][1], words[i][1]))).slice(0, 3)]));
     speak(words[i][0], L, { quiet: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [at]);
@@ -461,7 +492,7 @@ function Opt({ label, state, tag, ...rest }: { label: string; state: '' | 'ok' |
   return (
     <button {...rest} className={state}>
       {state === 'ok' && <Mark />}{state === 'no' && <Mark no />}
-      {label}
+      <span>{label}</span>
       {tag && <em className="vb-tag">{tt('정답')}</em>}
     </button>
   );
@@ -499,8 +530,9 @@ const TITLE: Record<Mode, string> = { learn: '단어 빈칸', review: '복습', 
 /** 뜻 고르기 보기 4개: 같은 주제 단어에서 골라 헷갈리게 */
 function optionsFor(code: string, i: number) {
   const words = bookOf(code), same = Object.values(TOPICS[code] ?? {}).find((t) => t.includes(words[i][0])) ?? [];
-  const near = shuffle(words.map((_, k) => k).filter((k) => k !== i && same.includes(words[k][0])));
-  const rest = shuffle(words.map((_, k) => k).filter((k) => k !== i && !near.includes(k)));
+  const ok = (k: number) => k !== i && !sameMeaning(words[k][1], words[i][1]);
+  const near = shuffle(words.map((_, k) => k).filter((k) => ok(k) && same.includes(words[k][0])));
+  const rest = shuffle(words.map((_, k) => k).filter((k) => ok(k) && !near.includes(k)));
   return shuffle([i, ...[...near, ...rest].slice(0, 3)]);
 }
 
@@ -552,7 +584,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
   // 첫 판은 단어마다 저장해서, 나갔다 와도 이어서 해요. 다 풀면 지워요
   useEffect(() => {
     if (round !== 1 || mode !== 'learn') return;
-    set({ vocabRun: done.length < list.length ? { code, ids: list, done, miss, knew, knewIt, newly } : NO_RUN });
+    set({ vocabRun: done.length < list.length ? { code, ids: list, done, miss, knew, knewIt, newly, words: list.map((i) => words[i][0]) } : NO_RUN });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done.length, round]);
 
@@ -628,7 +660,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     if (quick) { setDone((d) => [...d, step.w]); if (c !== step.w) setMiss((m) => [...m, step.w]); markDay(); }
   };
 
-  const same = (a: string) => a.trim().toLowerCase().replace(/\s+/g, ' ');
+  const same = (a: string) => a.normalize('NFC').trim().toLowerCase().replace(/\s+/g, ' ');
   const check = () => { if (text.trim() && !result) end(same(text) === same(ans) ? 'ok' : 'wrong'); };
   const again = () => { setRound((r) => r + 1); setPop(true); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
   // 오늘 단어 전체를 한 줄로: g 통과, o 연습 중, r 3번째 도전부터(보라), '' 아직 안 푼 단어
@@ -752,7 +784,7 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     </div>
   );
 
-  const typed = text.trim();
+  const typed = text.normalize('NFC').trim(); // 베트남어 성조 글자는 키보드에 따라 여러 글자로 나뉘어 들어와요
   const fault = result === 'wrong' ? why(typed, ans, w[0]) : null;
   const [title, detail] = fault ? reason(fault.kind, fault.ops, typed, ans, w) : ['', ''];
   const marks = fault && fault.kind !== 'other' ? fault.ops : [];

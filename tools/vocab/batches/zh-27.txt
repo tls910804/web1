@@ -1,0 +1,224 @@
+@ zh | 毛巾 | 일상·약속
+ex | 这条[毛巾]是干净的。
+en | towel | This [towel] is clean.
+ko | 수건 | 이 [수건]은 깨끗한 거예요.
+ja | タオル | この[タオル]はきれいです。
+es | toalla | Esta [toalla] está limpia.
+id | handuk | [Handuk] ini bersih.
+vi | khăn mặt | Cái [khăn] này sạch đấy.
+
+@ zh | 牙刷 | 일상·약속
+ex | 我忘了带[牙刷]。
+en | toothbrush | I forgot my [toothbrush].
+ko | 칫솔 | [칫솔]을 안 가져왔어요.
+ja | 歯ブラシ | [歯ブラシ]を忘れました。
+es | cepillo de dientes | Se me olvidó el [cepillo de dientes].
+id | sikat gigi | Saya lupa bawa [sikat gigi].
+vi | bàn chải đánh răng | Mình quên mang [bàn chải].
+
+@ zh | 牙膏 | 일상·약속
+ex | [牙膏]快用完了。
+en | toothpaste | We're almost out of [toothpaste].
+ko | 치약 | [치약]이 다 떨어져 가요.
+ja | 歯磨き粉 | [歯磨き粉]がなくなりそうです。
+es | pasta de dientes | La [pasta de dientes] se está acabando.
+id | pasta gigi | [Pasta gigi] hampir habis.
+vi | kem đánh răng | [Kem đánh răng] sắp hết rồi.
+
+@ zh | 香皂 | 일상·약속
+ex | 用[香皂]好好洗手。
+en | soap | Wash your hands well with [soap].
+ko | 비누 | [비누]로 손을 잘 씻어요.
+ja | 石けん | [石けん]で手をよく洗いましょう。
+es | jabón | Lávate bien las manos con [jabón].
+id | sabun | Cuci tangan yang bersih pakai [sabun].
+vi | xà phòng | Rửa tay kỹ bằng [xà phòng].
+
+@ zh | 洗发水 | 일상·약속
+ex | 这个[洗发水]很香。
+en | shampoo | This [shampoo] smells great.
+ko | 샴푸 | 이 [샴푸]는 향이 좋아요.
+ja | シャンプー | この[シャンプー]はいい香りです。
+es | champú | Este [champú] huele muy bien.
+id | sampo | [Sampo] ini wangi.
+vi | dầu gội | [Dầu gội] này thơm lắm.
+
+@ zh | 纸巾 | 일상·약속
+ex | 你带[纸巾]了吗？
+en | tissue | Did you bring any [tissues]?
+ko | 휴지 | [휴지] 가져왔어요?
+ja | ティッシュ | [ティッシュ]を持っていますか。
+es | pañuelo de papel | ¿Has traído [pañuelos]?
+id | tisu | Kamu bawa [tisu]?
+vi | khăn giấy | Bạn có mang [khăn giấy] không?
+
+@ zh | 垃圾 | 일상·약속
+ex | 出门时顺便把[垃圾]带走。
+en | garbage, trash | Take the [trash] with you on your way out.
+ko | 쓰레기 | 나갈 때 [쓰레기] 좀 가져가요.
+ja | ごみ | 出かけるついでに[ごみ]を持って行ってください。
+es | basura | Al salir, llévate la [basura].
+id | sampah | Sekalian keluar, bawa [sampahnya].
+vi | rác | Tiện ra ngoài thì mang [rác] đi.
+
+@ zh | 垃圾桶 | 일상·약속
+ex | [垃圾桶]在门旁边。
+en | trash can | The [trash can] is by the door.
+ko | 쓰레기통 | [쓰레기통]은 문 옆에 있어요.
+ja | ごみ箱 | [ごみ箱]はドアの横にあります。
+es | cubo de basura | El [cubo de basura] está junto a la puerta.
+id | tempat sampah | [Tempat sampah] ada di dekat pintu.
+vi | thùng rác | [Thùng rác] ở cạnh cửa.
+
+@ zh | 被子 | 일상·약속
+ex | 晚上冷，盖好[被子]。
+en | quilt, blanket | It's cold at night, pull up your [quilt].
+ko | 이불 | 밤에는 추우니까 [이불] 잘 덮어요.
+ja | 布団 | 夜は寒いから[布団]をちゃんとかけてください。
+es | edredón, manta | Hace frío de noche, tápate con el [edredón].
+id | selimut | Malam dingin, pakai [selimut].
+vi | cái chăn | Đêm lạnh, đắp [chăn] cho kỹ.
+
+@ zh | 枕头 | 일상·약속
+ex | 这个[枕头]太高了。
+en | pillow | This [pillow] is too high.
+ko | 베개 | 이 [베개]는 너무 높아요.
+ja | 枕 | この[枕]は高すぎます。
+es | almohada | Esta [almohada] es demasiado alta.
+id | bantal | [Bantal] ini terlalu tinggi.
+vi | cái gối | Cái [gối] này cao quá.
+
+@ zh | 闹钟 | 시간·약속
+ex | 我定了七点的[闹钟]。
+en | alarm clock | I set an [alarm] for seven.
+ko | 알람 | 일곱 시에 [알람]을 맞췄어요.
+ja | 目覚まし時計 | 七時に[目覚まし]をセットしました。
+es | despertador | He puesto el [despertador] a las siete.
+id | alarm | Saya pasang [alarm] jam tujuh.
+vi | đồng hồ báo thức | Mình đặt [báo thức] bảy giờ.
+
+@ zh | 充电器 | 일상·약속
+ex | 你的[充电器]借我用一下。
+en | charger | Lend me your [charger] for a bit.
+ko | 충전기 | [충전기] 좀 빌려줘요.
+ja | 充電器 | [充電器]をちょっと貸してください。
+es | cargador | Déjame tu [cargador] un momento.
+id | pengisi daya | Pinjam [casan] kamu sebentar.
+vi | cục sạc | Cho mình mượn [sạc] một lát.
+
+@ zh | 遥控器 | 일상·약속
+ex | [遥控器]在沙发下面。
+en | remote control | The [remote] is under the sofa.
+ko | 리모컨 | [리모컨]은 소파 밑에 있어요.
+ja | リモコン | [リモコン]はソファーの下にあります。
+es | mando a distancia | El [mando] está debajo del sofá.
+id | remot | [Remotnya] ada di bawah sofa.
+vi | điều khiển từ xa | [Điều khiển] ở dưới ghế sofa.
+
+@ zh | 洗衣机 | 일상·약속
+ex | [洗衣机]正在洗衣服。
+en | washing machine | The [washing machine] is running.
+ko | 세탁기 | [세탁기]가 돌아가고 있어요.
+ja | 洗濯機 | [洗濯機]が回っています。
+es | lavadora | La [lavadora] está lavando la ropa.
+id | mesin cuci | [Mesin cuci] sedang mencuci baju.
+vi | máy giặt | [Máy giặt] đang giặt đồ.
+
+@ zh | 微波炉 | 음식
+ex | 用[微波炉]热一下就能吃。
+en | microwave | Just heat it in the [microwave].
+ko | 전자레인지 | [전자레인지]에 데우면 바로 먹을 수 있어요.
+ja | 電子レンジ | [電子レンジ]で温めれば食べられます。
+es | microondas | Caliéntalo en el [microondas] y listo.
+id | microwave | Hangatkan di [microwave] lalu makan.
+vi | lò vi sóng | Hâm bằng [lò vi sóng] là ăn được.
+
+@ zh | 风扇 | 날씨·건강
+ex | [风扇]开了一晚上。
+en | electric fan | The [fan] was on all night.
+ko | 선풍기 | [선풍기]를 밤새 틀었어요.
+ja | 扇風機 | [扇風機]を一晩中つけていました。
+es | ventilador | El [ventilador] estuvo puesto toda la noche.
+id | kipas angin | [Kipas angin] menyala semalaman.
+vi | quạt máy | [Quạt] bật cả đêm.
+
+@ zh | 房租 | 쇼핑·돈
+ex | 每个月一号交[房租]。
+en | rent | I pay the [rent] on the first of each month.
+ko | 월세, 집세 | 매달 1일에 [월세]를 내요.
+ja | 家賃 | 毎月一日に[家賃]を払います。
+es | alquiler | El [alquiler] se paga el día uno.
+id | uang sewa | Bayar [sewa] tiap tanggal satu.
+vi | tiền thuê nhà | Mùng một hằng tháng đóng [tiền nhà].
+
+@ zh | 快递 | 쇼핑·돈
+ex | 我的[快递]明天到。
+en | express delivery | My [delivery] arrives tomorrow.
+ko | 택배 | 제 [택배]는 내일 도착해요.
+ja | 宅配便 | 私の[宅配]は明日届きます。
+es | envío urgente | Mi [envío] llega mañana.
+id | kiriman kurir | [Kiriman] saya sampai besok.
+vi | chuyển phát nhanh | [Hàng chuyển phát] của mình mai tới.
+
+@ zh | 包裹 | 쇼핑·돈
+ex | 门口有你的一个[包裹]。
+en | parcel, package | There's a [package] for you at the door.
+ko | 소포 | 문 앞에 당신 [소포]가 하나 있어요.
+ja | 小包 | 玄関にあなたの[小包]があります。
+es | paquete | Hay un [paquete] para ti en la puerta.
+id | paket | Ada [paket] untukmu di depan pintu.
+vi | bưu kiện | Ngoài cửa có [bưu kiện] của bạn.
+
+@ zh | 地址 | 장소
+ex | 请把你的[地址]发给我。
+en | address | Please send me your [address].
+ko | 주소 | [주소]를 보내 주세요.
+ja | 住所 | あなたの[住所]を送ってください。
+es | dirección postal | Mándame tu [dirección], por favor.
+id | alamat | Tolong kirim [alamatmu].
+vi | địa chỉ | Gửi [địa chỉ] cho mình nhé.
+
+@ zh | 密码 | 일상·약속
+ex | 无线网的[密码]是多少？
+en | password | What's the Wi-Fi [password]?
+ko | 비밀번호 | 와이파이 [비밀번호]가 뭐예요?
+ja | パスワード | Wi-Fiの[パスワード]は何ですか。
+es | contraseña | ¿Cuál es la [contraseña] del wifi?
+id | kata sandi | [Kata sandi] Wi-Fi-nya apa?
+vi | mật khẩu | [Mật khẩu] wifi là gì?
+
+@ zh | 屏幕 | 일상·약속
+ex | 手机[屏幕]摔碎了。
+en | screen | My phone [screen] cracked.
+ko | 화면, 액정 | 휴대폰 [액정]이 깨졌어요.
+ja | 画面 | 携帯の[画面]が割れました。
+es | pantalla | Se me ha roto la [pantalla] del móvil.
+id | layar | [Layar] ponsel saya pecah.
+vi | màn hình | [Màn hình] điện thoại bị vỡ.
+
+@ zh | 信号 | 일상·약속
+ex | 电梯里没有[信号]。
+en | signal, reception | There's no [signal] in the elevator.
+ko | 신호 | 엘리베이터 안은 [신호]가 안 잡혀요.
+ja | 電波 | エレベーターの中は[電波]がありません。
+es | cobertura, señal | En el ascensor no hay [señal].
+id | sinyal | Di lift tidak ada [sinyal].
+vi | sóng, tín hiệu | Trong thang máy không có [sóng].
+
+@ zh | 网络 | 일상·약속
+ex | 这里的[网络]不太好。
+en | network, connection | The [connection] here isn't great.
+ko | 인터넷 연결, 통신망 | 여기는 [인터넷 연결]이 별로예요.
+ja | ネット, ネットワーク | ここは[ネット]があまりよくないです。
+es | red | Aquí la [red] no va muy bien.
+id | jaringan | [Jaringan] di sini kurang bagus.
+vi | mạng | [Mạng] ở đây không tốt lắm.
+
+@ zh | 网站 | 회사·공부
+ex | 可以在[网站]上订票。
+en | website | You can book tickets on the [website].
+ko | 웹사이트 | [웹사이트]에서 표를 예매할 수 있어요.
+ja | ウェブサイト | [サイト]でチケットを予約できます。
+es | página web | Puedes reservar en la [web].
+id | situs web | Tiket bisa dipesan di [situs web].
+vi | trang web | Có thể đặt vé trên [trang web].

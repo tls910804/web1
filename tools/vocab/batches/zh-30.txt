@@ -1,0 +1,224 @@
+@ zh | 脖子 | 건강
+ex | 看电脑看得[脖子]酸。
+en | neck | My [neck] is stiff from the computer.
+ko | 목 (몸) | 컴퓨터를 오래 봤더니 [목]이 뻐근해요.
+ja | 首 | パソコンを見すぎて[首]がこりました。
+es | cuello | Me duele el [cuello] de mirar la pantalla.
+id | leher | [Leher] saya pegal gara-gara komputer.
+vi | cổ | Nhìn máy tính lâu nên mỏi [cổ].
+
+@ zh | 肩膀 | 건강
+ex | 她拍了拍我的[肩膀]。
+en | shoulder | She patted my [shoulder].
+ko | 어깨 | 그녀가 제 [어깨]를 토닥였어요.
+ja | 肩 | 彼女は私の[肩]をたたきました。
+es | hombro | Ella me dio unas palmaditas en el [hombro].
+id | bahu | Dia menepuk [bahu] saya.
+vi | vai | Cô ấy vỗ [vai] mình.
+
+@ zh | 背 | 건강
+ex | 请帮我挠挠[背]。
+en | back (body) | Please scratch my [back].
+ko | 등 | [등] 좀 긁어 주세요.
+ja | 背中 | [背中]をかいてください。
+es | espalda | Ráscame la [espalda], por favor.
+id | punggung | Tolong garuk [punggung] saya.
+vi | lưng | Gãi [lưng] giúp mình với.
+
+@ zh | 手指 | 건강
+ex | 切菜时我切到[手指]了。
+en | finger | I cut my [finger] while chopping.
+ko | 손가락 | 채소를 썰다가 [손가락]을 베었어요.
+ja | 指 | 野菜を切っていて[指]を切りました。
+es | dedo | Me corté el [dedo] al picar verdura.
+id | jari | [Jari] saya teriris saat memotong sayur.
+vi | ngón tay | Thái rau bị đứt [ngón tay].
+
+@ zh | 心脏 | 건강
+ex | 爷爷的[心脏]不太好。
+en | heart (organ) | Grandpa has a weak [heart].
+ko | 심장 | 할아버지는 [심장]이 안 좋으세요.
+ja | 心臓 | 祖父は[心臓]があまりよくありません。
+es | corazón | Mi abuelo anda mal del [corazón].
+id | jantung | [Jantung] Kakek kurang sehat.
+vi | tim | [Tim] của ông không được tốt.
+
+@ zh | 皮肤 | 건강
+ex | 冬天[皮肤]很干。
+en | skin | My [skin] gets dry in winter.
+ko | 피부 | 겨울에는 [피부]가 건조해요.
+ja | 肌, 皮膚 | 冬は[肌]が乾燥します。
+es | piel | En invierno se me reseca la [piel].
+id | kulit | Musim dingin [kulit] jadi kering.
+vi | làn da | Mùa đông [da] khô lắm.
+
+@ zh | 咳嗽 | 건강
+ex | 他[咳嗽]了一晚上。
+en | to cough | He [coughed] all night.
+ko | 기침하다 | 그는 밤새 [기침했어요].
+ja | 咳をする | 彼は一晩中[咳をして]いました。
+es | toser | Estuvo [tosiendo] toda la noche.
+id | batuk | Dia [batuk] semalaman.
+vi | ho | Anh ấy [ho] cả đêm.
+
+@ zh | 嗓子 | 건강
+ex | 我[嗓子]有点疼。
+en | throat | My [throat] is a bit sore.
+ko | 목구멍 | [목구멍]이 좀 따가워요.
+ja | のど | [のど]が少し痛いです。
+es | garganta | Me duele un poco la [garganta].
+id | tenggorokan | [Tenggorokan] saya agak sakit.
+vi | cổ họng | Mình hơi đau [họng].
+
+@ zh | 打针 | 건강
+ex | 小朋友都怕[打针]。
+en | to get an injection | Little kids all fear [shots].
+ko | 주사를 맞다 | 아이들은 다 [주사 맞는] 걸 무서워해요.
+ja | 注射する | 子供はみんな[注射]が怖いです。
+es | ponerse una inyección | A los niños les dan miedo las [inyecciones].
+id | disuntik | Anak kecil takut [disuntik].
+vi | tiêm | Trẻ con đều sợ [tiêm].
+
+@ zh | 挂号 | 건강
+ex | 看病要先[挂号]。
+en | to register at a hospital | You [register] before seeing a doctor.
+ko | 접수하다 (병원) | 진료를 받으려면 먼저 [접수해야] 해요.
+ja | 受付をする | 診察の前にまず[受付をします]。
+es | pedir turno | Antes de la consulta hay que [pedir turno].
+id | mendaftar berobat | Sebelum berobat harus [daftar] dulu.
+vi | đăng ký khám, lấy số | Khám bệnh phải [lấy số] trước.
+
+@ zh | 过敏 | 건강
+ex | 我对花粉[过敏]。
+en | allergic | I'm [allergic] to pollen.
+ko | 알레르기가 있다 | 저는 꽃가루 [알레르기가 있어요].
+ja | アレルギーがある | 花粉[アレルギーがあります]。
+es | tener alergia | Tengo [alergia] al polen.
+id | alergi | Saya [alergi] serbuk bunga.
+vi | dị ứng | Mình [dị ứng] phấn hoa.
+
+@ zh | 受伤 | 건강
+ex | 他踢球的时候[受伤]了。
+en | to get injured | He got [injured] playing soccer.
+ko | 다치다 | 그는 축구하다가 [다쳤어요].
+ja | けがをする | 彼はサッカー中に[けがをし]ました。
+es | lesionarse | [Se lesionó] jugando al fútbol.
+id | terluka | Dia [cedera] saat main bola.
+vi | bị thương | Anh ấy [bị thương] khi đá bóng.
+
+@ zh | 困 | 건강
+ex | 我太[困]了，想睡一会儿。
+en | sleepy | I'm so [sleepy], I want a nap.
+ko | 졸리다 | 너무 [졸려서] 좀 자고 싶어요.
+ja | 眠い | とても[眠い]ので少し寝たいです。
+es | tener sueño | Tengo mucho [sueño], quiero dormir un rato.
+id | mengantuk | Saya [ngantuk] sekali, mau tidur sebentar.
+vi | buồn ngủ | Mình [buồn ngủ] quá, muốn chợp mắt.
+
+@ zh | 熬夜 | 건강
+ex | 别总是[熬夜]。
+en | to stay up late | Don't keep [staying up late].
+ko | 밤늦게까지 깨어 있다 | 자꾸 [밤새우지] 마세요.
+ja | 夜更かしする | いつも[夜更かしし]ないでください。
+es | trasnochar | No [trasnoches] siempre.
+id | begadang | Jangan sering [begadang].
+vi | thức khuya | Đừng cứ [thức khuya] mãi.
+
+@ zh | 失眠 | 건강
+ex | 昨晚我[失眠]了。
+en | insomnia | I [couldn't sleep] last night.
+ko | 잠을 못 이루다 | 어젯밤에 [잠을 설쳤어요].
+ja | 眠れない, 不眠 | ゆうべは[眠れませんでした]。
+es | tener insomnio | Anoche tuve [insomnio].
+id | susah tidur | Semalam saya [tidak bisa tidur].
+vi | mất ngủ | Tối qua mình [mất ngủ].
+
+@ zh | 开心 | 감정·생각
+ex | 今天玩得很[开心]。
+en | happy, cheerful | I had a [great] time today.
+ko | 즐겁다 | 오늘 정말 [즐겁게] 놀았어요.
+ja | 楽しい | 今日は[楽しく]遊びました。
+es | pasarlo bien | Hoy [lo hemos pasado muy bien].
+id | gembira | Hari ini mainnya [gembira] sekali.
+vi | vui vẻ | Hôm nay đi chơi [vui] lắm.
+
+@ zh | 轻松 | 감정·생각
+ex | 考完试，心里很[轻松]。
+en | relaxed, at ease | After the exam I felt [relaxed].
+ko | 홀가분하다 | 시험이 끝나니 마음이 [홀가분해요].
+ja | 気楽, 気が楽 | 試験が終わって[気が楽]です。
+es | aliviado, relajado | Tras el examen me siento [aliviado].
+id | lega, santai | Selesai ujian hati jadi [lega].
+vi | nhẹ nhõm | Thi xong thấy [nhẹ nhõm].
+
+@ zh | 无聊 | 감정·생각
+ex | 一个人在家很[无聊]。
+en | bored, boring | It's [boring] being home alone.
+ko | 심심하다, 지루하다 | 혼자 집에 있으니 [심심해요].
+ja | 退屈 | 一人で家にいると[退屈です]。
+es | aburrido | Solo en casa me [aburro].
+id | bosan | Sendirian di rumah [bosan].
+vi | chán | Ở nhà một mình [chán] quá.
+
+@ zh | 兴奋 | 감정·생각
+ex | 孩子们[兴奋]得睡不着。
+en | excited | The kids are too [excited] to sleep.
+ko | 신나다, 들뜨다 | 아이들은 [들떠서] 잠을 못 자요.
+ja | 興奮する | 子供たちは[興奮して]眠れません。
+es | emocionado | Los niños están tan [emocionados] que no duermen.
+id | antusias, girang | Anak-anak terlalu [girang] sampai tak bisa tidur.
+vi | háo hức | Bọn trẻ [háo hức] đến không ngủ được.
+
+@ zh | 尴尬 | 감정·생각
+ex | 认错人了，真[尴尬]。
+en | awkward, embarrassed | I mistook someone, how [awkward].
+ko | 민망하다 | 사람을 잘못 봐서 정말 [민망했어요].
+ja | 気まずい | 人違いをして本当に[気まずい]です。
+es | corte, vergüenza | Me confundí de persona, qué [corte].
+id | canggung | Salah orang, [canggung] sekali.
+vi | ngượng, khó xử | Nhận nhầm người, [ngượng] ghê.
+
+@ zh | 郁闷 | 감정·생각
+ex | 手机丢了，我很[郁闷]。
+en | gloomy, frustrated | I lost my phone and I'm so [bummed].
+ko | 우울하다, 답답하다 | 휴대폰을 잃어버려서 너무 [속이 답답해요].
+ja | 憂うつ | 携帯をなくして[憂うつ]です。
+es | fastidiado, desanimado | He perdido el móvil y estoy [fastidiado].
+id | suntuk, kesal | Ponsel hilang, saya jadi [suntuk].
+vi | bực bội, buồn rầu | Mất điện thoại nên mình [bực] lắm.
+
+@ zh | 孤单 | 감정·생각
+ex | 刚来的时候我很[孤单]。
+en | lonely | I felt [lonely] when I first came.
+ko | 외롭다 | 처음 왔을 때는 [외로웠어요].
+ja | 寂しい, 孤独 | 来たばかりの頃は[寂しかった]です。
+es | solo, solitario | Al principio me sentía muy [solo].
+id | kesepian | Waktu baru datang saya [kesepian].
+vi | cô đơn | Lúc mới đến mình rất [cô đơn].
+
+@ zh | 羡慕 | 감정·생각
+ex | 我真[羡慕]你会弹钢琴。
+en | to envy, admire | I really [envy] that you play piano.
+ko | 부러워하다 | 피아노를 칠 줄 알다니 정말 [부러워요].
+ja | うらやましい | ピアノが弾けるなんて[うらやましいです]。
+es | envidiar | Qué [envidia] que sepas tocar el piano.
+id | iri, kagum | Saya [iri] kamu bisa main piano.
+vi | ngưỡng mộ, ghen tị | Mình [ghen tị] vì bạn biết chơi đàn.
+
+@ zh | 想念 | 감정·생각
+ex | 我很[想念]家乡的菜。
+en | to miss | I really [miss] food from home.
+ko | 그리워하다 | 고향 음식이 정말 [그리워요].
+ja | 恋しく思う | 故郷の料理が[恋しいです]。
+es | echar de menos | [Echo de menos] la comida de mi tierra.
+id | rindu | Saya [rindu] masakan kampung.
+vi | nhớ nhung | Mình [nhớ] món ăn quê nhà.
+
+@ zh | 期待 | 감정·생각
+ex | 我很[期待]你的回信。
+en | to look forward to | I [look forward] to your reply.
+ko | 기대하다 | 답장을 [기대할게요].
+ja | 期待する, 楽しみにする | お返事を[楽しみにして]います。
+es | tener ganas de | [Espero con ganas] tu respuesta.
+id | menantikan | Saya [menantikan] balasanmu.
+vi | mong chờ | Mình rất [mong] thư hồi âm của bạn.

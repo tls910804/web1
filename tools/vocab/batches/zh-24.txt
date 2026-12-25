@@ -1,0 +1,215 @@
+@ zh-hsk4 | 饺子 | 음식
+ex | 过年我们一家人包[饺子]。
+en | dumpling | We make [dumplings] together at New Year.
+ko | 만두, 교자 | 설에는 온 가족이 [만두]를 빚어요.
+ja | 餃子 | お正月は家族で[餃子]を作ります。
+es | empanadilla china | En Año Nuevo hacemos [empanadillas] en familia.
+id | pangsit | Saat Imlek kami membuat [pangsit] bersama.
+vi | sủi cảo | Tết cả nhà mình gói [sủi cảo].
+
+@ zh-hsk4 | 接受 | 감정·생각
+ex | 她[接受]了我的道歉。
+en | to accept | She [accepted] my apology.
+ko | 받아들이다 | 그녀는 제 사과를 [받아 줬어요].
+ja | 受け入れる | 彼女は私の謝罪を[受け入れて]くれました。
+es | aceptar | Ella [aceptó] mis disculpas.
+id | menerima (setuju) | Dia [menerima] permintaan maaf saya.
+vi | chấp nhận | Cô ấy đã [chấp nhận] lời xin lỗi.
+
+@ zh-hsk4 | 节约 | 쇼핑·돈
+ex | 请大家[节约]用水。
+en | to save, conserve | Please [save] water.
+ko | 절약하다, 아끼다 | 물을 [아껴] 써 주세요.
+ja | 節約する | 水を[節約し]ましょう。
+es | ahorrar | Por favor, [ahorren] agua.
+id | menghemat | Mohon [hemat] air.
+vi | tiết kiệm | Mọi người [tiết kiệm] nước nhé.
+
+@ zh-hsk4 | 解释 | 회사·공부
+ex | 你能[解释]一下这个词吗？
+en | to explain, clarify | Could you [explain] this word?
+ko | 설명해 주다, 해명하다 | 이 단어 뜻 좀 [설명해] 줄래요?
+ja | 解説する | この言葉を[解説して]もらえますか。
+es | aclarar | ¿Me puedes [aclarar] esta palabra?
+id | menjelaskan arti | Bisa [jelaskan] kata ini?
+vi | giải thích | Bạn [giải thích] từ này được không?
+
+@ zh-hsk4 | 紧张 | 감정·생각
+ex | 面试的时候我很[紧张]。
+en | nervous | I was very [nervous] in the interview.
+ko | 긴장하다 | 면접 때 너무 [긴장했어요].
+ja | 緊張する | 面接のときはとても[緊張し]ました。
+es | nervioso | En la entrevista estaba muy [nervioso].
+id | gugup | Saat wawancara saya [gugup] sekali.
+vi | căng thẳng | Lúc phỏng vấn mình [căng thẳng] lắm.
+
+@ zh-hsk4 | 禁止 | 장소
+ex | 这里[禁止]停车。
+en | to forbid, prohibited | Parking is [prohibited] here.
+ko | 금지하다 | 여기는 주차 [금지예요].
+ja | 禁止する | ここは駐車[禁止です]。
+es | prohibir | Aquí está [prohibido] aparcar.
+id | dilarang | Di sini [dilarang] parkir.
+vi | cấm | Ở đây [cấm] đỗ xe.
+
+@ zh-hsk4 | 竞争 | 회사·공부
+ex | 现在找工作[竞争]很大。
+en | competition | There's a lot of [competition] for jobs now.
+ko | 경쟁 | 요즘은 취업 [경쟁]이 심해요.
+ja | 競争 | 今は就職の[競争]が激しいです。
+es | competencia | Ahora hay mucha [competencia] para encontrar trabajo.
+id | persaingan | Sekarang [persaingan] cari kerja ketat.
+vi | cạnh tranh | Giờ xin việc [cạnh tranh] gay gắt lắm.
+
+@ zh-hsk4 | 拒绝 | 감정·생각
+ex | 他礼貌地[拒绝]了邀请。
+en | to refuse, decline | He politely [declined] the invitation.
+ko | 거절하다 | 그는 초대를 정중히 [거절했어요].
+ja | 断る | 彼は招待を丁寧に[断り]ました。
+es | rechazar | [Rechazó] la invitación con educación.
+id | menolak | Dia [menolak] undangan itu dengan sopan.
+vi | từ chối | Anh ấy [từ chối] lời mời một cách lịch sự.
+
+@ zh-hsk4 | 考虑 | 감정·생각
+ex | 让我再[考虑]两天。
+en | to consider, think over | Let me [think it over] for two more days.
+ko | 고려하다 | 이틀만 더 [생각해] 볼게요.
+ja | 検討する | もう二日[検討させて]ください。
+es | pensarse | Déjame [pensarlo] un par de días.
+id | mempertimbangkan | Beri saya dua hari untuk [mempertimbangkan].
+vi | cân nhắc | Cho mình [cân nhắc] thêm hai hôm.
+
+@ zh-hsk4 | 可惜 | 감정·생각
+ex | 这么好的机会错过了，太[可惜]了。
+en | a pity | What a [shame] to miss such a chance.
+ko | 아깝다, 아쉽다 | 이렇게 좋은 기회를 놓치다니 너무 [아쉬워요].
+ja | 残念, 惜しい | こんないい機会を逃すなんて[残念です]。
+es | una lástima | Qué [lástima] perder una ocasión así.
+id | sayang sekali | [Sayang] sekali melewatkan kesempatan sebagus itu.
+vi | đáng tiếc | Lỡ mất cơ hội tốt vậy, thật [tiếc].
+
+@ zh-hsk4 | 困难 | 회사·공부
+ex | 有什么[困难]可以找我。
+en | difficulty | Come to me if you have any [difficulties].
+ko | 어려움 | [어려운 일] 있으면 저를 찾아요.
+ja | 困難, 困りごと | [困ったこと]があれば私に言ってください。
+es | dificultad | Si tienes alguna [dificultad], búscame.
+id | kesulitan | Kalau ada [kesulitan], cari saya.
+vi | khó khăn | Có [khó khăn] gì cứ tìm mình.
+
+@ zh-hsk4 | 辣 | 음식
+ex | 这个菜太[辣]了。
+en | spicy | This dish is too [spicy].
+ko | 맵다 | 이 요리는 너무 [매워요].
+ja | 辛い | この料理は[辛すぎます]。
+es | picante | Este plato [pica] demasiado.
+id | pedas | Masakan ini terlalu [pedas].
+vi | cay | Món này [cay] quá.
+
+@ zh-hsk4 | 来不及 | 시간·약속
+ex | 快点儿，不然就[来不及]了。
+en | to be too late, not in time | Hurry, or we [won't make it].
+ko | 시간이 모자라다, 늦다 | 서둘러요. 안 그러면 [늦어요].
+ja | 間に合わない | 急がないと[間に合いません]。
+es | no dar tiempo | Date prisa o [no llegamos].
+id | tidak keburu | Cepat, nanti [tidak keburu].
+vi | không kịp | Nhanh lên, không thì [không kịp] mất.
+
+@ zh-hsk4 | 浪费 | 쇼핑·돈
+ex | 不要[浪费]粮食。
+en | to waste | Don't [waste] food.
+ko | 낭비하다 | 음식을 [낭비하지] 마세요.
+ja | 無駄にする | 食べ物を[無駄にし]ないでください。
+es | desperdiciar | No [desperdicies] la comida.
+id | membuang-buang | Jangan [membuang-buang] makanan.
+vi | lãng phí | Đừng [lãng phí] lương thực.
+
+@ zh-hsk4 | 理想 | 감정·생각
+ex | 我的[理想]是当一名记者。
+en | dream, ideal | My [dream] is to be a journalist.
+ko | 꿈, 이상 | 제 [꿈]은 기자가 되는 거예요.
+ja | 理想, 夢 | 私の[夢]は記者になることです。
+es | ideal, sueño | Mi [sueño] es ser periodista.
+id | cita-cita | [Cita-cita] saya menjadi wartawan.
+vi | lý tưởng, ước mơ | [Ước mơ] của mình là làm nhà báo.
+
+@ zh-hsk4 | 厉害 | 사람
+ex | 你会说四种语言，真[厉害]！
+en | amazing, impressive | Four languages? That's [impressive]!
+ko | 대단하다 | 4개 국어를 하다니 정말 [대단해요]!
+ja | すごい | 四か国語も話せるなんて[すごいです]！
+es | impresionante | ¿Cuatro idiomas? ¡Es [impresionante]!
+id | hebat | Bisa empat bahasa, [hebat] sekali!
+vi | giỏi, đỉnh | Nói được bốn thứ tiếng, [đỉnh] thật!
+
+@ zh-hsk4 | 联系 | 일상·약속
+ex | 到了以后请跟我[联系]。
+en | to contact | [Contact] me once you arrive.
+ko | 연락하다 | 도착하면 저한테 [연락하세요].
+ja | 連絡する | 着いたら[連絡して]ください。
+es | contactar | [Contáctame] cuando llegues.
+id | menghubungi | Kalau sudah sampai, [hubungi] saya.
+vi | liên lạc | Đến nơi thì [liên lạc] với mình nhé.
+
+@ zh-hsk4 | 流利 | 회사·공부
+ex | 他能说一口[流利]的英语。
+en | fluent | He speaks [fluent] English.
+ko | 유창하다 | 그는 영어를 [유창하게] 해요.
+ja | 流暢 | 彼は[流暢な]英語を話します。
+es | fluido | Habla un inglés muy [fluido].
+id | fasih | Dia berbahasa Inggris dengan [fasih].
+vi | lưu loát | Anh ấy nói tiếng Anh rất [lưu loát].
+
+@ zh-hsk4 | 麻烦 | 자주 쓰는 표현
+ex | [麻烦]你帮我拿一下。
+en | trouble; would you mind | [Would you mind] holding this for me?
+ko | 번거롭게 하다, 귀찮다 | [번거로우시겠지만] 이것 좀 들어 주세요.
+ja | 手数をかける, 面倒 | [お手数ですが]、ちょっと持ってください。
+es | hacer el favor, molestia | [Si no es molestia], sujétame esto.
+id | merepotkan | [Maaf merepotkan], tolong pegang ini.
+vi | phiền | [Phiền] bạn cầm giúp mình một chút.
+
+@ zh-hsk4 | 迷路 | 여행·교통
+ex | 我在胡同里[迷路]了。
+en | to get lost | I [got lost] in the alleys.
+ko | 길을 잃다 | 골목에서 [길을 잃었어요].
+ja | 道に迷う | 路地で[道に迷い]ました。
+es | perderse | [Me perdí] por los callejones.
+id | tersesat | Saya [tersesat] di gang-gang.
+vi | lạc đường | Mình bị [lạc] trong ngõ.
+
+@ zh-hsk4 | 免费 | 쇼핑·돈
+ex | 这里的无线网是[免费]的。
+en | free of charge | The Wi-Fi here is [free].
+ko | 무료 | 여기 와이파이는 [무료예요].
+ja | 無料 | ここのWi-Fiは[無料です]。
+es | gratis | Aquí el wifi es [gratis].
+id | gratis | Wi-Fi di sini [gratis].
+vi | miễn phí | Wifi ở đây [miễn phí].
+
+@ zh-hsk4 | 耐心 | 사람
+ex | 老师教学生很有[耐心]。
+en | patience | The teacher has great [patience] with students.
+ko | 인내심, 참을성 | 선생님은 [참을성] 있게 학생을 가르쳐요.
+ja | 根気, 忍耐 | 先生は[根気よく]生徒を教えます。
+es | paciencia | El profesor enseña con mucha [paciencia].
+id | kesabaran | Guru mengajar murid dengan [sabar].
+vi | kiên nhẫn | Cô giáo dạy học trò rất [kiên nhẫn].
+
+@ zh-hsk4 | 排队 | 일상·약속
+ex | 买票的人请在这边[排队]。
+en | to line up, queue | Please [line up] here for tickets.
+ko | 줄 서다 | 표 사실 분은 이쪽에 [줄 서세요].
+ja | 並ぶ | 切符を買う方はこちらに[並んで]ください。
+es | hacer cola | Para las entradas, [hagan cola] aquí.
+id | antre | Yang beli tiket silakan [antre] di sini.
+vi | xếp hàng | Ai mua vé thì [xếp hàng] bên này.
+
+@ zh-hsk4 | 批评 | 회사·공부
+ex | 经理当着大家[批评]了他。
+en | to criticize, scold | The manager [criticized] him in front of everyone.
+ko | 꾸짖다, 비판하다 | 팀장님이 모두 앞에서 그를 [나무랐어요].
+ja | 叱る, 批判する | 部長はみんなの前で彼を[叱り]ました。
+es | criticar, regañar | El jefe lo [criticó] delante de todos.
+id | menegur, mengkritik | Manajer [menegur] dia di depan semua orang.
+vi | phê bình | Sếp [phê bình] anh ấy trước mọi người.

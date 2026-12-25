@@ -1,0 +1,224 @@
+@ es | cosa | 자주 쓰는 표현
+ex | Tengo que decirte una [cosa].
+en | thing | I have to tell you one [thing].
+ko | 것, 물건 | 당신에게 할 말이 한 [가지] 있어요.
+ja | こと、物 | 言いたい[こと]が一つあります。
+zh | 事情，东西 | 我得跟你说件[事]。
+id | hal, barang | Saya mau bilang satu [hal].
+vi | điều, đồ vật | Mình có một [chuyện] muốn nói.
+
+@ es | bolsa | 쇼핑·돈
+ex | ¿Quiere una [bolsa] para la compra?
+en | bag (shopping) | Do you want a [bag] for your shopping?
+ko | 봉투, 봉지 | 담을 [봉투] 필요하세요?
+ja | 袋 | お買い物の[袋]はいりますか。
+zh | 袋子 | 您要个购物[袋]吗？
+id | kantong belanja | Mau pakai [kantong]?
+vi | cái túi | Chị có lấy [túi] không?
+
+@ es | caja | 일상·약속
+ex | Mete los libros en esta [caja].
+en | box | Put the books in this [box].
+ko | 상자 | 책을 이 [상자]에 넣으세요.
+ja | 箱 | 本はこの[箱]に入れてください。
+zh | 箱子 | 把书放进这个[箱子]里。
+id | kotak | Masukkan bukunya ke [kotak] ini.
+vi | cái hộp | Cho sách vào [thùng] này.
+
+@ es | botella | 음식
+ex | Compra una [botella] de agua.
+en | bottle | Buy a [bottle] of water.
+ko | 병 (용기) | 물 한 [병] 사 오세요.
+ja | 瓶、ボトル | 水を[ボトル]で一本買ってきてください。
+zh | 瓶子 | 买一[瓶]水。
+id | botol | Beli sebotol air, satu [botol] saja.
+vi | cái chai | Mua một [chai] nước.
+
+@ es | vaso | 음식
+ex | El [vaso] está sucio.
+en | glass (drinking) | The [glass] is dirty.
+ko | 컵, 유리잔 | [컵]이 더러워요.
+ja | コップ | [コップ]が汚れています。
+zh | 玻璃杯 | [杯子]脏了。
+id | gelas | [Gelas]nya kotor.
+vi | cái cốc | [Cốc] bị bẩn.
+
+@ es | taza | 음식
+ex | Me tomo una [taza] de chocolate.
+en | cup, mug | I'm having a [cup] of hot chocolate.
+ko | 잔, 머그잔 | 코코아 한 [잔] 마실래요.
+ja | カップ | ココアを一[杯]飲みます。
+zh | 带把的杯子 | 我喝一[杯]热巧克力。
+id | cangkir | Saya minum se[cangkir] cokelat.
+vi | tách | Mình uống một [tách] sô cô la.
+
+@ es | plato | 음식
+ex | El [plato] está en la mesa.
+en | plate, dish | The [plate] is on the table.
+ko | 접시 | [접시]는 식탁에 있어요.
+ja | 皿 | [お皿]はテーブルの上にあります。
+zh | 盘子 | [盘子]在桌子上。
+id | piring | [Piring]nya ada di meja.
+vi | cái đĩa | [Đĩa] ở trên bàn.
+
+@ es | cuchara | 음식
+ex | La sopa se come con [cuchara].
+en | spoon | You eat soup with a [spoon].
+ko | 숟가락 | 국은 [숟가락]으로 먹어요.
+ja | スプーン | スープは[スプーン]で食べます。
+zh | 勺子 | 喝汤用[勺子]。
+id | sendok | Sup dimakan pakai [sendok].
+vi | cái thìa | Ăn súp bằng [thìa].
+
+@ es | tenedor | 음식
+ex | ¿Me trae otro [tenedor]?
+en | fork | Could you bring me another [fork]?
+ko | 포크 | [포크] 하나 더 주실래요?
+ja | フォーク | [フォーク]をもう一本もらえますか。
+zh | 叉子 | 能再给我一把[叉子]吗？
+id | garpu | Bisa minta [garpu] satu lagi?
+vi | cái nĩa | Cho mình thêm cái [nĩa] được không?
+
+@ es | cuchillo | 음식
+ex | Este [cuchillo] no corta bien.
+en | knife | This [knife] doesn't cut well.
+ko | 칼 | 이 [칼]은 잘 안 들어요.
+ja | ナイフ、包丁 | この[包丁]はよく切れません。
+zh | 刀 | 这把[刀]不快。
+id | pisau | [Pisau] ini tumpul.
+vi | con dao | [Con dao] này không sắc.
+
+@ es | servilleta | 음식
+ex | Necesito una [servilleta].
+en | napkin | I need a [napkin].
+ko | 냅킨 | [냅킨] 하나 필요해요.
+ja | ナプキン | [ナプキン]が一枚ほしいです。
+zh | 餐巾纸 | 我需要一张[餐巾纸]。
+id | serbet | Saya perlu [serbet].
+vi | khăn ăn | Mình cần một cái [khăn ăn].
+
+@ es | jabón | 건강
+ex | Lávate con agua y [jabón].
+en | soap | Wash with water and [soap].
+ko | 비누 | 물과 [비누]로 씻으세요.
+ja | 石けん | 水と[石けん]で洗ってください。
+zh | 肥皂 | 用水和[肥皂]洗。
+id | sabun | Cuci pakai air dan [sabun].
+vi | xà phòng | Rửa bằng nước và [xà phòng].
+
+@ es | toalla | 일상·약속
+ex | No te olvides la [toalla] de playa.
+en | towel | Don't forget your beach [towel].
+ko | 수건 | 해변에서 쓸 [수건] 잊지 마세요.
+ja | タオル | ビーチ[タオル]を忘れないでください。
+zh | 毛巾 | 别忘了带沙滩[巾]。
+id | handuk | Jangan lupa [handuk] pantainya.
+vi | khăn tắm | Đừng quên [khăn tắm] đi biển.
+
+@ es | cepillo | 건강
+ex | He comprado un [cepillo] de dientes.
+en | brush | I bought a [toothbrush].
+ko | 솔, 칫솔 | [칫솔]을 하나 샀어요.
+ja | ブラシ | 歯[ブラシ]を買いました。
+zh | 刷子 | 我买了一把牙[刷]。
+id | sikat | Saya beli [sikat] gigi.
+vi | bàn chải | Mình đã mua [bàn chải] đánh răng.
+
+@ es | paraguas | 날씨·건강
+ex | Se me ha olvidado el [paraguas].
+en | umbrella | I've forgotten my [umbrella].
+ko | 우산 | [우산]을 깜빡했어요.
+ja | 傘 | [傘]を忘れました。
+zh | 雨伞 | 我忘带[雨伞]了。
+id | payung | Saya lupa bawa [payung].
+vi | cái ô | Mình quên [ô] rồi.
+
+@ es | cargador | 일상·약속
+ex | ¿Tienes un [cargador] para el móvil?
+en | charger | Do you have a phone [charger]?
+ko | 충전기 | 휴대폰 [충전기] 있어요?
+ja | 充電器 | 携帯の[充電器]はありますか。
+zh | 充电器 | 你有手机[充电器]吗？
+id | pengisi daya | Punya [charger] ponsel?
+vi | cục sạc | Bạn có [sạc] điện thoại không?
+
+@ es | batería | 일상·약속
+ex | Me queda poca [batería].
+en | battery | My [battery] is low.
+ko | 배터리 | [배터리]가 얼마 안 남았어요.
+ja | バッテリー | [バッテリー]が残り少ないです。
+zh | 电池，电量 | 我手机快没[电]了。
+id | baterai | [Baterai] saya tinggal sedikit.
+vi | pin | [Pin] mình sắp hết.
+
+@ es | pantalla | 일상·약속
+ex | Se me ha roto la [pantalla].
+en | screen | My [screen] broke.
+ko | 화면 | [화면]이 깨졌어요.
+ja | 画面 | [画面]が割れました。
+zh | 屏幕 | 我的[屏幕]碎了。
+id | layar | [Layar]nya pecah.
+vi | màn hình | [Màn hình] bị vỡ rồi.
+
+@ es | cámara | 취미·일
+ex | Esta [cámara] hace fotos muy buenas.
+en | camera | This [camera] takes great pictures.
+ko | 카메라 | 이 [카메라]는 사진이 잘 나와요.
+ja | カメラ | この[カメラ]はきれいに撮れます。
+zh | 相机 | 这台[相机]拍照很清楚。
+id | kamera | [Kamera] ini hasil fotonya bagus.
+vi | máy ảnh | [Máy ảnh] này chụp rất đẹp.
+
+@ es | televisión | 취미·일
+ex | No veo mucho la [televisión].
+en | television | I don't watch much [television].
+ko | 텔레비전 | [텔레비전]을 많이 안 봐요.
+ja | テレビ | [テレビ]はあまり見ません。
+zh | 电视 | 我不怎么看[电视]。
+id | televisi | Saya jarang nonton [televisi].
+vi | ti vi | Mình ít xem [ti vi].
+
+@ es | ropa | 쇼핑·돈
+ex | Tengo que lavar la [ropa].
+en | clothes | I have to wash my [clothes].
+ko | 옷 | [옷]을 빨아야 해요.
+ja | 服 | [服]を洗わなければなりません。
+zh | 衣服 | 我得洗[衣服]了。
+id | pakaian | Saya harus mencuci [baju].
+vi | quần áo | Mình phải giặt [quần áo].
+
+@ es | manta | 일상·약속
+ex | Tápate con la [manta].
+en | blanket | Cover yourself with the [blanket].
+ko | 담요 | [담요]를 덮으세요.
+ja | 毛布 | [毛布]をかけてください。
+zh | 毯子 | 盖上[毯子]。
+id | selimut | Pakai [selimut]nya.
+vi | cái chăn | Đắp [chăn] vào.
+
+@ es | almohada | 일상·약속
+ex | Esta [almohada] es demasiado dura.
+en | pillow | This [pillow] is too hard.
+ko | 베개 | 이 [베개]는 너무 딱딱해요.
+ja | 枕 | この[枕]は硬すぎます。
+zh | 枕头 | 这个[枕头]太硬了。
+id | bantal | [Bantal] ini terlalu keras.
+vi | cái gối | Cái [gối] này cứng quá.
+
+@ es | enchufe | 일상·약속
+ex | ¿Hay un [enchufe] por aquí?
+en | outlet, plug socket | Is there an [outlet] around here?
+ko | 콘센트 | 여기 [콘센트] 있어요?
+ja | コンセント | この辺に[コンセント]はありますか。
+zh | 插座 | 这附近有[插座]吗？
+id | stopkontak | Ada [stopkontak] di sini?
+vi | ổ cắm điện | Ở đây có [ổ cắm] không?
+
+@ es | cuenta | 쇼핑·돈
+ex | ¿Nos trae la [cuenta]?
+en | bill, check | Could you bring us the [check]?
+ko | 계산서 | [계산서] 좀 주시겠어요?
+ja | お会計 | [お会計]をお願いできますか。
+zh | 账单 | 麻烦把[账单]拿给我们。
+id | bon tagihan | Bisa minta [bon]nya?
+vi | hóa đơn tính tiền | Cho chúng tôi xin [hóa đơn].

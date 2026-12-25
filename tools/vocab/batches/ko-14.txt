@@ -1,0 +1,224 @@
+@ ko-topik1 | 배우다 | 기본 동사·형용사
+ex | 요즘 요리를 [배워요].
+en | to learn | I'm [learning] to cook these days.
+ja | 習う | 最近料理を[習っています]。
+zh | 学 | 我最近在[学]做菜。
+es | aprender | Estos días estoy [aprendiendo] a cocinar.
+id | belajar (keterampilan) | Akhir-akhir ini saya [belajar] memasak.
+vi | học | Dạo này mình đang [học] nấu ăn.
+
+@ ko-topik1 | 가르치다 | 기본 동사·형용사
+ex | 그분은 수학을 [가르쳐요].
+en | to teach | That person [teaches] math.
+ja | 教える | あの方は数学を[教えています]。
+zh | 教 | 那位[教]数学。
+es | enseñar (una materia) | Esa persona [enseña] matemáticas.
+id | mengajar | Beliau [mengajar] matematika.
+vi | dạy | Người đó [dạy] toán.
+
+@ ko-topik1 | 묻다 | 기본 동사·형용사
+ex | 길을 [물어] 봐도 돼요?
+en | to ask | Can I [ask] for directions?
+ja | 尋ねる | 道を[尋ねて]もいいですか。
+zh | 问 | 可以[问]一下路吗？
+es | preguntar | ¿Puedo [preguntar] el camino?
+id | bertanya | Boleh [tanya] jalan?
+vi | hỏi | Cho mình [hỏi] đường được không?
+
+@ ko-topik1 | 대답하다 | 기본 동사·형용사
+ex | 큰 소리로 [대답하세요].
+en | to answer | [Answer] in a loud voice.
+ja | 答える | 大きい声で[答えてください]。
+zh | 回答，应答 | 请大声[回答]。
+es | responder | [Responde] en voz alta.
+id | menjawab | [Jawab]lah dengan suara keras.
+vi | trả lời | Hãy [trả lời] thật to.
+
+@ ko-topik1 | 일하다 | 기본 동사·형용사
+ex | 저는 병원에서 [일해요].
+en | to work | I [work] at a hospital.
+ja | 働く | 私は病院で[働いています]。
+zh | 工作 | 我在医院[工作]。
+es | trabajar | [Trabajo] en un hospital.
+id | bekerja | Saya [bekerja] di rumah sakit.
+vi | làm việc | Mình [làm việc] ở bệnh viện.
+
+@ ko-topik1 | 시작하다 | 기본 동사·형용사
+ex | 이제 [시작할까요]?
+en | to start | Shall we [start] now?
+ja | 始める | そろそろ[始めましょう]か。
+zh | 开始 | 现在[开始]吧？
+es | empezar | ¿[Empezamos] ya?
+id | memulai | Kita [mulai] sekarang?
+vi | bắt đầu | Mình [bắt đầu] nhé?
+
+@ ko-topik1 | 끝나다 | 기본 동사·형용사
+ex | 수업이 세 시에 [끝나요].
+en | to end, finish | Class [ends] at three.
+ja | 終わる | 授業は3時に[終わります]。
+zh | 结束 | 课三点[结束]。
+es | terminar | La clase [termina] a las tres.
+id | selesai | Kelas [selesai] jam tiga.
+vi | kết thúc | Buổi học [kết thúc] lúc ba giờ.
+
+@ ko-topik1 | 열다 | 기본 동사·형용사
+ex | 창문을 좀 [열어] 주세요.
+en | to open | Please [open] the window.
+ja | 開ける | 窓を[開けて]ください。
+zh | 打开 | 请把窗户[打开]。
+es | abrir | [Abre] la ventana, por favor.
+id | membuka | Tolong [buka] jendelanya.
+vi | mở | Làm ơn [mở] cửa sổ giúp.
+
+@ ko-topik1 | 닫다 | 기본 동사·형용사
+ex | 문을 꼭 [닫으세요].
+en | to close | Be sure to [close] the door.
+ja | 閉める | ドアをしっかり[閉めて]ください。
+zh | 关上 | 请把门[关好]。
+es | cerrar | [Cierra] bien la puerta.
+id | menutup | [Tutup] pintunya rapat-rapat.
+vi | đóng | Nhớ [đóng] cửa nhé.
+
+@ ko-topik1 | 켜다 | 기본 동사·형용사
+ex | 불을 [켜] 주세요.
+en | to turn on | Please [turn on] the light.
+ja | つける | 電気を[つけて]ください。
+zh | 打开（电器） | 请把灯[打开]。
+es | encender | [Enciende] la luz, por favor.
+id | menyalakan | Tolong [nyalakan] lampunya.
+vi | bật | [Bật] đèn giúp mình.
+
+@ ko-topik1 | 끄다 | 기본 동사·형용사
+ex | 에어컨을 [껐어요].
+en | to turn off | I [turned off] the air conditioner.
+ja | 消す | エアコンを[消しました]。
+zh | 关掉 | 我把空调[关了]。
+es | apagar | He [apagado] el aire acondicionado.
+id | mematikan | Saya sudah [matikan] AC.
+vi | tắt | Mình [tắt] điều hòa rồi.
+
+@ ko-topik1 | 빌리다 | 기본 동사·형용사
+ex | 친구한테 책을 [빌렸어요].
+en | to borrow | I [borrowed] a book from a friend.
+ja | 借りる | 友達に本を[借りました]。
+zh | 借（进） | 我向朋友[借了]一本书。
+es | pedir prestado | Le [pedí prestado] un libro a un amigo.
+id | meminjam | Saya [meminjam] buku dari teman.
+vi | mượn | Mình [mượn] sách của bạn.
+
+@ ko-topik1 | 빌려주다 | 기본 동사·형용사
+ex | 우산을 [빌려줄게요].
+en | to lend | I'll [lend] you an umbrella.
+ja | 貸す | 傘を[貸して]あげます。
+zh | 借给 | 我把伞[借给]你。
+es | prestar | Te [presto] un paraguas.
+id | meminjamkan | Saya [pinjamkan] payung ya.
+vi | cho mượn | Mình [cho] bạn mượn ô nhé.
+
+@ ko-topik1 | 돌려주다 | 기본 동사·형용사
+ex | 내일 꼭 [돌려줄게요].
+en | to give back | I'll [return] it tomorrow for sure.
+ja | 返す | 明日必ず[返します]。
+zh | 归还 | 我明天一定[还给]你。
+es | devolver | Mañana te lo [devuelvo] sin falta.
+id | mengembalikan | Besok pasti saya [kembalikan].
+vi | trả lại | Mai mình nhất định [trả lại].
+
+@ ko-topik1 | 보내 주다 | 기본 동사·형용사
+ex | 파일을 메일로 [보내 주세요].
+en | to send over (for someone) | Please [send] me the file by email.
+ja | 送ってくれる | ファイルをメールで[送ってください]。
+zh | 发给… | 请把文件用邮件[发给我]。
+es | hacer llegar | [Envíeme] el archivo por correo.
+id | mengirimkan | Tolong [kirimkan] berkasnya lewat email.
+vi | gửi cho | [Gửi cho] mình tệp qua email nhé.
+
+@ ko-topik1 | 돕다 | 기본 동사·형용사
+ex | 제가 [도와] 드릴게요.
+en | to help | Let me [help] you.
+ja | 手伝う | 私が[手伝い]ます。
+zh | 帮忙 | 我来[帮]您。
+es | ayudar | Le [ayudo] yo.
+id | membantu | Biar saya [bantu].
+vi | giúp đỡ | Để mình [giúp] nhé.
+
+@ ko-topik1 | 필요하다 | 기본 동사·형용사
+ex | 시간이 더 [필요해요].
+en | to need, be needed | I [need] more time.
+ja | 必要だ | もっと時間が[必要です]。
+zh | 需要 | 我[需要]更多时间。
+es | necesitar | [Necesito] más tiempo.
+id | perlu | Saya [perlu] waktu lagi.
+vi | cần | Mình [cần] thêm thời gian.
+
+@ ko-topik1 | 싸우다 | 기본 동사·형용사
+ex | 동생하고 [싸웠어요].
+en | to fight, quarrel | I [fought] with my younger sibling.
+ja | けんかする | 弟と[けんかしました]。
+zh | 吵架，打架 | 我跟弟弟[吵架]了。
+es | pelearse | Me he [peleado] con mi hermano.
+id | bertengkar | Saya [bertengkar] dengan adik.
+vi | cãi nhau | Mình [cãi nhau] với em.
+
+@ ko-topik1 | 헤어지다 | 기본 동사·형용사
+ex | 우리는 역에서 [헤어졌어요].
+en | to part, break up | We [parted] at the station.
+ja | 別れる | 私たちは駅で[別れました]。
+zh | 分别，分手 | 我们在车站[分开]了。
+es | despedirse, separarse | Nos [separamos] en la estación.
+id | berpisah | Kami [berpisah] di stasiun.
+vi | chia tay | Chúng mình [chia tay] ở ga.
+
+@ ko-topik1 | 떠나다 | 기본 동사·형용사
+ex | 내일 서울을 [떠나요].
+en | to leave, depart | I [leave] Seoul tomorrow.
+ja | 発つ | 明日ソウルを[発ちます]。
+zh | 离开 | 我明天[离开]首尔。
+es | marcharse de | Mañana me [marcho] de Seúl.
+id | berangkat meninggalkan | Besok saya [meninggalkan] Seoul.
+vi | rời đi | Mai mình [rời] Seoul.
+
+@ ko-topik1 | 도착하다 | 여행·교통
+ex | 지금 막 [도착했어요].
+en | to arrive | I just [arrived].
+ja | 着く | 今ちょうど[着きました]。
+zh | 到达 | 我刚[到]。
+es | llegar | Acabo de [llegar].
+id | tiba | Saya baru saja [sampai].
+vi | đến nơi | Mình vừa mới [đến].
+
+@ ko-topik1 | 출발하다 | 여행·교통
+ex | 버스가 곧 [출발해요].
+en | to depart, set off | The bus [leaves] soon.
+ja | 出発する | バスはまもなく[出発します]。
+zh | 出发 | 公交车马上[出发]。
+es | salir (de viaje) | El autobús [sale] enseguida.
+id | berangkat | Bus segera [berangkat].
+vi | xuất phát | Xe sắp [xuất phát].
+
+@ ko-topik1 | 다니다 | 기본 동사·형용사
+ex | 저는 회사에 [다녀요].
+en | to attend, commute to | I [go to work] at a company.
+ja | 通う | 私は会社に[通っています]。
+zh | 上（班、学） | 我在公司[上班]。
+es | ir regularmente, asistir | [Voy] cada día a una empresa.
+id | bekerja/bersekolah di | Saya [ngantor] di sebuah perusahaan.
+vi | đi (làm, học) thường xuyên | Mình [đi làm] ở công ty.
+
+@ ko-topik1 | 지내다 | 기본 동사·형용사
+ex | 요즘 어떻게 [지내요]?
+en | to get along, spend time | How have you been [doing] lately?
+ja | 過ごす | 最近どう[過ごしていますか]。
+zh | 过（日子） | 你最近[过]得怎么样？
+es | pasar (los días), estar | ¿Qué tal te [va] últimamente?
+id | menjalani hari | Bagaimana [kabarmu] akhir-akhir ini?
+vi | sống, trải qua | Dạo này bạn [sống] thế nào?
+
+@ ko-topik1 | 잊다 | 감정·생각
+ex | 약속을 [잊지] 마세요.
+en | to forget | Don't [forget] our appointment.
+ja | 忘れる | 約束を[忘れないで]ください。
+zh | 忘记 | 别[忘了]约定。
+es | olvidar | No [olvides] la cita.
+id | lupa | Jangan [lupa] janjinya.
+vi | quên | Đừng [quên] cuộc hẹn.

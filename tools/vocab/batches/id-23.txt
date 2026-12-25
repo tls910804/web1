@@ -1,0 +1,224 @@
+@ id | kantong | 쇼핑·돈
+ex | Tidak usah pakai [kantong] plastik.
+en | bag (shopping), pocket | No plastic [bag], thank you.
+ko | 봉지, 주머니 | 비닐[봉지]는 안 주셔도 돼요.
+ja | 袋 | ビニール[袋]は要りません。
+zh | 袋子 | 不用塑料[袋]了。
+es | bolsa | No hace falta [bolsa] de plástico.
+vi | cái túi, bao | Không cần [túi] ni lông đâu.
+
+@ id | kotak | 일상·약속
+ex | Cokelatnya ada di dalam [kotak].
+en | box | The chocolate is in the [box].
+ko | 상자 | 초콜릿은 [상자] 안에 있어요.
+ja | 箱 | チョコレートは[箱]の中にあります。
+zh | 盒子 | 巧克力在[盒子]里。
+es | caja | El chocolate está en la [caja].
+vi | cái hộp | Sô cô la ở trong [hộp].
+
+@ id | pisau | 음식
+ex | Hati-hati, [pisau] itu tajam.
+en | knife | Careful, that [knife] is sharp.
+ko | 칼 | 조심해요, 그 [칼] 날카로워요.
+ja | 包丁, ナイフ | 気をつけて、その[包丁]はよく切れます。
+zh | 刀 | 小心，那把[刀]很锋利。
+es | cuchillo | Cuidado, ese [cuchillo] está afilado.
+vi | con dao | Cẩn thận, [dao] đó sắc lắm.
+
+@ id | panci | 음식
+ex | Supnya masih ada di [panci].
+en | pot | There's still soup in the [pot].
+ko | 냄비 | [냄비]에 국이 아직 있어요.
+ja | 鍋 | [鍋]にまだスープがあります。
+zh | 锅 | [锅]里还有汤。
+es | olla | Todavía queda sopa en la [olla].
+vi | cái nồi | Trong [nồi] còn canh.
+
+@ id | kompor | 음식
+ex | [Kompor]nya masih menyala.
+en | stove | The [stove] is still on.
+ko | 가스레인지, 화로 | [가스레인지]가 아직 켜져 있어요.
+ja | コンロ | [コンロ]の火がまだついています。
+zh | 炉灶 | [炉灶]的火还开着。
+es | cocina, fogón | El [fogón] sigue encendido.
+vi | bếp nấu | [Bếp] vẫn đang bật.
+
+@ id | mangkuk | 음식
+ex | Tambah satu [mangkuk] sup, ya.
+en | bowl | One more [bowl] of soup, please.
+ko | 그릇, 사발 | 국 한 [그릇] 더 주세요.
+ja | お椀, ～杯 | スープをもう一[杯]ください。
+zh | 碗 | 再来一[碗]汤。
+es | cuenco, tazón | Otro [tazón] de sopa, por favor.
+vi | cái bát | Cho thêm một [bát] canh nhé.
+
+@ id | roti | 음식
+ex | [Roti] ini baru matang.
+en | bread | This [bread] is freshly baked.
+ko | 빵 | 이 [빵]은 갓 구웠어요.
+ja | パン | この[パン]は焼きたてです。
+zh | 面包 | 这[面包]刚烤好。
+es | pan | Este [pan] está recién hecho.
+vi | bánh mì | [Bánh mì] này mới ra lò.
+
+@ id | mi | 음식
+ex | Malam ini saya mau makan [mi].
+en | noodles | I want to eat [noodles] tonight.
+ko | 국수, 면 | 오늘 밤에는 [국수]를 먹고 싶어요.
+ja | 麺 | 今夜は[麺]が食べたいです。
+zh | 面条 | 今晚我想吃[面条]。
+es | fideos | Esta noche quiero comer [fideos].
+vi | mì | Tối nay mình muốn ăn [mì].
+
+@ id | tempe | 음식
+ex | [Tempe] goreng ini renyah.
+en | tempeh | This fried [tempeh] is crispy.
+ko | 템페 (콩 발효 음식) | 이 [템페] 튀김은 바삭해요.
+ja | テンペ | この揚げ[テンペ]はサクサクです。
+zh | 天贝 | 这个炸[天贝]很脆。
+es | tempeh | Este [tempeh] frito está crujiente.
+vi | tempeh (đậu nành lên men) | Món [tempeh] chiên này giòn.
+
+@ id | bumbu | 음식
+ex | [Bumbu] masakan ini banyak sekali.
+en | seasoning, spices | This dish uses a lot of [spices].
+ko | 양념 | 이 요리는 [양념]이 아주 많이 들어가요.
+ja | 調味料, 香辛料 | この料理は[香辛料]がとても多いです。
+zh | 调料 | 这道菜用的[调料]很多。
+es | condimento | Este plato lleva muchísimos [condimentos].
+vi | gia vị | Món này nhiều [gia vị] lắm.
+
+@ id | minyak | 음식
+ex | Jangan pakai terlalu banyak [minyak].
+en | oil | Don't use too much [oil].
+ko | 기름 | [기름]을 너무 많이 쓰지 마세요.
+ja | 油 | [油]を使いすぎないでください。
+zh | 油 | [油]别放太多。
+es | aceite | No uses demasiado [aceite].
+vi | dầu ăn | Đừng cho nhiều [dầu] quá.
+
+@ id | bawang | 음식
+ex | Saya sedang mengiris [bawang].
+en | onion, garlic | I'm slicing [onions].
+ko | 양파, 마늘류 | [양파]를 썰고 있어요.
+ja | 玉ねぎ | [玉ねぎ]を切っています。
+zh | 葱蒜, 洋葱 | 我在切[洋葱]。
+es | cebolla | Estoy cortando [cebolla].
+vi | hành, tỏi | Mình đang thái [hành].
+
+@ id | cabai | 음식
+ex | Tolong jangan pakai [cabai].
+en | chili pepper | No [chili], please.
+ko | 고추 | [고추]는 넣지 말아 주세요.
+ja | 唐辛子 | [唐辛子]は入れないでください。
+zh | 辣椒 | 请不要放[辣椒]。
+es | chile, guindilla | Sin [chile], por favor.
+vi | quả ớt | Đừng bỏ [ớt] nhé.
+
+@ id | kelapa | 음식
+ex | Kami minum air [kelapa] di pantai.
+en | coconut | We drank [coconut] water on the beach.
+ko | 코코넛 | 해변에서 [코코넛] 물을 마셨어요.
+ja | ココナッツ | 浜辺で[ココナッツ]ウォーターを飲みました。
+zh | 椰子 | 我们在海滩喝[椰子]水。
+es | coco | Tomamos agua de [coco] en la playa.
+vi | dừa | Chúng mình uống nước [dừa] ở biển.
+
+@ id | semangka | 음식
+ex | [Semangka] ini manis sekali.
+en | watermelon | This [watermelon] is very sweet.
+ko | 수박 | 이 [수박]은 아주 달아요.
+ja | スイカ | この[スイカ]はとても甘いです。
+zh | 西瓜 | 这个[西瓜]很甜。
+es | sandía | Esta [sandía] está dulcísima.
+vi | dưa hấu | Quả [dưa hấu] này ngọt lắm.
+
+@ id | apel | 음식
+ex | Ibu mengupas [apel] untuk saya.
+en | apple | Mom peeled an [apple] for me.
+ko | 사과 | 어머니가 [사과]를 깎아 주셨어요.
+ja | りんご | 母が[りんご]をむいてくれました。
+zh | 苹果 | 妈妈给我削了个[苹果]。
+es | manzana | Mamá me peló una [manzana].
+vi | quả táo | Mẹ gọt [táo] cho mình.
+
+@ id | es | 음식
+ex | Tolong tambah [es] sedikit.
+en | ice | Please add a little more [ice].
+ko | 얼음 | [얼음] 좀 더 넣어 주세요.
+ja | 氷 | [氷]をもう少し入れてください。
+zh | 冰块 | 请再加点[冰块]。
+es | hielo | Ponga un poco más de [hielo], por favor.
+vi | đá lạnh | Cho thêm chút [đá] nhé.
+
+@ id | kucing | 취미·일
+ex | [Kucing] saya suka tidur siang.
+en | cat | My [cat] likes to nap.
+ko | 고양이 | 우리 [고양이]는 낮잠을 좋아해요.
+ja | 猫 | うちの[猫]は昼寝が好きです。
+zh | 猫 | 我的[猫]喜欢睡午觉。
+es | gato | A mi [gato] le gusta dormir la siesta.
+vi | con mèo | [Mèo] nhà mình thích ngủ trưa.
+
+@ id | anjing | 취미·일
+ex | [Anjing] itu menggonggong terus.
+en | dog | That [dog] keeps barking.
+ko | 개 | 그 [개]가 계속 짖어요.
+ja | 犬 | あの[犬]はずっと吠えています。
+zh | 狗 | 那只[狗]一直叫。
+es | perro | Ese [perro] no para de ladrar.
+vi | con chó | Con [chó] đó sủa mãi.
+
+@ id | burung | 취미·일
+ex | [Burung] itu terbang tinggi.
+en | bird | That [bird] is flying high.
+ko | 새 (동물) | 그 [새]는 높이 날아요.
+ja | 鳥 | あの[鳥]は高く飛んでいます。
+zh | 鸟 | 那只[鸟]飞得很高。
+es | pájaro | Ese [pájaro] vuela alto.
+vi | con chim | Con [chim] đó bay cao.
+
+@ id | bahu | 건강
+ex | [Bahu] saya pegal.
+en | shoulder | My [shoulders] are stiff.
+ko | 어깨 | [어깨]가 뻐근해요.
+ja | 肩 | [肩]がこっています。
+zh | 肩膀 | 我[肩膀]酸。
+es | hombro | Tengo los [hombros] cargados.
+vi | vai | Mình mỏi [vai].
+
+@ id | lutut | 건강
+ex | [Lutut] saya terluka.
+en | knee | I hurt my [knee].
+ko | 무릎 | [무릎]을 다쳤어요.
+ja | ひざ | [ひざ]をけがしました。
+zh | 膝盖 | 我的[膝盖]受伤了。
+es | rodilla | Me he hecho daño en la [rodilla].
+vi | đầu gối | Mình bị thương ở [đầu gối].
+
+@ id | jari | 건강
+ex | [Jari] saya kena pisau.
+en | finger | I cut my [finger] with a knife.
+ko | 손가락 | 칼에 [손가락]을 베였어요.
+ja | 指 | 包丁で[指]を切りました。
+zh | 手指 | 我的[手指]被刀割到了。
+es | dedo | Me he cortado el [dedo] con el cuchillo.
+vi | ngón tay | Mình bị dao cứa vào [ngón tay].
+
+@ id | leher | 건강
+ex | [Leher] saya kaku.
+en | neck | My [neck] is stiff.
+ko | 목 | [목]이 뻣뻣해요.
+ja | 首 | [首]が凝っています。
+zh | 脖子 | 我[脖子]僵了。
+es | cuello | Tengo el [cuello] rígido.
+vi | cổ | Mình bị cứng [cổ].
+
+@ id | punggung | 건강
+ex | [Punggung] saya sakit sejak pagi.
+en | back (body) | My [back] has hurt since morning.
+ko | 등, 허리 | 아침부터 [허리]가 아파요.
+ja | 背中 | 朝から[背中]が痛いです。
+zh | 后背 | 我从早上起[背]疼。
+es | espalda | Me duele la [espalda] desde esta mañana.
+vi | lưng | Mình đau [lưng] từ sáng.

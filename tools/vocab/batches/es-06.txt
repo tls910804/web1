@@ -1,0 +1,224 @@
+@ es | mesa | 장소
+ex | He reservado una [mesa].
+en | table | I've booked a [table].
+ko | 테이블 | [테이블]을 예약했어요.
+ja | テーブル | [テーブル]を予約しました。
+zh | 桌子 | 我订了一张[桌子]。
+id | meja | Saya sudah memesan [meja].
+vi | bàn | Mình đặt [bàn] rồi.
+
+@ es | periódico | 취미·일
+ex | Mi padre lee el [periódico] todos los días.
+en | newspaper | My dad reads the [newspaper] every day.
+ko | 신문 | 아버지는 매일 [신문]을 읽어요.
+ja | 新聞 | 父は毎日[新聞]を読みます。
+zh | 报纸 | 我爸爸每天看[报纸]。
+id | koran | Ayah saya membaca [koran] setiap hari.
+vi | báo | Ngày nào bố mình cũng đọc [báo].
+
+@ es | carta | 일상·약속
+ex | Le escribí una [carta] a mi abuela.
+en | letter | I wrote a [letter] to my grandma.
+ko | 편지 | 할머니께 [편지]를 썼어요.
+ja | 手紙 | 祖母に[手紙]を書きました。
+zh | 信 | 我给奶奶写了一封[信]。
+id | surat | Saya menulis [surat] untuk nenek.
+vi | lá thư | Mình viết [thư] cho bà.
+
+@ es | noticia | 일상·약속
+ex | Tengo una buena [noticia].
+en | news | I have some good [news].
+ko | 소식 | 좋은 [소식]이 있어요.
+ja | 知らせ | いい[知らせ]があります。
+zh | 消息 | 我有个好[消息]。
+id | kabar | Saya punya [kabar] baik.
+vi | tin tức | Mình có [tin] vui.
+
+@ es | país | 장소
+ex | Quiero visitar otro [país].
+en | country | I want to visit another [country].
+ko | 나라 | 저는 다른 [나라]에 가 보고 싶어요.
+ja | 国 | 他の[国]に行ってみたいです。
+zh | 国家 | 我想去别的[国家]看看。
+id | negara | Saya ingin mengunjungi [negara] lain.
+vi | đất nước | Mình muốn đến thăm một [nước] khác.
+
+@ es | pueblo | 장소
+ex | Crecí en un [pueblo] pequeño.
+en | village, town | I grew up in a small [village].
+ko | 마을 | 저는 작은 [마을]에서 자랐어요.
+ja | 村、町 | 私は小さな[町]で育ちました。
+zh | 村镇 | 我在一个小[镇]长大。
+id | desa | Saya besar di [desa] kecil.
+vi | làng | Mình lớn lên ở một [làng] nhỏ.
+
+@ es | parque | 장소
+ex | Los fines de semana paseo por el [parque].
+en | park | On weekends I walk in the [park].
+ko | 공원 | 주말에 [공원]에서 산책해요.
+ja | 公園 | 週末は[公園]を散歩します。
+zh | 公园 | 周末我在[公园]散步。
+id | taman | Akhir pekan saya jalan-jalan di [taman].
+vi | công viên | Cuối tuần mình đi dạo ở [công viên].
+
+@ es | mar | 장소
+ex | En verano vamos al [mar].
+en | sea | In summer we go to the [sea].
+ko | 바다 | 여름에는 [바다]에 가요.
+ja | 海 | 夏は[海]に行きます。
+zh | 大海 | 夏天我们去[海]边。
+id | laut | Musim panas kami pergi ke [laut].
+vi | biển | Mùa hè chúng mình đi [biển].
+
+@ es | montaña | 장소
+ex | Subimos a la [montaña].
+en | mountain | We climbed the [mountain].
+ko | 산 | 우리는 [산]에 올라갔어요.
+ja | 山 | 私たちは[山]に登りました。
+zh | 山 | 我们爬上了[山]。
+id | gunung | Kami mendaki [gunung].
+vi | núi | Chúng mình leo [núi].
+
+@ es | flor | 날씨·건강
+ex | Esta [flor] huele muy bien.
+en | flower | This [flower] smells lovely.
+ko | 꽃 | 이 [꽃]은 향기가 좋아요.
+ja | 花 | この[花]はいい香りです。
+zh | 花 | 这朵[花]很香。
+id | bunga | [Bunga] ini harum sekali.
+vi | hoa | Bông [hoa] này thơm lắm.
+
+@ es | árbol | 장소
+ex | Hay un [árbol] grande frente a mi casa.
+en | tree | There's a big [tree] in front of my house.
+ko | 나무 | 집 앞에 큰 [나무]가 있어요.
+ja | 木 | 家の前に大きな[木]があります。
+zh | 树 | 我家门前有一棵大[树]。
+id | pohon | Ada [pohon] besar di depan rumah saya.
+vi | cái cây | Trước nhà mình có một [cây] to.
+
+@ es | cielo | 날씨·건강
+ex | Hoy el [cielo] está despejado.
+en | sky | The [sky] is clear today.
+ko | 하늘 | 오늘은 [하늘]이 맑아요.
+ja | 空 | 今日は[空]が晴れています。
+zh | 天空 | 今天[天空]很晴朗。
+id | langit | Hari ini [langit] cerah.
+vi | bầu trời | Hôm nay [trời] quang đãng.
+
+@ es | viento | 날씨·건강
+ex | Hoy sopla mucho [viento].
+en | wind | There's a strong [wind] today.
+ko | 바람 | 오늘은 [바람]이 세게 불어요.
+ja | 風 | 今日は[風]が強いです。
+zh | 风 | 今天[风]很大。
+id | angin | Hari ini [angin] bertiup kencang.
+vi | gió | Hôm nay [gió] to.
+
+@ es | invierno | 날씨·건강
+ex | Me gusta el [invierno].
+en | winter | I like [winter].
+ko | 겨울 | 저는 [겨울]을 좋아해요.
+ja | 冬 | 私は[冬]が好きです。
+zh | 冬天 | 我喜欢[冬天]。
+id | musim dingin | Saya suka [musim dingin].
+vi | mùa đông | Mình thích [mùa đông].
+
+@ es | verano | 날씨·건강
+ex | En [verano] hace mucho calor.
+en | summer | It's very hot in [summer].
+ko | 여름 | [여름]에는 정말 더워요.
+ja | 夏 | [夏]はとても暑いです。
+zh | 夏天 | [夏天]很热。
+id | musim panas | [Musim panas] sangat panas.
+vi | mùa hè | [Mùa hè] trời nóng lắm.
+
+@ es | caminar | 건강
+ex | [Camino] una hora todos los días.
+en | to walk | I [walk] for an hour every day.
+ko | 걷다 | 저는 매일 한 시간 [걸어요].
+ja | 歩く | 毎日一時間[歩きます]。
+zh | 走路 | 我每天[走]一个小时。
+id | berjalan | Saya [berjalan] satu jam setiap hari.
+vi | đi bộ | Ngày nào mình cũng [đi bộ] một tiếng.
+
+@ es | correr | 건강
+ex | Él [corre] por el parque.
+en | to run | He [runs] in the park.
+ko | 달리다 | 그는 공원에서 [달려요].
+ja | 走る | 彼は公園で[走っています]。
+zh | 跑步 | 他在公园[跑步]。
+id | berlari | Dia [berlari] di taman.
+vi | chạy | Anh ấy [chạy] trong công viên.
+
+@ es | sentarse | 일상·약속
+ex | [Siéntese] aquí, por favor.
+en | to sit down | Please [sit] here.
+ko | 앉다 | 여기에 [앉으세요].
+ja | 座る | ここに[座って]ください。
+zh | 坐下 | 请[坐]这里。
+id | duduk | Silakan [duduk] di sini.
+vi | ngồi | Mời [ngồi] đây.
+
+@ es | parar | 여행·교통
+ex | El autobús [paró] en la parada.
+en | to stop | The bus [stopped] at the stop.
+ko | 서다 | 버스가 정류장에 [섰어요].
+ja | 止まる | バスは停留所に[止まりました]。
+zh | 停下 | 公交车在车站[停]了。
+id | berhenti | Bus [berhenti] di halte.
+vi | dừng lại | Xe buýt [dừng] ở trạm.
+
+@ es | entrar | 일상·약속
+ex | [Entre] en la habitación, por favor.
+en | to go in, to enter | Please [go into] the room.
+ko | 들어가다 | 방에 [들어가세요].
+ja | 入る | 部屋に[入って]ください。
+zh | 进去 | 请[进]房间。
+id | masuk | Silakan [masuk] ke kamar.
+vi | đi vào | Mời [vào] phòng.
+
+@ es | ir afuera | 일상·약속
+ex | Ahora [voy afuera].
+en | to go outside | I'm [going outside] now.
+ko | 나가다 | 저는 지금 밖에 [나가요].
+ja | 外へ出る | 今から[出かけます]。
+zh | 出去 | 我现在要[出去]。
+id | pergi ke luar | Sekarang saya [pergi ke luar].
+vi | đi ra ngoài | Giờ mình [ra ngoài] đây.
+
+@ es | subir | 여행·교통
+ex | [Suba] por las escaleras, por favor.
+en | to go up | Please [go up] the stairs.
+ko | 올라가다 | 계단으로 [올라가세요].
+ja | 上る | 階段で[上がって]ください。
+zh | 上去 | 请走楼梯[上去]。
+id | naik | Silakan [naik] lewat tangga.
+vi | đi lên | Mời [đi lên] bằng cầu thang.
+
+@ es | bajar | 여행·교통
+ex | [Baje] despacio, por favor.
+en | to go down | Please [go down] slowly.
+ko | 내려가다 | 천천히 [내려가세요].
+ja | 下りる | ゆっくり[下りて]ください。
+zh | 下去 | 请慢慢[下去]。
+id | turun | Silakan [turun] pelan-pelan.
+vi | đi xuống | [Đi xuống] từ từ thôi.
+
+@ es | tomar | 여행·교통
+ex | [Tomo] el autobús.
+en | to take | I [take] the bus.
+ko | 타다 | 저는 버스를 [타요].
+ja | 乗る | バスに[乗ります]。
+zh | 乘坐 | 我[坐]公交车。
+id | menaiki | Saya [naik] bus.
+vi | đi (xe) | Mình [đi] xe buýt.
+
+@ es | bajarse | 여행·교통
+ex | Me [bajo] en la próxima estación.
+en | to get off | I'm [getting off] at the next station.
+ko | 내리다 | 다음 역에서 [내려요].
+ja | 降りる | 次の駅で[降ります]。
+zh | 下车 | 我下一站[下车]。
+id | turun dari kendaraan | Saya [turun] di stasiun berikutnya.
+vi | xuống xe | Mình [xuống] ở ga sau.

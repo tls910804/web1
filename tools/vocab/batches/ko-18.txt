@@ -1,0 +1,224 @@
+@ ko-topik2 | 예약 | 일상·약속
+ex | 식당 [예약]을 취소했어요.
+en | reservation | I canceled the restaurant [reservation].
+ja | 予約 | レストランの[予約]を取り消しました。
+zh | 预订 | 我取消了餐厅的[预订]。
+es | reserva | Cancelé la [reserva] del restaurante.
+id | reservasi | Saya membatalkan [reservasi] restoran.
+vi | đặt chỗ | Mình đã hủy [đặt chỗ] ở nhà hàng.
+
+@ ko-topik2 | 취소 | 일상·약속
+ex | 비 때문에 경기가 [취소]됐어요.
+en | cancellation | The game was [canceled] due to rain.
+ja | 取り消し、中止 | 雨で試合が[中止]になりました。
+zh | 取消 | 比赛因为下雨[取消]了。
+es | cancelación | El partido se [canceló] por la lluvia.
+id | pembatalan | Pertandingan [dibatalkan] karena hujan.
+vi | hủy bỏ | Trận đấu bị [hủy] vì mưa.
+
+@ ko-topik2 | 변경 | 일상·약속
+ex | 시간 [변경]이 가능한가요?
+en | change, modification | Is a time [change] possible?
+ja | 変更 | 時間の[変更]はできますか。
+zh | 更改 | 时间可以[更改]吗？
+es | modificación | ¿Es posible una [modificación] de la hora?
+id | perubahan | Apa bisa ada [perubahan] jam?
+vi | thay đổi (lịch) | Có thể [đổi] giờ được không?
+
+@ ko-topik2 | 연락 | 일상·약속
+ex | 도착하면 [연락] 주세요.
+en | contact, word | Please [contact] me when you arrive.
+ja | 連絡 | 着いたら[連絡]ください。
+zh | 联系 | 到了请[联系]我。
+es | contacto, aviso | [Avísame] cuando llegues.
+id | kabar (menghubungi) | [Kabari] saya kalau sudah sampai.
+vi | liên lạc | Đến nơi thì [liên lạc] nhé.
+
+@ ko-topik2 | 안내 | 장소
+ex | 직원이 자리를 [안내]해 줬어요.
+en | guidance, information | A staff member gave us [guidance] to our seats.
+ja | 案内 | 店員が席に[案内]してくれました。
+zh | 引导，指南 | 店员[领]我们入座。
+es | guía, orientación | Un empleado nos [acompañó] a la mesa.
+id | panduan, petunjuk | Pegawai [mengantar] kami ke tempat duduk.
+vi | hướng dẫn | Nhân viên [hướng dẫn] mình vào chỗ.
+
+@ ko-topik2 | 설명 | 회사·공부
+ex | [설명]을 들으니 이해가 돼요.
+en | explanation | After hearing the [explanation], I get it.
+ja | 説明 | [説明]を聞いて分かりました。
+zh | 说明，解释 | 听了[解释]我就懂了。
+es | explicación | Con la [explicación] ya lo entiendo.
+id | penjelasan | Setelah dengar [penjelasan]nya, saya paham.
+vi | lời giải thích | Nghe [giải thích] xong mình hiểu rồi.
+
+@ ko-topik2 | 의견 | 감정·생각
+ex | 여러분의 [의견]을 말해 주세요.
+en | opinion | Please share your [opinions].
+ja | 意見 | 皆さんの[意見]を聞かせてください。
+zh | 意见 | 请说说大家的[意见]。
+es | opinión | Decidnos vuestra [opinión].
+id | pendapat | Sampaikan [pendapat] kalian.
+vi | ý kiến | Hãy nói [ý kiến] của các bạn.
+
+@ ko-topik2 | 생활 | 일상·약속
+ex | 기숙사 [생활]은 어때요?
+en | life, living | How is dorm [life]?
+ja | 生活 | 寮の[生活]はどうですか。
+zh | 生活 | 宿舍[生活]怎么样？
+es | vida (diaria) | ¿Qué tal la [vida] en la residencia?
+id | kehidupan | Bagaimana [kehidupan] di asrama?
+vi | cuộc sống | [Cuộc sống] ở ký túc xá thế nào?
+
+@ ko-topik2 | 건강 | 건강
+ex | [건강]을 위해 걷고 있어요.
+en | health | I walk for my [health].
+ja | 健康 | [健康]のために歩いています。
+zh | 健康 | 为了[健康]我在走路锻炼。
+es | salud | Camino por [salud].
+id | kesehatan | Saya jalan kaki demi [kesehatan].
+vi | sức khỏe | Mình đi bộ vì [sức khỏe].
+
+@ ko-topik2 | 증상 | 건강
+ex | 어떤 [증상]이 있으세요?
+en | symptom | What [symptoms] do you have?
+ja | 症状 | どんな[症状]がありますか。
+zh | 症状 | 您有什么[症状]？
+es | síntoma | ¿Qué [síntomas] tiene?
+id | gejala | Apa [gejala] yang Anda rasakan?
+vi | triệu chứng | Bạn có [triệu chứng] gì?
+
+@ ko-topik2 | 치료 | 건강
+ex | [치료]를 받으면 금방 나아요.
+en | treatment | With [treatment], you'll get better soon.
+ja | 治療 | [治療]を受ければすぐ治ります。
+zh | 治疗 | 接受[治疗]很快就会好。
+es | tratamiento | Con el [tratamiento] se cura pronto.
+id | pengobatan | Dengan [pengobatan], cepat sembuh.
+vi | điều trị | Được [điều trị] là mau khỏi.
+
+@ ko-topik2 | 예방 | 건강
+ex | 감기 [예방]에는 손 씻기가 좋아요.
+en | prevention | Hand washing is good for cold [prevention].
+ja | 予防 | 風邪の[予防]には手洗いがいいです。
+zh | 预防 | [预防]感冒要勤洗手。
+es | prevención | Lavarse las manos ayuda a la [prevención] del resfriado.
+id | pencegahan | Cuci tangan bagus untuk [pencegahan] flu.
+vi | phòng ngừa | Rửa tay giúp [phòng] cảm.
+
+@ ko-topik2 | 수술 | 건강
+ex | 할머니가 무릎 [수술]을 받으셨어요.
+en | surgery | My grandma had knee [surgery].
+ja | 手術 | 祖母は膝の[手術]を受けました。
+zh | 手术 | 奶奶做了膝盖[手术]。
+es | operación | A mi abuela le hicieron una [operación] de rodilla.
+id | operasi | Nenek menjalani [operasi] lutut.
+vi | phẫu thuật | Bà mình vừa [phẫu thuật] đầu gối.
+
+@ ko-topik2 | 입원 | 건강
+ex | 동생이 병원에 [입원]했어요.
+en | hospitalization | My younger sibling was [hospitalized].
+ja | 入院 | 弟が[入院]しました。
+zh | 住院 | 弟弟[住院]了。
+es | ingreso hospitalario | Mi hermano está [ingresado].
+id | rawat inap | Adik saya [dirawat inap].
+vi | nhập viện | Em mình đã [nhập viện].
+
+@ ko-topik2 | 피로 | 건강
+ex | 목욕을 하면 [피로]가 풀려요.
+en | fatigue | A bath relieves [fatigue].
+ja | 疲れ、疲労 | お風呂に入ると[疲れ]が取れます。
+zh | 疲劳 | 泡个澡能解[乏]。
+es | fatiga, cansancio | Un baño quita el [cansancio].
+id | keletihan | Berendam menghilangkan [keletihan].
+vi | sự mệt mỏi | Tắm xong là hết [mệt mỏi].
+
+@ ko-topik2 | 긴장 | 감정·생각
+ex | 면접 전에 [긴장]이 됐어요.
+en | tension, nervousness | I felt [nervous] before the interview.
+ja | 緊張 | 面接の前は[緊張]しました。
+zh | 紧张 | 面试前我很[紧张]。
+es | nervios, tensión | Antes de la entrevista tenía [nervios].
+id | ketegangan | Saya [tegang] sebelum wawancara.
+vi | căng thẳng | Trước buổi phỏng vấn mình [hồi hộp].
+
+@ ko-topik2 | 걱정 | 감정·생각
+ex | 이제 [걱정] 없어요.
+en | worry, concern | No more [worries] now.
+ja | 心配 | もう[心配]ありません。
+zh | 担心，忧虑 | 现在不用[担心]了。
+es | preocupación | Ya no hay [preocupación].
+id | kekhawatiran | Sekarang tidak perlu [khawatir].
+vi | nỗi lo | Giờ không còn [lo] nữa.
+
+@ ko-topik2 | 기분 | 감정·생각
+ex | 오늘 [기분]이 아주 좋아요.
+en | mood | I'm in a great [mood] today.
+ja | 気分 | 今日は[気分]がとてもいいです。
+zh | 心情 | 今天[心情]很好。
+es | ánimo, humor | Hoy estoy de muy buen [humor].
+id | suasana hati | [Suasana hati] saya hari ini sangat baik.
+vi | tâm trạng | Hôm nay [tâm trạng] mình rất vui.
+
+@ ko-topik2 | 감정 | 감정·생각
+ex | [감정]을 잘 표현하지 못해요.
+en | emotion | I'm not good at expressing my [emotions].
+ja | 感情 | [感情]をうまく表現できません。
+zh | 感情，情绪 | 我不太会表达[情绪]。
+es | emoción, sentimiento | No sé expresar mis [emociones].
+id | emosi | Saya kurang bisa mengungkapkan [emosi].
+vi | cảm xúc | Mình không giỏi bộc lộ [cảm xúc].
+
+@ ko-topik2 | 느낌 | 감정·생각
+ex | 좋은 [느낌]이 들어요.
+en | feeling, hunch | I have a good [feeling].
+ja | 感じ、予感 | いい[予感]がします。
+zh | 感觉 | 我有种好[感觉]。
+es | presentimiento, sensación | Tengo un buen [presentimiento].
+id | firasat, kesan | [Firasat] saya bagus.
+vi | cảm giác | Mình có [cảm giác] tốt.
+
+@ ko-topik2 | 자신감 | 감정·생각
+ex | 연습을 하니까 [자신감]이 생겼어요.
+en | confidence | Practice gave me [confidence].
+ja | 自信 | 練習したら[自信]がつきました。
+zh | 自信 | 练习之后有[自信]了。
+es | confianza (en uno mismo) | Practicando he ganado [confianza].
+id | kepercayaan diri | Setelah latihan, [percaya diri] saya muncul.
+vi | sự tự tin | Luyện tập xong mình [tự tin] hẳn.
+
+@ ko-topik2 | 스트레스 | 건강
+ex | 운동으로 [스트레스]를 풀어요.
+en | stress | I relieve [stress] by exercising.
+ja | ストレス | 運動で[ストレス]を解消します。
+zh | 压力 | 我靠运动缓解[压力]。
+es | estrés | Libero el [estrés] haciendo ejercicio.
+id | stres | Saya melepas [stres] dengan olahraga.
+vi | stress | Mình xả [stress] bằng tập thể dục.
+
+@ ko-topik2 | 인상 | 사람
+ex | 그분의 첫[인상]이 좋았어요.
+en | impression | My first [impression] of that person was good.
+ja | 印象 | あの方の第一[印象]はよかったです。
+zh | 印象 | 我对他的第一[印象]很好。
+es | impresión | La primera [impresión] de esa persona fue buena.
+id | kesan | [Kesan] pertama saya tentang beliau baik.
+vi | ấn tượng | [Ấn tượng] đầu về người đó rất tốt.
+
+@ ko-topik2 | 추억 | 감정·생각
+ex | 여행은 좋은 [추억]이 됐어요.
+en | memory, fond recollection | The trip became a lovely [memory].
+ja | 思い出 | 旅行はいい[思い出]になりました。
+zh | 回忆 | 这次旅行成了美好的[回忆]。
+es | recuerdo | El viaje se convirtió en un bonito [recuerdo].
+id | kenangan | Perjalanan itu jadi [kenangan] indah.
+vi | kỷ niệm | Chuyến đi thành [kỷ niệm] đẹp.
+
+@ ko-topik2 | 기대 | 감정·생각
+ex | 이번 공연은 [기대]가 커요.
+en | expectation | I have high [expectations] for this show.
+ja | 期待 | 今回の公演は[期待]が大きいです。
+zh | 期待 | 我很[期待]这次演出。
+es | expectativa | Tengo muchas [expectativas] con este espectáculo.
+id | harapan, ekspektasi | [Ekspektasi] saya untuk pertunjukan ini tinggi.
+vi | kỳ vọng | Mình rất [mong đợi] buổi diễn này.

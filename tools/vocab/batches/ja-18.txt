@@ -1,0 +1,224 @@
+@ ja-n4 | 叱る | 감정·생각
+ex | 遅刻して先生に[叱られ]ました。
+en | to scold | I got [scolded] by the teacher for being late.
+ko | 꾸짖다, 혼내다 | 지각해서 선생님께 [혼났어요].
+zh | 批评, 训斥 | 我迟到被老师[批评]了。
+es | regañar | El profesor me [regañó] por llegar tarde.
+id | memarahi | Saya [dimarahi] guru karena terlambat.
+vi | mắng | Mình bị thầy [mắng] vì đến muộn.
+
+@ ja-n4 | 支度 | 일상·약속
+ex | 出かける[支度]をしてください。
+en | getting ready | Please [get ready] to go out.
+ko | 채비, 준비 | 나갈 [채비]를 해 주세요.
+zh | 收拾准备 | 请[收拾]一下准备出门。
+es | preparativos | Haz los [preparativos] para salir.
+id | bersiap-siap | Silakan [bersiap] untuk pergi.
+vi | sửa soạn | Bạn [sửa soạn] để đi nhé.
+
+@ ja-n4 | しっかり | 자주 쓰는 표현
+ex | 朝ご飯は[しっかり]食べましょう。
+en | properly, firmly | Eat a [proper] breakfast.
+ko | 든든히, 단단히 | 아침은 [든든히] 먹읍시다.
+zh | 好好地, 扎实地 | 早饭要[好好]吃。
+es | bien, como es debido | Hay que desayunar [bien].
+id | dengan baik, mantap | Sarapanlah [dengan baik].
+vi | đàng hoàng, đầy đủ | Bữa sáng nhớ ăn [đầy đủ] nhé.
+
+@ ja-n4 | 失敗 | 회사·공부
+ex | 料理に[失敗]しました。
+en | failure | My cooking was a [failure].
+ko | 실패 | 요리에 [실패]했어요.
+zh | 失败 | 我做菜[失败]了。
+es | fracaso | La comida fue un [fracaso].
+id | kegagalan | Masakan saya [gagal].
+vi | thất bại | Mình nấu ăn bị [hỏng].
+
+@ ja-n4 | 辞典 | 회사·공부
+ex | 漢字の[辞典]を引きました。
+en | dictionary | I looked it up in a kanji [dictionary].
+ko | 사전 | 한자 [사전]을 찾아봤어요.
+zh | 字典 | 我查了汉字[字典]。
+es | diccionario | Consulté un [diccionario] de kanji.
+id | kamus | Saya membuka [kamus] kanji.
+vi | tự điển | Mình tra [tự điển] chữ Hán.
+
+@ ja-n4 | 品物 | 쇼핑·돈
+ex | この店は[品物]が多いです。
+en | goods, item | This shop has lots of [goods].
+ko | 물건, 물품 | 이 가게는 [물건]이 많아요.
+zh | 商品, 东西 | 这家店[商品]很多。
+es | artículo | Esta tienda tiene muchos [artículos].
+id | barang dagangan | Toko ini banyak [barang]nya.
+vi | hàng hóa | Cửa hàng này nhiều [hàng].
+
+@ ja-n4 | 社会 | 회사·공부
+ex | 来年から[社会]に出ます。
+en | society | I'll enter [society] as a working adult next year.
+ko | 사회 | 내년부터 [사회]에 나가요.
+zh | 社会 | 我明年步入[社会]。
+es | sociedad | El año que viene me incorporo a la [sociedad] laboral.
+id | masyarakat | Tahun depan saya terjun ke [masyarakat].
+vi | xã hội | Sang năm mình bước ra [xã hội].
+
+@ ja-n4 | 社長 | 회사·공부
+ex | [社長]はまだ若いです。
+en | company president | The [president] of the company is still young.
+ko | 사장 | [사장]님은 아직 젊어요.
+zh | 总经理 | [总经理]还很年轻。
+es | presidente de la empresa | El [presidente] todavía es joven.
+id | direktur utama | [Direktur utama]nya masih muda.
+vi | giám đốc | [Giám đốc] còn trẻ.
+
+@ ja-n4 | 習慣 | 일상·약속
+ex | 早起きの[習慣]があります。
+en | habit, custom | I have the [habit] of getting up early.
+ko | 습관 | 저는 일찍 일어나는 [습관]이 있어요.
+zh | 习惯 | 我有早起的[习惯]。
+es | costumbre, hábito | Tengo la [costumbre] de madrugar.
+id | kebiasaan | Saya punya [kebiasaan] bangun pagi.
+vi | thói quen | Mình có [thói quen] dậy sớm.
+
+@ ja-n4 | 柔道 | 취미·일
+ex | 弟は[柔道]を習っています。
+en | judo | My brother is learning [judo].
+ko | 유도 | 동생은 [유도]를 배우고 있어요.
+zh | 柔道 | 弟弟在学[柔道]。
+es | judo | Mi hermano aprende [judo].
+id | judo | Adik saya belajar [judo].
+vi | nhu đạo | Em mình đang học [judo].
+
+@ ja-n4 | 出席 | 회사·공부
+ex | 明日の会議に[出席]します。
+en | attendance | I'll [attend] tomorrow's meeting.
+ko | 참석, 출석 | 내일 회의에 [참석]해요.
+zh | 出席 | 我[出席]明天的会议。
+es | asistencia | [Asistiré] a la reunión de mañana.
+id | kehadiran | Saya akan [hadir] di rapat besok.
+vi | sự tham dự | Mình sẽ [tham dự] cuộc họp ngày mai.
+
+@ ja-n4 | 集まる | 일상·약속
+ex | 日曜日に駅の前に[集まり]ます。
+en | to gather | We'll [meet up] in front of the station on Sunday.
+ko | 모이다 | 일요일에 역 앞에 [모여요].
+zh | 集合 | 我们周日在车站前[集合]。
+es | reunirse | El domingo nos [reunimos] delante de la estación.
+id | berkumpul | Hari Minggu kami [berkumpul] di depan stasiun.
+vi | tụ họp | Chủ nhật bọn mình [tập trung] trước ga.
+
+@ ja-n4 | 集める | 취미·일
+ex | 古い切手を[集め]ています。
+en | to collect | I [collect] old stamps.
+ko | 모으다 | 옛날 우표를 [모으고] 있어요.
+zh | 收集 | 我在[收集]旧邮票。
+es | coleccionar | [Colecciono] sellos antiguos.
+id | mengumpulkan | Saya [mengumpulkan] perangko lama.
+vi | sưu tầm | Mình đang [sưu tầm] tem cũ.
+
+@ ja-n4 | 紹介 | 사람
+ex | 友だちを[紹介]します。
+en | introduction | Let me [introduce] my friend.
+ko | 소개 | 친구를 [소개]할게요.
+zh | 介绍 | 我来[介绍]一下我朋友。
+es | presentación | Te voy a [presentar] a mi amigo.
+id | perkenalan | Saya [perkenalkan] teman saya.
+vi | giới thiệu | Mình [giới thiệu] bạn mình nhé.
+
+@ ja-n4 | 招待 | 일상·약속
+ex | 結婚式に[招待]されました。
+en | invitation | I was [invited] to a wedding.
+ko | 초대 | 결혼식에 [초대]받았어요.
+zh | 邀请 | 我被[邀请]参加婚礼。
+es | invitación | Me han [invitado] a una boda.
+id | undangan | Saya [diundang] ke pesta pernikahan.
+vi | lời mời | Mình được [mời] dự đám cưới.
+
+@ ja-n4 | 将来 | 감정·생각
+ex | [将来]は医者になりたいです。
+en | future | In the [future], I want to be a doctor.
+ko | 장래, 미래 | [장래]에는 의사가 되고 싶어요.
+zh | 将来 | [将来]我想当医生。
+es | futuro | En el [futuro] quiero ser médico.
+id | masa depan | Di [masa depan] saya ingin jadi dokter.
+vi | tương lai | [Tương lai] mình muốn làm bác sĩ.
+
+@ ja-n4 | 食料品 | 음식
+ex | [食料品]は地下で売っています。
+en | groceries, foodstuffs | [Groceries] are sold in the basement.
+ko | 식료품 | [식료품]은 지하에서 팔아요.
+zh | 食品 | [食品]在地下一层卖。
+es | alimentación, víveres | Los [alimentos] se venden en el sótano.
+id | bahan makanan | [Bahan makanan] dijual di lantai bawah tanah.
+vi | thực phẩm | [Thực phẩm] bán ở tầng hầm.
+
+@ ja-n4 | 人口 | 장소
+ex | この町は[人口]が少ないです。
+en | population | This town has a small [population].
+ko | 인구 | 이 마을은 [인구]가 적어요.
+zh | 人口 | 这个镇[人口]很少。
+es | población | Este pueblo tiene poca [población].
+id | jumlah penduduk | [Jumlah penduduk] kota ini sedikit.
+vi | dân số | Thị trấn này [dân số] ít.
+
+@ ja-n4 | 神社 | 장소
+ex | 正月に[神社]へ行きました。
+en | shrine | I went to a [shrine] at New Year.
+ko | 신사 | 새해에 [신사]에 갔어요.
+zh | 神社 | 新年我去了[神社]。
+es | santuario | En Año Nuevo fui a un [santuario].
+id | kuil Shinto | Saat tahun baru saya ke [kuil Shinto].
+vi | đền thờ thần đạo | Tết mình đã đi [đền].
+
+@ ja-n4 | 水道 | 일상·약속
+ex | 朝から[水道]が使えません。
+en | water supply, tap water | The [water] has been off since morning.
+ko | 수도 | 아침부터 [수도]가 안 나와요.
+zh | 自来水 | 从早上起[自来水]就停了。
+es | agua corriente | No hay [agua corriente] desde la mañana.
+id | air ledeng | [Air ledeng] mati sejak pagi.
+vi | nước máy | Từ sáng [nước máy] bị cắt.
+
+@ ja-n4 | 数学 | 회사·공부
+ex | [数学]の試験は難しかったです。
+en | mathematics | The [math] test was hard.
+ko | 수학 | [수학] 시험은 어려웠어요.
+zh | 数学 | [数学]考试很难。
+es | matemáticas | El examen de [matemáticas] fue difícil.
+id | matematika | Ujian [matematika]nya sulit.
+vi | môn toán | Bài thi [toán] khó.
+
+@ ja-n4 | 砂 | 장소
+ex | くつに[砂]が入りました。
+en | sand | [Sand] got into my shoes.
+ko | 모래 | 신발에 [모래]가 들어갔어요.
+zh | 沙子 | 鞋里进了[沙子]。
+es | arena | Me ha entrado [arena] en el zapato.
+id | pasir | Sepatu saya kemasukan [pasir].
+vi | cát | [Cát] vào giày mình rồi.
+
+@ ja-n4 | 生活 | 일상·약속
+ex | 東京の[生活]に慣れました。
+en | life, living | I've gotten used to [life] in Tokyo.
+ko | 생활 | 도쿄 [생활]에 익숙해졌어요.
+zh | 生活 | 我习惯了东京的[生活]。
+es | vida cotidiana | Me he acostumbrado a la [vida] en Tokio.
+id | kehidupan | Saya sudah terbiasa dengan [kehidupan] di Tokyo.
+vi | cuộc sống | Mình quen với [cuộc sống] ở Tokyo rồi.
+
+@ ja-n4 | 説明 | 회사·공부
+ex | もう一度[説明]してください。
+en | explanation | Please [explain] it again.
+ko | 설명 | 다시 한번 [설명]해 주세요.
+zh | 说明, 解释 | 请再[解释]一遍。
+es | explicación | [Explíquelo] otra vez, por favor.
+id | penjelasan | Tolong [jelaskan] sekali lagi.
+vi | giải thích | Bạn [giải thích] lại nhé.
+
+@ ja | 改札 | 여행·교통
+ex | [改札]の前で待っています。
+en | ticket gate | I'm waiting in front of the [ticket gate].
+ko | 개찰구 | [개찰구] 앞에서 기다리고 있어요.
+zh | 检票口 | 我在[检票口]前面等你。
+es | torniquete | Te espero delante de los [torniquetes].
+id | gerbang tiket | Saya menunggu di depan [gerbang tiket].
+vi | cổng soát vé | Mình đang đợi trước [cổng soát vé].

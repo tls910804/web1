@@ -1,0 +1,224 @@
+@ id | kulit | 건강
+ex | [Kulit] saya terbakar matahari.
+en | skin | My [skin] got sunburned.
+ko | 피부 | [피부]가 햇볕에 탔어요.
+ja | 肌 | [肌]が日に焼けました。
+zh | 皮肤 | 我的[皮肤]晒伤了。
+es | piel | Se me ha quemado la [piel] con el sol.
+vi | da | [Da] mình bị cháy nắng.
+
+@ id | hati | 감정·생각
+ex | Terima kasih dari lubuk [hati].
+en | heart (feelings) | Thank you from the bottom of my [heart].
+ko | 마음 | [마음] 깊이 감사드려요.
+ja | 心 | [心]から感謝します。
+zh | 心 | 衷[心]感谢你。
+es | corazón | Gracias de todo [corazón].
+vi | tấm lòng | Cảm ơn bạn từ tận đáy [lòng].
+
+@ id | darah | 건강
+ex | Besok saya mau cek [darah].
+en | blood | I'm having a [blood] test tomorrow.
+ko | 피, 혈액 | 내일 [피] 검사를 해요.
+ja | 血, 血液 | 明日は[血液]検査を受けます。
+zh | 血 | 我明天去验[血]。
+es | sangre | Mañana me hago un análisis de [sangre].
+vi | máu | Mai mình đi xét nghiệm [máu].
+
+@ id | nyamuk | 날씨·건강
+ex | Saya digigit [nyamuk] semalam.
+en | mosquito | I got bitten by [mosquitoes] last night.
+ko | 모기 | 어젯밤에 [모기]에 물렸어요.
+ja | 蚊 | 昨夜[蚊]に刺されました。
+zh | 蚊子 | 我昨晚被[蚊子]咬了。
+es | mosquito | Anoche me picó un [mosquito].
+vi | con muỗi | Tối qua mình bị [muỗi] đốt.
+
+@ id | matahari | 날씨·건강
+ex | [Matahari] sangat terik siang ini.
+en | sun | The [sun] is fierce this afternoon.
+ko | 해, 태양 | 오늘 낮에는 [해]가 아주 뜨거워요.
+ja | 太陽, 日差し | 今日の昼は[日差し]がとても強いです。
+zh | 太阳 | 今天中午[太阳]很毒。
+es | sol | El [sol] pega muy fuerte este mediodía.
+vi | mặt trời | [Mặt trời] trưa nay gay gắt quá.
+
+@ id | bintang | 날씨·건강
+ex | Malam ini [bintang] kelihatan jelas.
+en | star | The [stars] are clear tonight.
+ko | 별 | 오늘 밤은 [별]이 잘 보여요.
+ja | 星 | 今夜は[星]がはっきり見えます。
+zh | 星星 | 今晚[星星]很清楚。
+es | estrella | Esta noche las [estrellas] se ven muy bien.
+vi | ngôi sao | Tối nay [sao] rõ lắm.
+
+@ id | awan | 날씨·건강
+ex | [Awan] hitam itu tanda hujan.
+en | cloud | That dark [cloud] means rain.
+ko | 구름 | 저 먹[구름]은 비가 온다는 뜻이에요.
+ja | 雲 | あの黒い[雲]は雨のしるしです。
+zh | 云 | 那片乌[云]是要下雨了。
+es | nube | Esa [nube] negra anuncia lluvia.
+vi | đám mây | [Mây] đen kia là sắp mưa.
+
+@ id | batu | 장소
+ex | Dia duduk di atas [batu] besar.
+en | stone, rock | He sat on a big [rock].
+ko | 돌, 바위 | 그 사람은 큰 [바위] 위에 앉았어요.
+ja | 石, 岩 | 彼は大きな[岩]の上に座りました。
+zh | 石头 | 他坐在一块大[石头]上。
+es | piedra, roca | Se sentó en una [roca] grande.
+vi | hòn đá | Anh ấy ngồi trên tảng [đá] to.
+
+@ id | pasir | 장소
+ex | Anak-anak bermain [pasir].
+en | sand | The children are playing in the [sand].
+ko | 모래 | 아이들이 [모래]를 가지고 놀아요.
+ja | 砂 | 子どもたちは[砂]で遊んでいます。
+zh | 沙子 | 孩子们在玩[沙子]。
+es | arena | Los niños juegan con la [arena].
+vi | cát | Bọn trẻ đang nghịch [cát].
+
+@ id | daun | 장소
+ex | [Daun] pohon itu mulai kuning.
+en | leaf | The tree's [leaves] are turning yellow.
+ko | 잎, 나뭇잎 | 그 나무 [잎]이 노래지기 시작했어요.
+ja | 葉 | その木の[葉]が黄色くなり始めました。
+zh | 叶子 | 那棵树的[叶子]开始黄了。
+es | hoja | Las [hojas] de ese árbol empiezan a amarillear.
+vi | lá cây | [Lá] cây đó bắt đầu vàng.
+
+@ id | tanah | 장소
+ex | [Tanah] di sini sangat subur.
+en | soil, land | The [soil] here is very fertile.
+ko | 땅, 흙 | 여기 [땅]은 아주 기름져요.
+ja | 土, 土地 | ここの[土]はとても肥えています。
+zh | 土地 | 这里的[土地]很肥沃。
+es | tierra, suelo | La [tierra] de aquí es muy fértil.
+vi | đất | [Đất] ở đây rất màu mỡ.
+
+@ id | api | 음식
+ex | Kecilkan [api]nya sedikit.
+en | fire, flame | Turn the [flame] down a little.
+ko | 불 (타는) | [불]을 조금 줄여 주세요.
+ja | 火 | [火]を少し弱めてください。
+zh | 火 | 把[火]关小一点。
+es | fuego | Baja un poco el [fuego].
+vi | lửa | Vặn nhỏ [lửa] một chút.
+
+@ id | bayi | 사람
+ex | [Bayi] itu baru tiga bulan.
+en | baby | That [baby] is only three months old.
+ko | 아기 | 그 [아기]는 이제 세 달 됐어요.
+ja | 赤ちゃん | その[赤ちゃん]はまだ三か月です。
+zh | 婴儿 | 那个[婴儿]才三个月。
+es | bebé | Ese [bebé] solo tiene tres meses.
+vi | em bé | [Em bé] đó mới ba tháng.
+
+@ id | remaja | 사람
+ex | Banyak [remaja] suka lagu ini.
+en | teenager | Many [teenagers] like this song.
+ko | 청소년 | 많은 [청소년]이 이 노래를 좋아해요.
+ja | 若者, 十代 | この歌は[十代の若者]に人気です。
+zh | 青少年 | 很多[青少年]喜欢这首歌。
+es | adolescente | A muchos [adolescentes] les gusta esta canción.
+vi | thiếu niên | Nhiều [thiếu niên] thích bài này.
+
+@ id | tamu | 사람
+ex | Malam ini ada [tamu] di rumah.
+en | guest | We have a [guest] tonight.
+ko | 손님 (집에 온) | 오늘 밤에 집에 [손님]이 와요.
+ja | 来客 | 今夜はうちに[お客様]が来ます。
+zh | 客人 | 今晚家里有[客人]。
+es | invitado | Esta noche tenemos un [invitado] en casa.
+vi | khách (đến nhà) | Tối nay nhà mình có [khách].
+
+@ id | polisi | 사람
+ex | Saya bertanya jalan kepada [polisi].
+en | police officer | I asked a [police officer] for directions.
+ko | 경찰 | [경찰]에게 길을 물었어요.
+ja | 警察官 | [警察官]に道を聞きました。
+zh | 警察 | 我向[警察]问路。
+es | policía | Le pregunté el camino a un [policía].
+vi | công an, cảnh sát | Mình hỏi đường [chú công an].
+
+@ id | penjual | 사람
+ex | [Penjual] itu memberi diskon.
+en | seller, vendor | The [vendor] gave me a discount.
+ko | 판매자, 상인 | 그 [상인]이 값을 깎아 줬어요.
+ja | 売り手, 店の人 | その[店の人]は値引きしてくれました。
+zh | 卖家, 摊主 | 那个[摊主]给我打了折。
+es | vendedor | El [vendedor] me hizo un descuento.
+vi | người bán | [Người bán] giảm giá cho mình.
+
+@ id | sopir | 사람
+ex | [Sopir] itu tahu jalan pintas.
+en | driver | The [driver] knows a shortcut.
+ko | 운전기사 | 그 [기사님]은 지름길을 알아요.
+ja | 運転手 | その[運転手]は近道を知っています。
+zh | 司机 | 那位[司机]知道近路。
+es | conductor, chófer | El [conductor] conoce un atajo.
+vi | tài xế | [Tài xế] biết đường tắt.
+
+@ id | pelayan | 사람
+ex | [Pelayan] membawakan menu.
+en | waiter | The [waiter] brought the menu.
+ko | 종업원 | [종업원]이 차림표를 가져왔어요.
+ja | 店員, ウエーター | [店員]がメニューを持ってきました。
+zh | 服务员 | [服务员]拿来了菜单。
+es | camarero | El [camarero] trajo la carta.
+vi | người phục vụ | [Người phục vụ] mang thực đơn đến.
+
+@ id | pacar | 사람
+ex | Dia sedang menunggu [pacar]nya.
+en | boyfriend, girlfriend | She's waiting for her [boyfriend].
+ko | 애인 | 그 사람은 [애인]을 기다리고 있어요.
+ja | 恋人 | 彼は[恋人]を待っています。
+zh | 男朋友, 女朋友 | 她在等[男朋友]。
+es | novio | Está esperando a su [novio].
+vi | người yêu | Cô ấy đang đợi [người yêu].
+
+@ id | pasangan | 사람
+ex | [Pasangan] itu baru menikah.
+en | couple, partner | That [couple] just got married.
+ko | 부부, 한 쌍 | 그 [부부]는 막 결혼했어요.
+ja | 夫婦, カップル | あの[夫婦]は結婚したばかりです。
+zh | 一对, 伴侣 | 那[对]夫妻刚结婚。
+es | pareja | Esa [pareja] se acaba de casar.
+vi | cặp đôi | [Cặp đôi] đó mới cưới.
+
+@ id | kerja sama | 회사·공부
+ex | Terima kasih atas [kerja sama]nya.
+en | cooperation | Thank you for your [cooperation].
+ko | 협력 | [협력]해 주셔서 감사해요.
+ja | 協力 | ご[協力]ありがとうございます。
+zh | 合作 | 感谢您的[合作]。
+es | colaboración | Gracias por su [colaboración].
+vi | hợp tác | Cảm ơn bạn đã [hợp tác].
+
+@ id | libur | 시간·약속
+ex | Toko ini [libur] hari Minggu.
+en | closed, off (holiday) | This shop is [closed] on Sundays.
+ko | 쉬는 날, 휴무 | 이 가게는 일요일에 [쉬어요].
+ja | 休みだ | この店は日曜日が[休みです]。
+zh | 休息日, 放假 | 这家店星期天[休息]。
+es | cerrar por descanso | Esta tienda [cierra] los domingos.
+vi | nghỉ (lễ, định kỳ) | Tiệm này [nghỉ] Chủ nhật.
+
+@ id | antre | 일상·약속
+ex | Kami [antre] di depan loket.
+en | queue, line up | We're [lining up] at the counter.
+ko | 줄 서다 | 매표소 앞에서 [줄을 서고] 있어요.
+ja | 並ぶ | 窓口の前に[並んでいます]。
+zh | 排队 | 我们在售票口前[排队]。
+es | hacer cola | Estamos [haciendo cola] en la taquilla.
+vi | xếp hàng | Chúng mình [xếp hàng] trước quầy vé.
+
+@ id | capek | 건강
+ex | [Capek] sekali habis lembur.
+en | worn out, exhausted | I'm [exhausted] after working overtime.
+ko | 지치다 | 야근했더니 완전히 [지쳤어요].
+ja | くたびれる | 残業して[くたくたです]。
+zh | 疲惫 | 加完班好[疲惫]。
+es | reventado, rendido | Estoy [reventado] después de hacer horas extra.
+vi | mệt mỏi, đuối | Tăng ca xong [đuối] quá.

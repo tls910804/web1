@@ -1,0 +1,224 @@
+@ ko | 아파트 | 장소
+ex | 우리 [아파트]는 십 층이에요.
+en | apartment | Our [apartment] is on the tenth floor.
+ja | マンション | うちの[マンション]は10階です。
+zh | 公寓 | 我们的[公寓]在十楼。
+es | piso, apartamento | Nuestro [piso] está en la décima planta.
+id | apartemen | [Apartemen] kami di lantai sepuluh.
+vi | chung cư, căn hộ | [Căn hộ] nhà mình ở tầng mười.
+
+@ ko | 층 | 장소
+ex | 화장실은 이 [층]에 있어요.
+en | floor, story | The restroom is on this [floor].
+ja | 階 | トイレはこの[階]にあります。
+zh | 楼层 | 洗手间在这一[层]。
+es | planta (de edificio) | El baño está en esta [planta].
+id | lantai (tingkat) | Toilet ada di [lantai] ini.
+vi | tầng | Nhà vệ sinh ở [tầng] này.
+
+@ ko | 동네 | 장소
+ex | 저는 이 [동네]가 좋아요.
+en | neighborhood | I like this [neighborhood].
+ja | 町内、近所の町 | 私はこの[町]が好きです。
+zh | 社区，这一带 | 我喜欢这个[街区]。
+es | barrio | Me gusta este [barrio].
+id | lingkungan rumah | Saya suka [lingkungan] ini.
+vi | khu phố | Mình thích [khu] này.
+
+@ ko | 골목 | 장소
+ex | [골목] 안에 작은 카페가 있어요.
+en | alley | There's a small café down the [alley].
+ja | 路地 | [路地]の中に小さいカフェがあります。
+zh | 小巷 | [小巷]里有家小咖啡馆。
+es | callejón | Hay un café pequeño en el [callejón].
+id | gang | Ada kafe kecil di dalam [gang].
+vi | con hẻm | Trong [hẻm] có quán cà phê nhỏ.
+
+@ ko | 신호등 | 여행·교통
+ex | [신호등]이 초록불로 바뀌었어요.
+en | traffic light | The [traffic light] turned green.
+ja | 信号 | [信号]が青に変わりました。
+zh | 红绿灯 | [红绿灯]变绿了。
+es | semáforo | El [semáforo] se ha puesto en verde.
+id | lampu lalu lintas | [Lampu lalu lintas]nya sudah hijau.
+vi | đèn giao thông | [Đèn giao thông] chuyển xanh rồi.
+
+@ ko | 횡단보도 | 여행·교통
+ex | [횡단보도]에서 길을 건너세요.
+en | crosswalk | Cross the street at the [crosswalk].
+ja | 横断歩道 | [横断歩道]で道を渡ってください。
+zh | 人行横道 | 请走[人行横道]过马路。
+es | paso de peatones | Cruce por el [paso de peatones].
+id | zebra cross | Menyeberanglah di [zebra cross].
+vi | vạch qua đường | Hãy sang đường ở [vạch đi bộ].
+
+@ ko | 사거리 | 여행·교통
+ex | 다음 [사거리]에서 우회전하세요.
+en | intersection | Turn right at the next [intersection].
+ja | 交差点 | 次の[交差点]で右に曲がってください。
+zh | 十字路口 | 请在下一个[十字路口]右转。
+es | cruce | Gire a la derecha en el próximo [cruce].
+id | perempatan | Belok kanan di [perempatan] berikutnya.
+vi | ngã tư | Rẽ phải ở [ngã tư] tiếp theo.
+
+@ ko | 주차장 | 여행·교통
+ex | [주차장]에 자리가 없어요.
+en | parking lot | There's no space in the [parking lot].
+ja | 駐車場 | [駐車場]に空きがありません。
+zh | 停车场 | [停车场]没车位了。
+es | aparcamiento | No hay sitio en el [aparcamiento].
+id | tempat parkir | [Tempat parkir]nya penuh.
+vi | bãi đỗ xe | [Bãi đỗ xe] hết chỗ rồi.
+
+@ ko | 주유소 | 여행·교통
+ex | [주유소]에 들렀다 가요.
+en | gas station | Let's stop by a [gas station].
+ja | ガソリンスタンド | [ガソリンスタンド]に寄って行きましょう。
+zh | 加油站 | 去趟[加油站]再走吧。
+es | gasolinera | Paremos en una [gasolinera].
+id | pom bensin | Mampir ke [pom bensin] dulu.
+vi | cây xăng | Ghé [cây xăng] rồi đi.
+
+@ ko | 고속도로 | 여행·교통
+ex | [고속도로]가 많이 막혀요.
+en | expressway | The [highway] is very jammed.
+ja | 高速道路 | [高速道路]がひどく渋滞しています。
+zh | 高速公路 | [高速公路]堵得厉害。
+es | autopista | La [autopista] está muy atascada.
+id | jalan tol | [Jalan tol]nya macet sekali.
+vi | đường cao tốc | [Đường cao tốc] tắc lắm.
+
+@ ko | 짐 | 여행·교통
+ex | [짐]이 너무 많아요.
+en | luggage, load | I have too much [luggage].
+ja | 荷物 | [荷物]が多すぎます。
+zh | 行李 | [行李]太多了。
+es | equipaje | Tengo demasiado [equipaje].
+id | barang bawaan | [Barang bawaan] saya terlalu banyak.
+vi | hành lý | [Hành lý] nhiều quá.
+
+@ ko | 자리 | 장소
+ex | 이 [자리] 비었어요?
+en | seat, spot | Is this [seat] free?
+ja | 席 | この[席]は空いていますか。
+zh | 座位 | 这个[座位]有人吗？
+es | sitio, asiento | ¿Está libre este [sitio]?
+id | tempat duduk | [Tempat duduk] ini kosong?
+vi | chỗ ngồi | [Chỗ] này có ai ngồi chưa?
+
+@ ko | 왕복 | 여행·교통
+ex | 부산까지 [왕복] 표를 샀어요.
+en | round trip | I bought a [round-trip] ticket to Busan.
+ja | 往復 | 釜山までの[往復]切符を買いました。
+zh | 往返 | 我买了到釜山的[往返]票。
+es | ida y vuelta | He comprado un billete de [ida y vuelta] a Busan.
+id | pulang-pergi | Saya beli tiket [pulang-pergi] ke Busan.
+vi | khứ hồi | Mình mua vé [khứ hồi] đi Busan.
+
+@ ko | 편도 | 여행·교통
+ex | [편도]로 두 시간 걸려요.
+en | one way | It takes two hours [one way].
+ja | 片道 | [片道]2時間かかります。
+zh | 单程 | [单程]要两个小时。
+es | solo ida | Se tarda dos horas [solo de ida].
+id | sekali jalan | [Sekali jalan] makan waktu dua jam.
+vi | một chiều | Đi [một chiều] mất hai tiếng.
+
+@ ko | 환승 | 여행·교통
+ex | 지하철 [환승]은 무료예요.
+en | transfer (transit) | Subway [transfers] are free.
+ja | 乗り換え | 地下鉄の[乗り換え]は無料です。
+zh | 换乘（名词） | 地铁[换乘]免费。
+es | transbordo | El [transbordo] en el metro es gratis.
+id | transit, pindah jalur | [Transit] kereta gratis.
+vi | việc chuyển tuyến | [Chuyển tuyến] tàu điện được miễn phí.
+
+@ ko | 김밥 | 음식
+ex | 소풍 때 [김밥]을 먹었어요.
+en | gimbap | We ate [gimbap] on the picnic.
+ja | キンパ | 遠足で[キンパ]を食べました。
+zh | 紫菜包饭 | 郊游时我们吃了[紫菜包饭]。
+es | gimbap (rollo coreano) | En la excursión comimos [gimbap].
+id | gimbap | Waktu piknik kami makan [gimbap].
+vi | cơm cuộn | Đi dã ngoại tụi mình ăn [cơm cuộn].
+
+@ ko | 떡 | 음식
+ex | 이사를 와서 [떡]을 돌렸어요.
+en | rice cake | We shared [rice cakes] after moving in.
+ja | 餅 | 引っ越してきて[餅]を配りました。
+zh | 年糕，米糕 | 搬来后我们分了[米糕]。
+es | pastel de arroz | Al mudarnos repartimos [pasteles de arroz].
+id | kue beras | Setelah pindah kami bagikan [kue beras].
+vi | bánh gạo | Mới chuyển đến nên tụi mình chia [bánh gạo].
+
+@ ko | 찌개 | 음식
+ex | 저녁에 김치[찌개]를 끓였어요.
+en | stew | I made kimchi [stew] for dinner.
+ja | チゲ、鍋料理 | 夕飯にキムチ[チゲ]を作りました。
+zh | 炖汤，锅 | 晚上我煮了泡菜[汤锅]。
+es | guiso | Para cenar hice [guiso] de kimchi.
+id | sup kental rebus | Malam ini saya masak [sup kental] kimchi.
+vi | món hầm | Tối mình nấu [canh hầm] kim chi.
+
+@ ko | 두부 | 음식
+ex | [두부]를 작게 썰어 넣어요.
+en | tofu | Cut the [tofu] small and add it.
+ja | 豆腐 | [豆腐]を小さく切って入れます。
+zh | 豆腐 | 把[豆腐]切小块放进去。
+es | tofu | Corta el [tofu] en trocitos y añádelo.
+id | tahu | Potong kecil [tahu]nya lalu masukkan.
+vi | đậu phụ | Cắt [đậu phụ] nhỏ rồi cho vào.
+
+@ ko | 채소 | 음식
+ex | [채소]를 깨끗이 씻었어요.
+en | vegetable | I washed the [vegetables] well.
+ja | 野菜 | [野菜]をきれいに洗いました。
+zh | 蔬菜 | 我把[蔬菜]洗干净了。
+es | verdura | He lavado bien las [verduras].
+id | sayuran | Saya mencuci [sayuran] sampai bersih.
+vi | rau | Mình rửa [rau] thật sạch.
+
+@ ko | 양파 | 음식
+ex | [양파]를 썰면 눈물이 나요.
+en | onion | Chopping [onions] makes me cry.
+ja | 玉ねぎ | [玉ねぎ]を切ると涙が出ます。
+zh | 洋葱 | 切[洋葱]会流眼泪。
+es | cebolla | Cortar [cebolla] me hace llorar.
+id | bawang bombai | Mengiris [bawang bombai] bikin menangis.
+vi | hành tây | Thái [hành tây] là chảy nước mắt.
+
+@ ko | 마늘 | 음식
+ex | [마늘]을 많이 넣어야 맛있어요.
+en | garlic | It tastes better with lots of [garlic].
+ja | にんにく | [にんにく]をたくさん入れるとおいしいです。
+zh | 大蒜 | 多放[大蒜]才好吃。
+es | ajo | Está rico si le pones mucho [ajo].
+id | bawang putih | Enak kalau [bawang putih]nya banyak.
+vi | tỏi | Cho nhiều [tỏi] mới ngon.
+
+@ ko | 감자 | 음식
+ex | [감자]를 삶아 먹었어요.
+en | potato | I boiled [potatoes] and ate them.
+ja | じゃがいも | [じゃがいも]をゆでて食べました。
+zh | 土豆 | 我煮[土豆]吃了。
+es | patata | Cocí [patatas] y me las comí.
+id | kentang | Saya merebus [kentang] lalu memakannya.
+vi | khoai tây | Mình luộc [khoai tây] ăn.
+
+@ ko | 고구마 | 음식
+ex | 겨울에는 군[고구마]가 최고예요.
+en | sweet potato | Roasted [sweet potatoes] are the best in winter.
+ja | さつまいも | 冬は焼き[いも]が最高です。
+zh | 红薯 | 冬天烤[红薯]最棒。
+es | boniato | En invierno, el [boniato] asado es lo mejor.
+id | ubi jalar | Musim dingin paling enak [ubi] bakar.
+vi | khoai lang | Mùa đông [khoai lang] nướng là nhất.
+
+@ ko | 고추 | 음식
+ex | [고추]가 아주 매워요.
+en | chili pepper | This [chili] is very hot.
+ja | 唐辛子 | この[唐辛子]はとても辛いです。
+zh | 辣椒 | 这个[辣椒]很辣。
+es | chile, guindilla | Este [chile] pica mucho.
+id | cabai | [Cabai]nya pedas sekali.
+vi | ớt | [Ớt] cay lắm.

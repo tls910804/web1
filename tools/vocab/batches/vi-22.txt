@@ -1,0 +1,224 @@
+@ vi | chị ấy | 사람
+ex | [Chị ấy] làm ở hiệu sách.
+en | she | [She] works at a bookstore.
+ko | 그녀 | [그녀]는 서점에서 일해요.
+ja | 彼女 | [彼女]は本屋で働いています。
+zh | 她 | [她]在书店工作。
+es | ella | [Ella] trabaja en una librería.
+id | dia (perempuan) | [Dia] bekerja di toko buku.
+
+@ vi | anh ấy | 사람
+ex | [Anh ấy] sống một mình.
+en | he | [He] lives alone.
+ko | 그 (남자) | [그]는 혼자 살아요.
+ja | 彼 | [彼]は一人で暮らしています。
+zh | 他 | [他]一个人住。
+es | él | [Él] vive solo.
+id | dia (laki-laki) | [Dia] tinggal sendirian.
+
+@ vi | chúng tôi | 사람
+ex | [Chúng tôi] đến từ Busan.
+en | we (excluding listener) | [We] come from Busan.
+ko | 저희 | [저희]는 부산에서 왔어요.
+ja | 私たち | [私たち]は釜山から来ました。
+zh | 我们 | [我们]来自釜山。
+es | nosotros | [Nosotros] venimos de Busan.
+id | kami | [Kami] datang dari Busan.
+
+@ vi | chúng ta | 사람
+ex | [Chúng ta] bắt đầu thôi.
+en | we (including listener) | Let's [us] begin.
+ko | 우리(듣는 사람 포함) | [우리] 시작합시다.
+ja | 私たち（相手も含む） | さあ、[私たち]で始めましょう。
+zh | 咱们 | [咱们]开始吧。
+es | nosotros (incluyéndote) | Venga, [vamos todos] a empezar.
+id | kita | Ayo [kita] mulai.
+
+@ vi | họ | 사람
+ex | [Họ] là bạn đại học của tôi.
+en | they | [They] are my college friends.
+ko | 그들 | [그들]은 제 대학 친구예요.
+ja | 彼ら | [彼ら]は大学の友達です。
+zh | 他们 | [他们]是我大学同学。
+es | ellos | [Ellos] son mis amigos de la universidad.
+id | mereka | [Mereka] teman kuliah saya.
+
+@ vi | mọi người | 사람
+ex | [Mọi người] ơi, ăn cơm thôi!
+en | everyone | [Everyone], dinner's ready!
+ko | 여러분, 모두들 | [여러분], 밥 먹어요!
+ja | みんな | [みんな]、ご飯ですよ！
+zh | 大家 | [大家]，吃饭啦！
+es | todo el mundo | ¡[Todos], a comer!
+id | semua orang | [Semuanya], ayo makan!
+
+@ vi | ai đó | 사람
+ex | Hình như có [ai đó] ngoài sân.
+en | someone | There seems to be [someone] in the yard.
+ko | 누군가 | 마당에 [누가] 있는 것 같아요.
+ja | 誰か | 庭に[誰か]いるみたいです。
+zh | 有人，某人 | 院子里好像[有人]。
+es | alguien | Parece que hay [alguien] en el patio.
+id | seseorang | Sepertinya ada [seseorang] di halaman.
+
+@ vi | mình | 사람
+ex | Để [mình] làm cho.
+en | I (friendly), oneself | Let [me] do it.
+ko | 나(친근하게), 자기 자신 | [제]가 할게요.
+ja | 自分、僕・私（くだけた） | [自分]がやります。
+zh | 自己，人家 | 让[我]来吧。
+es | uno mismo, yo (cercano) | Deja, ya lo hago [yo].
+id | aku | Biar [aku] saja.
+
+@ vi | thật | 자주 쓰는 표현
+ex | Chuyện đó có [thật] không?
+en | real, true | Is that story [true]?
+ko | 진짜, 정말 | 그 얘기 [진짜]예요?
+ja | 本当 | その話は[本当]ですか。
+zh | 真的 | 那事是[真]的吗？
+es | verdad, cierto | ¿Eso es [cierto]?
+id | benar, sungguh | Apa cerita itu [benar]?
+
+@ vi | đúng | 자주 쓰는 표현
+ex | Bạn trả lời [đúng] rồi.
+en | correct | Your answer is [correct].
+ko | 맞다, 옳다 | 정답을 [맞혔어요].
+ja | 正しい | その答えは[正解]です。
+zh | 对 | 你答[对]了。
+es | correcto | Has contestado [correctamente].
+id | betul | Jawabanmu [betul].
+
+@ vi | sai | 자주 쓰는 표현
+ex | Anh gọi [sai] số rồi.
+en | wrong | You've dialed the [wrong] number.
+ko | 틀리다, 잘못되다 | 전화 [잘못] 거셨어요.
+ja | 間違っている | 番号が[間違って]いますよ。
+zh | 错 | 你打[错]电话了。
+es | equivocado | Se ha [equivocado] de número.
+id | salah | Anda [salah] sambung.
+
+@ vi | rồi | 시간·약속
+ex | Tôi ăn [rồi], cảm ơn.
+en | already done (particle) | I've [already] eaten, thanks.
+ko | ~했다(완료) | 저는 먹었[어요], 고마워요.
+ja | 〜した（完了） | 食べ[ました]、ありがとう。
+zh | 了 | 我吃过[了]，谢谢。
+es | ya (hecho) | [Ya] he comido, gracias.
+id | sudah selesai | Saya [sudah] makan, terima kasih.
+
+@ vi | chưa | 시간·약속
+ex | Tôi [chưa] đến Sa Pa lần nào.
+en | not yet | I [haven't] been to Sa Pa yet.
+ko | 아직 안 | 사파에는 [아직] 한 번도 안 가 봤어요.
+ja | まだ〜ない | サパには[まだ]行ったことがありません。
+zh | 还没 | 我[还没]去过沙坝。
+es | todavía no | [Todavía no] he estado en Sa Pa.
+id | belum | Saya [belum] pernah ke Sa Pa.
+
+@ vi | vẫn | 시간·약속
+ex | Quán cũ [vẫn] còn đó.
+en | still | The old café is [still] there.
+ko | 여전히, 아직도 | 그 옛 가게는 [아직도] 있어요.
+ja | 依然として、まだ | 昔の店は[まだ]あります。
+zh | 仍然 | 那家老店[还]在。
+es | todavía, aún | El viejo local [sigue] ahí.
+id | masih | Warung lama itu [masih] ada.
+
+@ vi | vừa | 시간·약속
+ex | Cô ấy [vừa] ra ngoài xong.
+en | just (a moment ago) | She [just] went out.
+ko | 방금, 막 | 그녀는 [방금] 나갔어요.
+ja | たった今 | 彼女は[たった今]出かけました。
+zh | 刚刚 | 她[刚]出去。
+es | acabar de | [Acaba de] salir.
+id | baru saja | Dia [baru saja] keluar.
+
+@ vi | thường | 시간·약속
+ex | Tối tôi [thường] đọc sách.
+en | usually | I [usually] read in the evening.
+ko | 보통, 대개 | 저녁엔 [보통] 책을 읽어요.
+ja | 普段、たいてい | 夜は[たいてい]本を読みます。
+zh | 通常 | 我晚上[一般]看书。
+es | soler | Por la noche [suelo] leer.
+id | biasanya | Malam hari saya [biasanya] membaca.
+
+@ vi | chưa bao giờ | 시간·약속
+ex | Tôi [chưa bao giờ] thấy tuyết.
+en | never (so far) | I have [never] seen snow.
+ko | 한 번도 ~않다 | 눈을 [한 번도] 본 적이 없어요.
+ja | 一度も〜ない | 雪は[一度も]見たことがありません。
+zh | 从来没有 | 我[从来没]见过雪。
+es | nunca | [Nunca] he visto la nieve.
+id | belum pernah | Saya [belum pernah] melihat salju.
+
+@ vi | hơi | 자주 쓰는 표현
+ex | Cái này [hơi] nặng.
+en | a little, slightly | This is [a bit] heavy.
+ko | 약간, 조금 | 이건 [좀] 무거워요.
+ja | 少し、ちょっと | これは[ちょっと]重いです。
+zh | 稍微，有点 | 这个[有点]重。
+es | un poco | Esto pesa [un poco].
+id | agak | Yang ini [agak] berat.
+
+@ vi | lắm | 자주 쓰는 표현
+ex | Tôi mệt [lắm] rồi.
+en | very much | I'm [really] tired.
+ko | 몹시(뒤에 붙여) | [몹시] 피곤해요.
+ja | すごく | もう[すごく]疲れました。
+zh | 得很 | 我累[得很]。
+es | muchísimo | Estoy [agotadísimo].
+id | sekali | Saya capek [sekali].
+
+@ vi | nhất | 자주 쓰는 표현
+ex | Món nào ngon [nhất] ở đây?
+en | most, -est | What's the [best] dish here?
+ko | 가장, 제일 | 여기서 [제일] 맛있는 게 뭐예요?
+ja | 一番 | ここで[一番]おいしい料理は何ですか。
+zh | 最 | 这里[最]好吃的是什么？
+es | el más | ¿Cuál es el plato [más] rico de aquí?
+id | paling | Menu [paling] enak di sini apa?
+
+@ vi | hơn | 자주 쓰는 표현
+ex | Đi tàu rẻ [hơn] máy bay.
+en | more than | The train is cheaper [than] flying.
+ko | ~보다 더 | 기차가 비행기[보다] 싸요.
+ja | 〜より | 列車は飛行機[より]安いです。
+zh | 比…更 | 坐火车[比]飞机便宜。
+es | más que | El tren es [más] barato que el avión.
+id | lebih | Naik kereta [lebih] murah daripada pesawat.
+
+@ vi | và | 자주 쓰는 표현
+ex | Cho tôi một phở [và] một trà đá.
+en | and | One pho [and] one iced tea, please.
+ko | 그리고, ~와 | 쌀국수 하나[랑] 아이스티 하나 주세요.
+ja | 〜と、そして | フォー一つ[と]冷たいお茶一つください。
+zh | 和 | 来一碗河粉[和]一杯冰茶。
+es | y | Un pho [y] un té helado, por favor.
+id | dan | Satu pho [dan] satu es teh.
+
+@ vi | hay là | 자주 쓰는 표현
+ex | Mình đi bộ [hay là] bắt xe?
+en | or (in questions) | Shall we walk [or] get a ride?
+ko | 아니면 | 걸어갈까요, [아니면] 차 탈까요?
+ja | それとも | 歩きますか、[それとも]車に乗りますか。
+zh | 还是 | 我们走路[还是]打车？
+es | o (en preguntas) | ¿Vamos andando [o] cogemos un coche?
+id | atau | Kita jalan kaki [atau] naik kendaraan?
+
+@ vi | nhưng | 자주 쓰는 표현
+ex | Tôi muốn đi [nhưng] bận quá.
+en | but | I want to go, [but] I'm too busy.
+ko | 하지만, ~지만 | 가고 싶[지만] 너무 바빠요.
+ja | でも、けど | 行きたい[けど]忙しすぎます。
+zh | 但是 | 我想去，[但是]太忙了。
+es | pero | Quiero ir, [pero] estoy muy ocupado.
+id | tetapi | Saya mau ikut, [tapi] sibuk sekali.
+
+@ vi | với | 자주 쓰는 표현
+ex | Cuối tuần đi [với] mình không?
+en | with | Want to come [with] me this weekend?
+ko | ~와 함께 | 주말에 저[랑] 갈래요?
+ja | 〜と（一緒に） | 週末、私[と]行きませんか。
+zh | 跟 | 周末[跟]我一起去吗？
+es | con | ¿Te vienes [con]migo el finde?
+id | dengan | Akhir pekan mau ikut [dengan] saya?

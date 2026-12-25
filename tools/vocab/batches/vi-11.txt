@@ -1,0 +1,224 @@
+@ vi-nltv | giao thông | 여행·교통
+ex | Giờ tan tầm [giao thông] rất đông.
+en | traffic | [Traffic] is very heavy at rush hour.
+ko | 교통 | 퇴근 시간엔 [교통]이 아주 혼잡해요.
+ja | 交通 | 帰宅ラッシュ時は[交通]がとても混みます。
+zh | 交通 | 下班高峰[交通]很堵。
+es | tráfico | En hora punta el [tráfico] es muy denso.
+id | lalu lintas | Jam pulang kantor [lalu lintas]nya padat.
+
+@ vi-nltv | tắc đường | 여행·교통
+ex | Xin lỗi, tôi bị [tắc đường].
+en | traffic jam | Sorry, I'm stuck in a [traffic jam].
+ko | 길이 막히다 | 미안해요, [길이 막혀요].
+ja | 渋滞する | すみません、[渋滞]にはまりました。
+zh | 堵车 | 对不起，我[堵车]了。
+es | atasco | Perdón, estoy en un [atasco].
+id | macet | Maaf, saya kena [macet].
+
+@ vi-nltv | tàu | 여행·교통
+ex | [Tàu] đi Vinh chạy lúc tám giờ.
+en | train, ship | The [train] to Vinh leaves at eight.
+ko | 기차 | 빈행 [기차]는 여덟 시에 출발해요.
+ja | 列車 | ヴィン行きの[列車]は八時に出ます。
+zh | 火车 | 去荣市的[火车]八点开。
+es | tren | El [tren] a Vinh sale a las ocho.
+id | kereta | [Kereta] ke Vinh berangkat jam delapan.
+
+@ vi-nltv | bến xe | 여행·교통
+ex | [Bến xe] cách đây không xa.
+en | bus station | The [bus station] isn't far from here.
+ko | 버스 터미널 | [버스 터미널]은 여기서 멀지 않아요.
+ja | バスターミナル | [バスターミナル]はここから遠くありません。
+zh | 汽车站 | [汽车站]离这儿不远。
+es | estación de autobuses | La [estación de autobuses] no está lejos.
+id | terminal bus | [Terminal bus]nya tidak jauh dari sini.
+
+@ vi-nltv | hộ chiếu | 여행·교통
+ex | Nhớ mang theo [hộ chiếu] nhé.
+en | passport | Remember to bring your [passport].
+ko | 여권 | [여권] 꼭 챙겨요.
+ja | パスポート | [パスポート]を忘れずに持ってきてください。
+zh | 护照 | 记得带[护照]。
+es | pasaporte | Acuérdate de llevar el [pasaporte].
+id | paspor | Jangan lupa bawa [paspor].
+
+@ vi-nltv | hành lý | 여행·교통
+ex | [Hành lý] của tôi vẫn chưa ra.
+en | luggage | My [luggage] still hasn't come out.
+ko | 짐, 수하물 | 제 [짐]이 아직 안 나왔어요.
+ja | 荷物 | 私の[荷物]がまだ出てきません。
+zh | 行李 | 我的[行李]还没出来。
+es | equipaje | Mi [equipaje] todavía no ha salido.
+id | bagasi | [Bagasi] saya belum keluar juga.
+
+@ vi-nltv | khởi hành | 여행·교통
+ex | Đoàn sẽ [khởi hành] lúc sáu giờ.
+en | to depart | The group will [depart] at six.
+ko | 출발하다 | 일행은 여섯 시에 [출발해요].
+ja | 出発する | 一行は六時に[出発し]ます。
+zh | 出发 | 团队六点[出发]。
+es | salir, partir | El grupo [saldrá] a las seis.
+id | berangkat | Rombongan akan [berangkat] jam enam.
+
+@ vi-nltv | tham quan | 여행·교통
+ex | Chúng tôi đi [tham quan] phố cổ.
+en | to sightsee, to visit | We're going to [tour] the Old Quarter.
+ko | 구경하다, 관람하다 | 우리는 옛 거리를 [구경하러] 가요.
+ja | 見学する、観光する | 旧市街を[観光し]に行きます。
+zh | 参观，游览 | 我们去[游览]老城区。
+es | visitar | Vamos a [visitar] el casco antiguo.
+id | berkeliling melihat | Kami mau [melihat-lihat] kota tua.
+
+@ vi-nltv | hướng dẫn | 여행·교통
+ex | Nhân viên [hướng dẫn] tôi cách đăng ký.
+en | to guide, to instruct | The clerk [showed] me how to register.
+ko | 안내하다 | 직원이 신청 방법을 [안내해] 줬어요.
+ja | 案内する、指導する | 係員が登録の仕方を[案内して]くれました。
+zh | 指导，指引 | 工作人员[指导]我怎么登记。
+es | indicar, guiar | El empleado me [indicó] cómo inscribirme.
+id | memandu | Petugas [memandu] saya cara mendaftar.
+
+@ vi-nltv | đăng ký | 회사·공부
+ex | Tôi muốn [đăng ký] lớp buổi tối.
+en | to register, to sign up | I want to [sign up] for the evening class.
+ko | 등록하다, 신청하다 | 저녁반에 [등록하고] 싶어요.
+ja | 申し込む | 夜のクラスに[申し込み]たいです。
+zh | 报名，注册 | 我想[报]晚班。
+es | inscribirse | Quiero [inscribirme] en la clase nocturna.
+id | mendaftar | Saya mau [daftar] kelas malam.
+
+@ vi-nltv | điền | 회사·공부
+ex | Anh [điền] vào mẫu này giúp tôi.
+en | to fill in | Please [fill in] this form.
+ko | 작성하다, 기입하다 | 이 양식을 [작성해] 주세요.
+ja | 記入する | この用紙に[ご記入]ください。
+zh | 填写 | 请[填]一下这张表。
+es | rellenar | [Rellene] este formulario, por favor.
+id | mengisi | Tolong [isi] formulir ini.
+
+@ vi-nltv | ký | 회사·공부
+ex | Chị [ký] tên ở cuối trang nhé.
+en | to sign | Please [sign] at the bottom of the page.
+ko | 서명하다 | 페이지 아래에 [서명해] 주세요.
+ja | 署名する | ページの下に[サインして]ください。
+zh | 签字 | 请在页末[签]名。
+es | firmar | [Firme] al final de la página, por favor.
+id | menandatangani | Silakan [tanda tangan] di bagian bawah.
+
+@ vi-nltv | hợp đồng | 회사·공부
+ex | Đọc kỹ [hợp đồng] trước khi ký.
+en | contract | Read the [contract] carefully before signing.
+ko | 계약, 계약서 | 서명 전에 [계약서]를 꼼꼼히 읽어요.
+ja | 契約、契約書 | サインする前に[契約書]をよく読んでください。
+zh | 合同 | 签字前要仔细看[合同]。
+es | contrato | Lee bien el [contrato] antes de firmar.
+id | kontrak | Baca [kontrak] dengan teliti sebelum tanda tangan.
+
+@ vi-nltv | phỏng vấn | 회사·공부
+ex | Sáng mai tôi đi [phỏng vấn].
+en | interview | I have an [interview] tomorrow morning.
+ko | 면접, 인터뷰 | 내일 아침에 [면접] 보러 가요.
+ja | 面接 | 明日の朝、[面接]に行きます。
+zh | 面试 | 我明天早上去[面试]。
+es | entrevista | Mañana por la mañana tengo una [entrevista].
+id | wawancara | Besok pagi saya ada [wawancara].
+
+@ vi-nltv | kinh nghiệm | 회사·공부
+ex | Cô ấy có nhiều [kinh nghiệm] dạy học.
+en | experience | She has a lot of teaching [experience].
+ko | 경험, 경력 | 그녀는 가르친 [경험]이 많아요.
+ja | 経験 | 彼女は教える[経験]が豊富です。
+zh | 经验 | 她有很多教学[经验]。
+es | experiencia | Ella tiene mucha [experiencia] enseñando.
+id | pengalaman | Dia punya banyak [pengalaman] mengajar.
+
+@ vi-nltv | khả năng | 회사·공부
+ex | Cậu ấy có [khả năng] học ngoại ngữ.
+en | ability | He has an [ability] for learning languages.
+ko | 능력 | 그는 외국어를 배우는 [능력]이 있어요.
+ja | 能力 | 彼は語学を学ぶ[能力]があります。
+zh | 能力 | 他有学外语的[能力]。
+es | capacidad | Tiene [capacidad] para aprender idiomas.
+id | kemampuan | Dia punya [kemampuan] belajar bahasa asing.
+
+@ vi-nltv | ngoại ngữ | 회사·공부
+ex | Bạn biết mấy [ngoại ngữ]?
+en | foreign language | How many [foreign languages] do you know?
+ko | 외국어 | [외국어]를 몇 개 해요?
+ja | 外国語 | [外国語]はいくつできますか。
+zh | 外语 | 你会几门[外语]？
+es | idioma extranjero | ¿Cuántos [idiomas extranjeros] sabes?
+id | bahasa asing | Kamu bisa berapa [bahasa asing]?
+
+@ vi-nltv | phát âm | 회사·공부
+ex | Tiếng Việt [phát âm] hơi khó.
+en | pronunciation | Vietnamese [pronunciation] is a bit hard.
+ko | 발음 | 베트남어는 [발음]이 좀 어려워요.
+ja | 発音 | ベトナム語は[発音]が少し難しいです。
+zh | 发音 | 越南语[发音]有点难。
+es | pronunciación | La [pronunciación] del vietnamita es algo difícil.
+id | pelafalan | [Pelafalan] bahasa Vietnam agak susah.
+
+@ vi-nltv | ngữ pháp | 회사·공부
+ex | [Ngữ pháp] bài này không khó.
+en | grammar | The [grammar] in this lesson isn't hard.
+ko | 문법 | 이 과의 [문법]은 어렵지 않아요.
+ja | 文法 | この課の[文法]は難しくありません。
+zh | 语法 | 这一课的[语法]不难。
+es | gramática | La [gramática] de esta lección no es difícil.
+id | tata bahasa | [Tata bahasa] pelajaran ini tidak susah.
+
+@ vi-nltv | từ vựng | 회사·공부
+ex | Mỗi ngày tôi học mười [từ vựng].
+en | vocabulary | I learn ten [vocabulary] words a day.
+ko | 어휘, 단어 | 저는 하루에 [단어] 열 개를 외워요.
+ja | 語彙、単語 | 毎日[単語]を十個覚えます。
+zh | 词汇，生词 | 我每天学十个[生词]。
+es | vocabulario | Aprendo diez palabras de [vocabulario] al día.
+id | kosakata | Tiap hari saya belajar sepuluh [kosakata].
+
+@ vi-nltv | dịch | 회사·공부
+ex | Bạn [dịch] giúp mình câu này.
+en | to translate | Please [translate] this sentence for me.
+ko | 번역하다, 통역하다 | 이 문장 좀 [번역해] 주세요.
+ja | 翻訳する | この文を[訳して]もらえますか。
+zh | 翻译 | 你帮我[翻译]这句话。
+es | traducir | [Tradúceme] esta frase, por favor.
+id | menerjemahkan | Tolong [terjemahkan] kalimat ini.
+
+@ vi-nltv | nghĩa | 회사·공부
+ex | Từ này có [nghĩa] là gì?
+en | meaning | What's the [meaning] of this word?
+ko | 뜻, 의미 | 이 단어는 무슨 [뜻]이에요?
+ja | 意味 | この言葉はどういう[意味]ですか。
+zh | 意思 | 这个词是什么[意思]？
+es | significado | ¿Qué [significado] tiene esta palabra?
+id | arti | Apa [arti] kata ini?
+
+@ vi-nltv | giống | 기본 동사·형용사
+ex | Hai chị em [giống] nhau quá.
+en | alike, similar | The two sisters look so [alike].
+ko | 닮다, 비슷하다 | 두 자매가 정말 [닮았어요].
+ja | 似ている | 姉妹二人はそっくりに[似て]います。
+zh | 像 | 姐妹俩长得太[像]了。
+es | parecido | Las dos hermanas son muy [parecidas].
+id | mirip | Kakak beradik itu [mirip] sekali.
+
+@ vi-nltv | khác | 기본 동사·형용사
+ex | Giọng miền Nam [khác] giọng miền Bắc.
+en | different | The southern accent is [different] from the northern.
+ko | 다르다 | 남부 말투는 북부 말투와 [달라요].
+ja | 違う | 南部のアクセントは北部と[違います]。
+zh | 不同 | 南方口音跟北方[不一样]。
+es | diferente | El acento del sur es [distinto] al del norte.
+id | berbeda | Logat selatan [berbeda] dengan logat utara.
+
+@ vi-nltv | so với | 자주 쓰는 표현
+ex | [So với] năm ngoái, năm nay lạnh hơn.
+en | compared with | [Compared with] last year, it's colder.
+ko | ~에 비해 | 작년[에 비해] 올해가 더 추워요.
+ja | 〜に比べて | 去年[に比べて]今年は寒いです。
+zh | 跟…相比 | [跟]去年比，今年更冷。
+es | en comparación con | [En comparación con] el año pasado, hace más frío.
+id | dibandingkan | [Dibandingkan] tahun lalu, tahun ini lebih dingin.

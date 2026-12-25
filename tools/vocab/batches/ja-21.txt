@@ -1,0 +1,224 @@
+@ ja-n4 | 予約 | 여행·교통
+ex | 店に電話して[予約]しました。
+en | reservation | I called the place and made a [reservation].
+ko | 예약 | 가게에 전화해서 [예약]했어요.
+zh | 预约, 预订 | 我打电话给店里[预订]了。
+es | reserva | Llamé al local e hice la [reserva].
+id | reservasi | Saya menelepon dan membuat [reservasi].
+vi | đặt chỗ | Mình gọi quán để [đặt chỗ].
+
+@ ja-n4 | 利用 | 일상·약속
+ex | 毎日図書館を[利用]しています。
+en | use (of a service) | I [use] the library every day.
+ko | 이용 | 매일 도서관을 [이용]해요.
+zh | 利用 | 我每天都[利用]图书馆。
+es | utilizar | [Utilizo] la biblioteca a diario.
+id | menggunakan, memanfaatkan | Saya [memanfaatkan] perpustakaan setiap hari.
+vi | sử dụng | Ngày nào mình cũng [sử dụng] thư viện.
+
+@ ja-n4 | 用意 | 일상·약속
+ex | 飲み物を[用意]しておきます。
+en | to prepare, have ready | I'll have drinks [ready].
+ko | 마련, 준비해 두기 | 음료를 [준비]해 둘게요.
+zh | 备好 | 我把饮料[备好]。
+es | tener preparado | Dejaré las bebidas [preparadas].
+id | menyediakan | Saya akan [menyediakan] minuman.
+vi | chuẩn bị sẵn | Mình sẽ [chuẩn bị sẵn] đồ uống.
+
+@ ja-n4 | 郵便 | 일상·약속
+ex | 書類は[郵便]で送ります。
+en | mail, post | I'll send the documents by [mail].
+ko | 우편 | 서류는 [우편]으로 보낼게요.
+zh | 邮寄, 邮政 | 文件我用[邮寄]的方式发。
+es | correo | Enviaré los papeles por [correo].
+id | pos | Dokumennya saya kirim lewat [pos].
+vi | bưu phẩm, bưu chính | Mình gửi hồ sơ qua [bưu điện].
+
+@ ja-n4 | 夢 | 감정·생각
+ex | 私の[夢]は自分の店を持つことです。
+en | dream | My [dream] is to have my own shop.
+ko | 꿈 | 제 [꿈]은 제 가게를 갖는 거예요.
+zh | 梦想 | 我的[梦想]是开一家自己的店。
+es | sueño | Mi [sueño] es tener mi propia tienda.
+id | impian | [Impian] saya punya toko sendiri.
+vi | ước mơ | [Ước mơ] của mình là có tiệm riêng.
+
+@ ja-n4 | 約束 | 시간·약속
+ex | 友だちと七時に会う[約束]をしました。
+en | promise, appointment | I made a [date] to meet a friend at seven.
+ko | 약속 | 친구와 일곱 시에 만나기로 [약속]했어요.
+zh | 约定 | 我和朋友[约好]七点见。
+es | cita, promesa | Tengo una [cita] con un amigo a las siete.
+id | janji | Saya [janji] bertemu teman jam tujuh.
+vi | lời hẹn | Mình [hẹn] gặp bạn lúc bảy giờ.
+
+@ ja-n4 | 旅館 | 여행·교통
+ex | 温泉の[旅館]に泊まりました。
+en | Japanese inn | We stayed at a hot spring [inn].
+ko | 료칸, 여관 | 온천 [료칸]에 묵었어요.
+zh | 日式旅馆 | 我们住在温泉[旅馆]。
+es | posada japonesa | Nos alojamos en una [posada] con aguas termales.
+id | penginapan ala Jepang | Kami menginap di [penginapan] pemandian air panas.
+vi | nhà trọ kiểu Nhật | Bọn mình ở [nhà trọ] suối nước nóng.
+
+@ ja-n4 | 連絡 | 일상·약속
+ex | 着いたら[連絡]してください。
+en | contact | [Contact] me when you arrive.
+ko | 연락 | 도착하면 [연락]해 주세요.
+zh | 联系 | 到了请[联系]我。
+es | contacto, avisar | [Avísame] cuando llegues.
+id | kabar, kontak | Kalau sudah sampai, [kabari] saya.
+vi | liên lạc | Đến nơi bạn [liên lạc] cho mình nhé.
+
+@ ja-n3 | 愛情 | 감정·생각
+ex | 母の料理には[愛情]を感じます。
+en | affection | I can feel the [love] in my mom's cooking.
+ko | 애정 | 엄마 요리에서는 [애정]이 느껴져요.
+zh | 爱意 | 妈妈做的菜里能感受到[爱]。
+es | cariño | En la comida de mi madre se nota el [cariño].
+id | kasih sayang | Terasa [kasih sayang] dalam masakan ibu.
+vi | tình thương | Món mẹ nấu chan chứa [tình thương].
+
+@ ja-n3 | 明らか | 회사·공부
+ex | 彼の間違いは[明らか]です。
+en | obvious, clear | His mistake is [obvious].
+ko | 분명하다, 명백하다 | 그의 실수는 [분명해요].
+zh | 明显 | 他的错误很[明显]。
+es | evidente | Su error es [evidente].
+id | jelas, nyata | Kesalahannya [jelas].
+vi | rõ ràng | Lỗi của anh ấy [rõ ràng].
+
+@ ja-n3 | 与える | 회사·공부
+ex | この映画は若者に影響を[与え]ました。
+en | to give (an effect) | This movie [had] an influence on young people.
+ko | (영향을) 주다 | 이 영화는 젊은이들에게 영향을 [줬어요].
+zh | 给予 | 这部电影[给]年轻人带来了影响。
+es | ejercer, provocar | La película [ejerció] influencia en los jóvenes.
+id | memberikan (dampak) | Film ini [memberi] pengaruh pada anak muda.
+vi | gây (ảnh hưởng), đem lại | Phim này đã [gây] ảnh hưởng đến giới trẻ.
+
+@ ja-n3 | 扱う | 회사·공부
+ex | この店は中古品を[扱って]います。
+en | to handle, deal in | This shop [deals in] used goods.
+ko | 다루다, 취급하다 | 이 가게는 중고품을 [취급해요].
+zh | 经营, 处理 | 这家店[经营]二手货。
+es | manejar, vender | Esta tienda [vende] artículos de segunda mano.
+id | menangani, menjual | Toko ini [menjual] barang bekas.
+vi | buôn bán, xử lý | Tiệm này [bán] đồ cũ.
+
+@ ja-n3 | 油断 | 감정·생각
+ex | 最後まで[油断]してはいけません。
+en | carelessness, letting down guard | Don't let your [guard] down until the end.
+ko | 방심 | 끝까지 [방심]하면 안 돼요.
+zh | 大意, 松懈 | 直到最后都不能[大意]。
+es | descuido | No hay que [confiarse] hasta el final.
+id | lengah | Jangan [lengah] sampai akhir.
+vi | chủ quan, lơ là | Đến phút cuối cũng đừng [chủ quan].
+
+@ ja-n3 | 暗記 | 회사·공부
+ex | 単語を百個[暗記]しました。
+en | memorization | I [memorized] a hundred words.
+ko | 암기 | 단어 백 개를 [암기]했어요.
+zh | 背诵, 熟记 | 我[背]了一百个单词。
+es | memorización | [Memoricé] cien palabras.
+id | hafalan | Saya [menghafal] seratus kata.
+vi | học thuộc lòng | Mình [học thuộc] một trăm từ.
+
+@ ja-n3 | 意外 | 감정·생각
+ex | [意外]にテストは簡単でした。
+en | unexpected, surprisingly | The test was [surprisingly] easy.
+ko | 의외, 뜻밖 | [의외]로 시험은 쉬웠어요.
+zh | 出乎意料 | 考试[出乎意料]地简单。
+es | inesperadamente | El examen fue [sorprendentemente] fácil.
+id | di luar dugaan | [Di luar dugaan], tesnya mudah.
+vi | ngoài dự đoán | [Không ngờ] bài kiểm tra lại dễ.
+
+@ ja-n3 | 勢い | 날씨·건강
+ex | 雨の[勢い]が強くなりました。
+en | force, momentum | The rain has picked up [force].
+ko | 기세 | 빗[줄기]가 거세졌어요.
+zh | 势头 | 雨[势]变大了。
+es | fuerza, ímpetu | La lluvia ha cogido [fuerza].
+id | derasnya, laju | [Derasnya] hujan makin kuat.
+vi | đà, cường độ | [Cường độ] mưa mạnh lên.
+
+@ ja-n3 | 一般 | 회사·공부
+ex | この場所は[一般]の人も使えます。
+en | general public | The [general] public can use this place too.
+ko | 일반 | 이곳은 [일반]인도 쓸 수 있어요.
+zh | 一般 | 这个地方[一般]人也能用。
+es | general | El público en [general] también puede usar este sitio.
+id | umum | Tempat ini bisa dipakai [umum].
+vi | công chúng, thông thường | Người [bình thường] cũng dùng được chỗ này.
+
+@ ja-n3 | 移動 | 여행·교통
+ex | バスで会場まで[移動]します。
+en | movement, travel | We'll [move] to the venue by bus.
+ko | 이동 | 버스로 행사장까지 [이동]해요.
+zh | 转移, 移动 | 我们坐巴士[移动]到会场。
+es | desplazamiento | Nos [desplazamos] al recinto en autobús.
+id | perpindahan | Kami [berpindah] ke lokasi acara naik bus.
+vi | di chuyển | Bọn mình [di chuyển] đến hội trường bằng xe buýt.
+
+@ ja-n3 | 印象 | 감정·생각
+ex | 彼の第一[印象]はよかったです。
+en | impression | My first [impression] of him was good.
+ko | 인상 | 그의 첫[인상]은 좋았어요.
+zh | 印象 | 他给我的第一[印象]很好。
+es | impresión | Mi primera [impresión] de él fue buena.
+id | kesan | [Kesan] pertama saya tentang dia baik.
+vi | ấn tượng | [Ấn tượng] đầu tiên về anh ấy tốt.
+
+@ ja-n3 | 疑う | 감정·생각
+ex | 友だちを[疑い]たくありません。
+en | to doubt, suspect | I don't want to [suspect] my friend.
+ko | 의심하다 | 친구를 [의심하고] 싶지 않아요.
+zh | 怀疑 | 我不想[怀疑]朋友。
+es | dudar de, sospechar | No quiero [sospechar] de mi amigo.
+id | mencurigai | Saya tidak mau [mencurigai] teman.
+vi | nghi ngờ | Mình không muốn [nghi ngờ] bạn.
+
+@ ja-n3 | 訴える | 회사·공부
+ex | 市民は騒音の被害を[訴えて]います。
+en | to complain of, appeal | Residents are [complaining] about the noise.
+ko | 호소하다 | 시민들은 소음 피해를 [호소하고] 있어요.
+zh | 诉说, 控诉 | 市民在[控诉]噪音危害。
+es | denunciar, quejarse | Los vecinos se [quejan] del ruido.
+id | mengeluhkan | Warga [mengeluhkan] gangguan kebisingan.
+vi | kêu than, khiếu nại | Người dân đang [kêu ca] về tiếng ồn.
+
+@ ja-n3 | 影響 | 날씨·건강
+ex | 台風の[影響]で電車が遅れています。
+en | influence, effect | Trains are delayed due to the [effects] of the typhoon.
+ko | 영향 | 태풍 [영향]으로 전철이 늦어지고 있어요.
+zh | 影响 | 受台风[影响]，电车晚点了。
+es | efecto, influencia | Los trenes van con retraso por [efecto] del tifón.
+id | pengaruh, dampak | Kereta terlambat akibat [dampak] topan.
+vi | ảnh hưởng | Tàu trễ do [ảnh hưởng] của bão.
+
+@ ja-n3 | 得る | 회사·공부
+ex | 留学で貴重な経験を[得]ました。
+en | to gain, obtain | I [gained] valuable experience studying abroad.
+ko | 얻다 | 유학에서 귀한 경험을 [얻었어요].
+zh | 获得 | 留学让我[收获]了宝贵经验。
+es | obtener, adquirir | [Adquirí] una experiencia valiosa al estudiar fuera.
+id | memperoleh | Saya [memperoleh] pengalaman berharga dari studi di luar negeri.
+vi | thu được | Du học giúp mình [thu được] kinh nghiệm quý.
+
+@ ja-n3 | 応援 | 취미·일
+ex | 地元のチームを[応援]しています。
+en | support, cheering | I [cheer for] my hometown team.
+ko | 응원 | 우리 지역 팀을 [응원]해요.
+zh | 声援, 加油 | 我[支持]家乡的球队。
+es | apoyo, ánimo | [Animo] al equipo de mi tierra.
+id | dukungan | Saya [mendukung] tim daerah saya.
+vi | cổ vũ | Mình [cổ vũ] đội quê nhà.
+
+@ ja-n3 | お互い | 사람
+ex | [お互い]に助け合いましょう。
+en | each other | Let's help [each other].
+ko | 서로 | [서로] 돕고 삽시다.
+zh | 互相 | 我们[互相]帮助吧。
+es | mutuamente | Ayudémonos [mutuamente].
+id | saling, satu sama lain | Ayo bantu [satu sama lain].
+vi | lẫn nhau | Mình hãy giúp đỡ [lẫn nhau].

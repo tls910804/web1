@@ -1,0 +1,224 @@
+@ en-toeic | coordinate | 회사·공부
+ex | Who will [coordinate] the event?
+ko | 조율하다, 총괄하다 | 누가 행사를 [총괄할] 거예요?
+ja | 調整する, 取りまとめる | 誰がイベントを[取りまとめ]ますか。
+zh | 协调 | 谁来[协调]这次活动？
+es | coordinar | ¿Quién va a [coordinar] el evento?
+id | mengoordinasikan | Siapa yang akan [mengoordinasikan] acaranya?
+vi | điều phối | Ai sẽ [điều phối] sự kiện?
+
+@ en-toeic | delegate | 회사·공부
+ex | Good managers [delegate] some tasks.
+ko | (업무를) 위임하다 | 좋은 관리자는 일부 업무를 [맡겨요].
+ja | 任せる, 委任する | 良い管理職は仕事の一部を[任せ]ます。
+zh | 委派, 下放 | 好的管理者会把部分任务[交给别人]。
+es | delegar | Los buenos jefes [delegan] algunas tareas.
+id | mendelegasikan | Manajer yang baik [mendelegasikan] sebagian tugas.
+vi | giao việc (ủy quyền) | Quản lý giỏi biết [giao bớt] việc.
+
+@ en-toeic | notify | 회사·공부
+ex | We will [notify] you by email.
+ko | 통지하다, 알려 주다 | 이메일로 [알려 드릴게요].
+ja | 通知する | メールで[お知らせし]ます。
+zh | 通知 | 我们会发邮件[通知]您。
+es | notificar | Le vamos a [notificar] por correo.
+id | memberi tahu | Kami akan [memberi tahu] Anda lewat email.
+vi | thông báo cho | Chúng tôi sẽ [thông báo] cho bạn qua email.
+
+@ en-toeic | inquire | 회사·공부
+ex | I'm calling to [inquire] about the job.
+ko | 문의하다 | 그 일자리에 대해 [문의하려고] 전화했어요.
+ja | 問い合わせる | 求人について[問い合わせる]ためにお電話しました。
+zh | 咨询, 询问 | 我打电话是想[咨询]那份工作。
+es | preguntar por, informarse | Llamo para [preguntar] por el empleo.
+id | menanyakan | Saya menelepon untuk [menanyakan] pekerjaan itu.
+vi | hỏi thông tin | Tôi gọi để [hỏi] về công việc đó.
+
+@ en-toeic | request | 회사·공부
+ex | I'd like to [request] a day off.
+ko | 요청하다 | 하루 휴가를 [요청하고] 싶어요.
+ja | 依頼する, 申請する | 1日の休みを[申請し]たいです。
+zh | 请求 | 我想[申请]一天假。
+es | solicitar | Quisiera [solicitar] un día libre.
+id | mengajukan | Saya ingin [mengajukan] cuti sehari.
+vi | xin, yêu cầu | Tôi muốn [xin] nghỉ một ngày.
+
+@ en-toeic | assist | 회사·공부
+ex | How may I [assist] you?
+ko | 돕다, 지원하다 | 어떻게 [도와]드릴까요?
+ja | 手伝う, 支援する | どのように[お手伝い]しましょうか。
+zh | 协助 | 请问有什么可以[帮]您？
+es | asistir, ayudar | ¿En qué puedo [ayudarle]?
+id | membantu | Ada yang bisa saya [bantu]?
+vi | hỗ trợ | Tôi có thể [hỗ trợ] gì cho bạn?
+
+@ en-toeic | compensate | 쇼핑·돈
+ex | The airline will [compensate] passengers for the delay.
+ko | 보상하다 | 항공사는 지연에 대해 승객에게 [보상할] 거예요.
+ja | 補償する | 航空会社は遅延について乗客に[補償し]ます。
+zh | 赔偿, 补偿 | 航空公司会就延误[赔偿]乘客。
+es | indemnizar | La aerolínea va a [indemnizar] a los pasajeros por el retraso.
+id | memberi kompensasi | Maskapai akan [memberi kompensasi] atas keterlambatan.
+vi | bồi thường | Hãng bay sẽ [bồi thường] cho khách vì trễ chuyến.
+
+@ en-toeic | consult | 회사·공부
+ex | You should [consult] a lawyer first.
+ko | 상담하다, 자문을 구하다 | 먼저 변호사와 [상담하는] 게 좋아요.
+ja | 相談する | まず弁護士に[相談し]た方がいいです。
+zh | 请教, 咨询专业人士 | 你应该先[咨询]律师。
+es | asesorarse con | Primero deberías [asesorarte con] un abogado.
+id | berkonsultasi | Anda sebaiknya [berkonsultasi] dengan pengacara dulu.
+vi | tham vấn | Bạn nên [tham vấn] luật sư trước.
+
+@ en-toeic | specify | 회사·공부
+ex | Please [specify] the size you want.
+ko | 명시하다 | 원하는 크기를 [명시해] 주세요.
+ja | 指定する, 明記する | ご希望のサイズを[指定し]てください。
+zh | 指明, 注明 | 请[注明]您要的尺寸。
+es | especificar | [Especifique] la talla que desea.
+id | menyebutkan | Harap [sebutkan] ukuran yang Anda mau.
+vi | ghi rõ | Vui lòng [ghi rõ] kích cỡ bạn muốn.
+
+@ en-toeic | finalize | 회사·공부
+ex | Let's [finalize] the plan today.
+ko | 확정하다 | 오늘 계획을 [확정합시다].
+ja | 最終決定する | 今日、計画を[確定し]ましょう。
+zh | 敲定 | 我们今天把计划[敲定]吧。
+es | cerrar, ultimar | Vamos a [ultimar] el plan hoy.
+id | memfinalkan | Ayo kita [finalkan] rencananya hari ini.
+vi | chốt | Hôm nay [chốt] kế hoạch nhé.
+
+@ en-toeic | reschedule | 시간·약속
+ex | Can we [reschedule] our lunch?
+ko | 일정을 다시 잡다 | 점심 약속을 [다시 잡을] 수 있을까요?
+ja | 日程を変更する | ランチの[日程を変更して]もいいですか。
+zh | 改期 | 午餐能[改个时间]吗？
+es | reprogramar | ¿Podemos [reprogramar] la comida?
+id | menjadwalkan ulang | Bisa kita [jadwalkan ulang] makan siangnya?
+vi | dời lịch | Mình [dời lịch] ăn trưa được không?
+
+@ en-toeic | anticipate | 감정·생각
+ex | We [anticipate] heavy traffic on Friday.
+ko | 예상하고 대비하다 | 금요일엔 교통 체증이 [예상돼요].
+ja | 見込む, 予期する | 金曜は渋滞が[見込まれます]。
+zh | 预计 | 我们[预计]周五交通拥堵。
+es | prever | [Prevemos] mucho tráfico el viernes.
+id | mengantisipasi | Kami [mengantisipasi] macet parah hari Jumat.
+vi | dự đoán trước | Chúng tôi [dự đoán] thứ Sáu sẽ kẹt xe.
+
+@ en-toeic | boost | 회사·공부
+ex | The ad helped [boost] our sales.
+ko | 끌어올리다 | 그 광고가 매출을 [끌어올리는] 데 도움이 됐어요.
+ja | 押し上げる, 伸ばす | その広告は売上を[伸ばす]のに役立ちました。
+zh | 拉动, 提振 | 那条广告帮助[提振]了销量。
+es | impulsar | El anuncio ayudó a [impulsar] las ventas.
+id | mendongkrak | Iklan itu membantu [mendongkrak] penjualan.
+vi | thúc đẩy | Quảng cáo giúp [thúc đẩy] doanh số.
+
+@ en-toeic | reduce | 회사·공부
+ex | We must [reduce] our costs.
+ko | 줄이다 | 우리는 비용을 [줄여야] 해요.
+ja | 減らす, 削減する | コストを[削減し]なければなりません。
+zh | 降低, 削减 | 我们必须[降低]成本。
+es | reducir | Tenemos que [reducir] los costes.
+id | mengurangi | Kita harus [mengurangi] biaya.
+vi | cắt giảm | Chúng ta phải [cắt giảm] chi phí.
+
+@ en-toeic | maximize | 회사·공부
+ex | Shelves [maximize] the storage space.
+ko | 최대한 늘리다 | 선반은 수납 공간을 [최대한 늘려 줘요].
+ja | 最大化する | 棚は収納スペースを[最大限にします]。
+zh | 最大限度地利用 | 架子能[最大限度]利用储物空间。
+es | maximizar, aprovechar al máximo | Los estantes [maximizan] el espacio.
+id | memaksimalkan | Rak [memaksimalkan] ruang penyimpanan.
+vi | tận dụng tối đa | Kệ giúp [tận dụng tối đa] chỗ chứa.
+
+@ en-toeic | occupy | 장소
+ex | Our team will [occupy] the third floor.
+ko | (공간을) 차지하다, 사용하다 | 우리 팀은 3층을 [쓸] 거예요.
+ja | 占める, 入居する | 私たちのチームは3階を[使います]。
+zh | 占用, 入驻 | 我们团队将[入驻]三楼。
+es | ocupar | Nuestro equipo va a [ocupar] la tercera planta.
+id | menempati | Tim kami akan [menempati] lantai tiga.
+vi | chiếm dụng, sử dụng | Nhóm chúng tôi sẽ [sử dụng] tầng ba.
+
+@ en-toeic | tenant | 사람
+ex | The new [tenant] moves in next week.
+ko | 세입자 | 새 [세입자]는 다음 주에 들어와요.
+ja | 入居者, 借主 | 新しい[入居者]は来週引っ越してきます。
+zh | 租户 | 新[租户]下周搬进来。
+es | inquilino | El nuevo [inquilino] se muda la próxima semana.
+id | penyewa | [Penyewa] baru pindah masuk minggu depan.
+vi | người thuê nhà | [Người thuê] mới dọn vào tuần sau.
+
+@ en-toeic | landlord | 사람
+ex | The [landlord] raised the rent.
+ko | 집주인 | [집주인]이 월세를 올렸어요.
+ja | 大家, 家主 | [大家]が家賃を上げました。
+zh | 房东 | [房东]涨房租了。
+es | casero | El [casero] subió el alquiler.
+id | pemilik kontrakan | [Pemilik kontrakan] menaikkan sewa.
+vi | chủ nhà | [Chủ nhà] tăng tiền thuê.
+
+@ en-toeic | lease | 쇼핑·돈
+ex | Our [lease] ends in March.
+ko | 임대차 계약 | 우리 [임대차 계약]은 3월에 끝나요.
+ja | 賃貸契約 | [賃貸契約]は3月で終わります。
+zh | 租约 | 我们的[租约]三月到期。
+es | contrato de alquiler | El [contrato de alquiler] termina en marzo.
+id | kontrak sewa | [Kontrak sewa] kami berakhir bulan Maret.
+vi | hợp đồng thuê | [Hợp đồng thuê] của chúng tôi hết vào tháng Ba.
+
+@ en-toeic | utilities | 쇼핑·돈
+ex | Are [utilities] included in the rent?
+ko | 공과금 | 월세에 [공과금]이 포함되나요?
+ja | 光熱費 | 家賃に[光熱費]は含まれますか。
+zh | 水电费 | 房租包含[水电费]吗？
+es | servicios (luz, agua) | ¿El alquiler incluye los [servicios]?
+id | biaya listrik dan air | Apakah [biaya listrik dan air] termasuk sewa?
+vi | tiền điện nước | Tiền thuê đã gồm [điện nước] chưa?
+
+@ en-toeic | construction | 장소
+ex | The new wing is under [construction].
+ko | 건설, 공사 | 새 건물동은 [공사] 중이에요.
+ja | 建設 | 新館は[建設]中です。
+zh | 施工, 建设 | 新楼正在[施工]。
+es | construcción | El nuevo ala está en [construcción].
+id | pembangunan | Gedung baru itu dalam [pembangunan].
+vi | xây dựng | Khu nhà mới đang [xây dựng].
+
+@ en-toeic | plumber | 사람
+ex | We called a [plumber] to fix the leak.
+ko | 배관공 | 물 새는 걸 고치려고 [배관공]을 불렀어요.
+ja | 配管工 | 水漏れを直すために[配管工]を呼びました。
+zh | 水管工 | 我们叫了[水管工]来修漏水。
+es | fontanero | Llamamos a un [fontanero] para arreglar la fuga.
+id | tukang ledeng | Kami memanggil [tukang ledeng] untuk memperbaiki kebocoran.
+vi | thợ sửa ống nước | Chúng tôi gọi [thợ sửa ống nước] đến chữa chỗ rò.
+
+@ en-toeic | refreshments | 음식
+ex | Light [refreshments] will be served.
+ko | 다과 | 간단한 [다과]가 제공돼요.
+ja | 軽食と飲み物 | 簡単な[軽食と飲み物]が出ます。
+zh | 茶点 | 会提供简单的[茶点]。
+es | refrigerio | Se servirá un [refrigerio].
+id | kudapan | [Kudapan] ringan akan disajikan.
+vi | đồ ăn nhẹ | Sẽ có [đồ ăn nhẹ] phục vụ.
+
+@ en-toeic | admission | 쇼핑·돈
+ex | [Admission] is free for children.
+ko | 입장 | 어린이는 [입장]이 무료예요.
+ja | 入場 | 子どもの[入場]は無料です。
+zh | 入场 | 儿童免费[入场]。
+es | entrada, admisión | La [entrada] es gratis para niños.
+id | tiket masuk | [Tiket masuk] gratis untuk anak-anak.
+vi | vào cửa | Trẻ em được miễn phí [vào cửa].
+
+@ en-toeic | exhibit | 취미·일
+ex | The photo [exhibit] opens tonight.
+ko | 전시회 | 사진 [전시회]가 오늘 밤에 열려요.
+ja | 展示会, 展覧会 | 写真の[展覧会]は今夜始まります。
+zh | 展览 | 摄影[展览]今晚开幕。
+es | exposición | La [exposición] de fotos abre esta noche.
+id | pameran | [Pameran] foto dibuka malam ini.
+vi | triển lãm | [Triển lãm] ảnh khai mạc tối nay.

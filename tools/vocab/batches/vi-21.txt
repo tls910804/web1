@@ -1,0 +1,224 @@
+@ vi | ba | 시간·약속
+ex | Nhà tôi có [ba] chị em.
+en | three | There are [three] of us sisters.
+ko | 셋 | 우리는 [세] 자매예요.
+ja | 三 | うちは[三]人姉妹です。
+zh | 三 | 我们家姐妹[三]个。
+es | tres | Somos [tres] hermanas.
+id | tiga | Kami [tiga] bersaudara.
+
+@ vi | bốn | 시간·약속
+ex | Đi thẳng [bốn] dãy nhà nữa.
+en | four | Go straight for [four] more blocks.
+ko | 넷 | [네] 블록 더 직진하세요.
+ja | 四 | あと[四]ブロックまっすぐです。
+zh | 四 | 再直走[四]个街区。
+es | cuatro | Siga recto [cuatro] manzanas más.
+id | empat | Jalan lurus [empat] blok lagi.
+
+@ vi | chủ nhật | 시간·약속
+ex | [Chủ nhật] cả nhà đi ăn sáng.
+en | Sunday | On [Sunday] the family goes out for breakfast.
+ko | 일요일 | [일요일]엔 온 가족이 아침을 먹으러 가요.
+ja | 日曜日 | [日曜日]は家族で朝ご飯を食べに行きます。
+zh | 星期天 | [星期天]全家出去吃早饭。
+es | domingo | El [domingo] salimos todos a desayunar.
+id | hari Minggu | [Hari Minggu] sekeluarga sarapan di luar.
+
+@ vi | thứ hai | 시간·약속
+ex | [Thứ Hai] nào đường cũng đông.
+en | Monday | The roads are packed every [Monday].
+ko | 월요일 | [월요일]마다 길이 막혀요.
+ja | 月曜日 | [月曜日]はいつも道が混みます。
+zh | 星期一 | 每个[星期一]路上都很堵。
+es | lunes | Todos los [lunes] hay atascos.
+id | hari Senin | Tiap [Senin] jalanan selalu ramai.
+
+@ vi | cuối tuần | 시간·약속
+ex | [Cuối tuần] này bạn rảnh không?
+en | weekend | Are you free this [weekend]?
+ko | 주말 | 이번 [주말]에 시간 있어요?
+ja | 週末 | 今[週末]は空いていますか。
+zh | 周末 | 这个[周末]你有空吗？
+es | fin de semana | ¿Estás libre este [fin de semana]?
+id | akhir pekan | [Akhir pekan] ini kamu senggang?
+
+@ vi | rảnh | 일상·약속
+ex | Lúc nào [rảnh] thì gọi cho tôi.
+en | free (not busy) | Call me when you're [free].
+ko | 한가하다, 시간 있다 | [시간] 날 때 전화해요.
+ja | 暇だ | [暇]なときに電話してください。
+zh | 有空 | 你[有空]的时候给我打电话。
+es | libre (sin ocupaciones) | Llámame cuando estés [libre].
+id | senggang | Telepon saya kalau sedang [senggang].
+
+@ vi | bận | 일상·약속
+ex | Dạo này sếp [bận] lắm.
+en | busy | The boss is very [busy] lately.
+ko | 바쁘다 | 요즘 팀장님은 아주 [바빠요].
+ja | 忙しい | 最近、上司はとても[忙しい]です。
+zh | 忙 | 最近领导很[忙]。
+es | ocupado | El jefe anda muy [ocupado] últimamente.
+id | sibuk | Akhir-akhir ini bos [sibuk] sekali.
+
+@ vi | sớm | 시간·약속
+ex | Mai phải đi [sớm] đấy.
+en | early | We have to leave [early] tomorrow.
+ko | 일찍 | 내일은 [일찍] 가야 해요.
+ja | 早い、早く | 明日は[早く]出なければなりません。
+zh | 早 | 明天得[早]点走。
+es | temprano | Mañana hay que salir [temprano].
+id | awal, pagi-pagi | Besok harus berangkat [pagi-pagi].
+
+@ vi | muộn | 시간·약속
+ex | Xin lỗi, tôi ngủ quên nên đi [muộn].
+en | late | Sorry, I overslept and I'm [late].
+ko | 늦다 | 죄송해요, 늦잠 자서 [늦었어요].
+ja | 遅い、遅れる | すみません、寝坊して[遅く]なりました。
+zh | 晚，迟 | 对不起，我睡过头来[晚]了。
+es | tarde | Perdón, me quedé dormido y llego [tarde].
+id | terlambat | Maaf, saya kesiangan jadi [terlambat].
+
+@ vi | nhanh | 기본 동사·형용사
+ex | Tàu này chạy [nhanh] thật.
+en | fast | This train is really [fast].
+ko | 빠르다 | 이 기차는 정말 [빨라요].
+ja | 速い | この列車は本当に[速い]です。
+zh | 快 | 这趟车真[快]。
+es | rápido | Este tren va muy [rápido].
+id | cepat | Kereta ini [cepat] sekali.
+
+@ vi | chậm | 기본 동사·형용사
+ex | Mạng hôm nay [chậm] quá.
+en | slow | The internet is so [slow] today.
+ko | 느리다 | 오늘 인터넷이 너무 [느려요].
+ja | 遅い（速度） | 今日はネットが[遅]すぎます。
+zh | 慢 | 今天网太[慢]了。
+es | lento | Hoy el internet va muy [lento].
+id | lambat | Internet hari ini [lambat] sekali.
+
+@ vi | lâu | 시간·약속
+ex | Chờ xe buýt [lâu] quá.
+en | a long time | I've been waiting for the bus for [ages].
+ko | 오래 걸리다 | 버스를 너무 [오래] 기다렸어요.
+ja | （時間が）長い | バスを[長いこと]待っています。
+zh | 久 | 等公交车等了好[久]。
+es | mucho rato | Llevo [mucho rato] esperando el autobús.
+id | lama | Nunggu busnya [lama] sekali.
+
+@ vi | dài | 기본 동사·형용사
+ex | Phim này [dài] ba tiếng.
+en | long | This movie is three hours [long].
+ko | 길다 | 이 영화는 [길어서] 세 시간이에요.
+ja | 長い | この映画は三時間もあって[長い]です。
+zh | 长 | 这部电影[长]达三个小时。
+es | largo | La película es [larga]: tres horas.
+id | panjang | Film ini [panjang]nya tiga jam.
+
+@ vi | ngắn | 기본 동사·형용사
+ex | Mùa đông ngày [ngắn] hơn.
+en | short (length) | Days are [shorter] in winter.
+ko | 짧다 | 겨울에는 낮이 더 [짧아요].
+ja | 短い | 冬は日が[短い]です。
+zh | 短 | 冬天白天更[短]。
+es | corto | En invierno los días son más [cortos].
+id | pendek | Musim dingin siangnya lebih [pendek].
+
+@ vi | cao | 기본 동사·형용사
+ex | Anh trai tôi [cao] mét tám.
+en | tall, high | My brother is 1.8 meters [tall].
+ko | 키가 크다, 높다 | 우리 형은 키가 180으로 [커요].
+ja | 高い（背・高さ） | 兄は身長が百八十センチと[高い]です。
+zh | 高 | 我哥哥[身高]一米八。
+es | alto | Mi hermano es [alto]: mide uno ochenta.
+id | tinggi | Kakak saya [tinggi]nya 180 senti.
+
+@ vi | thấp | 기본 동사·형용사
+ex | Cái ghế này hơi [thấp].
+en | low, short | This chair is a bit [low].
+ko | 낮다 | 이 의자는 좀 [낮아요].
+ja | 低い | この椅子は少し[低い]です。
+zh | 矮，低 | 这把椅子有点[矮]。
+es | bajo | Esta silla es un poco [baja].
+id | rendah | Kursi ini agak [rendah].
+
+@ vi | béo | 건강
+ex | Con mèo nhà tôi [béo] tròn.
+en | fat, chubby | Our cat is round and [chubby].
+ko | 뚱뚱하다, 살찌다 | 우리 고양이는 [통통해요].
+ja | 太っている | うちの猫はまん丸に[太って]います。
+zh | 胖 | 我家的猫[胖]嘟嘟的。
+es | gordo | Nuestro gato está [gordito].
+id | gemuk | Kucing kami [gemuk] bulat.
+
+@ vi | gầy | 건강
+ex | Dạo này trông cậu [gầy] đi.
+en | thin | You look [thinner] lately.
+ko | 마르다 | 요즘 좀 [야위어] 보여요.
+ja | 痩せている | 最近[痩せた]みたいですね。
+zh | 瘦 | 最近看你[瘦]了。
+es | delgado | Últimamente se te ve más [delgado].
+id | kurus | Kamu kelihatan [kurusan] belakangan ini.
+
+@ vi | trẻ | 사람
+ex | Mẹ tôi trông còn rất [trẻ].
+en | young | My mom still looks very [young].
+ko | 젊다 | 우리 엄마는 아직 아주 [젊어] 보여요.
+ja | 若い | 母はまだとても[若く]見えます。
+zh | 年轻 | 我妈妈看着还很[年轻]。
+es | joven | Mi madre se ve muy [joven] todavía.
+id | muda | Ibu saya masih kelihatan [muda].
+
+@ vi | già | 사람
+ex | Con chó nhà bà đã [già] rồi.
+en | old (age) | Grandma's dog is [old] now.
+ko | 늙다 | 할머니 댁 개는 이제 [늙었어요].
+ja | 年をとった | 祖母の犬はもう[年寄り]です。
+zh | 老 | 奶奶家的狗已经[老]了。
+es | viejo, mayor | El perro de la abuela ya está [viejo].
+id | tua | Anjing Nenek sudah [tua].
+
+@ vi | sạch | 기본 동사·형용사
+ex | Phòng trọ này [sạch] lắm.
+en | clean | This rented room is very [clean].
+ko | 깨끗하다 | 이 셋방은 아주 [깨끗해요].
+ja | 清潔だ | この部屋はとても[きれいに掃除されて]います。
+zh | 干净 | 这间出租屋很[干净]。
+es | limpio | Este cuarto de alquiler está muy [limpio].
+id | bersih | Kamar kos ini [bersih] sekali.
+
+@ vi | bẩn | 기본 동사·형용사
+ex | Giày em [bẩn] hết rồi.
+en | dirty | Your shoes are all [dirty].
+ko | 더럽다 | 신발이 다 [더러워졌어요].
+ja | 汚い | 靴がすっかり[汚れて]いますよ。
+zh | 脏 | 你的鞋全[脏]了。
+es | sucio | Llevas los zapatos todos [sucios].
+id | kotor | Sepatumu sudah [kotor] semua.
+
+@ vi | ồn | 장소
+ex | Ngoài đường [ồn] quá, đóng cửa lại đi.
+en | noisy | It's so [noisy] outside; shut the door.
+ko | 시끄럽다 | 밖이 너무 [시끄러우니] 문 닫아요.
+ja | うるさい | 外が[うるさい]のでドアを閉めてください。
+zh | 吵 | 外面太[吵]了，把门关上吧。
+es | ruidoso | Hay mucho [ruido] fuera, cierra la puerta.
+id | berisik | Di luar [berisik], tutup pintunya.
+
+@ vi | yên tĩnh | 장소
+ex | Tôi thích chỗ [yên tĩnh].
+en | quiet | I like [quiet] places.
+ko | 조용하다 | 저는 [조용한] 곳이 좋아요.
+ja | 静かだ | [静かな]場所が好きです。
+zh | 安静 | 我喜欢[安静]的地方。
+es | tranquilo, silencioso | Me gustan los sitios [tranquilos].
+id | tenang, sunyi | Saya suka tempat yang [tenang].
+
+@ vi | đông | 장소
+ex | Cuối tuần quán này [đông] lắm.
+en | crowded | This café gets very [crowded] on weekends.
+ko | 붐비다 | 주말엔 이 가게가 아주 [붐벼요].
+ja | 混んでいる | 週末、この店はとても[混みます]。
+zh | 人多，拥挤 | 周末这家店[人很多]。
+es | abarrotado | Este local se pone [hasta arriba] los fines de semana.
+id | ramai | Akhir pekan warung ini [ramai] sekali.

@@ -1,0 +1,224 @@
+@ vi | xin chào | 자주 쓰는 표현
+ex | [Xin chào], tôi tên là Minh.
+en | hello | [Hello], my name is Minh.
+ko | 안녕하세요 | [안녕하세요], 제 이름은 민이에요.
+ja | こんにちは | [こんにちは]、私はミンといいます。
+zh | 你好 | [你好]，我叫阿明。
+es | hola | [Hola], me llamo Minh.
+id | halo | [Halo], nama saya Minh.
+
+@ vi | cảm ơn | 자주 쓰는 표현
+ex | [Cảm ơn] bạn đã giúp tôi.
+en | thank you | [Thank you] for helping me.
+ko | 고맙다, 감사하다 | 도와줘서 [고마워요].
+ja | ありがとう | 手伝ってくれて[ありがとう]。
+zh | 谢谢 | [谢谢]你帮我。
+es | gracias | [Gracias] por ayudarme.
+id | terima kasih | [Terima kasih] sudah membantu saya.
+
+@ vi | xin lỗi | 자주 쓰는 표현
+ex | [Xin lỗi], tôi đến muộn.
+en | sorry | [Sorry] I'm late.
+ko | 미안하다, 죄송하다 | 늦어서 [죄송해요].
+ja | すみません | 遅れて[すみません]。
+zh | 对不起 | [对不起]，我来晚了。
+es | perdón | [Perdón] por llegar tarde.
+id | maaf | [Maaf], saya terlambat.
+
+@ vi | tạm biệt | 자주 쓰는 표현
+ex | [Tạm biệt], hẹn gặp lại!
+en | goodbye | [Goodbye], see you again!
+ko | 안녕히 가세요, 잘 가 | [잘 가요], 또 만나요!
+ja | さようなら | [さようなら]、また会いましょう！
+zh | 再见 | [再见]，下次见！
+es | adiós | ¡[Adiós], hasta la próxima!
+id | selamat tinggal | [Selamat tinggal], sampai jumpa lagi!
+
+@ vi | vâng | 자주 쓰는 표현
+ex | [Vâng], con hiểu rồi ạ.
+en | yes (polite) | [Yes], I understand.
+ko | 네 (공손한 대답) | [네], 알겠어요.
+ja | はい | [はい]、分かりました。
+zh | 好的，是 | [好的]，我明白了。
+es | sí | [Sí], ya entendí.
+id | ya, baik | [Baik], saya sudah mengerti.
+
+@ vi | không | 자주 쓰는 표현
+ex | Hôm nay tôi [không] đi làm.
+en | not | I'm [not] going to work today.
+ko | 안, 아니다 | 오늘은 [안] 출근해요.
+ja | 〜ない | 今日は仕事に行き[ません]。
+zh | 不 | 我今天[不]上班。
+es | no | Hoy [no] voy a trabajar.
+id | tidak | Hari ini saya [tidak] masuk kerja.
+
+@ vi | tôi | 사람
+ex | [Tôi] là người Hàn Quốc.
+en | I, me | [I] am Korean.
+ko | 나, 저 | [저]는 한국 사람이에요.
+ja | 私 | [私]は韓国人です。
+zh | 我 | [我]是韩国人。
+es | yo | [Yo] soy de Corea.
+id | saya | [Saya] orang Korea.
+
+@ vi | bạn | 사람
+ex | Cuối tuần này [bạn] làm gì?
+en | you | What are [you] doing this weekend?
+ko | 너, 당신 | [당신]은 이번 주말에 뭐 해요?
+ja | あなた | 今週末、[あなた]は何をしますか。
+zh | 你 | 这个周末[你]做什么？
+es | tú | ¿Qué haces [tú] este fin de semana?
+id | kamu | Akhir pekan ini [kamu] mau apa?
+
+@ vi | ăn | 음식
+ex | Chúng ta đi [ăn] phở nhé.
+en | to eat | Let's go [eat] some pho.
+ko | 먹다 | 우리 쌀국수 [먹으러] 가요.
+ja | 食べる | フォーを[食べ]に行きましょう。
+zh | 吃 | 我们去[吃]河粉吧。
+es | comer | Vamos a [comer] pho.
+id | makan | Ayo kita pergi [makan] pho.
+
+@ vi | uống | 음식
+ex | Anh muốn [uống] gì ạ?
+en | to drink | What would you like to [drink]?
+ko | 마시다 | 뭐 [마시]고 싶으세요?
+ja | 飲む | 何を[飲み]たいですか。
+zh | 喝 | 您想[喝]什么？
+es | beber | ¿Qué quiere [beber]?
+id | minum | Mau [minum] apa?
+
+@ vi | đi | 기본 동사·형용사
+ex | Sáng mai tôi [đi] Đà Nẵng.
+en | to go | I'm [going] to Da Nang tomorrow morning.
+ko | 가다 | 내일 아침에 다낭에 [가요].
+ja | 行く | 明日の朝、ダナンへ[行き]ます。
+zh | 去 | 我明天早上[去]岘港。
+es | ir | Mañana por la mañana [voy] a Da Nang.
+id | pergi | Besok pagi saya [pergi] ke Da Nang.
+
+@ vi | đến | 기본 동사·형용사
+ex | Mấy giờ bạn [đến] công ty?
+en | to arrive, to come | What time do you [get] to the office?
+ko | 도착하다, 오다 | 몇 시에 회사에 [도착해요]?
+ja | 着く、来る | 何時に会社に[着き]ますか。
+zh | 到 | 你几点[到]公司？
+es | llegar | ¿A qué hora [llegas] a la oficina?
+id | tiba, datang | Jam berapa kamu [tiba] di kantor?
+
+@ vi | về | 기본 동사·형용사
+ex | Tối nay tôi [về] nhà sớm.
+en | to go back, to return | I'm [going back] home early tonight.
+ko | 돌아가다, 돌아오다 | 오늘 저녁엔 집에 일찍 [가요].
+ja | 帰る | 今晩は早く家に[帰り]ます。
+zh | 回 | 我今晚早点[回]家。
+es | volver | Esta noche [vuelvo] a casa temprano.
+id | pulang | Malam ini saya [pulang] cepat.
+
+@ vi | làm | 회사·공부
+ex | Bố tôi [làm] ở ngân hàng.
+en | to work, to do | My dad [works] at a bank.
+ko | 일하다, 하다 | 우리 아버지는 은행에서 [일하세요].
+ja | 働く、する | 父は銀行で[働いて]います。
+zh | 工作，做 | 我爸爸在银行[工作]。
+es | trabajar, hacer | Mi padre [trabaja] en un banco.
+id | bekerja, membuat | Ayah saya [bekerja] di bank.
+
+@ vi | học | 회사·공부
+ex | Tôi đang [học] tiếng Việt.
+en | to study, to learn | I am [learning] Vietnamese.
+ko | 배우다, 공부하다 | 저는 베트남어를 [배우고] 있어요.
+ja | 学ぶ、勉強する | ベトナム語を[勉強して]います。
+zh | 学习 | 我在[学]越南语。
+es | estudiar, aprender | Estoy [aprendiendo] vietnamita.
+id | belajar | Saya sedang [belajar] bahasa Vietnam.
+
+@ vi | ngủ | 건강
+ex | Em bé đang [ngủ].
+en | to sleep | The baby is [sleeping].
+ko | 자다 | 아기가 [자고] 있어요.
+ja | 寝る | 赤ちゃんは[寝て]います。
+zh | 睡觉 | 宝宝正在[睡觉]。
+es | dormir | El bebé está [durmiendo].
+id | tidur | Bayinya sedang [tidur].
+
+@ vi | mua | 쇼핑·돈
+ex | Tôi muốn [mua] một cái áo.
+en | to buy | I want to [buy] a shirt.
+ko | 사다 | 옷을 한 벌 [사]고 싶어요.
+ja | 買う | 服を一着[買い]たいです。
+zh | 买 | 我想[买]一件衣服。
+es | comprar | Quiero [comprar] una camisa.
+id | membeli | Saya mau [membeli] sebuah baju.
+
+@ vi | bán | 쇼핑·돈
+ex | Cô ấy [bán] hoa ở chợ.
+en | to sell | She [sells] flowers at the market.
+ko | 팔다 | 그녀는 시장에서 꽃을 [팔아요].
+ja | 売る | 彼女は市場で花を[売って]います。
+zh | 卖 | 她在市场[卖]花。
+es | vender | Ella [vende] flores en el mercado.
+id | menjual | Dia [menjual] bunga di pasar.
+
+@ vi | tiền | 쇼핑·돈
+ex | Tôi quên mang [tiền] rồi.
+en | money | I forgot to bring [money].
+ko | 돈 | [돈]을 안 가져왔어요.
+ja | お金 | [お金]を持ってくるのを忘れました。
+zh | 钱 | 我忘了带[钱]。
+es | dinero | Se me olvidó traer [dinero].
+id | uang | Saya lupa bawa [uang].
+
+@ vi | nhà | 장소
+ex | [Nhà] tôi ở gần đây.
+en | house, home | My [house] is near here.
+ko | 집 | 우리 [집]은 이 근처예요.
+ja | 家 | 私の[家]はこの近くです。
+zh | 家 | 我[家]在这附近。
+es | casa | Mi [casa] está cerca de aquí.
+id | rumah | [Rumah] saya dekat sini.
+
+@ vi | nước | 음식
+ex | Cho tôi một cốc [nước].
+en | water | A glass of [water], please.
+ko | 물 | [물] 한 컵 주세요.
+ja | 水 | [お水]を一杯ください。
+zh | 水 | 请给我一杯[水]。
+es | agua | Un vaso de [agua], por favor.
+id | air | Tolong segelas [air].
+
+@ vi | cơm | 음식
+ex | Trưa nay tôi ăn [cơm] gà.
+en | cooked rice, meal | I'm having chicken [rice] for lunch.
+ko | 밥 | 점심에 닭고기 [덮밥]을 먹어요.
+ja | ご飯 | お昼は鶏[ご飯]を食べます。
+zh | 米饭 | 我中午吃鸡肉[饭]。
+es | arroz cocido | Hoy almuerzo [arroz] con pollo.
+id | nasi | Siang ini saya makan [nasi] ayam.
+
+@ vi | ngon | 음식
+ex | Món này [ngon] quá!
+en | delicious | This dish is so [delicious]!
+ko | 맛있다 | 이 음식 정말 [맛있어요]!
+ja | おいしい | この料理、すごく[おいしい]です！
+zh | 好吃 | 这道菜太[好吃]了！
+es | rico, delicioso | ¡Este plato está muy [rico]!
+id | enak | Masakan ini [enak] sekali!
+
+@ vi | đẹp | 기본 동사·형용사
+ex | Hôm nay trời [đẹp] thật.
+en | beautiful, nice | The weather is really [nice] today.
+ko | 예쁘다, 좋다(날씨) | 오늘 날씨 정말 [좋아요].
+ja | きれい、いい | 今日は本当に[いい]天気ですね。
+zh | 美，好看 | 今天天气真[好]。
+es | bonito | Hoy hace un día muy [bonito].
+id | indah, cantik | Cuaca hari ini [indah] sekali.
+
+@ vi | to | 기본 동사·형용사
+ex | Cái túi này [to] quá.
+en | big | This bag is too [big].
+ko | 크다 | 이 가방은 너무 [커요].
+ja | 大きい | このかばんは[大き]すぎます。
+zh | 大 | 这个包太[大]了。
+es | grande | Este bolso es muy [grande].
+id | besar | Tas ini terlalu [besar].

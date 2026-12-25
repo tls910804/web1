@@ -1,0 +1,224 @@
+@ ja | 映画 | 취미·일
+ex | 今夜、[映画]を見ます。
+en | movie | I'm watching a [movie] tonight.
+ko | 영화 | 오늘 밤에 [영화]를 봐요.
+zh | 电影 | 今晚我看[电影]。
+es | película | Esta noche voy a ver una [película].
+id | film | Malam ini saya menonton [film].
+vi | phim | Tối nay mình xem [phim].
+
+@ ja | プレゼント | 쇼핑·돈
+ex | 友だちに[プレゼント]を買いました。
+en | present, gift | I bought a [present] for my friend.
+ko | 선물 | 친구에게 줄 [선물]을 샀어요.
+zh | 礼物 | 我给朋友买了[礼物]。
+es | regalo | Le compré un [regalo] a mi amigo.
+id | hadiah | Saya membeli [hadiah] untuk teman.
+vi | quà | Mình mua [quà] tặng bạn.
+
+@ ja | 問題 | 회사·공부
+ex | 大きな[問題]が起きました。
+en | problem | A big [problem] came up.
+ko | 문제 | 큰 [문제]가 생겼어요.
+zh | 问题 | 出了个大[问题]。
+es | problema | Ha surgido un gran [problema].
+id | masalah | Ada [masalah] besar.
+vi | vấn đề | Có [vấn đề] lớn xảy ra rồi.
+
+@ ja | 答え | 회사·공부
+ex | その[答え]は合っています。
+en | answer | That [answer] is correct.
+ko | 대답, 답 | 그 [대답]은 맞아요.
+zh | 答案 | 那个[答案]是对的。
+es | respuesta | Esa [respuesta] es correcta.
+id | jawaban | [Jawaban] itu benar.
+vi | câu trả lời | [Câu trả lời] đó đúng rồi.
+
+@ ja | 質問 | 회사·공부
+ex | [質問]をしてもいいですか。
+en | question | May I ask a [question]?
+ko | 질문 | [질문]을 하나 해도 돼요?
+zh | 提问 | 我可以[提问]吗？
+es | pregunta | ¿Puedo hacer una [pregunta]?
+id | pertanyaan | Boleh saya ajukan [pertanyaan]?
+vi | câu hỏi | Mình hỏi một [câu] được không?
+
+@ ja | 考え | 감정·생각
+ex | いい[考え]ですね！
+en | idea, thought | That's a good [idea]!
+ko | 생각, 아이디어 | 좋은 [생각]이에요!
+zh | 主意 | 好[主意]！
+es | idea | ¡Qué buena [idea]!
+id | ide | [Ide] yang bagus!
+vi | ý kiến, ý tưởng | [Ý] hay đấy!
+
+@ ja | 話 | 일상·약속
+ex | おもしろい[話]を聞きました。
+en | story, talk | I heard a funny [story].
+ko | 이야기 | 재미있는 [이야기]를 들었어요.
+zh | 故事, 话 | 我听到了一件有趣的[事]。
+es | historia | Escuché una [historia] graciosa.
+id | cerita | Saya mendengar [cerita] yang menarik.
+vi | câu chuyện | Mình nghe được một [chuyện] thú vị.
+
+@ ja | 値段 | 쇼핑·돈
+ex | [値段]がとても高いです。
+en | price | The [price] is very high.
+ko | 가격 | [가격]이 너무 비싸요.
+zh | 价格 | [价格]太贵了。
+es | precio | El [precio] es muy alto.
+id | harga | [Harga]nya mahal sekali.
+vi | giá | [Giá] đắt quá.
+
+@ ja | 医者 | 사람
+ex | 私は[医者]に会わなければなりません。
+en | doctor | I have to see a [doctor].
+ko | 의사 | 저는 [의사]를 만나야 해요.
+zh | 医生 | 我得去看[医生]。
+es | médico | Tengo que ver a un [médico].
+id | dokter | Saya harus menemui [dokter].
+vi | bác sĩ | Mình phải đi gặp [bác sĩ].
+
+@ ja | 病院 | 건강
+ex | [病院]はどこですか。
+en | hospital | Where is the [hospital]?
+ko | 병원 | [병원]은 어디에 있어요?
+zh | 医院 | [医院]在哪里？
+es | hospital | ¿Dónde está el [hospital]?
+id | rumah sakit | [Rumah sakit] di mana?
+vi | bệnh viện | [Bệnh viện] ở đâu vậy?
+
+@ ja | パーティー | 일상·약속
+ex | 土曜日に[パーティー]があります。
+en | party | There's a [party] on Saturday.
+ko | 파티 | 토요일에 [파티]가 있어요.
+zh | 派对 | 周六有个[派对]。
+es | fiesta | El sábado hay una [fiesta].
+id | pesta | Hari Sabtu ada [pesta].
+vi | bữa tiệc | Thứ Bảy có [tiệc].
+
+@ ja | 旅行 | 여행·교통
+ex | 今度の[旅行]が楽しみです。
+en | trip, travel | I'm looking forward to this [trip].
+ko | 여행 | 이번 [여행]이 기대돼요.
+zh | 旅行 | 我很期待这次[旅行]。
+es | viaje | Tengo ganas de este [viaje].
+id | perjalanan | Saya menantikan [perjalanan] kali ini.
+vi | chuyến du lịch | Mình rất mong [chuyến đi] lần này.
+
+@ ja | かばん | 쇼핑·돈
+ex | 私の[かばん]は重いです。
+en | bag | My [bag] is heavy.
+ko | 가방 | 제 [가방]이 무거워요.
+zh | 包 | 我的[包]很重。
+es | bolso | Mi [bolso] pesa mucho.
+id | tas | [Tas] saya berat.
+vi | túi xách, cặp | [Túi] của mình nặng.
+
+@ ja | かぎ | 일상·약속
+ex | [かぎ]をどこに置きましたか。
+en | key | Where did you put the [key]?
+ko | 열쇠 | [열쇠]를 어디에 뒀어요?
+zh | 钥匙 | 你把[钥匙]放哪儿了？
+es | llave | ¿Dónde pusiste la [llave]?
+id | kunci | Di mana Anda menaruh [kunci]?
+vi | chìa khóa | Bạn để [chìa khóa] ở đâu?
+
+@ ja | 朝 | 시간·약속
+ex | 私は[朝]、コーヒーを飲みます。
+en | morning | I drink coffee in the [morning].
+ko | 아침 | 저는 [아침]에 커피를 마셔요.
+zh | 早上 | 我[早上]喝咖啡。
+es | mañana | Tomo café por la [mañana].
+id | pagi | Saya minum kopi di [pagi] hari.
+vi | buổi sáng | [Buổi sáng] mình uống cà phê.
+
+@ ja | ほしい | 자주 쓰는 표현
+ex | 新しい携帯が[ほしい]です。
+en | to want | I [want] a new phone.
+ko | 원하다, 갖고 싶다 | 저는 새 휴대폰을 [원해요].
+zh | 想要 | 我[想要]一部新手机。
+es | querer (tener) | [Quiero] un móvil nuevo.
+id | ingin | Saya [ingin] ponsel baru.
+vi | muốn có | Mình [muốn có] điện thoại mới.
+
+@ ja | 必要 | 자주 쓰는 표현
+ex | 私は助けが[必要]です。
+en | necessary, to need | I [need] help.
+ko | 필요하다 | 저는 도움이 [필요해요].
+zh | 需要 | 我[需要]帮助。
+es | necesario | Me [hace falta] ayuda.
+id | perlu | Saya [perlu] bantuan.
+vi | cần | Mình [cần] giúp đỡ.
+
+@ ja | 買う | 쇼핑·돈
+ex | パンを[買い]たいです。
+en | to buy | I want to [buy] some bread.
+ko | 사다 | 빵을 [사고] 싶어요.
+zh | 买 | 我想[买]面包。
+es | comprar | Quiero [comprar] pan.
+id | membeli | Saya ingin [membeli] roti.
+vi | mua | Mình muốn [mua] bánh mì.
+
+@ ja | 売る | 쇼핑·돈
+ex | 彼は中古車を[売って]います。
+en | to sell | He [sells] used cars.
+ko | 팔다 | 그는 중고차를 [팔아요].
+zh | 卖 | 他[卖]二手车。
+es | vender | Él [vende] coches usados.
+id | menjual | Dia [menjual] mobil bekas.
+vi | bán | Anh ấy [bán] xe cũ.
+
+@ ja | 食べる | 기본 동사·형용사
+ex | 私たちは一緒に昼ご飯を[食べ]ます。
+en | to eat | We [eat] lunch together.
+ko | 먹다 | 우리는 같이 점심을 [먹어요].
+zh | 吃 | 我们一起[吃]午饭。
+es | comer | [Comemos] juntos.
+id | makan | Kami [makan] siang bersama.
+vi | ăn | Bọn mình cùng [ăn] trưa.
+
+@ ja | 飲む | 기본 동사·형용사
+ex | 私は毎日水を[飲み]ます。
+en | to drink | I [drink] water every day.
+ko | 마시다 | 저는 매일 물을 [마셔요].
+zh | 喝 | 我每天[喝]水。
+es | beber | [Bebo] agua todos los días.
+id | minum | Saya [minum] air setiap hari.
+vi | uống | Ngày nào mình cũng [uống] nước.
+
+@ ja | 寝る | 기본 동사·형용사
+ex | 私は十一時に[寝]ます。
+en | to sleep, go to bed | I [go to bed] at eleven.
+ko | 자다 | 저는 열한 시에 [자요].
+zh | 睡觉 | 我十一点[睡觉]。
+es | acostarse | Me [acuesto] a las once.
+id | tidur | Saya [tidur] jam sebelas.
+vi | ngủ | Mình [đi ngủ] lúc mười một giờ.
+
+@ ja | 働く | 회사·공부
+ex | 彼女は銀行で[働い]ています。
+en | to work | She [works] at a bank.
+ko | 일하다 | 그녀는 은행에서 [일해요].
+zh | 上班 | 她在银行[上班]。
+es | trabajar | Ella [trabaja] en un banco.
+id | bekerja | Dia [bekerja] di bank.
+vi | làm việc | Chị ấy [làm việc] ở ngân hàng.
+
+@ ja | 勉強する | 회사·공부
+ex | 私は毎日英語を[勉強]します。
+en | to study | I [study] English every day.
+ko | 공부하다 | 저는 매일 영어를 [공부해요].
+zh | 学习 | 我每天[学习]英语。
+es | estudiar | [Estudio] inglés todos los días.
+id | belajar | Saya [belajar] bahasa Inggris setiap hari.
+vi | học | Ngày nào mình cũng [học] tiếng Anh.
+
+@ ja | 教える | 회사·공부
+ex | 彼は学生に英語を[教え]ています。
+en | to teach | He [teaches] students English.
+ko | 가르치다 | 그는 학생들에게 영어를 [가르쳐요].
+zh | 教 | 他[教]学生英语。
+es | enseñar | Él [enseña] inglés a los estudiantes.
+id | mengajar | Dia [mengajar] bahasa Inggris kepada murid.
+vi | dạy | Anh ấy [dạy] tiếng Anh cho học sinh.

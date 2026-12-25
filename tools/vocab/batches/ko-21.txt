@@ -1,0 +1,224 @@
+@ ko-topik2 | 늘다 | 기본 동사·형용사
+ex | 연습하니까 실력이 [늘었어요].
+en | to improve (skills) | With practice, my skills have [improved].
+ja | 伸びる、上達する | 練習したら実力が[伸びました]。
+zh | 提高 | 经过练习，水平[提高]了。
+es | mejorar | Con la práctica he [mejorado].
+id | meningkat | Karena latihan, kemampuan saya [meningkat].
+vi | tiến bộ | Luyện tập nên trình độ đã [tiến bộ].
+
+@ ko-topik2 | 줄다 | 기본 동사·형용사
+ex | 손님이 많이 [줄었어요].
+en | to decrease | The number of customers has [dropped] a lot.
+ja | 減る | お客さんがだいぶ[減りました]。
+zh | 减少 | 客人[减少]了很多。
+es | disminuir | Los clientes han [disminuido] mucho.
+id | berkurang | Pelanggan banyak [berkurang].
+vi | giảm đi | Khách [giảm] đi nhiều.
+
+@ ko-topik2 | 늘리다 | 기본 동사·형용사
+ex | 운동 시간을 [늘렸어요].
+en | to increase (something) | I [increased] my workout time.
+ja | 増やす | 運動の時間を[増やしました]。
+zh | 增加 | 我[增加]了运动时间。
+es | aumentar (algo) | He [aumentado] el tiempo de ejercicio.
+id | menambah | Saya [menambah] waktu olahraga.
+vi | tăng thêm | Mình đã [tăng] thời gian tập.
+
+@ ko-topik2 | 줄이다 | 기본 동사·형용사
+ex | 커피를 좀 [줄이고] 있어요.
+en | to reduce, cut down | I'm [cutting down] on coffee.
+ja | 減らす | コーヒーを少し[減らして]います。
+zh | 减少，削减 | 我在[减少]喝咖啡。
+es | reducir | Estoy [reduciendo] el café.
+id | mengurangi | Saya sedang [mengurangi] kopi.
+vi | cắt giảm | Mình đang [cắt giảm] cà phê.
+
+@ ko-topik2 | 바뀌다 | 기본 동사·형용사
+ex | 전화번호가 [바뀌었어요].
+en | to change, be changed | My phone number has [changed].
+ja | 変わる | 電話番号が[変わりました]。
+zh | 变了，更换 | 我的电话号码[换]了。
+es | cambiar (algo solo) | Mi número ha [cambiado].
+id | berubah | Nomor telepon saya [berubah].
+vi | bị thay đổi | Số điện thoại mình [đổi] rồi.
+
+@ ko-topik2 | 변하다 | 기본 동사·형용사
+ex | 그 사람은 많이 [변했어요].
+en | to change, turn different | That person has [changed] a lot.
+ja | 変化する | あの人はずいぶん[変化しました]。
+zh | 变化 | 那个人[变]了很多。
+es | transformarse | Esa persona se ha [transformado] mucho.
+id | berubah (sifat) | Orang itu sudah banyak [berubah].
+vi | đổi khác | Người đó [đổi khác] nhiều.
+
+@ ko-topik2 | 정하다 | 기본 동사·형용사
+ex | 여행 날짜를 [정했어요].
+en | to decide, set | We [set] the travel date.
+ja | 決める | 旅行の日を[決めました]。
+zh | 定下 | 旅行日期[定]了。
+es | fijar | Ya hemos [fijado] la fecha del viaje.
+id | menentukan | Kami sudah [menentukan] tanggal liburan.
+vi | định ra | Tụi mình đã [định] ngày đi.
+
+@ ko-topik2 | 준비하다 | 기본 동사·형용사
+ex | 저녁을 [준비할게요].
+en | to prepare | I'll [prepare] dinner.
+ja | 準備する | 夕食を[準備します]。
+zh | 预备，做准备 | 我来[准备]晚饭。
+es | preparar | Voy a [preparar] la cena.
+id | menyiapkan | Saya akan [siapkan] makan malam.
+vi | chuẩn bị | Mình sẽ [chuẩn bị] bữa tối.
+
+@ ko-topik2 | 참석하다 | 기본 동사·형용사
+ex | 회의에 꼭 [참석하세요].
+en | to attend | Be sure to [attend] the meeting.
+ja | 出席する | 会議に必ず[出席してください]。
+zh | 出席 | 请务必[出席]会议。
+es | asistir | No dejes de [asistir] a la reunión.
+id | menghadiri | Pastikan [menghadiri] rapat.
+vi | tham dự | Nhớ [tham dự] cuộc họp.
+
+@ ko-topik2 | 신청하다 | 기본 동사·형용사
+ex | 장학금을 [신청했어요].
+en | to apply for | I [applied for] a scholarship.
+ja | 申し込む | 奨学金を[申し込みました]。
+zh | 申请 | 我[申请]了奖学金。
+es | solicitar | He [solicitado] una beca.
+id | mengajukan | Saya sudah [mengajukan] beasiswa.
+vi | đăng ký xin | Mình đã [đăng ký xin] học bổng.
+
+@ ko-topik2 | 확인하다 | 기본 동사·형용사
+ex | 메일을 [확인해] 주세요.
+en | to check, confirm | Please [check] your email.
+ja | 確認する | メールを[確認して]ください。
+zh | 确认，查看 | 请[查看]邮件。
+es | comprobar | Por favor, [compruebe] su correo.
+id | memeriksa | Tolong [periksa] emailnya.
+vi | kiểm tra, xác nhận | Vui lòng [kiểm tra] thư.
+
+@ ko-topik2 | 거절하다 | 기본 동사·형용사
+ex | 부탁을 [거절하기] 어려워요.
+en | to refuse, turn down | It's hard to [turn down] a favor.
+ja | 断る | 頼みを[断る]のは難しいです。
+zh | 拒绝 | 很难[拒绝]别人的请求。
+es | rechazar | Cuesta [rechazar] un favor.
+id | menolak | Susah [menolak] permintaan tolong.
+vi | từ chối | Khó mà [từ chối] lời nhờ.
+
+@ ko-topik2 | 부탁하다 | 기본 동사·형용사
+ex | 친구에게 짐을 [부탁했어요].
+en | to ask a favor, entrust | I [asked] a friend to watch my bags.
+ja | 頼む | 友達に荷物を[頼みました]。
+zh | 拜托，托付 | 我把行李[托]给朋友了。
+es | encargar, pedir un favor | Le [encargué] el equipaje a un amigo.
+id | minta tolong | Saya [minta tolong] teman menjaga barang.
+vi | nhờ vả | Mình [nhờ] bạn trông hành lý.
+
+@ ko-topik2 | 추천하다 | 기본 동사·형용사
+ex | 이 책을 [추천해요].
+en | to recommend | I [recommend] this book.
+ja | 勧める | この本を[おすすめします]。
+zh | 推荐 | 我[推荐]这本书。
+es | recomendar | Te [recomiendo] este libro.
+id | merekomendasikan | Saya [merekomendasikan] buku ini.
+vi | gợi ý, đề xuất | Mình [gợi ý] đọc cuốn này.
+
+@ ko-topik2 | 소개하다 | 기본 동사·형용사
+ex | 제 친구를 [소개할게요].
+en | to introduce | Let me [introduce] my friend.
+ja | 紹介する | 私の友達を[紹介します]。
+zh | 介绍 | 我来[介绍]一下我朋友。
+es | presentar | Os [presento] a mi amigo.
+id | memperkenalkan | Saya [perkenalkan] teman saya.
+vi | giới thiệu (làm quen) | Để mình [giới thiệu] bạn mình.
+
+@ ko-topik2 | 비교하다 | 기본 동사·형용사
+ex | 가격을 [비교해] 보세요.
+en | to compare | Try [comparing] the prices.
+ja | 比べる | 値段を[比べて]みてください。
+zh | 比较 | [比较]一下价格吧。
+es | comparar | [Compara] los precios.
+id | membandingkan | Coba [bandingkan] harganya.
+vi | so sánh | Hãy thử [so sánh] giá.
+
+@ ko-topik2 | 이해하다 | 기본 동사·형용사
+ex | 이제 [이해했어요].
+en | to understand | Now I [understand].
+ja | 理解する | やっと[理解しました]。
+zh | 理解，明白 | 我现在[明白]了。
+es | entender | Ahora lo [entiendo].
+id | memahami | Sekarang saya [memahami].
+vi | hiểu | Giờ mình [hiểu] rồi.
+
+@ ko-topik2 | 후회하다 | 감정·생각
+ex | 그때 일을 [후회해요].
+en | to regret | I [regret] what happened then.
+ja | 後悔する | あの時のことを[後悔しています]。
+zh | 后悔 | 我很[后悔]那时的事。
+es | arrepentirse | Me [arrepiento] de aquello.
+id | menyesali | Saya [menyesali] kejadian waktu itu.
+vi | hối hận | Mình [hối hận] chuyện lúc đó.
+
+@ ko-topik2 | 포기하다 | 감정·생각
+ex | 끝까지 [포기하지] 마세요.
+en | to give up | Don't [give up] until the end.
+ja | あきらめる | 最後まで[あきらめないで]ください。
+zh | 放弃 | 坚持到底，别[放弃]。
+es | rendirse | No te [rindas] hasta el final.
+id | menyerah | Jangan [menyerah] sampai akhir.
+vi | bỏ cuộc | Đừng [bỏ cuộc] đến phút cuối.
+
+@ ko-topik2 | 극복하다 | 감정·생각
+ex | 어려움을 함께 [극복했어요].
+en | to overcome | We [overcame] the hardship together.
+ja | 乗り越える | 困難を一緒に[乗り越えました]。
+zh | 克服 | 我们一起[克服]了困难。
+es | superar | Juntos [superamos] las dificultades.
+id | mengatasi | Kami [mengatasi] kesulitan bersama.
+vi | vượt qua | Chúng mình cùng [vượt qua] khó khăn.
+
+@ ko-topik2 | 적응하다 | 기본 동사·형용사
+ex | 새 학교에 잘 [적응했어요].
+en | to adapt | I've [adapted] well to the new school.
+ja | 適応する、なじむ | 新しい学校にすっかり[なじみました]。
+zh | 适应 | 我很好地[适应]了新学校。
+es | adaptarse | Me he [adaptado] bien a la nueva escuela.
+id | beradaptasi | Saya sudah [beradaptasi] di sekolah baru.
+vi | thích nghi | Mình đã [thích nghi] tốt với trường mới.
+
+@ ko-topik2 | 익숙하다 | 기본 동사·형용사
+ex | 이 길은 저한테 [익숙해요].
+en | to be familiar | This road is [familiar] to me.
+ja | 慣れている | この道は[慣れています]。
+zh | 熟悉 | 这条路我很[熟]。
+es | resultar familiar | Este camino me es [familiar].
+id | akrab, terbiasa | Saya sudah [terbiasa] dengan jalan ini.
+vi | quen thuộc | Con đường này [quen] với mình.
+
+@ ko-topik2 | 서투르다 | 기본 동사·형용사
+ex | 아직 운전이 [서툴러요].
+en | to be clumsy, unskilled | I'm still [not good] at driving.
+ja | 下手だ、不慣れだ | まだ運転が[下手です]。
+zh | 不熟练 | 我开车还[不熟练]。
+es | ser torpe | Todavía soy [torpe] conduciendo.
+id | belum mahir | Saya masih [belum mahir] menyetir.
+vi | còn vụng | Mình lái xe còn [vụng].
+
+@ ko-topik2 | 훌륭하다 | 기본 동사·형용사
+ex | 오늘 발표는 [훌륭했어요].
+en | to be excellent | Today's presentation was [excellent].
+ja | 立派だ、素晴らしい | 今日の発表は[素晴らしかったです]。
+zh | 出色 | 今天的发表很[出色]。
+es | excelente | La exposición de hoy ha sido [excelente].
+id | luar biasa | Presentasi hari ini [luar biasa].
+vi | xuất sắc | Bài thuyết trình hôm nay [xuất sắc].
+
+@ ko-topik2 | 대단하다 | 기본 동사·형용사
+ex | 혼자 해냈다니 정말 [대단해요].
+en | to be amazing, impressive | It's [amazing] you did it alone.
+ja | すごい | 一人でやったなんて本当に[すごいです]。
+zh | 了不起 | 你一个人做到的，真[了不起]。
+es | impresionante | Es [impresionante] que lo hicieras solo.
+id | hebat | [Hebat] sekali kamu bisa sendiri.
+vi | giỏi thật, đáng nể | Tự làm được thì [đáng nể] thật.

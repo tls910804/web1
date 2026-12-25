@@ -1,0 +1,224 @@
+@ ko-topik1 | 선물 | 일상·약속
+ex | 친구 [선물]을 골랐어요.
+en | gift, present | I picked a [present] for my friend.
+ja | プレゼント | 友達の[プレゼント]を選びました。
+zh | 礼物 | 我给朋友挑了[礼物]。
+es | regalo | Elegí un [regalo] para mi amigo.
+id | hadiah | Saya memilih [hadiah] untuk teman.
+vi | quà | Mình đã chọn [quà] cho bạn.
+
+@ ko-topik1 | 초대 | 일상·약속
+ex | [초대]해 줘서 고마워요.
+en | invitation | Thanks for the [invitation].
+ja | 招待 | [招待]してくれてありがとう。
+zh | 邀请 | 谢谢你[邀请]我。
+es | invitación | Gracias por la [invitación].
+id | undangan | Terima kasih atas [undangan]nya.
+vi | lời mời | Cảm ơn đã [mời] mình.
+
+@ ko-topik1 | 방학 | 회사·공부
+ex | [방학]에 고향에 갈 거예요.
+en | school vacation | I'll go to my hometown during [vacation].
+ja | （学校の）休み | [休み]に故郷に帰ります。
+zh | 寒暑假 | [假期]我要回老家。
+es | vacaciones escolares | En [vacaciones] iré a mi pueblo.
+id | liburan sekolah | [Liburan] nanti saya pulang kampung.
+vi | kỳ nghỉ học | [Nghỉ hè] mình sẽ về quê.
+
+@ ko-topik1 | 수업 | 회사·공부
+ex | [수업]은 아홉 시에 시작해요.
+en | class, lesson | [Class] starts at nine.
+ja | 授業 | [授業]は9時に始まります。
+zh | 课 | 九点开始[上课]。
+es | clase | La [clase] empieza a las nueve.
+id | pelajaran, kelas | [Kelas] mulai jam sembilan.
+vi | buổi học | [Buổi học] bắt đầu lúc chín giờ.
+
+@ ko-topik1 | 질문 | 회사·공부
+ex | [질문]이 있으면 말해 주세요.
+en | question | If you have a [question], tell me.
+ja | 質問 | [質問]があれば言ってください。
+zh | 问题，提问 | 有[问题]请说。
+es | pregunta | Si tienes alguna [pregunta], dímela.
+id | pertanyaan | Kalau ada [pertanyaan], bilang saja.
+vi | câu hỏi | Có [câu hỏi] thì cứ nói nhé.
+
+@ ko-topik1 | 대답 | 회사·공부
+ex | 선생님이 [대답]을 기다리세요.
+en | answer, reply | The teacher is waiting for an [answer].
+ja | 返事、答え | 先生が[返事]を待っています。
+zh | 回答 | 老师在等[回答]。
+es | respuesta | El profesor espera una [respuesta].
+id | jawaban | Guru menunggu [jawaban].
+vi | câu trả lời | Thầy đang đợi [câu trả lời].
+
+@ ko-topik1 | 단어 | 회사·공부
+ex | 하루에 [단어] 열 개를 외워요.
+en | word | I memorize ten [words] a day.
+ja | 単語 | 一日に[単語]を10個覚えます。
+zh | 单词 | 我一天背十个[单词]。
+es | palabra | Memorizo diez [palabras] al día.
+id | kata | Saya menghafal sepuluh [kata] sehari.
+vi | từ vựng | Mỗi ngày mình học mười [từ].
+
+@ ko-topik1 | 문장 | 회사·공부
+ex | 이 [문장]은 조금 어려워요.
+en | sentence | This [sentence] is a bit hard.
+ja | 文 | この[文]は少し難しいです。
+zh | 句子 | 这个[句子]有点难。
+es | oración, frase | Esta [frase] es un poco difícil.
+id | kalimat | [Kalimat] ini agak sulit.
+vi | câu | [Câu] này hơi khó.
+
+@ ko-topik1 | 연습 | 회사·공부
+ex | 발음 [연습]을 더 해야 해요.
+en | practice | I need more pronunciation [practice].
+ja | 練習 | 発音の[練習]をもっとしないと。
+zh | 练习 | 我还得多[练习]发音。
+es | práctica | Necesito más [práctica] de pronunciación.
+id | latihan | Saya perlu lebih banyak [latihan] ucapan.
+vi | luyện tập | Mình cần [luyện] phát âm thêm.
+
+@ ko-topik1 | 연필 | 회사·공부
+ex | [연필] 좀 빌려 주세요.
+en | pencil | Can I borrow a [pencil]?
+ja | 鉛筆 | [鉛筆]を貸してください。
+zh | 铅笔 | 请借我一下[铅笔]。
+es | lápiz | Préstame un [lápiz], por favor.
+id | pensil | Boleh pinjam [pensil]?
+vi | bút chì | Cho mình mượn [bút chì] với.
+
+@ ko-topik1 | 공책 | 회사·공부
+ex | [공책]에 단어를 적었어요.
+en | notebook | I wrote the words in my [notebook].
+ja | ノート | [ノート]に単語を書きました。
+zh | 笔记本，本子 | 我把单词写在[本子]上。
+es | cuaderno | Apunté las palabras en el [cuaderno].
+id | buku tulis | Saya catat katanya di [buku tulis].
+vi | vở | Mình chép từ vào [vở].
+
+@ ko-topik1 | 컴퓨터 | 회사·공부
+ex | [컴퓨터]가 갑자기 꺼졌어요.
+en | computer | The [computer] suddenly shut off.
+ja | パソコン | [パソコン]が急に消えました。
+zh | 电脑 | [电脑]突然关机了。
+es | ordenador | El [ordenador] se apagó de repente.
+id | komputer | [Komputer]nya tiba-tiba mati.
+vi | máy tính | [Máy tính] tự nhiên tắt.
+
+@ ko-topik1 | 전화번호 | 일상·약속
+ex | [전화번호]를 알려 주세요.
+en | phone number | Please tell me your [phone number].
+ja | 電話番号 | [電話番号]を教えてください。
+zh | 电话号码 | 请告诉我你的[电话号码]。
+es | número de teléfono | Dame tu [número de teléfono].
+id | nomor telepon | Tolong beri tahu [nomor telepon]nya.
+vi | số điện thoại | Cho mình xin [số điện thoại].
+
+@ ko-topik1 | 주소 | 일상·약속
+ex | [주소]를 여기에 써 주세요.
+en | address | Please write your [address] here.
+ja | 住所 | ここに[住所]を書いてください。
+zh | 地址 | 请把[地址]写在这儿。
+es | dirección | Escriba aquí su [dirección].
+id | alamat | Tolong tulis [alamat] di sini.
+vi | địa chỉ | Vui lòng ghi [địa chỉ] vào đây.
+
+@ ko-topik1 | 직업 | 회사·공부
+ex | [직업]이 뭐예요?
+en | job, occupation | What's your [job]?
+ja | 職業 | ご[職業]は何ですか。
+zh | 职业 | 你的[职业]是什么？
+es | profesión | ¿Cuál es tu [profesión]?
+id | pekerjaan | Apa [pekerjaan] Anda?
+vi | nghề nghiệp | Bạn làm [nghề] gì?
+
+@ ko-topik1 | 취미 | 취미·일
+ex | 제 [취미]는 등산이에요.
+en | hobby | My [hobby] is hiking.
+ja | 趣味 | 私の[趣味]は登山です。
+zh | 爱好 | 我的[爱好]是爬山。
+es | afición | Mi [afición] es el senderismo.
+id | hobi | [Hobi] saya mendaki gunung.
+vi | sở thích | [Sở thích] của mình là leo núi.
+
+@ ko-topik1 | 노래 | 취미·일
+ex | 이 [노래]를 자주 들어요.
+en | song | I often listen to this [song].
+ja | 歌 | この[歌]をよく聞きます。
+zh | 歌 | 我经常听这首[歌]。
+es | canción | Escucho mucho esta [canción].
+id | lagu | Saya sering dengar [lagu] ini.
+vi | bài hát | Mình hay nghe [bài hát] này.
+
+@ ko-topik1 | 그림 | 취미·일
+ex | 벽에 [그림]이 있어요.
+en | picture, painting | There's a [painting] on the wall.
+ja | 絵 | 壁に[絵]があります。
+zh | 画 | 墙上有一幅[画]。
+es | cuadro, dibujo | Hay un [cuadro] en la pared.
+id | lukisan, gambar | Ada [lukisan] di dinding.
+vi | bức tranh | Trên tường có [bức tranh].
+
+@ ko-topik1 | 축구 | 취미·일
+ex | 주말마다 [축구]를 해요.
+en | soccer | I play [soccer] every weekend.
+ja | サッカー | 毎週末[サッカー]をします。
+zh | 足球 | 我每个周末踢[足球]。
+es | fútbol | Juego al [fútbol] todos los fines de semana.
+id | sepak bola | Tiap akhir pekan saya main [sepak bola].
+vi | bóng đá | Cuối tuần nào mình cũng đá [bóng].
+
+@ ko-topik1 | 수영 | 취미·일
+ex | [수영]을 배우고 싶어요.
+en | swimming | I want to learn [swimming].
+ja | 水泳 | [水泳]を習いたいです。
+zh | 游泳 | 我想学[游泳]。
+es | natación | Quiero aprender [natación].
+id | renang | Saya ingin belajar [renang].
+vi | bơi lội | Mình muốn học [bơi].
+
+@ ko-topik1 | 등산 | 취미·일
+ex | 가을에는 [등산]이 좋아요.
+en | hiking | [Hiking] is great in autumn.
+ja | 登山 | 秋は[登山]がいいです。
+zh | 爬山 | 秋天[爬山]很好。
+es | senderismo | En otoño el [senderismo] es genial.
+id | mendaki gunung | Musim gugur enak untuk [mendaki].
+vi | leo núi | Mùa thu đi [leo núi] thích lắm.
+
+@ ko-topik1 | 산책 | 취미·일
+ex | 저녁 먹고 [산책]할까요?
+en | a walk, stroll | Shall we take a [walk] after dinner?
+ja | 散歩 | 夕食の後で[散歩]しましょうか。
+zh | 散步 | 晚饭后去[散步]好吗？
+es | paseo | ¿Damos un [paseo] después de cenar?
+id | jalan santai | Habis makan malam [jalan-jalan] yuk?
+vi | đi dạo | Ăn tối xong đi [dạo] không?
+
+@ ko-topik1 | 텔레비전 | 취미·일
+ex | 밤에는 [텔레비전]을 안 봐요.
+en | television | I don't watch [TV] at night.
+ja | テレビ | 夜は[テレビ]を見ません。
+zh | 电视 | 我晚上不看[电视]。
+es | televisión | No veo la [televisión] por la noche.
+id | televisi | Saya tidak nonton [TV] malam hari.
+vi | tivi | Buổi tối mình không xem [tivi].
+
+@ ko-topik1 | 드라마 | 취미·일
+ex | 요즘 재미있는 [드라마]가 있어요?
+en | TV drama, series | Is there a good [series] these days?
+ja | ドラマ | 最近面白い[ドラマ]はありますか。
+zh | 电视剧 | 最近有好看的[电视剧]吗？
+es | serie | ¿Hay alguna [serie] buena últimamente?
+id | drama, serial | Ada [drama] seru akhir-akhir ini?
+vi | phim truyền hình | Dạo này có [phim bộ] nào hay không?
+
+@ ko-topik1 | 게임 | 취미·일
+ex | [게임]을 너무 오래 하지 마세요.
+en | game | Don't play [games] too long.
+ja | ゲーム | [ゲーム]を長くしすぎないでください。
+zh | 游戏 | 别玩[游戏]太久。
+es | juego | No juegues a los [videojuegos] tanto rato.
+id | gim | Jangan main [gim] terlalu lama.
+vi | trò chơi | Đừng chơi [game] lâu quá.

@@ -1,0 +1,224 @@
+@ id-bipa | nasi | 음식
+ex | Orang Indonesia sering makan [nasi].
+en | cooked rice | Indonesians often eat [rice].
+ko | 밥 | 인도네시아 사람들은 [밥]을 자주 먹어요.
+ja | ご飯 | インドネシアの人はよく[ご飯]を食べます。
+zh | 米饭 | 印尼人常吃[米饭]。
+es | arroz cocido | Los indonesios comen [arroz] a menudo.
+vi | cơm | Người Indonesia hay ăn [cơm].
+
+@ id-bipa | ayam | 음식
+ex | Saya memesan [ayam] goreng.
+en | chicken | I ordered fried [chicken].
+ko | 닭, 닭고기 | [닭]튀김을 주문했어요.
+ja | 鶏肉 | フライド[チキン]を注文しました。
+zh | 鸡肉 | 我点了炸[鸡]。
+es | pollo | Pedí [pollo] frito.
+vi | gà | Mình gọi [gà] rán.
+
+@ id-bipa | ikan | 음식
+ex | [Ikan] bakar di sini enak.
+en | fish | The grilled [fish] here is tasty.
+ko | 생선, 물고기 | 여기 [생선]구이가 맛있어요.
+ja | 魚 | ここの焼き[魚]はおいしいです。
+zh | 鱼 | 这里的烤[鱼]很好吃。
+es | pescado | El [pescado] a la brasa de aquí está rico.
+vi | cá | [Cá] nướng ở đây ngon.
+
+@ id-bipa | daging | 음식
+ex | Dia tidak makan [daging].
+en | meat | He doesn't eat [meat].
+ko | 고기 | 그 사람은 [고기]를 안 먹어요.
+ja | 肉 | 彼は[肉]を食べません。
+zh | 肉 | 他不吃[肉]。
+es | carne | Él no come [carne].
+vi | thịt | Anh ấy không ăn [thịt].
+
+@ id-bipa | telur | 음식
+ex | Saya makan [telur] untuk sarapan.
+en | egg | I eat [eggs] for breakfast.
+ko | 달걀 | 아침으로 [달걀]을 먹어요.
+ja | 卵 | 朝ご飯に[卵]を食べます。
+zh | 鸡蛋 | 我早饭吃[鸡蛋]。
+es | huevo | Desayuno [huevos].
+vi | trứng | Mình ăn [trứng] vào bữa sáng.
+
+@ id-bipa | sayur | 음식
+ex | Anak itu tidak suka [sayur].
+en | vegetable | That child doesn't like [vegetables].
+ko | 채소 | 그 아이는 [채소]를 안 좋아해요.
+ja | 野菜 | あの子は[野菜]が好きではありません。
+zh | 蔬菜 | 那个孩子不喜欢吃[蔬菜]。
+es | verdura | A ese niño no le gusta la [verdura].
+vi | rau | Đứa bé đó không thích ăn [rau].
+
+@ id-bipa | buah | 음식
+ex | Ibu membeli [buah] segar.
+en | fruit | Mom bought fresh [fruit].
+ko | 과일 | 어머니가 신선한 [과일]을 사셨어요.
+ja | 果物 | 母は新鮮な[果物]を買いました。
+zh | 水果 | 妈妈买了新鲜[水果]。
+es | fruta | Mamá compró [fruta] fresca.
+vi | trái cây | Mẹ mua [trái cây] tươi.
+
+@ id-bipa | pisang | 음식
+ex | [Pisang] ini sudah matang.
+en | banana | This [banana] is ripe.
+ko | 바나나 | 이 [바나나]는 잘 익었어요.
+ja | バナナ | この[バナナ]はもう熟しています。
+zh | 香蕉 | 这根[香蕉]熟了。
+es | plátano | Este [plátano] ya está maduro.
+vi | chuối | Quả [chuối] này chín rồi.
+
+@ id-bipa | jeruk | 음식
+ex | Tolong satu gelas es [jeruk].
+en | orange | One iced [orange] drink, please.
+ko | 오렌지, 귤 | 아이스 [오렌지] 주스 한 잔 주세요.
+ja | オレンジ, みかん | アイス[オレンジ]ジュースを一杯ください。
+zh | 橙子, 橘子 | 请给我一杯冰[橙]汁。
+es | naranja | Un zumo de [naranja] con hielo, por favor.
+vi | cam | Cho mình một ly nước [cam] đá.
+
+@ id-bipa | gula | 음식
+ex | Kopi saya tanpa [gula], ya.
+en | sugar | No [sugar] in my coffee, please.
+ko | 설탕 | 제 커피는 [설탕] 빼 주세요.
+ja | 砂糖 | コーヒーは[砂糖]なしでお願いします。
+zh | 糖 | 我的咖啡不加[糖]。
+es | azúcar | Mi café sin [azúcar], por favor.
+vi | đường | Cà phê của mình không [đường] nhé.
+
+@ id-bipa | garam | 음식
+ex | Sup ini kurang [garam].
+en | salt | This soup needs more [salt].
+ko | 소금 | 이 국은 [소금]이 덜 들어갔어요.
+ja | 塩 | このスープは[塩]が足りません。
+zh | 盐 | 这汤[盐]放少了。
+es | sal | A esta sopa le falta [sal].
+vi | muối | Canh này thiếu [muối].
+
+@ id-bipa | susu | 음식
+ex | Adik minum [susu] sebelum tidur.
+en | milk | My little brother drinks [milk] before bed.
+ko | 우유 | 동생은 자기 전에 [우유]를 마셔요.
+ja | 牛乳 | 弟は寝る前に[牛乳]を飲みます。
+zh | 牛奶 | 弟弟睡前喝[牛奶]。
+es | leche | Mi hermanito toma [leche] antes de dormir.
+vi | sữa | Em mình uống [sữa] trước khi ngủ.
+
+@ id-bipa | kopi | 음식
+ex | Mau minum [kopi] atau jus?
+en | coffee | Would you like [coffee] or juice?
+ko | 커피 | [커피] 드실래요, 주스 드실래요?
+ja | コーヒー | [コーヒー]とジュース、どちらがいいですか。
+zh | 咖啡 | 你想喝[咖啡]还是果汁？
+es | café | ¿Quieres [café] o zumo?
+vi | cà phê | Bạn uống [cà phê] hay nước ép?
+
+@ id-bipa | teh | 음식
+ex | [Teh] ini masih panas.
+en | tea | This [tea] is still hot.
+ko | 차 (마시는) | 이 [차]는 아직 뜨거워요.
+ja | お茶 | この[お茶]はまだ熱いです。
+zh | 茶 | 这[茶]还很烫。
+es | té | Este [té] todavía está caliente.
+vi | trà | [Trà] này còn nóng.
+
+@ id-bipa | sarapan | 음식
+ex | Saya belum [sarapan].
+en | have breakfast | I haven't [had breakfast] yet.
+ko | 아침을 먹다 | 아직 [아침을 안 먹었어요].
+ja | 朝食をとる | まだ[朝ご飯を食べて]いません。
+zh | 吃早饭 | 我还没[吃早饭]。
+es | desayunar | Todavía no he [desayunado].
+vi | ăn sáng | Mình chưa [ăn sáng].
+
+@ id-bipa | lapar | 감정·생각
+ex | Saya sudah [lapar].
+en | hungry | I'm [hungry] already.
+ko | 배고프다 | 벌써 [배고파요].
+ja | お腹がすく | もう[お腹がすきました]。
+zh | 饿 | 我已经[饿]了。
+es | tener hambre | Ya tengo [hambre].
+vi | đói | Mình [đói] rồi.
+
+@ id-bipa | haus | 감정·생각
+ex | Setelah berlari, saya [haus].
+en | thirsty | I'm [thirsty] after running.
+ko | 목마르다 | 뛰고 났더니 [목말라요].
+ja | 喉が渇く | 走った後で[喉が渇きました]。
+zh | 渴 | 跑完步我很[渴]。
+es | tener sed | Después de correr tengo [sed].
+vi | khát | Chạy xong mình [khát].
+
+@ id-bipa | kenyang | 감정·생각
+ex | Terima kasih, saya sudah [kenyang].
+en | full (stomach) | Thank you, I'm [full].
+ko | 배부르다 | 고마워요, 이제 [배불러요].
+ja | お腹いっぱいだ | ありがとう、もう[お腹いっぱいです]。
+zh | 饱 | 谢谢，我[饱]了。
+es | estar lleno | Gracias, ya estoy [lleno].
+vi | no | Cảm ơn, mình [no] rồi.
+
+@ id-bipa | enak | 음식
+ex | Masakan ibu paling [enak].
+en | delicious | Mom's cooking is the most [delicious].
+ko | 맛있다 | 엄마 음식이 제일 [맛있어요].
+ja | おいしい | 母の料理が一番[おいしいです]。
+zh | 好吃 | 妈妈做的菜最[好吃]。
+es | rico | La comida de mamá es la más [rica].
+vi | ngon | Món mẹ nấu là [ngon] nhất.
+
+@ id-bipa | pedas | 음식
+ex | Sambal ini terlalu [pedas].
+en | spicy | This chili sauce is too [spicy].
+ko | 맵다 | 이 고추 양념은 너무 [매워요].
+ja | 辛い | このサンバルは[辛]すぎます。
+zh | 辣 | 这个辣椒酱太[辣]了。
+es | picante | Esta salsa de chile pica demasiado, es muy [picante].
+vi | cay | Tương ớt này [cay] quá.
+
+@ id-bipa | manis | 음식
+ex | Kue ini tidak terlalu [manis].
+en | sweet | This cake isn't too [sweet].
+ko | 달다 | 이 케이크는 별로 안 [달아요].
+ja | 甘い | このケーキはあまり[甘く]ないです。
+zh | 甜 | 这个蛋糕不太[甜]。
+es | dulce | Este pastel no es muy [dulce].
+vi | ngọt | Bánh này không [ngọt] lắm.
+
+@ id-bipa | asin | 음식
+ex | Ikan ini agak [asin].
+en | salty | This fish is a bit [salty].
+ko | 짜다 | 이 생선은 좀 [짜요].
+ja | しょっぱい | この魚は少し[しょっぱいです]。
+zh | 咸 | 这鱼有点[咸]。
+es | salado | Este pescado está un poco [salado].
+vi | mặn | Cá này hơi [mặn].
+
+@ id-bipa | piring | 음식
+ex | Tolong ambilkan [piring] bersih.
+en | plate | Please bring me a clean [plate].
+ko | 접시 | 깨끗한 [접시] 좀 가져다주세요.
+ja | お皿 | きれいな[お皿]を取ってください。
+zh | 盘子 | 请拿个干净[盘子]给我。
+es | plato | Tráigame un [plato] limpio, por favor.
+vi | cái đĩa | Lấy giúp mình cái [đĩa] sạch.
+
+@ id-bipa | sendok | 음식
+ex | [Sendok] saya jatuh.
+en | spoon | I dropped my [spoon].
+ko | 숟가락 | [숟가락]을 떨어뜨렸어요.
+ja | スプーン | [スプーン]を落としました。
+zh | 勺子 | 我的[勺子]掉了。
+es | cuchara | Se me cayó la [cuchara].
+vi | cái thìa | [Thìa] của mình bị rơi.
+
+@ id-bipa | gelas | 음식
+ex | [Gelas] itu kosong.
+en | glass (cup) | That [glass] is empty.
+ko | 잔, 컵 | 그 [컵]은 비었어요.
+ja | コップ | その[コップ]は空です。
+zh | 杯子 | 那个[杯子]是空的。
+es | vaso | Ese [vaso] está vacío.
+vi | cái ly | Cái [ly] đó trống.

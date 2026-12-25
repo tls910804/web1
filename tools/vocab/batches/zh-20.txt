@@ -1,0 +1,224 @@
+@ zh-hsk3 | 认为 | 감정·생각
+ex | 我[认为]你说得对。
+en | to consider, believe | I [believe] you're right.
+ko | ~라고 생각하다, 보다 | 저는 당신 말이 맞다고 [봐요].
+ja | ～と考える | あなたの言う通りだと[考えます]。
+es | opinar, considerar | [Opino] que tienes razón.
+id | berpendapat | Saya [berpendapat] kamu benar.
+vi | cho rằng | Mình [cho rằng] bạn nói đúng.
+
+@ zh-hsk3 | 认真 | 회사·공부
+ex | 他上课听得很[认真]。
+en | serious, attentive | He listens very [attentively] in class.
+ko | 진지하다, 성실하다 | 그는 수업을 아주 [열심히] 들어요.
+ja | 真面目, 真剣 | 彼は授業を[真剣に]聞きます。
+es | serio, atento | Escucha muy [atento] en clase.
+id | serius, sungguh-sungguh | Dia menyimak pelajaran dengan [serius].
+vi | nghiêm túc | Cậu ấy nghe giảng rất [chăm chú].
+
+@ zh-hsk3 | 如果 | 자주 쓰는 표현
+ex | [如果]下雨，我们就不去了。
+en | if | [If] it rains, we won't go.
+ko | 만약 ~하면 | [만약] 비가 오면 안 가요.
+ja | もし | [もし]雨なら行きません。
+es | si (condición) | [Si] llueve, no vamos.
+id | kalau | [Kalau] hujan, kita tidak jadi pergi.
+vi | nếu | [Nếu] trời mưa thì mình không đi.
+
+@ zh-hsk3 | 伞 | 날씨·건강
+ex | 我忘了带[伞]。
+en | umbrella | I forgot my [umbrella].
+ko | 우산 | [우산]을 안 가져왔어요.
+ja | 傘 | [傘]を忘れました。
+es | paraguas | Se me ha olvidado el [paraguas].
+id | payung | Saya lupa bawa [payung].
+vi | cái ô | Mình quên mang [ô].
+
+@ zh-hsk3 | 上网 | 취미·일
+ex | 他每天晚上[上网]看新闻。
+en | to go online | He [goes online] to read the news every night.
+ko | 인터넷을 하다 | 그는 저녁마다 [인터넷으로] 뉴스를 봐요.
+ja | ネットをする | 彼は毎晩[ネットで]ニュースを見ます。
+es | conectarse a internet | Cada noche [navega] para leer las noticias.
+id | berselancar internet | Tiap malam dia [internetan] baca berita.
+vi | lên mạng | Tối nào anh ấy cũng [lên mạng] đọc tin.
+
+@ zh-hsk3 | 生气 | 감정·생각
+ex | 别[生气]了，是我不好。
+en | to be angry | Don't be [angry], it was my fault.
+ko | 화내다 | [화내지] 마요. 제가 잘못했어요.
+ja | 怒る | [怒らないで]、私が悪かったです。
+es | enfadarse | No [te enfades], ha sido culpa mía.
+id | marah | Jangan [marah], saya yang salah.
+vi | tức giận | Đừng [giận] nữa, là lỗi của mình.
+
+@ zh-hsk3 | 世界 | 장소
+ex | 我想去看看外面的[世界]。
+en | world | I want to see the [world] out there.
+ko | 세계, 세상 | 바깥 [세상]을 보러 가고 싶어요.
+ja | 世界 | 外の[世界]を見てみたいです。
+es | mundo | Quiero ver el [mundo] de ahí fuera.
+id | dunia | Saya ingin melihat [dunia] luar.
+vi | thế giới | Mình muốn đi ngắm [thế giới] ngoài kia.
+
+@ zh-hsk3 | 瘦 | 건강
+ex | 你比以前[瘦]了很多。
+en | thin, to lose weight | You're much [thinner] than before.
+ko | 마르다, 살 빠지다 | 전보다 많이 [말랐어요].
+ja | 痩せる | 前よりずいぶん[痩せ]ましたね。
+es | delgado, adelgazar | Has [adelgazado] mucho.
+id | kurus | Kamu jauh lebih [kurus] dari dulu.
+vi | gầy | Bạn [gầy] đi nhiều so với trước.
+
+@ zh-hsk3 | 叔叔 | 사람
+ex | [叔叔]送给我一个足球。
+en | uncle | My [uncle] gave me a soccer ball.
+ko | 삼촌, 아저씨 | [삼촌]이 축구공을 선물해 줬어요.
+ja | おじさん | [おじさん]がサッカーボールをくれました。
+es | tío | Mi [tío] me regaló un balón.
+id | paman, om | [Paman] memberi saya bola.
+vi | chú | [Chú] tặng mình một quả bóng.
+
+@ zh-hsk3 | 舒服 | 건강
+ex | 今天我有点不[舒服]。
+en | comfortable, well | I don't feel very [well] today.
+ko | 편안하다 | 오늘은 몸이 별로 [편안하지] 않아요.
+ja | 気分がいい, 快適 | 今日はあまり[気分がよく]ないです。
+es | a gusto, cómodo | Hoy no me siento muy [a gusto].
+id | nyaman, enak badan | Hari ini saya kurang [enak badan].
+vi | thoải mái, dễ chịu | Hôm nay mình không được [thoải mái] lắm.
+
+@ zh-hsk3 | 数学 | 회사·공부
+ex | 我最怕考[数学]。
+en | math | I dread [math] exams most.
+ko | 수학 | [수학] 시험이 제일 겁나요.
+ja | 数学 | [数学]の試験が一番怖いです。
+es | matemáticas | Lo que más temo es el examen de [matemáticas].
+id | matematika | Saya paling takut ujian [matematika].
+vi | môn toán | Mình sợ nhất là thi [toán].
+
+@ zh-hsk3 | 刷牙 | 일상·약속
+ex | 睡觉前要[刷牙]。
+en | to brush one's teeth | [Brush your teeth] before bed.
+ko | 양치하다 | 자기 전에 [양치해야] 해요.
+ja | 歯を磨く | 寝る前に[歯を磨き]ます。
+es | cepillarse los dientes | Hay que [cepillarse los dientes] antes de dormir.
+id | sikat gigi | Sebelum tidur harus [sikat gigi].
+vi | đánh răng | Trước khi ngủ phải [đánh răng].
+
+@ zh-hsk3 | 司机 | 사람
+ex | [司机]，请在这儿停一下。
+en | driver | [Driver], please stop here.
+ko | 기사, 운전사 | [기사님], 여기서 세워 주세요.
+ja | 運転手 | [運転手さん]、ここで止めてください。
+es | conductor | [Conductor], pare aquí, por favor.
+id | sopir | [Pak sopir], tolong berhenti di sini.
+vi | tài xế | [Bác tài] ơi, dừng ở đây giúp cháu.
+
+@ zh-hsk3 | 太阳 | 날씨·건강
+ex | [太阳]出来了，天气真好。
+en | sun | The [sun] is out, lovely weather.
+ko | 해, 태양 | [해]가 났어요. 날씨 정말 좋네요.
+ja | 太陽 | [太陽]が出て、いい天気です。
+es | sol | Ha salido el [sol], qué buen día.
+id | matahari | [Matahari] sudah muncul, cuacanya cerah.
+vi | mặt trời | [Mặt trời] lên rồi, trời đẹp quá.
+
+@ zh-hsk3 | 特别 | 자주 쓰는 표현
+ex | 我[特别]喜欢这个城市。
+en | especially | I [especially] love this city.
+ko | 특히, 유난히 | 저는 이 도시가 [특히] 좋아요.
+ja | 特に | この町が[特に]好きです。
+es | especialmente | Me gusta [especialmente] esta ciudad.
+id | khususnya, sangat | Saya [sangat] suka kota ini.
+vi | đặc biệt | Mình [đặc biệt] thích thành phố này.
+
+@ zh-hsk3 | 疼 | 건강
+ex | 我从早上开始头[疼]。
+en | to ache, hurt | My head has [hurt] since morning.
+ko | 아프다 | 아침부터 머리가 [아파요].
+ja | 痛い | 朝から頭が[痛いです]。
+es | doler | Me [duele] la cabeza desde esta mañana.
+id | nyeri, sakit | Kepala saya [sakit] sejak pagi.
+vi | đau | Mình [đau] đầu từ sáng.
+
+@ zh-hsk3 | 提高 | 회사·공부
+ex | 怎么才能[提高]汉语水平？
+en | to improve, raise | How can I [improve] my Chinese?
+ko | 높이다, 향상시키다 | 어떻게 해야 중국어 실력을 [높일] 수 있을까요?
+ja | 高める, 向上させる | どうすれば中国語力を[上げ]られますか。
+es | mejorar | ¿Cómo puedo [mejorar] mi chino?
+id | meningkatkan | Bagaimana cara [meningkatkan] bahasa Mandarin?
+vi | nâng cao | Làm sao để [nâng cao] trình tiếng Trung?
+
+@ zh-hsk3 | 甜 | 음식
+ex | 这个西瓜真[甜]。
+en | sweet | This watermelon is really [sweet].
+ko | 달다 | 이 수박 정말 [달아요].
+ja | 甘い | このスイカは本当に[甘いです]。
+es | dulce | Esta sandía está muy [dulce].
+id | manis | Semangka ini [manis] sekali.
+vi | ngọt | Quả dưa này [ngọt] thật.
+
+@ zh-hsk3 | 同事 | 회사·공부
+ex | 中午我和[同事]一起吃饭。
+en | coworker | I have lunch with my [coworkers].
+ko | 동료 | 점심은 [동료]들과 같이 먹어요.
+ja | 同僚 | 昼は[同僚]と一緒に食べます。
+es | compañero de trabajo | Como con un [compañero del trabajo].
+id | rekan kerja | Siang saya makan bersama [rekan kerja].
+vi | đồng nghiệp | Buổi trưa mình ăn cùng [đồng nghiệp].
+
+@ zh-hsk3 | 同意 | 감정·생각
+ex | 爸爸不[同意]我一个人去。
+en | to agree | Dad doesn't [agree] to me going alone.
+ko | 동의하다, 허락하다 | 아빠는 저 혼자 가는 걸 [허락하지] 않아요.
+ja | 賛成する | 父は私が一人で行くことに[賛成し]ません。
+es | estar de acuerdo | Mi padre no [está de acuerdo] en que vaya solo.
+id | setuju | Ayah tidak [setuju] saya pergi sendiri.
+vi | đồng ý | Bố không [đồng ý] cho mình đi một mình.
+
+@ zh-hsk3 | 头发 | 사람
+ex | 我想去剪[头发]。
+en | hair | I want to get my [hair] cut.
+ko | 머리카락 | [머리카락]을 자르러 가고 싶어요.
+ja | 髪の毛 | [髪]を切りに行きたいです。
+es | pelo | Quiero ir a cortarme el [pelo].
+id | rambut | Saya ingin potong [rambut].
+vi | tóc | Mình muốn đi cắt [tóc].
+
+@ zh-hsk3 | 突然 | 시간·약속
+ex | 刚出门就[突然]下雨了。
+en | suddenly | It [suddenly] rained right as I left.
+ko | 갑자기 | 나가자마자 [갑자기] 비가 왔어요.
+ja | 突然 | 出かけたとたん[突然]雨が降りました。
+es | de repente | Nada más salir, [de repente] llovió.
+id | tiba-tiba | Baru keluar, [tiba-tiba] hujan.
+vi | đột nhiên | Vừa ra khỏi nhà thì [đột nhiên] mưa.
+
+@ zh-hsk3 | 图书馆 | 장소
+ex | [图书馆]里不能大声说话。
+en | library | No loud talking in the [library].
+ko | 도서관 | [도서관]에서는 큰 소리로 말하면 안 돼요.
+ja | 図書館 | [図書館]では大声で話せません。
+es | biblioteca | En la [biblioteca] no se puede hablar alto.
+id | perpustakaan | Di [perpustakaan] tidak boleh bicara keras.
+vi | thư viện | Trong [thư viện] không được nói to.
+
+@ zh-hsk3 | 完成 | 회사·공부
+ex | 今天的工作终于[完成]了。
+en | to complete | Today's work is finally [done].
+ko | 완성하다, 끝마치다 | 오늘 일을 드디어 [끝마쳤어요].
+ja | 完成させる, 仕上げる | 今日の仕事をやっと[仕上げ]ました。
+es | completar | Por fin he [completado] el trabajo de hoy.
+id | merampungkan | Pekerjaan hari ini akhirnya [rampung].
+vi | hoàn thành | Cuối cùng việc hôm nay cũng [hoàn thành].
+
+@ zh-hsk3 | 习惯 | 일상·약속
+ex | 我已经[习惯]这里的生活了。
+en | to be used to | I'm [used to] life here now.
+ko | 익숙해지다, 습관 | 이제 여기 생활에 [익숙해졌어요].
+ja | 慣れる | もうここの生活に[慣れ]ました。
+es | acostumbrarse | Ya me he [acostumbrado] a vivir aquí.
+id | terbiasa | Saya sudah [terbiasa] hidup di sini.
+vi | quen với | Mình đã [quen] cuộc sống ở đây.

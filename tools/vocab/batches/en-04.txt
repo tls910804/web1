@@ -1,0 +1,224 @@
+@ en | interview | 회사·공부
+ex | The [interview] went well.
+ko | 면접 | [면접]은 잘 봤어요.
+ja | 面接 | [面接]はうまくいきました。
+zh | 面试 | [面试]很顺利。
+es | entrevista | La [entrevista] salió bien.
+id | wawancara | [Wawancaranya] berjalan lancar.
+vi | phỏng vấn | [Phỏng vấn] suôn sẻ.
+
+@ en | salary | 회사·공부
+ex | The [salary] is paid on the 25th.
+ko | 월급 | [월급]은 25일에 들어와요.
+ja | 給料 | [給料]は25日に支払われます。
+zh | 工资 | [工资]25号发。
+es | sueldo, salario | El [sueldo] se paga el día 25.
+id | gaji | [Gaji] dibayar tanggal 25.
+vi | lương | [Lương] về ngày 25.
+
+@ en | promotion | 회사·공부
+ex | She got a [promotion].
+ko | 승진 | 그녀는 [승진]했어요.
+ja | 昇進 | 彼女は[昇進]しました。
+zh | 晋升, 升职 | 她[升职]了。
+es | ascenso | Ella consiguió un [ascenso].
+id | kenaikan jabatan | Dia mendapat [kenaikan jabatan].
+vi | thăng chức | Cô ấy được [thăng chức].
+
+@ en | quit | 회사·공부
+ex | He [quit] his job last month.
+ko | 그만두다 | 그는 지난달에 일을 [그만뒀어요].
+ja | 辞める | 彼は先月仕事を[辞めました]。
+zh | 辞职, 辞掉 | 他上个月[辞掉]了工作。
+es | dejar (el trabajo) | Él [dejó] su trabajo el mes pasado.
+id | berhenti | Dia [berhenti] kerja bulan lalu.
+vi | nghỉ việc | Tháng trước anh ấy đã [nghỉ] việc.
+
+@ en | hire | 회사·공부
+ex | They want to [hire] more people.
+ko | 고용하다 | 사람을 더 [뽑으려고] 해요.
+ja | 雇う | もっと人を[雇いたい]そうです。
+zh | 雇用, 招聘 | 他们想再[招]一些人。
+es | contratar | Quieren [contratar] a más gente.
+id | mempekerjakan | Mereka ingin [mempekerjakan] lebih banyak orang.
+vi | tuyển dụng | Chúng tôi định [tuyển] thêm người.
+
+@ en | overtime | 회사·공부
+ex | I worked [overtime] again.
+ko | 야근 | 또 [야근]했어요.
+ja | 残業 | また[残業]しました。
+zh | 加班 | 我又[加班]了。
+es | horas extra | Volví a hacer [horas extra].
+id | lembur | Saya [lembur] lagi.
+vi | làm thêm giờ | Mình lại [tăng ca].
+
+@ en | vacation | 여행·교통
+ex | I'm on [vacation] next week.
+ko | 휴가 | 다음 주에 [휴가]예요.
+ja | 休暇 | 来週は[休暇]です。
+zh | 休假 | 我下周[休假]。
+es | vacaciones | La semana que viene estoy de [vacaciones].
+id | liburan, cuti | Minggu depan saya [cuti].
+vi | kỳ nghỉ | Tuần sau mình [nghỉ phép].
+
+@ en | symptom | 건강
+ex | What [symptoms] do you have?
+ko | 증상 | 어떤 [증상]이 있나요?
+ja | 症状 | どんな[症状]がありますか。
+zh | 症状 | 你有什么[症状]？
+es | síntoma | ¿Qué [síntomas] tiene?
+id | gejala | [Gejala] apa yang Anda alami?
+vi | triệu chứng | Bạn có [triệu chứng] gì?
+
+@ en | headache | 건강
+ex | I have a bad [headache].
+ko | 두통 | [두통]이 심해요.
+ja | 頭痛 | ひどい[頭痛]がします。
+zh | 头痛 | 我[头痛]得厉害。
+es | dolor de cabeza | Tengo un fuerte [dolor de cabeza].
+id | sakit kepala | Saya [sakit kepala] parah.
+vi | đau đầu | Mình [đau đầu] lắm.
+
+@ en | fever | 건강
+ex | The baby has a [fever].
+ko | 열 | 아기가 [열]이 나요.
+ja | 熱 | 赤ちゃんに[熱]があります。
+zh | 发烧 | 宝宝[发烧]了。
+es | fiebre | El bebé tiene [fiebre].
+id | demam | Bayinya [demam].
+vi | sốt | Em bé bị [sốt].
+
+@ en | prescription | 건강
+ex | Do I need a [prescription]?
+ko | 처방전 | [처방전]이 필요한가요?
+ja | 処方箋 | [処方箋]は必要ですか。
+zh | 处方 | 需要[处方]吗？
+es | receta médica | ¿Necesito [receta]?
+id | resep dokter | Apakah perlu [resep dokter]?
+vi | đơn thuốc | Có cần [đơn thuốc] không?
+
+@ en | exercise | 건강
+ex | I [exercise] three times a week.
+ko | 운동하다 | 일주일에 세 번 [운동]해요.
+ja | 運動する | 週に3回[運動して]います。
+zh | 锻炼 | 我每周[锻炼]三次。
+es | hacer ejercicio | [Hago ejercicio] tres veces por semana.
+id | berolahraga | Saya [berolahraga] tiga kali seminggu.
+vi | tập thể dục | Mình [tập] ba lần một tuần.
+
+@ en | recover | 건강
+ex | It took a week to [recover].
+ko | 회복하다 | [회복]하는 데 일주일 걸렸어요.
+ja | 回復する | [回復する]のに1週間かかりました。
+zh | 恢复, 康复 | 花了一周才[康复]。
+es | recuperarse | Tardé una semana en [recuperarme].
+id | pulih | Butuh seminggu untuk [pulih].
+vi | hồi phục | Mất một tuần mới [hồi phục].
+
+@ en | weather | 여행·교통
+ex | How's the [weather] today?
+ko | 날씨 | 오늘 [날씨] 어때요?
+ja | 天気 | 今日の[天気]はどうですか。
+zh | 天气 | 今天[天气]怎么样？
+es | tiempo, clima | ¿Qué [tiempo] hace hoy?
+id | cuaca | Bagaimana [cuaca] hari ini?
+vi | thời tiết | Hôm nay [thời tiết] thế nào?
+
+@ en | forecast | 여행·교통
+ex | The [forecast] says rain.
+ko | 일기예보 | [예보]에 비가 온대요.
+ja | 天気予報 | [天気予報]では雨だそうです。
+zh | 天气预报 | [天气预报]说有雨。
+es | pronóstico | El [pronóstico] dice que va a llover.
+id | prakiraan cuaca | [Prakiraan cuaca] bilang akan hujan.
+vi | dự báo thời tiết | [Dự báo] nói có mưa.
+
+@ en | umbrella | 여행·교통
+ex | Take an [umbrella] with you.
+ko | 우산 | [우산] 챙겨 가세요.
+ja | 傘 | [傘]を持っていってください。
+zh | 雨伞 | 带上[雨伞]。
+es | paraguas | Llévate un [paraguas].
+id | payung | Bawa [payung].
+vi | ô, dù | Nhớ mang [ô] theo.
+
+@ en | invite | 일상·약속
+ex | Thanks for [inviting] me.
+ko | 초대하다 | [초대]해 줘서 고마워요.
+ja | 招待する | [招待して]くれてありがとう。
+zh | 邀请 | 谢谢你[邀请]我。
+es | invitar | Gracias por [invitarme].
+id | mengundang | Terima kasih sudah [mengundang] saya.
+vi | mời | Cảm ơn đã [mời] mình.
+
+@ en | celebrate | 일상·약속
+ex | Let's [celebrate] your birthday.
+ko | 축하하다 | 우리 당신 생일을 [축하]해요.
+ja | 祝う | あなたの誕生日を[祝い]ましょう。
+zh | 庆祝 | 我们来[庆祝]你的生日吧。
+es | celebrar | [Celebremos] tu cumpleaños.
+id | merayakan | Ayo kita [rayakan] ulang tahunmu.
+vi | ăn mừng | Mình [mừng] sinh nhật bạn nhé.
+
+@ en | gift | 일상·약속
+ex | I bought a [gift] for her.
+ko | 선물 | 그녀에게 줄 [선물]을 샀어요.
+ja | プレゼント | 彼女に[プレゼント]を買いました。
+zh | 礼物 | 我给她买了一份[礼物]。
+es | regalo | Le compré un [regalo].
+id | hadiah | Saya membeli [hadiah] untuknya.
+vi | quà | Mình mua [quà] cho cô ấy.
+
+@ en | hang out | 자주 쓰는 표현
+ex | Do you want to [hang out] tonight?
+ko | 어울려 놀다 | 오늘 밤에 [어울려 놀]래요?
+ja | 遊ぶ, 一緒に過ごす | 今夜[遊び]ませんか。
+zh | 一起玩 | 今晚想[一起玩]吗？
+es | pasar el rato | ¿Quieres [pasar el rato] esta noche?
+id | nongkrong | Mau [nongkrong] malam ini?
+vi | đi chơi | Tối nay [đi chơi] không?
+
+@ en | give up | 자주 쓰는 표현
+ex | Don't [give up] yet.
+ko | 포기하다 | 아직 [포기]하지 마세요.
+ja | あきらめる | まだ[あきらめ]ないで。
+zh | 放弃 | 先别[放弃]。
+es | rendirse | No [te rindas] todavía.
+id | menyerah | Jangan [menyerah] dulu.
+vi | bỏ cuộc | Đừng [bỏ cuộc] vội.
+
+@ en | figure out | 자주 쓰는 표현
+ex | I can't [figure out] this problem.
+ko | 알아내다, 풀다 | 이 문제를 못 [풀겠어요].
+ja | 理解して解く | この問題が[解け]ません。
+zh | 弄明白 | 这个问题我[弄不明白]。
+es | averiguar, resolver | No consigo [resolver] este problema.
+id | mencari tahu | Saya tidak bisa [memecahkan] masalah ini.
+vi | tìm ra cách | Mình không [giải] ra bài này.
+
+@ en | run out of | 자주 쓰는 표현
+ex | We [ran out of] milk.
+ko | 다 떨어지다 | 우유가 다 [떨어졌어요].
+ja | 切らす, 使い切る | 牛乳を[切らして]しまいました。
+zh | 用完 | 我们的牛奶[喝完]了。
+es | quedarse sin | [Nos quedamos sin] leche.
+id | kehabisan | Kami [kehabisan] susu.
+vi | hết sạch | Nhà [hết] sữa rồi.
+
+@ en | look forward to | 자주 쓰는 표현
+ex | I [look forward to] seeing you.
+ko | 기대하다 | 만나 뵙기를 [기대]해요.
+ja | 楽しみにする | お会いできるのを[楽しみにして]います。
+zh | 盼望 | 我[盼望]见到你。
+es | esperar con ilusión | [Espero con ilusión] verte.
+id | menantikan | Saya [menantikan] bertemu denganmu.
+vi | mong chờ | Tôi rất [mong] được gặp.
+
+@ en | by the way | 자주 쓰는 표현
+ex | [By the way], are you free tonight?
+ko | 그런데, 참 | [그런데] 오늘 밤에 시간 있어요?
+ja | ところで | [ところで]、今夜は空いていますか。
+zh | 对了, 顺便问一下 | [对了]，你今晚有空吗？
+es | por cierto | [Por cierto], ¿estás libre esta noche?
+id | ngomong-ngomong | [Ngomong-ngomong], kamu senggang malam ini?
+vi | nhân tiện, à mà | [À mà] tối nay bạn rảnh không?

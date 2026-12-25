@@ -1,0 +1,224 @@
+@ zh | 鸡肉 | 음식
+ex | [鸡肉]做得很嫩。
+en | chicken (meat) | The [chicken] is very tender.
+ko | 닭고기 | [닭고기]가 아주 부드러워요.
+ja | 鶏肉 | [鶏肉]がとてもやわらかいです。
+es | pollo | El [pollo] está muy tierno.
+id | daging ayam | [Daging ayamnya] empuk sekali.
+vi | thịt gà | [Thịt gà] làm mềm lắm.
+
+@ zh | 虾 | 음식
+ex | 我对[虾]过敏。
+en | shrimp | I'm allergic to [shrimp].
+ko | 새우 | 저는 [새우] 알레르기가 있어요.
+ja | えび | 私は[えび]アレルギーです。
+es | gamba | Soy alérgico a las [gambas].
+id | udang | Saya alergi [udang].
+vi | con tôm | Mình bị dị ứng [tôm].
+
+@ zh | 酱油 | 음식
+ex | 饺子蘸[酱油]很好吃。
+en | soy sauce | Dumplings are great dipped in [soy sauce].
+ko | 간장 | 만두는 [간장]에 찍어 먹으면 맛있어요.
+ja | 醤油 | 餃子は[醤油]をつけるとおいしいです。
+es | salsa de soja | Las empanadillas con [salsa de soja] están muy ricas.
+id | kecap | Pangsit dicocol [kecap] enak.
+vi | xì dầu | Sủi cảo chấm [xì dầu] ngon lắm.
+
+@ zh | 醋 | 음식
+ex | 面里要不要加点[醋]？
+en | vinegar | Want some [vinegar] in your noodles?
+ko | 식초 | 국수에 [식초] 좀 넣을까요?
+ja | 酢 | 麺に[お酢]を入れますか。
+es | vinagre | ¿Les pongo [vinagre] a los fideos?
+id | cuka | Mau tambah [cuka] di mi?
+vi | giấm | Có thêm ít [giấm] vào mì không?
+
+@ zh | 油 | 음식
+ex | 做这个菜要少放[油]。
+en | oil | Use less [oil] for this dish.
+ko | 기름 | 이 요리는 [기름]을 적게 넣어야 해요.
+ja | 油 | この料理は[油]を控えめにします。
+es | aceite | A este plato hay que ponerle poco [aceite].
+id | minyak | Masakan ini pakai sedikit [minyak].
+vi | dầu ăn | Món này cho ít [dầu] thôi.
+
+@ zh | 冰淇淋 | 음식
+ex | 天这么热，吃个[冰淇淋]吧。
+en | ice cream | It's so hot, let's have [ice cream].
+ko | 아이스크림 | 더운데 [아이스크림] 먹어요.
+ja | アイスクリーム | 暑いから[アイス]を食べましょう。
+es | helado | Con este calor, tomemos un [helado].
+id | es krim | Panas begini, makan [es krim] yuk.
+vi | kem | Trời nóng thế này, ăn [kem] đi.
+
+@ zh | 巧克力 | 음식
+ex | 他送了我一盒[巧克力]。
+en | chocolate | He gave me a box of [chocolates].
+ko | 초콜릿 | 그가 [초콜릿] 한 상자를 줬어요.
+ja | チョコレート | 彼は[チョコ]を一箱くれました。
+es | chocolate | Me regaló una caja de [bombones de chocolate].
+id | cokelat | Dia memberi saya sekotak [cokelat].
+vi | sô-cô-la | Anh ấy tặng mình một hộp [sô-cô-la].
+
+@ zh | 零食 | 음식
+ex | 晚上别吃太多[零食]。
+en | snack | Don't eat too many [snacks] at night.
+ko | 간식, 군것질거리 | 밤에 [간식]을 너무 많이 먹지 마요.
+ja | お菓子, おやつ | 夜に[お菓子]を食べすぎないでください。
+es | chucherías, aperitivo | No comas tantas [chucherías] por la noche.
+id | camilan | Malam jangan kebanyakan makan [camilan].
+vi | đồ ăn vặt | Tối đừng ăn nhiều [đồ ăn vặt].
+
+@ zh | 矿泉水 | 음식
+ex | 请给我一瓶[矿泉水]。
+en | mineral water | A bottle of [mineral water], please.
+ko | 생수 | [생수] 한 병 주세요.
+ja | ミネラルウォーター | [ミネラルウォーター]を一本ください。
+es | agua mineral | Una botella de [agua mineral], por favor.
+id | air mineral | Minta sebotol [air mineral].
+vi | nước khoáng | Cho mình một chai [nước khoáng].
+
+@ zh | 可乐 | 음식
+ex | 我想要一杯冰[可乐]。
+en | cola | I'd like an iced [cola].
+ko | 콜라 | 얼음 넣은 [콜라] 한 잔 주세요.
+ja | コーラ | 冷たい[コーラ]を一杯ください。
+es | refresco de cola | Quiero una [cola] con hielo.
+id | kola | Saya mau segelas [cola] dingin.
+vi | coca, cô-la | Cho mình một cốc [coca] đá.
+
+@ zh | 酒 | 음식
+ex | 开车不能喝[酒]。
+en | alcohol | You can't drink [alcohol] and drive.
+ko | 술 | 운전할 때는 [술]을 마시면 안 돼요.
+ja | お酒 | 運転するなら[お酒]は飲めません。
+es | alcohol | No se puede beber [alcohol] si conduces.
+id | alkohol, minuman keras | Kalau menyetir tidak boleh minum [alkohol].
+vi | rượu | Lái xe thì không được uống [rượu].
+
+@ zh | 勺子 | 음식
+ex | 能给我一个[勺子]吗？
+en | spoon | Could I have a [spoon]?
+ko | 숟가락 | [숟가락] 하나 주실래요?
+ja | スプーン | [スプーン]を一つもらえますか。
+es | cuchara | ¿Me da una [cuchara]?
+id | sendok | Boleh minta [sendok]?
+vi | cái thìa | Cho mình xin cái [thìa].
+
+@ zh | 叉子 | 음식
+ex | 我不会用筷子，给我[叉子]吧。
+en | fork | I can't use chopsticks, a [fork] please.
+ko | 포크 | 젓가락을 못 써요. [포크] 주세요.
+ja | フォーク | お箸が使えないので[フォーク]をください。
+es | tenedor | No sé usar palillos, deme un [tenedor].
+id | garpu | Saya tidak bisa pakai sumpit, minta [garpu].
+vi | cái nĩa | Mình không biết dùng đũa, cho xin cái [nĩa].
+
+@ zh | 碗 | 음식
+ex | 吃完饭请把[碗]洗了。
+en | bowl | Please wash the [bowls] after eating.
+ko | 그릇, 공기 | 다 먹으면 [그릇]을 씻어 주세요.
+ja | お椀, 茶碗 | 食べ終わったら[茶碗]を洗ってください。
+es | cuenco | Cuando acabes, friega los [cuencos].
+id | mangkuk | Habis makan, tolong cuci [mangkuknya].
+vi | cái bát | Ăn xong rửa [bát] giúp nhé.
+
+@ zh | 锅 | 음식
+ex | [锅]里还有热汤。
+en | pot, pan | There's still hot soup in the [pot].
+ko | 냄비, 솥 | [냄비]에 뜨거운 국이 아직 있어요.
+ja | 鍋 | [鍋]にまだ温かいスープがあります。
+es | olla | En la [olla] queda sopa caliente.
+id | panci | Di [panci] masih ada sup panas.
+vi | cái nồi | Trong [nồi] còn canh nóng.
+
+@ zh | 刀 | 음식
+ex | 用[刀]的时候要小心。
+en | knife | Be careful with the [knife].
+ko | 칼 | [칼]을 쓸 때는 조심해요.
+ja | 包丁, ナイフ | [包丁]を使うときは気をつけてください。
+es | cuchillo | Ten cuidado al usar el [cuchillo].
+id | pisau | Hati-hati saat memakai [pisau].
+vi | con dao | Dùng [dao] phải cẩn thận.
+
+@ zh | 厨房 | 장소
+ex | 妈妈在[厨房]忙着呢。
+en | kitchen | Mom is busy in the [kitchen].
+ko | 부엌, 주방 | 엄마는 [부엌]에서 바쁘세요.
+ja | 台所 | 母は[台所]で忙しくしています。
+es | cocina | Mamá está liada en la [cocina].
+id | dapur | Ibu sedang sibuk di [dapur].
+vi | nhà bếp | Mẹ đang bận trong [bếp].
+
+@ zh | 客厅 | 장소
+ex | 大家都在[客厅]看电视。
+en | living room | Everyone's watching TV in the [living room].
+ko | 거실 | 다들 [거실]에서 텔레비전을 봐요.
+ja | 居間, リビング | みんな[リビング]でテレビを見ています。
+es | salón | Todos están viendo la tele en el [salón].
+id | ruang tamu | Semua sedang nonton TV di [ruang tamu].
+vi | phòng khách | Mọi người đang xem TV ở [phòng khách].
+
+@ zh | 卧室 | 장소
+ex | 我的[卧室]朝南。
+en | bedroom | My [bedroom] faces south.
+ko | 침실 | 제 [침실]은 남향이에요.
+ja | 寝室 | 私の[寝室]は南向きです。
+es | dormitorio | Mi [dormitorio] da al sur.
+id | kamar tidur | [Kamar tidur] saya menghadap selatan.
+vi | phòng ngủ | [Phòng ngủ] của mình hướng nam.
+
+@ zh | 卫生间 | 장소
+ex | 请问[卫生间]在哪儿？
+en | restroom, bathroom | Excuse me, where's the [restroom]?
+ko | 화장실 | 실례지만 [화장실]이 어디예요?
+ja | お手洗い, トイレ | すみません、[お手洗い]はどこですか。
+es | baño, aseo | Perdone, ¿dónde está el [baño]?
+id | toilet | Permisi, [toilet] di mana?
+vi | nhà vệ sinh | Cho hỏi [nhà vệ sinh] ở đâu?
+
+@ zh | 阳台 | 장소
+ex | 衣服晾在[阳台]上。
+en | balcony | The laundry is drying on the [balcony].
+ko | 베란다, 발코니 | 빨래는 [베란다]에 널었어요.
+ja | ベランダ | 洗濯物は[ベランダ]に干してあります。
+es | balcón | La ropa está tendida en el [balcón].
+id | balkon | Bajunya dijemur di [balkon].
+vi | ban công | Quần áo phơi ở [ban công].
+
+@ zh | 沙发 | 장소
+ex | 他躺在[沙发]上睡着了。
+en | sofa | He fell asleep on the [sofa].
+ko | 소파 | 그는 [소파]에 누워 잠들었어요.
+ja | ソファー | 彼は[ソファー]で寝てしまいました。
+es | sofá | Se quedó dormido en el [sofá].
+id | sofa | Dia tertidur di [sofa].
+vi | ghế sofa | Anh ấy nằm ngủ quên trên [sofa].
+
+@ zh | 书架 | 장소
+ex | [书架]上放满了书。
+en | bookshelf | The [bookshelf] is full of books.
+ko | 책장 | [책장]에 책이 가득해요.
+ja | 本棚 | [本棚]は本でいっぱいです。
+es | estantería | La [estantería] está llena de libros.
+id | rak buku | [Rak bukunya] penuh.
+vi | giá sách | [Giá sách] chất đầy sách.
+
+@ zh | 衣柜 | 장소
+ex | 冬天的衣服都在[衣柜]里。
+en | wardrobe, closet | Winter clothes are all in the [wardrobe].
+ko | 옷장 | 겨울옷은 다 [옷장]에 있어요.
+ja | クローゼット | 冬服は全部[クローゼット]の中です。
+es | armario | La ropa de invierno está en el [armario].
+id | lemari pakaian | Baju musim dingin ada di [lemari].
+vi | tủ quần áo | Quần áo mùa đông để hết trong [tủ].
+
+@ zh | 镜子 | 일상·약속
+ex | 出门前照照[镜子]。
+en | mirror | Check the [mirror] before you go out.
+ko | 거울 | 나가기 전에 [거울] 좀 봐요.
+ja | 鏡 | 出かける前に[鏡]を見てくださいね。
+es | espejo | Mírate al [espejo] antes de salir.
+id | cermin | Lihat [cermin] dulu sebelum keluar.
+vi | cái gương | Soi [gương] trước khi ra ngoài.

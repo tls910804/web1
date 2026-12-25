@@ -1,0 +1,224 @@
+@ ko-topik1 | 기억하다 | 감정·생각
+ex | 그 이름을 [기억해요].
+en | to remember | I [remember] that name.
+ja | 覚えている | その名前を[覚えています]。
+zh | 记得 | 我[记得]那个名字。
+es | recordar | [Recuerdo] ese nombre.
+id | ingat | Saya [ingat] nama itu.
+vi | nhớ | Mình [nhớ] cái tên đó.
+
+@ ko-topik1 | 생각하다 | 감정·생각
+ex | 좀 더 [생각해] 볼게요.
+en | to think | I'll [think] about it a bit more.
+ja | 考える | もう少し[考えて]みます。
+zh | 想，考虑 | 我再[考虑]一下。
+es | pensar | Lo [pensaré] un poco más.
+id | berpikir | Saya [pikir]kan dulu.
+vi | suy nghĩ | Để mình [nghĩ] thêm.
+
+@ ko-topik1 | 원하다 | 감정·생각
+ex | [원하는] 색을 골라 보세요.
+en | to want, wish | Pick the color you [want].
+ja | 望む | お[望み]の色を選んでください。
+zh | 想要，希望 | 请选你[想要]的颜色。
+es | desear | Elija el color que [desee].
+id | menginginkan | Pilih warna yang Anda [inginkan].
+vi | mong muốn | Hãy chọn màu bạn [muốn].
+
+@ ko-topik1 | 기쁘다 | 감정·생각
+ex | 다시 만나서 [기뻐요].
+en | to be glad | I'm [glad] to see you again.
+ja | うれしい | また会えて[うれしい]です。
+zh | 高兴 | 很[高兴]又见到你。
+es | alegrarse | Me [alegra] volver a verte.
+id | senang (bertemu) | Saya [senang] bisa bertemu lagi.
+vi | vui mừng | Mình [mừng] được gặp lại bạn.
+
+@ ko-topik1 | 슬프다 | 감정·생각
+ex | 영화가 너무 [슬펐어요].
+en | to be sad | The movie was so [sad].
+ja | 悲しい | 映画がとても[悲しかったです]。
+zh | 难过，悲伤 | 电影太[让人难过]了。
+es | triste | La película fue muy [triste].
+id | sedih | Filmnya [sedih] sekali.
+vi | buồn | Phim [buồn] quá.
+
+@ ko-topik1 | 행복하다 | 감정·생각
+ex | 저는 지금 [행복해요].
+en | to be happy | I'm [happy] now.
+ja | 幸せだ | 私は今[幸せです]。
+zh | 幸福 | 我现在很[幸福]。
+es | feliz | Ahora soy [feliz].
+id | bahagia | Saya sekarang [bahagia].
+vi | hạnh phúc | Bây giờ mình [hạnh phúc].
+
+@ ko-topik1 | 아프다 | 건강
+ex | 어디가 [아프세요]?
+en | to hurt, be sick | Where does it [hurt]?
+ja | 痛い、具合が悪い | どこが[痛いですか]。
+zh | 疼，不舒服 | 您哪里[不舒服]？
+es | doler, estar enfermo | ¿Dónde le [duele]?
+id | sakit | Bagian mana yang [sakit]?
+vi | đau, ốm | Bạn [đau] ở đâu?
+
+@ ko-topik1 | 낫다 | 건강
+ex | 감기가 다 [나았어요].
+en | to recover, heal | I've completely [recovered] from my cold.
+ja | 治る | 風邪はすっかり[治りました]。
+zh | 痊愈 | 我感冒全[好]了。
+es | curarse | Ya se me ha [curado] el resfriado.
+id | sembuh | Flu saya sudah [sembuh].
+vi | khỏi bệnh | Mình [khỏi] cảm rồi.
+
+@ ko-topik1 | 길다 | 기본 동사·형용사
+ex | 머리가 많이 [길어요].
+en | to be long | My hair is very [long].
+ja | 長い | 髪がだいぶ[長い]です。
+zh | 长 | 头发很[长]了。
+es | largo | Tengo el pelo muy [largo].
+id | panjang | Rambut saya sudah [panjang].
+vi | dài | Tóc mình [dài] lắm rồi.
+
+@ ko-topik1 | 짧다 | 기본 동사·형용사
+ex | 이 바지는 좀 [짧아요].
+en | to be short (length) | These pants are a bit [short].
+ja | 短い | このズボンは少し[短い]です。
+zh | 短 | 这条裤子有点[短]。
+es | corto | Este pantalón es un poco [corto].
+id | pendek | Celana ini agak [pendek].
+vi | ngắn | Cái quần này hơi [ngắn].
+
+@ ko-topik1 | 높다 | 기본 동사·형용사
+ex | 저 산은 정말 [높아요].
+en | to be high | That mountain is really [high].
+ja | 高い（高さ） | あの山は本当に[高い]です。
+zh | 高 | 那座山真[高]。
+es | alto | Esa montaña es muy [alta].
+id | tinggi | Gunung itu [tinggi] sekali.
+vi | cao | Ngọn núi đó [cao] thật.
+
+@ ko-topik1 | 낮다 | 기본 동사·형용사
+ex | 이 의자는 너무 [낮아요].
+en | to be low | This chair is too [low].
+ja | 低い | このいすは[低]すぎます。
+zh | 低，矮 | 这把椅子太[矮]了。
+es | bajo | Esta silla es demasiado [baja].
+id | rendah | Kursi ini terlalu [rendah].
+vi | thấp | Cái ghế này [thấp] quá.
+
+@ ko-topik1 | 넓다 | 기본 동사·형용사
+ex | 거실이 [넓어서] 좋아요.
+en | to be wide, spacious | I like how [spacious] the living room is.
+ja | 広い | リビングが[広くて]いいです。
+zh | 宽敞 | 客厅很[宽敞]，真好。
+es | amplio | Me gusta que el salón sea [amplio].
+id | luas | Saya suka ruang tamunya [luas].
+vi | rộng rãi | Phòng khách [rộng] thích thật.
+
+@ ko-topik1 | 좁다 | 기본 동사·형용사
+ex | 길이 [좁아서] 차가 못 가요.
+en | to be narrow | The road is so [narrow] cars can't pass.
+ja | 狭い | 道が[狭くて]車が通れません。
+zh | 窄 | 路太[窄]，车过不去。
+es | estrecho | La calle es tan [estrecha] que no pasan coches.
+id | sempit | Jalannya [sempit], mobil tidak bisa lewat.
+vi | hẹp | Đường [hẹp] nên xe không đi được.
+
+@ ko-topik1 | 많다 | 기본 동사·형용사
+ex | 오늘은 할 일이 [많아요].
+en | to be many, much | I have [a lot] to do today.
+ja | 多い | 今日はやることが[多い]です。
+zh | 多 | 今天要做的事很[多]。
+es | haber mucho | Hoy tengo [muchas] cosas que hacer.
+id | banyak (jumlahnya) | Hari ini kerjaan saya [banyak].
+vi | đông, nhiều | Hôm nay mình [nhiều] việc.
+
+@ ko-topik1 | 없다 | 기본 동사·형용사
+ex | 집에 우유가 [없어요].
+en | to not exist, not have | There's [no] milk at home.
+ja | ない、いない | 家に牛乳が[ありません]。
+zh | 没有 | 家里[没有]牛奶了。
+es | no haber | [No hay] leche en casa.
+id | tidak ada | [Tidak ada] susu di rumah.
+vi | không có | Ở nhà [không có] sữa.
+
+@ ko-topik1 | 있다 | 기본 동사·형용사
+ex | 주머니에 동전이 [있어요].
+en | to exist, have | There [are] coins in my pocket.
+ja | ある、いる | ポケットに小銭が[あります]。
+zh | 有 | 我口袋里[有]硬币。
+es | haber, tener | [Hay] monedas en mi bolsillo.
+id | ada | [Ada] koin di saku saya.
+vi | có | Trong túi [có] tiền xu.
+
+@ ko-topik1 | 아니다 | 기본 동사·형용사
+ex | 그건 제 것이 [아니에요].
+en | to not be | That's [not] mine.
+ja | 〜ではない | それは私のでは[ありません]。
+zh | 不是 | 那[不是]我的。
+es | no ser | Eso [no es] mío.
+id | bukan | Itu [bukan] punya saya.
+vi | không phải | Cái đó [không phải] của mình.
+
+@ ko-topik1 | 새롭다 | 기본 동사·형용사
+ex | [새로운] 친구를 사귀었어요.
+en | to be new | I made a [new] friend.
+ja | 新しい | [新しい]友達ができました。
+zh | 新的 | 我交了[新]朋友。
+es | nuevo | He hecho un [nuevo] amigo.
+id | baru | Saya punya teman [baru].
+vi | mới | Mình kết được bạn [mới].
+
+@ ko-topik1 | 오래되다 | 기본 동사·형용사
+ex | 이 건물은 아주 [오래됐어요].
+en | to be old (long-standing) | This building is very [old].
+ja | 古い | この建物はとても[古い]です。
+zh | 年头久，老旧 | 这栋楼很[老]了。
+es | antiguo | Este edificio es muy [antiguo].
+id | tua, lama (benda) | Gedung ini sudah [tua] sekali.
+vi | cũ, lâu đời | Tòa nhà này [cũ] lắm rồi.
+
+@ ko-topik1 | 맛있다 | 음식
+ex | 이 김밥 정말 [맛있어요].
+en | to be delicious | This gimbap is really [delicious].
+ja | おいしい | このキンパ、本当に[おいしいです]。
+zh | 好吃 | 这个紫菜包饭真[好吃]。
+es | rico, delicioso | Este gimbap está muy [rico].
+id | enak | Gimbap ini [enak] sekali.
+vi | ngon | Cơm cuộn này [ngon] thật.
+
+@ ko-topik1 | 맛없다 | 음식
+ex | 식은 국은 [맛없어요].
+en | to taste bad | Cold soup [tastes bad].
+ja | まずい | 冷めたスープは[おいしくないです]。
+zh | 不好吃 | 凉了的汤[不好喝]。
+es | saber mal | La sopa fría [está mala].
+id | tidak enak | Sup dingin itu [tidak enak].
+vi | không ngon | Canh nguội ăn [không ngon].
+
+@ ko-topik1 | 맵다 | 음식
+ex | 떡볶이가 너무 [매워요].
+en | to be spicy | The tteokbokki is too [spicy].
+ja | 辛い | トッポッキが[辛]すぎます。
+zh | 辣 | 炒年糕太[辣]了。
+es | picante | El tteokbokki [pica] demasiado.
+id | pedas | Tteokbokki-nya terlalu [pedas].
+vi | cay | Bánh gạo [cay] quá.
+
+@ ko-topik1 | 달다 | 음식
+ex | 이 케이크는 너무 [달아요].
+en | to be sweet | This cake is too [sweet].
+ja | 甘い | このケーキは[甘]すぎます。
+zh | 甜 | 这个蛋糕太[甜]了。
+es | dulce | Este pastel está demasiado [dulce].
+id | manis | Kue ini terlalu [manis].
+vi | ngọt | Bánh này [ngọt] quá.
+
+@ ko-topik1 | 괜히 | 감정·생각
+ex | [괜히] 걱정했어요.
+en | for nothing | I worried [for nothing].
+ja | 無駄に、余計な | [余計な]心配をしました。
+zh | 白白地 | 我[白]担心了。
+es | en vano | Me preocupé [en vano].
+id | percuma, sia-sia | Saya [sia-sia] khawatir.
+vi | uổng công | Mình lo [uổng công] rồi.

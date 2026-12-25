@@ -1,0 +1,200 @@
+id | teman |  | Teman saya tinggal di Seoul. | teman | 친구 | 내 [친구]는 서울에 살아요.
+id | keluarga |  | Saya makan malam bersama keluarga. | keluarga | 가족 | [가족]과 함께 저녁을 먹어요.
+id | rumah |  | Sekarang saya ada di rumah. | rumah | 집 | 저는 지금 [집]에 있어요.
+id | pekerjaan |  | Hari ini saya punya banyak pekerjaan. | pekerjaan | 일 | 오늘은 [일]이 많아요.
+id | uang |  | Saya tidak punya uang. | uang | 돈 | 저는 [돈]이 없어요.
+id | waktu |  | Apakah kamu punya waktu sekarang? | waktu | 시간 | 지금 [시간] 있어요?
+id | hari |  | Hari ini hari yang bagus. | hari | 날 | 오늘은 좋은 [날]이에요.
+id | malam |  | Malam hari sangat tenang. | malam | 밤 | [밤]에는 조용해요.
+id | air |  | Tolong segelas air. | air | 물 | [물] 한 잔 주세요.
+id | makanan |  | Makanan ini enak sekali. | makanan | 음식 | 이 [음식]은 정말 맛있어요.
+id | kota |  | Seoul adalah kota yang besar. | kota | 도시 | 서울은 큰 [도시]예요.
+id | jalan |  | Ikuti jalan ini terus. | jalan | 길 | 이 [길]로 쭉 가세요.
+id | mobil |  | Ayah saya membeli mobil baru. | mobil | 자동차 | 아버지는 새 [자동차]를 샀어요.
+id | kereta |  | Kereta akan segera berangkat. | kereta | 기차 | [기차]가 곧 출발해요.
+id | tiket |  | Tolong dua tiket. | tiket | 표 | [표] 두 장 주세요.
+id | hotel |  | Kami menginap di hotel. | hotel | 호텔 | 우리는 [호텔]에서 묵어요.
+id | restoran |  | Restoran ini sangat populer. | restoran | 식당 | 이 [식당]은 인기가 많아요.
+id | sekolah |  | Anak-anak pergi ke sekolah. | sekolah | 학교 | 아이들은 [학교]에 가요.
+id | guru |  | Guru kami sangat ramah. | guru | 선생님 | 우리 [선생님]은 친절해요.
+id | buku |  | Saya sedang membaca buku. | buku | 책 | 저는 [책]을 읽고 있어요.
+id | telepon |  | Telepon saya berbunyi. | telepon | 전화 | 제 [전화]가 울려요.
+id | komputer |  | Komputernya rusak. | Komputer | 컴퓨터 | [컴퓨터]가 고장 났어요.
+id | cuaca |  | Hari ini cuacanya bagus. | cuaca | 날씨 | 오늘은 [날씨]가 좋아요.
+id | hujan |  | Hujan tidak berhenti. | hujan | 비 | [비]가 그치지 않아요.
+id | musik |  | Saya sering mendengarkan musik. | musik | 음악 | 저는 [음악]을 자주 들어요.
+id | film |  | Malam ini kami menonton film. | film | 영화 | 오늘 밤에 [영화]를 봐요.
+id | hadiah |  | Saya membeli hadiah untuk teman saya. | hadiah | 선물 | 친구에게 줄 [선물]을 샀어요.
+id | masalah |  | Kami punya masalah besar. | masalah | 문제 | 큰 [문제]가 생겼어요.
+id | jawaban |  | Jawaban itu benar. | jawaban | 대답 | 그 [대답]은 맞아요.
+id | pertanyaan |  | Boleh saya mengajukan pertanyaan? | pertanyaan | 질문 | [질문]을 하나 해도 돼요?
+id | ide |  | Itu ide yang bagus! | ide | 생각, 아이디어 | 좋은 [생각]이에요!
+id | cerita |  | Saya mendengar cerita yang lucu. | cerita | 이야기 | 재미있는 [이야기]를 들었어요.
+id | harga |  | Harganya terlalu mahal. | Harga | 가격 | [가격]이 너무 비싸요.
+id | dokter |  | Saya harus menemui dokter. | dokter | 의사 | 저는 [의사]를 만나야 해요.
+id | rumah sakit |  | Di mana rumah sakit? | rumah sakit | 병원 | [병원]은 어디에 있어요?
+id | pesta |  | Hari Sabtu ada pesta. | pesta | 파티 | 토요일에 [파티]가 있어요.
+id | perjalanan |  | Saya menantikan perjalanan ini. | perjalanan | 여행 | 이번 [여행]이 기대돼요.
+id | tas |  | Tas saya berat. | tas | 가방 | 제 [가방]이 무거워요.
+id | kunci |  | Di mana kamu menaruh kunci? | kunci | 열쇠 | [열쇠]를 어디에 뒀어요?
+id | pagi |  | Pagi hari saya minum kopi. | pagi | 아침 | 저는 [아침]에 커피를 마셔요.
+id | ingin |  | Saya ingin ponsel baru. | ingin | 원하다 | 저는 새 휴대폰을 [원해요].
+id | butuh |  | Saya butuh bantuan. | butuh | 필요하다 | 저는 도움이 [필요해요].
+id | membeli |  | Saya ingin membeli roti. | membeli | 사다 | 빵을 [사고] 싶어요.
+id | menjual |  | Dia menjual mobil bekas. | menjual | 팔다 | 그는 중고차를 [팔아요].
+id | makan |  | Kami makan siang bersama. | makan | 먹다 | 우리는 같이 점심을 [먹어요].
+id | minum |  | Saya minum air setiap hari. | minum | 마시다 | 저는 매일 물을 [마셔요].
+id | tidur |  | Saya tidur jam sebelas. | tidur | 자다 | 저는 열한 시에 [자요].
+id | bekerja |  | Dia bekerja di bank. | bekerja | 일하다 | 그녀는 은행에서 [일해요].
+id | belajar |  | Saya belajar bahasa Inggris setiap hari. | belajar | 공부하다 | 저는 매일 영어를 [공부해요].
+id | mengajar |  | Dia mengajar bahasa Inggris kepada murid. | mengajar | 가르치다 | 그는 학생들에게 영어를 [가르쳐요].
+id | berbicara |  | Tolong berbicara lebih pelan. | berbicara | 말하다 | 천천히 [말해] 주세요.
+id | dengar |  | Dengarkan baik-baik, ya. | Dengarkan | 듣다 | 잘 [들어] 보세요.
+id | mengerti |  | Saya mengerti maksudmu. | mengerti | 이해하다 | 저는 그 말을 [이해해요].
+id | tahu |  | Apakah kamu tahu namanya? | tahu | 알다 | 그 사람 이름을 [알아요]?
+id | berpikir |  | Saya berpikir begitu. | berpikir | 생각하다 | 저는 그렇게 [생각해요].
+id | membantu |  | Bisakah kamu membantu saya? | membantu | 돕다 | 저를 좀 [도와]줄래요?
+id | bertanya |  | Saya akan bertanya jalan. | bertanya | 묻다 | 길을 [물어]볼게요.
+id | menjawab |  | Dia langsung menjawab. | menjawab | 대답하다 | 그는 바로 [대답했어요].
+id | menelepon |  | Nanti saya akan menelepon kamu. | menelepon | 전화하다 | 나중에 [전화할게요].
+id | tunggu |  | Tolong tunggu sebentar. | tunggu | 기다리다 | 잠깐만 [기다려] 주세요.
+id | tiba |  | Kereta tiba jam sepuluh. | tiba | 도착하다 | 기차가 열 시에 [도착해요].
+id | berangkat |  | Kami berangkat besok. | berangkat | 떠나다 | 우리는 내일 [떠나요].
+id | buka |  | Tolong buka jendelanya. | buka | 열다 | 창문을 [열어] 주세요.
+id | tutup |  | Tolong tutup pintunya. | tutup | 닫다 | 문을 [닫아] 주세요.
+id | memberi |  | Saya akan memberi buku ini kepada teman. | memberi | 주다 | 이 책을 친구에게 [줄게요].
+id | bawa |  | Bawalah payung. | Bawalah | 가져가다 | 우산을 [가져가세요].
+id | mencari |  | Saya sedang mencari kunci saya. | mencari | 찾다 | 제 열쇠를 [찾고] 있어요.
+id | kehilangan |  | Saya kehilangan dompet. | kehilangan | 잃어버리다 | 지갑을 [잃어버렸어요].
+id | mencoba |  | Saya akan mencoba sekali lagi. | mencoba | 시도하다 | 다시 한번 [해 볼게요].
+id | memakai |  | Bolehkah saya memakai pena ini? | memakai | 사용하다 | 이 펜을 [써도] 돼요?
+id | mulai |  | Pelajaran akan segera mulai. | mulai | 시작하다 | 수업이 곧 [시작해요].
+id | selesai |  | Rapat sudah selesai. | selesai | 끝나다 | 회의가 [끝났어요].
+id | lupa |  | Saya lupa kata sandinya. | lupa | 잊다 | 비밀번호를 [잊어버렸어요].
+id | ingat |  | Saya ingat hari itu. | ingat | 기억하다 | 저는 그날을 [기억해요].
+id | bepergian |  | Saya suka bepergian sendirian. | bepergian | 여행하다 | 저는 혼자 [여행하는] 것을 좋아해요.
+id | besar |  | Kamar ini sangat besar. | besar | 크다 | 이 방은 정말 [커요].
+id | kecil |  | Sepatu ini terlalu kecil. | kecil | 작다 | 이 신발은 너무 [작아요].
+id | baru |  | Saya punya teman baru. | baru | 새롭다 | 저는 [새] 친구가 생겼어요.
+id | tua |  | Gedung ini sangat tua. | tua | 오래되다 | 이 건물은 아주 [오래됐어요].
+id | bagus |  | Film ini bagus. | bagus | 좋다 | 이 영화는 [좋아요].
+id | buruk |  | Cuaca kemarin buruk. | buruk | 나쁘다 | 어제 날씨는 [나빴어요].
+id | mahal |  | Tas ini terlalu mahal. | mahal | 비싸다 | 이 가방은 너무 [비싸요].
+id | murah |  | Di sini murah. | murah | 싸다 | 여기는 값이 [싸요].
+id | mudah |  | Soal ini mudah. | mudah | 쉽다 | 이 문제는 [쉬워요].
+id | sulit |  | Bahasa Korea agak sulit. | sulit | 어렵다 | 한국어는 조금 [어려워요].
+id | indah |  | Ini pemandangan yang sangat indah. | indah | 아름답다 | 정말 [아름다운] 풍경이에요.
+id | lelah |  | Hari ini saya sangat lelah. | lelah | 피곤하다 | 저는 오늘 너무 [피곤해요].
+id | bahagia |  | Sekarang saya sangat bahagia. | bahagia | 행복하다 | 저는 지금 정말 [행복해요].
+id | sibuk |  | Akhir-akhir ini saya sangat sibuk. | sibuk | 바쁘다 | 요즘 많이 [바빠요].
+id | siap |  | Saya sudah siap. | siap | 준비되다 | 저는 [준비됐어요].
+id | selalu |  | Saya selalu bangun pagi. | selalu | 항상 | 저는 [항상] 일찍 일어나요.
+id | tidak pernah |  | Saya tidak pernah terlambat. | tidak pernah | 절대 | 저는 [절대] 늦지 않아요.
+id | kadang-kadang |  | Kadang-kadang saya menonton film. | kadang-kadang | 가끔 | 저는 [가끔] 영화를 봐요.
+id | sudah |  | Saya sudah makan. | sudah | 이미 | 저는 [이미] 밥을 먹었어요.
+id | masih |  | Dia masih belum datang. | masih | 아직 | 그는 [아직] 안 왔어요.
+id | mungkin |  | Mungkin besok akan hujan. | mungkin | 아마 | [아마] 내일 비가 올 거예요.
+id | bersama |  | Ayo kita pergi bersama. | bersama | 함께 | 우리 [함께] 가요.
+id | cukup |  | Segini sudah cukup. | cukup | 충분히 | 이 정도면 [충분해요].
+id | karena |  | Saya lelah karena tidur larut. | karena | 왜냐하면 | 저는 피곤해요, [왜냐하면] 늦게 잤어요.
+id | sangat |  | Film ini sangat lucu. | sangat | 정말 | 이 영화는 [정말] 재미있어요.
+id | tetangga |  | Tetangga kami sangat ramah. | tetangga | 이웃 | 우리 [이웃]은 아주 친절해요.
+id | atasan |  | Atasan saya sangat sibuk. | atasan | 상사 | 제 [상사]는 아주 바빠요.
+id | pelanggan |  | Ada banyak pelanggan di toko. | pelanggan | 손님 | 가게에 [손님]이 많아요.
+id | pengalaman |  | Saya punya pengalaman bekerja di luar negeri. | pengalaman | 경험 | 저는 해외에서 일한 [경험]이 있어요.
+id | kesempatan |  | Ini kesempatan yang bagus. | kesempatan | 기회 | 이번이 좋은 [기회]예요.
+id | alasan |  | Tolong beri tahu alasan kamu terlambat. | alasan | 이유 | 늦은 [이유]를 말해 주세요.
+id | hasil |  | Hasil ujiannya sudah keluar. | hasil | 결과 | 시험 [결과]가 나왔어요.
+id | rencana |  | Saya punya rencana untuk liburan musim panas. | rencana | 계획 | 여름 휴가 [계획]이 있어요.
+id | obat |  | Minum obat ini tiga kali sehari. | obat | 약 | 이 [약]을 하루에 세 번 드세요.
+id | suara |  | Dia punya suara yang indah. | suara | 목소리 | 그녀는 [목소리]가 예뻐요.
+id | wajah |  | Wajahmu terlihat segar hari ini. | Wajah | 얼굴 | 오늘은 [얼굴]이 좋아 보여요.
+id | tangan |  | Tolong cuci tangan dengan bersih. | tangan | 손 | [손]을 깨끗이 씻으세요.
+id | mata |  | Mata saya sakit. | mata | 눈 (몸) | [눈]이 아파요.
+id | mulut |  | Buka mulutmu lebar-lebar. | mulut | 입 | [입]을 크게 벌려 보세요.
+id | kaki |  | Kaki saya sakit. | kaki | 다리 | [다리]가 아파요.
+id | kamar |  | Kamar saya sangat kecil. | kamar | 방 | 제 [방]은 아주 작아요.
+id | jendela |  | Bolehkah saya membuka jendela? | jendela | 창문 | [창문]을 열어도 돼요?
+id | pintu |  | Pintunya terkunci. | Pintu | 문 | [문]이 잠겨 있어요.
+id | tangga |  | Tangganya sangat curam. | Tangga | 계단 | [계단]이 아주 가팔라요.
+id | lift |  | Liftnya rusak. | Lift | 엘리베이터 | [엘리베이터]가 고장 났어요.
+id | dompet |  | Saya meninggalkan dompet di rumah. | dompet | 지갑 | [지갑]을 두고 왔어요.
+id | jam tangan |  | Saya mendapat jam tangan ini sebagai hadiah. | jam tangan | 시계 | 이 [시계]는 선물 받았어요.
+id | kacamata |  | Saya memakai kacamata. | kacamata | 안경 | [안경]을 쓰고 있어요.
+id | tempat tidur |  | Tempat tidurnya sangat nyaman. | Tempat tidur | 침대 | [침대]가 아주 편해요.
+id | kursi |  | Silakan duduk di kursi ini. | kursi | 의자 | 이 [의자]에 앉으세요.
+id | meja |  | Saya sudah memesan meja. | meja | 테이블 | [테이블]을 예약했어요.
+id | koran |  | Ayah saya membaca koran setiap hari. | koran | 신문 | 아버지는 매일 [신문]을 읽어요.
+id | surat |  | Saya menulis surat untuk nenek. | surat | 편지 | 할머니께 [편지]를 썼어요.
+id | kabar |  | Saya punya kabar baik. | kabar | 소식 | 좋은 [소식]이 있어요.
+id | negara |  | Saya ingin mengunjungi negara lain. | negara | 나라 | 저는 다른 [나라]에 가 보고 싶어요.
+id | desa |  | Saya tumbuh di desa kecil. | desa | 마을 | 저는 작은 [마을]에서 자랐어요.
+id | taman |  | Akhir pekan saya berjalan-jalan di taman. | taman | 공원 | 주말에 [공원]에서 산책해요.
+id | laut |  | Musim panas kami pergi ke laut. | laut | 바다 | 여름에는 [바다]에 가요.
+id | gunung |  | Kami mendaki gunung. | gunung | 산 | 우리는 [산]에 올라갔어요.
+id | bunga |  | Bunga ini harum. | bunga | 꽃 | 이 [꽃]은 향기가 좋아요.
+id | pohon |  | Ada pohon besar di depan rumah saya. | pohon | 나무 | 집 앞에 큰 [나무]가 있어요.
+id | langit |  | Langit hari ini cerah. | langit | 하늘 | 오늘은 [하늘]이 맑아요.
+id | angin |  | Hari ini angin bertiup kencang. | angin | 바람 | 오늘은 [바람]이 세게 불어요.
+id | musim dingin |  | Saya suka musim dingin. | musim dingin | 겨울 | 저는 [겨울]을 좋아해요.
+id | musim panas |  | Musim panas sangat panas. | musim panas | 여름 | [여름]에는 정말 더워요.
+id | berjalan |  | Saya berjalan kaki satu jam setiap hari. | berjalan | 걷다 | 저는 매일 한 시간 [걸어요].
+id | berlari |  | Dia berlari di taman. | berlari | 달리다 | 그는 공원에서 [달려요].
+id | duduk |  | Silakan duduk di sini. | duduk | 앉다 | 여기에 [앉으세요].
+id | berhenti |  | Bus berhenti di halte. | berhenti | 서다 | 버스가 정류장에 [섰어요].
+id | masuk |  | Silakan masuk ke kamar. | masuk | 들어가다 | 방에 [들어가세요].
+id | keluar |  | Sekarang saya keluar. | keluar | 나가다 | 저는 지금 밖에 [나가요].
+id | naik |  | Silakan naik tangga. | naik | 올라가다 | 계단으로 [올라가세요].
+id | menuruni |  | Silakan menuruni tangga pelan-pelan. | menuruni | 내려가다 | 천천히 [내려가세요].
+id | menaiki |  | Saya menaiki bus. | menaiki | 타다 | 저는 버스를 [타요].
+id | turun |  | Saya turun di stasiun berikutnya. | turun | 내리다 | 다음 역에서 [내려요].
+id | transit |  | Silakan transit di Stasiun Seoul. | transit | 갈아타다 | 서울역에서 [갈아타세요].
+id | menggantung |  | Saya menggantung lukisan di dinding. | menggantung | 걸다 | 벽에 그림을 [걸었어요].
+id | mencuci |  | Saya mencuci tangan sebelum makan. | mencuci | 씻다 | 밥 먹기 전에 손을 [씻어요].
+id | mengenakan |  | Hari ini saya mengenakan mantel. | mengenakan | 입다 | 오늘은 코트를 [입어요].
+id | melepas |  | Tolong lepas sepatumu. | lepas | 벗다 | 신발을 [벗어] 주세요.
+id | menulis |  | Tolong tulis namamu di sini. | tulis | 쓰다 | 이름을 여기에 [써] 주세요.
+id | menggambar |  | Dia menggambar lukisan. | menggambar | 그리다 | 그는 그림을 [그려요].
+id | menyanyi |  | Dia menyanyikan sebuah lagu. | menyanyikan | 부르다 | 그녀는 노래를 [불러요].
+id | menari |  | Kami menari bersama. | menari | 춤추다 | 우리는 같이 [춤춰요].
+id | tertawa |  | Dia sering tertawa. | tertawa | 웃다 | 그는 자주 [웃어요].
+id | menangis |  | Bayi itu sedang menangis. | menangis | 울다 | 아기가 [울어요].
+id | bermain |  | Anak-anak bermain di luar. | bermain | 놀다 | 아이들이 밖에서 [놀아요].
+id | istirahat |  | Hari ini saya ingin istirahat di rumah. | istirahat | 쉬다 | 오늘은 집에서 [쉬고] 싶어요.
+id | mengemudi |  | Saya mengemudi setiap hari. | mengemudi | 운전하다 | 저는 매일 차를 [운전해요].
+id | memasak |  | Saya memasak makan malam. | memasak | 요리하다 | 저는 저녁을 [요리해요].
+id | membersihkan |  | Saya membersihkan kamar saat akhir pekan. | membersihkan | 청소하다 | 주말에 방을 [청소해요].
+id | mengirim |  | Saya mengirim pesan kepada teman. | mengirim | 보내다 | 친구에게 메시지를 [보냈어요].
+id | menerima |  | Hari ini saya menerima hadiah. | menerima | 받다 | 오늘 선물을 [받았어요].
+id | mengubah |  | Saya mengubah rencana saya. | mengubah | 바꾸다 | 계획을 [바꿨어요].
+id | memilih |  | Saya memilih yang saya suka. | memilih | 고르다 | 마음에 드는 것을 [골라요].
+id | membuat |  | Saya membuat kue. | membuat | 만들다 | 저는 케이크를 [만들어요].
+id | memperbaiki |  | Saya memperbaiki jam itu. | memperbaiki | 고치다 | 시계를 [고쳤어요].
+id | meletakkan |  | Tolong letakkan tas di sini. | letakkan | 놓다 | 가방을 여기에 [놓으세요].
+id | mengangkat |  | Tolong angkat kotak ini. | angkat | 들다 | 이 상자를 [들어] 주세요.
+id | melempar |  | Saya melempar bola. | melempar | 던지다 | 공을 [던져요].
+id | memegang |  | Tolong pegang tangan saya. | pegang | 잡다 | 제 손을 [잡으세요].
+id | mendorong |  | Tolong dorong pintunya. | dorong | 밀다 | 문을 [미세요].
+id | menarik |  | Tolong tarik pintunya. | tarik | 당기다 | 문을 [당기세요].
+id | percaya |  | Saya percaya itu. | percaya | 믿다 | 저는 그 말을 [믿어요].
+id | khawatir |  | Jangan terlalu khawatir. | khawatir | 걱정하다 | 너무 [걱정하지] 마세요.
+id | mencintai |  | Saya mencintai keluarga saya. | mencintai | 사랑하다 | 저는 가족을 [사랑해요].
+id | menikah |  | Mereka akan menikah tahun depan. | menikah | 결혼하다 | 그들은 내년에 [결혼해요].
+id | lahir |  | Saya lahir di Busan. | lahir | 태어나다 | 저는 부산에서 [태어났어요].
+id | tinggal |  | Saya tinggal di Seoul. | tinggal | 살다 | 저는 서울에 [살아요].
+id | menunjukkan |  | Tolong tunjukkan fotonya kepada saya. | tunjukkan | 보여 주다 | 사진을 [보여] 주세요.
+id | berat |  | Tas ini terlalu berat. | berat | 무겁다 | 이 가방은 너무 [무거워요].
+id | ringan |  | Laptop ini sangat ringan. | ringan | 가볍다 | 이 노트북은 아주 [가벼워요].
+id | cepat |  | Kereta ini cepat. | cepat | 빠르다 | 이 기차는 [빨라요].
+id | lambat |  | Internetnya terlalu lambat. | lambat | 느리다 | 인터넷이 너무 [느려요].
+id | panas |  | Hari ini sangat panas. | panas | 덥다 | 오늘은 정말 [더워요].
+id | dingin |  | Di luar sangat dingin. | dingin | 춥다 | 밖은 아주 [추워요].
+id | sejuk |  | Anginnya sejuk. | sejuk | 시원하다 | 바람이 [시원해요].
+id | hangat |  | Kamar ini hangat. | hangat | 따뜻하다 | 이 방은 [따뜻해요].
+id | bersih |  | Kamarnya sangat bersih. | bersih | 깨끗하다 | 방이 아주 [깨끗해요].
+id | kotor |  | Tangan saya kotor. | kotor | 더럽다 | 손이 [더러워요].
+id | berbahaya |  | Jalan ini berbahaya. | berbahaya | 위험하다 | 이 길은 [위험해요].
+id | aman |  | Lingkungan ini aman. | aman | 안전하다 | 이 동네는 [안전해요].
+id | berisik |  | Di luar terlalu berisik. | berisik | 시끄럽다 | 밖이 너무 [시끄러워요].
+id | pintar |  | Anak itu sangat pintar. | pintar | 똑똑하다 | 그 아이는 아주 [똑똑해요].
+id | ramah |  | Pegawai itu sangat ramah. | ramah | 친절하다 | 점원이 아주 [친절해요].

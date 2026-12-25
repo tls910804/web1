@@ -1,0 +1,224 @@
+@ en-toefl | gravity | 회사·공부
+ex | [Gravity] keeps the moon near the earth.
+ko | 중력 | [중력] 때문에 달이 지구 곁에 있어요.
+ja | 重力 | [重力]のおかげで月は地球の近くにあります。
+zh | 引力, 重力 | [引力]让月球留在地球附近。
+es | gravedad | La [gravedad] mantiene a la Luna cerca de la Tierra.
+id | gravitasi | [Gravitasi] menjaga bulan tetap dekat bumi.
+vi | trọng lực | [Trọng lực] giữ Mặt Trăng ở gần Trái Đất.
+
+@ en-toefl | orbit | 회사·공부
+ex | The satellite moves in a round [orbit].
+ko | 궤도 | 그 위성은 둥근 [궤도]로 돌아요.
+ja | 軌道 | その衛星は円い[軌道]を回っています。
+zh | 轨道 | 这颗卫星沿圆形[轨道]运行。
+es | órbita | El satélite sigue una [órbita] circular.
+id | orbit | Satelit itu bergerak dalam [orbit] yang bulat.
+vi | quỹ đạo | Vệ tinh bay theo [quỹ đạo] tròn.
+
+@ en-toefl | planet | 날씨·건강
+ex | Jupiter is the largest [planet].
+ko | 행성 | 목성은 가장 큰 [행성]이에요.
+ja | 惑星 | 木星は一番大きい[惑星]です。
+zh | 行星 | 木星是最大的[行星]。
+es | planeta | Júpiter es el [planeta] más grande.
+id | planet | Yupiter adalah [planet] terbesar.
+vi | hành tinh | Sao Mộc là [hành tinh] lớn nhất.
+
+@ en-toefl | galaxy | 날씨·건강
+ex | Our [galaxy] has billions of stars.
+ko | 은하 | 우리 [은하]에는 수많은 별이 있어요.
+ja | 銀河 | 私たちの[銀河]には何十億もの星があります。
+zh | 星系 | 我们的[星系]里有几十亿颗恒星。
+es | galaxia | Nuestra [galaxia] tiene miles de millones de estrellas.
+id | galaksi | [Galaksi] kita punya miliaran bintang.
+vi | thiên hà | [Thiên hà] của chúng ta có hàng tỷ ngôi sao.
+
+@ en-toefl | astronomer | 사람
+ex | An [astronomer] discovered the comet.
+ko | 천문학자 | 한 [천문학자]가 그 혜성을 발견했어요.
+ja | 天文学者 | ある[天文学者]がその彗星を発見しました。
+zh | 天文学家 | 一位[天文学家]发现了这颗彗星。
+es | astrónomo | Un [astrónomo] descubrió el cometa.
+id | astronom | Seorang [astronom] menemukan komet itu.
+vi | nhà thiên văn học | Một [nhà thiên văn học] đã phát hiện sao chổi đó.
+
+@ en-toefl | telescope | 회사·공부
+ex | We saw Saturn through a [telescope].
+ko | 망원경 | 우리는 [망원경]으로 토성을 봤어요.
+ja | 望遠鏡 | [望遠鏡]で土星を見ました。
+zh | 望远镜 | 我们用[望远镜]看到了土星。
+es | telescopio | Vimos Saturno con un [telescopio].
+id | teleskop | Kami melihat Saturnus lewat [teleskop].
+vi | kính thiên văn | Chúng tôi ngắm Sao Thổ qua [kính thiên văn].
+
+@ en-toefl | microscope | 회사·공부
+ex | The cells are visible under a [microscope].
+ko | 현미경 | 그 세포는 [현미경]으로 보여요.
+ja | 顕微鏡 | その細胞は[顕微鏡]で見えます。
+zh | 显微镜 | 这些细胞在[显微镜]下能看到。
+es | microscopio | Las células se ven con un [microscopio].
+id | mikroskop | Sel itu terlihat di bawah [mikroskop].
+vi | kính hiển vi | Có thể thấy tế bào dưới [kính hiển vi].
+
+@ en-toefl | cell | 건강
+ex | Every living thing is made of [cells].
+ko | 세포 | 모든 생물은 [세포]로 이루어져 있어요.
+ja | 細胞 | すべての生き物は[細胞]でできています。
+zh | 细胞 | 所有生物都由[细胞]组成。
+es | célula | Todos los seres vivos están hechos de [células].
+id | sel | Semua makhluk hidup tersusun dari [sel].
+vi | tế bào | Mọi sinh vật đều cấu tạo từ [tế bào].
+
+@ en-toefl | bacteria | 건강
+ex | Heat kills most [bacteria].
+ko | 세균 | 열은 대부분의 [세균]을 죽여요.
+ja | 細菌 | 熱でほとんどの[細菌]は死にます。
+zh | 细菌 | 高温能杀死大多数[细菌]。
+es | bacterias | El calor mata la mayoría de las [bacterias].
+id | bakteri | Panas membunuh sebagian besar [bakteri].
+vi | vi khuẩn | Nhiệt giết chết hầu hết [vi khuẩn].
+
+@ en-toefl | nutrient | 건강
+ex | Good soil is full of [nutrients].
+ko | 영양분 | 좋은 흙에는 [영양분]이 가득해요.
+ja | 栄養分 | 良い土には[養分]がたっぷりあります。
+zh | 养分, 营养素 | 好土壤富含[养分]。
+es | nutriente | La buena tierra está llena de [nutrientes].
+id | nutrisi | Tanah yang baik penuh [nutrisi].
+vi | chất dinh dưỡng | Đất tốt đầy [chất dinh dưỡng].
+
+@ en-toefl | digest | 건강
+ex | It takes hours to [digest] a big meal.
+ko | 소화하다 | 푸짐한 식사를 [소화하는] 데는 몇 시간이 걸려요.
+ja | 消化する | たくさん食べると[消化する]のに何時間もかかります。
+zh | 消化 | [消化]一顿大餐要好几个小时。
+es | digerir | Se tarda horas en [digerir] una comida abundante.
+id | mencerna | Butuh berjam-jam untuk [mencerna] makanan berat.
+vi | tiêu hóa | Phải mất vài tiếng mới [tiêu hóa] hết bữa lớn.
+
+@ en-toefl | nervous system | 건강
+ex | The brain is part of the [nervous system].
+ko | 신경계 | 뇌는 [신경계]의 일부예요.
+ja | 神経系 | 脳は[神経系]の一部です。
+zh | 神经系统 | 大脑是[神经系统]的一部分。
+es | sistema nervioso | El cerebro es parte del [sistema nervioso].
+id | sistem saraf | Otak adalah bagian dari [sistem saraf].
+vi | hệ thần kinh | Não là một phần của [hệ thần kinh].
+
+@ en-toefl | mammal | 날씨·건강
+ex | A whale is a [mammal], not a fish.
+ko | 포유류 | 고래는 물고기가 아니라 [포유류]예요.
+ja | 哺乳類 | クジラは魚ではなく[哺乳類]です。
+zh | 哺乳动物 | 鲸是[哺乳动物]，不是鱼。
+es | mamífero | La ballena es un [mamífero], no un pez.
+id | mamalia | Paus adalah [mamalia], bukan ikan.
+vi | động vật có vú | Cá voi là [động vật có vú], không phải cá.
+
+@ en-toefl | reptile | 날씨·건강
+ex | A snake is a [reptile].
+ko | 파충류 | 뱀은 [파충류]예요.
+ja | 爬虫類 | ヘビは[爬虫類]です。
+zh | 爬行动物 | 蛇是[爬行动物]。
+es | reptil | La serpiente es un [reptil].
+id | reptil | Ular adalah [reptil].
+vi | loài bò sát | Rắn là [loài bò sát].
+
+@ en-toefl | amphibian | 날씨·건강
+ex | A frog is an [amphibian].
+ko | 양서류 | 개구리는 [양서류]예요.
+ja | 両生類 | カエルは[両生類]です。
+zh | 两栖动物 | 青蛙是[两栖动物]。
+es | anfibio | La rana es un [anfibio].
+id | amfibi | Katak adalah [amfibi].
+vi | loài lưỡng cư | Ếch là [loài lưỡng cư].
+
+@ en-toefl | insect | 날씨·건강
+ex | A bee is a useful [insect].
+ko | 곤충 | 벌은 이로운 [곤충]이에요.
+ja | 昆虫 | ハチは役に立つ[昆虫]です。
+zh | 昆虫 | 蜜蜂是有益的[昆虫]。
+es | insecto | La abeja es un [insecto] útil.
+id | serangga | Lebah adalah [serangga] yang berguna.
+vi | côn trùng | Ong là [côn trùng] có ích.
+
+@ en-toefl | pollinate | 날씨·건강
+ex | Bees [pollinate] many fruit trees.
+ko | 꽃가루받이를 하다 | 벌은 많은 과일나무의 [꽃가루를 옮겨 줘요].
+ja | 受粉させる | ハチは多くの果樹を[受粉させます]。
+zh | 授粉 | 蜜蜂给很多果树[授粉]。
+es | polinizar | Las abejas [polinizan] muchos árboles frutales.
+id | menyerbuki | Lebah [menyerbuki] banyak pohon buah.
+vi | thụ phấn | Ong [thụ phấn] cho nhiều cây ăn quả.
+
+@ en-toefl | seed | 날씨·건강
+ex | Plant the [seeds] in early spring.
+ko | 씨앗 | 이른 봄에 [씨앗]을 심으세요.
+ja | 種(たね) | 春の初めに[種]をまいてください。
+zh | 种子 | 初春播下[种子]。
+es | semilla | Siembra las [semillas] al inicio de la primavera.
+id | benih | Tanam [benihnya] di awal musim semi.
+vi | hạt giống | Hãy gieo [hạt] vào đầu xuân.
+
+@ en-toefl | root | 날씨·건강
+ex | The [roots] take water from the soil.
+ko | 뿌리 | [뿌리]는 흙에서 물을 빨아들여요.
+ja | 根 | [根]は土から水を吸い上げます。
+zh | 根 | [根]从土壤中吸水。
+es | raíz | Las [raíces] toman agua de la tierra.
+id | akar | [Akar] mengambil air dari tanah.
+vi | rễ | [Rễ] hút nước từ đất.
+
+@ en-toefl | soil | 날씨·건강
+ex | Rice grows well in this wet [soil].
+ko | 토양, 흙 | 벼는 이 축축한 [흙]에서 잘 자라요.
+ja | 土壌 | 稲はこの湿った[土]でよく育ちます。
+zh | 土壤 | 水稻在这种湿润的[土壤]里长得好。
+es | suelo, tierra | El arroz crece bien en este [suelo] húmedo.
+id | tanah | Padi tumbuh subur di [tanah] basah ini.
+vi | đất trồng | Lúa mọc tốt trên [đất] ẩm này.
+
+@ en-toefl | harvest | 음식
+ex | Farmers [harvest] the wheat in July.
+ko | 수확하다 | 농부들은 7월에 밀을 [수확해요].
+ja | 収穫する | 農家は7月に小麦を[収穫します]。
+zh | 收割, 收获 | 农民七月[收割]小麦。
+es | cosechar | Los agricultores [cosechan] el trigo en julio.
+id | memanen | Petani [memanen] gandum pada bulan Juli.
+vi | thu hoạch | Nông dân [thu hoạch] lúa mì vào tháng Bảy.
+
+@ en-toefl | cultivate | 음식
+ex | People began to [cultivate] rice long ago.
+ko | 재배하다 | 사람들은 오래전부터 벼를 [재배하기] 시작했어요.
+ja | 栽培する | 人々は大昔に稲を[栽培し]始めました。
+zh | 种植, 栽培 | 人类很早就开始[种植]水稻。
+es | cultivar | La gente empezó a [cultivar] arroz hace mucho.
+id | membudidayakan | Manusia mulai [membudidayakan] padi sejak lama.
+vi | trồng trọt | Con người đã [trồng] lúa từ rất lâu.
+
+@ en-toefl | domesticate | 사람
+ex | Humans [domesticated] dogs thousands of years ago.
+ko | 가축화하다, 길들이다 | 인간은 수천 년 전에 개를 [길들였어요].
+ja | 家畜化する | 人間は何千年も前に犬を[家畜化しました]。
+zh | 驯化 | 几千年前人类就[驯化]了狗。
+es | domesticar | Los humanos [domesticaron] al perro hace miles de años.
+id | menjinakkan | Manusia [menjinakkan] anjing ribuan tahun lalu.
+vi | thuần hóa | Con người [thuần hóa] chó từ hàng nghìn năm trước.
+
+@ en-toefl | settlement | 장소
+ex | The first [settlement] was beside a river.
+ko | 정착지 | 최초의 [정착지]는 강가에 있었어요.
+ja | 集落 | 最初の[集落]は川のそばにありました。
+zh | 定居点, 聚落 | 最早的[聚落]在河边。
+es | asentamiento | El primer [asentamiento] estaba junto a un río.
+id | permukiman | [Permukiman] pertama ada di tepi sungai.
+vi | khu định cư | [Khu định cư] đầu tiên nằm bên sông.
+
+@ en-toefl | nomadic | 사람
+ex | They lived a [nomadic] life with their sheep.
+ko | 유목의, 떠돌아다니는 | 그들은 양을 데리고 [유목] 생활을 했어요.
+ja | 遊牧の | 彼らは羊を連れて[遊牧の]生活をしていました。
+zh | 游牧的 | 他们赶着羊过着[游牧]生活。
+es | nómada | Llevaban una vida [nómada] con sus ovejas.
+id | nomaden | Mereka hidup [nomaden] bersama domba mereka.
+vi | du mục | Họ sống đời [du mục] cùng đàn cừu.

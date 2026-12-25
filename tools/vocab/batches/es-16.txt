@@ -1,0 +1,224 @@
+@ es-delea | alto | 사람
+ex | Mi hermano es muy [alto].
+en | tall | My brother is very [tall].
+ko | 키가 크다, 높다 | 우리 형은 키가 아주 [커요].
+ja | 背が高い | 兄はとても[背が高いです]。
+zh | 高 | 我哥哥很[高]。
+id | tinggi | Kakak saya sangat [tinggi].
+vi | cao | Anh mình rất [cao].
+
+@ es-delea | bajo | 사람
+ex | Soy un poco [bajo].
+en | short (in height) | I'm a bit [short].
+ko | 키가 작다, 낮다 | 저는 키가 좀 [작아요].
+ja | 背が低い | 私は少し[背が低いです]。
+zh | 矮 | 我个子有点[矮]。
+id | pendek (badan) | Saya agak [pendek].
+vi | thấp | Mình hơi [thấp].
+
+@ es-delea | joven | 사람
+ex | El director es muy [joven].
+en | young | The director is very [young].
+ko | 젊다 | 원장님은 아주 [젊어요].
+ja | 若い | 校長はとても[若いです]。
+zh | 年轻 | 校长很[年轻]。
+id | muda | Direkturnya masih sangat [muda].
+vi | trẻ | Giám đốc còn rất [trẻ].
+
+@ es-delea | mayor | 사람
+ex | Mi abuela ya es muy [mayor].
+en | elderly, older | My grandma is very [old] now.
+ko | 나이가 많다 | 할머니는 [연세가 많으세요].
+ja | 年配の | 祖母はもうかなり[高齢です]。
+zh | 年纪大 | 我奶奶[年纪很大]了。
+id | lanjut usia | Nenek saya sudah sangat [sepuh].
+vi | lớn tuổi | Bà mình đã [lớn tuổi] lắm rồi.
+
+@ es-delea | gordo | 사람
+ex | El gato está muy [gordo].
+en | fat | The cat is very [fat].
+ko | 뚱뚱하다 | 고양이가 아주 [뚱뚱해요].
+ja | 太っている | その猫はとても[太っています]。
+zh | 胖 | 那只猫很[胖]。
+id | gemuk | Kucingnya [gemuk] sekali.
+vi | mập | Con mèo [mập] quá.
+
+@ es-delea | delgado | 사람
+ex | Es un chico alto y [delgado].
+en | thin, slim | He's a tall, [thin] boy.
+ko | 마르다, 날씬하다 | 그는 키가 크고 [마른] 청년이에요.
+ja | 痩せている | 彼は背が高くて[細い]青年です。
+zh | 瘦 | 他是个又高又[瘦]的男孩。
+id | kurus | Dia pemuda yang tinggi dan [kurus].
+vi | gầy | Cậu ấy cao và [gầy].
+
+@ es-delea | rubio | 사람
+ex | Tiene el pelo [rubio].
+en | blond | She has [blond] hair.
+ko | 금발의 | 그녀는 [금발] 머리예요.
+ja | 金髪の | 彼女は[金髪]です。
+zh | 金黄色的 | 她一头[金]发。
+id | pirang | Rambutnya [pirang].
+vi | màu vàng hoe | Cô ấy có mái tóc [vàng].
+
+@ es-delea | moreno | 사람
+ex | Mi madre es [morena].
+en | dark-haired | My mom is [dark-haired].
+ko | 갈색·검은 머리의 | 우리 엄마는 [검은 머리]예요.
+ja | 黒髪の | 母は[黒髪]です。
+zh | 深色头发的 | 我妈妈是[黑发]。
+id | berambut gelap | Ibu saya [berambut hitam].
+vi | tóc sẫm màu | Mẹ mình có mái tóc [đen].
+
+@ es-delea | simpático | 사람
+ex | Tu amigo es muy [simpático].
+en | nice, likeable | Your friend is very [nice].
+ko | 상냥하다, 호감 가다 | 친구분은 정말 [성격이 좋아요].
+ja | 感じがいい | あなたの友達はとても[感じがいいです]。
+zh | 和气，讨人喜欢 | 你朋友很[好相处]。
+id | menyenangkan | Temanmu sangat [menyenangkan].
+vi | dễ mến | Bạn của bạn rất [dễ mến].
+
+@ es-delea | divertido | 감정·생각
+ex | El viaje fue muy [divertido].
+en | fun | The trip was really [fun].
+ko | 재미있다 | 여행은 정말 [재미있었어요].
+ja | 楽しい | 旅行はとても[楽しかったです]。
+zh | 好玩 | 这次旅行很[好玩]。
+id | seru | Perjalanannya [seru] sekali.
+vi | vui | Chuyến đi rất [vui].
+
+@ es-delea | aburrido | 감정·생각
+ex | La película es un poco [aburrida].
+en | boring | The movie is a bit [boring].
+ko | 지루하다 | 그 영화는 좀 [지루해요].
+ja | つまらない | その映画は少し[つまらないです]。
+zh | 无聊 | 这部电影有点[无聊]。
+id | membosankan | Filmnya agak [membosankan].
+vi | chán | Bộ phim hơi [chán].
+
+@ es-delea | contento | 감정·생각
+ex | Estoy muy [contento] con mi nota.
+en | pleased, glad | I'm very [pleased] with my grade.
+ko | 기쁘다, 만족하다 | 점수가 나와서 아주 [기뻐요].
+ja | うれしい、満足だ | 成績に大変[満足しています]。
+zh | 高兴 | 我对成绩很[满意]。
+id | senang | Saya sangat [senang] dengan nilai saya.
+vi | vui mừng | Mình rất [hài lòng] với điểm số.
+
+@ es-delea | triste | 감정·생각
+ex | Hoy te veo [triste].
+en | sad | You look [sad] today.
+ko | 슬프다 | 오늘 [슬퍼] 보여요.
+ja | 悲しい | 今日は[悲しそう]ですね。
+zh | 难过 | 你今天看起来很[难过]。
+id | sedih | Hari ini kamu kelihatan [sedih].
+vi | buồn | Hôm nay trông bạn [buồn].
+
+@ es-delea | enfermo | 건강
+ex | No puede venir porque está [enfermo].
+en | sick, ill | He can't come because he's [sick].
+ko | 아프다 (병) | 그는 [아파서] 못 와요.
+ja | 病気の | 彼は[病気]なので来られません。
+zh | 生病 | 他[病]了，来不了。
+id | sakit (kurang sehat) | Dia tidak bisa datang karena [sakit].
+vi | bị ốm | Anh ấy bị [ốm] nên không đến được.
+
+@ es-delea | lleno | 기본 동사·형용사
+ex | El autobús va [lleno].
+en | full | The bus is [full].
+ko | 가득 차다 | 버스가 [꽉 찼어요].
+ja | いっぱいの | バスは[満員です]。
+zh | 满 | 公交车[满]了。
+id | penuh | Busnya [penuh].
+vi | đầy | Xe buýt [đầy] khách.
+
+@ es-delea | vacío | 기본 동사·형용사
+ex | La botella está [vacía].
+en | empty | The bottle is [empty].
+ko | 비어 있다 | 병이 [비었어요].
+ja | 空の | 瓶は[空です]。
+zh | 空 | 瓶子是[空]的。
+id | kosong | Botolnya [kosong].
+vi | trống rỗng | Cái chai [rỗng] rồi.
+
+@ es-delea | corto | 기본 동사·형용사
+ex | El camino es muy [corto].
+en | short (in length) | The way is very [short].
+ko | 짧다 | 길이 아주 [짧아요].
+ja | 短い | 道のりはとても[短いです]。
+zh | 短 | 这段路很[短]。
+id | pendek | Jalannya [pendek] sekali.
+vi | ngắn | Quãng đường rất [ngắn].
+
+@ es-delea | largo | 기본 동사·형용사
+ex | Este vestido me queda [largo].
+en | long | This dress is too [long] on me.
+ko | 길다 | 이 원피스는 저한테 [길어요].
+ja | 長い | このワンピースは私には[長いです]。
+zh | 长 | 这条裙子我穿着[长]了。
+id | panjang | Gaun ini ke[panjang]an buat saya.
+vi | dài | Cái đầm này mình mặc bị [dài].
+
+@ es-delea | rojo | 쇼핑·돈
+ex | Quiero el bolso [rojo].
+en | red | I want the [red] bag.
+ko | 빨갛다 | [빨간] 가방으로 주세요.
+ja | 赤い | [赤い]かばんが欲しいです。
+zh | 红色 | 我要那个[红]包。
+id | merah | Saya mau tas yang [merah].
+vi | màu đỏ | Mình muốn cái túi [đỏ].
+
+@ es-delea | azul | 쇼핑·돈
+ex | Lleva una chaqueta [azul].
+en | blue | He is wearing a [blue] jacket.
+ko | 파랗다 | 그는 [파란] 재킷을 입었어요.
+ja | 青い | 彼は[青い]上着を着ています。
+zh | 蓝色 | 他穿着一件[蓝]外套。
+id | biru | Dia memakai jaket [biru].
+vi | màu xanh dương | Anh ấy mặc áo khoác [xanh].
+
+@ es-delea | cerca | 장소
+ex | El metro está muy [cerca].
+en | near, close | The subway is very [close].
+ko | 가깝다 | 지하철역이 아주 [가까워요].
+ja | 近い | 地下鉄はすぐ[近くです]。
+zh | 近 | 地铁很[近]。
+id | dekat | Stasiun MRT-nya [dekat] sekali.
+vi | gần | Ga tàu điện rất [gần].
+
+@ es-delea | lejos | 장소
+ex | Mi casa está [lejos] del centro.
+en | far | My house is [far] from downtown.
+ko | 멀다 | 우리 집은 시내에서 [멀어요].
+ja | 遠い | 家は中心街から[遠いです]。
+zh | 远 | 我家离市中心很[远]。
+id | jauh | Rumah saya [jauh] dari pusat kota.
+vi | xa | Nhà mình [xa] trung tâm.
+
+@ es-delea | izquierda | 여행·교통
+ex | Gire a la [izquierda].
+en | left | Turn [left].
+ko | 왼쪽 | [왼쪽]으로 도세요.
+ja | 左 | [左]に曲がってください。
+zh | 左边 | 请向[左]拐。
+id | kiri | Belok [kiri].
+vi | bên trái | Rẽ [trái].
+
+@ es-delea | derecha | 여행·교통
+ex | El banco está a la [derecha].
+en | right | The bank is on the [right].
+ko | 오른쪽 | 은행은 [오른쪽]에 있어요.
+ja | 右 | 銀行は[右側]にあります。
+zh | 右边 | 银行在[右边]。
+id | kanan | Banknya ada di sebelah [kanan].
+vi | bên phải | Ngân hàng ở [bên phải].
+
+@ es-delea | también | 자주 쓰는 표현
+ex | Yo [también] quiero ir.
+en | also, too | I want to go [too].
+ko | 또한, ~도 | [저도] 가고 싶어요.
+ja | 〜も | 私[も]行きたいです。
+zh | 也 | 我[也]想去。
+id | juga | Saya [juga] ingin ikut.
+vi | cũng | Mình [cũng] muốn đi.

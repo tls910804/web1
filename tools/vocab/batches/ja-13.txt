@@ -1,0 +1,224 @@
+@ ja-n5 | 見る | 기본 동사·형용사
+ex | テレビを[見]ながら食べます。
+en | to see, watch | I eat while [watching] TV.
+ko | 보다 | 텔레비전을 [보면서] 먹어요.
+zh | 看 | 我边[看]电视边吃。
+es | ver, mirar | Como mientras [veo] la tele.
+id | melihat, menonton | Saya makan sambil [menonton] TV.
+vi | xem, nhìn | Mình vừa ăn vừa [xem] ti vi.
+
+@ ja-n5 | 読む | 회사·공부
+ex | 寝る前に本を[読み]ます。
+en | to read | I [read] before bed.
+ko | 읽다 | 자기 전에 책을 [읽어요].
+zh | 阅读 | 睡觉前我[看]书。
+es | leer | [Leo] antes de dormir.
+id | membaca | Saya [membaca] buku sebelum tidur.
+vi | đọc | Trước khi ngủ mình [đọc] sách.
+
+@ ja-n5 | 言う | 기본 동사·형용사
+ex | もう一度[言って]ください。
+en | to say | Please [say] that again.
+ko | (말을) 하다 | 다시 한번 [말씀해] 주세요.
+zh | 说 | 请再[说]一遍。
+es | decir | [Dígalo] otra vez, por favor.
+id | mengatakan | Tolong [katakan] sekali lagi.
+vi | nói (ra) | Bạn [nói] lại lần nữa nhé.
+
+@ ja-n5 | 呼ぶ | 일상·약속
+ex | タクシーを[呼んで]ください。
+en | to call (for) | Please [call] a taxi.
+ko | 부르다 | 택시를 [불러] 주세요.
+zh | 叫 | 请帮我[叫]辆出租车。
+es | pedir, llamar | [Llame] un taxi, por favor.
+id | memanggil | Tolong [panggilkan] taksi.
+vi | gọi (xe, người) | Bạn [gọi] giúp mình taxi.
+
+@ ja-n5 | 借りる | 일상·약속
+ex | 友だちに本を[借り]ました。
+en | to borrow | I [borrowed] a book from a friend.
+ko | 빌리다 | 친구에게 책을 [빌렸어요].
+zh | 借入 | 我向朋友[借]了一本书。
+es | pedir prestado | Le [pedí prestado] un libro a un amigo.
+id | meminjam | Saya [meminjam] buku dari teman.
+vi | mượn | Mình [mượn] sách của bạn.
+
+@ ja-n5 | 貸す | 일상·약속
+ex | ペンを[貸して]ください。
+en | to lend | Could you [lend] me a pen?
+ko | 빌려주다 | 펜 좀 [빌려주세요].
+zh | 借给 | 请[借]我一支笔。
+es | prestar | ¿Me [prestas] un bolígrafo?
+id | meminjamkan | Tolong [pinjamkan] pulpen.
+vi | cho mượn | Bạn [cho mình mượn] bút nhé.
+
+@ ja-n5 | 返す | 일상·약속
+ex | 図書館に本を[返し]ます。
+en | to give back, return | I'll [return] the book to the library.
+ko | 돌려주다, 반납하다 | 도서관에 책을 [반납해요].
+zh | 归还 | 我去图书馆[还]书。
+es | devolver | Voy a [devolver] el libro a la biblioteca.
+id | mengembalikan | Saya akan [mengembalikan] buku ke perpustakaan.
+vi | trả lại | Mình đem [trả] sách cho thư viện.
+
+@ ja-n5 | 消す | 일상·약속
+ex | 出かける前に電気を[消し]ます。
+en | to turn off | I [turn off] the lights before going out.
+ko | 끄다 | 나가기 전에 불을 [꺼요].
+zh | 关（灯） | 出门前我[关]灯。
+es | apagar | [Apago] la luz antes de salir.
+id | mematikan | Saya [mematikan] lampu sebelum pergi.
+vi | tắt | Trước khi ra ngoài mình [tắt] đèn.
+
+@ ja-n5 | つける | 일상·약속
+ex | 暗いから電気を[つけ]ましょう。
+en | to turn on | It's dark, so let's [turn on] the light.
+ko | 켜다 | 어두우니까 불을 [켭시다].
+zh | 打开（灯） | 太暗了，[开]灯吧。
+es | encender | Está oscuro, vamos a [encender] la luz.
+id | menyalakan | Gelap, ayo [nyalakan] lampu.
+vi | bật | Tối quá, [bật] đèn lên đi.
+
+@ ja-n5 | 切る | 음식
+ex | 野菜を小さく[切り]ます。
+en | to cut | I [cut] the vegetables small.
+ko | 자르다, 썰다 | 채소를 작게 [썰어요].
+zh | 切 | 我把菜[切]小。
+es | cortar | [Corto] la verdura en trozos pequeños.
+id | memotong | Saya [memotong] sayur kecil-kecil.
+vi | cắt, thái | Mình [thái] rau thành miếng nhỏ.
+
+@ ja-n5 | 吸う | 건강
+ex | ここでタバコを[吸わ]ないでください。
+en | to smoke, inhale | Please don't [smoke] here.
+ko | (담배를) 피우다 | 여기서 담배를 [피우지] 마세요.
+zh | 吸, 抽 | 请不要在这里[抽]烟。
+es | fumar, aspirar | No [fume] aquí, por favor.
+id | mengisap | Tolong jangan [merokok] di sini.
+vi | hút | Đừng [hút] thuốc ở đây.
+
+@ ja-n5 | 死ぬ | 기본 동사·형용사
+ex | 水がないと花が[死に]ます。
+en | to die | Flowers will [die] without water.
+ko | 죽다 | 물이 없으면 꽃이 [죽어요].
+zh | 死 | 没有水花会[死]的。
+es | morir | Sin agua las flores se [mueren].
+id | mati | Tanpa air, bunga akan [mati].
+vi | chết | Không có nước thì hoa sẽ [chết].
+
+@ ja-n5 | 咲く | 날씨·건강
+ex | 公園に桜が[咲いて]います。
+en | to bloom | The cherry blossoms are [blooming] in the park.
+ko | (꽃이) 피다 | 공원에 벚꽃이 [피었어요].
+zh | 开花 | 公园里樱花[开]了。
+es | florecer | Los cerezos están [en flor] en el parque.
+id | mekar | Bunga sakura sedang [mekar] di taman.
+vi | nở | Hoa anh đào đang [nở] ở công viên.
+
+@ ja-n5 | 晴れる | 날씨·건강
+ex | 午後から[晴れる]でしょう。
+en | to clear up | It will [clear up] in the afternoon.
+ko | (날이) 개다 | 오후부터 [개겠어요].
+zh | 放晴 | 下午会[放晴]吧。
+es | despejarse | Por la tarde [se despejará].
+id | menjadi cerah | Mulai sore akan [cerah].
+vi | hửng nắng | Từ chiều trời sẽ [hửng nắng].
+
+@ ja-n5 | 曇る | 날씨·건강
+ex | 朝から空が[曇って]います。
+en | to get cloudy | The sky has been [cloudy] since morning.
+ko | 흐리다 | 아침부터 하늘이 [흐려요].
+zh | 阴天 | 从早上起天就[阴]着。
+es | nublarse | Está [nublado] desde la mañana.
+id | mendung | Sejak pagi langit [mendung].
+vi | nhiều mây | Trời [âm u] từ sáng.
+
+@ ja-n5 | 降る | 날씨·건강
+ex | 夜、雪が[降り]ました。
+en | to fall (rain, snow) | Snow [fell] last night.
+ko | (비·눈이) 내리다 | 밤에 눈이 [왔어요].
+zh | 下（雨雪） | 夜里[下]雪了。
+es | caer (lluvia, nieve) | Anoche [cayó] nieve.
+id | turun (hujan, salju) | Semalam [turun] salju.
+vi | rơi (mưa, tuyết) | Đêm qua tuyết [rơi].
+
+@ ja-n5 | 吹く | 날씨·건강
+ex | 強い風が[吹いて]います。
+en | to blow | A strong wind is [blowing].
+ko | (바람이) 불다 | 센 바람이 [불고 있어요].
+zh | 刮, 吹 | 正在[刮]大风。
+es | soplar | Está [soplando] un viento fuerte.
+id | bertiup | Angin kencang sedang [bertiup].
+vi | thổi | Gió mạnh đang [thổi].
+
+@ ja-n5 | 雪 | 날씨·건강
+ex | [雪]で電車が止まりました。
+en | snow | The trains stopped because of the [snow].
+ko | 눈 (날씨) | [눈] 때문에 전철이 멈췄어요.
+zh | 雪 | 因为下[雪]，电车停了。
+es | nieve | El tren se ha parado por la [nieve].
+id | salju | Kereta berhenti karena [salju].
+vi | tuyết | Tàu dừng vì [tuyết].
+
+@ ja-n5 | 川 | 장소
+ex | [川]の水はきれいです。
+en | river | The water in the [river] is clean.
+ko | 강 | [강]물이 깨끗해요.
+zh | 河 | [河]水很干净。
+es | río | El agua del [río] está limpia.
+id | sungai | Air [sungai]nya jernih.
+vi | con sông | Nước [sông] trong lắm.
+
+@ ja-n5 | 橋 | 장소
+ex | あの[橋]を渡ってください。
+en | bridge | Please cross that [bridge].
+ko | 다리 (건너는) | 저 [다리]를 건너세요.
+zh | 桥 | 请过那座[桥]。
+es | puente | Cruce aquel [puente].
+id | jembatan | Silakan seberangi [jembatan] itu.
+vi | cây cầu | Bạn đi qua [cầu] kia nhé.
+
+@ ja-n5 | 犬 | 취미·일
+ex | 家で[犬]を飼っています。
+en | dog | We have a [dog] at home.
+ko | 개 | 집에서 [개]를 키워요.
+zh | 狗 | 我家养了一只[狗]。
+es | perro | En casa tenemos un [perro].
+id | anjing | Di rumah kami memelihara [anjing].
+vi | con chó | Nhà mình nuôi [chó].
+
+@ ja-n5 | 猫 | 취미·일
+ex | [猫]がいすの上で寝ています。
+en | cat | The [cat] is sleeping on the chair.
+ko | 고양이 | [고양이]가 의자 위에서 자요.
+zh | 猫 | [猫]在椅子上睡觉。
+es | gato | El [gato] duerme en la silla.
+id | kucing | [Kucing] tidur di atas kursi.
+vi | con mèo | Con [mèo] đang ngủ trên ghế.
+
+@ ja-n5 | 鳥 | 날씨·건강
+ex | [鳥]の声で目が覚めました。
+en | bird | A [bird]'s song woke me up.
+ko | 새 (동물) | [새] 소리에 잠이 깼어요.
+zh | 鸟 | 我被[鸟]叫声吵醒了。
+es | pájaro | Me despertó el canto de un [pájaro].
+id | burung | Saya terbangun oleh suara [burung].
+vi | con chim | Mình thức dậy vì tiếng [chim].
+
+@ ja-n5 | 灰皿 | 장소
+ex | すみません、[灰皿]はありますか。
+en | ashtray | Excuse me, do you have an [ashtray]?
+ko | 재떨이 | 저기요, [재떨이] 있어요?
+zh | 烟灰缸 | 请问有[烟灰缸]吗？
+es | cenicero | Perdone, ¿tiene un [cenicero]?
+id | asbak | Permisi, ada [asbak]?
+vi | gạt tàn | Xin lỗi, có [gạt tàn] không ạ?
+
+@ ja-n5 | 冷蔵庫 | 음식
+ex | 牛乳は[冷蔵庫]に入れてください。
+en | refrigerator | Put the milk in the [fridge].
+ko | 냉장고 | 우유는 [냉장고]에 넣어 주세요.
+zh | 冰箱 | 请把牛奶放进[冰箱]。
+es | nevera | Mete la leche en la [nevera].
+id | kulkas | Tolong masukkan susu ke [kulkas].
+vi | tủ lạnh | Bạn cất sữa vào [tủ lạnh] nhé.

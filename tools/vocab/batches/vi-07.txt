@@ -1,0 +1,224 @@
+@ vi | vui | 감정·생각
+ex | Gặp lại bạn tôi [vui] lắm.
+en | happy, glad | I'm so [glad] to see you again.
+ko | 기쁘다, 즐겁다 | 다시 만나서 정말 [기뻐요].
+ja | うれしい、楽しい | また会えてとても[うれしい]です。
+zh | 高兴 | 再见到你我很[高兴]。
+es | alegre, contento | Estoy muy [contento] de volver a verte.
+id | senang | Saya [senang] sekali bertemu kamu lagi.
+
+@ vi | buồn | 감정·생각
+ex | Xem phim đó xong tôi [buồn] mãi.
+en | sad | I felt [sad] for a long time after that movie.
+ko | 슬프다 | 그 영화를 보고 한참 [슬펐어요].
+ja | 悲しい | あの映画を見てずっと[悲し]かったです。
+zh | 难过 | 看完那部电影我[难过]了很久。
+es | triste | Me quedé [triste] mucho rato tras la película.
+id | sedih | Habis nonton film itu saya [sedih] lama.
+
+@ vi | sợ | 감정·생각
+ex | Em bé [sợ] bóng tối.
+en | to be afraid | The little one is [afraid] of the dark.
+ko | 무서워하다 | 아이가 어둠을 [무서워해요].
+ja | 怖がる | この子は暗闇を[怖がります]。
+zh | 害怕 | 小宝宝[怕]黑。
+es | tener miedo | El niño tiene [miedo] a la oscuridad.
+id | takut | Si kecil [takut] gelap.
+
+@ vi | giận | 감정·생각
+ex | Cô ấy [giận] vì tôi đến trễ.
+en | angry | She's [angry] because I was late.
+ko | 화나다 | 제가 늦어서 그녀가 [화났어요].
+ja | 怒る | 私が遅れたので彼女は[怒って]います。
+zh | 生气 | 我迟到了，她[生气]了。
+es | enfadado | Ella está [enfadada] porque llegué tarde.
+id | marah | Dia [marah] karena saya telat.
+
+@ vi | lo | 감정·생각
+ex | Mẹ [lo] vì con chưa về.
+en | to worry | Mom is [worried] because you aren't home yet.
+ko | 걱정하다 | 네가 아직 안 와서 엄마가 [걱정해요].
+ja | 心配する | まだ帰らないのでお母さんは[心配して]いますよ。
+zh | 担心 | 你还没回来，妈妈很[担心]。
+es | preocuparse | Mamá está [preocupada] porque no has vuelto.
+id | khawatir | Ibu [khawatir] karena kamu belum pulang.
+
+@ vi | nghĩ | 감정·생각
+ex | Tôi [nghĩ] ngày mai sẽ mưa.
+en | to think | I [think] it will rain tomorrow.
+ko | 생각하다 | 내일 비가 올 것 같다고 [생각해요].
+ja | 思う、考える | 明日は雨だと[思い]ます。
+zh | 想，觉得 | 我[想]明天会下雨。
+es | pensar, creer | [Creo] que mañana va a llover.
+id | pikir | Saya [pikir] besok akan hujan.
+
+@ vi | nhớ | 감정·생각
+ex | Đi xa, tôi [nhớ] nhà lắm.
+en | to miss, to remember | Being far away, I [miss] home a lot.
+ko | 그리워하다, 기억하다 | 멀리 있으니 집이 많이 [그리워요].
+ja | 恋しく思う、覚える | 遠くにいると家が[恋しい]です。
+zh | 想念，记得 | 出门在外，我很[想]家。
+es | echar de menos, recordar | Estando lejos, [echo de menos] mi casa.
+id | rindu, ingat | Jauh begini, saya [rindu] rumah.
+
+@ vi | quên | 감정·생각
+ex | Tôi lại [quên] chìa khóa rồi.
+en | to forget | I [forgot] my keys again.
+ko | 잊다, 깜빡하다 | 또 열쇠를 [깜빡했어요].
+ja | 忘れる | また鍵を[忘れ]ました。
+zh | 忘记 | 我又[忘]带钥匙了。
+es | olvidar | Otra vez me he [olvidado] las llaves.
+id | lupa | Saya [lupa] bawa kunci lagi.
+
+@ vi | chìa khóa | 자주 쓰는 표현
+ex | Bạn thấy [chìa khóa] của tôi đâu không?
+en | key | Have you seen my [key]?
+ko | 열쇠 | 제 [열쇠] 못 봤어요?
+ja | 鍵 | 私の[鍵]を見ませんでしたか。
+zh | 钥匙 | 你看见我的[钥匙]了吗？
+es | llave | ¿Has visto mi [llave]?
+id | kunci | Kamu lihat [kunci] saya?
+
+@ vi | giúp | 자주 쓰는 표현
+ex | Bạn [giúp] tôi một tay được không?
+en | to help | Can you [help] me out?
+ko | 돕다 | 좀 [도와]줄 수 있어요?
+ja | 手伝う、助ける | ちょっと[手伝って]もらえますか。
+zh | 帮，帮助 | 你能[帮]我一下吗？
+es | ayudar | ¿Me puedes [ayudar] un momento?
+id | membantu | Bisa [bantu] saya sebentar?
+
+@ vi | xin | 자주 쓰는 표현
+ex | Tôi muốn [xin] nghỉ một ngày.
+en | to ask for, to request | I'd like to [ask for] a day off.
+ko | 부탁하다, 신청하다 | 하루 휴가를 [신청하고] 싶어요.
+ja | 願い出る | 一日休みを[いただき]たいです。
+zh | 请（假），讨 | 我想[请]一天假。
+es | pedir (permiso) | Quiero [pedir] un día libre.
+id | minta (izin) | Saya mau [minta] libur sehari.
+
+@ vi | mời | 자주 쓰는 표현
+ex | [Mời] anh ngồi xuống đây.
+en | please (inviting), to invite | [Please] have a seat here.
+ko | 권하다, 초대하다 | 여기 앉으[세요].
+ja | どうぞ、招待する | [どうぞ]こちらにお掛けください。
+zh | 请（邀请） | [请]在这儿坐。
+es | invitar, adelante | [Por favor], siéntese aquí.
+id | silakan | [Silakan] duduk di sini.
+
+@ vi | chúc | 자주 쓰는 표현
+ex | [Chúc] bạn ngủ ngon.
+en | to wish | I [wish] you a good night.
+ko | 기원하다, 빌어 주다 | 잘 자기를 [바랄게요].
+ja | 祈る、願う | ゆっくり眠れるよう[お祈りしています]。
+zh | 祝 | [祝]你晚安。
+es | desear | Te [deseo] que duermas bien.
+id | semoga, selamat | [Selamat] tidur, ya.
+
+@ vi | đừng | 자주 쓰는 표현
+ex | [Đừng] lo, mọi chuyện ổn mà.
+en | don't | [Don't] worry, everything's fine.
+ko | ~하지 마 | 걱정하지 [마세요], 다 괜찮아요.
+ja | 〜しないで | 心配し[ないで]ください、大丈夫ですよ。
+zh | 别 | [别]担心，没事的。
+es | no (+ imperativo) | [No] te preocupes, todo está bien.
+id | jangan | [Jangan] khawatir, semuanya baik.
+
+@ vi | ổn | 자주 쓰는 표현
+ex | Dạo này sức khỏe bà vẫn [ổn].
+en | fine, all right | Grandma's health has been [fine] lately.
+ko | 별 탈 없다, 무난하다 | 요즘 할머니 건강은 [괜찮으세요].
+ja | 大丈夫、順調 | 最近、祖母の体調は[大丈夫]です。
+zh | 还好，稳定 | 最近奶奶身体还[好]。
+es | bien, estable | La salud de la abuela va [bien] últimamente.
+id | baik-baik saja | Akhir-akhir ini kesehatan Nenek [baik-baik saja].
+
+@ vi | dậy | 일상·약속
+ex | Sáng nào tôi cũng [dậy] lúc sáu giờ.
+en | to get up | I [get up] at six every morning.
+ko | 일어나다(기상) | 저는 매일 아침 여섯 시에 [일어나요].
+ja | 起きる | 毎朝六時に[起き]ます。
+zh | 起床 | 我每天早上六点[起床]。
+es | levantarse | Me [levanto] a las seis cada mañana.
+id | bangun | Setiap pagi saya [bangun] jam enam.
+
+@ vi | tắm | 일상·약속
+ex | Đi làm về tôi [tắm] ngay.
+en | to shower, to bathe | I [shower] right after work.
+ko | 샤워하다, 목욕하다 | 퇴근하면 바로 [씻어요].
+ja | シャワーを浴びる | 仕事から帰るとすぐ[シャワーを浴び]ます。
+zh | 洗澡 | 我下班回来马上[洗澡]。
+es | ducharse | Al volver del trabajo me [ducho] enseguida.
+id | mandi | Pulang kerja saya langsung [mandi].
+
+@ vi | rửa | 일상·약속
+ex | Ăn xong anh [rửa] bát giúp em.
+en | to wash | Please [wash] the dishes after eating.
+ko | 씻다(손, 그릇) | 다 먹고 그릇 좀 [씻어] 주세요.
+ja | 洗う | 食べ終わったらお皿を[洗って]ください。
+zh | 洗 | 吃完帮我[洗]一下碗。
+es | fregar, lavar | Después de comer, [lava] los platos, porfa.
+id | mencuci | Habis makan, tolong [cuci] piring.
+
+@ vi | giặt | 일상·약속
+ex | Cuối tuần tôi mới [giặt] quần áo.
+en | to do laundry | I only [wash] clothes on weekends.
+ko | 빨래하다 | 저는 주말에야 [빨래해요].
+ja | 洗濯する | 週末にまとめて[洗濯し]ます。
+zh | 洗（衣服） | 我周末才[洗]衣服。
+es | lavar la ropa | Solo [lavo] la ropa los fines de semana.
+id | mencuci pakaian | Saya [mencuci] baju cuma akhir pekan.
+
+@ vi | dọn | 일상·약속
+ex | Tết đến, cả nhà cùng [dọn] nhà.
+en | to tidy up | For Tet, the whole family [cleans up] the house.
+ko | 치우다, 정리하다 | 설이 되면 온 가족이 집을 [치워요].
+ja | 片付ける | テトには家族全員で家を[片付け]ます。
+zh | 收拾 | 过年时全家一起[收拾]屋子。
+es | ordenar, recoger | Por el Tet toda la familia [ordena] la casa.
+id | membereskan | Menjelang Tet, sekeluarga [beres-beres] rumah.
+
+@ vi | nấu | 음식
+ex | Bố tôi [nấu] ăn ngon lắm.
+en | to cook | My dad [cooks] really well.
+ko | 요리하다 | 우리 아빠는 [요리]를 정말 잘해요.
+ja | 料理する | 父の[料理]はとてもおいしいです。
+zh | 做饭，煮 | 我爸爸[做]饭很好吃。
+es | cocinar | Mi padre [cocina] de maravilla.
+id | memasak | Ayah saya pintar [memasak].
+
+@ vi | mở | 기본 동사·형용사
+ex | Nóng quá, [mở] cửa sổ ra đi.
+en | to open | It's too hot; [open] the window.
+ko | 열다 | 너무 더우니 창문 좀 [열어 주세요].
+ja | 開ける | 暑いので窓を[開けて]ください。
+zh | 打开 | 太热了，把窗户[打开]吧。
+es | abrir | Hace mucho calor, [abre] la ventana.
+id | membuka | Panas sekali, [buka] jendelanya.
+
+@ vi | đóng | 기본 동사·형용사
+ex | Ra ngoài nhớ [đóng] cửa nhé.
+en | to close, to shut | Remember to [close] the door when you go out.
+ko | 닫다 | 나갈 때 문 꼭 [닫아]요.
+ja | 閉める | 出かけるときはドアを[閉めて]ください。
+zh | 关（门窗） | 出门记得[关]门。
+es | cerrar | Acuérdate de [cerrar] la puerta al salir.
+id | menutup | Kalau keluar, jangan lupa [tutup] pintu.
+
+@ vi | bật | 기본 동사·형용사
+ex | Trời tối rồi, [bật] đèn lên.
+en | to turn on | It's dark, so [turn on] the light.
+ko | 켜다 | 어두워졌으니 불 좀 [켜] 주세요.
+ja | （電気を）つける | 暗くなったので電気を[つけて]ください。
+zh | 开（电器） | 天黑了，把灯[打开]。
+es | encender | Ya es de noche, [enciende] la luz.
+id | menyalakan | Sudah gelap, [nyalakan] lampunya.
+
+@ vi | tắt | 기본 동사·형용사
+ex | Đi ngủ thì [tắt] ti vi đi.
+en | to turn off | [Turn off] the TV when you go to bed.
+ko | 끄다 | 잘 거면 텔레비전 [꺼] 주세요.
+ja | 消す | 寝るならテレビを[消して]ください。
+zh | 关掉 | 睡觉就把电视[关掉]。
+es | apagar | Si te vas a dormir, [apaga] la tele.
+id | mematikan | Kalau mau tidur, [matikan] TV-nya.

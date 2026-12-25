@@ -1,0 +1,224 @@
+@ vi-nltv | thời tiết | 날씨·건강
+ex | [Thời tiết] ở Đà Lạt rất dễ chịu.
+en | weather | The [weather] in Da Lat is very pleasant.
+ko | 날씨 | 달랏의 [날씨]는 정말 좋아요.
+ja | 天気、気候 | ダラットの[気候]はとても快適です。
+zh | 天气 | 大叻的[天气]很舒服。
+es | clima, tiempo | El [clima] de Da Lat es muy agradable.
+id | cuaca | [Cuaca] di Da Lat sangat nyaman.
+
+@ vi-nltv | mùa | 날씨·건강
+ex | Tôi thích [mùa] thu Hà Nội.
+en | season | I love the autumn [season] in Hanoi.
+ko | 계절, 철 | 저는 하노이의 가을[철]을 좋아해요.
+ja | 季節 | ハノイの秋という[季節]が好きです。
+zh | 季节 | 我喜欢河内的秋[季]。
+es | estación, temporada | Me encanta la [estación] de otoño en Hanói.
+id | musim | Saya suka [musim] gugur di Hanoi.
+
+@ vi-nltv | bão | 날씨·건강
+ex | Có [bão] nên chuyến bay bị hoãn.
+en | storm, typhoon | The flight was delayed because of the [typhoon].
+ko | 태풍, 폭풍 | [태풍] 때문에 비행기가 연착됐어요.
+ja | 台風、嵐 | [台風]で便が遅れました。
+zh | 台风，风暴 | 因为[台风]，航班延误了。
+es | tormenta, tifón | El vuelo se retrasó por el [tifón].
+id | badai, topan | Penerbangan ditunda karena ada [badai].
+
+@ vi-nltv | môi trường | 자주 쓰는 표현
+ex | Chúng ta nên bảo vệ [môi trường].
+en | environment | We should protect the [environment].
+ko | 환경 | 우리는 [환경]을 지켜야 해요.
+ja | 環境 | [環境]を守るべきです。
+zh | 环境 | 我们应该保护[环境]。
+es | medio ambiente | Deberíamos cuidar el [medio ambiente].
+id | lingkungan | Kita harus menjaga [lingkungan].
+
+@ vi-nltv | sức khỏe | 건강
+ex | Chúc ông bà luôn dồi dào [sức khỏe].
+en | health | I wish you both good [health].
+ko | 건강 | 할아버지 할머니 늘 [건강]하세요.
+ja | 健康 | おじいちゃんおばあちゃん、いつまでもお[元気で]いてください。
+zh | 健康，身体 | 祝爷爷奶奶[身体]健康。
+es | salud | Les deseo mucha [salud], abuelos.
+id | kesehatan | Semoga Kakek Nenek selalu diberi [kesehatan].
+
+@ vi-nltv | tập thể dục | 건강
+ex | Mỗi sáng bác tôi [tập thể dục].
+en | to exercise | My uncle [exercises] every morning.
+ko | 운동하다 | 큰아버지는 매일 아침 [운동하세요].
+ja | 運動する、体操する | おじは毎朝[体操して]います。
+zh | 锻炼身体 | 我伯伯每天早上[锻炼]。
+es | hacer ejercicio | Mi tío [hace ejercicio] todas las mañanas.
+id | berolahraga | Paman saya [berolahraga] tiap pagi.
+
+@ vi-nltv | nghỉ ngơi | 건강
+ex | Bạn nên [nghỉ ngơi] vài ngày.
+en | to rest | You should [rest] for a few days.
+ko | 쉬다, 휴식하다 | 며칠 [쉬는] 게 좋겠어요.
+ja | 休む、休養する | 何日か[休んだ]ほうがいいですよ。
+zh | 休息 | 你应该[休息]几天。
+es | descansar | Deberías [descansar] unos días.
+id | beristirahat | Sebaiknya kamu [beristirahat] beberapa hari.
+
+@ vi-nltv | cảm | 건강
+ex | Dầm mưa nên tôi bị [cảm].
+en | to catch a cold | I got soaked and caught a [cold].
+ko | 감기에 걸리다 | 비를 맞아서 [감기]에 걸렸어요.
+ja | 風邪をひく | 雨にぬれて[風邪]をひきました。
+zh | 感冒 | 我淋了雨，[感冒]了。
+es | resfriarse | Me mojé con la lluvia y me he [resfriado].
+id | masuk angin, pilek | Saya kehujanan jadi [pilek].
+
+@ vi-nltv | sốt | 건강
+ex | Đêm qua bé bị [sốt] cao.
+en | fever | The baby had a high [fever] last night.
+ko | 열(몸의 열) | 어젯밤에 아기가 [열]이 높았어요.
+ja | 熱 | 昨夜、赤ちゃんは高い[熱]が出ました。
+zh | 发烧 | 宝宝昨晚[发]高烧。
+es | fiebre | Anoche el niño tuvo mucha [fiebre].
+id | demam | Tadi malam si kecil [demam] tinggi.
+
+@ vi-nltv | ho | 건강
+ex | Anh ấy [ho] suốt cả đêm.
+en | to cough | He [coughed] all night long.
+ko | 기침하다 | 그는 밤새 [기침했어요].
+ja | 咳をする | 彼は一晩中[咳をして]いました。
+zh | 咳嗽 | 他[咳]了一整夜。
+es | toser | Estuvo [tosiendo] toda la noche.
+id | batuk | Dia [batuk] sepanjang malam.
+
+@ vi-nltv | khám | 건강
+ex | Chiều nay tôi đi [khám] răng.
+en | to have a medical check | I'm getting my teeth [checked] this afternoon.
+ko | 진찰받다 | 오늘 오후에 치과 [진료] 받으러 가요.
+ja | 診察を受ける | 午後、歯を[診て]もらいに行きます。
+zh | 看病，检查 | 今天下午我去[看]牙。
+es | hacerse una revisión | Esta tarde voy a que me [revisen] los dientes.
+id | periksa | Sore ini saya mau [periksa] gigi.
+
+@ vi-nltv | thực đơn | 음식
+ex | Cho chúng tôi xem [thực đơn] nhé.
+en | menu | Could we see the [menu]?
+ko | 메뉴, 차림표 | [메뉴] 좀 보여 주세요.
+ja | メニュー | [メニュー]を見せてください。
+zh | 菜单 | 请给我们看一下[菜单]。
+es | carta, menú | ¿Nos trae la [carta], por favor?
+id | daftar menu | Boleh kami lihat [menu]nya?
+
+@ vi-nltv | gọi món | 음식
+ex | Chờ bạn đến rồi mình [gọi món].
+en | to order food | Let's [order] when our friend arrives.
+ko | 음식을 주문하다 | 친구 오면 [주문해요].
+ja | 料理を注文する | 友達が来てから[注文し]ましょう。
+zh | 点菜 | 等朋友来了再[点菜]。
+es | pedir la comida | [Pedimos] cuando llegue el amigo.
+id | pesan makanan | Kita [pesan makanan] kalau teman sudah datang.
+
+@ vi-nltv | thanh toán | 쇼핑·돈
+ex | Tôi [thanh toán] bằng thẻ được không?
+en | to pay, to settle | Can I [pay] by card?
+ko | 결제하다 | 카드로 [결제해도] 돼요?
+ja | 支払う | カードで[支払え]ますか。
+zh | 付款，结账 | 可以刷卡[结账]吗？
+es | pagar | ¿Puedo [pagar] con tarjeta?
+id | membayar | Bisa [bayar] pakai kartu?
+
+@ vi-nltv | tiền mặt | 쇼핑·돈
+ex | Ở đây chỉ nhận [tiền mặt].
+en | cash | They only take [cash] here.
+ko | 현금 | 여기는 [현금]만 받아요.
+ja | 現金 | ここは[現金]しか使えません。
+zh | 现金 | 这里只收[现金]。
+es | efectivo | Aquí solo aceptan [efectivo].
+id | uang tunai | Di sini hanya terima [tunai].
+
+@ vi-nltv | giảm giá | 쇼핑·돈
+ex | Cuối năm cửa hàng nào cũng [giảm giá].
+en | discount, to cut prices | Every shop has a [sale] at year's end.
+ko | 할인하다 | 연말에는 가게마다 [할인해요].
+ja | 値引きする | 年末はどの店も[値下げし]ます。
+zh | 打折 | 年底家家店都[打折]。
+es | rebajar, descuento | A fin de año todas las tiendas hacen [rebajas].
+id | diskon | Akhir tahun semua toko kasih [diskon].
+
+@ vi-nltv | hóa đơn | 쇼핑·돈
+ex | Cho tôi xin [hóa đơn] nhé.
+en | bill, receipt | Could I have the [receipt], please?
+ko | 영수증, 계산서 | [영수증] 좀 주세요.
+ja | 領収書 | [領収書]をください。
+zh | 发票，账单 | 请给我开张[发票]。
+es | factura, recibo | ¿Me da el [recibo], por favor?
+id | struk, tagihan | Minta [struk]nya, ya.
+
+@ vi-nltv | chất lượng | 쇼핑·돈
+ex | Hàng này rẻ mà [chất lượng] tốt.
+en | quality | This is cheap but good [quality].
+ko | 품질 | 이 물건은 싸면서 [품질]이 좋아요.
+ja | 品質 | この品は安いのに[品質]がいいです。
+zh | 质量 | 这货便宜，[质量]还好。
+es | calidad | Es barato y de buena [calidad].
+id | kualitas | Barang ini murah tapi [kualitas]nya bagus.
+
+@ vi-nltv | lương | 회사·공부
+ex | Công ty trả [lương] vào ngày năm.
+en | salary | The company pays [salaries] on the fifth.
+ko | 월급, 급여 | 회사는 5일에 [월급]을 줘요.
+ja | 給料 | 会社の[給料]日は五日です。
+zh | 工资 | 公司五号发[工资]。
+es | sueldo | La empresa paga el [sueldo] el día cinco.
+id | gaji | Kantor membayar [gaji] tanggal lima.
+
+@ vi-nltv | tiết kiệm | 쇼핑·돈
+ex | Tôi đang [tiết kiệm] để mua nhà.
+en | to save (money) | I'm [saving up] to buy a house.
+ko | 저축하다, 아끼다 | 집을 사려고 [저축하고] 있어요.
+ja | 貯金する、節約する | 家を買うために[貯金して]います。
+zh | 攒钱，节省 | 我在[攒钱]买房。
+es | ahorrar | Estoy [ahorrando] para comprar una casa.
+id | menabung, hemat | Saya sedang [menabung] untuk beli rumah.
+
+@ vi-nltv | vay | 쇼핑·돈
+ex | Anh ấy [vay] ngân hàng để mở quán.
+en | to borrow (money) | He [borrowed] from the bank to open a shop.
+ko | 대출받다, 빌리다(돈) | 그는 가게를 열려고 은행에서 [대출받았어요].
+ja | （お金を）借りる | 彼は店を開くため銀行から[借り]ました。
+zh | 借（钱），贷款 | 他向银行[贷款]开店。
+es | pedir un préstamo | [Pidió un préstamo] al banco para abrir un local.
+id | meminjam uang | Dia [pinjam] uang bank untuk buka warung.
+
+@ vi-nltv | gửi | 일상·약속
+ex | Tôi ra bưu điện [gửi] quà.
+en | to send | I'm going to the post office to [send] a gift.
+ko | 보내다, 부치다 | 선물 [부치러] 우체국에 가요.
+ja | 送る | 郵便局へ贈り物を[送り]に行きます。
+zh | 寄，发送 | 我去邮局[寄]礼物。
+es | enviar | Voy a Correos a [enviar] un regalo.
+id | mengirim | Saya ke kantor pos untuk [mengirim] hadiah.
+
+@ vi-nltv | nhận | 일상·약속
+ex | Bạn đã [nhận] được thư chưa?
+en | to receive | Have you [received] the letter?
+ko | 받다 | 편지 [받았어요]?
+ja | 受け取る | 手紙はもう[受け取り]ましたか。
+zh | 收到，接收 | 你[收]到信了吗？
+es | recibir | ¿Has [recibido] la carta?
+id | menerima | Sudah [terima] suratnya?
+
+@ vi-nltv | trả | 쇼핑·돈
+ex | Mai tôi [trả] sách cho thư viện.
+en | to return, to pay back | I'll [return] the books to the library tomorrow.
+ko | 돌려주다, 반납하다 | 내일 도서관에 책을 [반납해요].
+ja | 返す | 明日、図書館に本を[返し]ます。
+zh | 归还 | 我明天去图书馆[还]书。
+es | devolver | Mañana [devuelvo] los libros a la biblioteca.
+id | mengembalikan | Besok saya [kembalikan] buku ke perpustakaan.
+
+@ vi-nltv | mượn | 회사·공부
+ex | Cho mình [mượn] cái bút một lát.
+en | to borrow (things) | May I [borrow] your pen for a moment?
+ko | 빌리다(물건) | 펜 좀 잠깐 [빌려도] 돼요?
+ja | （物を）借りる | ちょっとペンを[お借り]できますか。
+zh | 借（东西） | 笔[借]我用一下。
+es | tomar prestado | ¿Puedo [tomar prestado] tu boli un momento?
+id | meminjam | [Pinjam] pulpennya sebentar, ya.

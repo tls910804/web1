@@ -1,0 +1,224 @@
+@ id | dari | 장소
+ex | Saya baru pulang [dari] kantor.
+en | from | I just got back [from] the office.
+ko | ~에서, ~부터 | 방금 회사[에서] 돌아왔어요.
+ja | ～から | 会社[から]帰ったところです。
+zh | 从 | 我刚[从]公司回来。
+es | de, desde | Acabo de volver [de] la oficina.
+vi | từ | Mình vừa [từ] công ty về.
+
+@ id | untuk | 자주 쓰는 표현
+ex | Kue ini [untuk] kamu.
+en | for | This cake is [for] you.
+ko | ~을 위해, ~에게 줄 | 이 케이크는 너[를 위한] 거예요.
+ja | ～のために, ～の分 | このケーキは君[のため]です。
+zh | 给, 为了 | 这个蛋糕是[给]你的。
+es | para | Este pastel es [para] ti.
+vi | dành cho | Cái bánh này [dành cho] bạn.
+
+@ id | dengan | 자주 쓰는 표현
+ex | Saya pergi [dengan] adik.
+en | with | I'm going [with] my little sister.
+ko | ~와 함께 | 동생[이랑] 가요.
+ja | ～と | 妹[と]行きます。
+zh | 和, 跟 | 我[和]妹妹一起去。
+es | con | Voy [con] mi hermana pequeña.
+vi | cùng với | Mình đi [với] em gái.
+
+@ id | tanpa | 자주 쓰는 표현
+ex | Tolong buatkan teh [tanpa] es.
+en | without | Please make the tea [without] ice.
+ko | ~ 없이, ~ 빼고 | 차는 얼음 [빼고] 주세요.
+ja | ～なしで | お茶は氷[なしで]お願いします。
+zh | 不加 | 茶请[不要]加冰。
+es | sin | Un té [sin] hielo, por favor.
+vi | không có (bỏ) | Cho mình trà [không] đá.
+
+@ id | sebelum | 시간·약속
+ex | Cuci tangan [sebelum] makan.
+en | before | Wash your hands [before] eating.
+ko | ~ 전에 | 먹기 [전에] 손을 씻어요.
+ja | ～の前に | 食べる[前に]手を洗ってください。
+zh | 之前 | 吃饭[前]要洗手。
+es | antes de | Lávate las manos [antes de] comer.
+vi | trước khi | Rửa tay [trước khi] ăn.
+
+@ id | setelah | 시간·약속
+ex | Saya mandi [setelah] berolahraga.
+en | after | I shower [after] exercising.
+ko | ~한 후에 | 운동한 [다음에] 씻어요.
+ja | ～の後で | 運動した[後で]シャワーを浴びます。
+zh | 之后 | 我锻炼[之后]洗澡。
+es | después de | Me ducho [después de] hacer ejercicio.
+vi | sau khi | Mình tắm [sau khi] tập.
+
+@ id | ketika | 시간·약속
+ex | [Ketika] saya kecil, saya pemalu.
+en | when (at the time) | [When] I was little, I was shy.
+ko | ~할 때 | 어렸을 [때] 저는 수줍음이 많았어요.
+ja | ～とき | 小さい[とき]は恥ずかしがり屋でした。
+zh | 当…时候 | 我小[时候]很害羞。
+es | cuando | [Cuando] era pequeño, era tímido.
+vi | khi (lúc) | [Khi] còn nhỏ, mình nhút nhát.
+
+@ id | lebih | 기본 동사·형용사
+ex | Yang ini [lebih] murah.
+en | more | This one is [more] affordable.
+ko | 더 | 이게 [더] 싸요.
+ja | もっと, より | こちらのほうが[もっと]安いです。
+zh | 更 | 这个[更]便宜。
+es | más | Este es [más] barato.
+vi | hơn | Cái này rẻ [hơn].
+
+@ id | paling | 기본 동사·형용사
+ex | Ini lagu yang [paling] saya suka.
+en | most | This is the song I like [most].
+ko | 가장, 제일 | 제가 [제일] 좋아하는 노래예요.
+ja | 一番 | 私が[一番]好きな歌です。
+zh | 最 | 这是我[最]喜欢的歌。
+es | el que más | Es la canción que [más] me gusta.
+vi | nhất | Đây là bài mình thích [nhất].
+
+@ id | kurang | 기본 동사·형용사
+ex | Uang saya [kurang] seribu.
+en | short, less | I'm a thousand [short].
+ko | 모자라다 | 돈이 천 [모자라요].
+ja | 足りない | お金が千[足りません]。
+zh | 差, 不够 | 我的钱还[差]一千。
+es | faltar | Me [faltan] mil.
+vi | thiếu | Mình [thiếu] một nghìn.
+
+@ id | sekali | 자주 쓰는 표현
+ex | Saya senang [sekali].
+en | very (after adjective) | I'm [so] happy.
+ko | 아주, 매우 | [아주] 기뻐요.
+ja | すごく | [すごく]うれしいです。
+zh | 很, 极 | 我开心[极了]。
+es | muchísimo | Estoy [muy] contento.
+vi | lắm | Mình vui [lắm].
+
+@ id | banyak | 기본 동사·형용사
+ex | Di sini [banyak] nyamuk.
+en | many, a lot | There are [a lot of] mosquitoes here.
+ko | 많다 | 여기는 모기가 [많아요].
+ja | 多い | ここは蚊が[多いです]。
+zh | 多 | 这里蚊子很[多]。
+es | muchos | Aquí hay [muchos] mosquitos.
+vi | nhiều | Ở đây [nhiều] muỗi.
+
+@ id | sedikit | 기본 동사·형용사
+ex | Tambah gulanya [sedikit] saja.
+en | a little | Add just [a little] sugar.
+ko | 조금 | 설탕을 [조금]만 더 넣어 주세요.
+ja | 少し | 砂糖を[少し]だけ足してください。
+zh | 一点 | 糖再加[一点]就好。
+es | un poco | Añade solo [un poco] de azúcar.
+vi | một chút | Thêm [một chút] đường thôi.
+
+@ id | semua | 자주 쓰는 표현
+ex | [Semua] orang sudah pulang.
+en | all, everyone | [Everyone] has gone home.
+ko | 모두, 전부 | [모두] 집에 갔어요.
+ja | みんな, 全部 | [みんな]もう帰りました。
+zh | 所有, 都 | [所有]人都回家了。
+es | todos | [Todos] se han ido ya.
+vi | tất cả | [Tất cả] mọi người về hết rồi.
+
+@ id | beberapa | 자주 쓰는 표현
+ex | Saya sudah mencoba [beberapa] kali.
+en | several, a few | I've tried [several] times.
+ko | 몇몇, 여러 | [몇] 번 해 봤어요.
+ja | いくつかの, 何～ | [何]回かやってみました。
+zh | 几 | 我试过[好几]次了。
+es | varios | Lo he intentado [varias] veces.
+vi | vài | Mình thử [vài] lần rồi.
+
+@ id | setiap | 시간·약속
+ex | [Setiap] pagi dia lari.
+en | every | He runs [every] morning.
+ko | 매~, ~마다 | 그 사람은 아침[마다] 달려요.
+ja | 毎～ | 彼は[毎]朝走ります。
+zh | 每 | 他[每]天早上跑步。
+es | cada | Él corre [cada] mañana.
+vi | mỗi | [Mỗi] sáng anh ấy chạy bộ.
+
+@ id | hari ini | 시간·약속
+ex | Kamu sibuk [hari ini]?
+en | today | Are you busy [today]?
+ko | 오늘 | [오늘] 바빠요?
+ja | 今日 | [今日]は忙しいですか。
+zh | 今天 | 你[今天]忙吗？
+es | hoy | ¿Estás ocupado [hoy]?
+vi | hôm nay | [Hôm nay] bạn bận không?
+
+@ id | tadi | 시간·약속
+ex | [Tadi] ada telepon untukmu.
+en | earlier, just now | There was a call for you [earlier].
+ko | 아까 | [아까] 너한테 전화 왔었어요.
+ja | さっき | [さっき]あなたに電話がありました。
+zh | 刚才 | [刚才]有个找你的电话。
+es | hace un rato | [Antes] te han llamado.
+vi | lúc nãy | [Lúc nãy] có điện thoại cho bạn.
+
+@ id | sebentar | 시간·약속
+ex | Saya mau ke toilet [sebentar].
+en | for a moment | I'll go to the restroom [for a moment].
+ko | 잠깐 | 화장실 [잠깐] 다녀올게요.
+ja | ちょっと | [ちょっと]お手洗いに行ってきます。
+zh | 一下 | 我去[一下]洗手间。
+es | un momento | Voy al baño [un momento].
+vi | một lát | Mình đi vệ sinh [một lát].
+
+@ id | segera | 시간·약속
+ex | Tolong [segera] hubungi saya.
+en | immediately, soon | Please contact me [right away].
+ko | 즉시, 곧 | [바로] 연락해 주세요.
+ja | すぐに | [すぐに]連絡してください。
+zh | 尽快, 马上 | 请[尽快]联系我。
+es | enseguida | Contácteme [enseguida], por favor.
+vi | ngay | Bạn liên lạc [ngay] cho mình nhé.
+
+@ id | biasanya | 시간·약속
+ex | [Biasanya] saya makan di rumah.
+en | usually | I [usually] eat at home.
+ko | 보통, 대개 | [보통] 집에서 먹어요.
+ja | 普段 | [普段]は家で食べます。
+zh | 一般, 通常 | 我[一般]在家吃。
+es | normalmente | [Normalmente] como en casa.
+vi | thường thì | [Thường thì] mình ăn ở nhà.
+
+@ id | sering | 시간·약속
+ex | Kami [sering] bertemu di sini.
+en | often | We [often] meet here.
+ko | 자주 | 우리는 여기서 [자주] 만나요.
+ja | よく | 私たちは[よく]ここで会います。
+zh | 经常 | 我们[经常]在这里见面。
+es | a menudo | [A menudo] nos vemos aquí.
+vi | hay, thường xuyên | Chúng mình [hay] gặp nhau ở đây.
+
+@ id | jarang | 시간·약속
+ex | Saya [jarang] minum soda.
+en | rarely | I [rarely] drink soda.
+ko | 좀처럼 ~않다, 드물게 | 탄산음료는 [거의] 안 마셔요.
+ja | めったに～ない | 炭酸は[めったに]飲みません。
+zh | 很少 | 我[很少]喝汽水。
+es | rara vez | [Rara vez] bebo refrescos.
+vi | hiếm khi | Mình [hiếm khi] uống nước ngọt.
+
+@ id | langsung | 시간·약속
+ex | Setelah kerja saya [langsung] pulang.
+en | directly, straight | I go [straight] home after work.
+ko | 곧바로 | 퇴근하고 [바로] 집에 가요.
+ja | 直接, まっすぐ | 仕事の後は[まっすぐ]帰ります。
+zh | 直接 | 下班后我[直接]回家。
+es | directamente | Después del trabajo voy [directo] a casa.
+vi | thẳng, luôn | Tan làm mình về [thẳng] nhà.
+
+@ id | tiba-tiba | 시간·약속
+ex | [Tiba-tiba] lampunya mati.
+en | suddenly | The light [suddenly] went out.
+ko | 갑자기 | [갑자기] 불이 꺼졌어요.
+ja | 突然 | [突然]電気が消えました。
+zh | 突然 | 灯[突然]灭了。
+es | de repente | [De repente] se apagó la luz.
+vi | đột nhiên | [Đột nhiên] đèn tắt.

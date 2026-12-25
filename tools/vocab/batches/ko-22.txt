@@ -1,0 +1,224 @@
+@ ko-topik2 | 다양하다 | 기본 동사·형용사
+ex | 이 가게는 메뉴가 [다양해요].
+en | to be diverse, varied | This place has a [varied] menu.
+ja | 多様だ、豊富だ | この店はメニューが[豊富です]。
+zh | 多样，丰富 | 这家店菜单很[丰富]。
+es | variado | Este local tiene un menú [variado].
+id | beragam | Menu di sini [beragam].
+vi | đa dạng | Quán này thực đơn [đa dạng].
+
+@ ko-topik2 | 특별하다 | 기본 동사·형용사
+ex | 오늘은 [특별한] 날이에요.
+en | to be special | Today is a [special] day.
+ja | 特別だ | 今日は[特別な]日です。
+zh | 特别 | 今天是个[特别]的日子。
+es | especial | Hoy es un día [especial].
+id | istimewa | Hari ini hari yang [istimewa].
+vi | đặc biệt | Hôm nay là ngày [đặc biệt].
+
+@ ko-topik2 | 평범하다 | 기본 동사·형용사
+ex | 저는 [평범한] 회사원이에요.
+en | to be ordinary | I'm an [ordinary] office worker.
+ja | 平凡だ、普通だ | 私は[普通の]会社員です。
+zh | 平凡 | 我是个[普通]的上班族。
+es | corriente, normal | Soy un oficinista [corriente].
+id | biasa | Saya karyawan [biasa].
+vi | bình thường | Mình là nhân viên [bình thường].
+
+@ ko-topik2 | 필수적이다 | 기본 동사·형용사
+ex | 외국 생활에 언어는 [필수적이에요].
+en | to be essential | Language is [essential] for life abroad.
+ja | 不可欠だ | 海外生活に言葉は[不可欠です]。
+zh | 必不可少 | 在国外生活，语言[必不可少]。
+es | imprescindible | Para vivir fuera el idioma es [imprescindible].
+id | mutlak diperlukan | Bahasa itu [mutlak] untuk hidup di luar negeri.
+vi | thiết yếu | Sống ở nước ngoài thì ngôn ngữ là [thiết yếu].
+
+@ ko-topik2 | 편리하다 | 기본 동사·형용사
+ex | 교통 카드는 정말 [편리해요].
+en | to be convenient | A transit card is really [convenient].
+ja | 便利だ | 交通カードは本当に[便利です]。
+zh | 方便 | 交通卡真[方便]。
+es | práctico, cómodo | La tarjeta de transporte es muy [práctica].
+id | praktis | Kartu transportasi sangat [praktis].
+vi | tiện lợi | Thẻ giao thông rất [tiện].
+
+@ ko-topik2 | 정확하다 | 기본 동사·형용사
+ex | 그 시계는 시간이 [정확해요].
+en | to be accurate, exact | That clock is [accurate].
+ja | 正確だ | あの時計は時間が[正確です]。
+zh | 准确 | 那块表走得很[准]。
+es | exacto, preciso | Ese reloj es muy [preciso].
+id | tepat, akurat | Jam itu [akurat].
+vi | chính xác | Cái đồng hồ đó chạy [chính xác].
+
+@ ko-topik2 | 분명하다 | 기본 동사·형용사
+ex | 답은 아주 [분명해요].
+en | to be clear, obvious | The answer is very [clear].
+ja | 明らかだ | 答えはとても[明らかです]。
+zh | 明确，清楚 | 答案很[清楚]。
+es | claro, evidente | La respuesta es muy [clara].
+id | jelas | Jawabannya sangat [jelas].
+vi | rõ ràng | Câu trả lời rất [rõ ràng].
+
+@ ko-topik2 | 심각하다 | 기본 동사·형용사
+ex | 문제가 생각보다 [심각해요].
+en | to be serious, severe | The problem is more [serious] than I thought.
+ja | 深刻だ | 問題は思ったより[深刻です]。
+zh | 严重 | 问题比想象的[严重]。
+es | grave, serio | El problema es más [grave] de lo que pensaba.
+id | serius, parah | Masalahnya lebih [serius] dari dugaan.
+vi | nghiêm trọng | Vấn đề [nghiêm trọng] hơn mình nghĩ.
+
+@ ko-topik2 | 충분하다 | 기본 동사·형용사
+ex | 이 정도면 [충분해요].
+en | to be enough | This is [enough].
+ja | 十分だ | これくらいで[十分です]。
+zh | 足够 | 这些就[够]了。
+es | suficiente | Con esto es [suficiente].
+id | cukup | Segini sudah [cukup].
+vi | đủ | Chừng này là [đủ] rồi.
+
+@ ko-topik2 | 부족하다 | 기본 동사·형용사
+ex | 요즘 잠이 [부족해요].
+en | to be lacking, short of | I'm [short] on sleep lately.
+ja | 足りない | 最近睡眠が[足りません]。
+zh | 不足，缺 | 最近睡眠[不足]。
+es | escaso, faltar | Últimamente me [falta] sueño.
+id | kurang (tidak cukup) | Akhir-akhir ini saya [kurang] tidur.
+vi | thiếu | Dạo này mình [thiếu] ngủ.
+
+@ ko-topik2 | 적당하다 | 기본 동사·형용사
+ex | 방 크기가 [적당해요].
+en | to be suitable, just right | The room size is [just right].
+ja | 適当だ、ちょうどいい | 部屋の大きさが[ちょうどいい]です。
+zh | 合适，适中 | 房间大小[正合适]。
+es | adecuado | El tamaño de la habitación es [adecuado].
+id | pas, sesuai | Ukuran kamarnya [pas].
+vi | vừa phải | Phòng rộng [vừa phải].
+
+@ ko-topik2 | 비슷하다 | 기본 동사·형용사
+ex | 두 가방은 색이 [비슷해요].
+en | to be similar | The two bags are [similar] in color.
+ja | 似ている | 二つのかばんは色が[似ています]。
+zh | 相似，差不多 | 两个包颜色[差不多]。
+es | parecido | Los dos bolsos son de color [parecido].
+id | mirip | Warna kedua tas itu [mirip].
+vi | giống giống | Hai cái túi màu [tương tự] nhau.
+
+@ ko-topik2 | 다르다 | 기본 동사·형용사
+ex | 사진하고 실제가 [달라요].
+en | to be different | The real thing is [different] from the photo.
+ja | 違う | 写真と実物が[違います]。
+zh | 不同 | 实物和照片[不一样]。
+es | diferente | La realidad es [diferente] de la foto.
+id | berbeda | Aslinya [berbeda] dengan foto.
+vi | khác | Ngoài đời [khác] trong ảnh.
+
+@ ko-topik2 | 반대하다 | 감정·생각
+ex | 부모님이 그 계획을 [반대해요].
+en | to oppose | My parents [oppose] the plan.
+ja | 反対する | 両親はその計画に[反対しています]。
+zh | 反对 | 父母[反对]那个计划。
+es | oponerse | Mis padres se [oponen] al plan.
+id | menentang | Orang tua saya [menentang] rencana itu.
+vi | phản đối | Bố mẹ [phản đối] kế hoạch đó.
+
+@ ko-topik2 | 찬성하다 | 감정·생각
+ex | 저는 그 의견에 [찬성해요].
+en | to agree, be in favor | I [agree] with that opinion.
+ja | 賛成する | 私はその意見に[賛成です]。
+zh | 赞成 | 我[赞成]这个意见。
+es | estar a favor | [Estoy a favor] de esa opinión.
+id | setuju | Saya [setuju] dengan pendapat itu.
+vi | tán thành | Mình [tán thành] ý kiến đó.
+
+@ ko-topik2 | 주장하다 | 감정·생각
+ex | 그는 자기가 옳다고 [주장해요].
+en | to insist, claim | He [insists] that he's right.
+ja | 主張する | 彼は自分が正しいと[主張しています]。
+zh | 主张，坚称 | 他[坚持]说自己是对的。
+es | sostener, afirmar | Él [sostiene] que tiene razón.
+id | bersikeras | Dia [bersikeras] bahwa dia benar.
+vi | khăng khăng cho là | Anh ấy [khăng khăng] mình đúng.
+
+@ ko-topik2 | 느끼다 | 감정·생각
+ex | 따뜻한 정을 [느꼈어요].
+en | to feel | I [felt] real warmth.
+ja | 感じる | 温かい人情を[感じました]。
+zh | 感受 | 我[感受]到了温暖的情谊。
+es | sentir | [Sentí] un cariño muy cálido.
+id | merasakan | Saya [merasakan] kehangatan.
+vi | cảm nhận | Mình [cảm nhận] được tình cảm ấm áp.
+
+@ ko-topik2 | 놀라다 | 감정·생각
+ex | 소식을 듣고 [놀랐어요].
+en | to be surprised | I was [surprised] to hear the news.
+ja | 驚く | 知らせを聞いて[驚きました]。
+zh | 吃惊 | 听到消息我很[吃惊]。
+es | sorprenderse | Me [sorprendí] al oír la noticia.
+id | terkejut | Saya [terkejut] mendengar kabarnya.
+vi | ngạc nhiên | Nghe tin mình [ngạc nhiên].
+
+@ ko-topik2 | 화나다 | 감정·생각
+ex | 약속을 안 지켜서 [화났어요].
+en | to get angry | I got [angry] because they broke the promise.
+ja | 腹が立つ | 約束を守らないので[腹が立ちました]。
+zh | 生气 | 他不守约，我[生气]了。
+es | enfadarse | Me [enfadé] porque no cumplió.
+id | marah | Saya [marah] karena dia ingkar janji.
+vi | tức giận | Họ thất hứa nên mình [giận].
+
+@ ko-topik2 | 부럽다 | 감정·생각
+ex | 방학이 긴 게 [부러워요].
+en | to be envious | I [envy] your long vacation.
+ja | うらやましい | 休みが長いのが[うらやましい]です。
+zh | 羡慕 | 真[羡慕]你假期那么长。
+es | dar envidia | Me da [envidia] tus largas vacaciones.
+id | iri | Saya [iri] liburanmu panjang.
+vi | ghen tị | Mình [ghen tị] vì bạn nghỉ dài.
+
+@ ko-topik2 | 외롭다 | 감정·생각
+ex | 처음에는 좀 [외로웠어요].
+en | to be lonely | I was a bit [lonely] at first.
+ja | 寂しい | 最初は少し[寂しかったです]。
+zh | 孤单 | 刚开始有点[孤单]。
+es | solo, sentirse solo | Al principio me sentía algo [solo].
+id | kesepian | Awalnya agak [kesepian].
+vi | cô đơn | Lúc đầu mình hơi [cô đơn].
+
+@ ko-topik2 | 그립다 | 감정·생각
+ex | 고향 음식이 [그리워요].
+en | to miss, long for | I [miss] the food back home.
+ja | 恋しい | 故郷の料理が[恋しい]です。
+zh | 想念，怀念 | 我[想念]家乡菜。
+es | añorar | [Añoro] la comida de mi tierra.
+id | merindukan | Saya [rindu] masakan kampung.
+vi | nhớ nhung | Mình [nhớ] món quê.
+
+@ ko-topik2 | 섭섭하다 | 감정·생각
+ex | 그 말을 들으니 [섭섭해요].
+en | to feel hurt, let down | It [hurts] a little to hear that.
+ja | 寂しい気持ちだ、残念だ | そう言われると[残念な気持ちです]。
+zh | 难过，失落 | 听你这么说我有点[失落]。
+es | dolido | Me siento [dolido] al oír eso.
+id | kecewa | Saya agak [kecewa] mendengarnya.
+vi | tủi thân, buồn lòng | Nghe vậy mình hơi [tủi].
+
+@ ko-topik2 | 당황하다 | 감정·생각
+ex | 갑작스러운 질문에 [당황했어요].
+en | to be flustered | The sudden question left me [flustered].
+ja | 慌てる | 急な質問に[慌てました]。
+zh | 慌张 | 突如其来的问题让我[慌了]。
+es | quedarse desconcertado | La pregunta repentina me dejó [desconcertado].
+id | gugup, bingung | Saya [gugup] ditanya mendadak.
+vi | lúng túng | Bị hỏi bất ngờ mình [lúng túng].
+
+@ ko-topik2 | 실망하다 | 감정·생각
+ex | 결과를 보고 [실망했어요].
+en | to be disappointed | I was [disappointed] by the result.
+ja | がっかりする | 結果を見て[がっかりしました]。
+zh | 失望 | 看到结果我很[失望]。
+es | decepcionarse | Me [decepcioné] al ver el resultado.
+id | kecewa berat | Saya [kecewa] melihat hasilnya.
+vi | thất vọng | Thấy kết quả mình [thất vọng].

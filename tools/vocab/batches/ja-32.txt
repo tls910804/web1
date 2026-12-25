@@ -1,0 +1,224 @@
+@ ja | 給料日 | 쇼핑·돈
+ex | 明日は待ちに待った[給料日]です。
+en | payday | Tomorrow is the long-awaited [payday].
+ko | 월급날 | 내일은 기다리던 [월급날]이에요.
+zh | 发薪日 | 明天是盼了好久的[发薪日]。
+es | día de cobro | Mañana es el ansiado [día de cobro].
+id | hari gajian | Besok [hari gajian] yang ditunggu-tunggu.
+vi | ngày lĩnh lương | Mai là [ngày lĩnh lương] mong đợi.
+
+@ ja | 貯金 | 쇼핑·돈
+ex | 旅行のために[貯金]しています。
+en | savings | I'm putting money into [savings] for a trip.
+ko | 저금, 저축 | 여행 가려고 [저금]하고 있어요.
+zh | 存钱 | 为了旅行我在[存钱]。
+es | ahorros | Estoy juntando [ahorros] para viajar.
+id | tabungan | Saya [menabung] untuk liburan.
+vi | tiền để dành | Mình đang [để dành tiền] đi du lịch.
+
+@ ja | 売り切れ | 쇼핑·돈
+ex | そのパンはもう[売り切れ]です。
+en | sold out | That bread is already [sold out].
+ko | 품절, 매진 | 그 빵은 벌써 [품절]이에요.
+zh | 卖光, 售罄 | 那种面包已经[卖完]了。
+es | agotado | Ese pan ya está [agotado].
+id | habis terjual | Roti itu sudah [habis].
+vi | hết hàng | Bánh đó [hết] rồi.
+
+@ ja | 営業中 | 장소
+ex | 店はまだ[営業中]です。
+en | open for business | The shop is still [open].
+ko | 영업 중 | 가게는 아직 [영업 중]이에요.
+zh | 营业中 | 店还在[营业]。
+es | abierto al público | La tienda sigue [abierta].
+id | masih buka | Tokonya [masih buka].
+vi | đang mở cửa | Quán vẫn [đang mở cửa].
+
+@ ja | 定休日 | 장소
+ex | 水曜日はこの店の[定休日]です。
+en | regular closing day | Wednesday is this shop's [day off].
+ko | 정기 휴일 | 수요일은 이 가게 [정기 휴일]이에요.
+zh | 固定休息日 | 星期三是这家店的[公休日]。
+es | día de cierre semanal | El miércoles es el [día de cierre] de la tienda.
+id | hari libur tetap | Hari Rabu [hari libur tetap] toko ini.
+vi | ngày nghỉ định kỳ | Thứ Tư là [ngày nghỉ định kỳ] của quán.
+
+@ ja | コンビニ | 장소
+ex | [コンビニ]で傘を買いました。
+en | convenience store | I bought an umbrella at the [convenience store].
+ko | 편의점 | [편의점]에서 우산을 샀어요.
+zh | 便利店 | 我在[便利店]买了伞。
+es | tienda 24 horas | Compré un paraguas en la [tienda 24 horas].
+id | minimarket | Saya beli payung di [minimarket].
+vi | cửa hàng tiện lợi | Mình mua ô ở [cửa hàng tiện lợi].
+
+@ ja | スーパー | 장소
+ex | 帰りに[スーパー]へ寄ります。
+en | supermarket | I'll stop by the [supermarket] on the way home.
+ko | 마트, 슈퍼 | 집에 가는 길에 [마트]에 들러요.
+zh | 超市 | 回家路上去趟[超市]。
+es | supermercado | Pasaré por el [súper] de vuelta.
+id | pasar swalayan | Pulangnya saya mampir ke [swalayan].
+vi | siêu thị | Trên đường về mình ghé [siêu thị].
+
+@ ja | 市場 | 장소
+ex | 朝の[市場]はにぎやかです。
+en | market | The morning [market] is lively.
+ko | 시장 | 아침 [시장]은 활기차요.
+zh | 市场 | 早上的[市场]很热闹。
+es | mercado | El [mercado] por la mañana está muy animado.
+id | pasar | [Pasar] pagi ramai.
+vi | chợ | [Chợ] sáng đông vui.
+
+@ ja | 仕事中 | 회사·공부
+ex | 今、[仕事中]です。
+en | at work | I'm [at work] right now.
+ko | 근무 중 | 지금 [근무 중]이에요.
+zh | 工作中 | 现在正在[上班]。
+es | en el trabajo | Ahora estoy [trabajando].
+id | sedang bekerja | Saya [sedang kerja] sekarang.
+vi | đang làm việc | Bây giờ mình [đang làm việc].
+
+@ ja | 会議 | 회사·공부
+ex | [会議]は一時間で終わりました。
+en | meeting | The [meeting] ended in an hour.
+ko | 회의 | [회의]는 한 시간 만에 끝났어요.
+zh | 会议 | [会议]一个小时就结束了。
+es | reunión | La [reunión] acabó en una hora.
+id | rapat | [Rapat] selesai dalam satu jam.
+vi | cuộc họp | [Cuộc họp] xong trong một tiếng.
+
+@ ja | 資料 | 회사·공부
+ex | 会議の[資料]を作っています。
+en | materials, documents | I'm preparing the meeting [materials].
+ko | 자료 | 회의 [자료]를 만들고 있어요.
+zh | 资料 | 我在做会议[资料]。
+es | documentación | Estoy preparando la [documentación] de la reunión.
+id | materi | Saya sedang membuat [materi] rapat.
+vi | tài liệu | Mình đang làm [tài liệu] họp.
+
+@ ja | 名刺 | 회사·공부
+ex | 初めての人に[名刺]を渡しました。
+en | business card | I gave my [business card] to someone new.
+ko | 명함 | 처음 만난 사람에게 [명함]을 건넸어요.
+zh | 名片 | 我给初次见面的人递了[名片]。
+es | tarjeta de visita | Le di mi [tarjeta] a una persona nueva.
+id | kartu nama | Saya memberikan [kartu nama] kepada kenalan baru.
+vi | danh thiếp | Mình đưa [danh thiếp] cho người mới gặp.
+
+@ ja | 面接 | 회사·공부
+ex | 来週、会社の[面接]があります。
+en | job interview | I have a job [interview] next week.
+ko | 면접 | 다음 주에 회사 [면접]이 있어요.
+zh | 面试 | 下周我有公司[面试]。
+es | entrevista | La semana que viene tengo una [entrevista].
+id | wawancara | Minggu depan saya ada [wawancara] kerja.
+vi | phỏng vấn | Tuần sau mình có [phỏng vấn].
+
+@ ja | アルバイト | 회사·공부
+ex | 週末はカフェで[アルバイト]しています。
+en | part-time job | I work [part-time] at a cafe on weekends.
+ko | 아르바이트 | 주말에는 카페에서 [아르바이트]해요.
+zh | 兼职, 打工 | 周末我在咖啡店[打工]。
+es | trabajo a tiempo parcial | Los fines de semana hago un [trabajillo] en un café.
+id | kerja paruh waktu | Akhir pekan saya [kerja sambilan] di kafe.
+vi | việc làm thêm | Cuối tuần mình [làm thêm] ở quán cà phê.
+
+@ ja | 休憩 | 회사·공부
+ex | 少し[休憩]しましょう。
+en | break, rest period | Let's take a short [break].
+ko | 휴식 | 잠깐 [쉬었다] 합시다.
+zh | 小憩 | 我们[歇]一会儿吧。
+es | pausa | Hagamos una [pausa].
+id | istirahat sejenak | Ayo [rehat] sebentar.
+vi | giải lao | Mình [giải lao] một chút đi.
+
+@ ja | 試験 | 회사·공부
+ex | 明日は日本語の[試験]です。
+en | exam | Tomorrow is the Japanese [exam].
+ko | 시험 | 내일은 일본어 [시험]이에요.
+zh | 考试 | 明天是日语[考试]。
+es | examen | Mañana es el [examen] de japonés.
+id | ujian | Besok [ujian] bahasa Jepang.
+vi | kỳ thi | Mai là [kỳ thi] tiếng Nhật.
+
+@ ja | 練習 | 취미·일
+ex | 毎日ピアノを[練習]します。
+en | practice | I [practice] the piano every day.
+ko | 연습 | 매일 피아노를 [연습]해요.
+zh | 练习 | 我每天[练]钢琴。
+es | práctica | [Practico] piano a diario.
+id | latihan | Saya [latihan] piano setiap hari.
+vi | luyện tập | Ngày nào mình cũng [tập] piano.
+
+@ ja | 漫画 | 취미·일
+ex | 電車で[漫画]を読みます。
+en | comic, manga | I read [manga] on the train.
+ko | 만화 | 전철에서 [만화]를 읽어요.
+zh | 漫画 | 我在电车上看[漫画]。
+es | cómic | Leo [cómics] en el tren.
+id | komik | Saya membaca [komik] di kereta.
+vi | truyện tranh | Mình đọc [truyện tranh] trên tàu.
+
+@ ja | 雑誌 | 취미·일
+ex | 料理の[雑誌]を買いました。
+en | magazine | I bought a cooking [magazine].
+ko | 잡지 | 요리 [잡지]를 샀어요.
+zh | 杂志 | 我买了一本烹饪[杂志]。
+es | revista | Compré una [revista] de cocina.
+id | majalah | Saya membeli [majalah] masak.
+vi | tạp chí | Mình mua [tạp chí] nấu ăn.
+
+@ ja | ゲーム | 취미·일
+ex | 寝る前に[ゲーム]をします。
+en | game | I play a [game] before bed.
+ko | 게임 | 자기 전에 [게임]을 해요.
+zh | 游戏 | 睡觉前我玩[游戏]。
+es | videojuego | Juego a un [videojuego] antes de dormir.
+id | gim | Saya main [gim] sebelum tidur.
+vi | trò chơi | Trước khi ngủ mình chơi [game].
+
+@ ja | 動画 | 취미·일
+ex | 料理の[動画]をよく見ます。
+en | video | I often watch cooking [videos].
+ko | 동영상 | 요리 [동영상]을 자주 봐요.
+zh | 视频 | 我经常看做菜[视频]。
+es | vídeo | Suelo ver [vídeos] de cocina.
+id | video | Saya sering menonton [video] masak.
+vi | video | Mình hay xem [video] nấu ăn.
+
+@ ja | 釣り | 취미·일
+ex | 父の趣味は[釣り]です。
+en | fishing | My dad's hobby is [fishing].
+ko | 낚시 | 아버지의 취미는 [낚시]예요.
+zh | 钓鱼 | 爸爸的爱好是[钓鱼]。
+es | pesca | La afición de mi padre es la [pesca].
+id | memancing | Hobi ayah saya [memancing].
+vi | câu cá | Sở thích của bố là [câu cá].
+
+@ ja | 登山 | 취미·일
+ex | 秋に[登山]を始めました。
+en | mountain climbing | I took up [mountain climbing] in autumn.
+ko | 등산 | 가을에 [등산]을 시작했어요.
+zh | 登山 | 秋天我开始[登山]了。
+es | montañismo | En otoño empecé con el [montañismo].
+id | pendakian gunung | Saya mulai [mendaki gunung] di musim gugur.
+vi | leo núi | Mùa thu mình bắt đầu [leo núi].
+
+@ ja | 花見 | 취미·일
+ex | 週末にみんなで[花見]をします。
+en | cherry blossom viewing | We're all going [blossom viewing] this weekend.
+ko | 벚꽃놀이 | 주말에 다 같이 [벚꽃놀이]를 해요.
+zh | 赏花 | 周末大家一起[赏樱]。
+es | ver los cerezos | El finde vamos todos a [ver los cerezos].
+id | piknik melihat sakura | Akhir pekan kami [melihat sakura] bersama.
+vi | ngắm hoa anh đào | Cuối tuần cả nhóm đi [ngắm hoa].
+
+@ ja | 温泉 | 여행·교통
+ex | [温泉]に入ると体が温まります。
+en | hot spring | A [hot spring] bath warms your body.
+ko | 온천 | [온천]에 들어가면 몸이 따뜻해져요.
+zh | 温泉 | 泡[温泉]身体会暖和起来。
+es | aguas termales | En las [aguas termales] se entra en calor.
+id | pemandian air panas | Berendam di [pemandian air panas] menghangatkan badan.
+vi | suối nước nóng | Ngâm [suối nước nóng] ấm cả người.

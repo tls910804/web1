@@ -1,0 +1,224 @@
+@ vi-nltv | quan trọng | 기본 동사·형용사
+ex | Sức khỏe là điều [quan trọng] nhất.
+en | important | Health is the most [important] thing.
+ko | 중요하다 | 건강이 제일 [중요해요].
+ja | 大切だ、重要だ | 健康が一番[大切]です。
+zh | 重要 | 健康最[重要]。
+es | importante | La salud es lo más [importante].
+id | penting | Kesehatan itu yang paling [penting].
+
+@ vi-nltv | cần thiết | 기본 동사·형용사
+ex | Giấy tờ [cần thiết] đã đủ chưa?
+en | necessary | Do you have all the [necessary] documents?
+ko | 필수적이다, 필요한 | [필요한] 서류는 다 갖췄어요?
+ja | 必要な | [必要な]書類はそろいましたか。
+zh | 必要 | [必要]的材料齐了吗？
+es | necesario | ¿Ya tienes todos los papeles [necesarios]?
+id | diperlukan | Dokumen yang [diperlukan] sudah lengkap?
+
+@ vi-nltv | dễ | 기본 동사·형용사
+ex | Món này nấu rất [dễ].
+en | easy | This dish is very [easy] to make.
+ko | 쉽다 | 이 요리는 만들기 아주 [쉬워요].
+ja | 簡単だ、やさしい | この料理は作るのがとても[簡単]です。
+zh | 容易 | 这道菜很[容易]做。
+es | fácil | Este plato es muy [fácil] de hacer.
+id | mudah | Masakan ini [gampang] sekali dibuat.
+
+@ vi-nltv | khó | 기본 동사·형용사
+ex | Câu này [khó] quá, em chịu.
+en | difficult | This question is too [hard]; I give up.
+ko | 어렵다 | 이 문제는 너무 [어려워서] 못 풀겠어요.
+ja | 難しい | この問題は[難しく]て、お手上げです。
+zh | 难 | 这题太[难]了，我不会。
+es | difícil | Esta pregunta es muy [difícil], me rindo.
+id | sulit, susah | Soal ini [susah] sekali, saya nyerah.
+
+@ vi-nltv | phức tạp | 기본 동사·형용사
+ex | Thủ tục này hơi [phức tạp].
+en | complicated | This procedure is rather [complicated].
+ko | 복잡하다 | 이 절차는 좀 [복잡해요].
+ja | 複雑だ | この手続きは少し[複雑]です。
+zh | 复杂 | 这个手续有点[复杂]。
+es | complicado | Este trámite es algo [complicado].
+id | rumit | Prosedur ini agak [rumit].
+
+@ vi-nltv | đơn giản | 기본 동사·형용사
+ex | Cách dùng máy này rất [đơn giản].
+en | simple | Using this machine is very [simple].
+ko | 간단하다, 단순하다 | 이 기계 사용법은 아주 [간단해요].
+ja | 単純だ、シンプルだ | この機械の使い方はとても[シンプル]です。
+zh | 简单 | 这机器的用法很[简单]。
+es | sencillo | Esta máquina es muy [sencilla] de usar.
+id | sederhana | Cara pakai alat ini [simpel] sekali.
+
+@ vi-nltv | thuận tiện | 기본 동사·형용사
+ex | Ở gần ga đi lại rất [thuận tiện].
+en | convenient | Living near the station is very [convenient].
+ko | 편리하다 | 역 근처는 다니기가 아주 [편리해요].
+ja | 便利だ | 駅の近くは移動がとても[便利]です。
+zh | 方便 | 住在车站附近出行很[方便]。
+es | cómodo, práctico | Vivir junto a la estación es muy [práctico].
+id | praktis, strategis | Dekat stasiun itu ke mana-mana [praktis].
+
+@ vi-nltv | an toàn | 기본 동사·형용사
+ex | Đi đường nhớ chú ý [an toàn].
+en | safety, safe | Mind your [safety] on the road.
+ko | 안전 | 길에서는 [안전]에 주의해요.
+ja | 安全 | 道中は[安全]に気をつけてください。
+zh | 安全 | 路上要注意[安全]。
+es | seguridad, seguro | Ten cuidado con la [seguridad] en la carretera.
+id | keselamatan, aman | Di jalan perhatikan [keselamatan], ya.
+
+@ vi-nltv | nguy hiểm | 기본 동사·형용사
+ex | Bơi ở đoạn sông này rất [nguy hiểm].
+en | dangerous | Swimming in this part of the river is [dangerous].
+ko | 위험하다 | 이 강 구간에서 수영하면 아주 [위험해요].
+ja | 危険だ | 川のこの辺りで泳ぐのはとても[危険]です。
+zh | 危险 | 在这段河里游泳很[危险]。
+es | peligroso | Nadar en este tramo del río es muy [peligroso].
+id | berbahaya | Berenang di bagian sungai ini [berbahaya].
+
+@ vi-nltv | cẩn thận | 자주 쓰는 표현
+ex | Đường trơn, đi [cẩn thận] nhé.
+en | careful | The road is slippery, so be [careful].
+ko | 조심하다 | 길이 미끄러우니 [조심해서] 가요.
+ja | 注意深い、気をつける | 道が滑るので[気をつけて]ください。
+zh | 小心 | 路滑，走[小心]点。
+es | cuidado | El suelo resbala, ve con [cuidado].
+id | hati-hati | Jalannya licin, [hati-hati], ya.
+
+@ vi-nltv | chắc chắn | 자주 쓰는 표현
+ex | Mai tôi [chắc chắn] sẽ đến.
+en | certainly | I'll [definitely] come tomorrow.
+ko | 반드시, 틀림없이 | 내일 [꼭] 갈게요.
+ja | 必ず、確かに | 明日は[必ず]行きます。
+zh | 一定 | 明天我[一定]来。
+es | seguro, sin falta | Mañana voy [seguro].
+id | pasti | Besok saya [pasti] datang.
+
+@ vi-nltv | có lẽ | 자주 쓰는 표현
+ex | [Có lẽ] anh ấy quên rồi.
+en | perhaps | [Perhaps] he forgot.
+ko | 아마 | [아마] 그가 잊었나 봐요.
+ja | たぶん | [たぶん]彼は忘れたんでしょう。
+zh | 也许 | 他[也许]忘了。
+es | quizá | [Quizá] se le haya olvidado.
+id | mungkin | [Mungkin] dia lupa.
+
+@ vi-nltv | thường xuyên | 시간·약속
+ex | Tôi [thường xuyên] đi công tác.
+en | frequently | I [often] travel on business.
+ko | 자주 | 저는 [자주] 출장을 가요.
+ja | しょっちゅう、頻繁に | 私は[よく]出張に行きます。
+zh | 经常 | 我[经常]出差。
+es | a menudo | Viajo [a menudo] por trabajo.
+id | sering | Saya [sering] dinas ke luar kota.
+
+@ vi-nltv | thỉnh thoảng | 시간·약속
+ex | [Thỉnh thoảng] tôi vẫn gọi cho thầy.
+en | occasionally | I still call my teacher [now and then].
+ko | 가끔 | [가끔] 선생님께 전화를 드려요.
+ja | 時々 | [時々]先生に電話しています。
+zh | 偶尔 | 我[偶尔]还给老师打电话。
+es | de vez en cuando | [De vez en cuando] llamo a mi profesor.
+id | kadang-kadang | [Kadang-kadang] saya masih menelepon guru.
+
+@ vi-nltv | luôn luôn | 시간·약속
+ex | Mẹ [luôn luôn] dậy sớm nhất nhà.
+en | always | Mom is [always] the first one up.
+ko | 항상, 늘 | 엄마는 [항상] 제일 먼저 일어나세요.
+ja | いつも | 母は[いつも]家で一番早く起きます。
+zh | 总是 | 妈妈[总是]全家起得最早。
+es | siempre | Mamá [siempre] es la primera en levantarse.
+id | selalu | Ibu [selalu] bangun paling pagi.
+
+@ vi-nltv | hiếm khi | 시간·약속
+ex | Ở đây [hiếm khi] có tuyết.
+en | rarely | It [rarely] snows here.
+ko | 좀처럼 ~않다, 드물게 | 여기는 눈이 [거의 안] 와요.
+ja | めったに〜ない | ここでは[めったに]雪が降りません。
+zh | 很少 | 这里[很少]下雪。
+es | rara vez | Aquí [rara vez] nieva.
+id | jarang | Di sini [jarang] ada salju.
+
+@ vi-nltv | ngay lập tức | 시간·약속
+ex | Có gì thì gọi tôi [ngay lập tức].
+en | immediately | If anything happens, call me [immediately].
+ko | 즉시, 곧바로 | 무슨 일 있으면 [바로] 전화해요.
+ja | すぐに、直ちに | 何かあったら[すぐに]電話してください。
+zh | 立刻 | 有事[马上]给我打电话。
+es | de inmediato | Si pasa algo, llámame [enseguida].
+id | segera | Kalau ada apa-apa, [langsung] telepon saya.
+
+@ vi-nltv | gần đây | 시간·약속
+ex | [Gần đây] tôi hay mất ngủ.
+en | recently | [Recently] I've been having trouble sleeping.
+ko | 최근에 | [최근에] 잠이 잘 안 와요.
+ja | 最近 | [最近]よく眠れません。
+zh | 最近 | 我[最近]老失眠。
+es | últimamente | [Últimamente] duermo mal.
+id | belakangan ini | [Belakangan ini] saya susah tidur.
+
+@ vi-nltv | tương lai | 시간·약속
+ex | Trong [tương lai] em muốn làm kỹ sư.
+en | future | In the [future] I want to be an engineer.
+ko | 미래 | [앞으로] 엔지니어가 되고 싶어요.
+ja | 将来 | [将来]はエンジニアになりたいです。
+zh | 将来 | 我[将来]想当工程师。
+es | futuro | En el [futuro] quiero ser ingeniero.
+id | masa depan | Di [masa depan] saya ingin jadi insinyur.
+
+@ vi-nltv | quá khứ | 시간·약속
+ex | Đừng buồn về [quá khứ] nữa.
+en | past | Don't be sad about the [past] anymore.
+ko | 과거 | [지난 일]로 더는 슬퍼하지 마요.
+ja | 過去 | もう[過去]のことで悲しまないでください。
+zh | 过去 | 别再为[过去]难过了。
+es | pasado | No sigas triste por el [pasado].
+id | masa lalu | Jangan sedih soal [masa lalu] lagi.
+
+@ vi-nltv | kỷ niệm | 감정·생각
+ex | Tấm ảnh này có nhiều [kỷ niệm].
+en | memory, keepsake | This photo holds many [memories].
+ko | 추억 | 이 사진에는 [추억]이 많아요.
+ja | 思い出 | この写真には[思い出]がたくさんあります。
+zh | 回忆 | 这张照片有很多[回忆]。
+es | recuerdo | Esta foto guarda muchos [recuerdos].
+id | kenangan | Foto ini penuh [kenangan].
+
+@ vi-nltv | ước mơ | 감정·생각
+ex | [Ước mơ] của tôi là mở tiệm bánh.
+en | dream | My [dream] is to open a bakery.
+ko | 꿈 | 제 [꿈]은 빵집을 여는 거예요.
+ja | 夢 | 私の[夢]はパン屋を開くことです。
+zh | 梦想 | 我的[梦想]是开一家面包店。
+es | sueño | Mi [sueño] es abrir una panadería.
+id | impian | [Impian] saya membuka toko roti.
+
+@ vi-nltv | cố gắng | 감정·생각
+ex | Em sẽ [cố gắng] hơn nữa.
+en | to try hard | I'll [try] even harder.
+ko | 노력하다 | 더 [노력할게요].
+ja | 努力する | もっと[頑張り]ます。
+zh | 努力 | 我会更加[努力]。
+es | esforzarse | Me voy a [esforzar] más.
+id | berusaha | Saya akan lebih [berusaha] lagi.
+
+@ vi-nltv | thành công | 회사·공부
+ex | Buổi biểu diễn rất [thành công].
+en | success, successful | The show was a great [success].
+ko | 성공하다 | 공연은 크게 [성공했어요].
+ja | 成功する | 公演は大[成功]でした。
+zh | 成功 | 演出很[成功]。
+es | éxito | La función fue todo un [éxito].
+id | sukses | Pertunjukannya sangat [sukses].
+
+@ vi-nltv | thất bại | 회사·공부
+ex | Đừng sợ [thất bại], cứ thử đi.
+en | failure, to fail | Don't fear [failure]; just try.
+ko | 실패하다 | [실패]를 겁내지 말고 해 봐요.
+ja | 失敗する | [失敗]を恐れず、やってみてください。
+zh | 失败 | 别怕[失败]，试试看。
+es | fracaso | No temas el [fracaso], inténtalo.
+id | gagal | Jangan takut [gagal], coba saja.

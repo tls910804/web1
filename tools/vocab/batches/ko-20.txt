@@ -1,0 +1,224 @@
+@ ko-topik2 | 교통 | 여행·교통
+ex | 이 동네는 [교통]이 편리해요.
+en | transportation, traffic | [Transportation] is convenient in this area.
+ja | 交通 | この町は[交通]が便利です。
+zh | 交通 | 这一带[交通]很方便。
+es | transporte | En este barrio hay buen [transporte].
+id | transportasi | [Transportasi] di daerah ini mudah.
+vi | giao thông | Khu này [giao thông] thuận tiện.
+
+@ ko-topik2 | 사고 | 여행·교통
+ex | 길에서 [사고]가 났어요.
+en | accident | There was an [accident] on the road.
+ja | 事故 | 道で[事故]がありました。
+zh | 事故 | 路上出[事故]了。
+es | accidente | Ha habido un [accidente] en la calle.
+id | kecelakaan | Ada [kecelakaan] di jalan.
+vi | tai nạn | Ngoài đường có [tai nạn].
+
+@ ko-topik2 | 숙소 | 여행·교통
+ex | 바다 근처에 [숙소]를 잡았어요.
+en | lodging | I booked [lodging] near the sea.
+ja | 宿 | 海の近くに[宿]を取りました。
+zh | 住处，住宿 | 我在海边订了[住处]。
+es | alojamiento | He reservado [alojamiento] cerca del mar.
+id | penginapan | Saya pesan [penginapan] dekat laut.
+vi | chỗ trọ | Mình đặt [chỗ trọ] gần biển.
+
+@ ko-topik2 | 관광 | 여행·교통
+ex | 경주에서 [관광]을 했어요.
+en | sightseeing, tourism | I went [sightseeing] in Gyeongju.
+ja | 観光 | 慶州を[観光]しました。
+zh | 观光，旅游 | 我在庆州[观光]了。
+es | turismo | Hice [turismo] en Gyeongju.
+id | wisata (pariwisata) | Saya [berwisata] di Gyeongju.
+vi | tham quan | Mình đã [tham quan] ở Gyeongju.
+
+@ ko-topik2 | 풍경 | 장소
+ex | 창밖 [풍경]이 아름다워요.
+en | scenery, view | The [view] outside the window is beautiful.
+ja | 風景 | 窓の外の[風景]が美しいです。
+zh | 风景 | 窗外的[风景]很美。
+es | paisaje | El [paisaje] de la ventana es precioso.
+id | pemandangan | [Pemandangan] di luar jendela indah.
+vi | phong cảnh | [Phong cảnh] ngoài cửa sổ đẹp quá.
+
+@ ko-topik2 | 자연 | 장소
+ex | [자연] 속에서 쉬고 싶어요.
+en | nature | I want to rest in [nature].
+ja | 自然 | [自然]の中で休みたいです。
+zh | 大自然 | 我想在[大自然]里休息。
+es | naturaleza | Quiero descansar en la [naturaleza].
+id | alam | Saya ingin istirahat di tengah [alam].
+vi | thiên nhiên | Mình muốn nghỉ giữa [thiên nhiên].
+
+@ ko-topik2 | 계절 | 날씨·건강
+ex | 어느 [계절]을 좋아해요?
+en | season | Which [season] do you like?
+ja | 季節 | どの[季節]が好きですか。
+zh | 季节 | 你喜欢哪个[季节]？
+es | estación del año | ¿Qué [estación] te gusta?
+id | musim | Anda suka [musim] apa?
+vi | mùa | Bạn thích [mùa] nào?
+
+@ ko-topik2 | 기온 | 날씨·건강
+ex | 내일은 [기온]이 뚝 떨어져요.
+en | temperature (air) | The [temperature] will drop sharply tomorrow.
+ja | 気温 | 明日は[気温]がぐっと下がります。
+zh | 气温 | 明天[气温]骤降。
+es | temperatura | Mañana la [temperatura] bajará de golpe.
+id | suhu udara | Besok [suhu] turun drastis.
+vi | nhiệt độ | Mai [nhiệt độ] giảm mạnh.
+
+@ ko-topik2 | 장마 | 날씨·건강
+ex | 이번 주부터 [장마]가 시작돼요.
+en | rainy season | The [rainy season] starts this week.
+ja | 梅雨 | 今週から[梅雨]が始まります。
+zh | 梅雨 | 从这周开始进入[梅雨]季。
+es | temporada de lluvias | Esta semana empieza la [temporada de lluvias].
+id | musim hujan panjang | [Musim hujan] mulai minggu ini.
+vi | mùa mưa dầm | Từ tuần này bắt đầu [mùa mưa].
+
+@ ko-topik2 | 태풍 | 날씨·건강
+ex | [태풍] 때문에 비행기가 못 떠요.
+en | typhoon | Planes can't take off because of the [typhoon].
+ja | 台風 | [台風]で飛行機が飛べません。
+zh | 台风 | 因为[台风]，飞机飞不了。
+es | tifón | Los aviones no despegan por el [tifón].
+id | topan | Pesawat tidak bisa terbang karena [topan].
+vi | bão | Vì [bão] nên máy bay không cất cánh được.
+
+@ ko-topik2 | 미세먼지 | 날씨·건강
+ex | [미세먼지]가 심하니까 마스크를 쓰세요.
+en | fine dust | The [fine dust] is bad, so wear a mask.
+ja | PM2.5、微小粒子 | [PM2.5]がひどいのでマスクをしてください。
+zh | 雾霾，细颗粒物 | [雾霾]严重，请戴口罩。
+es | polvo fino | Hay mucho [polvo fino], ponte mascarilla.
+id | debu halus | [Debu halus]nya parah, pakailah masker.
+vi | bụi mịn | [Bụi mịn] nhiều, hãy đeo khẩu trang.
+
+@ ko-topik2 | 지역 | 장소
+ex | 이 [지역]은 포도로 유명해요.
+en | region, area | This [region] is famous for grapes.
+ja | 地域 | この[地域]はぶどうで有名です。
+zh | 地区 | 这个[地区]以葡萄闻名。
+es | región, zona | Esta [región] es famosa por sus uvas.
+id | daerah, wilayah | [Daerah] ini terkenal dengan anggur.
+vi | vùng, khu vực | [Vùng] này nổi tiếng về nho.
+
+@ ko-topik2 | 시골 | 장소
+ex | [시골]에서 살고 싶어요.
+en | countryside | I want to live in the [countryside].
+ja | 田舎 | [田舎]で暮らしたいです。
+zh | 乡下 | 我想在[乡下]生活。
+es | campo | Quiero vivir en el [campo].
+id | pedesaan | Saya ingin tinggal di [pedesaan].
+vi | nông thôn | Mình muốn sống ở [nông thôn].
+
+@ ko-topik2 | 도시 | 장소
+ex | 서울은 복잡한 [도시]예요.
+en | city | Seoul is a busy [city].
+ja | 都市 | ソウルはにぎやかな[都市]です。
+zh | 城市 | 首尔是个热闹的[城市]。
+es | ciudad | Seúl es una [ciudad] ajetreada.
+id | kota | Seoul adalah [kota] yang ramai.
+vi | thành phố | Seoul là [thành phố] nhộn nhịp.
+
+@ ko-topik2 | 시설 | 장소
+ex | 이 호텔은 [시설]이 깨끗해요.
+en | facilities | This hotel has clean [facilities].
+ja | 施設 | このホテルは[施設]がきれいです。
+zh | 设施 | 这家酒店[设施]很干净。
+es | instalaciones | Este hotel tiene las [instalaciones] limpias.
+id | fasilitas | [Fasilitas] hotel ini bersih.
+vi | cơ sở vật chất | [Cơ sở vật chất] khách sạn này sạch sẽ.
+
+@ ko-topik2 | 장소 | 장소
+ex | 약속 [장소]를 바꿀까요?
+en | place, venue | Shall we change the meeting [place]?
+ja | 場所 | 待ち合わせ[場所]を変えましょうか。
+zh | 地点 | 约会[地点]换一下吧？
+es | lugar, sitio | ¿Cambiamos el [lugar] de encuentro?
+id | tempat (lokasi) | Kita ganti [lokasi] janjiannya?
+vi | địa điểm | Mình đổi [địa điểm] hẹn nhé?
+
+@ ko-topik2 | 주변 | 장소
+ex | 학교 [주변]에 카페가 많아요.
+en | surroundings | There are many cafés [around] the school.
+ja | 周り、周辺 | 学校の[周辺]にカフェが多いです。
+zh | 周围，周边 | 学校[周围]有很多咖啡馆。
+es | alrededores | En los [alrededores] de la escuela hay muchos cafés.
+id | sekitaran | Di [sekitaran] sekolah banyak kafe.
+vi | xung quanh | [Xung quanh] trường nhiều quán cà phê.
+
+@ ko-topik2 | 입구 | 장소
+ex | 지하철 [입구]에서 만나요.
+en | entrance | Let's meet at the subway [entrance].
+ja | 入口 | 地下鉄の[入口]で会いましょう。
+zh | 入口 | 我们在地铁[入口]见。
+es | entrada (acceso) | Quedamos en la [entrada] del metro.
+id | pintu masuk | Ketemu di [pintu masuk] stasiun ya.
+vi | lối vào | Gặp ở [lối vào] tàu điện nhé.
+
+@ ko-topik2 | 출구 | 장소
+ex | 삼 번 [출구]로 나오세요.
+en | exit | Come out of [Exit] 3.
+ja | 出口 | 3番[出口]から出てください。
+zh | 出口 | 请从3号[出口]出来。
+es | salida (puerta) | Salga por la [salida] tres.
+id | pintu keluar | Keluar lewat [pintu keluar] tiga.
+vi | lối ra | Đi ra bằng [lối ra] số ba.
+
+@ ko-topik2 | 분위기 | 감정·생각
+ex | 이 카페는 [분위기]가 좋아요.
+en | atmosphere | This café has a nice [atmosphere].
+ja | 雰囲気 | このカフェは[雰囲気]がいいです。
+zh | 气氛，氛围 | 这家咖啡馆[氛围]很好。
+es | ambiente | Este café tiene buen [ambiente].
+id | suasana | [Suasana] kafe ini enak.
+vi | không khí | Quán này [không khí] dễ chịu.
+
+@ ko-topik2 | 행사 | 일상·약속
+ex | 주말에 학교 [행사]가 있어요.
+en | event | There's a school [event] this weekend.
+ja | 行事、イベント | 週末に学校の[行事]があります。
+zh | 活动 | 周末学校有[活动]。
+es | acto, evento | El fin de semana hay un [evento] escolar.
+id | acara | Akhir pekan ada [acara] sekolah.
+vi | sự kiện | Cuối tuần trường có [sự kiện].
+
+@ ko-topik2 | 축제 | 취미·일
+ex | 가을 [축제]에 놀러 오세요.
+en | festival | Come to the autumn [festival].
+ja | 祭り | 秋の[祭り]に遊びに来てください。
+zh | 庆典，节 | 欢迎来玩秋天的[庆典]。
+es | festival | Venid al [festival] de otoño.
+id | festival | Datanglah ke [festival] musim gugur.
+vi | lễ hội | Mời đến chơi [lễ hội] mùa thu.
+
+@ ko-topik2 | 공연 | 취미·일
+ex | [공연]이 일곱 시에 시작해요.
+en | performance, show | The [show] starts at seven.
+ja | 公演 | [公演]は7時に始まります。
+zh | 演出 | [演出]七点开始。
+es | espectáculo, función | La [función] empieza a las siete.
+id | pertunjukan | [Pertunjukan]nya mulai jam tujuh.
+vi | buổi biểu diễn | [Buổi diễn] bắt đầu lúc bảy giờ.
+
+@ ko-topik2 | 전시회 | 취미·일
+ex | 사진 [전시회]에 다녀왔어요.
+en | exhibition | I went to a photo [exhibition].
+ja | 展覧会 | 写真の[展覧会]に行ってきました。
+zh | 展览 | 我去看了摄影[展览]。
+es | exposición (de arte) | Fui a una [exposición] de fotos.
+id | pameran | Saya habis dari [pameran] foto.
+vi | triển lãm | Mình đi xem [triển lãm] ảnh về.
+
+@ ko-topik2 | 매표소 | 장소
+ex | [매표소] 앞에 줄이 길어요.
+en | ticket office | There's a long line at the [ticket office].
+ja | 切符売り場 | [切符売り場]の前に長い列があります。
+zh | 售票处 | [售票处]前面排了很长的队。
+es | taquilla | Hay mucha cola en la [taquilla].
+id | loket tiket | Antrean di depan [loket] panjang.
+vi | quầy vé | Trước [quầy vé] xếp hàng dài.

@@ -1,0 +1,224 @@
+@ en-toeic | candidate | 회사·공부
+ex | We interviewed every [candidate] on Tuesday.
+ko | 후보자 | 화요일에 모든 [후보자]를 면접했어요.
+ja | 候補者 | 火曜日に[候補者]全員を面接しました。
+zh | 候选人 | 周二我们面试了所有[候选人]。
+es | candidato | El martes entrevistamos a cada [candidato].
+id | kandidat | Kami mewawancarai setiap [kandidat] hari Selasa.
+vi | ứng viên | Thứ Ba chúng tôi phỏng vấn mọi [ứng viên].
+
+@ en-toeic | resume | 회사·공부
+ex | Send your [resume] to this address.
+ko | 이력서 | 이 주소로 [이력서]를 보내 주세요.
+ja | 履歴書 | こちらの宛先に[履歴書]を送ってください。
+zh | 简历 | 请把[简历]发到这个地址。
+es | currículum | Envíe su [currículum] a esta dirección.
+id | daftar riwayat hidup | Kirim [daftar riwayat hidup] Anda ke alamat ini.
+vi | sơ yếu lý lịch | Hãy gửi [sơ yếu lý lịch] đến địa chỉ này.
+
+@ en-toeic | reference | 회사·공부
+ex | My old boss wrote me a [reference].
+ko | 추천서 | 예전 상사가 [추천서]를 써 줬어요.
+ja | 推薦状 | 前の上司が[推薦状]を書いてくれました。
+zh | 推荐信 | 我的前任上司给我写了[推荐信]。
+es | carta de recomendación | Mi antiguo jefe me escribió una [carta de recomendación].
+id | surat rekomendasi | Mantan bos saya menulis [surat rekomendasi].
+vi | thư giới thiệu | Sếp cũ viết [thư giới thiệu] cho tôi.
+
+@ en-toeic | recruit | 회사·공부
+ex | The firm plans to [recruit] ten engineers.
+ko | 채용하다, 모집하다 | 그 회사는 기술자 열 명을 [모집할] 계획이에요.
+ja | 募集する, 採用する | その会社は技術者を10人[採用する]予定です。
+zh | 招募 | 公司计划[招募]十名工程师。
+es | reclutar | La empresa planea [reclutar] diez ingenieros.
+id | merekrut | Perusahaan itu berencana [merekrut] sepuluh insinyur.
+vi | tuyển mộ | Công ty định [tuyển mộ] mười kỹ sư.
+
+@ en-toeic | training | 회사·공부
+ex | New staff get two weeks of [training].
+ko | 교육, 연수 | 신입 사원은 2주 동안 [교육]을 받아요.
+ja | 研修 | 新入社員は2週間の[研修]を受けます。
+zh | 培训 | 新员工要接受两周[培训]。
+es | capacitación | El personal nuevo recibe dos semanas de [capacitación].
+id | pelatihan | Staf baru mendapat [pelatihan] dua minggu.
+vi | đào tạo | Nhân viên mới được [đào tạo] hai tuần.
+
+@ en-toeic | internship | 회사·공부
+ex | He did a summer [internship] at a bank.
+ko | 인턴 근무 | 그는 여름에 은행에서 [인턴]을 했어요.
+ja | インターンシップ | 彼は夏に銀行で[インターン]をしました。
+zh | 实习 | 他暑假在银行[实习]。
+es | pasantía, prácticas | Hizo unas [prácticas] de verano en un banco.
+id | magang | Dia [magang] di bank saat musim panas.
+vi | kỳ thực tập | Anh ấy [thực tập] ở ngân hàng vào mùa hè.
+
+@ en-toeic | position | 회사·공부
+ex | I applied for the sales [position].
+ko | 직책, 일자리 | 영업 [직책]에 지원했어요.
+ja | 職, ポジション | 営業の[職]に応募しました。
+zh | 职位 | 我应聘了销售[职位]。
+es | puesto | Me postulé al [puesto] de ventas.
+id | posisi | Saya melamar [posisi] penjualan.
+vi | vị trí | Tôi ứng tuyển [vị trí] bán hàng.
+
+@ en-toeic | duty | 회사·공부
+ex | Answering calls is one of my [duties].
+ko | 업무, 직무 | 전화 응대도 제 [업무] 중 하나예요.
+ja | 職務, 任務 | 電話対応も私の[仕事]の一つです。
+zh | 职责 | 接电话是我的[职责]之一。
+es | función, deber | Atender llamadas es una de mis [funciones].
+id | tugas jabatan | Menjawab telepon adalah salah satu [tugas] saya.
+vi | nhiệm vụ | Nghe điện thoại là một [nhiệm vụ] của tôi.
+
+@ en-toeic | shift | 시간·약속
+ex | I work the night [shift] this week.
+ko | 교대 근무 | 이번 주는 야간 [근무]예요.
+ja | シフト, 勤務時間帯 | 今週は夜の[シフト]です。
+zh | 班次 | 我这周上夜[班]。
+es | turno | Esta semana trabajo en el [turno] de noche.
+id | giliran kerja | Minggu ini saya [sif] malam.
+vi | ca làm | Tuần này tôi làm [ca] đêm.
+
+@ en-toeic | payroll | 쇼핑·돈
+ex | The [payroll] team fixed my salary.
+ko | 급여 (업무) | [급여] 담당 팀이 제 월급을 바로잡았어요.
+ja | 給与計算 | [給与]担当が私の給料を直してくれました。
+zh | 薪资发放 | [薪资]组更正了我的工资。
+es | nómina | El equipo de [nóminas] corrigió mi sueldo.
+id | penggajian | Tim [penggajian] membetulkan gaji saya.
+vi | bảng lương | Bộ phận [tiền lương] đã sửa lương cho tôi.
+
+@ en-toeic | bonus | 쇼핑·돈
+ex | Everyone got a year-end [bonus].
+ko | 상여금 | 모두 연말 [상여금]을 받았어요.
+ja | ボーナス, 賞与 | 全員が年末の[ボーナス]をもらいました。
+zh | 奖金 | 大家都拿到了年终[奖]。
+es | bono, gratificación | Todos recibieron un [bono] de fin de año.
+id | bonus | Semua orang mendapat [bonus] akhir tahun.
+vi | tiền thưởng | Ai cũng được [thưởng] cuối năm.
+
+@ en-toeic | incentive | 회사·공부
+ex | The [incentive] made the team work harder.
+ko | 장려금, 동기 부여책 | [장려금] 덕분에 팀이 더 열심히 일했어요.
+ja | 報奨金, 動機づけ | [報奨金]のおかげでチームは一層頑張りました。
+zh | 激励措施 | [激励措施]让团队更卖力。
+es | incentivo | El [incentivo] hizo que el equipo trabajara más.
+id | insentif | [Insentif] itu membuat tim bekerja lebih keras.
+vi | khoản khuyến khích | [Khoản khuyến khích] khiến cả nhóm làm hăng hơn.
+
+@ en-toeic | retire | 회사·공부
+ex | My father will [retire] next spring.
+ko | 은퇴하다, 퇴직하다 | 아버지는 내년 봄에 [퇴직하세요].
+ja | 定年退職する | 父は来年の春に[退職し]ます。
+zh | 退休 | 我爸爸明年春天[退休]。
+es | jubilarse | Mi padre va a [jubilarse] la próxima primavera.
+id | pensiun | Ayah saya akan [pensiun] musim semi depan.
+vi | nghỉ hưu | Bố tôi sẽ [nghỉ hưu] vào mùa xuân tới.
+
+@ en-toeic | appoint | 회사·공부
+ex | They will [appoint] a new director soon.
+ko | 임명하다 | 곧 새 이사를 [임명할] 거예요.
+ja | 任命する | まもなく新しい取締役を[任命し]ます。
+zh | 任命 | 他们很快会[任命]新总监。
+es | nombrar | Pronto van a [nombrar] un nuevo director.
+id | menunjuk | Mereka akan segera [menunjuk] direktur baru.
+vi | bổ nhiệm | Họ sẽ sớm [bổ nhiệm] giám đốc mới.
+
+@ en-toeic | evaluate | 회사·공부
+ex | Managers [evaluate] staff twice a year.
+ko | 평가하다 | 관리자는 1년에 두 번 직원을 [평가해요].
+ja | 評価する | 管理職は年に2回社員を[評価します]。
+zh | 评估, 考核 | 经理每年[考核]员工两次。
+es | evaluar | Los jefes [evalúan] al personal dos veces al año.
+id | menilai | Manajer [menilai] staf dua kali setahun.
+vi | đánh giá | Quản lý [đánh giá] nhân viên mỗi năm hai lần.
+
+@ en-toeic | performance | 회사·공부
+ex | His sales [performance] was excellent.
+ko | 실적, 성과 | 그의 영업 [실적]은 뛰어났어요.
+ja | 業績, 成績 | 彼の営業[成績]は素晴らしかったです。
+zh | 业绩 | 他的销售[业绩]很出色。
+es | desempeño | Su [desempeño] en ventas fue excelente.
+id | kinerja | [Kinerja] penjualannya sangat bagus.
+vi | thành tích | [Thành tích] bán hàng của anh ấy rất xuất sắc.
+
+@ en-toeic | productivity | 회사·공부
+ex | Short breaks can raise [productivity].
+ko | 생산성 | 짧은 휴식은 [생산성]을 높일 수 있어요.
+ja | 生産性 | 短い休憩は[生産性]を高めることがあります。
+zh | 工作效率, 生产率 | 短暂休息能提高[效率]。
+es | productividad | Los descansos cortos pueden subir la [productividad].
+id | produktivitas | Istirahat singkat bisa meningkatkan [produktivitas].
+vi | năng suất | Nghỉ ngắn có thể tăng [năng suất].
+
+@ en-toeic | efficient | 회사·공부
+ex | The new system is more [efficient].
+ko | 효율적인 | 새 시스템이 더 [효율적이에요].
+ja | 効率的な | 新しいシステムの方が[効率的]です。
+zh | 高效的 | 新系统更[高效]。
+es | eficiente | El sistema nuevo es más [eficiente].
+id | efisien | Sistem baru ini lebih [efisien].
+vi | hiệu quả | Hệ thống mới [hiệu quả] hơn.
+
+@ en-toeic | deadline extension | 시간·약속
+ex | We asked for a [deadline extension].
+ko | 마감 연장 | [마감 연장]을 부탁했어요.
+ja | 締め切りの延長 | [締め切りの延長]をお願いしました。
+zh | 延期交付, 截止期限延长 | 我们申请了[延长截止日期]。
+es | prórroga | Pedimos una [prórroga].
+id | perpanjangan tenggat | Kami minta [perpanjangan tenggat].
+vi | gia hạn thời hạn | Chúng tôi đã xin [gia hạn thời hạn].
+
+@ en-toeic | prior | 시간·약속
+ex | No [prior] experience is needed.
+ko | 이전의, 사전의 | [사전] 경험은 필요 없어요.
+ja | 以前の, 事前の | [事前の]経験は不要です。
+zh | 先前的 | 不需要[先前的]经验。
+es | previo | No se necesita experiencia [previa].
+id | sebelumnya | Tidak perlu pengalaman [sebelumnya].
+vi | trước đó | Không cần kinh nghiệm [trước đó].
+
+@ en-toeic | temporary | 시간·약속
+ex | This is only a [temporary] job.
+ko | 임시의 | 이건 [임시] 일자리일 뿐이에요.
+ja | 一時的な | これは[一時的な]仕事にすぎません。
+zh | 临时的 | 这只是一份[临时]工作。
+es | temporal | Es solo un trabajo [temporal].
+id | sementara | Ini hanya pekerjaan [sementara].
+vi | tạm thời | Đây chỉ là công việc [tạm thời].
+
+@ en-toeic | permanent | 시간·약속
+ex | She got a [permanent] position last week.
+ko | 정규의, 영구적인 | 그녀는 지난주에 [정규]직이 됐어요.
+ja | 常勤の, 恒久的な | 彼女は先週[正社員]になりました。
+zh | 长期的, 固定的 | 她上周拿到了[固定]职位。
+es | fijo, permanente | La semana pasada consiguió un puesto [fijo].
+id | tetap | Dia mendapat posisi [tetap] minggu lalu.
+vi | chính thức, lâu dài | Tuần trước cô ấy được vị trí [chính thức].
+
+@ en-toeic | mandatory | 회사·공부
+ex | Attendance at the meeting is [mandatory].
+ko | 의무적인 | 회의 참석은 [의무]예요.
+ja | 義務の, 必須の | 会議への出席は[必須]です。
+zh | 强制性的 | 会议[必须]出席。
+es | obligatorio | Asistir a la reunión es [obligatorio].
+id | wajib | Hadir di rapat itu [wajib].
+vi | bắt buộc | Tham dự cuộc họp là [bắt buộc].
+
+@ en-toeic | optional | 회사·공부
+ex | The Friday dinner is [optional].
+ko | 선택 사항인 | 금요일 저녁 식사는 [선택 사항]이에요.
+ja | 任意の | 金曜の夕食会は[任意]です。
+zh | 可选的, 自愿的 | 周五的晚餐[自愿]参加。
+es | opcional | La cena del viernes es [opcional].
+id | opsional | Makan malam hari Jumat bersifat [opsional].
+vi | tùy chọn | Bữa tối thứ Sáu là [tùy chọn].
+
+@ en-toeic | eligible | 회사·공부
+ex | You are [eligible] for a free upgrade.
+ko | 자격이 되는(대상인) | 무료 업그레이드 [대상]이에요.
+ja | 対象となる | 無料アップグレードの[対象]です。
+zh | 有资格享受的 | 您[有资格]免费升级。
+es | con derecho | Usted tiene [derecho] a una mejora gratuita.
+id | berhak | Anda [berhak] mendapat peningkatan gratis.
+vi | đủ điều kiện | Bạn [đủ điều kiện] được nâng hạng miễn phí.

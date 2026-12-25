@@ -1,0 +1,224 @@
+@ id-bipa | besok | 시간·약속
+ex | [Besok] saya libur.
+en | tomorrow | I'm off [tomorrow].
+ko | 내일 | [내일]은 쉬는 날이에요.
+ja | 明日 | [明日]は休みです。
+zh | 明天 | [明天]我休息。
+es | mañana (día siguiente) | [Mañana] tengo el día libre.
+vi | ngày mai | [Ngày mai] mình được nghỉ.
+
+@ id-bipa | kemarin | 시간·약속
+ex | [Kemarin] saya pergi ke pasar.
+en | yesterday | I went to the market [yesterday].
+ko | 어제 | [어제] 시장에 갔어요.
+ja | 昨日 | [昨日]市場に行きました。
+zh | 昨天 | 我[昨天]去了市场。
+es | ayer | [Ayer] fui al mercado.
+vi | hôm qua | [Hôm qua] mình đi chợ.
+
+@ id-bipa | sekarang | 시간·약속
+ex | Jam berapa [sekarang]?
+en | now | What time is it [now]?
+ko | 지금 | [지금] 몇 시예요?
+ja | 今 | [今]何時ですか。
+zh | 现在 | [现在]几点？
+es | ahora | ¿Qué hora es [ahora]?
+vi | bây giờ | [Bây giờ] là mấy giờ?
+
+@ id-bipa | nanti | 시간·약속
+ex | Sampai jumpa [nanti].
+en | later | See you [later].
+ko | 나중에, 이따가 | [이따가] 봐요.
+ja | 後で | また[後で]。
+zh | 待会儿 | [待会儿]见。
+es | luego | Hasta [luego].
+vi | lát nữa | Hẹn gặp [lát nữa].
+
+@ id-bipa | minggu | 시간·약속
+ex | Saya belajar dua kali se[minggu].
+ko | 주, 일요일 | 일[주]일에 두 번 공부해요.
+en | week | I study twice a [week].
+ja | 週 | [週]に二回勉強します。
+zh | 星期, 周 | 我一[周]学两次。
+es | semana | Estudio dos veces por [semana].
+vi | tuần | Mình học hai lần một [tuần].
+
+@ id-bipa | bulan | 시간·약속
+ex | [Bulan] depan saya pindah rumah.
+en | month | I'm moving next [month].
+ko | 달, 월 | 다음 [달]에 이사해요.
+ja | 月 | 来[月]引っ越します。
+zh | 月 | 下个[月]我搬家。
+es | mes | El [mes] que viene me mudo.
+vi | tháng | [Tháng] sau mình chuyển nhà.
+
+@ id-bipa | tahun | 시간·약속
+ex | Selamat [Tahun] Baru!
+en | year | Happy New [Year]!
+ko | 해, 년 | 새[해] 복 많이 받으세요!
+ja | 年 | 新[年]おめでとうございます！
+zh | 年 | 新[年]快乐！
+es | año | ¡Feliz [Año] Nuevo!
+vi | năm | Chúc mừng [năm] mới!
+
+@ id-bipa | jam | 시간·약속
+ex | Saya menunggu satu [jam].
+en | hour, o'clock | I waited for an [hour].
+ko | 시간 (hour), 시 | 한 [시간] 기다렸어요.
+ja | 時間, ～時 | 一[時間]待ちました。
+zh | 小时, 点 | 我等了一个[小时]。
+es | hora | Esperé una [hora].
+vi | giờ, tiếng | Mình đợi một [tiếng].
+
+@ id-bipa | menit | 시간·약속
+ex | Tunggu lima [menit] lagi.
+en | minute | Wait five more [minutes].
+ko | 분 | 오 [분]만 더 기다려 주세요.
+ja | 分 | あと五[分]待ってください。
+zh | 分钟 | 再等五[分钟]。
+es | minuto | Espera cinco [minutos] más.
+vi | phút | Đợi thêm năm [phút] nữa.
+
+@ id-bipa | Senin | 시간·약속
+ex | Kelas mulai hari [Senin].
+en | Monday | Classes start on [Monday].
+ko | 월요일 | 수업은 [월요일]에 시작해요.
+ja | 月曜日 | 授業は[月曜日]に始まります。
+zh | 星期一 | [星期一]开始上课。
+es | lunes | Las clases empiezan el [lunes].
+vi | thứ Hai | Lớp học bắt đầu vào [thứ Hai].
+
+@ id-bipa | Jumat | 시간·약속
+ex | Sampai hari [Jumat].
+en | Friday | See you on [Friday].
+ko | 금요일 | [금요일]에 봐요.
+ja | 金曜日 | [金曜日]に会いましょう。
+zh | 星期五 | [星期五]见。
+es | viernes | Hasta el [viernes].
+vi | thứ Sáu | Hẹn gặp vào [thứ Sáu].
+
+@ id-bipa | siang | 시간·약속
+ex | Kita bertemu besok [siang].
+en | midday, daytime | Let's meet tomorrow at [midday].
+ko | 낮, 점심때 | 내일 [점심때] 만나요.
+ja | 昼 | 明日の[昼]に会いましょう。
+zh | 中午 | 我们明天[中午]见。
+es | mediodía | Nos vemos mañana al [mediodía].
+vi | buổi trưa | [Trưa] mai mình gặp nhé.
+
+@ id-bipa | sore | 시간·약속
+ex | Saya pulang jam lima [sore].
+en | late afternoon | I get home at five in the [afternoon].
+ko | 오후, 저녁 무렵 | [오후] 다섯 시에 집에 가요.
+ja | 夕方 | [夕方]五時に帰ります。
+zh | 下午, 傍晚 | 我[下午]五点回家。
+es | tarde (parte del día) | Vuelvo a casa a las cinco de la [tarde].
+vi | buổi chiều | Mình về nhà lúc năm giờ [chiều].
+
+@ id-bipa | tanggal | 시간·약속
+ex | Hari ini [tanggal] berapa?
+en | date | What's the [date] today?
+ko | 날짜, 며칠 | 오늘이 [며칠]이에요?
+ja | 日付 | 今日は[何日]ですか。
+zh | 日期, 号 | 今天几[号]？
+es | fecha | ¿Qué [fecha] es hoy?
+vi | ngày tháng | Hôm nay là [ngày] mấy?
+
+@ id-bipa | ulang tahun | 일상·약속
+ex | Selamat [ulang tahun]!
+en | birthday | Happy [birthday]!
+ko | 생일 | [생일] 축하해요!
+ja | 誕生日 | [お誕生日]おめでとう！
+zh | 生日 | [生日]快乐！
+es | cumpleaños | ¡Feliz [cumpleaños]!
+vi | sinh nhật | Chúc mừng [sinh nhật]!
+
+@ id-bipa | kelas | 회사·공부
+ex | Ada dua puluh murid di [kelas] ini.
+en | class, classroom | There are twenty students in this [class].
+ko | 교실, 반 | 이 [반]에는 학생이 스무 명 있어요.
+ja | クラス, 教室 | この[クラス]には生徒が二十人います。
+zh | 班, 教室 | 这个[班]有二十个学生。
+es | clase, aula | Hay veinte alumnos en esta [clase].
+vi | lớp học | [Lớp] này có hai mươi học sinh.
+
+@ id-bipa | pelajaran | 회사·공부
+ex | [Pelajaran] hari ini sangat menarik.
+en | lesson, subject | Today's [lesson] is very interesting.
+ko | 수업, 과목 | 오늘 [수업]은 아주 흥미로워요.
+ja | 授業 | 今日の[授業]はとても面白いです。
+zh | 课 | 今天的[课]很有意思。
+es | lección, asignatura | La [lección] de hoy es muy interesante.
+vi | bài học | [Bài học] hôm nay rất thú vị.
+
+@ id-bipa | kamus | 회사·공부
+ex | Cari kata itu di [kamus].
+en | dictionary | Look the word up in the [dictionary].
+ko | 사전 | 그 단어는 [사전]에서 찾아보세요.
+ja | 辞書 | その言葉は[辞書]で調べてください。
+zh | 词典 | 在[词典]里查一下那个词。
+es | diccionario | Busca esa palabra en el [diccionario].
+vi | từ điển | Tra từ đó trong [từ điển] nhé.
+
+@ id-bipa | pena | 회사·공부
+ex | Boleh saya pinjam [pena]?
+en | pen | May I borrow a [pen]?
+ko | 펜 | [펜] 좀 빌려도 될까요?
+ja | ペン | [ペン]を借りてもいいですか。
+zh | 笔 | 我可以借支[笔]吗？
+es | bolígrafo | ¿Me prestas un [bolígrafo]?
+vi | bút | Cho mình mượn cây [bút] được không?
+
+@ id-bipa | kertas | 회사·공부
+ex | Saya butuh selembar [kertas].
+en | paper | I need a sheet of [paper].
+ko | 종이 | [종이] 한 장이 필요해요.
+ja | 紙 | [紙]が一枚必要です。
+zh | 纸 | 我需要一张[纸]。
+es | papel | Necesito una hoja de [papel].
+vi | giấy | Mình cần một tờ [giấy].
+
+@ id-bipa | papan tulis | 회사·공부
+ex | Guru menulis di [papan tulis].
+en | whiteboard, blackboard | The teacher is writing on the [board].
+ko | 칠판 | 선생님이 [칠판]에 글을 써요.
+ja | 黒板 | 先生が[黒板]に書いています。
+zh | 黑板 | 老师在[黑板]上写字。
+es | pizarra | El profesor escribe en la [pizarra].
+vi | bảng | Thầy giáo viết lên [bảng].
+
+@ id-bipa | ruang | 장소
+ex | Rapatnya di [ruang] sebelah.
+en | room, hall | The meeting is in the next [room].
+ko | 방, 실 | 회의는 옆 [방]에서 해요.
+ja | 部屋, ～室 | 会議は隣の[部屋]でします。
+zh | 房间, 室 | 会议在隔壁[房间]开。
+es | sala | La reunión es en la [sala] de al lado.
+vi | phòng, gian | Họp ở [phòng] bên cạnh.
+
+@ id-bipa | kantor | 회사·공부
+ex | [Kantor] saya dekat dari sini.
+en | office | My [office] is close to here.
+ko | 사무실, 회사 | 제 [회사]는 여기서 가까워요.
+ja | 事務所, 会社 | 私の[会社]はここから近いです。
+zh | 办公室 | 我的[办公室]离这儿很近。
+es | oficina | Mi [oficina] está cerca de aquí.
+vi | văn phòng | [Văn phòng] mình gần đây.
+
+@ id-bipa | perpustakaan | 장소
+ex | Saya meminjam buku dari [perpustakaan].
+en | library | I borrowed a book from the [library].
+ko | 도서관 | [도서관]에서 책을 빌렸어요.
+ja | 図書館 | [図書館]で本を借りました。
+zh | 图书馆 | 我从[图书馆]借了书。
+es | biblioteca | Saqué un libro de la [biblioteca].
+vi | thư viện | Mình mượn sách ở [thư viện].
+
+@ id-bipa | universitas | 장소
+ex | [Universitas] itu sangat terkenal.
+en | university | That [university] is very famous.
+ko | 대학교 | 그 [대학교]는 아주 유명해요.
+ja | 大学 | その[大学]はとても有名です。
+zh | 大学 | 那所[大学]很有名。
+es | universidad | Esa [universidad] es muy famosa.
+vi | đại học | Trường [đại học] đó rất nổi tiếng.

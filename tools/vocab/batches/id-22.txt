@@ -1,0 +1,224 @@
+@ id | janji | 일상·약속
+ex | Maaf, saya ada [janji] sore ini.
+en | appointment, promise | Sorry, I have an [appointment] this afternoon.
+ko | 약속 | 미안해요, 오늘 오후에 [약속]이 있어요.
+ja | 約束 | すみません、今日の午後は[約束]があります。
+zh | 约 | 不好意思，我今天下午有[约]。
+es | cita, promesa | Perdona, esta tarde tengo una [cita].
+vi | cuộc hẹn, lời hứa | Xin lỗi, chiều nay mình có [hẹn].
+
+@ id | nilai | 회사·공부
+ex | [Nilai] ujian saya naik.
+en | score, grade | My test [score] went up.
+ko | 점수, 성적 | 제 시험 [점수]가 올랐어요.
+ja | 点数, 成績 | 試験の[点数]が上がりました。
+zh | 分数, 成绩 | 我的考试[成绩]提高了。
+es | nota | Mi [nota] del examen ha subido.
+vi | điểm số | [Điểm số] bài thi của mình tăng rồi.
+
+@ id | bagian | 회사·공부
+ex | [Bagian] ini paling susah.
+en | part, section | This [part] is the hardest.
+ko | 부분 | 이 [부분]이 제일 어려워요.
+ja | 部分 | この[部分]が一番難しいです。
+zh | 部分 | 这一[部分]最难。
+es | parte | Esta [parte] es la más difícil.
+vi | phần | [Phần] này khó nhất.
+
+@ id | jenis | 쇼핑·돈
+ex | Ada tiga [jenis] kopi di sini.
+en | kind, type | There are three [kinds] of coffee here.
+ko | 종류 | 여기에는 커피가 세 [가지] 있어요.
+ja | 種類 | ここにはコーヒーが三[種類]あります。
+zh | 种类 | 这里有三[种]咖啡。
+es | tipo | Aquí hay tres [tipos] de café.
+vi | loại | Ở đây có ba [loại] cà phê.
+
+@ id | contoh | 회사·공부
+ex | Bisa beri saya [contoh]?
+en | example | Can you give me an [example]?
+ko | 예, 보기 | [예]를 하나 들어 주시겠어요?
+ja | 例 | [例]を挙げてもらえますか。
+zh | 例子 | 能给我举个[例子]吗？
+es | ejemplo | ¿Me puede dar un [ejemplo]?
+vi | ví dụ | Bạn cho mình một [ví dụ] được không?
+
+@ id | arti | 회사·공부
+ex | Apa [arti] kata ini?
+en | meaning | What's the [meaning] of this word?
+ko | 뜻, 의미 | 이 단어는 [뜻]이 뭐예요?
+ja | 意味 | この単語の[意味]は何ですか。
+zh | 意思 | 这个词是什么[意思]？
+es | significado | ¿Cuál es el [significado] de esta palabra?
+vi | nghĩa | Từ này [nghĩa] là gì?
+
+@ id | bahasa | 회사·공부
+ex | Dia bisa tiga [bahasa].
+en | language | He can speak three [languages].
+ko | 언어, 말 | 그 사람은 세 개 [언어]를 해요.
+ja | 言語, ～語 | 彼は三つの[言語]が話せます。
+zh | 语言 | 他会三种[语言]。
+es | idioma | Habla tres [idiomas].
+vi | ngôn ngữ, tiếng | Anh ấy biết ba [ngôn ngữ].
+
+@ id | kata | 회사·공부
+ex | Saya tidak tahu [kata] itu.
+en | word | I don't know that [word].
+ko | 단어, 낱말 | 그 [단어]는 몰라요.
+ja | 単語, 言葉 | その[単語]は知りません。
+zh | 词 | 那个[词]我不认识。
+es | palabra | No conozco esa [palabra].
+vi | từ (chữ) | Mình không biết [từ] đó.
+
+@ id | gambar | 취미·일
+ex | Lihat [gambar] di halaman ini.
+en | picture, drawing | Look at the [picture] on this page.
+ko | 그림 | 이 쪽의 [그림]을 보세요.
+ja | 絵 | このページの[絵]を見てください。
+zh | 图 | 看这一页的[图]。
+es | dibujo, imagen | Mira el [dibujo] de esta página.
+vi | hình vẽ | Xem [hình] ở trang này.
+
+@ id | televisi | 취미·일
+ex | [Televisi] kami sudah lama.
+en | television | Our [TV] is old.
+ko | 텔레비전 | 우리 [텔레비전]은 오래됐어요.
+ja | テレビ | うちの[テレビ]は古いです。
+zh | 电视 | 我家的[电视]很旧了。
+es | televisor | Nuestro [televisor] es viejo.
+vi | tivi | [Tivi] nhà mình cũ rồi.
+
+@ id | internet | 회사·공부
+ex | Di sini [internet] sering putus.
+en | internet | The [internet] often cuts out here.
+ko | 인터넷 | 여기는 [인터넷]이 자주 끊겨요.
+ja | インターネット | ここは[ネット]がよく切れます。
+zh | 网络 | 这里[网络]经常中断。
+es | internet | Aquí el [internet] se corta a menudo.
+vi | mạng internet | Ở đây [mạng] hay bị rớt.
+
+@ id | kulkas | 장소
+ex | Simpan susu itu di [kulkas].
+en | refrigerator | Keep the milk in the [fridge].
+ko | 냉장고 | 우유는 [냉장고]에 넣어 두세요.
+ja | 冷蔵庫 | 牛乳は[冷蔵庫]に入れておいてください。
+zh | 冰箱 | 把牛奶放进[冰箱]。
+es | nevera | Guarda la leche en la [nevera].
+vi | tủ lạnh | Cất sữa vào [tủ lạnh] nhé.
+
+@ id | mesin cuci | 장소
+ex | [Mesin cuci] kami berbunyi keras.
+en | washing machine | Our [washing machine] is very loud.
+ko | 세탁기 | 우리 [세탁기]는 소리가 커요.
+ja | 洗濯機 | うちの[洗濯機]は音が大きいです。
+zh | 洗衣机 | 我家的[洗衣机]声音很大。
+es | lavadora | Nuestra [lavadora] hace mucho ruido.
+vi | máy giặt | [Máy giặt] nhà mình kêu to.
+
+@ id | kipas angin | 장소
+ex | Tolong nyalakan [kipas angin].
+en | electric fan | Please turn on the [fan].
+ko | 선풍기 | [선풍기] 좀 켜 주세요.
+ja | 扇風機 | [扇風機]をつけてください。
+zh | 电风扇 | 请把[电风扇]打开。
+es | ventilador | Enciende el [ventilador], por favor.
+vi | quạt máy | Bạn bật [quạt] giúp mình.
+
+@ id | lampu | 장소
+ex | Jangan lupa matikan [lampu].
+en | light, lamp | Don't forget to turn off the [light].
+ko | 전등 | [전등] 끄는 것 잊지 마세요.
+ja | 明かり, 照明 | [明かり]を消すのを忘れないでください。
+zh | 灯 | 别忘了关[灯]。
+es | luz, lámpara | No olvides apagar la [luz].
+vi | đèn | Đừng quên tắt [đèn].
+
+@ id | listrik | 장소
+ex | Semalam [listrik] mati lama.
+en | electricity, power | The [power] was out for a long time last night.
+ko | 전기 | 어젯밤에 [전기]가 오래 나갔어요.
+ja | 電気, 電力 | 昨夜は長い間[電気]が止まりました。
+zh | 电 | 昨晚停[电]了很久。
+es | electricidad | Anoche se fue la [electricidad] mucho rato.
+vi | điện | Tối qua mất [điện] lâu.
+
+@ id | sabun | 일상·약속
+ex | Cuci tangan pakai [sabun].
+en | soap | Wash your hands with [soap].
+ko | 비누 | [비누]로 손을 씻어요.
+ja | 石けん | [石けん]で手を洗ってください。
+zh | 肥皂 | 用[肥皂]洗手。
+es | jabón | Lávate las manos con [jabón].
+vi | xà phòng | Rửa tay bằng [xà phòng].
+
+@ id | handuk | 일상·약속
+ex | Ada [handuk] bersih di lemari.
+en | towel | There's a clean [towel] in the closet.
+ko | 수건 | 장 안에 깨끗한 [수건]이 있어요.
+ja | タオル | 戸棚にきれいな[タオル]があります。
+zh | 毛巾 | 柜子里有干净的[毛巾]。
+es | toalla | Hay una [toalla] limpia en el armario.
+vi | khăn tắm | Trong tủ có [khăn] sạch.
+
+@ id | selimut | 일상·약속
+ex | Malam ini dingin, pakai [selimut].
+en | blanket | It's cold tonight, use a [blanket].
+ko | 이불, 담요 | 오늘 밤은 추우니까 [이불]을 덮어요.
+ja | 毛布, 布団 | 今夜は寒いので[毛布]をかけてください。
+zh | 被子 | 今晚冷，盖好[被子]。
+es | manta | Esta noche hace frío, usa una [manta].
+vi | chăn | Đêm nay lạnh, đắp [chăn] vào.
+
+@ id | bantal | 일상·약속
+ex | [Bantal] ini terlalu tinggi.
+en | pillow | This [pillow] is too high.
+ko | 베개 | 이 [베개]는 너무 높아요.
+ja | 枕 | この[枕]は高すぎます。
+zh | 枕头 | 这个[枕头]太高了。
+es | almohada | Esta [almohada] es demasiado alta.
+vi | cái gối | [Gối] này cao quá.
+
+@ id | cermin | 장소
+ex | Dia melihat wajahnya di [cermin].
+en | mirror | She looked at her face in the [mirror].
+ko | 거울 | 그 사람은 [거울]에 얼굴을 비춰 봤어요.
+ja | 鏡 | 彼女は[鏡]で顔を見ました。
+zh | 镜子 | 她照[镜子]看自己的脸。
+es | espejo | Se miró la cara en el [espejo].
+vi | gương | Cô ấy soi mặt trong [gương].
+
+@ id | lemari | 장소
+ex | Bajunya ada di dalam [lemari].
+en | closet, cupboard | The clothes are in the [closet].
+ko | 옷장, 장 | 옷은 [옷장] 안에 있어요.
+ja | たんす, 戸棚 | 服は[たんす]の中にあります。
+zh | 柜子 | 衣服在[柜子]里。
+es | armario | La ropa está dentro del [armario].
+vi | cái tủ | Quần áo ở trong [tủ].
+
+@ id | sikat gigi | 일상·약속
+ex | Saya lupa bawa [sikat gigi].
+en | toothbrush | I forgot to bring my [toothbrush].
+ko | 칫솔 | [칫솔]을 안 가져왔어요.
+ja | 歯ブラシ | [歯ブラシ]を持ってくるのを忘れました。
+zh | 牙刷 | 我忘了带[牙刷]。
+es | cepillo de dientes | He olvidado el [cepillo de dientes].
+vi | bàn chải đánh răng | Mình quên mang [bàn chải].
+
+@ id | tisu | 일상·약속
+ex | Boleh minta [tisu]?
+en | tissue, napkin | May I have a [tissue]?
+ko | 휴지 | [휴지] 좀 주시겠어요?
+ja | ティッシュ | [ティッシュ]をもらえますか。
+zh | 纸巾 | 可以给我[纸巾]吗？
+es | pañuelo de papel, servilleta | ¿Me da una [servilleta]?
+vi | khăn giấy | Cho mình xin [khăn giấy] được không?
+
+@ id | botol | 음식
+ex | Tolong dua [botol] air mineral.
+en | bottle | Two [bottles] of mineral water, please.
+ko | 병 (음료) | 생수 두 [병] 주세요.
+ja | ～本, 瓶 | ミネラルウォーターを二[本]ください。
+zh | 瓶 | 请给我两[瓶]矿泉水。
+es | botella | Dos [botellas] de agua mineral, por favor.
+vi | chai | Cho mình hai [chai] nước suối.

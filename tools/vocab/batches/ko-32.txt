@@ -1,0 +1,233 @@
+@ ko | 들르다 | 기본 동사·형용사
+ex | 약국에 잠깐 [들를게요].
+en | to stop by | I'll [stop by] the pharmacy.
+ja | 立ち寄る | 薬局にちょっと[寄ります]。
+zh | 顺路去 | 我[顺路去]一下药店。
+es | pasarse (por un sitio) | Voy a [pasarme] por la farmacia.
+id | mampir | Saya [mampir] ke apotek sebentar.
+vi | ghé qua | Mình [ghé] hiệu thuốc chút.
+
+@ ko | 데려다주다 | 기본 동사·형용사
+ex | 집까지 [데려다줄게요].
+en | to take (someone) home | I'll [walk you] home.
+ja | 送っていく | 家まで[送ります]。
+zh | 送（人） | 我[送]你回家。
+es | acompañar, llevar | Te [acompaño] a casa.
+id | mengantar (orang) | Saya [antar] sampai rumah.
+vi | đưa (ai) về | Để mình [đưa] bạn về nhà.
+
+@ ko | 마중 나가다 | 기본 동사·형용사
+ex | 공항에 [마중 나갈게요].
+en | to go to meet (an arrival) | I'll [come to meet you] at the airport.
+ja | 出迎えに行く | 空港に[迎えに行きます]。
+zh | 去接 | 我去机场[接]你。
+es | ir a recibir | [Iré a recibirte] al aeropuerto.
+id | menjemput | Saya akan [menjemput] di bandara.
+vi | ra đón | Mình sẽ [ra đón] ở sân bay.
+
+@ ko | 돌아가다 | 기본 동사·형용사
+ex | 이제 집에 [돌아가야] 해요.
+en | to go back | I have to [head back] home now.
+ja | 帰る、戻って行く | もう家に[帰らないと]いけません。
+zh | 回去 | 我得[回]家了。
+es | regresar | Tengo que [regresar] a casa.
+id | kembali (pergi) | Saya harus [kembali] ke rumah.
+vi | quay về | Giờ mình phải [quay về] nhà.
+
+@ ko | 돌아오다 | 기본 동사·형용사
+ex | 엄마가 곧 [돌아와요].
+en | to come back | Mom will [be back] soon.
+ja | 戻ってくる | 母はもうすぐ[帰ってきます]。
+zh | 回来 | 妈妈马上[回来]。
+es | volver | Mamá [vuelve] enseguida.
+id | pulang, kembali | Ibu sebentar lagi [pulang].
+vi | trở về | Mẹ sắp [trở về] rồi.
+
+@ ko | 건너다 | 기본 동사·형용사
+ex | 길을 [건널] 때 조심하세요.
+en | to cross | Be careful when you [cross] the street.
+ja | 渡る | 道を[渡る]時は気をつけてください。
+zh | 过（马路） | [过]马路时要小心。
+es | cruzar | Ten cuidado al [cruzar] la calle.
+id | menyeberang | Hati-hati saat [menyeberang] jalan.
+vi | băng qua | [Băng qua] đường nhớ cẩn thận.
+
+@ ko | 돌다 | 기본 동사·형용사
+ex | 저 모퉁이에서 왼쪽으로 [도세요].
+en | to turn | [Turn] left at that corner.
+ja | 曲がる、回る | あの角を左に[曲がって]ください。
+zh | 转，拐 | 请在那个拐角往左[拐]。
+es | girar | [Gire] a la izquierda en esa esquina.
+id | berbelok | [Belok] kiri di pojok itu.
+vi | rẽ, quay | [Rẽ] trái ở góc đó.
+
+@ ko | 막히다 | 여행·교통
+ex | 지금 길이 [막혀요].
+en | to be jammed, blocked | The road is [jammed] right now.
+ja | 渋滞する、詰まる | 今、道が[渋滞しています]。
+zh | 堵 | 现在路上很[堵]。
+es | atascarse | Ahora la calle está [atascada].
+id | macet, tersumbat | Sekarang jalanan [macet].
+vi | tắc, nghẽn | Giờ đường đang [tắc].
+
+@ ko | 세우다 | 기본 동사·형용사
+ex | 저기 앞에 차를 [세워] 주세요.
+en | to stop (a vehicle), to set up | Please [stop] the car up there.
+ja | 止める、立てる | あそこの前で車を[止めて]ください。
+zh | 停（车），立起 | 请在前面[停]车。
+es | parar, levantar | [Pare] el coche ahí delante.
+id | menghentikan, mendirikan | Tolong [hentikan] mobil di depan sana.
+vi | dừng (xe), dựng | [Dừng] xe phía trước giúp mình.
+
+@ ko | 꺼내다 | 기본 동사·형용사
+ex | 가방에서 책을 [꺼냈어요].
+en | to take out | I [took] a book out of my bag.
+ja | 取り出す | かばんから本を[取り出しました]。
+zh | 拿出 | 我从包里[拿出]一本书。
+es | sacar | [Saqué] un libro del bolso.
+id | mengeluarkan | Saya [mengeluarkan] buku dari tas.
+vi | lấy ra | Mình [lấy] sách từ trong túi ra.
+
+@ ko | 넣다 | 기본 동사·형용사
+ex | 우유를 냉장고에 [넣어] 주세요.
+en | to put in | Please [put] the milk in the fridge.
+ja | 入れる | 牛乳を冷蔵庫に[入れて]ください。
+zh | 放进 | 请把牛奶[放进]冰箱。
+es | meter | [Mete] la leche en la nevera.
+id | memasukkan | Tolong [masukkan] susu ke kulkas.
+vi | cho vào, cất vào | [Cất] sữa vào tủ lạnh giúp nhé.
+
+@ ko | 버리다 | 기본 동사·형용사
+ex | 쓰레기는 여기에 [버리세요].
+en | to throw away | [Throw] your trash away here.
+ja | 捨てる | ごみはここに[捨ててください]。
+zh | 扔掉 | 垃圾请[扔]在这里。
+es | tirar (a la basura) | [Tire] la basura aquí.
+id | membuang | [Buang] sampah di sini.
+vi | vứt | [Vứt] rác vào đây.
+
+@ ko | 줍다 | 기본 동사·형용사
+ex | 길에서 동전을 [주웠어요].
+en | to pick up | I [picked up] a coin on the street.
+ja | 拾う | 道で小銭を[拾いました]。
+zh | 捡 | 我在路上[捡]到一枚硬币。
+es | recoger (del suelo) | [Recogí] una moneda en la calle.
+id | memungut | Saya [memungut] koin di jalan.
+vi | nhặt | Mình [nhặt] được đồng xu ngoài đường.
+
+@ ko | 덮다 | 기본 동사·형용사
+ex | 책을 [덮고] 불을 껐어요.
+en | to cover, close (a book) | I [closed] the book and turned off the light.
+ja | 閉じる、かける | 本を[閉じて]電気を消しました。
+zh | 盖上，合上 | 我[合上]书，关了灯。
+es | tapar, cerrar (un libro) | [Cerré] el libro y apagué la luz.
+id | menutup, menutupi | Saya [menutup] buku lalu mematikan lampu.
+vi | đậy, đóng (sách) | Mình [đóng] sách rồi tắt đèn.
+
+@ ko | 접다 | 기본 동사·형용사
+ex | 색종이로 비행기를 [접었어요].
+en | to fold | I [folded] a plane out of colored paper.
+ja | 折る、畳む | 色紙で飛行機を[折りました]。
+zh | 折 | 我用彩纸[折]了架飞机。
+es | doblar, plegar | [Plegué] un avión de papel de colores.
+id | melipat | Saya [melipat] kertas warna jadi pesawat.
+vi | gấp (giấy) | Mình [gấp] máy bay bằng giấy màu.
+
+@ ko | 매다 | 기본 동사·형용사
+ex | 신발 끈을 [맸어요].
+en | to tie, fasten | I [tied] my shoelaces.
+ja | 結ぶ、締める | 靴ひもを[結びました]。
+zh | 系 | 我[系]好了鞋带。
+es | atar, abrochar | Me [até] los cordones.
+id | mengikat | Saya [mengikat] tali sepatu.
+vi | buộc, thắt | Mình [buộc] dây giày.
+
+@ ko | 끼다 | 기본 동사·형용사
+ex | 반지를 손가락에 [꼈어요].
+en | to wear (ring, gloves) | I [put] the ring on my finger.
+ja | はめる | 指輪を指に[はめました]。
+zh | 戴（戒指、手套） | 我把戒指[戴]在手指上。
+es | ponerse (anillo, guantes) | Me [puse] el anillo en el dedo.
+id | memakai (cincin) | Saya [memakai] cincin di jari.
+vi | đeo (nhẫn, găng) | Mình [đeo] nhẫn vào ngón tay.
+
+@ ko | 신다 | 기본 동사·형용사
+ex | 새 운동화를 [신었어요].
+en | to put on (footwear) | I [put on] my new sneakers.
+ja | 履く | 新しい運動靴を[履きました]。
+zh | 穿（鞋袜） | 我[穿]上了新运动鞋。
+es | calzarse | Me he [puesto] las zapatillas nuevas.
+id | mengenakan (alas kaki) | Saya [mengenakan] sepatu kets baru.
+vi | đi, mang (giày) | Mình [đi] giày thể thao mới.
+
+@ ko | 깨다 | 기본 동사·형용사
+ex | 아기가 낮잠에서 [깼어요].
+en | to wake up (from sleep) | The baby [woke up] from the nap.
+ja | 目が覚める | 赤ちゃんが昼寝から[起きました]。
+zh | 醒 | 宝宝午睡[醒]了。
+es | despertarse | El bebé se ha [despertado] de la siesta.
+id | terbangun | Bayinya [terbangun] dari tidur siang.
+vi | tỉnh giấc | Em bé [tỉnh] giấc ngủ trưa rồi.
+
+@ ko | 눕다 | 기본 동사·형용사
+ex | 피곤해서 바로 [누웠어요].
+en | to lie down | I was tired and [lay down] right away.
+ja | 横になる | 疲れてすぐ[横になりました]。
+zh | 躺下 | 我累了，马上[躺下]了。
+es | tumbarse | Estaba cansado y me [tumbé] enseguida.
+id | berbaring | Capek, saya langsung [berbaring].
+vi | nằm xuống | Mệt quá nên mình [nằm] ngay.
+
+@ ko | 감다 | 기본 동사·형용사
+ex | 아침에 머리를 [감았어요].
+en | to wash (hair), close (eyes) | I [washed] my hair in the morning.
+ja | 洗う（髪を） | 朝、髪を[洗いました]。
+zh | 洗（头发） | 我早上[洗]了头。
+es | lavarse (el pelo) | Me [lavé] el pelo por la mañana.
+id | keramas, memejamkan | Pagi tadi saya [keramas].
+vi | gội (đầu) | Sáng nay mình [gội] đầu.
+
+@ ko | 닦다 | 기본 동사·형용사
+ex | 책상을 깨끗이 [닦았어요].
+en | to wipe, brush | I [wiped] the desk clean.
+ja | 拭く、磨く | 机をきれいに[拭きました]。
+zh | 擦 | 我把桌子[擦]干净了。
+es | limpiar con un paño, fregar | [Limpié] bien la mesa con un trapo.
+id | mengelap, menyikat | Saya [mengelap] meja sampai bersih.
+vi | lau, chùi | Mình [lau] bàn sạch sẽ.
+
+@ ko | 말리다 | 기본 동사·형용사
+ex | 빨래를 햇볕에 [말렸어요].
+en | to dry (something) | I [dried] the laundry in the sun.
+ja | 乾かす | 洗濯物を日に当てて[乾かしました]。
+zh | 晾干 | 我把衣服拿到太阳下[晾]了。
+es | secar | [Sequé] la ropa al sol.
+id | menjemur, mengeringkan | Saya [menjemur] cucian.
+vi | phơi, hong khô | Mình [phơi] quần áo ngoài nắng.
+
+@ ko | 젖다 | 기본 동사·형용사
+ex | 비를 맞아서 옷이 [젖었어요].
+en | to get wet | My clothes [got wet] in the rain.
+ja | ぬれる | 雨に当たって服が[ぬれました]。
+zh | 湿，淋湿 | 淋了雨，衣服[湿]了。
+es | mojarse | Se me ha [mojado] la ropa con la lluvia.
+id | basah | Baju saya [basah] kehujanan.
+vi | bị ướt | Dính mưa nên quần áo [ướt] hết.
+
+@ ko | 마르다 | 기본 동사·형용사
+ex | 빨래가 벌써 [말랐어요].
+en | to become dry | The laundry has already [dried].
+ja | 乾く | 洗濯物がもう[乾きました]。
+zh | 干了 | 衣服已经[干]了。
+es | secarse | La ropa ya se ha [secado].
+id | menjadi kering | Cuciannya sudah [kering].
+vi | khô đi | Quần áo [khô] rồi.
+
+@ ko | 벌리다 | 기본 동사·형용사
+ex | 두 팔을 크게 [벌렸어요].
+en | to spread, open wide | I [spread] my arms wide.
+ja | 広げる | 両腕を大きく[広げました]。
+zh | 张开 | 我把双臂[张]得大大的。
+es | extender, separar | [Extendí] bien los dos brazos.
+id | merentangkan | Saya [merentangkan] kedua lengan lebar-lebar.
+vi | dang ra | Mình [dang] rộng hai tay.

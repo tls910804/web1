@@ -1,0 +1,224 @@
+@ vi | đứng | 기본 동사·형용사
+ex | Ai [đứng] trước cổng thế?
+en | to stand | Who is [standing] at the gate?
+ko | 서다 | 대문 앞에 누가 [서] 있어요?
+ja | 立つ | 門の前に[立って]いるのは誰ですか。
+zh | 站 | 谁[站]在大门口？
+es | estar de pie | ¿Quién está [parado] en la puerta?
+id | berdiri | Siapa yang [berdiri] di depan gerbang?
+
+@ vi | ngồi | 기본 동사·형용사
+ex | Mời cả nhà [ngồi] vào ăn cơm.
+en | to sit | Everyone, please [sit] down to eat.
+ko | 앉다 | 다들 [앉아서] 식사하세요.
+ja | 座る | みんな[座って]ご飯にしましょう。
+zh | 坐 | 大家[坐]下吃饭吧。
+es | sentarse | Venga, a [sentarse] a comer.
+id | duduk | Ayo semua [duduk], kita makan.
+
+@ vi | nằm | 기본 동사·형용사
+ex | Chủ nhật tôi chỉ muốn [nằm] thôi.
+en | to lie down | On Sundays I just want to [lie down].
+ko | 눕다 | 일요일엔 그냥 [누워] 있고 싶어요.
+ja | 横になる | 日曜はただ[寝転んで]いたいです。
+zh | 躺 | 星期天我只想[躺]着。
+es | tumbarse | Los domingos solo quiero estar [tumbado].
+id | berbaring | Hari Minggu saya cuma mau [rebahan].
+
+@ vi | chạy | 건강
+ex | Đừng [chạy] trong nhà con ơi.
+en | to run | Don't [run] in the house, sweetie.
+ko | 뛰다, 달리다 | 얘야, 집 안에서 [뛰지] 마세요.
+ja | 走る | 家の中で[走ら]ないでください。
+zh | 跑 | 宝贝，别在屋里[跑]。
+es | correr | No [corras] por casa, cariño.
+id | berlari | Jangan [lari-lari] di dalam rumah, Nak.
+
+@ vi | nhảy | 취미·일
+ex | Con bé thích [nhảy] theo nhạc.
+en | to dance, to jump | She loves to [dance] to music.
+ko | 춤추다, 뛰어오르다 | 그 애는 음악에 맞춰 [춤추는] 걸 좋아해요.
+ja | 踊る、跳ぶ | あの子は音楽に合わせて[踊る]のが好きです。
+zh | 跳 | 这孩子喜欢跟着音乐[跳]舞。
+es | bailar, saltar | A la niña le encanta [bailar] con la música.
+id | menari, melompat | Anak itu suka [berjoget] ikut musik.
+
+@ vi | cười | 감정·생각
+ex | Em bé [cười] trông yêu quá.
+en | to smile, to laugh | The baby looks so cute when [smiling].
+ko | 웃다 | 아기가 [웃는] 모습이 너무 귀여워요.
+ja | 笑う | 赤ちゃんの[笑う]顔がかわいすぎます。
+zh | 笑 | 宝宝[笑]起来太可爱了。
+es | reír, sonreír | El bebé está monísimo cuando [se ríe].
+id | tertawa, tersenyum | Si kecil lucu sekali kalau [tertawa].
+
+@ vi | khóc | 감정·생각
+ex | Sao em lại [khóc]?
+en | to cry | Why are you [crying]?
+ko | 울다 | 왜 [울어요]?
+ja | 泣く | どうして[泣いて]いるのですか。
+zh | 哭 | 你怎么[哭]了？
+es | llorar | ¿Por qué [lloras]?
+id | menangis | Kenapa kamu [menangis]?
+
+@ vi | gọi | 일상·약속
+ex | Tối nay mình [gọi] video nhé.
+en | to call | Let's video [call] tonight.
+ko | 부르다, 전화하다 | 오늘 밤에 영상 [통화해요].
+ja | 呼ぶ、電話する | 今晩ビデオ[通話し]ましょう。
+zh | 叫，打（电话） | 今晚我们[打]视频电话吧。
+es | llamar | Esta noche hacemos una video[llamada].
+id | memanggil, menelepon | Nanti malam video [call], yuk.
+
+@ vi | nhắn | 일상·약속
+ex | Đến nơi thì [nhắn] cho mẹ nhé.
+en | to text | [Text] Mom when you get there.
+ko | 문자 보내다 | 도착하면 엄마한테 [문자해] 주세요.
+ja | メールする、伝言する | 着いたらお母さんに[連絡して]ください。
+zh | 发消息 | 到了给妈妈[发个消息]。
+es | escribir un mensaje | [Escríbele] a mamá cuando llegues.
+id | mengirim pesan | Kalau sudah sampai, [kabari] Ibu, ya.
+
+@ vi | tìm | 기본 동사·형용사
+ex | Tôi đang [tìm] cái sạc.
+en | to look for | I'm [looking for] the charger.
+ko | 찾다 | 충전기를 [찾고] 있어요.
+ja | 探す | 充電器を[探して]います。
+zh | 找 | 我在[找]充电器。
+es | buscar | Estoy [buscando] el cargador.
+id | mencari | Saya sedang [mencari] charger.
+
+@ vi | thấy | 기본 동사·형용사
+ex | Tôi [thấy] cầu vồng đằng kia.
+en | to see, to notice | I [see] a rainbow over there.
+ko | 보이다, 눈에 띄다 | 저쪽에 무지개가 [보여요].
+ja | 見える | あそこに虹が[見えます]。
+zh | 看见 | 我[看见]那边有彩虹。
+es | ver (percibir) | [Veo] un arcoíris allí.
+id | melihat | Saya [lihat] pelangi di sana.
+
+@ vi | mang | 기본 동사·형용사
+ex | Nhớ [mang] theo nước uống nhé.
+en | to bring, to carry | Remember to [bring] drinking water.
+ko | 가지고 가다, 챙기다 | 마실 물 꼭 [챙겨] 가요.
+ja | 持っていく | 飲み水を忘れずに[持っていって]ください。
+zh | 带 | 记得[带]喝的水。
+es | llevar | Acuérdate de [llevar] agua.
+id | membawa | Jangan lupa [bawa] air minum.
+
+@ vi | đưa | 기본 동사·형용사
+ex | Bố [đưa] em đi học mỗi sáng.
+en | to take (someone), to hand | Dad [takes] me to school every morning.
+ko | 데려다주다, 건네다 | 아빠가 매일 아침 학교에 [데려다줘요].
+ja | 送っていく、渡す | 父が毎朝学校まで[送って]くれます。
+zh | 送，递 | 爸爸每天早上[送]我上学。
+es | llevar (a alguien), entregar | Mi padre me [lleva] a clase cada mañana.
+id | mengantar | Ayah [mengantar] saya sekolah tiap pagi.
+
+@ vi | đón | 일상·약속
+ex | Năm giờ tôi phải [đón] con.
+en | to pick up, to welcome | I have to [pick up] my child at five.
+ko | 마중하다, 데리러 가다 | 다섯 시에 아이를 [데리러 가야] 해요.
+ja | 迎える | 五時に子どもを[迎え]に行かなければなりません。
+zh | 接 | 我五点得去[接]孩子。
+es | recoger (a alguien) | A las cinco tengo que [recoger] al niño.
+id | menjemput | Jam lima saya harus [jemput] anak.
+
+@ vi | đổi | 쇼핑·돈
+ex | Tôi muốn [đổi] cỡ khác.
+en | to exchange | I'd like to [exchange] this for another size.
+ko | 교환하다, 바꾸다 | 다른 사이즈로 [바꾸고] 싶어요.
+ja | 交換する | 別のサイズに[交換し]たいです。
+zh | 换 | 我想[换]个尺码。
+es | cambiar (una cosa por otra) | Quiero [cambiarlo] por otra talla.
+id | menukar | Saya mau [tukar] ukuran lain.
+
+@ vi | mặc cả | 쇼핑·돈
+ex | Ở chợ này nhớ [mặc cả] nhé.
+en | to bargain | Remember to [haggle] at this market.
+ko | 흥정하다 | 이 시장에서는 꼭 [흥정하세요].
+ja | 値切る | この市場では[値切る]のを忘れないでください。
+zh | 讲价 | 在这个市场记得[讲价]。
+es | regatear | En este mercado acuérdate de [regatear].
+id | menawar | Di pasar ini jangan lupa [menawar].
+
+@ vi | bớt | 쇼핑·돈
+ex | Cô [bớt] cho cháu một ít đi.
+en | to lower the price, to reduce a bit | Could you [knock] a little off for me?
+ko | 깎아 주다, 덜다 | 조금만 [깎아] 주세요.
+ja | まける | 少し[まけて]ください。
+zh | 少算点 | 阿姨，给我[便宜]点吧。
+es | rebajar un poco | [Rebájeme] un poco, señora.
+id | kurangi harga | [Kurangi] sedikit dong, Bu.
+
+@ vi | giá | 쇼핑·돈
+ex | [Giá] này đã gồm thuế chưa?
+en | price | Does this [price] include tax?
+ko | 가격, 값 | 이 [가격]에 세금이 포함돼 있어요?
+ja | 値段 | この[値段]は税込みですか。
+zh | 价格 | 这个[价格]含税吗？
+es | precio | ¿Este [precio] incluye impuestos?
+id | harga | [Harga] ini sudah termasuk pajak?
+
+@ vi | đồng | 쇼핑·돈
+ex | Trong túi tôi không còn một [đồng] nào.
+en | dong (currency) | I haven't got a single [dong] in my pocket.
+ko | 동(베트남 화폐) | 주머니에 한 [푼]도 없어요.
+ja | ドン（通貨） | ポケットには一[ドン]も残っていません。
+zh | 盾（越南货币） | 我兜里一[盾]钱都没有了。
+es | dong (moneda) | No me queda ni un [dong] en el bolsillo.
+id | dong (mata uang) | Di saku saya tidak ada se[peser] pun.
+
+@ vi | thẻ | 쇼핑·돈
+ex | Tôi quẹt [thẻ] được không?
+en | card | Can I swipe my [card]?
+ko | 카드 | [카드]로 긁어도 돼요?
+ja | カード | [カード]は使えますか。
+zh | 卡 | 可以刷[卡]吗？
+es | tarjeta | ¿Puedo pasar la [tarjeta]?
+id | kartu | Bisa gesek [kartu]?
+
+@ vi | nhiều | 기본 동사·형용사
+ex | Hà Nội có [nhiều] hồ đẹp.
+en | many, much | Hanoi has [many] beautiful lakes.
+ko | 많다 | 하노이에는 예쁜 호수가 [많아요].
+ja | 多い | ハノイにはきれいな湖が[たくさん]あります。
+zh | 多 | 河内有很[多]漂亮的湖。
+es | muchos | Hanói tiene [muchos] lagos bonitos.
+id | banyak | Hanoi punya [banyak] danau indah.
+
+@ vi | ít | 기본 동사·형용사
+ex | Hôm nay đường [ít] xe.
+en | few, little | There are [few] vehicles on the road today.
+ko | 적다 | 오늘은 길에 차가 [적어요].
+ja | 少ない | 今日は道に車が[少ない]です。
+zh | 少 | 今天路上车很[少]。
+es | pocos | Hoy hay [pocos] vehículos en la calle.
+id | sedikit | Hari ini kendaraan di jalan [sedikit].
+
+@ vi | tất cả | 자주 쓰는 표현
+ex | [Tất cả] bao nhiêu tiền vậy?
+en | all, altogether | How much is it [altogether]?
+ko | 전부, 모두 | [전부] 얼마예요?
+ja | 全部 | [全部]でいくらですか。
+zh | 全部，一共 | [一共]多少钱？
+es | todo | ¿Cuánto es [todo]?
+id | semuanya | [Semuanya] berapa?
+
+@ vi | mỗi | 시간·약속
+ex | [Mỗi] tuần tôi học hai buổi.
+en | each, every | I have two classes [every] week.
+ko | 매, ~마다 | [매]주 두 번 수업을 들어요.
+ja | 毎〜、それぞれ | [毎]週二回授業があります。
+zh | 每 | 我[每]周上两次课。
+es | cada | [Cada] semana tengo dos clases.
+id | setiap | [Setiap] minggu saya les dua kali.
+
+@ vi | vài | 시간·약속
+ex | Tôi ở Huế [vài] hôm.
+en | a few | I'm staying in Hue for [a few] days.
+ko | 몇몇, 며칠·몇 | 후에에 [며칠] 있을 거예요.
+ja | いくつかの、数〜 | フエに[数]日滞在します。
+zh | 几（个） | 我在顺化待[几]天。
+es | unos pocos | Me quedo [unos] días en Hue.
+id | beberapa | Saya di Hue [beberapa] hari.

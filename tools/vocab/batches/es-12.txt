@@ -1,0 +1,224 @@
+@ es-delea | camisa | 쇼핑·돈
+ex | Lleva una [camisa] blanca.
+en | shirt | He is wearing a white [shirt].
+ko | 셔츠 | 그는 흰 [셔츠]를 입었어요.
+ja | シャツ | 彼は白い[シャツ]を着ています。
+zh | 衬衫 | 他穿着一件白[衬衫]。
+id | kemeja | Dia memakai [kemeja] putih.
+vi | áo sơ mi | Anh ấy mặc [sơ mi] trắng.
+
+@ es-delea | camiseta | 쇼핑·돈
+ex | Me gusta esta [camiseta].
+en | T-shirt | I like this [T-shirt].
+ko | 티셔츠 | 이 [티셔츠]가 마음에 들어요.
+ja | Tシャツ | この[Tシャツ]が気に入りました。
+zh | T恤 | 我喜欢这件[T恤]。
+id | kaus | Saya suka [kaus] ini.
+vi | áo thun | Mình thích cái [áo thun] này.
+
+@ es-delea | pantalones | 쇼핑·돈
+ex | Estos [pantalones] son largos.
+en | pants, trousers | These [pants] are long.
+ko | 바지 | 이 [바지]는 길어요.
+ja | ズボン | この[ズボン]は長いです。
+zh | 裤子 | 这条[裤子]很长。
+id | celana | [Celana] ini panjang.
+vi | quần | Cái [quần] này dài.
+
+@ es-delea | falda | 쇼핑·돈
+ex | Se ha comprado una [falda] roja.
+en | skirt | She has bought a red [skirt].
+ko | 치마 | 그녀는 빨간 [치마]를 샀어요.
+ja | スカート | 彼女は赤い[スカート]を買いました。
+zh | 裙子 | 她买了一条红[裙子]。
+id | rok | Dia membeli [rok] merah.
+vi | váy ngắn | Cô ấy mua một cái [váy] đỏ.
+
+@ es-delea | vestido | 쇼핑·돈
+ex | Ese [vestido] es muy elegante.
+en | dress | That [dress] is very elegant.
+ko | 원피스, 드레스 | 그 [원피스]는 아주 우아해요.
+ja | ワンピース、ドレス | その[ドレス]はとても上品です。
+zh | 连衣裙 | 那条[连衣裙]很优雅。
+id | gaun | [Gaun] itu sangat anggun.
+vi | đầm | Chiếc [đầm] đó rất sang.
+
+@ es-delea | abrigo | 날씨·건강
+ex | Hace frío, coge el [abrigo].
+en | coat | It's cold, take your [coat].
+ko | 코트, 외투 | 추우니까 [외투]를 챙기세요.
+ja | コート | 寒いから[コート]を持って行ってください。
+zh | 大衣 | 天冷，带上[大衣]。
+id | mantel | Dingin, bawa [mantel]mu.
+vi | áo khoác | Trời lạnh, mang [áo khoác] đi.
+
+@ es-delea | zapato | 쇼핑·돈
+ex | He perdido un [zapato].
+en | shoe | I've lost a [shoe].
+ko | 신발, 구두 | [신발] 한 짝을 잃어버렸어요.
+ja | 靴 | [靴]を片方なくしました。
+zh | 鞋 | 我丢了一只[鞋]。
+id | sepatu | Saya kehilangan sebelah [sepatu].
+vi | giày | Mình mất một chiếc [giày].
+
+@ es-delea | sombrero | 쇼핑·돈
+ex | Lleva un [sombrero] para el sol.
+en | hat | He wears a [hat] against the sun.
+ko | 모자 | 그는 햇빛을 막으려고 [모자]를 써요.
+ja | 帽子 | 彼は日よけに[帽子]をかぶっています。
+zh | 帽子 | 他戴着[帽子]遮阳。
+id | topi | Dia memakai [topi] agar tidak kepanasan.
+vi | mũ | Anh ấy đội [mũ] che nắng.
+
+@ es-delea | cabeza | 건강
+ex | Me duele la [cabeza].
+en | head | My [head] hurts.
+ko | 머리 | [머리]가 아파요.
+ja | 頭 | [頭]が痛いです。
+zh | 头 | 我[头]疼。
+id | kepala | [Kepala] saya sakit.
+vi | đầu | Mình đau [đầu].
+
+@ es-delea | pelo | 사람
+ex | Tiene el [pelo] corto.
+en | hair | She has short [hair].
+ko | 머리카락 | 그녀는 [머리]가 짧아요.
+ja | 髪 | 彼女は[髪]が短いです。
+zh | 头发 | 她留着短[头发]。
+id | rambut | [Rambut]nya pendek.
+vi | tóc | Cô ấy [tóc] ngắn.
+
+@ es-delea | nariz | 건강
+ex | Tengo la [nariz] tapada.
+en | nose | My [nose] is blocked.
+ko | 코 | [코]가 막혔어요.
+ja | 鼻 | [鼻]が詰まっています。
+zh | 鼻子 | 我[鼻子]堵了。
+id | hidung | [Hidung] saya tersumbat.
+vi | mũi | Mình bị nghẹt [mũi].
+
+@ es-delea | oreja | 건강
+ex | El perro tiene una [oreja] blanca.
+en | ear | The dog has one white [ear].
+ko | 귀 | 그 개는 한쪽 [귀]가 하얘요.
+ja | 耳 | その犬は片方の[耳]が白いです。
+zh | 耳朵 | 那只狗有一只白[耳朵]。
+id | telinga | Anjing itu punya satu [telinga] putih.
+vi | tai | Con chó có một [tai] màu trắng.
+
+@ es-delea | diente | 건강
+ex | Se me ha roto un [diente].
+en | tooth | I've broken a [tooth].
+ko | 이, 치아 | [이]가 하나 부러졌어요.
+ja | 歯 | [歯]が欠けました。
+zh | 牙齿 | 我的一颗[牙]断了。
+id | gigi | Satu [gigi] saya patah.
+vi | răng | Mình bị gãy một cái [răng].
+
+@ es-delea | espalda | 건강
+ex | Me duele mucho la [espalda].
+en | back | My [back] really hurts.
+ko | 등, 허리 | [허리]가 많이 아파요.
+ja | 背中 | [背中]がとても痛いです。
+zh | 后背 | 我[后背]很疼。
+id | punggung | [Punggung] saya sakit sekali.
+vi | lưng | Mình đau [lưng] quá.
+
+@ es-delea | estómago | 건강
+ex | Tengo dolor de [estómago].
+en | stomach | I have a [stomach] ache.
+ko | 배, 위 | [배]가 아파요.
+ja | お腹、胃 | [胃]が痛いです。
+zh | 胃 | 我[胃]疼。
+id | perut | Saya sakit [perut].
+vi | dạ dày | Mình bị đau [dạ dày].
+
+@ es-delea | pie | 건강
+ex | Me duele el [pie] derecho.
+en | foot | My right [foot] hurts.
+ko | 발 | 오른쪽 [발]이 아파요.
+ja | 足 | 右の[足]が痛いです。
+zh | 脚 | 我右[脚]疼。
+id | kaki (telapak) | [Kaki] kanan saya sakit.
+vi | bàn chân | Mình bị đau [bàn chân] phải.
+
+@ es-delea | brazo | 건강
+ex | Se ha roto el [brazo].
+en | arm | He has broken his [arm].
+ko | 팔 | 그는 [팔]이 부러졌어요.
+ja | 腕 | 彼は[腕]を折りました。
+zh | 胳膊 | 他[胳膊]摔断了。
+id | lengan | [Lengan]nya patah.
+vi | cánh tay | Anh ấy bị gãy [tay].
+
+@ es-delea | dedo | 건강
+ex | Me he cortado el [dedo].
+en | finger | I've cut my [finger].
+ko | 손가락 | [손가락]을 베었어요.
+ja | 指 | [指]を切ってしまいました。
+zh | 手指 | 我割到[手指]了。
+id | jari | [Jari] saya teriris.
+vi | ngón tay | Mình bị đứt [ngón tay].
+
+@ es-delea | fiebre | 건강
+ex | El niño tiene [fiebre].
+en | fever | The child has a [fever].
+ko | 열 (몸) | 아이가 [열]이 나요.
+ja | 熱 | 子どもは[熱]があります。
+zh | 发烧 | 孩子[发烧]了。
+id | demam | Anak itu [demam].
+vi | sốt | Đứa bé bị [sốt].
+
+@ es-delea | resfriado | 건강
+ex | Tengo un [resfriado] muy fuerte.
+en | cold (illness) | I have a bad [cold].
+ko | 감기 | [감기]에 심하게 걸렸어요.
+ja | 風邪 | ひどい[風邪]をひきました。
+zh | 感冒 | 我得了重[感冒]。
+id | pilek | Saya kena [pilek] berat.
+vi | cảm lạnh | Mình bị [cảm] nặng.
+
+@ es-delea | dolor | 건강
+ex | Ya no siento [dolor].
+en | pain | I don't feel any [pain] now.
+ko | 통증 | 이제 [통증]이 없어요.
+ja | 痛み | もう[痛み]はありません。
+zh | 疼痛 | 现在不[疼]了。
+id | rasa sakit | Saya sudah tidak merasa [sakit].
+vi | cơn đau | Giờ mình hết [đau] rồi.
+
+@ es-delea | nieve | 날씨·건강
+ex | La montaña está llena de [nieve].
+en | snow | The mountain is covered in [snow].
+ko | 눈 (날씨) | 산에 [눈]이 가득해요.
+ja | 雪 | 山は[雪]でいっぱいです。
+zh | 雪 | 山上全是[雪]。
+id | salju | Gunung itu penuh [salju].
+vi | tuyết | Núi phủ đầy [tuyết].
+
+@ es-delea | sol | 날씨·건강
+ex | Hoy hace mucho [sol].
+en | sun | It's very [sunny] today.
+ko | 해, 햇빛 | 오늘은 [햇빛]이 강해요.
+ja | 太陽 | 今日は[日差し]が強いです。
+zh | 太阳 | 今天[太阳]很大。
+id | matahari | Hari ini [matahari] terik.
+vi | mặt trời | Hôm nay [nắng] to.
+
+@ es-delea | nube | 날씨·건강
+ex | No hay ni una [nube].
+en | cloud | There isn't a single [cloud].
+ko | 구름 | [구름] 한 점 없어요.
+ja | 雲 | [雲]一つありません。
+zh | 云 | 一朵[云]都没有。
+id | awan | Tidak ada [awan] sama sekali.
+vi | mây | Không có một gợn [mây].
+
+@ es-delea | tormenta | 날씨·건강
+ex | Esta noche habrá una [tormenta].
+en | storm | There will be a [storm] tonight.
+ko | 폭풍우 | 오늘 밤에 [폭풍우]가 온대요.
+ja | 嵐 | 今夜は[嵐]になります。
+zh | 暴风雨 | 今晚有[暴风雨]。
+id | badai | Malam ini akan ada [badai].
+vi | cơn bão | Tối nay sẽ có [bão].

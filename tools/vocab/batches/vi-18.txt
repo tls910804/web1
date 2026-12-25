@@ -1,0 +1,224 @@
+@ vi | gạo | 음식
+ex | Nhà sắp hết [gạo] rồi.
+en | uncooked rice | We're almost out of [rice].
+ko | 쌀 | 집에 [쌀]이 거의 떨어졌어요.
+ja | 米 | 家の[お米]がもうすぐなくなります。
+zh | 大米 | 家里快没[米]了。
+es | arroz (grano) | Ya casi no queda [arroz] en casa.
+id | beras | [Beras] di rumah hampir habis.
+
+@ vi | thịt lợn | 음식
+ex | Hôm nay [thịt lợn] lên giá.
+en | pork | [Pork] has gone up in price today.
+ko | 돼지고기 | 오늘 [돼지고기] 값이 올랐어요.
+ja | 豚肉 | 今日は[豚肉]が値上がりしました。
+zh | 猪肉 | 今天[猪肉]涨价了。
+es | carne de cerdo | Hoy ha subido la [carne de cerdo].
+id | daging babi | Hari ini harga [daging babi] naik.
+
+@ vi | thịt bò | 음식
+ex | Mẹ xào [thịt bò] với hành.
+en | beef | Mom stir-fries [beef] with onions.
+ko | 소고기 | 엄마가 [소고기]를 파와 볶아요.
+ja | 牛肉 | 母は[牛肉]をねぎと炒めます。
+zh | 牛肉 | 妈妈用葱炒[牛肉]。
+es | carne de ternera | Mamá saltea [ternera] con cebolla.
+id | daging sapi | Ibu menumis [daging sapi] dengan bawang.
+
+@ vi | thịt gà | 음식
+ex | Con thích ăn [thịt gà] nướng.
+en | chicken meat | I like grilled [chicken].
+ko | 닭고기 | 저는 구운 [닭고기]를 좋아해요.
+ja | 鶏肉 | 焼いた[鶏肉]が好きです。
+zh | 鸡肉 | 我喜欢吃烤[鸡肉]。
+es | pollo | Me gusta el [pollo] asado.
+id | daging ayam | Saya suka [ayam] panggang.
+
+@ vi | tôm | 음식
+ex | Tôi bị dị ứng [tôm].
+en | shrimp | I'm allergic to [shrimp].
+ko | 새우 | 저는 [새우] 알레르기가 있어요.
+ja | えび | [えび]アレルギーがあります。
+zh | 虾 | 我对[虾]过敏。
+es | gamba | Soy alérgico a las [gambas].
+id | udang | Saya alergi [udang].
+
+@ vi | đậu phụ | 음식
+ex | [Đậu phụ] rán chấm mắm ngon lắm.
+en | tofu | Fried [tofu] with fish sauce is delicious.
+ko | 두부 | 튀긴 [두부]를 젓갈 장에 찍으면 정말 맛있어요.
+ja | 豆腐 | 揚げた[豆腐]をたれにつけるとおいしいです。
+zh | 豆腐 | 炸[豆腐]蘸鱼露很好吃。
+es | tofu | El [tofu] frito con salsa de pescado está riquísimo.
+id | tahu | [Tahu] goreng dicocol saus itu enak.
+
+@ vi | cà chua | 음식
+ex | Canh này cần hai quả [cà chua].
+en | tomato | This soup needs two [tomatoes].
+ko | 토마토 | 이 국에는 [토마토] 두 개가 필요해요.
+ja | トマト | このスープには[トマト]が二個要ります。
+zh | 西红柿 | 这汤要两个[西红柿]。
+es | tomate | Esta sopa lleva dos [tomates].
+id | tomat | Sup ini perlu dua buah [tomat].
+
+@ vi | khoai tây | 음식
+ex | Trẻ con mê [khoai tây] chiên.
+en | potato | Kids love fried [potatoes].
+ko | 감자 | 아이들은 [감자]튀김을 아주 좋아해요.
+ja | じゃがいも | 子どもは[ポテト]フライが大好きです。
+zh | 土豆 | 小孩都爱炸[土豆]条。
+es | patata | A los niños les encantan las [patatas] fritas.
+id | kentang | Anak-anak suka [kentang] goreng.
+
+@ vi | ngô | 음식
+ex | Trời lạnh ăn [ngô] nướng rất thích.
+en | corn | Grilled [corn] is lovely on a cold day.
+ko | 옥수수 | 추운 날 구운 [옥수수]를 먹으면 참 좋아요.
+ja | とうもろこし | 寒い日の焼き[とうもろこし]は最高です。
+zh | 玉米 | 天冷吃烤[玉米]真舒服。
+es | maíz | Con frío, el [maíz] asado sienta de maravilla.
+id | jagung | Cuaca dingin enaknya makan [jagung] bakar.
+
+@ vi | chuối | 음식
+ex | Sáng tôi ăn một quả [chuối].
+en | banana | I eat a [banana] in the morning.
+ko | 바나나 | 저는 아침에 [바나나] 하나를 먹어요.
+ja | バナナ | 朝は[バナナ]を一本食べます。
+zh | 香蕉 | 我早上吃一根[香蕉]。
+es | plátano | Por la mañana me como un [plátano].
+id | pisang | Pagi hari saya makan satu [pisang].
+
+@ vi | cam | 음식
+ex | Mẹ vắt nước [cam] cho tôi.
+en | orange | Mom squeezed me some [orange] juice.
+ko | 오렌지 | 엄마가 [오렌지]즙을 짜 주셨어요.
+ja | オレンジ | 母が[オレンジ]ジュースを絞ってくれました。
+zh | 橙子 | 妈妈给我榨了[橙]汁。
+es | naranja | Mamá me ha exprimido zumo de [naranja].
+id | jeruk | Ibu memeras air [jeruk] untuk saya.
+
+@ vi | dưa hấu | 음식
+ex | [Dưa hấu] mùa này ngọt lắm.
+en | watermelon | [Watermelon] is very sweet this season.
+ko | 수박 | 요즘 [수박]은 아주 달아요.
+ja | すいか | 今の時期の[すいか]はとても甘いです。
+zh | 西瓜 | 这个季节的[西瓜]很甜。
+es | sandía | En esta época la [sandía] está dulcísima.
+id | semangka | [Semangka] musim ini manis sekali.
+
+@ vi | xoài | 음식
+ex | Tôi thích [xoài] xanh chấm muối.
+en | mango | I like green [mango] dipped in salt.
+ko | 망고 | 저는 덜 익은 [망고]를 소금에 찍어 먹는 걸 좋아해요.
+ja | マンゴー | 青い[マンゴー]に塩をつけるのが好きです。
+zh | 芒果 | 我喜欢青[芒果]蘸盐吃。
+es | mango | Me gusta el [mango] verde con sal.
+id | mangga | Saya suka [mangga] muda dicocol garam.
+
+@ vi | đường kính | 음식
+ex | Mẹ mua một cân [đường kính].
+en | granulated sugar | Mom bought a kilo of [sugar].
+ko | 설탕 | 엄마가 [설탕] 1킬로를 사셨어요.
+ja | 砂糖 | 母は[砂糖]を一キロ買いました。
+zh | 白糖 | 妈妈买了一公斤[白糖]。
+es | azúcar | Mamá compró un kilo de [azúcar].
+id | gula | Ibu membeli [gula] satu kilo.
+
+@ vi | muối | 음식
+ex | Canh hơi nhạt, thêm [muối] đi.
+en | salt | The soup is bland; add some [salt].
+ko | 소금 | 국이 싱거우니 [소금] 좀 넣어요.
+ja | 塩 | スープが薄いので[塩]を足してください。
+zh | 盐 | 汤有点淡，加点[盐]。
+es | sal | La sopa está sosa, échale [sal].
+id | garam | Supnya kurang asin, tambah [garam].
+
+@ vi | nước mắm | 음식
+ex | Người Việt hay chấm [nước mắm].
+en | fish sauce | Vietnamese often dip food in [fish sauce].
+ko | 생선 액젓 | 베트남 사람들은 [액젓]에 자주 찍어 먹어요.
+ja | 魚醤、ヌックマム | ベトナム人はよく[ヌックマム]をつけます。
+zh | 鱼露 | 越南人常蘸[鱼露]吃。
+es | salsa de pescado | Los vietnamitas mojan mucho en [salsa de pescado].
+id | kecap ikan | Orang Vietnam sering mencocol [kecap ikan].
+
+@ vi | ớt | 음식
+ex | Cho ít [ớt] thôi, tôi không ăn cay.
+en | chili pepper | Just a little [chili]; I don't eat spicy food.
+ko | 고추 | [고추]는 조금만요, 매운 거 못 먹어요.
+ja | 唐辛子 | [唐辛子]は少しで。辛いのは苦手です。
+zh | 辣椒 | 少放点[辣椒]，我不吃辣。
+es | guindilla | Poca [guindilla], que no como picante.
+id | cabai | [Cabai]nya sedikit saja, saya tidak makan pedas.
+
+@ vi | cay | 음식
+ex | Món bún này [cay] quá.
+en | spicy | This noodle dish is too [spicy].
+ko | 맵다 | 이 국수는 너무 [매워요].
+ja | 辛い | この麺は[辛]すぎます。
+zh | 辣 | 这碗米粉太[辣]了。
+es | picante | Estos fideos pican [muchísimo].
+id | pedas | Bihun ini [pedas] sekali.
+
+@ vi | ngọt | 음식
+ex | Quả vải này [ngọt] thật.
+en | sweet | These lychees are really [sweet].
+ko | 달다 | 이 리치는 정말 [달아요].
+ja | 甘い | このライチは本当に[甘い]です。
+zh | 甜 | 这荔枝真[甜]。
+es | dulce | Estos lichis están muy [dulces].
+id | manis | Leci ini [manis] sekali.
+
+@ vi | mặn | 음식
+ex | Cá kho hơi [mặn].
+en | salty | The braised fish is a bit [salty].
+ko | 짜다 | 생선조림이 좀 [짜요].
+ja | しょっぱい | 魚の煮付けが少し[しょっぱい]です。
+zh | 咸 | 红烧鱼有点[咸]。
+es | salado | El pescado guisado está algo [salado].
+id | asin | Ikan bumbunya agak [asin].
+
+@ vi | chua | 음식
+ex | Canh [chua] ăn mùa hè rất hợp.
+en | sour | [Sour] soup is perfect in summer.
+ko | 시다, 새콤하다 | 여름엔 [새콤한] 국이 딱이에요.
+ja | 酸っぱい | [酸っぱい]スープは夏にぴったりです。
+zh | 酸 | 夏天喝[酸]汤最合适。
+es | ácido, agrio | La sopa [ácida] va genial en verano.
+id | asam | Sup [asam] pas sekali saat musim panas.
+
+@ vi | đắng | 음식
+ex | Cà phê đen [đắng] quá.
+en | bitter | Black coffee is too [bitter].
+ko | 쓰다(맛) | 블랙커피는 너무 [써요].
+ja | 苦い | ブラックコーヒーは[苦]すぎます。
+zh | 苦 | 黑咖啡太[苦]了。
+es | amargo | El café solo está muy [amargo].
+id | pahit | Kopi hitamnya [pahit] sekali.
+
+@ vi | no | 음식
+ex | Tôi [no] rồi, không ăn nữa.
+en | full (after eating) | I'm [full]; I can't eat any more.
+ko | 배부르다 | [배불러서] 더 못 먹겠어요.
+ja | 満腹だ | もう[お腹いっぱい]で食べられません。
+zh | 饱 | 我[饱]了，不吃了。
+es | lleno, saciado | Estoy [lleno], no como más.
+id | kenyang | Saya sudah [kenyang], tidak makan lagi.
+
+@ vi | nhà hàng | 장소
+ex | [Nhà hàng] này phải đặt trước.
+en | restaurant | You have to book this [restaurant] ahead.
+ko | 레스토랑, 음식점 | 이 [음식점]은 미리 예약해야 해요.
+ja | レストラン | この[レストラン]は予約が必要です。
+zh | 餐厅 | 这家[餐厅]要提前订。
+es | restaurante | En este [restaurante] hay que reservar.
+id | restoran | [Restoran] ini harus pesan dulu.
+
+@ vi | bia | 음식
+ex | Mùa hè uống [bia] lạnh rất đã.
+en | beer | A cold [beer] hits the spot in summer.
+ko | 맥주 | 여름엔 시원한 [맥주]가 최고예요.
+ja | ビール | 夏の冷たい[ビール]は最高です。
+zh | 啤酒 | 夏天喝冰[啤酒]很爽。
+es | cerveza | En verano una [cerveza] fría sienta genial.
+id | bir | Musim panas enaknya minum [bir] dingin.

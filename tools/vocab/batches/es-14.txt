@@ -1,0 +1,224 @@
+@ es-delea | clase | 회사·공부
+ex | La [clase] de español es los martes.
+en | class, lesson | The Spanish [class] is on Tuesdays.
+ko | 수업 | 스페인어 [수업]은 화요일마다 있어요.
+ja | 授業 | スペイン語の[授業]は火曜日です。
+zh | 课 | 西班牙语[课]在每周二。
+id | pelajaran, kelas | [Kelas] bahasa Spanyol setiap Selasa.
+vi | buổi học | [Lớp] tiếng Tây Ban Nha vào thứ Ba.
+
+@ es-delea | examen | 회사·공부
+ex | He aprobado el [examen].
+en | exam, test | I passed the [exam].
+ko | 시험 | [시험]에 합격했어요.
+ja | 試験 | [試験]に合格しました。
+zh | 考试 | 我[考试]通过了。
+id | ujian | Saya lulus [ujian].
+vi | kỳ thi | Mình đã đỗ [kỳ thi].
+
+@ es-delea | deberes | 회사·공부
+ex | Todavía no he hecho los [deberes].
+en | homework | I haven't done my [homework] yet.
+ko | 숙제 | 아직 [숙제]를 안 했어요.
+ja | 宿題 | まだ[宿題]をしていません。
+zh | 作业 | 我还没做[作业]。
+id | PR, tugas rumah | Saya belum mengerjakan [PR].
+vi | bài tập về nhà | Mình chưa làm [bài tập về nhà].
+
+@ es-delea | lápiz | 회사·공부
+ex | Escriba con [lápiz], por favor.
+en | pencil | Please write in [pencil].
+ko | 연필 | [연필]로 써 주세요.
+ja | 鉛筆 | [鉛筆]で書いてください。
+zh | 铅笔 | 请用[铅笔]写。
+id | pensil | Tolong tulis pakai [pensil].
+vi | bút chì | Vui lòng viết bằng [bút chì].
+
+@ es-delea | cuaderno | 회사·공부
+ex | Apunto las palabras en mi [cuaderno].
+en | notebook | I write the words down in my [notebook].
+ko | 공책 | 단어를 [공책]에 적어요.
+ja | ノート | 単語を[ノート]に書きます。
+zh | 本子 | 我把单词记在[本子]上。
+id | buku tulis | Saya mencatat kata-kata di [buku tulis].
+vi | quyển vở | Mình ghi từ vào [vở].
+
+@ es-delea | bolígrafo | 회사·공부
+ex | ¿Me dejas tu [bolígrafo]?
+en | pen | Can I borrow your [pen]?
+ko | 볼펜 | [볼펜] 좀 빌려줄래요?
+ja | ボールペン | [ボールペン]を貸してもらえますか。
+zh | 圆珠笔 | 借我一下你的[圆珠笔]好吗？
+id | pulpen | Boleh pinjam [pulpen]mu?
+vi | bút bi | Cho mình mượn [bút] nhé?
+
+@ es-delea | idioma | 회사·공부
+ex | ¿Qué [idiomas] hablas?
+en | language | What [languages] do you speak?
+ko | 언어 | 어느 [언어]를 할 줄 알아요?
+ja | 言語 | どの[言語]が話せますか。
+zh | 语言 | 你会说哪些[语言]？
+id | bahasa | Kamu bisa [bahasa] apa saja?
+vi | ngôn ngữ | Bạn nói được những [thứ tiếng] nào?
+
+@ es-delea | palabra | 회사·공부
+ex | No conozco esta [palabra].
+en | word | I don't know this [word].
+ko | 단어, 낱말 | 이 [단어]는 몰라요.
+ja | 単語 | この[単語]は知りません。
+zh | 单词 | 我不认识这个[单词]。
+id | kata | Saya tidak tahu [kata] ini.
+vi | từ ngữ | Mình không biết [từ] này.
+
+@ es-delea | oficina | 회사·공부
+ex | Hoy no voy a la [oficina].
+en | office | I'm not going to the [office] today.
+ko | 사무실 | 오늘은 [사무실]에 안 가요.
+ja | 事務所、オフィス | 今日は[オフィス]に行きません。
+zh | 办公室 | 我今天不去[办公室]。
+id | kantor | Hari ini saya tidak ke [kantor].
+vi | văn phòng | Hôm nay mình không đến [văn phòng].
+
+@ es-delea | empresa | 회사·공부
+ex | Mi [empresa] está en el centro.
+en | company | My [company] is downtown.
+ko | 회사 | 우리 [회사]는 시내에 있어요.
+ja | 会社 | うちの[会社]は中心街にあります。
+zh | 公司 | 我们[公司]在市中心。
+id | perusahaan | [Perusahaan] saya ada di pusat kota.
+vi | công ty | [Công ty] mình ở trung tâm.
+
+@ es-delea | sueldo | 회사·공부
+ex | Este trabajo tiene un buen [sueldo].
+en | salary | This job has a good [salary].
+ko | 월급 | 이 일은 [월급]이 괜찮아요.
+ja | 給料 | この仕事は[給料]がいいです。
+zh | 工资 | 这份工作[工资]不错。
+id | gaji | Pekerjaan ini [gaji]nya bagus.
+vi | lương | Công việc này [lương] tốt.
+
+@ es-delea | deporte | 취미·일
+ex | ¿Practicas algún [deporte]?
+en | sport | Do you play any [sport]?
+ko | 운동, 스포츠 | 하는 [운동]이 있어요?
+ja | スポーツ | 何か[スポーツ]をしていますか。
+zh | 体育运动 | 你做什么[运动]吗？
+id | olahraga | Apa kamu rutin ber[olahraga]?
+vi | môn thể thao | Bạn có chơi môn [thể thao] nào không?
+
+@ es-delea | fútbol | 취미·일
+ex | Los sábados jugamos al [fútbol].
+en | soccer, football | We play [soccer] on Saturdays.
+ko | 축구 | 토요일마다 [축구]를 해요.
+ja | サッカー | 土曜日は[サッカー]をします。
+zh | 足球 | 我们每周六踢[足球]。
+id | sepak bola | Setiap Sabtu kami main [sepak bola].
+vi | bóng đá | Thứ Bảy chúng mình đá [bóng].
+
+@ es-delea | natación | 취미·일
+ex | La [natación] es muy sana.
+en | swimming | [Swimming] is very healthy.
+ko | 수영 | [수영]은 건강에 아주 좋아요.
+ja | 水泳 | [水泳]は体にとてもいいです。
+zh | 游泳 | [游泳]对身体很好。
+id | renang | [Renang] sangat menyehatkan.
+vi | bơi lội | [Bơi lội] rất tốt cho sức khỏe.
+
+@ es-delea | foto | 취미·일
+ex | ¿Nos hace una [foto]?
+en | photo | Could you take a [photo] of us?
+ko | 사진 | [사진] 좀 찍어 주실래요?
+ja | 写真 | [写真]を撮ってもらえますか。
+zh | 照片 | 能帮我们拍张[照]吗？
+id | foto | Bisa tolong [foto]kan kami?
+vi | bức ảnh | Chụp giúp chúng tôi một tấm [ảnh] được không?
+
+@ es-delea | juego | 취미·일
+ex | Este [juego] es muy fácil.
+en | game | This [game] is very easy.
+ko | 게임, 놀이 | 이 [게임]은 아주 쉬워요.
+ja | ゲーム | この[ゲーム]はとても簡単です。
+zh | 游戏 | 这个[游戏]很简单。
+id | permainan | [Permainan] ini mudah sekali.
+vi | trò chơi | [Trò chơi] này dễ lắm.
+
+@ es-delea | canción | 취미·일
+ex | Me encanta esta [canción].
+en | song | I love this [song].
+ko | 노래 | 이 [노래] 정말 좋아해요.
+ja | 歌 | この[歌]が大好きです。
+zh | 歌曲 | 我很喜欢这首[歌]。
+id | lagu | Saya suka sekali [lagu] ini.
+vi | bài hát | Mình mê [bài hát] này.
+
+@ es-delea | pintura | 취미·일
+ex | Los sábados voy a clase de [pintura].
+en | painting | On Saturdays I take a [painting] class.
+ko | 그림 (회화) | 토요일에는 [그림] 수업에 가요.
+ja | 絵画 | 土曜日は[絵]の教室に通っています。
+zh | 绘画 | 我周六上[绘画]课。
+id | melukis | Hari Sabtu saya ikut kelas [melukis].
+vi | hội họa | Thứ Bảy mình học lớp [vẽ].
+
+@ es-delea | guitarra | 취미·일
+ex | Mi hermana toca la [guitarra].
+en | guitar | My sister plays the [guitar].
+ko | 기타 (악기) | 언니는 [기타]를 쳐요.
+ja | ギター | 姉は[ギター]を弾きます。
+zh | 吉他 | 我姐姐弹[吉他]。
+id | gitar | Kakak saya bisa main [gitar].
+vi | đàn ghi ta | Chị mình chơi [ghi ta].
+
+@ es-delea | equipo | 취미·일
+ex | Jugamos en el mismo [equipo].
+en | team | We play on the same [team].
+ko | 팀 | 우리는 같은 [팀]에서 뛰어요.
+ja | チーム | 私たちは同じ[チーム]です。
+zh | 队伍 | 我们在同一个[队]。
+id | tim | Kami bermain di [tim] yang sama.
+vi | đội | Chúng mình chơi cùng [đội].
+
+@ es-delea | partido | 취미·일
+ex | El [partido] empieza a las ocho.
+en | match | The [match] starts at eight.
+ko | 경기, 시합 | [경기]는 여덟 시에 시작해요.
+ja | 試合 | [試合]は八時に始まります。
+zh | 比赛 | [比赛]八点开始。
+id | pertandingan | [Pertandingan]nya mulai jam delapan.
+vi | trận đấu | [Trận đấu] bắt đầu lúc tám giờ.
+
+@ es-delea | colegio | 회사·공부
+ex | Mi hijo va al [colegio] en autobús.
+en | elementary school | My son takes the bus to [school].
+ko | 초등학교 | 아들은 버스로 [학교]에 다녀요.
+ja | 小学校 | 息子はバスで[小学校]に通っています。
+zh | 小学 | 我儿子坐公交车去[小学]上学。
+id | sekolah dasar | Anak saya naik bus ke [sekolah].
+vi | trường tiểu học | Con mình đi xe buýt đến [trường].
+
+@ es-delea | ejercicio | 회사·공부
+ex | Haz el [ejercicio] número dos.
+en | exercise | Do [exercise] number two.
+ko | 연습 문제 | 2번 [문제]를 풀어 보세요.
+ja | 練習問題 | 二番の[練習問題]をしてください。
+zh | 练习 | 做第二个[练习]。
+id | latihan | Kerjakan [latihan] nomor dua.
+vi | bài tập | Làm [bài tập] số hai.
+
+@ es-delea | página | 회사·공부
+ex | Abran el libro por la [página] diez.
+en | page | Open your books to [page] ten.
+ko | 쪽, 페이지 | 책 10[쪽]을 펴세요.
+ja | ページ | 本の十[ページ]を開いてください。
+zh | 页 | 请把书翻到第十[页]。
+id | halaman | Buka buku [halaman] sepuluh.
+vi | trang | Mở sách [trang] mười.
+
+@ es-delea | diccionario | 회사·공부
+ex | Búscalo en el [diccionario].
+en | dictionary | Look it up in the [dictionary].
+ko | 사전 | [사전]에서 찾아보세요.
+ja | 辞書 | [辞書]で調べてください。
+zh | 词典 | 查一下[词典]吧。
+id | kamus | Cari saja di [kamus].
+vi | từ điển | Tra [từ điển] đi.

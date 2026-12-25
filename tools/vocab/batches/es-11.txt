@@ -1,0 +1,224 @@
+@ es-delea | cocina | 장소
+ex | Mi madre está en la [cocina].
+en | kitchen | My mom is in the [kitchen].
+ko | 부엌 | 엄마는 [부엌]에 계세요.
+ja | 台所 | 母は[台所]にいます。
+zh | 厨房 | 妈妈在[厨房]。
+id | dapur | Ibu saya ada di [dapur].
+vi | nhà bếp | Mẹ mình đang ở trong [bếp].
+
+@ es-delea | baño | 장소
+ex | ¿Dónde está el [baño]?
+en | bathroom | Where is the [bathroom]?
+ko | 화장실, 욕실 | [화장실]이 어디예요?
+ja | お手洗い、浴室 | [お手洗い]はどこですか。
+zh | 洗手间 | [洗手间]在哪儿？
+id | kamar mandi | Di mana [kamar mandi]nya?
+vi | nhà vệ sinh | [Nhà vệ sinh] ở đâu ạ?
+
+@ es-delea | salón | 장소
+ex | Vemos la tele en el [salón].
+en | living room | We watch TV in the [living room].
+ko | 거실 | 우리는 [거실]에서 텔레비전을 봐요.
+ja | 居間 | [リビング]でテレビを見ます。
+zh | 客厅 | 我们在[客厅]看电视。
+id | ruang tamu | Kami menonton TV di [ruang tamu].
+vi | phòng khách | Chúng mình xem tivi ở [phòng khách].
+
+@ es-delea | dormitorio | 장소
+ex | La casa tiene tres [dormitorios].
+en | bedroom | The house has three [bedrooms].
+ko | 침실 | 그 집은 [침실]이 세 개예요.
+ja | 寝室 | その家には[寝室]が三つあります。
+zh | 卧室 | 这房子有三间[卧室]。
+id | kamar tidur | Rumah itu punya tiga [kamar tidur].
+vi | phòng ngủ | Nhà có ba [phòng ngủ].
+
+@ es-delea | jardín | 장소
+ex | Los niños juegan en el [jardín].
+en | garden | The children play in the [garden].
+ko | 정원 | 아이들이 [정원]에서 놀아요.
+ja | 庭 | 子どもたちは[庭]で遊んでいます。
+zh | 花园 | 孩子们在[花园]里玩。
+id | kebun | Anak-anak bermain di [kebun].
+vi | khu vườn | Bọn trẻ chơi ngoài [vườn].
+
+@ es-delea | piso | 장소
+ex | Busco un [piso] en el centro.
+en | apartment | I'm looking for an [apartment] downtown.
+ko | 아파트 | 시내에 있는 [아파트]를 찾고 있어요.
+ja | アパート、マンション | 中心街の[マンション]を探しています。
+zh | 公寓 | 我在市中心找[公寓]。
+id | apartemen | Saya mencari [apartemen] di pusat kota.
+vi | căn hộ | Mình đang tìm [căn hộ] ở trung tâm.
+
+@ es-delea | nevera | 일상·약속
+ex | La leche está en la [nevera].
+en | fridge | The milk is in the [fridge].
+ko | 냉장고 | 우유는 [냉장고]에 있어요.
+ja | 冷蔵庫 | 牛乳は[冷蔵庫]にあります。
+zh | 冰箱 | 牛奶在[冰箱]里。
+id | kulkas | Susunya ada di [kulkas].
+vi | tủ lạnh | Sữa ở trong [tủ lạnh].
+
+@ es-delea | lavadora | 일상·약속
+ex | La [lavadora] no funciona.
+en | washing machine | The [washing machine] doesn't work.
+ko | 세탁기 | [세탁기]가 안 돼요.
+ja | 洗濯機 | [洗濯機]が動きません。
+zh | 洗衣机 | [洗衣机]不转了。
+id | mesin cuci | [Mesin cuci]nya tidak jalan.
+vi | máy giặt | [Máy giặt] không chạy.
+
+@ es-delea | sofá | 장소
+ex | El gato duerme en el [sofá].
+en | sofa | The cat sleeps on the [sofa].
+ko | 소파 | 고양이가 [소파]에서 자요.
+ja | ソファー | 猫は[ソファー]で寝ています。
+zh | 沙发 | 猫在[沙发]上睡觉。
+id | sofa | Kucingnya tidur di [sofa].
+vi | ghế sofa | Con mèo ngủ trên [sofa].
+
+@ es-delea | armario | 장소
+ex | Guardo la ropa en el [armario].
+en | wardrobe, closet | I keep my clothes in the [closet].
+ko | 옷장 | 옷은 [옷장]에 넣어요.
+ja | クローゼット | 服は[クローゼット]にしまいます。
+zh | 衣柜 | 我把衣服放在[衣柜]里。
+id | lemari | Saya menyimpan baju di [lemari].
+vi | tủ quần áo | Mình cất quần áo trong [tủ].
+
+@ es-delea | espejo | 일상·약속
+ex | Se mira en el [espejo].
+en | mirror | She looks at herself in the [mirror].
+ko | 거울 | 그녀는 [거울]을 봐요.
+ja | 鏡 | 彼女は[鏡]を見ています。
+zh | 镜子 | 她在照[镜子]。
+id | cermin | Dia bercermin di [cermin].
+vi | gương | Cô ấy soi [gương].
+
+@ es-delea | ducha | 건강
+ex | Por la mañana me doy una [ducha].
+en | shower | I take a [shower] in the morning.
+ko | 샤워 | 저는 아침에 [샤워]를 해요.
+ja | シャワー | 朝[シャワー]を浴びます。
+zh | 淋浴 | 我早上[冲个澡]。
+id | pancuran, mandi | Pagi hari saya [mandi].
+vi | tắm vòi sen | Buổi sáng mình [tắm].
+
+@ es-delea | banco | 쇼핑·돈
+ex | Voy al [banco] a sacar dinero.
+en | bank | I'm going to the [bank] to get some money.
+ko | 은행 | 돈을 찾으러 [은행]에 가요.
+ja | 銀行 | お金を下ろしに[銀行]へ行きます。
+zh | 银行 | 我去[银行]取钱。
+id | bank | Saya ke [bank] untuk ambil uang.
+vi | ngân hàng | Mình ra [ngân hàng] rút tiền.
+
+@ es-delea | tienda | 쇼핑·돈
+ex | La [tienda] cierra a las nueve.
+en | shop, store | The [shop] closes at nine.
+ko | 가게 | [가게]는 아홉 시에 문을 닫아요.
+ja | 店 | [店]は九時に閉まります。
+zh | 商店 | [商店]九点关门。
+id | toko | [Toko]nya tutup jam sembilan.
+vi | cửa hàng | [Cửa hàng] đóng lúc chín giờ.
+
+@ es-delea | supermercado | 쇼핑·돈
+ex | Hago la compra en el [supermercado].
+en | supermarket | I do my shopping at the [supermarket].
+ko | 슈퍼마켓 | 저는 [슈퍼마켓]에서 장을 봐요.
+ja | スーパー | [スーパー]で買い物をします。
+zh | 超市 | 我在[超市]买菜。
+id | pasar swalayan | Saya belanja di [supermarket].
+vi | siêu thị | Mình đi chợ ở [siêu thị].
+
+@ es-delea | farmacia | 건강
+ex | Hay una [farmacia] en la esquina.
+en | pharmacy | There's a [pharmacy] on the corner.
+ko | 약국 | 모퉁이에 [약국]이 있어요.
+ja | 薬局 | 角に[薬局]があります。
+zh | 药店 | 拐角处有一家[药店]。
+id | apotek | Ada [apotek] di pojok jalan.
+vi | hiệu thuốc | Ở góc phố có [hiệu thuốc].
+
+@ es-delea | biblioteca | 회사·공부
+ex | Estudio en la [biblioteca].
+en | library | I study in the [library].
+ko | 도서관 | 저는 [도서관]에서 공부해요.
+ja | 図書館 | [図書館]で勉強します。
+zh | 图书馆 | 我在[图书馆]学习。
+id | perpustakaan | Saya belajar di [perpustakaan].
+vi | thư viện | Mình học ở [thư viện].
+
+@ es-delea | museo | 취미·일
+ex | El [museo] abre a las diez.
+en | museum | The [museum] opens at ten.
+ko | 박물관 | [박물관]은 열 시에 열어요.
+ja | 博物館、美術館 | [美術館]は十時に開きます。
+zh | 博物馆 | [博物馆]十点开门。
+id | museum | [Museum] buka jam sepuluh.
+vi | bảo tàng | [Bảo tàng] mở cửa lúc mười giờ.
+
+@ es-delea | cine | 취미·일
+ex | El viernes vamos al [cine].
+en | cinema, movie theater | On Friday we're going to the [movies].
+ko | 영화관 | 금요일에 [영화관]에 가요.
+ja | 映画館 | 金曜日に[映画館]へ行きます。
+zh | 电影院 | 星期五我们去[电影院]。
+id | bioskop | Hari Jumat kami ke [bioskop].
+vi | rạp chiếu phim | Thứ Sáu chúng mình đi [xem phim].
+
+@ es-delea | plaza | 장소
+ex | Quedamos en la [plaza] mayor.
+en | square | Let's meet in the main [square].
+ko | 광장 | 중앙 [광장]에서 만나요.
+ja | 広場 | 中央[広場]で会いましょう。
+zh | 广场 | 我们在中心[广场]见。
+id | alun-alun | Kita bertemu di [alun-alun].
+vi | quảng trường | Hẹn nhau ở [quảng trường] lớn.
+
+@ es-delea | estación | 여행·교통
+ex | La [estación] está cerca de aquí.
+en | station | The [station] is near here.
+ko | 역 | [역]은 여기서 가까워요.
+ja | 駅 | [駅]はここから近いです。
+zh | 车站 | [车站]离这儿很近。
+id | stasiun | [Stasiun]nya dekat dari sini.
+vi | nhà ga | [Ga] ở gần đây.
+
+@ es-delea | aeropuerto | 여행·교통
+ex | Voy en taxi al [aeropuerto].
+en | airport | I'm going to the [airport] by taxi.
+ko | 공항 | 택시를 타고 [공항]에 가요.
+ja | 空港 | タクシーで[空港]へ行きます。
+zh | 机场 | 我打车去[机场]。
+id | bandara | Saya naik taksi ke [bandara].
+vi | sân bay | Mình đi taxi ra [sân bay].
+
+@ es-delea | mercado | 쇼핑·돈
+ex | Compro fruta en el [mercado].
+en | market | I buy fruit at the [market].
+ko | 시장 | 저는 [시장]에서 과일을 사요.
+ja | 市場 | [市場]で果物を買います。
+zh | 市场 | 我在[市场]买水果。
+id | pasar | Saya membeli buah di [pasar].
+vi | chợ | Mình mua trái cây ở [chợ].
+
+@ es-delea | piscina | 취미·일
+ex | Hoy vamos a la [piscina].
+en | swimming pool | We're going to the [pool] today.
+ko | 수영장 | 오늘은 [수영장]에 가요.
+ja | プール | 今日は[プール]に行きます。
+zh | 游泳池 | 今天我们去[游泳池]。
+id | kolam renang | Hari ini kami ke [kolam renang].
+vi | bể bơi | Hôm nay mình đi [bể bơi].
+
+@ es-delea | panadería | 쇼핑·돈
+ex | La [panadería] abre muy temprano.
+en | bakery | The [bakery] opens very early.
+ko | 빵집 | [빵집]은 아주 일찍 열어요.
+ja | パン屋 | [パン屋]は朝早くから開いています。
+zh | 面包店 | [面包店]开门很早。
+id | toko roti | [Toko roti] itu buka pagi-pagi sekali.
+vi | tiệm bánh | [Tiệm bánh] mở rất sớm.

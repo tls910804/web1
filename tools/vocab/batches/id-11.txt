@@ -1,0 +1,224 @@
+@ id-bipa | pasar | 장소
+ex | Ibu berbelanja di [pasar].
+en | market | Mom shops at the [market].
+ko | 시장 | 어머니는 [시장]에서 장을 보세요.
+ja | 市場 | 母は[市場]で買い物します。
+zh | 市场 | 妈妈在[市场]买东西。
+es | mercado | Mamá hace la compra en el [mercado].
+vi | chợ | Mẹ đi mua sắm ở [chợ].
+
+@ id-bipa | toko | 장소
+ex | [Toko] itu tutup jam sembilan.
+en | shop, store | That [shop] closes at nine.
+ko | 가게 | 그 [가게]는 아홉 시에 문을 닫아요.
+ja | 店 | あの[店]は九時に閉まります。
+zh | 商店 | 那家[商店]九点关门。
+es | tienda | Esa [tienda] cierra a las nueve.
+vi | cửa hàng | [Cửa hàng] đó đóng cửa lúc chín giờ.
+
+@ id-bipa | bank | 장소
+ex | Saya mau menukar uang di [bank].
+en | bank | I want to exchange money at the [bank].
+ko | 은행 | [은행]에서 환전하려고 해요.
+ja | 銀行 | [銀行]で両替したいです。
+zh | 银行 | 我想去[银行]换钱。
+es | banco | Quiero cambiar dinero en el [banco].
+vi | ngân hàng | Mình muốn đổi tiền ở [ngân hàng].
+
+@ id-bipa | kantor pos | 장소
+ex | [Kantor pos] ada di seberang.
+en | post office | The [post office] is across the street.
+ko | 우체국 | [우체국]은 길 건너에 있어요.
+ja | 郵便局 | [郵便局]は向かい側にあります。
+zh | 邮局 | [邮局]在对面。
+es | oficina de correos | La [oficina de correos] está enfrente.
+vi | bưu điện | [Bưu điện] ở bên kia đường.
+
+@ id-bipa | stasiun | 여행·교통
+ex | [Stasiun] kereta ada di mana?
+en | station | Where is the train [station]?
+ko | 역 | 기차[역]이 어디에 있어요?
+ja | 駅 | [駅]はどこですか。
+zh | 车站 | 火车[站]在哪儿？
+es | estación | ¿Dónde está la [estación] de tren?
+vi | nhà ga | [Ga] tàu ở đâu?
+
+@ id-bipa | bandara | 여행·교통
+ex | Kami berangkat ke [bandara] pagi-pagi.
+en | airport | We leave for the [airport] early.
+ko | 공항 | 우리는 아침 일찍 [공항]으로 가요.
+ja | 空港 | 朝早く[空港]へ向かいます。
+zh | 机场 | 我们一大早去[机场]。
+es | aeropuerto | Salimos temprano al [aeropuerto].
+vi | sân bay | Chúng mình ra [sân bay] từ sớm.
+
+@ id-bipa | halte | 여행·교통
+ex | Saya menunggu di [halte] bus.
+en | bus stop | I'm waiting at the bus [stop].
+ko | 정류장 | 버스 [정류장]에서 기다리고 있어요.
+ja | 停留所 | バス[停]で待っています。
+zh | 公交站 | 我在公交[站]等着。
+es | parada | Estoy esperando en la [parada] de autobús.
+vi | trạm xe buýt | Mình đang đợi ở [trạm] xe buýt.
+
+@ id-bipa | apotek | 건강
+ex | Beli obat ini di [apotek].
+en | pharmacy | Buy this medicine at the [pharmacy].
+ko | 약국 | 이 약은 [약국]에서 사세요.
+ja | 薬局 | この薬は[薬局]で買ってください。
+zh | 药店 | 这个药去[药店]买。
+es | farmacia | Compre esta medicina en la [farmacia].
+vi | hiệu thuốc | Mua thuốc này ở [hiệu thuốc] nhé.
+
+@ id-bipa | warung | 음식
+ex | Kami makan di [warung] pinggir jalan.
+en | small eatery, stall | We ate at a roadside [food stall].
+ko | 작은 식당, 노점 | 길가 [식당]에서 밥을 먹었어요.
+ja | 屋台, 食堂 | 道端の[食堂]で食べました。
+zh | 小饭馆, 小摊 | 我们在路边[小摊]吃饭。
+es | puesto de comida | Comimos en un [puesto] junto a la calle.
+vi | quán ăn nhỏ | Chúng mình ăn ở [quán] ven đường.
+
+@ id-bipa | kamar mandi | 장소
+ex | [Kamar mandi] ada di belakang.
+en | bathroom | The [bathroom] is at the back.
+ko | 화장실, 욕실 | [화장실]은 뒤쪽에 있어요.
+ja | お手洗い, 浴室 | [お手洗い]は奥にあります。
+zh | 卫生间 | [卫生间]在后面。
+es | baño | El [baño] está al fondo.
+vi | phòng tắm | [Nhà tắm] ở phía sau.
+
+@ id-bipa | dapur | 장소
+ex | [Dapur] rumah kami sangat luas.
+en | kitchen | Our [kitchen] is very spacious.
+ko | 부엌 | 우리 집 [부엌]은 아주 넓어요.
+ja | 台所 | うちの[台所]はとても広いです。
+zh | 厨房 | 我家的[厨房]很宽敞。
+es | cocina | Nuestra [cocina] es muy amplia.
+vi | nhà bếp | [Bếp] nhà mình rất rộng.
+
+@ id-bipa | ruang tamu | 장소
+ex | Tamu duduk di [ruang tamu].
+en | living room | The guests are sitting in the [living room].
+ko | 거실 | 손님이 [거실]에 앉아 있어요.
+ja | 客間, 居間 | お客さんは[居間]に座っています。
+zh | 客厅 | 客人坐在[客厅]里。
+es | salón | Los invitados están sentados en el [salón].
+vi | phòng khách | Khách ngồi ở [phòng khách].
+
+@ id-bipa | halaman | 장소
+ex | Anak-anak bermain di [halaman].
+en | yard | The children are playing in the [yard].
+ko | 마당 | 아이들이 [마당]에서 놀아요.
+ja | 庭 | 子どもたちは[庭]で遊んでいます。
+zh | 院子 | 孩子们在[院子]里玩。
+es | patio | Los niños juegan en el [patio].
+vi | sân | Bọn trẻ chơi ngoài [sân].
+
+@ id-bipa | lantai | 장소
+ex | Toko sepatu ada di [lantai] dua.
+en | floor, story | The shoe shop is on the second [floor].
+ko | 층, 바닥 | 신발 가게는 2[층]에 있어요.
+ja | ～階, 床 | 靴屋は二[階]にあります。
+zh | 楼层, 地板 | 鞋店在二[楼]。
+es | piso, planta | La zapatería está en la segunda [planta].
+vi | tầng, sàn nhà | Tiệm giày ở [tầng] hai.
+
+@ id-bipa | kiri | 장소
+ex | Belok ke [kiri] di sana.
+en | left | Turn [left] over there.
+ko | 왼쪽 | 저기에서 [왼쪽]으로 도세요.
+ja | 左 | あそこで[左]に曲がってください。
+zh | 左边 | 在那儿往[左]拐。
+es | izquierda | Gire a la [izquierda] allí.
+vi | bên trái | Rẽ [trái] ở đằng kia.
+
+@ id-bipa | kanan | 장소
+ex | Bank ada di sebelah [kanan].
+en | right (side) | The bank is on the [right].
+ko | 오른쪽 | 은행은 [오른쪽]에 있어요.
+ja | 右 | 銀行は[右]側にあります。
+zh | 右边 | 银行在[右边]。
+es | derecha | El banco está a la [derecha].
+vi | bên phải | Ngân hàng ở [bên phải].
+
+@ id-bipa | lurus | 여행·교통
+ex | Jalan [lurus] saja sampai lampu merah.
+en | straight | Just go [straight] to the traffic light.
+ko | 곧장, 직진 | 신호등까지 [쭉] 가세요.
+ja | まっすぐ | 信号まで[まっすぐ]行ってください。
+zh | 直走 | 沿着这条路[直走]到红绿灯。
+es | recto | Siga todo [recto] hasta el semáforo.
+vi | đi thẳng | Cứ đi [thẳng] đến đèn đỏ.
+
+@ id-bipa | depan | 장소
+ex | Mobil ada di [depan] rumah.
+en | front | The car is in [front] of the house.
+ko | 앞 | 차는 집 [앞]에 있어요.
+ja | 前 | 車は家の[前]にあります。
+zh | 前面 | 车在房子[前面]。
+es | delante | El coche está [delante] de la casa.
+vi | phía trước | Ô tô ở [trước] nhà.
+
+@ id-bipa | belakang | 장소
+ex | Taman ada di [belakang] sekolah.
+en | back, behind | The garden is [behind] the school.
+ko | 뒤 | 공원은 학교 [뒤]에 있어요.
+ja | 後ろ, 裏 | 公園は学校の[裏]にあります。
+zh | 后面 | 公园在学校[后面]。
+es | detrás | El parque está [detrás] de la escuela.
+vi | phía sau | Công viên ở [sau] trường.
+
+@ id-bipa | dekat | 장소
+ex | Rumah saya [dekat] dari sini.
+en | near | My house is [near] here.
+ko | 가깝다 | 우리 집은 여기서 [가까워요].
+ja | 近い | 私の家はここから[近いです]。
+zh | 近 | 我家离这儿很[近]。
+es | cerca | Mi casa está [cerca] de aquí.
+vi | gần | Nhà mình [gần] đây.
+
+@ id-bipa | jauh | 장소
+ex | Apakah pantai [jauh] dari sini?
+en | far | Is the beach [far] from here?
+ko | 멀다 | 여기서 해변이 [멀어요]?
+ja | 遠い | 海辺はここから[遠いです]か。
+zh | 远 | 海滩离这儿[远]吗？
+es | lejos | ¿Está [lejos] la playa de aquí?
+vi | xa | Bãi biển có [xa] đây không?
+
+@ id-bipa | atas | 장소
+ex | Kucing itu tidur di [atas] meja.
+en | top, above | The cat is sleeping [on top of] the table.
+ko | 위 | 고양이가 탁자 [위]에서 자요.
+ja | 上 | 猫がテーブルの[上]で寝ています。
+zh | 上面 | 猫在桌子[上]睡觉。
+es | encima | El gato duerme [encima] de la mesa.
+vi | phía trên | Con mèo ngủ [trên] bàn.
+
+@ id-bipa | bawah | 장소
+ex | Sepatu ada di [bawah] kursi.
+en | bottom, under | The shoes are [under] the chair.
+ko | 아래, 밑 | 신발은 의자 [밑]에 있어요.
+ja | 下 | 靴は椅子の[下]にあります。
+zh | 下面 | 鞋在椅子[下面]。
+es | debajo | Los zapatos están [debajo] de la silla.
+vi | phía dưới | Đôi giày ở [dưới] ghế.
+
+@ id-bipa | samping | 장소
+ex | Dia duduk di [samping] saya.
+en | side, beside | She sat [beside] me.
+ko | 옆 | 그 사람은 제 [옆]에 앉았어요.
+ja | 横, 隣 | あの人は私の[隣]に座りました。
+zh | 旁边 | 他坐在我[旁边]。
+es | al lado | Se sentó a mi [lado].
+vi | bên cạnh | Bạn ấy ngồi [cạnh] mình.
+
+@ id-bipa | antara | 장소
+ex | Apotek ada di [antara] bank dan toko.
+en | between | The pharmacy is [between] the bank and the shop.
+ko | 사이 | 약국은 은행과 가게 [사이]에 있어요.
+ja | 間 | 薬局は銀行と店の[間]にあります。
+zh | 之间 | 药店在银行和商店[之间]。
+es | entre | La farmacia está [entre] el banco y la tienda.
+vi | ở giữa | Hiệu thuốc nằm [giữa] ngân hàng và cửa hàng.

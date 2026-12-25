@@ -1,0 +1,224 @@
+@ en-toefl | assignment | 회사·공부
+ex | The [assignment] is due next Monday.
+ko | 과제 | [과제]는 다음 주 월요일까지예요.
+ja | 課題 | [課題]の締め切りは来週の月曜日です。
+zh | 作业 | [作业]下周一交。
+es | tarea, trabajo | El [trabajo] se entrega el próximo lunes.
+id | tugas | [Tugasnya] dikumpulkan Senin depan.
+vi | bài tập | [Bài tập] phải nộp vào thứ Hai tuần sau.
+
+@ en-toefl | thesis | 회사·공부
+ex | She is writing her [thesis] on ocean plants.
+ko | 논문 | 그녀는 바다 식물에 대한 [논문]을 쓰고 있어요.
+ja | 論文 | 彼女は海の植物についての[論文]を書いています。
+zh | 论文 | 她在写一篇关于海洋植物的[论文]。
+es | tesis | Ella está escribiendo su [tesis] sobre plantas marinas.
+id | tesis | Dia sedang menulis [tesis] tentang tumbuhan laut.
+vi | luận văn | Cô ấy đang viết [luận văn] về thực vật biển.
+
+@ en-toefl | seminar | 회사·공부
+ex | Our [seminar] meets every Thursday.
+ko | 세미나(토론 수업) | 우리 [세미나]는 매주 목요일에 모여요.
+ja | ゼミ, セミナー | 私たちの[ゼミ]は毎週木曜日にあります。
+zh | 研讨课 | 我们的[研讨课]每周四上。
+es | seminario | Nuestro [seminario] se reúne todos los jueves.
+id | seminar | [Seminar] kami diadakan setiap Kamis.
+vi | buổi chuyên đề | [Buổi chuyên đề] của chúng tôi họp mỗi thứ Năm.
+
+@ en-toefl | scholarship | 회사·공부
+ex | He won a [scholarship] to study abroad.
+ko | 장학금 | 그는 유학 [장학금]을 받았어요.
+ja | 奨学金 | 彼は留学の[奨学金]をもらいました。
+zh | 奖学金 | 他获得了出国留学的[奖学金]。
+es | beca | Ganó una [beca] para estudiar en el extranjero.
+id | beasiswa | Dia mendapat [beasiswa] untuk kuliah di luar negeri.
+vi | học bổng | Anh ấy giành được [học bổng] du học.
+
+@ en-toefl | dormitory | 장소
+ex | I live in a [dormitory] near the library.
+ko | 기숙사 | 도서관 근처 [기숙사]에 살아요.
+ja | 寮 | 図書館の近くの[寮]に住んでいます。
+zh | 宿舍 | 我住在图书馆附近的[宿舍]。
+es | residencia de estudiantes | Vivo en una [residencia] cerca de la biblioteca.
+id | asrama | Saya tinggal di [asrama] dekat perpustakaan.
+vi | ký túc xá | Tôi ở [ký túc xá] gần thư viện.
+
+@ en-toefl | semester | 시간·약속
+ex | This [semester] I am taking five classes.
+ko | 학기 | 이번 [학기]에 수업 다섯 개를 들어요.
+ja | 学期 | 今[学期]は授業を五つ取っています。
+zh | 学期 | 这个[学期]我上五门课。
+es | semestre | Este [semestre] curso cinco asignaturas.
+id | semester | [Semester] ini saya mengambil lima mata kuliah.
+vi | học kỳ | [Học kỳ] này tôi học năm môn.
+
+@ en-toefl | tuition | 쇼핑·돈
+ex | [Tuition] went up again this year.
+ko | 등록금 | 올해 [등록금]이 또 올랐어요.
+ja | 授業料 | 今年また[授業料]が上がりました。
+zh | 学费 | 今年[学费]又涨了。
+es | matrícula | La [matrícula] volvió a subir este año.
+id | uang kuliah | [Uang kuliah] naik lagi tahun ini.
+vi | học phí | Năm nay [học phí] lại tăng.
+
+@ en-toefl | enroll | 회사·공부
+ex | I [enrolled] in a biology course.
+ko | 등록하다(수강 신청) | 생물학 수업에 [등록했어요].
+ja | 履修登録する | 生物学の授業に[登録しました]。
+zh | 注册选课 | 我[报名]了一门生物课。
+es | matricularse | [Me matriculé] en un curso de biología.
+id | mendaftar kuliah | Saya [mendaftar] mata kuliah biologi.
+vi | ghi danh | Tôi đã [ghi danh] một khóa sinh học.
+
+@ en-toefl | consequence | 감정·생각
+ex | Pollution has serious [consequences] for fish.
+ko | 결과, 영향 | 오염은 물고기에게 심각한 [결과]를 가져와요.
+ja | (悪い)影響, 帰結 | 汚染は魚に深刻な[影響]を与えます。
+zh | 后果 | 污染给鱼类带来严重[后果]。
+es | consecuencia | La contaminación tiene graves [consecuencias] para los peces.
+id | akibat | Polusi membawa [akibat] serius bagi ikan.
+vi | hậu quả | Ô nhiễm gây [hậu quả] nghiêm trọng cho cá.
+
+@ en-toefl | phenomenon | 날씨·건강
+ex | A rainbow is a natural [phenomenon].
+ko | 현상 | 무지개는 자연 [현상]이에요.
+ja | 現象 | 虹は自然[現象]です。
+zh | 现象 | 彩虹是一种自然[现象]。
+es | fenómeno | El arcoíris es un [fenómeno] natural.
+id | fenomena | Pelangi adalah [fenomena] alam.
+vi | hiện tượng | Cầu vồng là một [hiện tượng] tự nhiên.
+
+@ en-toefl | significant | 감정·생각
+ex | The study found a [significant] change.
+ko | 중요한, 상당한 | 그 연구는 [상당한] 변화를 찾아냈어요.
+ja | 重要な, かなりの | その研究では[大きな]変化が見つかりました。
+zh | 显著的, 重要的 | 研究发现了[显著的]变化。
+es | significativo | El estudio encontró un cambio [significativo].
+id | signifikan | Penelitian itu menemukan perubahan yang [signifikan].
+vi | đáng kể | Nghiên cứu phát hiện một thay đổi [đáng kể].
+
+@ en-toefl | contradict | 감정·생각
+ex | The new results [contradict] the old theory.
+ko | 반박하다, 모순되다 | 새 결과는 옛 이론과 [모순돼요].
+ja | 矛盾する, 反する | 新しい結果は古い理論と[矛盾します]。
+zh | 与…矛盾, 反驳 | 新结果与旧理论[相矛盾]。
+es | contradecir | Los nuevos resultados [contradicen] la vieja teoría.
+id | bertentangan | Hasil baru itu [bertentangan] dengan teori lama.
+vi | mâu thuẫn | Kết quả mới [mâu thuẫn] với lý thuyết cũ.
+
+@ en-toefl | emerge | 기본 동사·형용사
+ex | New cities [emerged] along the coast.
+ko | 나타나다 | 해안을 따라 새 도시들이 [나타났어요].
+ja | 現れる, 出現する | 海岸沿いに新しい都市が[現れました]。
+zh | 出现, 兴起 | 沿海一带[兴起]了新的城市。
+es | surgir | [Surgieron] nuevas ciudades a lo largo de la costa.
+id | muncul | Kota-kota baru [muncul] di sepanjang pantai.
+vi | xuất hiện | Những thành phố mới [xuất hiện] dọc bờ biển.
+
+@ en-toefl | decline | 기본 동사·형용사
+ex | The number of bees has [declined].
+ko | 감소하다 | 벌의 수가 [줄어들었어요].
+ja | 減少する | ハチの数が[減少して]います。
+zh | 减少, 下降 | 蜜蜂的数量[减少]了。
+es | disminuir | El número de abejas ha [disminuido].
+id | menurun | Jumlah lebah telah [menurun].
+vi | suy giảm | Số lượng ong đã [suy giảm].
+
+@ en-toefl | abundant | 기본 동사·형용사
+ex | Fish were [abundant] in the river.
+ko | 풍부한 | 그 강에는 물고기가 [풍부했어요].
+ja | 豊富な | その川には魚が[豊富]でした。
+zh | 丰富的, 充裕的 | 河里的鱼很[丰富]。
+es | abundante | Los peces eran [abundantes] en el río.
+id | melimpah | Ikan di sungai itu [melimpah].
+vi | dồi dào | Cá trong sông rất [dồi dào].
+
+@ en-toefl | adapt | 기본 동사·형용사
+ex | Camels have [adapted] to life in the desert.
+ko | 적응하다 | 낙타는 사막 생활에 [적응했어요].
+ja | 適応する | ラクダは砂漠の生活に[適応しました]。
+zh | 适应 | 骆驼[适应]了沙漠生活。
+es | adaptarse | Los camellos [se han adaptado] a la vida en el desierto.
+id | beradaptasi | Unta telah [beradaptasi] dengan kehidupan di gurun.
+vi | thích nghi | Lạc đà đã [thích nghi] với cuộc sống sa mạc.
+
+@ en-toefl | extinct | 날씨·건강
+ex | Dinosaurs became [extinct] long ago.
+ko | 멸종한 | 공룡은 아주 오래전에 [멸종했어요].
+ja | 絶滅した | 恐竜ははるか昔に[絶滅しました]。
+zh | 灭绝的 | 恐龙很久以前就[灭绝]了。
+es | extinto | Los dinosaurios quedaron [extintos] hace mucho.
+id | punah | Dinosaurus sudah lama [punah].
+vi | tuyệt chủng | Khủng long đã [tuyệt chủng] từ lâu.
+
+@ en-toefl | volcano | 날씨·건강
+ex | The [volcano] erupted last year.
+ko | 화산 | 그 [화산]은 작년에 폭발했어요.
+ja | 火山 | その[火山]は去年噴火しました。
+zh | 火山 | 那座[火山]去年喷发了。
+es | volcán | El [volcán] entró en erupción el año pasado.
+id | gunung berapi | [Gunung berapi] itu meletus tahun lalu.
+vi | núi lửa | [Núi lửa] đó phun trào năm ngoái.
+
+@ en-toefl | mineral | 날씨·건강
+ex | The mountain is rich in [minerals].
+ko | 광물 | 그 산에는 [광물]이 많아요.
+ja | 鉱物 | その山は[鉱物]が豊富です。
+zh | 矿物 | 这座山[矿物]丰富。
+es | mineral | La montaña es rica en [minerales].
+id | mineral | Gunung itu kaya akan [mineral].
+vi | khoáng sản | Ngọn núi này giàu [khoáng sản].
+
+@ en-toefl | territory | 장소
+ex | The wolf marks its [territory].
+ko | 영역, 영토 | 늑대는 자기 [영역]을 표시해요.
+ja | 縄張り, 領域 | オオカミは自分の[縄張り]に印をつけます。
+zh | 领地 | 狼会标记自己的[领地]。
+es | territorio | El lobo marca su [territorio].
+id | wilayah | Serigala menandai [wilayahnya].
+vi | lãnh thổ | Sói đánh dấu [lãnh thổ] của mình.
+
+@ en-toefl | population | 사람
+ex | The city's [population] doubled in ten years.
+ko | 인구, 개체 수 | 그 도시 [인구]는 10년 만에 두 배가 됐어요.
+ja | 人口, 個体数 | その都市の[人口]は10年で2倍になりました。
+zh | 人口, 种群数量 | 这座城市的[人口]十年翻了一番。
+es | población | La [población] de la ciudad se duplicó en diez años.
+id | populasi | [Populasi] kota itu berlipat dua dalam sepuluh tahun.
+vi | dân số | [Dân số] thành phố tăng gấp đôi trong mười năm.
+
+@ en-toefl | colony | 장소
+ex | Ants live together in a [colony].
+ko | 식민지, 군집 | 개미는 [군집]을 이루어 함께 살아요.
+ja | 群れ(集団), 植民地 | アリは[集団]で一緒に暮らします。
+zh | 群落, 殖民地 | 蚂蚁以[群体]方式一起生活。
+es | colonia | Las hormigas viven juntas en una [colonia].
+id | koloni | Semut hidup bersama dalam [koloni].
+vi | bầy đàn, thuộc địa | Kiến sống cùng nhau thành [bầy đàn].
+
+@ en-toefl | artifact | 회사·공부
+ex | The museum shows [artifacts] from old tombs.
+ko | 유물 | 박물관에 옛 무덤의 [유물]이 전시돼 있어요.
+ja | 遺物, 出土品 | 博物館には古い墓の[出土品]が展示されています。
+zh | 文物 | 博物馆展出古墓中的[文物]。
+es | artefacto, pieza antigua | El museo muestra [artefactos] de tumbas antiguas.
+id | artefak | Museum itu memamerkan [artefak] dari makam kuno.
+vi | hiện vật | Bảo tàng trưng bày [hiện vật] từ các ngôi mộ cổ.
+
+@ en-toefl | drought | 날씨·건강
+ex | The long [drought] killed many crops.
+ko | 가뭄 | 긴 [가뭄]으로 많은 작물이 죽었어요.
+ja | 干ばつ | 長い[干ばつ]で多くの作物が枯れました。
+zh | 干旱 | 长期[干旱]让很多庄稼枯死了。
+es | sequía | La larga [sequía] acabó con muchos cultivos.
+id | kekeringan | [Kekeringan] panjang mematikan banyak tanaman.
+vi | hạn hán | Đợt [hạn hán] kéo dài làm chết nhiều mùa màng.
+
+@ en-toefl | generate | 기본 동사·형용사
+ex | Wind turbines [generate] electricity.
+ko | 만들어 내다 | 풍력 발전기는 전기를 [만들어 내요].
+ja | 発生させる, 生み出す | 風力タービンは電気を[生み出します]。
+zh | 产生, 发(电) | 风力涡轮机能[发]电。
+es | generar | Los aerogeneradores [generan] electricidad.
+id | menghasilkan | Turbin angin [menghasilkan] listrik.
+vi | tạo ra | Tua-bin gió [tạo ra] điện.

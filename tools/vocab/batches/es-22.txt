@@ -1,0 +1,224 @@
+@ es-deleb | conseguir | 기본 동사·형용사
+ex | Por fin [conseguí] las entradas.
+en | to get, to obtain | I finally [got] the tickets.
+ko | 구하다, 얻다 | 드디어 표를 [구했어요].
+ja | 手に入れる | やっとチケットを[手に入れました]。
+zh | 弄到 | 我终于[弄到]票了。
+id | mendapatkan | Akhirnya saya [dapat] tiketnya.
+vi | kiếm được | Cuối cùng mình cũng [mua được] vé.
+
+@ es-deleb | lograr | 감정·생각
+ex | [Logró] aprobar a la primera.
+en | to manage to, to achieve | She [managed] to pass on the first try.
+ko | 해내다 | 그녀는 한 번에 합격을 [해냈어요].
+ja | やり遂げる | 彼女は一回で合格を[果たしました]。
+zh | 做到，成功 | 她一次就[成功]通过了。
+id | berhasil | Dia [berhasil] lulus sekali coba.
+vi | đạt được | Cô ấy đã [làm được], đỗ ngay lần đầu.
+
+@ es-deleb | mejorar | 기본 동사·형용사
+ex | Quiero [mejorar] mi pronunciación.
+en | to improve | I want to [improve] my pronunciation.
+ko | 향상시키다, 나아지다 | 발음을 [좋게 하고] 싶어요.
+ja | 上達させる | 発音を[良くしたい]です。
+zh | 改善，提高 | 我想[提高]发音。
+id | memperbaiki, meningkatkan | Saya ingin [memperbaiki] pelafalan.
+vi | cải thiện | Mình muốn [cải thiện] phát âm.
+
+@ es-deleb | empeorar | 기본 동사·형용사
+ex | El tiempo va a [empeorar].
+en | to get worse | The weather is going to [get worse].
+ko | 나빠지다, 악화되다 | 날씨가 [나빠질] 거예요.
+ja | 悪化する | 天気は[悪くなる]でしょう。
+zh | 恶化，变差 | 天气要[变差]了。
+id | memburuk | Cuacanya akan [memburuk].
+vi | xấu đi | Thời tiết sắp [xấu đi].
+
+@ es-deleb | aumentar | 기본 동사·형용사
+ex | Los precios van a [aumentar].
+en | to increase | Prices are going to [increase].
+ko | 늘다, 오르다 | 물가가 [오를] 거예요.
+ja | 増える | 物価は[上がる]でしょう。
+zh | 增加，上涨 | 物价要[上涨]了。
+id | naik, bertambah | Harga-harga akan [naik].
+vi | tăng lên | Giá cả sắp [tăng].
+
+@ es-deleb | reducir | 기본 동사·형용사
+ex | Debemos [reducir] el uso de plástico.
+en | to reduce | We should [reduce] our plastic use.
+ko | 줄이다 | 플라스틱 사용을 [줄여야] 해요.
+ja | 減らす | プラスチックの使用を[減らす]べきです。
+zh | 减少 | 我们应该[减少]塑料的使用。
+id | mengurangi | Kita harus [mengurangi] pemakaian plastik.
+vi | giảm bớt | Chúng ta nên [giảm] dùng đồ nhựa.
+
+@ es-deleb | compartir | 일상·약속
+ex | Vamos a [compartir] la pizza.
+en | to share | Let's [share] the pizza.
+ko | 나누다, 함께 쓰다 | 피자를 [나눠] 먹어요.
+ja | 分け合う | ピザを[シェアしましょう]。
+zh | 分享，合用 | 咱们[分]着吃比萨吧。
+id | berbagi | Yuk, [bagi] pizanya.
+vi | chia sẻ | Mình [chia] nhau cái pizza nhé.
+
+@ es-deleb | prestar | 일상·약속
+ex | ¿Me puedes [prestar] tu cargador?
+en | to lend | Can you [lend] me your charger?
+ko | 빌려주다 | 충전기 좀 [빌려줄] 수 있어요?
+ja | 貸す | 充電器を[貸して]もらえますか。
+zh | 借给 | 能把充电器[借]给我吗？
+id | meminjamkan | Bisa [pinjamkan] pengisi dayamu?
+vi | cho mượn | Bạn [cho mình mượn] sạc được không?
+
+@ es-deleb | devolver | 일상·약속
+ex | Tengo que [devolver] el libro.
+en | to return (something) | I have to [return] the book.
+ko | 돌려주다, 반납하다 | 책을 [반납해야] 해요.
+ja | 返す | 本を[返さなければ]なりません。
+zh | 归还 | 我得[还]书了。
+id | mengembalikan | Saya harus [mengembalikan] bukunya.
+vi | trả lại | Mình phải [trả] sách.
+
+@ es-deleb | ahorrar | 쇼핑·돈
+ex | Estoy intentando [ahorrar] un poco.
+en | to save (money) | I'm trying to [save] a little.
+ko | 저축하다, 아끼다 | 돈을 좀 [모으려고] 해요.
+ja | 節約する、貯める | 少し[貯金しよう]としています。
+zh | 存钱，节省 | 我想[攒]点钱。
+id | menabung | Saya sedang berusaha [menabung].
+vi | tiết kiệm | Mình đang cố [tiết kiệm] một ít.
+
+@ es-deleb | gastar | 쇼핑·돈
+ex | No quiero [gastar] tanto.
+en | to spend | I don't want to [spend] so much.
+ko | (돈을) 쓰다 | 그렇게 많이 [쓰고] 싶지 않아요.
+ja | 使う、費やす | そんなに[使いたく]ありません。
+zh | 花费 | 我不想[花]那么多。
+id | membelanjakan | Saya tidak mau [keluar uang] sebanyak itu.
+vi | tiêu | Mình không muốn [tiêu] nhiều thế.
+
+@ es-deleb | solicitar | 회사·공부
+ex | Voy a [solicitar] la beca.
+en | to apply for | I'm going to [apply for] the scholarship.
+ko | 신청하다 | 장학금을 [신청할] 거예요.
+ja | 申請する | 奨学金を[申請します]。
+zh | 申请 | 我要[申请]奖学金。
+id | mengajukan | Saya akan [mengajukan] beasiswa.
+vi | nộp đơn xin | Mình sẽ [xin] học bổng.
+
+@ es-deleb | contratar | 회사·공부
+ex | Van a [contratar] a dos personas.
+en | to hire | They're going to [hire] two people.
+ko | 채용하다, 고용하다 | 두 명을 [뽑을] 거래요.
+ja | 雇う | 二人[雇う]そうです。
+zh | 雇用 | 他们要[招]两个人。
+id | mempekerjakan | Mereka akan [merekrut] dua orang.
+vi | tuyển dụng | Họ sắp [tuyển] hai người.
+
+@ es-deleb | despedir | 회사·공부
+ex | No lo pueden [despedir] así.
+en | to fire, to dismiss | They can't [fire] him like that.
+ko | 해고하다 | 그렇게 [해고할] 수는 없어요.
+ja | 解雇する | そんなふうに[解雇]はできません。
+zh | 解雇 | 他们不能这样[辞退]他。
+id | memecat | Mereka tidak bisa [memecat]nya begitu saja.
+vi | sa thải | Họ không thể [sa thải] anh ấy như vậy.
+
+@ es-deleb | dimitir | 회사·공부
+ex | El gerente ha decidido [dimitir].
+en | to resign | The manager has decided to [resign].
+ko | 사임하다, 사직하다 | 지배인은 [그만두기로] 했어요.
+ja | 辞任する | 支配人は[辞任する]ことにしました。
+zh | 辞职 | 经理决定[辞职]。
+id | mengundurkan diri | Manajer itu memutuskan untuk [mundur].
+vi | từ chức | Người quản lý đã quyết định [từ chức].
+
+@ es-deleb | mudarse | 장소
+ex | En abril vamos a [mudarnos].
+en | to move (house) | We're going to [move] in April.
+ko | 이사하다 | 4월에 [이사해요].
+ja | 引っ越す | 四月に[引っ越します]。
+zh | 迁居 | 我们四月要[搬家]。
+id | pindah rumah | Bulan April kami akan [pindah].
+vi | dọn nhà | Tháng Tư chúng mình sẽ [chuyển nhà].
+
+@ es-deleb | alquilar | 여행·교통
+ex | Queremos [alquilar] un coche.
+en | to rent | We want to [rent] a car.
+ko | 빌리다, 임차하다 | 차를 [빌리고] 싶어요.
+ja | 借りる | 車を[借りたい]です。
+zh | 租 | 我们想[租]辆车。
+id | menyewa | Kami ingin [menyewa] mobil.
+vi | thuê | Chúng mình muốn [thuê] xe.
+
+@ es-deleb | firmar | 회사·공부
+ex | Tiene que [firmar] aquí abajo.
+en | to sign | You have to [sign] down here.
+ko | 서명하다 | 여기 아래에 [서명해] 주세요.
+ja | 署名する | この下に[サインして]ください。
+zh | 签字 | 请在下面[签名]。
+id | menandatangani | Anda harus [tanda tangan] di bawah sini.
+vi | ký tên | Bạn phải [ký] ở dưới đây.
+
+@ es-deleb | cancelar | 일상·약속
+ex | Tuve que [cancelar] el viaje.
+en | to cancel | I had to [cancel] the trip.
+ko | 취소하다 | 여행을 [취소해야] 했어요.
+ja | 取り消す | 旅行を[キャンセル]するしかありませんでした。
+zh | 取消 | 我只好[取消]旅行。
+id | membatalkan | Saya terpaksa [membatalkan] perjalanan.
+vi | hủy bỏ | Mình đành phải [hủy] chuyến đi.
+
+@ es-deleb | aplazar | 시간·약속
+ex | ¿Podemos [aplazar] la cena?
+en | to postpone | Can we [postpone] the dinner?
+ko | 미루다, 연기하다 | 저녁 약속을 [미뤄도] 될까요?
+ja | 延期する | 食事を[延期できます]か。
+zh | 推迟 | 晚饭能[改期]吗？
+id | menunda | Bisa kita [tunda] makan malamnya?
+vi | hoãn lại | Mình [hoãn] bữa tối được không?
+
+@ es-deleb | confirmar | 일상·약속
+ex | Llamo para [confirmar] la reserva.
+en | to confirm | I'm calling to [confirm] the booking.
+ko | 확인하다, 확정하다 | 예약 [확인하려고] 전화했어요.
+ja | 確認する | 予約の[確認]でお電話しました。
+zh | 确认 | 我打电话来[确认]预订。
+id | mengonfirmasi | Saya menelepon untuk [konfirmasi] pesanan.
+vi | xác nhận | Mình gọi để [xác nhận] đặt chỗ.
+
+@ es-deleb | advertir | 일상·약속
+ex | Te quiero [advertir] de una cosa.
+en | to warn | I want to [warn] you about something.
+ko | 경고하다, 미리 알려 주다 | 한 가지 [미리 말해] 둘게요.
+ja | 注意する、忠告する | 一つ[忠告して]おきます。
+zh | 提醒，警告 | 我想[提醒]你一件事。
+id | memperingatkan | Saya mau [mengingatkan] satu hal.
+vi | cảnh báo | Mình muốn [báo trước] bạn một điều.
+
+@ es-deleb | evitar | 감정·생각
+ex | Sal antes para [evitar] el atasco.
+en | to avoid | Leave early to [avoid] the traffic.
+ko | 피하다 | 길 막히는 걸 [피하려면] 일찍 나가세요.
+ja | 避ける | 渋滞を[避ける]ために早く出てください。
+zh | 避开 | 早点出门[避开]堵车。
+id | menghindari | Berangkat awal untuk [menghindari] macet.
+vi | tránh | Đi sớm để [tránh] kẹt xe.
+
+@ es-deleb | proponer | 감정·생각
+ex | Quiero [proponer] otra fecha.
+en | to propose, to suggest | I'd like to [propose] another date.
+ko | 제안하다 | 다른 날짜를 [제안하고] 싶어요.
+ja | 提案する | 別の日を[提案したい]です。
+zh | 提议 | 我想[提议]换个日期。
+id | mengusulkan | Saya ingin [mengusulkan] tanggal lain.
+vi | đề nghị | Mình muốn [đề xuất] ngày khác.
+
+@ es-deleb | convencer | 감정·생각
+ex | No me pudo [convencer].
+en | to convince | He couldn't [convince] me.
+ko | 설득하다 | 그는 저를 [설득하지] 못했어요.
+ja | 説得する | 彼は私を[説得でき]ませんでした。
+zh | 说服 | 他没能[说服]我。
+id | meyakinkan | Dia tidak bisa [meyakinkan] saya.
+vi | thuyết phục | Anh ấy không [thuyết phục] được mình.

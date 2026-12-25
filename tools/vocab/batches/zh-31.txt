@@ -1,0 +1,224 @@
+@ zh | 失望 | 감정·생각
+ex | 这个结果让人很[失望]。
+en | disappointed | The result is [disappointing].
+ko | 실망하다 | 이 결과는 정말 [실망스러워요].
+ja | がっかりする | この結果には[がっかりし]ました。
+es | decepcionado | El resultado es muy [decepcionante].
+id | kecewa | Hasil ini membuat [kecewa].
+vi | thất vọng | Kết quả này làm người ta [thất vọng].
+
+@ zh | 伤心 | 감정·생각
+ex | 别[伤心]了，还有机会。
+en | heartbroken, hurt | Don't be [upset], there's another chance.
+ko | 마음 아파하다 | 너무 [마음 아파하지] 마요. 기회는 또 있어요.
+ja | 悲しむ | [悲しま]ないで、まだチャンスはあります。
+es | dolido, disgustado | No estés [dolido], habrá otra ocasión.
+id | patah hati, sedih | Jangan [sedih], masih ada kesempatan.
+vi | đau lòng | Đừng [đau lòng], vẫn còn cơ hội.
+
+@ zh | 安静 | 일상·약속
+ex | 请大家[安静]一下。
+en | quiet | Everyone, please be [quiet].
+ko | 조용하다 | 다들 잠깐 [조용히] 해 주세요.
+ja | 静か | 皆さん、[静かに]してください。
+es | en silencio | Guarden [silencio], por favor.
+id | tenang, hening | Mohon [tenang] semuanya.
+vi | yên lặng | Mọi người [yên lặng] một chút.
+
+@ zh | 后天 | 시간·약속
+ex | 我们[后天]考试。
+en | the day after tomorrow | Our exam is [the day after tomorrow].
+ko | 모레 | [모레] 시험을 봐요.
+ja | 明後日 | [明後日]は試験です。
+es | pasado mañana | El examen es [pasado mañana].
+id | lusa | [Lusa] kami ujian.
+vi | ngày kia | [Ngày kia] chúng mình thi.
+
+@ zh | 前天 | 시간·약속
+ex | 我[前天]刚回来。
+en | the day before yesterday | I got back [the day before yesterday].
+ko | 그저께 | [그저께] 막 돌아왔어요.
+ja | 一昨日 | [一昨日]帰ってきたばかりです。
+es | anteayer | Volví [anteayer].
+id | kemarin dulu | Saya baru pulang [kemarin dulu].
+vi | hôm kia | Mình mới về [hôm kia].
+
+@ zh | 每天 | 시간·약속
+ex | 他[每天]都去健身房。
+en | every day | He goes to the gym [every day].
+ko | 매일 | 그는 [매일] 헬스장에 가요.
+ja | 毎日 | 彼は[毎日]ジムに行きます。
+es | cada día | Va al gimnasio [cada día].
+id | setiap hari | Dia ke gym [setiap hari].
+vi | mỗi ngày | [Ngày nào] anh ấy cũng đi tập gym.
+
+@ zh | 刚刚 | 시간·약속
+ex | 会议[刚刚]结束。
+en | only just | The meeting [just] ended.
+ko | 막, 갓 | 회의가 [막] 끝났어요.
+ja | たった今 | 会議は[たった今]終わりました。
+es | acabar de | La reunión [acaba de] terminar.
+id | baru saja | Rapat [baru saja] selesai.
+vi | vừa mới | Họp [vừa mới] xong.
+
+@ zh | 最近 | 시간·약속
+ex | 你[最近]过得怎么样？
+en | recently, lately | How have you been [lately]?
+ko | 요즘, 최근 | [요즘] 어떻게 지내요?
+ja | 最近 | [最近]どうですか。
+es | últimamente | ¿Qué tal te va [últimamente]?
+id | akhir-akhir ini | Bagaimana kabarmu [akhir-akhir ini]?
+vi | gần đây, dạo này | [Dạo này] bạn thế nào?
+
+@ zh | 平时 | 시간·약속
+ex | 你[平时]几点睡？
+en | usually, normally | What time do you [usually] go to bed?
+ko | 평소 | [평소]에 몇 시에 자요?
+ja | 普段 | [普段]は何時に寝ますか。
+es | normalmente | ¿A qué hora te acuestas [normalmente]?
+id | biasanya | [Biasanya] kamu tidur jam berapa?
+vi | bình thường | [Bình thường] bạn ngủ lúc mấy giờ?
+
+@ zh | 偶尔 | 시간·약속
+ex | 我[偶尔]也自己做面包。
+en | occasionally | I [occasionally] bake my own bread.
+ko | 이따금 | [이따금] 직접 빵을 만들기도 해요.
+ja | たまに | [たまに]自分でパンを焼きます。
+es | de vez en cuando | [De vez en cuando] hago pan yo mismo.
+id | sesekali | [Sesekali] saya membuat roti sendiri.
+vi | đôi khi | [Đôi khi] mình cũng tự làm bánh mì.
+
+@ zh | 加班 | 회사·공부
+ex | 今晚我又要[加班]。
+en | to work overtime | I have to [work late] again tonight.
+ko | 야근하다 | 오늘 밤도 [야근해야] 해요.
+ja | 残業する | 今夜もまた[残業]です。
+es | hacer horas extra | Esta noche me toca [hacer horas extra].
+id | lembur | Malam ini saya harus [lembur] lagi.
+vi | tăng ca | Tối nay mình lại phải [tăng ca].
+
+@ zh | 下班 | 회사·공부
+ex | 你几点[下班]？
+en | to get off work | What time do you [get off work]?
+ko | 퇴근하다 | 몇 시에 [퇴근해요]?
+ja | 退勤する | 何時に[退勤し]ますか。
+es | salir del trabajo | ¿A qué hora [sales del trabajo]?
+id | pulang kerja | Jam berapa kamu [pulang kerja]?
+vi | tan làm | Mấy giờ bạn [tan làm]?
+
+@ zh | 请客 | 일상·약속
+ex | 今天我[请客]！
+en | to treat someone | It's [my treat] today!
+ko | 한턱내다 | 오늘은 제가 [한턱낼게요]!
+ja | おごる | 今日は私の[おごり]です！
+es | convidar | ¡Hoy [invito yo]!
+id | mentraktir makan | Hari ini saya yang [traktir]!
+vi | đãi, khao | Hôm nay mình [khao]!
+
+@ zh | 聚会 | 일상·약속
+ex | 周末同学们有个[聚会]。
+en | get-together | My classmates have a [get-together] this weekend.
+ko | 모임 | 주말에 동창 [모임]이 있어요.
+ja | 集まり | 週末に同級生の[集まり]があります。
+es | reunión de amigos | El finde hay una [quedada] de clase.
+id | kumpul-kumpul | Akhir pekan ada [kumpul-kumpul] teman sekelas.
+vi | buổi tụ họp | Cuối tuần lớp mình có buổi [tụ họp].
+
+@ zh | 约会 | 일상·약속
+ex | 他今晚有个[约会]。
+en | date | He has a [date] tonight.
+ko | 데이트, 약속 | 그는 오늘 밤 [데이트]가 있어요.
+ja | デート | 彼は今夜[デート]があります。
+es | cita | Esta noche tiene una [cita].
+id | kencan | Dia ada [kencan] malam ini.
+vi | hẹn, buổi hẹn hò | Tối nay anh ấy có [hẹn].
+
+@ zh | 逛街 | 취미·일
+ex | 我们下午去[逛街]吧。
+en | to go window-shopping | Let's go [shopping around] this afternoon.
+ko | 시내 구경을 하다 | 오후에 [쇼핑하러 돌아다녀요].
+ja | 街をぶらつく | 午後は[街をぶらぶらし]ましょう。
+es | ir de tiendas | Vamos a [ir de tiendas] esta tarde.
+id | jalan-jalan belanja | Sore nanti kita [jalan-jalan belanja] yuk.
+vi | đi dạo phố | Chiều nay mình đi [dạo phố] nhé.
+
+@ zh | 看病 | 건강
+ex | 我下午请假去[看病]。
+en | to see a doctor | I'm leaving this afternoon to [see a doctor].
+ko | 진료를 받다 | 오후에 휴가 내고 [진료받으러] 가요.
+ja | 診察を受ける | 午後は休んで[病院にかかり]ます。
+es | ir al médico | Pediré la tarde para [ir al médico].
+id | berobat | Sore ini saya izin [berobat].
+vi | đi khám bệnh | Chiều mình xin nghỉ đi [khám bệnh].
+
+@ zh | 散步 | 취미·일
+ex | 晚饭后我们去[散步]。
+en | to take a walk | We [go for a walk] after dinner.
+ko | 산책하다 | 저녁 먹고 [산책해요].
+ja | 散歩する | 夕食の後、[散歩し]ます。
+es | dar un paseo | Después de cenar vamos a [dar un paseo].
+id | jalan santai | Habis makan malam kami [jalan santai].
+vi | tản bộ | Ăn tối xong chúng mình đi [dạo].
+
+@ zh | 做梦 | 일상·약속
+ex | 昨晚我[做梦]见到了奶奶。
+en | to dream | I [dreamed] I saw Grandma last night.
+ko | 꿈을 꾸다 | 어젯밤 [꿈에서] 할머니를 봤어요.
+ja | 夢を見る | ゆうべ[夢で]祖母に会いました。
+es | soñar | Anoche [soñé] que veía a mi abuela.
+id | bermimpi | Semalam saya [mimpi] bertemu Nenek.
+vi | nằm mơ | Tối qua mình [nằm mơ] thấy bà.
+
+@ zh | 打招呼 | 사람
+ex | 他笑着跟我[打招呼]。
+en | to greet | He [said hello] with a smile.
+ko | 인사하다 | 그가 웃으며 [인사했어요].
+ja | あいさつする | 彼は笑顔で[あいさつして]くれました。
+es | saludar | Me [saludó] sonriendo.
+id | menyapa | Dia [menyapa] saya sambil tersenyum.
+vi | chào hỏi | Anh ấy cười và [chào] mình.
+
+@ zh | 拥抱 | 사람
+ex | 见面时她们[拥抱]了一下。
+en | to hug | They [hugged] when they met.
+ko | 포옹하다, 껴안다 | 만나자마자 둘은 [껴안았어요].
+ja | 抱き合う | 会うと二人は[ハグし]ました。
+es | abrazar | Al verse, se [abrazaron].
+id | berpelukan | Saat bertemu mereka [berpelukan].
+vi | ôm | Gặp nhau, hai người [ôm] một cái.
+
+@ zh | 恭喜 | 자주 쓰는 표현
+ex | [恭喜]你找到工作了！
+en | congratulations | [Congratulations] on your new job!
+ko | 축하하다 | 취직을 [축하해요]!
+ja | おめでとう | 就職[おめでとうございます]！
+es | enhorabuena | ¡[Enhorabuena] por el trabajo!
+id | selamat (atas) | [Selamat], sudah dapat kerja!
+vi | chúc mừng | [Chúc mừng] bạn có việc làm!
+
+@ zh | 辛苦 | 자주 쓰는 표현
+ex | 大家[辛苦]了！
+en | hard work, toil | Thanks for your [hard work], everyone!
+ko | 수고하다 | 다들 [수고했어요]!
+ja | ご苦労, 大変 | 皆さん、[お疲れさま]でした！
+es | esforzado, penoso | ¡Gracias por el [esfuerzo] a todos!
+id | jerih payah | Terima kasih atas [kerja kerasnya] semua!
+vi | vất vả | Mọi người [vất vả] rồi!
+
+@ zh | 不好意思 | 자주 쓰는 표현
+ex | [不好意思]，请让一下。
+en | excuse me | [Excuse me], could I get past?
+ko | 실례합니다 | [실례합니다], 좀 지나갈게요.
+ja | すみません | [すみません]、ちょっと通してください。
+es | disculpe | [Disculpe], ¿me deja pasar?
+id | permisi | [Permisi], numpang lewat.
+vi | ngại quá, cho phép | [Xin phép], cho mình đi nhờ.
+
+@ zh | 随便 | 자주 쓰는 표현
+ex | 吃什么都行，[随便]。
+en | whatever, as you like | Anything's fine, [whatever you like].
+ko | 아무거나, 마음대로 | 뭐든 좋아요. [아무거나요].
+ja | 何でもいい | 何でもいいよ、[お任せ]します。
+es | lo que sea | Me da igual, [lo que quieras].
+id | terserah | Makan apa saja boleh, [terserah].
+vi | tùy, sao cũng được | Ăn gì cũng được, [tùy] bạn.
