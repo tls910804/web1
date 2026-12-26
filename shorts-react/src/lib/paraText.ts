@@ -12,11 +12,11 @@ export const plain = (line: string) => segs(line).map((s) => s.t).join('');
 export const mark = (line: string, n: number) => segs(line).find((s) => s.n === n)?.t ?? '';
 
 /** 띄어 쓰지 않는 언어를 낱말로 (못 나누는 옛 브라우저는 통째로) */
-const cut = (t: string, lang: string) =>
+export const cut = (t: string, lang: string) =>
   ('Segmenter' in Intl ? Array.from(new Intl.Segmenter(lang, { granularity: 'word' }).segment(t), (x) => x.segment) : [t]);
 
 /** 문장을 카드 조각으로 나누고 표현 자리(key)를 찾아요. 문장부호는 옆 낱말에 붙여요 */
-function chunks(line: string, lang: string): { words: string[]; key: number[] } {
+export function chunks(line: string, lang: string): { words: string[]; key: number[] } {
   const words: string[] = [], key: number[] = [];
   if (!NO_SPACE[lang]) {
     const before = line.indexOf('[0 ');

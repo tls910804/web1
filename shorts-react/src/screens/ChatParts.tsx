@@ -5,7 +5,9 @@ import { setAudioMode } from '../lib/audio';
 import { aiTranslate, type Fix, type Word } from '../lib/callAi';
 import { sfx } from '../lib/sfx';
 import { sentCard, wordCard } from '../lib/chat';
-import { lang as langOf } from '../lib/text';
+import { NO_SPACE } from '../constants';
+import { cut } from '../lib/paraText';
+import { lang as langOf, langTag } from '../lib/text';
 import { useActions } from '../lib/useActions';
 import { useUi } from '../ui';
 import { hush, micMsg, Recognition, type SpeechRec } from './Call';
@@ -35,7 +37,7 @@ export function Words({ words, lang, sent = false, title = true }: { words?: Wor
       {title && <small>{sent ? tt('이렇게도 말할 수 있어요') : tt('핵심 단어')}</small>}
       {words.map((w) => { const kind = sent ? 's' : 'w', card = sent ? sentCard(w.w, w.m, lang) : wordCard(w, lang), on = !!findSaved(kind, card); return (
         <div key={w.w} className="ct-xw">
-          <p><b lang={lang}>{w.w}</b> {w.m}</p>
+          <p><b lang={langTag(lang)}>{w.w}</b> {w.m}</p>
           <button aria-label={`${w.w} ${tt('듣기')}`} onClick={() => speak(w.w, lang)}><Icon name="speak" /></button>
           <button className={on ? 'on' : ''} aria-pressed={on} aria-label={`${w.w} ${tt('저장')}`} onClick={() => toggleSave(kind, card)}><Icon name="mark" /></button>
         </div>
@@ -44,40 +46,44 @@ export function Words({ words, lang, sent = false, title = true }: { words?: Wor
   );
 }
 
-// AI 말의 단어를 하나씩 누를 수 있게 나눠요 (영어 낱말만 버튼, 띄어쓰기·문장부호는 그대로)
-export function Tappable({ text, on, onWord }: { text: string; on?: string; onWord: (w: string) => void }) {
-  return <>{text.split(/([A-Za-z][A-Za-z'’-]*)/).map((p, j) => (j % 2 ? <button key={j} className={`tw${p === on ? ' on' : ''}`} onClick={(e) => { e.stopPropagation(); onWord(p); }}>{p}</button> : p))}</>;
+// AI 말의 단어를 하나씩 누를 수 있게 나눠요 (낱말만 버튼, 띄어쓰기·문장부호는 그대로). 띄어 쓰지 않는 일본어·중국어는 브라우저가 낱말을 나눠요
+const isWord = (p: string, lang: string) => (lang === 'en' ? /^[A-Za-z]/ : /^\p{L}/u).test(p);
+const parts = (text: string, lang: string) => (NO_SPACE[lang] ? cut(text, lang) : text.split(lang === 'en' ? /([A-Za-z][A-Za-z'’-]*)/ : /(\p{L}[\p{L}\p{M}'’-]*)/u));
+export function Tappable({ text, lang, on, onWord }: { text: string; lang: string; on?: string; onWord: (w: string) => void }) {
+  return <>{parts(text, lang).map((p, j) => (isWord(p, lang) ? <button key={j} className={`tw${p === on ? ' on' : ''}`} onClick={(e) => { e.stopPropagation(); onWord(p); }}>{p}</button> : p))}</>;
 }
 
 // 누른 단어의 문장 속 뜻: 번역 기능에 문장과 같이 한 번만 묻고 기억해요
 const meant = new Map<string, Promise<Word | null>>();
-const meanOf = (w: string, ctx: string) => {
-  const k = w.toLowerCase().replace(/[’']s$/, ''), key = `${k}\n${ctx}`;
-  if (!meant.has(key)) meant.set(key, aiTranslate(k, 'en', undefined, ctx).then((r) => (r ? r.words.find((x) => x.w.toLowerCase() === k) ?? { w: k, m: r.text } : (meant.delete(key), null))));
+const meanOf = (w: string, ctx: string, lang: string) => {
+  const k = lang === 'en' ? w.toLowerCase().replace(/[’']s$/, '') : w.toLowerCase(), key = `${lang}\n${k}\n${ctx}`;
+  if (!meant.has(key)) meant.set(key, aiTranslate(k, lang, undefined, ctx).then((r) => (r ? r.words.find((x) => x.w.toLowerCase() === k) ?? { w: k, m: r.text } : (meant.delete(key), null))));
   return meant.get(key)!;
 };
-export function WordPeek({ w, ctx }: { w: string; ctx: string }) {
+export function WordPeek({ w, ctx, lang }: { w: string; ctx: string; lang: string }) {
   const [r, setR] = useState<Word | null | 'wait'>('wait');
-  useEffect(() => { let on = true; setR('wait'); meanOf(w, ctx).then((x) => on && setR(x)); return () => { on = false; }; }, [w, ctx]);
+  useEffect(() => { let on = true; setR('wait'); meanOf(w, ctx, lang).then((x) => on && setR(x)); return () => { on = false; }; }, [w, ctx, lang]);
   return (
     <div className="ct-peek" role="status">
-      {r === 'wait' ? <Dots /> : r ? <Words words={[r]} lang="en" title={false} /> : <p>{tt('지금은 번역을 못 불러왔어요. 잠시 뒤에 다시 해 주세요')}</p>}
+      {r === 'wait' ? <Dots /> : r ? <Words words={[r]} lang={lang} title={false} /> : <p>{tt('지금은 번역을 못 불러왔어요. 잠시 뒤에 다시 해 주세요')}</p>}
     </div>
   );
 }
 
 // 바뀐 단어만 굵게
-const Changed = ({ text, words }: { text: string; words: string[] }) => {
+const Changed = ({ text, words, lang }: { text: string; words: string[]; lang: string }) => {
   const ws = words.filter((w) => text.includes(w)).sort((a, b) => b.length - a.length);
   if (!ws.length) return <>{text}</>;
   // whole words only: "an" must not mark the "an" inside "want"
-  const re = new RegExp(`(?<![\\w'])(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w'])`);
+  // (한국어·일본어·중국어는 조사가 붙거나 띄어 쓰지 않아서 안 따져요)
+  const edge = lang === 'en' ? "[\\w']" : ['es', 'id', 'vi'].includes(lang) ? "[\\p{L}\\p{M}\\p{N}']" : '[^\\s\\S]';
+  const re = new RegExp(`(?<!${edge})(${ws.map((w) => w.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')).join('|')})(?!${edge})`, 'u');
   return <>{text.split(re).map((p, i) => (ws.includes(p) ? <u key={i}>{p}</u> : p))}</>;
 };
-const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, ''); // 띄어쓰기·문장 부호만 다르면 같은 말로 봐요
+const plain = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]/gu, ''); // 띄어쓰기·문장 부호만 다르면 같은 말로 봐요
 export const FixWait = () => <div className="ct-card fix"><b className="ct-xhd"><Icon name="pencil" />{tt('첨삭하는 중…')}</b><Dots /></div>;
 /** 첨삭 카드. f: AI 첨삭(없으면 못 불러온 것), b: 보여 줄 문장(첨삭 또는 예시 답), good: 대본 답과 비슷했는지 */
-export function FixCard({ said, f, b, good, onClose }: { said: string; f?: Fix; b: { en: string; tr: string } | null; good?: boolean; onClose: () => void }) {
+export function FixCard({ said, lang, f, b, good, onClose }: { said: string; lang: string; f?: Fix; b: { en: string; tr: string } | null; good?: boolean; onClose: () => void }) {
   const same = !!b && plain(b.en) === plain(said);
   return (
 
@@ -85,13 +91,13 @@ export function FixCard({ said, f, b, good, onClose }: { said: string; f?: Fix; 
         <b className="ct-xhd"><Icon name="pencil" />{tt('첨삭')}<button aria-label={tt('첨삭 닫기')} onClick={onClose}><Icon name="up" /></button></b>
         {f?.heard && f.meant && <p className="heard"><Icon name="ear" />{tt('"{a}"가 "{b}"처럼 들렸어요. 또렷하게 한 번 더 말해 봐요.', { a: f.meant, b: f.heard })}</p>}
         {b && !same
-          ? <div className="ct-xtip"><small>{f ? tt('이렇게 쓰면 더 자연스러워요') : tt('답 예시')}</small><p lang="en"><Changed text={b.en} words={f?.changed ?? []} /></p><p className="why">{f?.why || b.tr}</p></div>
+          ? <div className="ct-xtip"><small>{f ? tt('이렇게 쓰면 더 자연스러워요') : tt('답 예시')}</small><p lang={langTag(lang)}><Changed text={b.en} words={f?.changed ?? []} lang={lang} /></p><p className="why">{f?.why || b.tr}</p></div>
           : (f || good) ? <div className="ct-xtip"><small>{tt('좋았어요')}</small><p className="why">{f?.good || f?.why || tt('뜻이 잘 통했어요!')}</p></div> : null}
         {!f && <p className="why">{tt('지금은 첨삭을 못 불러왔어요. 잠시 뒤에 다시 눌러 주세요')}</p>}
-        {b && <div className="ct-acts"><Hear text={b.en} lang="en" /><SaveSentence text={b.en} mean={b.tr} lang="en" /></div>}
-        {same && <Words words={f?.alts} lang="en" sent />}
+        {b && <div className="ct-acts"><Hear text={b.en} lang={lang} /><SaveSentence text={b.en} mean={b.tr} lang={lang} /></div>}
+        {same && <Words words={f?.alts} lang={lang} sent />}
         {f?.grammar && <div className="ct-words"><small>{tt('문법')}</small><p className="why">{f.grammar}</p></div>}
-        <Words words={f?.words} lang="en" />
+        <Words words={f?.words} lang={lang} />
       </div>
   );
 }
@@ -114,7 +120,7 @@ export function useMic(code: string, onText: (t: string) => void) {
     hush(); setAudioMode('play-and-record');
     const r = new Recognition();
     r.lang = code === 'en' ? 'en-US' : langOf(code).voice; r.interimResults = true; r.continuous = true;
-    r.onresult = (e) => { const t = Array.from(e.results).map((x) => x[0].transcript).join(' '); heardRef.current = t; setHeard(t); };
+    r.onresult = (e) => { const t = Array.from(e.results).map((x) => x[0].transcript).join(NO_SPACE[code] ? '' : ' '); heardRef.current = t; setHeard(t); };
     r.onend = () => setListening(false);
     r.onerror = (e) => {
       setListening(false);

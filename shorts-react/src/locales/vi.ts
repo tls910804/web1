@@ -1250,4 +1250,12 @@ export const vi: Record<string, string> = {
   "조건에 맞는 문단이 없어요": "Không có đoạn văn phù hợp",
   "문장 탭의 필터에서 난이도를 바꿔 보세요.": "Hãy đổi độ khó trong bộ lọc ở tab Câu.",
   "문장 탭으로 가기": "Đến tab Câu",
+  "{l}로 써 보세요": "Hãy viết bằng {l}",
+  "{l}로 직접 써드려요": "Chúng tôi viết sang {l} cho bạn",
+  "내 언어로 써도 *{l}로 바꿔* 줘요": "Viết bằng tiếng của bạn, *đổi sang {l}*",
+  "여럿이 함께 {l}로": "Cùng nhau nói {l}",
+  "*최대 6명*이 함께 {l}로 얘기해요": "*Tối đa 6 người* nói {l} cùng nhau",
+  "방에는 {l}만 보낼 수 있어요": "Ở đây chỉ gửi được {l}",
+  "{l}로만 보내요. 내 언어로 쓰면 {l}로 바꿔 드려요": "Chỉ gửi bằng {l}. Viết bằng tiếng của bạn, chúng tôi sẽ đổi sang {l}",
+  "{l}로 이렇게 보내시겠어요?": "Gửi bằng {l} như thế này nhé?",
 };

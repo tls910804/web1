@@ -1183,4 +1183,12 @@ export const id: Record<string, string> = {
   "조건에 맞는 문단이 없어요": "Tidak ada paragraf yang cocok",
   "문장 탭의 필터에서 난이도를 바꿔 보세요.": "Coba ganti tingkat di filter pada tab Kalimat.",
   "문장 탭으로 가기": "Buka Kalimat",
+  "{l}로 써 보세요": "Tulis dalam {l}",
+  "{l}로 직접 써드려요": "Kami tuliskan dalam {l}",
+  "내 언어로 써도 *{l}로 바꿔* 줘요": "Tulis dalam bahasamu, *diubah ke {l}*",
+  "여럿이 함께 {l}로": "Ngobrol bareng dalam {l}",
+  "*최대 6명*이 함께 {l}로 얘기해요": "*Hingga 6 orang* ngobrol {l}",
+  "방에는 {l}만 보낼 수 있어요": "Di sini hanya bisa mengirim {l}",
+  "{l}로만 보내요. 내 언어로 쓰면 {l}로 바꿔 드려요": "Hanya {l}. Tulis dalam bahasamu, kami ubah ke {l}",
+  "{l}로 이렇게 보내시겠어요?": "Kirim dalam {l} seperti ini?",
 };
