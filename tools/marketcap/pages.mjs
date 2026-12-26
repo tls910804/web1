@@ -1,4 +1,4 @@
-// 검색엔진용 정적 페이지: 시총 상위 회사마다 6개 언어 HTML + 언어별 TOP 100 순위 + sitemap.xml
+// 검색엔진용 정적 페이지: 시총 상위 회사마다 6개 언어 HTML + 언어별 TOP 100 순위 + 한국 회사(한·영) + 환율 + 회사 비교 + sitemap.xml
 // 사이트 배포(pages.yml)가 하루 한 번 최신 data.json으로 돌려요. 커밋은 하지 않고 배포 결과물(_site)에만 넣어요.
 //   node tools/marketcap/pages.mjs <data.json> <출력 폴더(…/marketcap)> [회사 수, 기본 1000]
 import fs from 'node:fs';
@@ -24,6 +24,35 @@ const MORE = {
   top: ['세계 1위 {0} 시총의 {1}% 크기예요.', 'That is {1}% of the size of the world #1, {0}.', '世界1位の{0}の{1}%の規模です。', '相当于全球第一名{0}市值的{1}%。', 'Equivale al {1}% de la número 1 mundial, {0}.', 'Setara {1}% dari peringkat 1 dunia, {0}.'],
   riv: ['{0} 업종에서 크기가 비슷한 회사', '{0} companies of similar size', '{0}セクターで規模が近い企業', '{0}行业中规模相近的公司', 'Empresas de tamaño similar en {0}', 'Perusahaan {0} dengan ukuran serupa'],
   x: ['이 회사의 {0}배', '{0}× this company', 'この企業の{0}倍', '是该公司的{0}倍', '{0}× esta empresa', '{0}× perusahaan ini'],
+  h1p: ['{0} 주가와 시가총액', '{0} stock price and market cap', '{0}の株価と時価総額', '{0}股价与市值', 'Acciones y capitalización de {0}', 'Harga saham dan kapitalisasi pasar {0}'],
+  pr: ['주가는 {0}.', 'Share price: {0}.', '株価は{0}。', '股价：{0}。', 'Precio de la acción: {0}.', 'Harga saham: {0}.'],
+  mk: ['상장한 시장', 'Listed on', '', '', '', ''],
+  ls: ['{0}부터', 'since {0}', '', '', '', ''],  // 코스닥에서 코스피로 옮긴 회사는 옮긴 날이에요
+  wk: ['주요 사업', '', '', '', '', ''],
+  wkS: ['한국거래소에 등록된 내용이에요.', '', '', '', '', ''],
+  nearK: ['한국에서 크기가 비슷한 회사', 'Korean companies of similar size', '', '', '', ''],
+  vsN: ['다른 회사와 비교', 'Compare', '他社と比較', '与其他公司对比', 'Comparar', 'Bandingkan'],
+  vsHT: ['회사 비교: 누가 더 클까? 시가총액 비교 모음 – {0} 기준', 'Company Comparisons by Market Cap: Who Is Bigger? ({0})', '企業比較：どちらが大きい？時価総額で比較（{0}時点）', '公司对比：谁更大？市值对比合集（截至{0}）', 'Comparar empresas por capitalización: ¿cuál es más grande? ({0})', 'Perbandingan Perusahaan: Mana yang Lebih Besar? ({0})'],
+  vsHD: ['많이 비교하는 회사 {0}쌍의 시가총액과 수익률을 나란히 놓았어요. {1} 기준.', 'Market cap and returns side by side for {0} popular pairs of companies. As of {1}.', 'よく比較される{0}組の企業の時価総額とリターンを並べて比較。{1}時点。', '{0}组热门公司的市值与回报并排对比。截至{1}。', 'Capitalización y rentabilidad de {0} parejas de empresas, lado a lado. Datos del {1}.', 'Kapitalisasi pasar dan imbal hasil {0} pasang perusahaan, berdampingan. Per {1}.'],
+  vsT: ['{0} vs {1} 시가총액 비교 – 누가 더 클까?', '{0} vs {1}: Market Cap Comparison', '{0} vs {1} 時価総額を比較 – どちらが大きい？', '{0} vs {1} 市值对比 – 谁更大？', '{0} vs {1}: comparación de capitalización', '{0} vs {1}: Perbandingan Kapitalisasi Pasar'],
+  vsL: ['{0} 시가총액은 {2}, {1} 시가총액은 {3}. {0} 크기는 {1}의 {4}배예요. {5} 기준.', '{0} has a market cap of {2}; {1} has {3}. {0} is {4}× the size of {1}. As of {5}.', '時価総額は{0}が{2}、{1}が{3}。{0}は{1}の{4}倍の規模です。{5}時点。', '{0}市值为{2}，{1}市值为{3}。{0}的规模是{1}的{4}倍。截至{5}。', '{0} vale {2} en bolsa y {1}, {3}. {0} equivale a {4} veces {1}. Datos del {5}.', 'Kapitalisasi pasar {0} {2}, sedangkan {1} {3}. {0} setara {4}× {1}. Per {5}.'],
+  vsU: ['{0} 시가총액이 {1}% 늘면 {2} 크기를 따라잡아요.', '{0} would need to grow {1}% to match {2}.', '{0}の時価総額が{1}%増えると{2}に並びます。', '{0}市值需再增长{1}%才能追上{2}。', '{0} tendría que crecer un {1}% para igualar a {2}.', '{0} perlu naik {1}% untuk menyamai {2}.'],
+  vsR: ['최근 1년 수익률은 {0} 쪽이 더 높아요.', '{0} has the higher 1-year return.', '直近1年のリターンは{0}のほうが高くなっています。', '近一年回报更高的是{0}。', '{0} tiene mayor rentabilidad a 1 año.', 'Imbal hasil 1 tahun {0} lebih tinggi.'],
+  vsR5: ['최근 5년 수익률은 {0} 쪽이 더 높아요.', '{0} has the higher 5-year return.', '直近5年のリターンは{0}のほうが高くなっています。', '近五年回报更高的是{0}。', '{0} tiene mayor rentabilidad a 5 años.', 'Imbal hasil 5 tahun {0} lebih tinggi.'],
+  vsM: ['다른 비교 보기', 'More comparisons', 'ほかの比較', '更多对比', 'Más comparaciones', 'Perbandingan lain'],
+  fxHT: ['오늘의 환율 – 나라별 환율 {0}개 ({1} 기준)', "Today's Exchange Rates – {0} Currencies ({1})", '今日の為替レート – {0}通貨の一覧（{1}時点）', '今日汇率 – {0}种货币汇率表（{1}）', 'Tipos de cambio de hoy – {0} divisas ({1})', 'Kurs Hari Ini – {0} Mata Uang ({1})'],
+  fxHD: ['{0} 기준으로 본 나라별 환율이에요. {1}. {2} 기준.', 'Exchange rates in {0}. {1}. As of {2}.', '{0}で見た各国の為替レート。{1}。{2}時点。', '以{0}计价的各国汇率。{1}。截至{2}。', 'Tipos de cambio en {0}. {1}. Datos del {2}.', 'Kurs dalam {0}. {1}. Per {2}.'],
+  fxT: ['{0} 환율 ({1}/{2}) – {3}', '{0} to {4} ({1}/{2}) – {3}', '{0} 為替レート（{1}/{2}）– {3}', '{0}汇率（{1}/{2}）– {3}', '{0} a {4} ({1}/{2}) – {3}', 'Kurs {0} ke {4} ({1}/{2}) – {3}'],
+  fxO: ['{0} 환율', '{0} exchange rate', '{0}の為替レート', '{0}汇率', '{0}: tipo de cambio', 'Kurs {0}'],
+  fxD: ['오늘 {0} 환율: {1}. 금액별 환산표와 최근 한 달 차트까지. {2} 기준.', '{0} today: {1}. Conversion table and one-month chart. As of {2}.', '今日の{0}：{1}。金額別の換算表と直近1か月のチャート。{2}時点。', '今日{0}：{1}。附金额换算表和近一个月走势图。截至{2}。', '{0} hoy: {1}. Tabla de conversión y gráfico de un mes. Datos del {2}.', '{0} hari ini: {1}. Tabel konversi dan grafik satu bulan. Per {2}.'],
+  fxTb: ['금액별 환산표', 'Conversion table', '金額別の換算表', '金额换算表', 'Tabla de conversión', 'Tabel konversi'],
+  fxG: ['최근 한 달 환율', 'Last month', '直近1か月のレート', '近一个月走势', 'Último mes', 'Sebulan terakhir'],
+  fxDay: ['하루 변화', '1-day change', '前日比', '日涨跌', 'Cambio en 1 día', 'Perubahan 1 hari'],
+  fxMo: ['한 달 변화', '1-month change', '1か月の変化', '近一个月变化', 'Cambio en 1 mes', 'Perubahan 1 bulan'],
+  fxHi: ['한 달 최고', '1-month high', '1か月の最高', '近一个月最高', 'Máximo del mes', 'Tertinggi sebulan'],
+  fxLo: ['한 달 최저', '1-month low', '1か月の最低', '近一个月最低', 'Mínimo del mes', 'Terendah sebulan'],
+  fxM: ['다른 나라 환율', 'Other currencies', 'ほかの通貨', '其他货币', 'Otras divisas', 'Mata uang lain'],
+  fxGo: ['환율 계산기 열기', 'Open the converter', '為替計算を開く', '打开汇率换算', 'Abrir el conversor', 'Buka kalkulator kurs'],
   coT: ['{0} ({1}) 시가총액·시세 – 코인 {2}위', '{0} ({1}) Price & Market Cap – Crypto #{2}', '{0}（{1}）時価総額・価格 – 暗号資産{2}位', '{0}（{1}）市值与价格 – 加密货币第{2}名', '{0} ({1}): precio y capitalización – cripto n.º {2}', 'Harga & Kapitalisasi Pasar {0} ({1}) – Kripto #{2}'],
   coD: ['{0} 시가총액은 {1}, 가격은 {2}(으)로 코인 순위 {3}위예요. {4} 기준.', '{0} is priced at {2} with a market cap of {1}, ranked #{3} among cryptocurrencies. As of {4}.', '{0}の時価総額は{1}、価格は{2}で、暗号資産ランキング{3}位です。{4}時点。', '{0}市值为{1}，价格为{2}，在加密货币中排名第{3}。截至{4}。', '{0} cotiza a {2} con una capitalización de {1}, n.º {3} entre las criptomonedas. Datos del {4}.', 'Harga {0} {2} dengan kapitalisasi pasar {1}, peringkat #{3} di antara kripto. Per {4}.'],
   coS: ['한눈에 보기', 'At a glance', 'ひと目でわかる', '一览', 'De un vistazo', 'Sekilas'],
@@ -37,6 +66,13 @@ const MORE = {
 const d = JSON.parse(fs.readFileSync(DATA, 'utf8'));
 const rows = d.rows.slice(0, +N);
 if (rows.length < 100) throw new Error('data too small: ' + rows.length);
+// 한국 회사는 1000위 밖이어도 한국어·영어 페이지를 만들어요 (비슷한 페이지가 너무 많아지지 않게 두 언어만). KRD: 한국거래소에 등록된 이름·사업
+const KRD = JSON.parse(fs.readFileSync(path.join(here, 'kr.json'), 'utf8'));
+const KR = d.rows.filter(r => /\.K[SQ]$/.test(r.symbol));
+for (const r of KR) if (!/^9/.test(r.symbol)) r.country ||= 'South Korea';  // 9로 시작하는 건 외국 회사예요
+const inTop = new Set(rows), extra = KR.filter(r => !inTop.has(r) && KRD[r.symbol]), isExtra = new Set(extra), KOEN = ['ko', 'en'];
+const langsOf = r => inTop.has(r) ? LANGS : isExtra.has(r) ? KOEN : [];
+const has = (r, L) => langsOf(r).includes(L);
 const rank = Object.fromEntries(d.rows.map((r, i) => [r.symbol, i + 1]));  // 전체 11,000곳 기준 세계 순위
 // 나라별(본사)·업종별 묶음: 10곳 이상인 것만 페이지로. 국가·업종은 extra.py가 큰 회사부터 조금씩 채워요
 const MIN = 10, TOPN = 100;
@@ -63,7 +99,7 @@ const ctryOf = new Set(COUNTRIES.map(c => c[0])), secOf = new Set(SECTORS.map(c 
 
 function ctx(L) {
   const C = CFG[L], T = { ...I18N.en, ...I18N[L] }, li = ['ko', 'en', 'ja', 'zh', 'es', 'id'].indexOf(L), loc = C.loc;
-  const P = { ...PAGE[L], ...Object.fromEntries(Object.entries(MORE).map(([k, v]) => [k, v[li]])) };
+  const P = { ...PAGE[L], ...Object.fromEntries(Object.entries(MORE).map(([k, v]) => [k, v[li]])), fxH: T['lk.fx'], vsH: T['lk.vs'] };
   const names = { ...COMMON_NAMES, ...C.names };
   const cur = fx[C.cur] ? C.cur : 'USD', rate = fx[cur];
   const num = (v, k = 0) => v.toLocaleString(loc, { maximumFractionDigits: k });
@@ -106,13 +142,15 @@ dd small{display:block;font-weight:400;font-size:12.5px;color:var(--sub)}.logo i
 h2{font-size:17px;margin:0 0 10px}ol{list-style:none;margin:0;padding:0}ol li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}ol li:first-child{border-top:0}
 ol .n{width:34px;color:var(--sub);font-variant-numeric:tabular-nums;font-size:13.5px}ol .c{flex:1;min-width:0}ol .c a{color:var(--ink);font-weight:700}ol .c small{display:block;color:var(--sub);font-size:12.5px}ol .v{font-weight:700;font-variant-numeric:tabular-nums;text-align:right}ol li.me{background:#e6f3ff;border-radius:12px;padding-left:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}.chip{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:999px;background:var(--ground);color:var(--ink);font-weight:600;font-size:14px;margin:12px 8px 0 0}.chips .chip{margin:0}.chip small{color:var(--sub);font-weight:500}.chip:hover{text-decoration:none;background:#e6f3ff}
-.langs{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}footer{color:var(--sub);font-size:12.5px;text-align:center;margin-top:8px}`;
+.langs{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}footer{color:var(--sub);font-size:12.5px;text-align:center;margin-top:8px}
+.vs{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.vs th,.vs td{padding:10px 6px;border-top:1px solid var(--line);text-align:right;font-weight:600}.vs thead th,.vs thead td{border-top:0}.vs th:first-child,.vs td:first-child{text-align:left;padding-left:0;font-weight:500;color:var(--sub)}.vs td:last-child,.vs th:last-child{padding-right:0}.two{display:grid;gap:8px 32px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.bars p{display:flex;justify-content:space-between;gap:12px;margin:0 0 6px}.bars i{display:block;height:20px;border-radius:6px;background:var(--blue)}.bars div+div{margin-top:16px}.bars div+div i{background:#ff9f43}`;
 
 const logo = r => `<span class="logo" aria-hidden="true">${esc(r.name[0])}<img src="https://financialmodelingprep.com/image-stock/${encodeURIComponent(r.symbol)}.png" alt="" loading="lazy" onerror="this.remove()"></span>`;
 const LN = { ko: '한국어', en: 'English', ja: '日本語', zh: '中文', es: 'Español', id: 'Bahasa Indonesia' };
 
-function page({ L, title, desc, url, alt, body, ld, home }) {
-  const alts = LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${alt(l)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${alt('en') === SITE + 'en/' ? SITE : alt('en')}">`;  // 첫 화면은 기기 언어로 열리는 /marketcap/ 이 기본
+function page({ L, title, desc, url, alt, body, ld, home, langs = LANGS }) {
+  const alts = langs.map(l => `<link rel="alternate" hreflang="${l}" href="${alt(l)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${alt('en') === SITE + 'en/' ? SITE : alt('en')}">`;  // 첫 화면은 기기 언어로 열리는 /marketcap/ 이 기본
   return `<!DOCTYPE html>
 <html lang="${L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WYN0FDSYCH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-WYN0FDSYCH")</script>
@@ -126,7 +164,7 @@ function page({ L, title, desc, url, alt, body, ld, home }) {
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body><main><header class="top"><a class="home" href="${home}?lang=${L}"><img class="bm" src="/marketcap/logo-96.png" srcset="/marketcap/logo-192.png 2x" width="28" height="28" alt="">${esc(PAGE[L].home)}</a><span>${esc(I18N[L].title)}</span></header>
 ${body}
-<footer><nav class="langs" aria-label="Language">${LANGS.map(l => `<a href="${alt(l)}" hreflang="${l}" lang="${l}">${LN[l]}</a>`).join('')}</nav></footer>
+<footer><nav class="langs" aria-label="Language">${langs.map(l => `<a href="${alt(l)}" hreflang="${l}" lang="${l}">${LN[l]}</a>`).join('')}</nav></footer>
 </main></body></html>
 `;
 }
@@ -143,61 +181,65 @@ function company(x, r, i) {
   const { L, T, P, num, cap, nm, nat, sec, wr, date } = x;
   const n = nm(r), s = r.symbol, k = i + 1, url = `${SITE}${L}/${slug(r)}/`;
   const g1 = r.g1 ? 1 / r.g1 - 1 : null, asof = date(upd);
-  const title = f(P.title, n, s, num(k)), desc = f(P.desc, n, s, cap(r.cap_usd), num(k), asof);
-  const near = rows.slice(Math.max(0, i - 3), i + 4);
+  const price = r.price == null ? null : L === 'ko' && r.currency === 'KRW' ? num(r.price) + '원' : `${r.price.toLocaleString(x.loc)} ${r.currency || ''}`.trim();
+  const title = f(P.title, n, s, num(k)), desc = f(P.desc, n, s, cap(r.cap_usd), num(k), asof) + (price ? (L === 'ja' || L === 'zh' ? '' : ' ') + f(P.pr, price) : '');
+  const ex = isExtra.has(r), pool = ex ? KR.filter(o => has(o, L)) : rows, at = pool.indexOf(r), near = pool.slice(Math.max(0, at - 3), at + 4), kd = KRD[s];
   const cc = CODE[r.country]?.toLowerCase(), ctry = byCtry.get(cc), sk = r.sector && secSlug(r.sector), peers = bySec.get(sk), si = peers?.indexOf(r) ?? -1;
   const g5 = r.g5 ? 1 / r.g5 - 1 : null, top = rows[0], share = r.cap_usd / top.cap_usd * 100;
   const list = [
     [T['d.rank'], wr(k)], [T['d.cap'], cap(r.cap_usd)],
-    [T['d.price'], r.price != null ? `${r.price.toLocaleString(x.loc)} ${esc(r.currency || '')}` : null],
+    [T['d.price'], price && esc(price)],
     [P.y1, g1 != null ? pc(x, g1 * 100) : null], [P.y5, g5 != null ? pc(x, g5 * 100) : null],
     [T['i.sector'], r.sector ? esc(sec(r.sector)) : null], [T['i.hq'], r.country ? esc(nat(r.country)) : null],
     [T['i.next'], r.earn && r.earn * 1000 > upd ? date(new Date(r.earn * 1000)) : null],
     [P.div, r.div ? num(r.div, 2) + '%' : null],
+    [P.mk, P.mk && kd ? (kd.m === '유가' ? (L === 'ko' ? '코스피' : 'KOSPI') : kd.m.startsWith('코스닥') ? (L === 'ko' ? '코스닥' : 'KOSDAQ') : esc(kd.m)) + ` <small>${esc(f(P.ls, date(new Date(kd.d))))}</small>` : null],
   ];
+  const work = L === 'ko' && kd?.w.length > 1 ? `<section class="card"><h2>${esc(P.wk)}</h2><p style="margin:0">${esc(kd.w)}</p><p style="margin:6px 0 0;font-size:12.5px;color:var(--sub)">${esc(P.wkS)}</p></section>` : '';
+  const vs = VS.filter(v => v.langs.includes(L) && (v.a === r || v.b === r));
   const big = story(P.size, [
     ctry && f(P.inC, nat(r.country).replace(/^\S+ /, ''), num(ctry.indexOf(r) + 1)),
     si >= 0 && f(P.inS, sec(r.sector), num(si + 1)),
-    i > 0 && gap(x, rows[i - 1], r, k, nm(rows[i - 1])),
+    i > 0 && gap(x, d.rows[i - 1], r, k, nm(d.rows[i - 1])),
     i > 0 && f(P.top, nm(top), num(share, share < 1 ? 2 : 1)),
   ]);
-  // 같은 업종에서 바로 위아래 회사 (1000위 안만 링크가 있어요)
-  const rivals = si >= 0 ? peers.slice(Math.max(0, si - 3), si + 4).filter(o => o !== r && rank[o.symbol] <= rows.length) : [];
+  // 같은 업종에서 바로 위아래 회사 (페이지가 있는 회사만)
+  const rivals = si >= 0 ? peers.slice(Math.max(0, si - 3), si + 4).filter(o => o !== r && has(o, L)) : [];
   const riv = rivals.length ? `<section class="card"><h2>${esc(f(P.riv, sec(r.sector)))}</h2><ol>${rivals.map(o => `<li><span class="n">${num(rank[o.symbol])}</span><span class="c"><a href="../${slug(o)}/">${esc(nm(o))}</a><small>${esc(f(P.x, num(o.cap_usd / r.cap_usd, 2)))}</small></span><span class="v">${cap(o.cap_usd)}</span></li>`).join('')}</ol></section>` : '';
   const body = `<nav class="bc"><a href="../">${esc(P.list)}</a> › ${esc(n)}</nav>
-<article class="card"><div class="hd">${logo(r)}<div><h1>${esc(f(P.h1, n))}</h1><p>${esc(r.name)} · ${esc(s)}</p></div></div>
+<article class="card"><div class="hd">${logo(r)}<div><h1>${esc(f(P.h1p, n))}</h1><p>${esc(r.name)} · ${esc(s)}</p></div></div>
 <p class="lead">${esc(desc)}</p></article>
 <section class="card">${facts(list)}
 <a class="go" href="../../?c=${encodeURIComponent(s)}&amp;lang=${L}">${esc(P.live)}</a>
 ${[ctryOf.has(CODE[r.country]?.toLowerCase()) && `<a class="chip" href="../country/${CODE[r.country].toLowerCase()}/">${esc(f(P.cH, nat(r.country).replace(/^\S+ /, '')))}</a>`, r.sector && secOf.has(secSlug(r.sector)) && `<a class="chip" href="../sector/${secSlug(r.sector)}/">${esc(f(P.sH, sec(r.sector)))}</a>`].filter(Boolean).join('')}</section>
-${big}${graph(r.spark, P.g30)}${riv}
-<section class="card"><h2>${esc(P.near)}</h2><ol>${near.map(o => { const j = rank[o.symbol]; return `<li${o === r ? ' class="me" aria-current="page"' : ''}><span class="n">${num(j)}</span><span class="c">${o === r ? `<b>${esc(nm(o))}</b>` : `<a href="../${slug(o)}/">${esc(nm(o))}</a>`}<small>${esc(o.symbol)}</small></span><span class="v">${cap(o.cap_usd)}</span></li>`; }).join('')}</ol></section>
+${work}${big}${graph(r.spark, P.g30)}${vs.length ? `<section class="card"><h2>${esc(P.vsN)}</h2><p class="chips">${vs.map(v => vsChip(x, v, '../')).join('')}</p></section>` : ''}${riv}
+<section class="card"><h2>${esc(ex ? P.nearK : P.near)}</h2><ol>${near.map(o => { const j = rank[o.symbol]; return `<li${o === r ? ' class="me" aria-current="page"' : ''}><span class="n">${num(j)}</span><span class="c">${o === r ? `<b>${esc(nm(o))}</b>` : `<a href="../${slug(o)}/">${esc(nm(o))}</a>`}<small>${esc(o.symbol)}</small></span><span class="v">${cap(o.cap_usd)}</span></li>`; }).join('')}</ol></section>
 <footer>${esc(f(P.asof, asof))}</footer>`;
   const ld = [
     { '@context': 'https://schema.org', '@type': 'Corporation', name: n, legalName: r.name, tickerSymbol: s, url, ...(r.country && { address: { '@type': 'PostalAddress', addressCountry: CODE[r.country] || r.country } }) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: P.list, item: `${SITE}${L}/` }, { '@type': 'ListItem', position: 2, name: n, item: url }] },
   ];
-  return page({ L, title, desc, url, alt: l => `${SITE}${l}/${slug(r)}/`, body, ld, home: '../../' });
+  return page({ L, title, desc, url, alt: l => `${SITE}${l}/${slug(r)}/`, body, ld, home: '../../', langs: langsOf(r) });
 }
 
-// 나라·업종 순위: 1000위 안 회사는 회사 페이지로, 밖이면 앱 상세로
-function listPage(x, { rel, list, h1, title, desc }) {
-  const { L, P, num, cap, nm, nat, date } = x, url = `${SITE}${L}/${rel}/`, asof = date(upd), top = list.slice(0, TOPN);
-  const href = r => rank[r.symbol] <= rows.length ? `../../${slug(r)}/` : `../../../?c=${encodeURIComponent(r.symbol)}&amp;lang=${L}`;
+// 나라·업종 순위: 페이지가 있는 회사는 회사 페이지로, 없으면 앱 상세로
+function listPage(x, { rel, list, h1, title, desc, topn = TOPN }) {
+  const { L, P, num, cap, nm, nat, date } = x, url = `${SITE}${L}/${rel}/`, asof = date(upd), top = list.slice(0, topn);
+  const href = r => has(r, L) ? `../../${slug(r)}/` : `../../../?c=${encodeURIComponent(r.symbol)}&amp;lang=${L}`;
   const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › ${esc(h1)}</nav>
 <article class="card"><h1 style="margin:0 0 6px;font-size:24px">${esc(h1)}</h1><p style="margin:0;color:var(--sub)">${esc(desc)}</p></article>
 <section class="card"><ol>${top.map((r, i) => `<li><span class="n">${num(i + 1)}</span><span class="c"><a href="${href(r)}">${esc(nm(r))}</a><small>${esc(r.symbol)} · ${esc(x.wr(rank[r.symbol]))}</small></span><span class="v">${cap(r.cap_usd)}</span></li>`).join('')}</ol></section>
 <footer>${esc(f(P.asof, asof))}</footer>`;
-  const ld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: top.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: nm(r), ...(rank[r.symbol] <= rows.length && { url: `${SITE}${L}/${slug(r)}/` }) })) },
+  const ld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: top.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: nm(r), ...(has(r, L) && { url: `${SITE}${L}/${slug(r)}/` }) })) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: P.list, item: `${SITE}${L}/` }, { '@type': 'ListItem', position: 2, name: h1, item: url }] }];
-  return page({ L, title: f(title, Math.min(TOPN, list.length), asof), desc, url, alt: l => `${SITE}${l}/${rel}/`, body, ld, home: '../../../' });
+  return page({ L, title: f(title, Math.min(topn, list.length), asof), desc, url, alt: l => `${SITE}${l}/${rel}/`, body, ld, home: '../../../' });
 }
 const top3 = (x, list) => list.slice(0, 3).map(x.nm);
 function countryPage(x, [code, list]) {
   const n = x.nat(list[0].country).replace(/^\S+ /, ''), asof = x.date(upd), P = x.P;
-  return listPage(x, { rel: `country/${code}`, list, h1: f(P.cH, n), title: f(P.cT, n, '{0}', '{1}'), desc: f(P.cD, n, ...top3(x, list), asof) });
+  return listPage(x, { rel: `country/${code}`, list, topn: code === 'kr' ? list.length : TOPN, h1: f(P.cH, n), title: f(P.cT, n, '{0}', '{1}'), desc: f(P.cD, n, ...top3(x, list), asof) });
 }
 function sectorPage(x, [code, list]) {
   const n = x.sec(list[0].sector), asof = x.date(upd), P = x.P;
@@ -255,12 +297,93 @@ ${peers.length ? `<section class="card"><h2>${esc(f(P.coK, T['c.c.' + cats[0]]))
   return page({ L, title, desc, url, alt: l => `${SITE}${l}/crypto/${coinPage.get(a)}/`, body, ld, home: '../../../' });
 }
 
+// 회사 둘 비교: 사람들이 자주 견주는 것만 손으로 골랐어요. 큰 회사가 앞에 와요
+const bySym = new Map(d.rows.map(r => [r.symbol, r]));
+const VS = `AAPL-MSFT AAPL-NVDA AAPL-GOOGL AAPL-005930.KS MSFT-GOOGL MSFT-NVDA NVDA-AMD NVDA-AVGO NVDA-TSM NVDA-005930.KS AMZN-WMT AMZN-GOOGL AMZN-BABA META-GOOGL META-0700.HK
+TSLA-7203.T TSLA-002594.SZ TSLA-005380.KS TSLA-SPCX SPCX-ANT TSM-005930.KS TSM-INTC TSM-ASML 005930.KS-000660.KS 005930.KS-INTC 005930.KS-6758.T 000660.KS-MU 005380.KS-7203.T 005380.KS-000270.KS
+035420.KS-035720.KS 373220.KS-300750.SZ 207940.KS-068270.KS 012450.KS-LMT 352820.KS-259960.KS 066570.KS-005930.KS 105560.KS-055550.KS KO-PEP MCD-SBUX NKE-ADS.DE V-MA JPM-BAC DIS-NFLX COST-WMT
+LLY-NVO BABA-0700.HK INTC-AMD AIR.PA-BA XOM-2222.SR ORCL-CRM MC.PA-RMS.PA 6758.T-7974.T`.split(/\s+/).map(p => {
+  const [a, b] = p.match(/^(.+?)-(.+)$/).slice(1).map(s => bySym.get(s)).sort((m, n) => (n?.cap_usd || 0) - (m?.cap_usd || 0));
+  if (!a || !b) { console.warn('::warning::비교 페이지에서 빠진 회사:', p); return null; }
+  // 주소는 큰 순서가 바뀌어도 그대로여야 해서 적어 둔 순서로 만들어요
+  const [s1, s2] = p.match(/^(.+?)-(.+)$/).slice(1).map(s => slug(bySym.get(s)));
+  return { a, b, k: `${s1}-vs-${s2}`, langs: LANGS.filter(l => has(a, l) && has(b, l)) };
+}).filter(v => v?.langs.length);
+const vsChip = (x, v, up) => `<a class="chip" href="${up}vs/${v.k}/">${esc(x.nm(v.a))} vs ${esc(x.nm(v.b))}</a>`;
+const crumb = (...l) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: l.map(([name, item], j) => ({ '@type': 'ListItem', position: j + 1, name, item })) });
+const head = (h1, desc) => `<article class="card"><h1 style="margin:0 0 6px;font-size:24px;line-height:1.3">${esc(h1)}</h1><p style="margin:0;color:var(--sub)">${esc(desc)}</p></article>`;
+function vsPage(x, v) {
+  const { L, T, P, num, cap, nm, nat, sec, wr, date } = x, { a, b } = v, A = nm(a), B = nm(b), asof = date(upd), url = `${SITE}${L}/vs/${v.k}/`;
+  const q = a.cap_usd / b.cap_usd, title = f(P.vsT, A, B), desc = f(P.vsL, A, B, cap(a.cap_usd), cap(b.cap_usd), num(q, q < 1.01 ? 3 : q < 10 ? 2 : 0), asof);
+  const g = (r, k) => r[k] ? (1 / r[k] - 1) * 100 : null, best = k => { const [m, n] = [g(a, k), g(b, k)]; return m == null || n == null || m === n ? null : m > n ? A : B; };
+  const px = r => r.price == null ? null : `${r.price.toLocaleString(x.loc)} ${esc(r.currency || '')}`;
+  const line = (h, fn) => { const m = fn(a), n = fn(b); return m || n ? `<tr><th scope="row">${esc(h)}</th><td>${m || '-'}</td><td>${n || '-'}</td></tr>` : ''; };
+  const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › <a href="../">${esc(P.vsH)}</a> › ${esc(A)} vs ${esc(B)}</nav>
+${head(`${A} vs ${B}`, desc)}
+<section class="card"><div class="bars">${[[a, A], [b, B]].map(([r, n]) => `<div><p><b>${esc(n)}</b><span>${cap(r.cap_usd)}</span></p><i style="width:${Math.max(.6, r.cap_usd / a.cap_usd * 100).toFixed(1)}%"></i></div>`).join('')}</div></section>
+<section class="card"><table class="vs"><thead><tr><td></td>${[[a, A], [b, B]].map(([r, n]) => `<th scope="col"><a href="../../${slug(r)}/">${esc(n)}</a></th>`).join('')}</tr></thead><tbody>${[
+    line(T['d.rank'], r => esc(wr(rank[r.symbol]))), line(T['d.cap'], r => cap(r.cap_usd)), line(T['d.price'], px), line(P.y1, r => pc(x, g(r, 'g1'))), line(P.y5, r => pc(x, g(r, 'g5'))),
+    line(T['i.sector'], r => r.sector && esc(sec(r.sector))), line(T['i.hq'], r => r.country && esc(nat(r.country)))].join('')}</tbody></table>
+<a class="go" href="../../../?lang=${L}">${esc(P.all)}</a></section>
+${story(P.coS, [q > 1.0001 && f(P.vsU, B, num((q - 1) * 100, q < 1.1 ? 2 : 0), A), best('g1') && f(P.vsR, best('g1')), best('g5') && f(P.vsR5, best('g5'))])}
+<section class="card"><h2>${esc(P.vsM)}</h2><p class="chips">${VS.filter(o => o !== v && o.langs.includes(L) && [o.a, o.b].some(r => r === a || r === b)).concat(VS.filter(o => o !== v && o.langs.includes(L) && ![o.a, o.b].some(r => r === a || r === b))).slice(0, 8).map(o => vsChip(x, o, '../../')).join('')}</p></section>
+<footer>${esc(f(P.asof, asof))}</footer>`;
+  return page({ L, title, desc, url, alt: l => `${SITE}${l}/vs/${v.k}/`, body, ld: crumb([P.list, `${SITE}${L}/`], [P.vsH, `${SITE}${L}/vs/`], [`${A} vs ${B}`, url]), home: '../../../', langs: v.langs });
+}
+function vsHub(x) {
+  const { L, P, num, cap, nm, date } = x, asof = date(upd), l = VS.filter(v => v.langs.includes(L)), url = `${SITE}${L}/vs/`, desc = f(P.vsHD, num(l.length), asof);
+  const body = `<nav class="bc"><a href="../">${esc(P.list)}</a> › ${esc(P.vsH)}</nav>
+${head(P.vsH, desc)}
+<section class="card"><ol>${l.map(v => `<li><span class="c"><a href="${v.k}/">${esc(nm(v.a))} vs ${esc(nm(v.b))}</a><small>${cap(v.a.cap_usd)} · ${cap(v.b.cap_usd)}</small></span></li>`).join('')}</ol></section>
+<footer>${esc(f(P.asof, asof))}</footer>`;
+  return page({ L, title: f(P.vsHT, asof), desc, url, alt: l => `${SITE}${l}/vs/`, body, ld: crumb([P.list, `${SITE}${L}/`], [P.vsH, url]), home: '../../' });
+}
+
+// 환율: d.fx는 1달러에 얼마인지라서 두 값을 나누면 어떤 돈끼리도 나와요 (앱의 fx.js와 같은 계산)
+const FXC = Object.keys(d.fx || {}).filter(c => d.fx[c].p > 0);
+const FXFIX = { ko: { TWD: '대만 달러', ILS: '이스라엘 셰켈', JPY: '일본 엔화', CNY: '중국 위안화', VND: '베트남 동' } };
+function fxOf(x, a) {
+  const { L, C, num } = x, home = fx[C.cur] ? C.cur : 'USD', b = a === home ? (a === 'USD' ? 'EUR' : 'USD') : home, p = d.fx[a], q = d.fx[b];
+  const dn = new Intl.DisplayNames(x.loc, { type: 'currency' }), name = c => FXFIX[L]?.[c] || dn.of(c), up = s => s[0].toUpperCase() + s.slice(1);
+  const val = v => v < 1 ? v.toLocaleString(x.loc, { maximumSignificantDigits: 4 }) : num(v, v < 10 ? 4 : v < 1e4 ? 2 : 0);
+  const money = (v, c) => L === 'ko' && c === 'KRW' ? val(v) + '원' : L === 'ja' && c === 'JPY' ? val(v) + '円' : L === 'zh' && c === 'CNY' ? val(v) + '元' : L === 'id' && c === 'IDR' ? 'Rp' + val(v) : `${val(v)} ${c}`;
+  const rate = q.p / p.p, unit = (r, to) => to === 'KRW' ? (r < 10 ? 100 : 1) : [1, 100, 1000, 10000].find(u => r * u >= (to === 'JPY' ? .5 : .05)) || 10000;
+  const h = p.c && q.c ? p.c.map((v, i) => q.c[i] / v) : null, u = unit(rate, b), lo = h && Math.min(...h), hi = h && Math.max(...h);
+  return { a, b, rate, u, name, up, money, now: `${num(u)} ${a} = ${money(rate * u, b)}`, day: ((1 + (q.d || 0) / 100) / (1 + (p.d || 0) / 100) - 1) * 100, mo: h && (h.at(-1) / h[0] - 1) * 100, h, lo, hi, back: unit(1 / rate, a) };
+}
+const fxFlag = c => String.fromCodePoint(...[...c.slice(0, 2)].map(v => 127397 + v.charCodeAt(0)));
+function fxPage(x, a) {
+  const { L, T, P, num, date } = x, m = fxOf(x, a), { b, name, money, u } = m, asof = date(upd), url = `${SITE}${L}/fx/${a.toLowerCase()}/`, h1 = m.up(f(P.fxO, name(a)));
+  const title = f(P.fxT, m.up(name(a)), a, b, m.now, name(b)), desc = f(P.fxD, L === 'ko' ? name(a) : h1, m.now, asof);
+  const tb = (from, to, r, k) => `<table class="vs"><thead><tr><th scope="col">${from}</th><th scope="col">${to}</th></tr></thead><tbody>${[1, 5, 10, 50, 100, 500, 1000, 10000].map(v => `<tr><td>${num(v * k)} ${from}</td><td>${esc(money(v * k * r, to))}</td></tr>`).join('')}</tbody></table>`;
+  const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › <a href="../">${esc(P.fxH)}</a> › ${esc(name(a))}</nav>
+<article class="card"><div class="hd"><span class="logo" aria-hidden="true" style="font-size:26px">${fxFlag(a)}</span><div><h1>${esc(h1)}</h1><p>${a} / ${b}</p></div></div><p class="lead" style="font-size:22px;font-weight:800">${esc(m.now)}</p><p style="margin:4px 0 0;color:var(--sub)">${esc(desc)}</p></article>
+<section class="card">${facts([[P.fxDay, pc(x, m.day, 2)], [P.fxMo, m.mo == null ? null : pc(x, m.mo, 2)], [P.fxHi, m.hi && esc(money(m.hi * u, b))], [P.fxLo, m.lo && esc(money(m.lo * u, b))]])}
+<a class="go" href="../../../?lang=${L}#fx">${esc(P.fxGo)}</a></section>
+${m.h && m.hi > m.lo ? graph(m.h.map(v => (v - m.lo) / (m.hi - m.lo) * 99), P.fxG) : ''}
+<section class="card"><h2>${esc(P.fxTb)}</h2><div class="two">${tb(a, b, m.rate, u)}${tb(b, a, 1 / m.rate, m.back)}</div></section>
+<section class="card"><h2>${esc(P.fxM)}</h2><p class="chips">${FXC.filter(c => c !== a).map(c => `<a class="chip" href="../${c.toLowerCase()}/">${fxFlag(c)} ${esc(name(c))}</a>`).join('')}</p></section>
+<footer>${esc(T['fx.n'])} ${esc(f(P.asof, asof).split(' · ')[0])}</footer>`;
+  const ld = [{ '@context': 'https://schema.org', '@type': 'ExchangeRateSpecification', currency: a, currentExchangeRate: { '@type': 'UnitPriceSpecification', price: +m.rate.toPrecision(6), priceCurrency: b } }, crumb([P.list, `${SITE}${L}/`], [P.fxH, `${SITE}${L}/fx/`], [h1, url])];
+  return page({ L, title, desc, url, alt: l => `${SITE}${l}/fx/${a.toLowerCase()}/`, body, ld, home: '../../../' });
+}
+function fxHub(x) {
+  const { L, P, num, date } = x, asof = date(upd), url = `${SITE}${L}/fx/`, home = fx[x.C.cur] ? x.C.cur : 'USD', l = FXC.filter(c => c !== home).map(c => fxOf(x, c));
+  const desc = f(P.fxHD, l[0].name(home), l.slice(0, 3).map(m => m.now).join(', '), asof);
+  const body = `<nav class="bc"><a href="../">${esc(P.list)}</a> › ${esc(P.fxH)}</nav>
+${head(P.fxH, desc)}
+<section class="card"><ol>${l.map(m => `<li><span class="n" aria-hidden="true" style="font-size:20px">${fxFlag(m.a)}</span><span class="c"><a href="${m.a.toLowerCase()}/">${esc(m.name(m.a))}</a><small>${num(m.u)} ${m.a}</small></span><span class="v">${esc(m.money(m.rate * m.u, m.b))}<small style="display:block;font-weight:500">${pc(x, m.day, 2)}</small></span></li>`).join('')}</ol>
+<p class="chips"><a class="chip" href="${home.toLowerCase()}/">${fxFlag(home)} ${esc(l[0].name(home))}</a></p></section>
+<footer>${esc(x.T['fx.n'])} ${esc(f(P.asof, asof).split(' · ')[0])}</footer>`;
+  return page({ L, title: f(P.fxHT, num(l.length), asof), desc, url, alt: l => `${SITE}${l}/fx/`, body, ld: crumb([P.list, `${SITE}${L}/`], [P.fxH, url]), home: '../../' });
+}
+
 function ranking(x) {
   const { L, P, num, cap, nm, nat, date } = x, url = `${SITE}${L}/`, asof = date(upd), top = rows.slice(0, 100);
   const title = f(P.listT, asof), desc = f(P.listD, nm(top[0]), nm(top[1]), nm(top[2]), asof);
   const body = `<article class="card"><h1 style="margin:0 0 6px;font-size:24px">${esc(P.list)}</h1><p style="margin:0;color:var(--sub)">${esc(desc)}</p>
 <a class="go" href="../?lang=${L}">${esc(P.all)}</a></article>
-${ASSETS.length ? `<section class="card"><p class="chips">${ASSETS.map(([k]) => `<a class="chip" href="${k}/">${esc(P[(k === 'crypto' ? 'x' : 'e') + 'H'])}</a>`).join('')}</p></section>` : ''}
+<section class="card"><p class="chips">${ASSETS.map(([k]) => `<a class="chip" href="${k}/">${esc(P[(k === 'crypto' ? 'x' : 'e') + 'H'])}</a>`).join('')}${FXC.length ? `<a class="chip" href="fx/">${esc(P.fxH)}</a>` : ''}<a class="chip" href="vs/">${esc(P.vsH)}</a></p></section>
 ${COUNTRIES.length ? `<section class="card"><h2>${esc(P.byC)}</h2><p class="chips">${COUNTRIES.map(([c, v]) => `<a class="chip" href="country/${c}/">${esc(x.nat(v[0].country))} <small>${num(v.length)}</small></a>`).join('')}</p></section>` : ''}
 ${SECTORS.length ? `<section class="card"><h2>${esc(P.byS)}</h2><p class="chips">${SECTORS.map(([c, v]) => `<a class="chip" href="sector/${c}/">${esc(x.sec(v[0].sector))} <small>${num(v.length)}</small></a>`).join('')}</p></section>` : ''}
 <section class="card"><ol>${top.map((r, i) => `<li><span class="n">${num(i + 1)}</span><span class="c"><a href="${slug(r)}/">${esc(nm(r))}</a><small>${esc(r.symbol)} · ${esc(nat(r.country))}</small></span><span class="v">${cap(r.cap_usd)}</span></li>`).join('')}</ol></section>
@@ -271,7 +394,7 @@ ${SECTORS.length ? `<section class="card"><h2>${esc(P.byS)}</h2><p class="chips"
 
 // 같은 slug가 둘이면 뒤 회사가 앞 회사 페이지를 덮어써요 → 미리 막기
 const seen = new Map();
-for (const r of rows) { const k = slug(r); if (seen.has(k)) throw new Error(`slug clash ${k}: ${seen.get(k)} / ${r.symbol}`); seen.set(k, r.symbol); }
+for (const r of [...rows, ...extra]) { const k = slug(r); if (seen.has(k)) throw new Error(`slug clash ${k}: ${seen.get(k)} / ${r.symbol}`); seen.set(k, r.symbol); }
 
 let files = 0;
 const urls = [`<url><loc>${SITE}</loc></url>`]; // 앱 첫 화면도 검색에 알리기
@@ -280,17 +403,22 @@ for (const L of LANGS) {
   const write = (rel, html) => { const p = path.join(OUT, L, rel, 'index.html'); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, html); files++; };
   write('', ranking(x));
   rows.forEach((r, i) => write(slug(r), company(x, r, i)));
+  if (KOEN.includes(L)) for (const r of extra) write(slug(r), company(x, r, rank[r.symbol] - 1));
+  write('vs', vsHub(x)); for (const v of VS) if (v.langs.includes(L)) write(`vs/${v.k}`, vsPage(x, v));
+  if (FXC.length) { write('fx', fxHub(x)); for (const c of FXC) write(`fx/${c.toLowerCase()}`, fxPage(x, c)); }
   for (const g of COUNTRIES) write(`country/${g[0]}`, countryPage(x, g));
   for (const g of SECTORS) write(`sector/${g[0]}`, sectorPage(x, g));
   for (const g of ASSETS) write(g[0], assetPage(x, g));
   for (const [a, k] of coinPage) write(`crypto/${k}`, coinOne(x, a));
 }
-const sm = (u, alt) => `<url><loc>${u}</loc>${LANGS.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${alt(l)}"/>`).join('')}<lastmod>${upd.toISOString().slice(0, 10)}</lastmod></url>`;
+const sm = (u, alt, langs = LANGS) => `<url><loc>${u}</loc>${langs.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${alt(l)}"/>`).join('')}<lastmod>${upd.toISOString().slice(0, 10)}</lastmod></url>`;
 for (const L of LANGS) {
   urls.push(sm(`${SITE}${L}/`, l => `${SITE}${l}/`));
   for (const r of rows) urls.push(sm(`${SITE}${L}/${slug(r)}/`, l => `${SITE}${l}/${slug(r)}/`));
-  for (const rel of [...COUNTRIES.map(g => `country/${g[0]}`), ...SECTORS.map(g => `sector/${g[0]}`), ...ASSETS.map(g => g[0]), ...[...coinPage.values()].map(k => `crypto/${k}`)]) urls.push(sm(`${SITE}${L}/${rel}/`, l => `${SITE}${l}/${rel}/`));
+  if (KOEN.includes(L)) for (const r of extra) urls.push(sm(`${SITE}${L}/${slug(r)}/`, l => `${SITE}${l}/${slug(r)}/`, KOEN));
+  for (const v of VS) if (v.langs.includes(L)) urls.push(sm(`${SITE}${L}/vs/${v.k}/`, l => `${SITE}${l}/vs/${v.k}/`, v.langs));
+  for (const rel of ['vs', ...(FXC.length ? ['fx', ...FXC.map(c => `fx/${c.toLowerCase()}`)] : []), ...COUNTRIES.map(g => `country/${g[0]}`), ...SECTORS.map(g => `sector/${g[0]}`), ...ASSETS.map(g => g[0]), ...[...coinPage.values()].map(k => `crypto/${k}`)]) urls.push(sm(`${SITE}${L}/${rel}/`, l => `${SITE}${l}/${rel}/`));
 }
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
-if (files !== LANGS.length * (rows.length + 1 + COUNTRIES.length + SECTORS.length + ASSETS.length + coinPage.size)) throw new Error('missing pages');
+if (files !== urls.length - 1) throw new Error('missing pages');
 console.log(`${files} pages, ${urls.length} sitemap urls → ${OUT}`);

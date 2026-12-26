@@ -237,6 +237,8 @@ const API='https://marketcap-proto.ai-call-worker.workers.dev';
 const SEC=s=>D.sec?.[s]||esc(s);
 const kday=x=>new Date(x*1000).toLocaleDateString(L,{month:'short',day:'numeric',weekday:'short'});
 const dname=s=>by[s]?nm(by[s]):FXP(s)?esc(CN.of(FXP(s).a)):XA(s)?esc(cname(XA(s))):esc(MN(s)[0]);
+// 맨 아래 링크: 검색용 페이지를 내 언어로 (글은 index.html에 한국어로 적혀 있어요)
+{const P=PAGE[LANG],n=c=>new Intl.DisplayNames(L,{type:'region'}).of(c),l=[P.list,P.cH.replace('{0}',n('KR')),P.cH.replace('{0}',n('US')),P.xH,P.eH,t('lk.fx'),t('lk.vs')];[...links.children].forEach((a,i)=>{a.textContent=l[i];a.href=a.getAttribute('href').replace('ko/',LANG+'/')})}
 // 회사별 주소(?c=NVDA): 열면 주소·제목·검색 설명을 그 회사로, 닫으면 원래대로
 const SITE='https://langshorts.com/marketcap/';
 const meta=(sel,make)=>document.head.querySelector(sel)||document.head.appendChild(Object.assign(document.createElement(make[0]),make[1]));
@@ -248,7 +250,7 @@ function seo(s){
   meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t(FXP(s)?'fx.r':'d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
   // 상위 회사는 검색용 정적 페이지(/marketcap/<언어>/<slug>/)가 원본이에요. 1000위 근처는 매일 바뀌어 900위까지만
   const c=s?'?'+new URLSearchParams({c:s,lang:LANG}):'',ci=cx.findIndex(x=>x.symbol===s);
-  meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:ci>=0&&ci<150?`${SITE}${LANG}/crypto/${CSLUG(cx[ci])}/`:SITE+c;
+  meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900||r&&KR_NAMES[s]&&/ko|en/.test(LANG)?`${SITE}${LANG}/${SLUG(s,r.name)}/`:ci>=0&&ci<150?`${SITE}${LANG}/crypto/${CSLUG(cx[ci])}/`:SITE+c;
 }
 sheet.addEventListener('close',()=>{dSym=null;seo(null)});
 // 폰: 맨 위에서(또는 머리 부분을 잡고) 아래로 쓸어내리면 손가락을 따라 내려가며 닫혀요
