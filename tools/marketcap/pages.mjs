@@ -322,7 +322,7 @@ function vsPage(x, v) {
 ${head(`${A} vs ${B}`, desc)}
 <section class="card"><div class="bars">${[[a, A], [b, B]].map(([r, n]) => `<div><p><b>${esc(n)}</b><span>${cap(r.cap_usd)}</span></p><i style="width:${Math.max(.6, r.cap_usd / a.cap_usd * 100).toFixed(1)}%"></i></div>`).join('')}</div></section>
 <section class="card"><table class="vs"><thead><tr><td></td>${[[a, A], [b, B]].map(([r, n]) => `<th scope="col"><a href="../../${slug(r)}/">${esc(n)}</a></th>`).join('')}</tr></thead><tbody>${[
-    line(T['d.rank'], r => esc(wr(rank[r.symbol]))), line(T['d.cap'], r => cap(r.cap_usd)), line(T['d.price'], px), line(P.y1, r => pc(x, g(r, 'g1'))), line(P.y5, r => pc(x, g(r, 'g5'))),
+    line(T['d.rank'], r => esc(wr(rank[r.symbol]))), line(T['d.cap'], r => cap(r.cap_usd)), line(T['d.price'], px), line(P.y1, r => pc(x, g(r, 'g1'))), line(P.y5, r => pc(x, g(r, 'g5'))), line(P.div, r => r.div ? num(r.div, 2) + '%' : null),
     line(T['i.sector'], r => r.sector && esc(sec(r.sector))), line(T['i.hq'], r => r.country && esc(nat(r.country)))].join('')}</tbody></table>
 <a class="go" href="../../../?lang=${L}">${esc(P.all)}</a></section>
 ${story(P.coS, [q > 1.0001 && f(P.vsU, B, num((q - 1) * 100, q < 1.1 ? 2 : 0), A), best('g1') && f(P.vsR, best('g1')), best('g5') && f(P.vsR5, best('g5'))])}

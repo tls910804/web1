@@ -47,6 +47,17 @@ assert rebase(wk, dt.datetime(2026, 12, 25, 10), "week", week=True) == ("2026-12
 assert rebase(wk, dt.datetime(2026, 12, 28, 23), "week", week=True) == ("2026-12-28", {"A": 1, "B": 2})  # 다음 월요일 아침: 새로
 print("week ok")
 
+from extra import year_div
+DAY = 86400
+ch = lambda *ds: {"chart": {"result": [{"meta": {"regularMarketPrice": 183700}, "events": {"dividends": {str(t): {"date": t * DAY, "amount": a} for t, a in ds}}}]}}
+assert round(year_div(ch((1000, 370), (1091, 566), (1182, 372), (1273, 374), (1365, 4601)), 1450 * DAY) * 100, 2) == 3.22  # 삼성전자: 특별 배당은 한 번만
+assert year_div(ch((1000, 1837), (1363, 1837)), 1364 * DAY) == .01  # 1년에 한 번: 두 번 세지 않아요
+assert year_div(ch((1000, 1837)), 1370 * DAY) == .01  # 올해 배당이 며칠 늦음
+assert year_div(ch((1000, 1837), (1149, 1837), (1310, 1837)), 1377 * DAY) == .02  # 1년에 두 번(공상은행): 세 번 세지 않아요
+assert year_div(ch((1000, 1837)), 1500 * DAY) == 0  # 배당을 끊은 회사
+assert year_div({"chart": {"result": [{"meta": {"regularMarketPrice": 1}}]}}, 0) == 0
+print("dividend ok")
+
 from extra import ago
 Y = 365 * 86400
 assert ago([10, None, 20, 40], [0, Y * 2, Y * 4, Y * 5]) == {"g1": 0.5, "g5": 0.25}  # 1년 전 20, 5년 전 10, 지금 40
