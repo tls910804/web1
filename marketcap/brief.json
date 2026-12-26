@@ -1,0 +1,429 @@
+{
+ "at": 1798244493,
+ "ko": {
+  "h": "AI의 승자가 만드는 회사에서 막는 회사로 바뀌고 있어요",
+  "s": "미국 대표 지수는 최고가보다 5% 낮은 정도라 조용해 보여요. 그런데 속을 보면 반도체는 41% 내려왔고, 보안 회사는 거의 최고가예요. 둘 다 AI와 얽힌 일이에요.",
+  "b": {
+   "h": "최고가에서 얼마나 내려왔나",
+   "v": [
+    [
+     "보안 회사 9곳",
+     -4
+    ],
+    [
+     "S&P 500",
+     -5
+    ],
+    [
+     "반도체 회사 26곳",
+     -41
+    ],
+    [
+     "비트코인",
+     -49
+    ]
+   ]
+  },
+  "p": [
+   [
+    "겉과 속",
+    "지수가 조용하다고 시장이 조용한 건 아니에요",
+    "세계 1,000대 기업 중 358곳은 최고가보다 20% 넘게 떨어져 있어요. 애플, 비자, 마스터카드처럼 최고가에 가까운 큰 회사들이 버텨 줘서 지수에는 잘 안 보일 뿐이에요."
+   ],
+   [
+    "승자 교체",
+    "AI가 끝난 게 아니라, AI 안에서 승자가 갈렸어요",
+    "엔비디아는 최고가보다 42%, SK하이닉스는 61% 낮아요. AI 시설에 돈을 너무 많이 쓴다는 걱정이 컸어요. 반대로 해커도 AI를 쓰게 되면서 팔로알토, 포티넷 같은 보안 회사는 최고가 근처예요. 시장의 질문이 “AI를 누가 만드나”에서 “AI가 만든 위험을 누가 막나”로 바뀌고 있다고 볼 수 있어요."
+   ],
+   [
+    "코인",
+    "비트코인이 빠진 것도 같은 이야기로 이어져요",
+    "AI와 양자컴퓨터가 코인의 암호를 뚫을 수 있다는 걱정이 커졌어요. 그래서 나스닥이 한 달 동안 6.8% 오를 때 비트코인은 17.7% 떨어졌어요. 기술주와 함께 움직이던 코인이 이번에는 기술 발전의 피해자로 여겨진 셈이에요."
+   ],
+   [
+    "금리",
+    "“금리가 높아서”만으로는 설명이 안 돼요",
+    "미국 10년 금리는 5.03%로 부담스러운 수준이에요. 하지만 금리가 주된 이유라면 미래 기대로 비싸진 회사가 먼저 떨어져야 해요. 그런데 팔란티어와 클라우드플레어는 최고가에서 2% 안팎만 내려왔어요. 금리보다 “AI로 누가 돈을 버나”가 주가를 더 크게 갈랐다고 볼 수 있어요."
+   ],
+   [
+    "한국",
+    "한국 증시는 이 변화의 불리한 쪽에 서 있어요",
+    "삼성전자와 SK하이닉스 두 곳이 코스피 시총의 절반쯤을 차지해요. 그래서 반도체가 흔들리면 시장 전체가 흔들려요. 한국 대표 기업 18곳 중 17곳이 최고가보다 20% 넘게 낮아요. 최근 한 달 코스피가 4.8% 올랐지만 아직 회복했다고 보기는 일러요."
+   ],
+   [
+    "반대로 보면",
+    "이 해석이 틀렸다면 여기서 먼저 보일 거예요",
+    "보안 회사는 이미 기대가 가격에 많이 들어가 있어서 작은 실망에도 크게 흔들릴 수 있어요. 마이크론과 SK하이닉스가 11월의 바닥보다 더 내려가지 않고, 비트코인이 다시 나스닥을 따라 오르면 이 흐름이 끝나 간다는 신호일 수 있어요."
+   ]
+  ],
+  "src": [
+   [
+    "반도체 하락 (Invezz)",
+    "https://invezz.com/news/2026/09/14/why-micron-sandisk-and-sk-hynix-are-suddenly-at-the-centre-of-the-ai-selloff/"
+   ],
+   [
+    "보안주 상승 (AI Weekly)",
+    "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears"
+   ],
+   [
+    "비트코인 하락 (Bloomberg)",
+    "https://news.bgov.com/crypto/bitcoin-hits-two-year-low-on-ai-cryptography-security-fears"
+   ]
+  ]
+ },
+ "en": {
+  "h": "AI's winners are shifting from the companies that build it to the ones that guard against it",
+  "s": "The main US index looks calm, only 5% below its peak. Underneath, chip makers have fallen 41% while security companies sit close to record highs. Both moves are tied to AI.",
+  "b": {
+   "h": "How far below the peak",
+   "v": [
+    [
+     "9 security firms",
+     -4
+    ],
+    [
+     "S&P 500",
+     -5
+    ],
+    [
+     "26 chip makers",
+     -41
+    ],
+    [
+     "Bitcoin",
+     -49
+    ]
+   ]
+  },
+  "p": [
+   [
+    "Under the surface",
+    "A calm index doesn't mean a calm market",
+    "Of the world's 1,000 largest companies, 358 are more than 20% below their highs. You barely see it in the index because giants near their peaks, such as Apple, Visa and Mastercard, are holding it up."
+   ],
+   [
+    "New winners",
+    "AI isn't over. The winners within it have split",
+    "Nvidia is 42% below its high and SK hynix 61%, amid worries that too much is being spent on AI infrastructure. Meanwhile hackers now use AI too, and security companies such as Palo Alto and Fortinet are near their highs. The market's question may be moving from \"who builds AI?\" to \"who stops the risks AI creates?\""
+   ],
+   [
+    "Crypto",
+    "Bitcoin's fall is part of the same story",
+    "Worries grew that AI and quantum computers could break the cryptography behind coins. So while the Nasdaq rose 6.8% in a month, Bitcoin fell 17.7%. Crypto used to move with tech stocks. This time it is being treated as a victim of technological progress."
+   ],
+   [
+    "Rates",
+    "High rates alone don't explain it",
+    "The US 10-year yield is a heavy 5.03%. But if rates were the main cause, companies priced for distant growth should have fallen first. Palantir and Cloudflare are only around 2% or less below their highs. Who makes money from AI seems to have mattered more than rates."
+   ],
+   [
+    "Korea",
+    "Korean stocks are on the wrong side of this shift",
+    "Samsung Electronics and SK hynix make up about half of the KOSPI's value, so when chips shake, the whole market shakes. Of 18 leading Korean companies, 17 are more than 20% below their highs. The KOSPI rose 4.8% over the past month, but it is too early to call that a recovery."
+   ],
+   [
+    "The other side",
+    "If this reading is wrong, it should show here first",
+    "High hopes are already priced into security companies, so even a small disappointment could hit them hard. If Micron and SK hynix hold above their November lows and Bitcoin starts rising with the Nasdaq again, this trend may be ending."
+   ]
+  ],
+  "src": [
+   [
+    "Chip sell-off (Invezz)",
+    "https://invezz.com/news/2026/09/14/why-micron-sandisk-and-sk-hynix-are-suddenly-at-the-centre-of-the-ai-selloff/"
+   ],
+   [
+    "Security rally (AI Weekly)",
+    "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears"
+   ],
+   [
+    "Bitcoin drop (Bloomberg)",
+    "https://news.bgov.com/crypto/bitcoin-hits-two-year-low-on-ai-cryptography-security-fears"
+   ]
+  ]
+ },
+ "ja": {
+  "h": "AIの勝者が「作る会社」から「守る会社」へ移りつつあります",
+  "s": "米国の代表的な指数は最高値から5%低いだけで、静かに見えます。しかし中身を見ると、半導体は41%下げ、セキュリティ企業はほぼ最高値です。どちらもAIが関わっています。",
+  "b": {
+   "h": "最高値からの下落率",
+   "v": [
+    [
+     "セキュリティ9社",
+     -4
+    ],
+    [
+     "S&P 500",
+     -5
+    ],
+    [
+     "半導体26社",
+     -41
+    ],
+    [
+     "ビットコイン",
+     -49
+    ]
+   ]
+  },
+  "p": [
+   [
+    "表と裏",
+    "指数が静かでも、市場が静かとは限りません",
+    "世界の上位1,000社のうち358社は、最高値から20%を超えて下げています。アップル、ビザ、マスターカードのように最高値に近い大企業が支えているため、指数には表れにくいだけです。"
+   ],
+   [
+    "勝者の交代",
+    "AIが終わったのではなく、AIの中で勝者が分かれました",
+    "エヌビディアは最高値より42%、SKハイニックスは61%低い水準です。AI設備にお金を使いすぎているという心配が広がりました。一方、ハッカーもAIを使うようになり、パロアルトやフォーティネットなどのセキュリティ企業は最高値の近くにいます。市場の問いが「誰がAIを作るか」から「AIが生む危険を誰が防ぐか」へ変わりつつあると見ることができます。"
+   ],
+   [
+    "コイン",
+    "ビットコインの下落も同じ話につながります",
+    "AIや量子コンピューターがコインの暗号を破るかもしれないという心配が強まりました。そのためナスダックが1か月で6.8%上がる間に、ビットコインは17.7%下がりました。ハイテク株と一緒に動いていたコインが、今回は技術進歩の被害者と見られた形です。"
+   ],
+   [
+    "金利",
+    "「金利が高いから」だけでは説明できません",
+    "米国の10年金利は5.03%と重い水準です。ただ、金利が主な理由なら、将来への期待で高くなった会社が先に下がるはずです。ところがパランティアとクラウドフレアは最高値から2%前後しか下げていません。金利よりも「AIで誰が稼ぐか」が株価を大きく分けたと見ることができます。"
+   ],
+   [
+    "韓国",
+    "韓国株はこの変化で不利な側にいます",
+    "サムスン電子とSKハイニックスの2社で、KOSPIの時価総額の約半分を占めます。そのため半導体が揺れると市場全体が揺れます。韓国の代表的な18社のうち17社が、最高値より20%を超えて低い水準です。KOSPIはこの1か月で4.8%上がりましたが、回復したと言うにはまだ早いでしょう。"
+   ],
+   [
+    "反対の見方",
+    "この読みが間違いなら、まずここに表れます",
+    "セキュリティ企業の株価には期待がすでに多く含まれているため、小さな失望でも大きく揺れることがあります。マイクロンとSKハイニックスが11月の底を割らず、ビットコインが再びナスダックと一緒に上がれば、この流れが終わりに近いサインかもしれません。"
+   ]
+  ],
+  "src": [
+   [
+    "半導体の下落 (Invezz)",
+    "https://invezz.com/news/2026/09/14/why-micron-sandisk-and-sk-hynix-are-suddenly-at-the-centre-of-the-ai-selloff/"
+   ],
+   [
+    "セキュリティ株の上昇 (AI Weekly)",
+    "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears"
+   ],
+   [
+    "ビットコインの下落 (Bloomberg)",
+    "https://news.bgov.com/crypto/bitcoin-hits-two-year-low-on-ai-cryptography-security-fears"
+   ]
+  ]
+ },
+ "zh": {
+  "h": "AI的赢家，正从造AI的公司转向防AI风险的公司",
+  "s": "美国主要指数只比最高点低5%，看起来很平静。但往里看，芯片公司跌了41%，安全公司却接近历史最高。两者都和AI有关。",
+  "b": {
+   "h": "比最高点低多少",
+   "v": [
+    [
+     "9家安全公司",
+     -4
+    ],
+    [
+     "标普500",
+     -5
+    ],
+    [
+     "26家芯片公司",
+     -41
+    ],
+    [
+     "比特币",
+     -49
+    ]
+   ]
+  },
+  "p": [
+   [
+    "表面与内里",
+    "指数平静，不代表市场平静",
+    "全球市值前1,000家公司中，有358家比最高点低20%以上。只是苹果、Visa、万事达这些接近最高点的大公司撑住了，所以指数上不太看得出来。"
+   ],
+   [
+    "赢家更替",
+    "AI没有结束，而是AI内部的赢家分化了",
+    "英伟达比最高点低42%，SK海力士低61%，原因之一是市场担心AI基础设施花钱太多。另一边，黑客也开始使用AI，Palo Alto、Fortinet等安全公司接近最高点。市场的问题可能正从“谁来造AI”变成“谁来挡住AI带来的风险”。"
+   ],
+   [
+    "加密货币",
+    "比特币下跌，也是同一个故事",
+    "人们越来越担心AI和量子计算机会破解加密货币的密码。所以纳斯达克一个月涨了6.8%，比特币却跌了17.7%。过去常跟科技股一起走的加密货币，这次被看作技术进步的受害者。"
+   ],
+   [
+    "利率",
+    "只用“利率高”解释不通",
+    "美国10年期国债收益率为5.03%，压力不小。但如果利率是主因，靠未来预期撑起高价的公司应该先跌。可是Palantir和Cloudflare只比最高点低2%左右。可以说，“谁能靠AI赚钱”比利率更能拉开股价差距。"
+   ],
+   [
+    "韩国",
+    "韩国股市站在这场变化中不利的一边",
+    "三星电子和SK海力士两家就占KOSPI市值的一半左右，所以芯片一动荡，整个市场都会动荡。韩国18家代表性公司中，有17家比最高点低20%以上。KOSPI近一个月涨了4.8%，但说已经恢复还为时过早。"
+   ],
+   [
+    "反过来看",
+    "如果这个判断错了，会先从这里看出来",
+    "安全公司的股价已经包含了很高的期待，一点小失望也可能引起大幅波动。如果美光和SK海力士不再跌破11月的低点，比特币又重新跟着纳斯达克上涨，可能说明这一趋势快结束了。"
+   ]
+  ],
+  "src": [
+   [
+    "芯片股下跌 (Invezz)",
+    "https://invezz.com/news/2026/09/14/why-micron-sandisk-and-sk-hynix-are-suddenly-at-the-centre-of-the-ai-selloff/"
+   ],
+   [
+    "安全股上涨 (AI Weekly)",
+    "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears"
+   ],
+   [
+    "比特币下跌 (Bloomberg)",
+    "https://news.bgov.com/crypto/bitcoin-hits-two-year-low-on-ai-cryptography-security-fears"
+   ]
+  ]
+ },
+ "es": {
+  "h": "Los ganadores de la IA pasan de quienes la crean a quienes protegen de ella",
+  "s": "El principal índice de EE. UU. parece tranquilo: está solo un 5% por debajo de su máximo. Pero por dentro, los fabricantes de chips han caído un 41% y las empresas de seguridad rozan sus máximos. Ambas cosas tienen que ver con la IA.",
+  "b": {
+   "h": "Cuánto han bajado desde su máximo",
+   "v": [
+    [
+     "9 de seguridad",
+     -4
+    ],
+    [
+     "S&P 500",
+     -5
+    ],
+    [
+     "26 de chips",
+     -41
+    ],
+    [
+     "Bitcoin",
+     -49
+    ]
+   ]
+  },
+  "p": [
+   [
+    "Por dentro",
+    "Un índice tranquilo no significa un mercado tranquilo",
+    "De las 1.000 mayores empresas del mundo, 358 están más de un 20% por debajo de su máximo. Apenas se nota en el índice porque lo sostienen gigantes cercanos a su máximo, como Apple, Visa y Mastercard."
+   ],
+   [
+    "Nuevos ganadores",
+    "La IA no se ha acabado: sus ganadores se han dividido",
+    "Nvidia está un 42% por debajo de su máximo y SK hynix un 61%, por el temor a que se gaste demasiado en infraestructura de IA. Mientras tanto, los hackers también usan IA, y empresas de seguridad como Palo Alto y Fortinet están cerca de su máximo. La pregunta del mercado podría estar pasando de «¿quién crea la IA?» a «¿quién frena los riesgos que crea la IA?»."
+   ],
+   [
+    "Cripto",
+    "La caída de Bitcoin es parte de la misma historia",
+    "Creció el temor a que la IA y los ordenadores cuánticos rompan la criptografía de las monedas. Por eso, mientras el Nasdaq subió un 6,8% en un mes, Bitcoin cayó un 17,7%. Las criptomonedas solían moverse con las tecnológicas; esta vez se las ve como víctimas del avance técnico."
+   ],
+   [
+    "Tipos",
+    "Los tipos altos no lo explican todo",
+    "El bono de EE. UU. a 10 años rinde un 5,03%, un nivel que pesa. Pero si los tipos fueran la causa principal, primero habrían caído las empresas caras por sus expectativas futuras. Palantir y Cloudflare están solo alrededor de un 2% o menos por debajo de su máximo. Quién gana dinero con la IA parece haber pesado más que los tipos."
+   ],
+   [
+    "Corea",
+    "La bolsa coreana está en el lado malo de este cambio",
+    "Samsung Electronics y SK hynix suman cerca de la mitad del valor del KOSPI, así que cuando tiemblan los chips tiembla todo el mercado. De 18 grandes empresas coreanas, 17 están más de un 20% por debajo de su máximo. El KOSPI subió un 4,8% en el último mes, pero es pronto para hablar de recuperación."
+   ],
+   [
+    "La otra cara",
+    "Si esta lectura falla, se verá primero aquí",
+    "Las empresas de seguridad ya cotizan con muchas expectativas, así que una pequeña decepción podría golpearlas fuerte. Si Micron y SK hynix no pierden sus mínimos de noviembre y Bitcoin vuelve a subir con el Nasdaq, esta tendencia podría estar acabando."
+   ]
+  ],
+  "src": [
+   [
+    "Caída de los chips (Invezz)",
+    "https://invezz.com/news/2026/09/14/why-micron-sandisk-and-sk-hynix-are-suddenly-at-the-centre-of-the-ai-selloff/"
+   ],
+   [
+    "Subida de la seguridad (AI Weekly)",
+    "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears"
+   ],
+   [
+    "Caída de Bitcoin (Bloomberg)",
+    "https://news.bgov.com/crypto/bitcoin-hits-two-year-low-on-ai-cryptography-security-fears"
+   ]
+  ]
+ },
+ "id": {
+  "h": "Pemenang AI mulai bergeser dari pembuatnya ke perusahaan yang menangkal risikonya",
+  "s": "Indeks utama AS tampak tenang, hanya 5% di bawah puncaknya. Namun di dalamnya, perusahaan chip sudah turun 41%, sementara perusahaan keamanan siber hampir di rekor tertinggi. Keduanya terkait dengan AI.",
+  "b": {
+   "h": "Seberapa jauh dari puncaknya",
+   "v": [
+    [
+     "9 keamanan siber",
+     -4
+    ],
+    [
+     "S&P 500",
+     -5
+    ],
+    [
+     "26 chip",
+     -41
+    ],
+    [
+     "Bitcoin",
+     -49
+    ]
+   ]
+  },
+  "p": [
+   [
+    "Di balik indeks",
+    "Indeks yang tenang bukan berarti pasar tenang",
+    "Dari 1.000 perusahaan terbesar dunia, 358 berada lebih dari 20% di bawah puncaknya. Ini hampir tak terlihat di indeks karena ditopang raksasa yang dekat puncaknya, seperti Apple, Visa, dan Mastercard."
+   ],
+   [
+    "Pemenang baru",
+    "AI belum berakhir, tetapi pemenangnya terbelah",
+    "Nvidia 42% di bawah puncaknya dan SK hynix 61%, di tengah kekhawatiran belanja infrastruktur AI terlalu besar. Sementara itu, peretas juga memakai AI, dan perusahaan keamanan seperti Palo Alto dan Fortinet berada dekat puncaknya. Pertanyaan pasar mungkin bergeser dari “siapa yang membuat AI?” menjadi “siapa yang menahan risiko dari AI?”"
+   ],
+   [
+    "Kripto",
+    "Turunnya Bitcoin masih bagian dari cerita yang sama",
+    "Kekhawatiran bahwa AI dan komputer kuantum bisa membobol kriptografi koin makin besar. Jadi saat Nasdaq naik 6,8% dalam sebulan, Bitcoin turun 17,7%. Kripto yang dulu bergerak bersama saham teknologi kali ini dianggap korban kemajuan teknologi."
+   ],
+   [
+    "Suku bunga",
+    "Suku bunga tinggi saja tidak cukup menjelaskan",
+    "Imbal hasil obligasi AS 10 tahun ada di 5,03%, tingkat yang memberatkan. Namun jika suku bunga penyebab utamanya, perusahaan yang mahal karena harapan masa depan seharusnya jatuh lebih dulu. Palantir dan Cloudflare hanya sekitar 2% atau kurang di bawah puncaknya. Siapa yang menghasilkan uang dari AI tampaknya lebih menentukan daripada suku bunga."
+   ],
+   [
+    "Korea",
+    "Saham Korea berada di sisi yang dirugikan",
+    "Samsung Electronics dan SK hynix mencakup sekitar setengah nilai KOSPI, jadi saat chip goyah, seluruh pasar ikut goyah. Dari 18 perusahaan utama Korea, 17 berada lebih dari 20% di bawah puncaknya. KOSPI naik 4,8% dalam sebulan terakhir, tetapi masih terlalu dini untuk disebut pulih."
+   ],
+   [
+    "Sisi lain",
+    "Jika pandangan ini salah, tandanya muncul di sini dulu",
+    "Harga saham keamanan siber sudah memuat harapan besar, jadi kekecewaan kecil pun bisa mengguncangnya. Jika Micron dan SK hynix bertahan di atas titik terendah November dan Bitcoin kembali naik bersama Nasdaq, tren ini mungkin segera berakhir."
+   ]
+  ],
+  "src": [
+   [
+    "Chip turun (Invezz)",
+    "https://invezz.com/news/2026/09/14/why-micron-sandisk-and-sk-hynix-are-suddenly-at-the-centre-of-the-ai-selloff/"
+   ],
+   [
+    "Saham keamanan naik (AI Weekly)",
+    "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears"
+   ],
+   [
+    "Bitcoin turun (Bloomberg)",
+    "https://news.bgov.com/crypto/bitcoin-hits-two-year-low-on-ai-cryptography-security-fears"
+   ]
+  ]
+ }
+}

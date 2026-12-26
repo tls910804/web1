@@ -27,6 +27,24 @@ function fxcalc(){
   fxout.textContent=fxmoney(v*m.price,fxB);
   const u=fxunit(m),w=fxunit(r);fxone.textContent=`${num(u)} ${fxA} = ${fxmoney(m.price*u,fxB)} · ${num(w)} ${fxB} = ${fxmoney(r.price*w,fxA)}`;
 }
+// 통화 힘: 주요 통화 10개(자기는 빼고)로 잰 값의 평균이 한 달 전보다 몇 배인지. 한 달 전 = 100
+const FXM='USD EUR JPY CNY GBP CAD AUD CHF KRW SGD'.split(' ');
+let fxAll=false;
+function fxpow(){
+  if(FXM.some(c=>!(fxd[c]?.c?.length>5)))return[];
+  // 거래가 적은 돈은 원본 값이 하루씩 3%쯤 튀어서, 시작과 끝을 값 3개의 가운데 값으로 재요
+  const mid=a=>[...a].sort((x,y)=>x-y)[1],g=c=>{const{p,c:h}=fxd[c];return Math.log(mid([...h.slice(-2),p])/mid(h.slice(0,3)))};  // 달러가 이 돈보다 얼마나 세졌는지
+  return Object.keys(fxd).filter(c=>fxd[c].c).map(c=>{const o=FXM.filter(b=>b!==c);return{c,v:100*Math.exp(o.reduce((a,b)=>a+g(b),0)/o.length-g(c))}}).sort((a,b)=>b.v-a.v);
+}
+function drawPow(){
+  const l=fxpow(),i=l.findIndex(x=>x.c===CUR);fxp.hidden=!l.length;if(!l.length)return;
+  const sg=v=>(v>=100?'+':'')+(v-100).toFixed(1)+'%',row=(x,n)=>`<li${x.c===CUR?' class="me"':` data-d="${x.c+CUR}=X" tabindex="0"`}><span class="wrk">${n+1}</span>${fxflag(x.c)}<div class="wn"><b>${esc(CN.of(x.c))}</b><span>${x.c}</span></div><b class="fxv">${x.v.toLocaleString(L,{minimumFractionDigits:1,maximumFractionDigits:1})}</b><span class="chg ${x.v>=100?'up':'dn'}">${sg(x.v)}</span></li>`;
+  const N=l.length,ul=a=>`<ul class="kl">${a.join('')}</ul>`,r=l.map(row),h=Math.ceil(N/2);
+  fxp.innerHTML=`<h2>${t('fx.p')} <small>${t('fx.ps')}</small></h2>${i<0?'':`<p class="fxme">${t('fx.me',esc(CN.of(CUR)),N,i+1,sg(l[i].v))}</p>`}
+  <div class="fx2">${fxAll?ul(r.slice(0,h))+ul(r.slice(h)):`<div><h3>${t('fx.hi')}</h3>${ul(r.slice(0,5))}</div><div><h3>${t('fx.lo')}</h3>${ul(r.slice(-5).reverse())}</div>`}</div>
+  <button id="fxmore" class="fxmore" aria-expanded="${fxAll}">${t(fxAll?'fx.few':'fx.all')}</button><p class="muted" style="margin:10px 0 0">${t('fx.pn')}</p>`;
+  fxmore.onclick=()=>{fxAll=!fxAll;drawPow();fxmore.focus({preventScroll:true});if(!fxAll)fxp.scrollIntoView({block:'nearest'})};
+}
 function drawFx(){
   const box=document.getElementById('fx'),ks=Object.keys(fxd);
   if(ks.length<2||!fxd[CUR]){box.innerHTML=`<section class="card"><p class="muted" style="margin:0">${t('mk.empty')}</p></section>`;return}
@@ -35,6 +53,7 @@ function drawFx(){
     box.innerHTML=`<section class="card"><h2>${t('fx.h')}</h2><div class="fxc"><div>${sel('fxa','fx.a')}<input id="fxamt" type="number" inputmode="decimal" min="0" value="${fxunit(FXP(fxA+fxB+'=X'))}" aria-label="${t('fx.amt')}"></div>
     <button id="fxsw" aria-label="${t('fx.sw')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h15l-4-4M20 15H5l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <div>${sel('fxb','fx.b')}<output id="fxout" for="fxamt fxa fxb"></output></div></div><p id="fxone" class="fxone"></p><p class="muted" style="margin:4px 0 0">${t('fx.n')}</p></section>
+    <section class="card" id="fxp"></section>
     <section class="card"><h2>${t('fx.t')} <small>${t('fx.s',esc(CN.of(CUR)))}</small></h2><ul id="fxl" class="kl fxl"></ul></section>`;
     const put=()=>{fxa.value=fxA;fxb.value=fxB;fxcalc()};
     fxamt.oninput=fxcalc;
@@ -44,6 +63,7 @@ function drawFx(){
     fxsw.onclick=()=>{const v=(+fxamt.value||0)*FXP(fxA+fxB+'=X').price;fxamt.value=+(v<1?v.toPrecision(4):v.toFixed(2));[fxA,fxB]=[fxB,fxA];put()};
     put();
   }else fxcalc();
+  drawPow();
   fxl.innerHTML=ks.filter(c=>c!==CUR).map(c=>{const m=FXP(c+CUR+'=X'),u=fxunit(m);
     return`<li data-d="${m.symbol}" tabindex="0">${fxflag(c)}<div class="wn"><b>${esc(CN.of(c))}</b><span>${num(u)} ${c}</span></div><div class="kv"><b>${fxmoney(m.price*u,CUR)}</b><span>${m.chg30==null?'':t('d30',(m.chg30>0?'+':'')+m.chg30+'%')}</span></div>${spark(m.spark)}${chg(m.change_pct)}</li>`}).join('');
 }

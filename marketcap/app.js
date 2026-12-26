@@ -78,7 +78,17 @@ function drawHot(){
   const el=document.getElementById('hot'),l=(hot_[LANG]||[]).filter(n=>/^https:\/\//.test(n.u));el.hidden=!l.length;
   el.innerHTML=hotList(l,t('hot.h'),s=>{const r=by[s];return r&&{logo:logo(r),name:nm(r),c:r.change_pct}},'📈');
 }
-function drawWar(){drawHot();
+// 세계 순위 맨 위: AI가 모든 탭의 숫자를 보고 쓴 시장 요약(brief.json). 쓴 지 3일이 지나면 숨겨요
+let brief={};
+fetch('brief.json',{cache:'no-cache'}).then(r=>r.json()).then(b=>{if(Date.now()/1000-b.at<3*86400){brief=b;drawBrief()}}).catch(()=>{});
+function drawBrief(){
+  const el=document.getElementById('brief'),x=brief[LANG],open=el.querySelector('details')?.open;el.hidden=!x;if(!x)return;
+  el.innerHTML=`<h2>✨ ${t('br.h')}</h2><h3>${esc(x.h)}</h3><p>${esc(x.s)}</p><details${open?' open':''}><summary><span class="o">${t('br.more')}</span><span class="c">${t('fx.few')}</span></summary>
+  ${x.b?`<div class="bb"><b>${esc(x.b.h)}</b>${x.b.v.map(([a,v])=>`<div><span>${esc(a)}</span><i style="width:${Math.min(100,Math.abs(v))}%"></i><b>${v}%</b></div>`).join('')}</div>`:''}
+  ${x.p.map(([a,b,c])=>`<section><span class="tag">${esc(a)}</span><h4>${esc(b)}</h4><p>${esc(c)}</p></section>`).join('')}
+  ${x.src?.length?`<p class="muted bs">${t('br.src')} ${x.src.filter(s=>/^https:\/\//.test(s[1])).map(([a,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener nofollow">${esc(a)}</a>`).join(' · ')}</p>`:''}</details><p class="muted bn">${t('br.n',new Date(brief.at*1000).toLocaleString(L,{month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}))}</p>`;
+}
+function drawWar(){drawBrief();drawHot();
   const mv=[],race=[];
   const row=(r,from,to,pill,cls,note)=>`<li class="wm" data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b>${note?`<span>${note}</span>`:''}</div><div class="wr"><s>${from}</s>${ARROW}<b>${to}</b></div><span class="pill ${cls}">${pill}</span></li>`;
   if(base){
