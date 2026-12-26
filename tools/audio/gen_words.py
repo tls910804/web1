@@ -12,7 +12,42 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(HERE + '/../../shorts-react')
 LIMIT = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else None
 OUT = HERE + '/sample' if LIMIT else ROOT + '/public/audio'
-VOICES = {'en': 'en-US-AriaNeural', 'ko': 'ko-KR-SunHiNeural'}  # gen_edge.py와 같은 목소리
+VOICES = {'en': 'en-US-AriaNeural', 'ko': 'ko-KR-SunHiNeural', 'ja': 'ja-JP-NanamiNeural', 'zh': 'zh-CN-XiaoxiaoNeural',
+          'es': 'es-ES-ElviraNeural', 'id': 'id-ID-GadisNeural', 'vi': 'vi-VN-HoaiMyNeural'}  # gen_edge.py와 같은 목소리
+PAR = 4  # 동시에 만드는 수 (너무 많으면 Edge가 잠깐 막아요)
+
+async def edge(text, voice, m4a):
+    """음성 하나를 만들어요. Edge는 가끔 빈 소리를 줘서 3번까지 다시 해요"""
+    mp3 = m4a + '.mp3'
+    for n in range(3):
+        try:
+            await edge_tts.Communicate(text, voice).save(mp3)
+            p = await asyncio.create_subprocess_exec('afconvert', '-f', 'm4af', '-d', 'aac', '-b', '48000', '-c', '1', mp3, m4a + '.tmp',
+                                                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            if await p.wait(): raise RuntimeError('afconvert')
+            os.replace(m4a + '.tmp', m4a)
+            return
+        except Exception:
+            if n == 2: raise
+            await asyncio.sleep(4 * (n + 1))
+        finally:
+            if os.path.exists(mp3): os.remove(mp3)
+
+async def make(jobs):
+    """jobs: (글, 목소리, 파일). 이미 있으면 건너뛰고, 10개 연달아 실패하면 멈춰요. 다시 실행하면 이어서"""
+    todo, bad, done = iter([j for j in jobs if not os.path.exists(j[2])]), 0, 0
+    async def work():
+        nonlocal bad, done
+        for text, voice, m4a in todo:
+            if bad >= 10: return
+            try:
+                await edge(text, voice, m4a); bad = 0
+            except Exception as e:
+                bad += 1; print('실패:', voice, text[:40], repr(e)[:100], flush=True)
+            done += 1
+            if done % 200 == 0: print(done, flush=True)
+    await asyncio.gather(*(work() for _ in range(PAR)))
+    if bad >= 10: print('연달아 실패해서 멈췄어요', flush=True)
 
 def fid(lang, text): return hashlib.sha1(f'{lang}|{text}'.encode()).hexdigest()[:12]
 
@@ -28,25 +63,14 @@ async def main():
         new = [t for t in dict.fromkeys(texts) if f'{lang}|{t}' not in manifest]
         jobs += [(lang, t) for t in (new[:LIMIT] if LIMIT else new)]
     print('만들 음성', len(jobs), '개', flush=True)
-    made = 0
-    for i, (lang, text) in enumerate(jobs, 1):
-        h = fid(lang, text)
-        m4a = f'{OUT}/{h}.m4a'
-        if not os.path.exists(m4a):
-            try:
-                mp3 = m4a + '.mp3'
-                await edge_tts.Communicate(text, VOICES[lang]).save(mp3)
-                subprocess.run(['afconvert', '-f', 'm4af', '-d', 'aac', '-b', '48000', '-c', '1', mp3, m4a], check=True, capture_output=True)
-                os.remove(mp3)
-            except Exception as e:
-                # 막히면 바로 멈춰요. 다시 실행하면 이미 만든 파일은 건너뛰어요
-                print('실패, 멈춤:', lang, text, repr(e)[:120])
-                break
-        manifest[f'{lang}|{text}'] = {'f': h}
-        made += 1
-        if i % 50 == 0: print(i, '/', len(jobs), flush=True)
+    path = lambda l, t: f'{OUT}/{fid(l, t)}.m4a'
+    await make([(t, VOICES[l], path(l, t)) for l, t in jobs])
+    made = [(l, t) for l, t in jobs if os.path.exists(path(l, t))]
     if LIMIT: print('테스트:', OUT, '에서 들어 보세요'); return
-    json.dump(manifest, open(mpath, 'w'), ensure_ascii=False, separators=(',', ':'))
-    print('manifest에 더함', made, '/', len(jobs))
+    manifest = json.load(open(mpath))  # 오래 걸리니 그 사이 바뀐 것까지 다시 읽어요
+    for l, t in made: manifest.setdefault(f'{l}|{t}', {'f': fid(l, t)})
+    with open(mpath + '.tmp', 'w') as f: json.dump(manifest, f, ensure_ascii=False, separators=(',', ':'))
+    os.replace(mpath + '.tmp', mpath)
+    print('manifest에 더함', len(made), '/', len(jobs))
 
-asyncio.run(main())
+if __name__ == '__main__': asyncio.run(main())

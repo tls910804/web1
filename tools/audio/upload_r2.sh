@@ -10,7 +10,7 @@ DONE=$HERE/.r2_done
 WR="npx --prefix $ROOT/ai-call-worker wrangler"
 touch $DONE
 cd $AUDIO
-ls *.m4a | sort | comm -23 - <(sort $DONE) > /tmp/r2_todo.$$
+print -rl -- *.m4a | sort | comm -23 - <(sort $DONE) > /tmp/r2_todo.$$
 echo "올릴 파일 $(wc -l < /tmp/r2_todo.$$)개"
 export WR DONE
 cat /tmp/r2_todo.$$ | xargs -P 8 -n 1 zsh $HERE/r2_put_one.sh

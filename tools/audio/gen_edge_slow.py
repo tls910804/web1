@@ -18,7 +18,8 @@ NATIVE = {'en': ('en-US-AvaMultilingualNeural', 'en-US-AndrewMultilingualNeural'
           'ja': ('ja-JP-NanamiNeural', 'ja-JP-KeitaNeural'),
           'zh': ('zh-CN-XiaoxiaoNeural', 'zh-CN-YunxiNeural'),
           'es': ('es-ES-ElviraNeural', 'es-ES-AlvaroNeural'),
-          'id': ('id-ID-GadisNeural', 'id-ID-ArdiNeural')}
+          'id': ('id-ID-GadisNeural', 'id-ID-ArdiNeural'),
+          'vi': ('vi-VN-HoaiMyNeural', 'vi-VN-NamMinhNeural')}
 FEMALE = {'Leda', 'Kore'}
 GEMINI = FEMALE | {'Iapetus'}
 def edge_voice(lang, v): return NATIVE[lang][0 if v in FEMALE else 1]
