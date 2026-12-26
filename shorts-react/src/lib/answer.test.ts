@@ -123,3 +123,10 @@ assert.ok(alike('bing meishi', '冰美式', 'zh', 'bingmeishi'));
 assert.ok(alike('bīng měishì', '冰美式', 'zh', 'bingmeishi'));
 assert.ok(alike('非常开心', '很开心', 'zh'));
 assert.ok(!alike('bing', '冰美式', 'zh', 'bingmeishi'));
+
+// 베트남어: 조합형 입력·성조 자리 표기·대소문자·문장부호는 같은 답, 성조나 모음 부호가 다르면 다른 말
+assert.ok(alike('Hoà bình.'.normalize('NFD'), 'hòa bình', 'vi'));
+assert.equal(norm('Khoẻ, Thuỷ!', 'vi'), norm('khỏe thủy', 'vi'));
+assert.ok('hoàn'.startsWith(norm('hòa', 'vi'))); // 쓰는 중에 틀렸다고 하지 않아요
+assert.equal(norm('quỳ', 'vi'), 'quỳ');
+assert.ok(!alike('hoa', 'hòa', 'vi') && !alike('hóa', 'hòa', 'vi') && !alike('ban', 'bạn', 'vi') && !alike('bân', 'bạn', 'vi') && !alike('den', 'đen', 'vi'));

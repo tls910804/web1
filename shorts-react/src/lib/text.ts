@@ -19,6 +19,10 @@ export function trOf(obj: Record<string, string> | undefined, native: string): s
 }
 
 export const sentence = (card: Card) => card.words.join(NO_SPACE[card.lang] ? '' : ' ');
+/** 베트남어: 조합형/완성형(NFD/NFC)과 성조 자리 표기(hòa = hoà, thủy = thuỷ)를 하나로. 성조 자체가 다르면 그대로 다른 말 */
+export const viTone = (s: string) => s.normalize('NFD')
+  .replace(/(o(?=.[ae])|(?<!q)u(?=.y))([\u0300\u0301\u0303\u0309\u0323])([aey])(?![\p{L}\p{M}])/giu, '$1$3$2')
+  .normalize('NFC');
 export const clean = (w: string) => w.replace(/^[¡¿\s]+|[.,!?。、！？\s]+$/g, '');
 
 // gloss 한 칸 "ko|en|id|ja|zh|es|fr|de|vi"의 순서. tools/translate/fill.py의 ORDER와 같아야 해요
