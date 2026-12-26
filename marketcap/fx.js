@@ -25,7 +25,7 @@ async function fxchart(s,rg){
 function fxcalc(){
   const v=Math.max(0,+fxamt.value||0),m=FXP(fxA+fxB+'=X'),r=FXP(fxB+fxA+'=X');
   fxout.textContent=fxmoney(v*m.price,fxB);
-  const u=fxunit(m),w=fxunit(r);fxone.textContent=`${num(u)} ${fxA} = ${fxmoney(m.price*u,fxB)} · ${num(w)} ${fxB} = ${fxmoney(r.price*w,fxA)}`;
+  const u=fxunit(m),w=fxunit(r);fxone.innerHTML=`<span>${num(u)} ${fxA} = ${fxmoney(m.price*u,fxB)}</span> <span>${num(w)} ${fxB} = ${fxmoney(r.price*w,fxA)}</span>`;
 }
 // 통화 힘: 주요 통화 10개(자기는 빼고)로 잰 값의 평균이 한 달 전보다 몇 배인지. 한 달 전 = 100
 const FXM='USD EUR JPY CNY GBP CAD AUD CHF KRW SGD'.split(' ');
@@ -38,28 +38,50 @@ function fxpow(){
 }
 function drawPow(){
   const l=fxpow(),i=l.findIndex(x=>x.c===CUR);fxp.hidden=!l.length;if(!l.length)return;
-  const sg=v=>(v>=100?'+':'')+(v-100).toFixed(1)+'%',row=(x,n)=>`<li${x.c===CUR?' class="me"':` data-d="${x.c+CUR}=X" tabindex="0"`}><span class="wrk">${n+1}</span>${fxflag(x.c)}<div class="wn"><b>${esc(CN.of(x.c))}</b><span>${x.c}</span></div><b class="fxv">${x.v.toLocaleString(L,{minimumFractionDigits:1,maximumFractionDigits:1})}</b><span class="chg ${x.v>=100?'up':'dn'}">${sg(x.v)}</span></li>`;
+  const mx=Math.max(...l.map(x=>Math.abs(x.v-100))),u=10**Math.round(Math.log10(100*fxd[CUR].p)),sg=v=>(v>=100?'+':'')+(v-100).toFixed(1)+'%',row=(x,n)=>`<li${x.c===CUR?' class="me"':` data-d="${x.c+CUR}=X" tabindex="0"`}><span class="wrk">${n+1}</span>${fxflag(x.c)}<div class="wn"><b>${esc(CN.of(x.c))}</b><span>${x.c}</span></div><span class="fxb" aria-hidden="true"><i class="${x.v>=100?'up':'dn'}" style="width:${Math.max(3,Math.abs(x.v-100)/mx*100)}%"></i></span><span class="chg ${x.v>=100?'up':'dn'}">${sg(x.v)}</span></li>`;
+  fxp.classList.toggle('open',fxAll);
+  const top=x=>`<li${x.c===CUR?' class="me"':` data-d="${x.c+CUR}=X" tabindex="0"`}>${fxflag(x.c)}<div class="wn"><b>${esc(CN.of(x.c))}</b></div><span class="chg ${x.v>=100?'up':'dn'}">${sg(x.v)}</span></li>`;
   const N=l.length,ul=a=>`<ul class="kl">${a.join('')}</ul>`,r=l.map(row),h=Math.ceil(N/2);
-  fxp.innerHTML=`<h2>${t('fx.p')} <small>${t('fx.ps')}</small></h2>${i<0?'':`<p class="fxme">${t('fx.me',esc(CN.of(CUR)),N,i+1,sg(l[i].v))}</p>`}
-  <div class="fx2">${fxAll?ul(r.slice(0,h))+ul(r.slice(h)):`<div><h3>${t('fx.hi')}</h3>${ul(r.slice(0,5))}</div><div><h3>${t('fx.lo')}</h3>${ul(r.slice(-5).reverse())}</div>`}</div>
-  <button id="fxmore" class="fxmore" aria-expanded="${fxAll}">${t(fxAll?'fx.few':'fx.all')}</button><p class="muted" style="margin:10px 0 0">${t('fx.pn')}</p>`;
+  fxp.innerHTML=`<h2>${t('fx.p')}</h2><p class="fxps">${t('fx.ps')}${fxAll?' '+t('fx.ps2'):''}</p>${i<0?'':`<p class="fxme">${t('fx.me',esc(CN.of(CUR)),N,i+1,sg(l[i].v))}${fxAll?`<span>${t('fx.eg',fxmoney(u,CUR),fxmoney(+(u*100/l[i].v).toPrecision(4),CUR))}</span>`:''}</p>`}
+  <div class="fx2">${fxAll?ul(r.slice(0,h))+ul(r.slice(h)):`<div><h3>${t('fx.hi')}</h3>${ul(l.slice(0,3).map(top))}</div><div><h3>${t('fx.lo')}</h3>${ul(l.slice(-3).reverse().map(top))}</div>`}</div>
+  <button id="fxmore" class="fxmore" aria-expanded="${fxAll}">${t(fxAll?'fx.few':'fx.all')}</button>`;
   fxmore.onclick=()=>{fxAll=!fxAll;drawPow();fxmore.focus({preventScroll:true});if(!fxAll)fxp.scrollIntoView({block:'nearest'})};
+}
+// 화폐 고르기: 회사 상세와 같은 창(sheet)을 써서 닫는 방법도 같아요. 돈 이름·코드·나라 이름(내 언어와 영어)으로 찾아요
+const FXEU='AT BE BG HR CY EE FI FR DE GR IE IT LV LT LU MT NL PT SK SI ES'.split(' ');
+const fxkey=s=>s.toLowerCase().normalize('NFD').replace(/[\p{M}\s]/gu,'');
+const fxhay=c=>{const k=c.slice(0,2),e=new Intl.DisplayNames('en',{type:'currency'});return[c,CN.of(c),e.of(c),...[k,...c==='EUR'?FXEU:[]].flatMap(x=>[DN.of(x),en.of(x)||''])].map(fxkey).join('|')};
+function fxpick(btn,cur,done){
+  const all=Object.keys(fxd).map(c=>({c,h:fxhay(c)}));
+  sheet.innerHTML=`<div class="sh-h fxs"><div class="wn"><b id="fxst" tabindex="-1">${t(btn.id==='fxa'?'fx.a':'fx.b')}</b></div><button class="x" aria-label="${t('close')}">✕</button><input id="fxq" type="search" autocomplete="off" enterkeyhint="search" placeholder="${t('fx.find')}" aria-label="${t('fx.find')}"></div><div id="fxls" class="fxls"></div>`;
+  sheet.setAttribute('aria-labelledby','fxst');
+  const list=()=>{const q=fxkey(fxq.value),l=all.filter(x=>x.h.includes(q));sheet.scrollTop=0;
+    fxls.innerHTML=l.map(({c})=>`<button data-c="${c}"${c===cur?' aria-current="true"':''}>${fxflag(c)}<span><b>${esc(CN.of(c))}</b><small>${c}</small></span>${c===cur?'<i aria-hidden="true">✓</i>':''}</button>`).join('')||`<p class="muted" role="status">${t('fx.nofind')}</p>`};
+  const pick=c=>{done(c);shut()};
+  list();fxq.oninput=list;
+  fxq.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&fxq.value.trim())fxls.querySelector('button')?.click()};
+  fxls.onclick=e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c)};
+  sheet.querySelector('.x').onclick=()=>sheet.close();
+  sheet.showModal();
+  // 폰에서는 자판이 목록을 가리지 않게, 검색 칸은 직접 누를 때만 열려요
+  (matchMedia('(pointer:coarse)').matches?fxst:fxq).focus();
 }
 function drawFx(){
   const box=document.getElementById('fx'),ks=Object.keys(fxd);
   if(ks.length<2||!fxd[CUR]){box.innerHTML=`<section class="card"><p class="muted" style="margin:0">${t('mk.empty')}</p></section>`;return}
   if(!document.getElementById('fxamt')){
-    const sel=(id,l)=>`<select id="${id}" aria-label="${t(l)}">${ks.map(c=>`<option value="${c}">${flag(c.slice(0,2))} ${esc(CN.of(c))} (${c})</option>`).join('')}</select>`;
-    box.innerHTML=`<section class="card"><h2>${t('fx.h')}</h2><div class="fxc"><div>${sel('fxa','fx.a')}<input id="fxamt" type="number" inputmode="decimal" min="0" value="${fxunit(FXP(fxA+fxB+'=X'))}" aria-label="${t('fx.amt')}"></div>
+    const sel=id=>`<button id="${id}" class="fxpk" aria-haspopup="dialog"></button>`;
+    box.innerHTML=`<section class="card"><h2>${t('fx.h')}</h2><div class="fxc"><div>${sel('fxa')}<input id="fxamt" type="number" inputmode="decimal" min="0" value="${fxunit(FXP(fxA+fxB+'=X'))}" aria-label="${t('fx.amt')}"></div>
     <button id="fxsw" aria-label="${t('fx.sw')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h15l-4-4M20 15H5l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    <div>${sel('fxb','fx.b')}<output id="fxout" for="fxamt fxa fxb"></output></div></div><p id="fxone" class="fxone"></p><p class="muted" style="margin:4px 0 0">${t('fx.n')}</p></section>
+    <div>${sel('fxb')}<output id="fxout" for="fxamt fxa fxb"></output></div></div><p id="fxone" class="fxone"></p><p class="muted" style="margin:4px 0 0">${t('fx.n')}</p></section>
     <section class="card" id="fxp"></section>
     <section class="card"><h2>${t('fx.t')} <small>${t('fx.s',esc(CN.of(CUR)))}</small></h2><ul id="fxl" class="kl fxl"></ul></section>`;
-    const put=()=>{fxa.value=fxA;fxb.value=fxB;fxcalc()};
+    const face=(b,c,l)=>{b.innerHTML=`<span aria-hidden="true">${flag(c.slice(0,2))}</span><span class="fxn"><b>${c}</b> <small>${esc(CN.of(c))}</small></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;b.setAttribute('aria-label',`${t(l)}: ${c} ${CN.of(c)}`)};
+    const put=()=>{face(fxa,fxA,'fx.a');face(fxb,fxB,'fx.b');fxcalc()};
     fxamt.oninput=fxcalc;
     // 같은 돈을 고르면 두 칸을 서로 바꿔요
-    fxa.onchange=()=>{if(fxa.value===fxB)fxB=fxA;fxA=fxa.value;put()};
-    fxb.onchange=()=>{if(fxb.value===fxA)fxA=fxB;fxB=fxb.value;put()};
+    fxa.onclick=()=>fxpick(fxa,fxA,c=>{if(c===fxB)fxB=fxA;fxA=c;put()});
+    fxb.onclick=()=>fxpick(fxb,fxB,c=>{if(c===fxA)fxA=fxB;fxB=c;put()});
     fxsw.onclick=()=>{const v=(+fxamt.value||0)*FXP(fxA+fxB+'=X').price;fxamt.value=+(v<1?v.toPrecision(4):v.toFixed(2));[fxA,fxB]=[fxB,fxA];put()};
     put();
   }else fxcalc();
