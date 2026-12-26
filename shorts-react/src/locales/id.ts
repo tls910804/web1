@@ -1252,7 +1252,6 @@ export const id: Record<string, string> = {
   "내 계정": "Akun saya",
   "로그인했어요": "Sudah masuk",
   "그룹방에 들어갈 수 있어요": "Kamu bisa ikut grup",
-  "그룹방에 들어갈 때만 필요해요. 공부 기록은 이 기기에만 남아요": "Hanya perlu untuk ikut grup. Catatan belajarmu hanya ada di perangkat ini",
   "그룹방에 처음 들어갈 때 별명과 생년월일을 물어요": "Nama panggilan dan tanggal lahir akan ditanya saat pertama kali ikut grup",
   "공부 기록은 그대로 남아요": "Catatan belajarmu tetap ada",
   "그룹방 계정만 지워요. 공부 기록은 그대로 남아요": "Hanya akun grup yang dihapus. Catatan belajarmu tetap ada",

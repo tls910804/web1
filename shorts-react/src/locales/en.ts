@@ -1252,7 +1252,6 @@ export const en: Record<string, string> = {
   "내 계정": "My account",
   "로그인했어요": "Signed in",
   "그룹방에 들어갈 수 있어요": "You can join group rooms",
-  "그룹방에 들어갈 때만 필요해요. 공부 기록은 이 기기에만 남아요": "Only needed for group rooms. Your study records stay on this device",
   "그룹방에 처음 들어갈 때 별명과 생년월일을 물어요": "We'll ask for a nickname and birth date when you first join a group room",
   "공부 기록은 그대로 남아요": "Your study records stay",
   "그룹방 계정만 지워요. 공부 기록은 그대로 남아요": "Deletes only your group room account. Your study records stay",

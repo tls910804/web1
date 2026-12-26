@@ -1319,7 +1319,6 @@ export const vi: Record<string, string> = {
   "내 계정": "Tài khoản của tôi",
   "로그인했어요": "Đã đăng nhập",
   "그룹방에 들어갈 수 있어요": "Bạn có thể vào phòng nhóm",
-  "그룹방에 들어갈 때만 필요해요. 공부 기록은 이 기기에만 남아요": "Chỉ cần khi vào phòng nhóm. Kết quả học chỉ lưu trên máy này",
   "그룹방에 처음 들어갈 때 별명과 생년월일을 물어요": "Khi vào phòng nhóm lần đầu, bạn sẽ được hỏi biệt danh và ngày sinh",
   "공부 기록은 그대로 남아요": "Kết quả học vẫn còn",
   "그룹방 계정만 지워요. 공부 기록은 그대로 남아요": "Chỉ xóa tài khoản phòng nhóm. Kết quả học vẫn còn",

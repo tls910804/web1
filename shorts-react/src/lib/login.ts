@@ -40,7 +40,7 @@ export async function goLogin(from: From) {
 /** 로그인하고 막 돌아왔으면 표나 이유(no 취소, fail 실패). 주소에서는 바로 지워요 */
 export const cameBack = API ? /^#login=(\w+)$/.exec(location.hash)?.[1] ?? '' : '';
 /** 막 돌아왔으면 보여 줄 화면 */
-export const cameTo: From | '' = cameBack && (load(FROM, '') === 'settings' ? 'settings' : 'chat');
+export const cameTo: From | '' = cameBack && (load<string>(FROM, '') === 'settings' ? 'settings' : 'chat');
 if (cameBack) history.replaceState(history.state, '', location.pathname + location.search);
 
 type Got = { key: string; grown: boolean; me: object | null; dms: object[]; blocks: object[] };

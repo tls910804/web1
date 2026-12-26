@@ -1252,7 +1252,6 @@ export const es: Record<string, string> = {
   "내 계정": "Mi cuenta",
   "로그인했어요": "Sesión iniciada",
   "그룹방에 들어갈 수 있어요": "Ya puedes entrar a los grupos",
-  "그룹방에 들어갈 때만 필요해요. 공부 기록은 이 기기에만 남아요": "Solo hace falta para los grupos. Tu progreso se guarda solo en este dispositivo",
   "그룹방에 처음 들어갈 때 별명과 생년월일을 물어요": "Te pediremos un apodo y tu fecha de nacimiento al entrar a un grupo por primera vez",
   "공부 기록은 그대로 남아요": "Tu progreso se conserva",
   "그룹방 계정만 지워요. 공부 기록은 그대로 남아요": "Solo se elimina tu cuenta de grupos. Tu progreso se conserva",
