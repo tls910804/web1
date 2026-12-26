@@ -7,6 +7,7 @@ CACHE = Path(__file__).with_name("country.json")
 SCACHE = Path(__file__).with_name("sector.json")  # 업종 (업종 지도용)
 PREV = "https://raw.githubusercontent.com/tls910804/web1/marketcap-data/data.json"
 MAX = int(sys.argv[1]) if len(sys.argv) > 1 else 500
+DIVS = 200
 
 def norm(closes):
     v = [x for x in closes if x is not None]
@@ -23,6 +24,16 @@ def ago(closes, ts):
     out = {"g1": round(one[1] / now_c, 4)}
     if now_t - pts[0][0] > 4.5 * 365 * 86400: out["g5"] = round(pts[0][1] / now_c, 4)
     return out
+
+def year_div(d, now):
+    """최근 1년 동안 실제로 준 배당 합계 ÷ 지금 주가. d는 Yahoo chart(events=div) 응답.
+    마지막 배당일에서 350일 안쪽만 더해서, 배당일이 며칠 당겨져도 같은 배당을 두 번 세지 않아요.
+    1년에 한 번 주는 회사가 올해 며칠 늦으면 지난번 배당을 그대로 써요"""
+    r = d["chart"]["result"][0]
+    ds = [(x["date"], x["amount"]) for x in ((r.get("events") or {}).get("dividends") or {}).values() if x.get("amount")]
+    last = max((t for t, _ in ds), default=0)
+    if last < now - 400 * 86400: return 0
+    return sum(a for t, a in ds if t == last or t > max(last - 350 * 86400, now - 365 * 86400)) / r["meta"]["regularMarketPrice"]
 
 def rebase(prev, now, field="base", week=False):
     """하루 한 번(한국 아침 7시, 미국장 끝난 뒤) 직전 데이터의 순위를 '어제 순위'로 굳혀요. 상위 1000개만.
@@ -93,11 +104,25 @@ def main(prev):
             except (KeyError, IndexError, TypeError): pass
         return out
 
+    # Yahoo의 배당률은 최근 배당 한 번을 1년 내내 주는 걸로 쳐서, 특별 배당이 있으면 크게 틀려요(삼성전자 10%).
+    # 배당률을 보여 주는 회사만 실제 1년 치를 더해요. dp=[확인한 날, 1년 치 배당금]. 한 번에 DIVS개씩, 7일마다 다시.
+    # 1개월 단위로 물어야 해요. 3개월로 물으면 매달 주는 배당(리얼티인컴)이 빠져요
+    today = dt.datetime.now(dt.timezone.utc).date()
+    kr = json.loads(Path(__file__).with_name("kr.json").read_text())
+    pay = [r for i, r in enumerate(rows) if (i < 1000 or r["symbol"] in kr) and r.get("div") and r.get("price")]
+    old = {r["symbol"]: r["dp"] for r in prev.get("rows", []) if r.get("dp")}
+    def paid(r):
+        d = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(r['symbol'])}?range=2y&interval=1mo&events=div")
+        try: old[r["symbol"]] = [str(today), round(year_div(d, dt.datetime.now().timestamp()) * r["price"], 6)]
+        except (KeyError, IndexError, TypeError, ZeroDivisionError): pass  # 못 받으면 지난번 값 그대로
+
     syms = [r["symbol"] for r in rows]
     sparks, hists = {}, {}
     with ThreadPoolExecutor(6) as ex:
         for part in ex.map(spark, [syms[i:i + 20] for i in range(0, len(syms), 20)]): sparks.update(part)
         for part in ex.map(hist, [syms[i:i + 20] for i in range(0, 200, 20)]): hists.update(part)
+        week = str(today - dt.timedelta(days=7))
+        list(ex.map(paid, sorted([r for r in pay if old.get(r["symbol"], [""])[0] <= week], key=lambda r: old.get(r["symbol"], [""])[0])[:DIVS]))
         list(ex.map(country, [s for s in syms if s not in cache or s not in scache][:MAX]))
     fx = get("https://query1.finance.yahoo.com/v7/finance/quote?symbols=KRW%3DX")  # 원화 보기용 1달러=몇 원
     try: data["krw"] = fx["quoteResponse"]["result"][0]["regularMarketPrice"]
@@ -118,6 +143,10 @@ def main(prev):
     except Exception as e: print("코인·ETF 못 받음:", e)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
     SCACHE.write_text(json.dumps(scache, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
+    for r in pay:  # 아직 확인 못 한 회사는 틀린 숫자 대신 비워 둬요
+        r["dp"] = old.get(r["symbol"])
+        r["div"] = round(r["dp"][1] / r["price"] * 100, 2) or None if r["dp"] else None
+    print("dividends", sum(1 for r in pay if r["dp"]), "of", len(pay))
     for r in rows:
         if r["symbol"] in cache: r["country"] = cache[r["symbol"]]
         if scache.get(r["symbol"]): r["sector"] = scache[r["symbol"]]
