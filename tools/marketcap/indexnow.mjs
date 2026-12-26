@@ -9,7 +9,7 @@ const [dir, ...opt] = process.argv.slice(2);
 const key = fs.readdirSync(dir).find(f => /^[0-9a-f]{32}\.txt$/.test(f))?.slice(0, 32);
 if (!key) throw new Error('IndexNow key file missing');
 const all = [...fs.readFileSync(path.join(dir, 'marketcap/sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)/g)].map(m => m[1]);
-const ranking = u => /\/marketcap\/([a-z]{2}\/((country|sector)\/[^/]+\/|crypto\/|etf\/)?)?$/.test(u);
+const ranking = u => /\/marketcap\/([a-z]{2}\/((country|sector)\/[^/]+\/|crypto\/|etf\/|vs\/|fx\/([a-z]{3}\/)?)?)?$/.test(u);
 const urlList = opt.includes('all') ? all : all.filter(ranking);
 if (!urlList.length || urlList.length > 10000) throw new Error(`bad url count ${urlList.length}`);
 console.log(`${urlList.length} of ${all.length} urls`);

@@ -237,6 +237,8 @@ const API='https://marketcap-proto.ai-call-worker.workers.dev';
 const SEC=s=>D.sec?.[s]||esc(s);
 const kday=x=>new Date(x*1000).toLocaleDateString(L,{month:'short',day:'numeric',weekday:'short'});
 const dname=s=>by[s]?nm(by[s]):FXP(s)?esc(CN.of(FXP(s).a)):XA(s)?esc(cname(XA(s))):esc(MN(s)[0]);
+// 맨 아래 링크: 검색용 페이지를 내 언어로 (글은 index.html에 한국어로 적혀 있어요)
+{const P=PAGE[LANG],n=c=>new Intl.DisplayNames(L,{type:'region'}).of(c),l=[P.list,P.cH.replace('{0}',n('KR')),P.cH.replace('{0}',n('US')),P.xH,P.eH,t('lk.fx'),t('lk.vs')];[...links.children].forEach((a,i)=>{a.textContent=l[i];a.href=a.getAttribute('href').replace('ko/',LANG+'/')})}
 // 회사별 주소(?c=NVDA): 열면 주소·제목·검색 설명을 그 회사로, 닫으면 원래대로
 const SITE='https://langshorts.com/marketcap/';
 const meta=(sel,make)=>document.head.querySelector(sel)||document.head.appendChild(Object.assign(document.createElement(make[0]),make[1]));
@@ -248,7 +250,7 @@ function seo(s){
   meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t(FXP(s)?'fx.r':'d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
   // 상위 회사는 검색용 정적 페이지(/marketcap/<언어>/<slug>/)가 원본이에요. 1000위 근처는 매일 바뀌어 900위까지만
   const c=s?'?'+new URLSearchParams({c:s,lang:LANG}):'',ci=cx.findIndex(x=>x.symbol===s);
-  meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900?`${SITE}${LANG}/${SLUG(s,r.name)}/`:ci>=0&&ci<150?`${SITE}${LANG}/crypto/${CSLUG(cx[ci])}/`:SITE+c;
+  meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900||r&&KR_NAMES[s]&&/ko|en/.test(LANG)?`${SITE}${LANG}/${SLUG(s,r.name)}/`:ci>=0&&ci<150?`${SITE}${LANG}/crypto/${CSLUG(cx[ci])}/`:SITE+c;
 }
 sheet.addEventListener('close',()=>{dSym=null;seo(null)});
 // 폰: 맨 위에서(또는 머리 부분을 잡고) 아래로 쓸어내리면 손가락을 따라 내려가며 닫혀요
@@ -490,9 +492,10 @@ let visTimer;
 // 지난번에 본 이름·방문자 수를 이 기기에 기억해 두고 먼저 보여 줘요. 로그아웃하면 지워요
 const keep=(k,v)=>{try{v?localStorage.setItem(k,JSON.stringify(v)):localStorage.removeItem(k)}catch(e){}},kept=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
 const kstDay=()=>new Date(Date.now()+324e5).toISOString().slice(0,10);
+const VFROM={naver:'네이버',naverblog:'네이버 블로그·카페',google:'구글',daum:'다음',search:'다른 검색',instagram:'인스타그램',threads:'스레드',facebook:'페이스북',x:'X(트위터)',kakao:'카카오톡',youtube:'유튜브',ai:'AI 챗봇',community:'커뮤니티',home:'랭쇼츠 홈',direct:'주소 직접·알 수 없음',other:'그 밖의 사이트'};
 function showVis(v){const el=document.getElementById('vis');
   el.querySelector('summary').innerHTML=`👀&nbsp;<i>오늘&nbsp;</i>${num(v.today)}<i>명</i>`;
-  el.querySelector('div').innerHTML=`오늘 <b>${num(v.today)}명</b><br>어제 <b>${num(v.yesterday)}명</b><br>최근 7일 <b>${num(v.week)}명</b>`;el.hidden=false}
+  el.querySelector('div').innerHTML=`오늘 <b>${num(v.today)}명</b><br>어제 <b>${num(v.yesterday)}명</b><br>최근 7일 <b>${num(v.week)}명</b>`+(v.from?.length?`<table><tr><th>들어온 곳</th><th>오늘</th><th>어제</th><th>7일</th></tr>${v.from.map(([k,...n])=>`<tr><td>${VFROM[k]||VFROM.other}</td>${n.map(x=>`<td>${num(x)}</td>`).join('')}</tr>`).join('')}</table>`:'');el.hidden=false}
 async function drawVis(){
   const el=document.getElementById('vis');clearTimeout(visTimer);
   try{
