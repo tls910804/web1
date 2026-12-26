@@ -84,3 +84,16 @@ test('할 말 추천 요청과 단어 정리', () => {
   assert.deepEqual(cleanWords([{ w: ' extra ', m: '더' }, { w: 1 }, null, { w: 'a', m: '' }]), [{ w: 'extra', m: '더' }]);
   assert.deepEqual(cleanWords('x'), []);
 });
+test('배우는 말: 아는 것만 통과, 없으면 영어 그대로', () => {
+  const { next: _n, said: _s, ...sug } = ok;
+  assert.equal(invalid({ ...ok, learn: 'ja', mute: true }), null);
+  for (const learn of ['fr', 'toString', '', 5 as never]) assert.equal(invalid({ ...ok, learn }), 'learn');
+  assert.equal(systemPrompt({ ...ok, learn: 'en' }), systemPrompt(ok)); // 예전 앱(값 없음)과 영어는 같은 지시문
+  assert.equal(fixPrompt({ ...ok, how: 'said', learn: 'en' }), fixPrompt({ ...ok, how: 'said' }));
+  assert.match(systemPrompt(ok), /short English practice[\s\S]*at most 25 words in total, simple everyday English\./);
+  for (const p of [systemPrompt({ ...ok, learn: 'ja', lang: 'ko' }), fixPrompt({ ...ok, how: 'said', learn: 'ja', lang: 'ko' }), suggestPrompt({ ...sug, learn: 'ja', lang: 'ko' })]) {
+    assert.match(p, /only in Japanese/); assert.match(p, /Korean/); assert.doesNotMatch(p, /English/);
+  }
+  assert.match(suggestPrompt({ ...sug, learn: 'zh' }), /at most 24 characters/);
+  assert.match(suggestPrompt({ ...sug, learn: 'es' }), /at most 12 words/);
+});

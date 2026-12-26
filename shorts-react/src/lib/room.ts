@@ -15,7 +15,7 @@ type Room = { at: 'wait' | 'on' | 'closed' | 'limit'; id: string; me: number; qu
 /** lost: 보내는 사이 연결이 끊긴 말 */
 export type NoWhy = 'not_english' | 'length' | 'slow' | 'full' | 'lost' | 'away' | 'expired';
 /** 1대1 방 자리표. 이 기기에만 저장해요 */
-export type Dm = { room: string; pass: string; until: number; name: string; pic: string };
+export type Dm = { room: string; pass: string; until: number; name: string; pic: string; learn?: string }; // learn: 그 방의 언어. 없으면 영어
 /** 방에서 오는 1대1 소식: ask 요청이 왔어요, nope 거절했어요, dm 방이 생겼어요(asked: 내가 요청한 쪽) */
 export type RoomEvent = { t: 'ask' | 'nope'; from: number } | { t: 'dm'; room: string; pass: string; until: number; with: { name: string; pic: string }; asked: boolean };
 const DM_KEY = 'room-dms';
@@ -30,10 +30,10 @@ async function post<T>(path: string, body: object = {}): Promise<{ status: numbe
     return { status: r.status, d: r.ok ? ((await r.json()) as T) : null };
   } catch { return { status: 0, d: null }; }
 }
-export const leaveRoom = async () => !!(await post('/leave')).d;
+export const leaveRoom = async (learn: string) => !!(await post('/leave', { learn })).d;
 /** 사람이 있는 다른 방으로. 'none': 갈 방이 없어요 */
-export const moveRoom = async (me: Me) => {
-  const { status, d } = await post('/move', me);
+export const moveRoom = async (me: Me, learn: string) => {
+  const { status, d } = await post('/move', { ...me, learn });
   return d ? 'ok' : status === 409 ? 'none' : status === 429 ? 'limit' : 'fail';
 };
 
@@ -52,8 +52,8 @@ export async function shrink(file: File): Promise<string> {
   } finally { URL.revokeObjectURL(url); }
 }
 
-/** 방에 들어가서 계속 이어 둬요. 끊기면 스스로 다시 잇고, 못 받은 말만 받아요. me가 바뀌면 방에도 알려요. dm: 1대1 방 자리표가 있으면 그 방으로 */
-export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void, dm?: Dm, onEvent?: (e: RoomEvent) => void) {
+/** 방에 들어가서 계속 이어 둬요. 끊기면 스스로 다시 잇고, 못 받은 말만 받아요. me가 바뀌면 방에도 알려요. learn: 배우는 말(언어마다 방이 달라요). dm: 1대1 방 자리표가 있으면 그 방으로 */
+export function useRoom(me: Me, learn: string, onNo: (why: NoWhy, text: string) => void, dm?: Dm, onEvent?: (e: RoomEvent) => void) {
   const [room, setRoom] = useState<Room>({ at: 'wait', id: '', me: 0, question: '', until: 0, msgs: [], people: [], pics: {} });
   const ws = useRef<WebSocket | null>(null);
   const sending = useRef(''); // 보냈지만 아직 방에 안 뜬 말
@@ -65,7 +65,7 @@ export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void, dm?: D
     const back = (why: NoWhy) => { const t = sending.current; sending.current = ''; if (t) no.current(why, t); };
     const again = () => { setRoom((r) => ({ ...r, at: 'wait' })); timer = window.setTimeout(open, Math.min(15000, 1000 * 2 ** tries++)); };
     const open = async () => {
-      const { status, d } = dm ? { status: 200, d: dm } : await post<{ room: string; pass: string }>('/join', prof.current);
+      const { status, d } = dm ? { status: 200, d: dm } : await post<{ room: string; pass: string }>('/join', { ...prof.current, learn });
       if (dead) return;
       if (status === 429) { setRoom((r) => ({ ...r, at: 'limit' })); return; }
       if (!d) { again(); return; }
@@ -76,7 +76,7 @@ export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void, dm?: D
       w.onopen = () => w.send(JSON.stringify({ t: 'hi', pass: d.pass, after: last }));
       beat = window.setInterval(() => {
         if (Date.now() - heard > 60000) w.close(); else if (w.readyState === 1) w.send('ping');
-        if (!dm && Date.now() - told > BEAT) { told = Date.now(); post('/join', prof.current); }
+        if (!dm && Date.now() - told > BEAT) { told = Date.now(); post('/join', { ...prof.current, learn }); }
       }, 25000);
       w.onmessage = (e) => {
         heard = Date.now();
@@ -106,7 +106,7 @@ export function useRoom(me: Me, onNo: (why: NoWhy, text: string) => void, dm?: D
   }, []);
   // 프로필을 바꾸면 방에 다시 알려요 (처음 들어갈 때 이미 보냈으면 그대로)
   const sent = useRef(me);
-  useEffect(() => { if (!dm && sent.current !== me && room.at === 'on') { sent.current = me; post('/join', me); } }, [me, room.at]);
+  useEffect(() => { if (!dm && sent.current !== me && room.at === 'on') { sent.current = me; post('/join', { ...me, learn }); } }, [me, room.at]);
   /** 못 보냈으면 false */
   const say = (text: string) => {
     if (ws.current?.readyState !== 1 || room.at !== 'on') return false;

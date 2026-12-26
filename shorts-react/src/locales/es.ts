@@ -1184,4 +1184,12 @@ export const es: Record<string, string> = {
   "조건에 맞는 문단이 없어요": "No hay párrafos con este filtro",
   "문장 탭의 필터에서 난이도를 바꿔 보세요.": "Prueba otro nivel en el filtro de la pestaña Frases.",
   "문장 탭으로 가기": "Ir a Frases",
+  "{l}로 써 보세요": "Escríbelo en {l}",
+  "{l}로 직접 써드려요": "Te lo escribimos en {l}",
+  "내 언어로 써도 *{l}로 바꿔* 줘요": "Escribe en tu idioma y *lo pasa al {l}*",
+  "여럿이 함께 {l}로": "Hablen juntos en {l}",
+  "*최대 6명*이 함께 {l}로 얘기해요": "*Hasta 6 personas* hablan en {l}",
+  "방에는 {l}만 보낼 수 있어요": "Aquí solo puedes enviar {l}",
+  "{l}로만 보내요. 내 언어로 쓰면 {l}로 바꿔 드려요": "Solo en {l}. Escribe en tu idioma y lo pasamos al {l}",
+  "{l}로 이렇게 보내시겠어요?": "¿Lo envío así en {l}?",
 };

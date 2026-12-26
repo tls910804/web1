@@ -4,19 +4,20 @@ import { Icon } from '../components/Icon';
 import { Grab } from '../components/Layer';
 import { aiFix, aiLimited, aiOn, aiSuggest, aiTranslate, type Fix, type Word } from '../lib/callAi';
 import { load, put } from '../lib/chat';
-import { needsEnglish } from '../lib/native';
+import { needsLearn } from '../lib/native';
+import { langIn, langTag } from '../lib/text';
 import { dropDm, leaveRoom, loadDms, moveRoom, saveDm, shrink, useRoom, type Dm, type Me, type NoWhy, type Person, type RoomEvent } from '../lib/room';
 import { sfx } from '../lib/sfx';
 import { useUi } from '../ui';
 import { AskTip, Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, useMic, Words } from './ChatParts';
 
-// 그룹방: 모르는 사람들과 영어로 얘기하는 하루짜리 방. 들어가면 서버가 빈자리 있는 방을 무작위로 골라 줘요
+// 그룹방: 모르는 사람들과 배우는 말로 얘기하는 하루짜리 방 (언어마다 따로). 들어가면 서버가 빈자리 있는 방을 무작위로 골라 줘요
 const ME_KEY = 'room-me';
 const SEEN_KEY = 'room-seen'; // 처음 안내를 닫았는지
 const NAMES = ['Sunny', 'Mango', 'Cloud', 'Pebble', 'Coco', 'Maple', 'Pixel', 'Olive', 'Comet', 'Peach', 'Waffle', 'Breeze', 'Kiwi', 'Panda', 'Mocha', 'Star'];
 const anyName = () => NAMES[Math.floor(Math.random() * NAMES.length)];
 const WHY: Record<NoWhy, string> = {
-  not_english: '방에는 영어만 보낼 수 있어요', length: '너무 길어요. 조금 줄여 주세요', slow: '너무 빨라요. 잠시 뒤에 다시 보내 주세요',
+  not_english: '방에는 {l}만 보낼 수 있어요', length: '너무 길어요. 조금 줄여 주세요', slow: '너무 빨라요. 잠시 뒤에 다시 보내 주세요',
   full: '이 방에는 더 쓸 수 없어요', lost: '연결이 끊겨서 못 보냈어요. 다시 보내 주세요',
   away: '지금 방에 없는 사람이에요', expired: '요청이 끝났어요. 다시 요청해 달라고 해 주세요',
 };
@@ -32,11 +33,11 @@ function loadMe(): Me {
 }
 
 /** dm이 있으면 그 1대1 방, 없으면 그룹방. onDm: 1대1 방 열기, onList: 대화 목록 */
-export function Room({ onHome, onList, onDm, dm }: { onHome: () => void; onList: () => void; onDm: (d: Dm) => void; dm?: Dm }) {
+export function Room({ learn, onHome, onList, onDm, dm }: { learn: string; onHome: () => void; onList: () => void; onDm: (d: Dm) => void; dm?: Dm }) {
   const [me, setMe] = useState(loadMe);
   const [turn, setTurn] = useState(0); // 다른 방으로 가면 화면을 처음부터 다시 그려요
   const save = (m: Me) => { put(ME_KEY, m); setMe(m); };
-  return <Talk key={`${dm?.room}${turn}`} me={me} dm={dm} onMe={save} onBack={dm ? onList : onHome} onList={onList} onDm={onDm} onMoved={() => setTurn((t) => t + 1)} />;
+  return <Talk key={`${dm?.room}${turn}`} me={me} learn={learn} dm={dm} onMe={save} onBack={dm ? onList : onHome} onList={onList} onDm={onDm} onMoved={() => setTurn((t) => t + 1)} />;
 }
 
 /** 대화 목록: 맨 위 그룹방, 아래로 1대1 방 (이 기기에 저장된 자리표) */
@@ -115,9 +116,9 @@ function EditMe({ me, c, onSave, onLeave }: { me: Me; c: number; onSave: (m: Me)
   );
 }
 
-function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm; onMe: (m: Me) => void; onBack: () => void; onList: () => void; onDm: (d: Dm) => void; onMoved: () => void }) {
+function Talk({ me, learn, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; learn: string; dm?: Dm; onMe: (m: Me) => void; onBack: () => void; onList: () => void; onDm: (d: Dm) => void; onMoved: () => void }) {
   const { speak, openDialog, openSheet, closeLayer, toast } = useUi();
-  const native = uiLang();
+  const native = uiLang(), tag = langTag(learn), l = langIn(learn);
   const [text, setText] = useState('');
   const [draft, setDraft] = useState<{ src: string; r: { text: string; words: Word[] } | 'wait' | null } | null>(null); // 모국어로 쓴 말: 나만 보여요
   const [tr, setTr] = useState<Record<number, string | 'wait'>>({}); // 번역해 본 말
@@ -131,13 +132,13 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
   const box = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const alive = useRef(true);
-  const mic = useMic('en', (t) => write(t));
-  const r = useRoom(me, (why, t) => { setText((x) => x || t); if (why === 'away' || why === 'expired') toast(tt(WHY[why])); else mic.setNote(tt(WHY[why])); }, dm, (e) => event.current(e));
+  const mic = useMic(learn, (t) => write(t));
+  const r = useRoom(me, learn, (why, t) => { setText((x) => x || t); if (why === 'away' || why === 'expired') toast(tt(WHY[why])); else mic.setNote(tt(WHY[why], { l })); }, dm, (e) => event.current(e));
   const person = (id: number) => r.people.find((p) => p.id === id);
   // 1대1 소식: 요청이 오면 물어보고, 방이 생기면 목록에 저장해요. 수락한 쪽은 바로 그 방으로
   const event = useRef((_: RoomEvent) => {});
   event.current = (e) => {
-    if (e.t === 'dm') { const d = { room: e.room, pass: e.pass, until: e.until, name: e.with.name, pic: e.with.pic }; saveDm(d); if (e.asked) toast(tt('{n}님이 수락했어요. 대화 목록에서 이어서 얘기해요', { n: d.name })); else onDm(d); return; }
+    if (e.t === 'dm') { const d = { room: e.room, pass: e.pass, until: e.until, name: e.with.name, pic: e.with.pic, learn }; saveDm(d); if (e.asked) toast(tt('{n}님이 수락했어요. 대화 목록에서 이어서 얘기해요', { n: d.name })); else onDm(d); return; }
     const p = person(e.from), n = p?.name ?? '';
     if (e.t === 'nope') return toast(tt('{n}님이 이번엔 거절했어요', { n }));
     sfx('get');
@@ -164,7 +165,7 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
     first.current = false; }, [r.msgs.length, draft]);
 
   // AI에게 줄 방 상황 (첨삭·추천). 남이 한 말은 'ai', 내 말은 'me'
-  const scene = { title: `A group chat with strangers. Today's question: ${r.question}`.slice(0, 80), who: 'the others', role: 'group chat friends', level: 'beginner', mission: ['small talk'] };
+  const scene = { title: `A group chat with strangers. Today's question: ${r.question}`.slice(0, 80), who: 'the others', role: 'group chat friends', level: 'beginner', mission: ['small talk'], learn };
   const history = (upto = r.msgs.length) => {
     const h = r.msgs.slice(0, upto).slice(-6).map((m) => ({ who: m.who === r.me ? 'me' as const : 'ai' as const, en: m.text }));
     return h.length ? h : [{ who: 'ai' as const, en: r.question }];
@@ -173,20 +174,20 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
   const send = (t: string, pick = false) => {
     if (r.say(t)) { if (pick) picked.current.add(t); setText(''); setDraft(null); setSug(null); mic.setNote(''); } else { setText(t); mic.setNote(tt(WHY.lost)); }
   };
-  const toEnglish = async (src: string) => {
+  const toLearn = async (src: string) => {
     setText(''); setSug(null); setDraft({ src, r: 'wait' });
-    const got = await aiTranslate(src, 'en', [...r.msgs].reverse().find((m) => m.who !== r.me)?.text);
+    const got = await aiTranslate(src, learn, [...r.msgs].reverse().find((m) => m.who !== r.me)?.text);
     if (alive.current) setDraft((d) => (d?.src === src ? { src, r: got } : d));
   };
   function write(raw: string) {
     const t = raw.trim();
     if (!t) return;
-    if (needsEnglish(t, native)) toEnglish(t); else send(t);
+    if (needsLearn(t, native, learn)) toLearn(t); else send(t);
   }
   const translate = async (id: number, en: string) => {
     if (tr[id]) { setShut((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id])); return; }
     setTr((x) => ({ ...x, [id]: 'wait' }));
-    const got = await aiTranslate(en, 'en');
+    const got = await aiTranslate(en, learn);
     if (!alive.current) return;
     setTr(({ [id]: _, ...x }) => (got ? { ...x, [id]: got.text } : x));
     if (!got) toast(aiLimited ? tt('오늘 쓸 수 있는 번역을 다 썼어요. 내일 다시 써 주세요') : tt('지금은 번역을 못 불러왔어요. 잠시 뒤에 다시 해 주세요'));
@@ -209,7 +210,7 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
   };
   const move = async () => {
     setMoving(true);
-    const got = await moveRoom(me);
+    const got = await moveRoom(me, learn);
     if (!alive.current) return;
     setMoving(false);
     if (got === 'ok') { toast(tt('다른 방에 들어왔어요')); onMoved(); }
@@ -221,7 +222,7 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
   ]);
   const leave = () => openDialog(tt('방에서 나갈까요?'), tt('다시 들어오면 다른 방일 수 있어요'), [
     { label: tt('취소') },
-    { label: tt('나가기'), kind: 'dark', fn: async () => { if (await leaveRoom()) onBack(); else toast(tt('지금은 나가지 못했어요. 잠시 뒤에 다시 해 주세요')); } },
+    { label: tt('나가기'), kind: 'dark', fn: async () => { if (await leaveRoom(learn)) onBack(); else toast(tt('지금은 나가지 못했어요. 잠시 뒤에 다시 해 주세요')); } },
   ]);
   const editMe = () => openSheet(<EditMe me={me} c={r.me} onSave={(m) => { closeLayer(); onMe(m); }} onLeave={() => { closeLayer(); leave(); }} />);
   const showPerson = (p: Person) => (p.id === r.me ? editMe() : openSheet(<Profile p={p} pic={r.pics[p.id]} onAsk={dm ? undefined : () => askDm(p)} />));
@@ -232,7 +233,7 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
       <header className="ct-head">
         <button aria-label={tt('뒤로')} onClick={onBack}><Icon name="back" /></button>
         {dm ? <p><b>{dm.name}</b><small role="status">{r.at === 'on' ? `${other?.gone ? tt('대화방을 나갔어요') : other?.on ? tt('접속 중') : tt('지금은 없어요')} · ${left(r.until)}` : r.at === 'wait' ? tt('연결하는 중…') : ''}</small></p>
-          : <p><b lang="en">{r.question || tt('그룹방')}</b><small role="status">{r.at === 'on' ? `${tt('{n}명', { n: here.length })} · ${left(r.until)}` : r.at === 'wait' ? tt('연결하는 중…') : ''}</small></p>}
+          : <p><b lang={tag}>{r.question || tt('그룹방')}</b><small role="status">{r.at === 'on' ? `${tt('{n}명', { n: here.length })} · ${left(r.until)}` : r.at === 'wait' ? tt('연결하는 중…') : ''}</small></p>}
         {dm ? <button className="out" onClick={leaveDm}>{tt('나가기')}</button> : <>
           <button className="rd" aria-label={tt('대화 목록')} onClick={onList}><Icon name="chat" />{loadDms().length > 0 && <i className="dot" />}</button>
           <button className="out" disabled={moving || r.at !== 'on'} onClick={move}><Icon name="swap" />{tt('다른 방')}</button>
@@ -255,7 +256,7 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
               <button className="rm-hi-x" aria-label={tt('닫기')} onClick={() => { put(SEEN_KEY, true); setSeen(true); }}><Icon name="close" /></button>
             </div>
             <ul>
-              <li><i><Icon name="globe" /></i>{tt('영어로만 보내요. 내 언어로 쓰면 영어로 바꿔 드려요')}</li>
+              <li><i><Icon name="globe" /></i>{tt('{l}로만 보내요. 내 언어로 쓰면 {l}로 바꿔 드려요', { l })}</li>
               <li><i><Icon name="shield" /></i>{tt('전화번호, 주소, 다른 앱 아이디는 남기지 마세요')}</li>
               <li><i><Icon name="clock" /></i>{tt('하루 뒤에 방이 닫히고 대화도 지워져요')}</li>
             </ul>
@@ -269,9 +270,9 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
             const f = fix[m.id];
             return (
               <div key={m.id} className={`me${same ? ' same' : ''}`}>
-                <div className="bub" lang="en">{m.text}</div>
+                <div className="bub" lang={tag}>{m.text}</div>
                 {aiOn && !picked.current.has(m.text) && (open === m.id
-                  ? (f === 'wait' ? <FixWait /> : <FixCard said={m.text} f={f ?? undefined} b={f ? { en: f.better, tr: f.tr } : null} onClose={() => setOpen(null)} />)
+                  ? (f === 'wait' ? <FixWait /> : <FixCard said={m.text} lang={learn} f={f ?? undefined} b={f ? { en: f.better, tr: f.tr } : null} onClose={() => setOpen(null)} />)
                   : <button className={`ct-chip${f ? '' : ' quiet'}`} onClick={() => askFix(i)}><Icon name="pencil" />{f ? tt('첨삭 보기') : tt('첨삭하기')}</button>)}
               </div>
             );
@@ -282,8 +283,8 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
               {same || !p ? <i className="rm-gap" /> : <button className="rm-at" aria-label={tt('{n}의 프로필', { n: p.name })} onClick={() => showPerson(p)}><Face name={p.name} pic={r.pics[p.id]} c={dm ? p.name.charCodeAt(0) : p.id} /></button>}
               <div>
                 {!same && <small className="nm">{p?.name ?? ''}</small>}
-                <button className="bub" aria-label={`${m.text} ${tt('듣기')}`} onClick={() => speak(m.text, 'en')}><span lang="en">{m.text}</span>{on && t !== 'wait' && <small className="rm-trtx" lang={native}>{t}</small>}</button>
-                {native !== 'en' && <button className={`rm-tr${t === 'wait' ? ' wait' : ''}`} aria-expanded={on} aria-busy={t === 'wait'} disabled={t === 'wait'} onClick={() => translate(m.id, m.text)}>
+                <button className="bub" aria-label={`${m.text} ${tt('듣기')}`} onClick={() => speak(m.text, learn)}><span lang={tag}>{m.text}</span>{on && t !== 'wait' && <small className="rm-trtx" lang={native}>{t}</small>}</button>
+                {native !== learn && <button className={`rm-tr${t === 'wait' ? ' wait' : ''}`} aria-expanded={on} aria-busy={t === 'wait'} disabled={t === 'wait'} onClick={() => translate(m.id, m.text)}>
                   <Icon name="lang" /><span>{t === 'wait' ? tt('번역하는 중') : on ? tt('원문만 보기') : tt('번역 보기')}</span>
                 </button>}
               </div>
@@ -293,12 +294,12 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
         {draft && <>
           <div className="me"><div className="bub native" lang={native}>{draft.src}</div></div>
           <div className="ct-card">
-            <small className="dir">{tt('영어로 이렇게 보내시겠어요?')} · {tt('나만 보여요')}</small>
+            <small className="dir">{tt('{l}로 이렇게 보내시겠어요?', { l })} · {tt('나만 보여요')}</small>
             {draft.r === 'wait' ? <Dots /> : draft.r ? <>
-              <p className="ct-xbig" lang="en">{draft.r.text}</p>
-              <div className="ct-acts"><button className="ct-chip pri" onClick={() => { if (draft.r && draft.r !== 'wait') { sfx('send'); send(draft.r.text.slice(0, 300), true); } }}><Send />{tt('이대로 보내기')}</button><Hear text={draft.r.text} lang="en" /><button className="ct-chip quiet" onClick={() => setDraft(null)}>{tt('취소')}</button></div>
-              <Words words={draft.r.words} lang="en" />
-            </> : <><p className="why">{aiLimited ? tt('오늘 쓸 수 있는 번역을 다 썼어요. 내일 다시 써 주세요') : tt('지금은 번역을 못 불러왔어요. 잠시 뒤에 다시 해 주세요')}</p><div className="ct-acts"><button className="ct-chip" onClick={() => toEnglish(draft.src)}><Icon name="repeat" />{tt('다시 시도')}</button></div></>}
+              <p className="ct-xbig" lang={tag}>{draft.r.text}</p>
+              <div className="ct-acts"><button className="ct-chip pri" onClick={() => { if (draft.r && draft.r !== 'wait') { sfx('send'); send(draft.r.text.slice(0, 300), true); } }}><Send />{tt('이대로 보내기')}</button><Hear text={draft.r.text} lang={learn} /><button className="ct-chip quiet" onClick={() => setDraft(null)}>{tt('취소')}</button></div>
+              <Words words={draft.r.words} lang={learn} />
+            </> : <><p className="why">{aiLimited ? tt('오늘 쓸 수 있는 번역을 다 썼어요. 내일 다시 써 주세요') : tt('지금은 번역을 못 불러왔어요. 잠시 뒤에 다시 해 주세요')}</p><div className="ct-acts"><button className="ct-chip" onClick={() => toLearn(draft.src)}><Icon name="repeat" />{tt('다시 시도')}</button></div></>}
           </div>
         </>}
         {(r.at === 'closed' || r.at === 'limit') && (
@@ -312,14 +313,14 @@ function Talk({ me, dm, onMe, onBack, onList, onDm, onMoved }: { me: Me; dm?: Dm
           <small className="ct-xhd">{tt('이렇게 말해 보는 건 어때요?')}<button aria-label={tt('닫기')} onClick={() => setSug(null)}><Icon name="close" /></button></small>
           {sug === 'wait' ? <Dots /> : sug?.map((s) => (
             <div key={s.en} className="ct-xop">
-              <button onClick={() => { setSug(null); setText(s.en); input.current?.focus(); }}><b lang="en">{s.en}</b>{s.tr && <span>{s.tr}</span>}</button>
-              <button aria-label={`${s.en} ${tt('듣기')}`} onClick={() => speak(s.en, 'en')}><Icon name="speak" /></button>
+              <button onClick={() => { setSug(null); setText(s.en); input.current?.focus(); }}><b lang={tag}>{s.en}</b>{s.tr && <span>{s.tr}</span>}</button>
+              <button aria-label={`${s.en} ${tt('듣기')}`} onClick={() => speak(s.en, learn)}><Icon name="speak" /></button>
             </div>
           ))}
         </div>
       </Rise>
       {aiOn && (r.at === 'on' || r.at === 'wait') && <AskTip on={!!sug} disabled={r.at !== 'on'} onAsk={suggest} />}
-      {(r.at === 'on' || r.at === 'wait') && <Foot value={text} onChange={setText} onSend={() => write(text)} placeholder={tt('영어로 써 보세요')} lang="en" mic={mic} max={200} busy={r.at !== 'on'} inputRef={input} />}
+      {(r.at === 'on' || r.at === 'wait') && <Foot value={text} onChange={setText} onSend={() => write(text)} placeholder={tt('{l}로 써 보세요', { l })} lang={tag} mic={mic} max={200} busy={r.at !== 'on'} inputRef={input} />}
     </section>
   );
 }

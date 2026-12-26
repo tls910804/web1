@@ -13,6 +13,12 @@ export function lang(code: string) {
 /** 카드 위에 붙는 언어 이름: 한국어 화면은 그 나라 말(English, 日本語), 다른 화면은 화면 언어로 (Korean) */
 export const langName = (code: string) => (uiLang() === 'ko' ? lang(code).name : tt(lang(code).ko));
 
+/** 문장 가운데 넣는 언어 이름: '영어로' → 'in English', 'en inglés', 'dalam bahasa Inggris', 'bằng tiếng Anh' */
+export function langIn(code: string) {
+  const n = tt(lang(code).ko), ui = uiLang();
+  return ui === 'id' ? `bahasa ${n.replace(/^bahasa /i, '')}` : ui === 'es' || ui === 'vi' ? n[0].toLowerCase() + n.slice(1) : n;
+}
+
 export function trOf(obj: Record<string, string> | undefined, native: string): string {
   if (!obj) return '';
   return obj[native] || obj.ko || obj.en || Object.values(obj)[0] || '';

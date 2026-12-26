@@ -2,6 +2,7 @@ import { useState, type CSSProperties } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { loadSaved, PEOPLE, type Person } from '../lib/chat';
+import { useStore } from '../store';
 import { useUi } from '../ui';
 import { ChatHome, type Place } from './ChatHome';
 import { ChatTalk } from './ChatTalk';
@@ -27,30 +28,36 @@ function deep(hex: string) {
   return `hsl(${Math.round(h)} 68% 46%)`;
 }
 
+/** 배우는 언어를 바꾸면 처음부터 다시 그려요 (대화와 방이 언어마다 달라요) */
 export function Chat() {
+  const learn = useStore().state.learn[0];
+  return <Tab key={learn} learn={learn} />;
+}
+
+function Tab({ learn }: { learn: string }) {
   const [at, setAt] = useState<Place | 'home' | 'list'>('home');
   const [dm, setDm] = useState<Dm | undefined>(); // 열어 둔 1대1 방
   const [tab, setTab] = useState<Place>('talk'); // 첫 화면에서 보던 탭
   // 대화를 열면 하던 대화로 바로. 처음이면 사람 고르기(null)부터
-  const last = () => { const p = PEOPLE.find((x) => x.id === loadSaved()[0]?.id); return p ? { p, picked: false } : null; };
+  const last = () => { const p = PEOPLE.find((x) => x.id === loadSaved(learn)[0]?.id); return p ? { p, picked: false } : null; };
   const [who, setWho] = useState<{ p: Person; picked: boolean } | null>(last);
   const home = () => setAt('home');
   const openDm = (d: Dm) => { setDm(d); setAt('room'); };
   const list = () => { setDm(undefined); setAt('list'); };
   if (at === 'home') return <ChatHome tab={tab} onTab={setTab} onOpen={(p) => { setDm(undefined); setAt(p); }} onList={list} />;
   if (at === 'list') return <RoomList onBack={home} onRoom={() => { setDm(undefined); setAt('room'); }} onDm={openDm} />;
-  if (at === 'room') return <Room key={dm?.room ?? 'group'} dm={dm} onHome={home} onList={list} onDm={openDm} />;
+  if (at === 'room') return <Room key={dm?.room ?? 'group'} learn={dm ? dm.learn ?? 'en' : learn} dm={dm} onHome={home} onList={list} onDm={openDm} />;
   if (at === 'tr') return <ChatTrans onHome={home} />;
-  if (who) return <ChatTalk key={who.p.id} p={who.p} greet={who.picked} onBack={() => setWho(null)} />;
-  return <People onHome={() => { setWho(last()); home(); }} onOpen={(p) => setWho({ p, picked: true })} />;
+  if (who) return <ChatTalk key={who.p.id} p={who.p} learn={learn} greet={who.picked} onBack={() => setWho(null)} />;
+  return <People learn={learn} onHome={() => { setWho(last()); home(); }} onOpen={(p) => setWho({ p, picked: true })} />;
 }
 
 /** 사람 고르기: 시작 버튼을 누르거나 대화에서 뒤로 가면 나와요 */
-function People({ onHome, onOpen: open }: { onHome: () => void; onOpen: (p: Person) => void }) {
+function People({ learn, onHome, onOpen: open }: { learn: string; onHome: () => void; onOpen: (p: Person) => void }) {
   const { openSheet, closeLayer } = useUi();
   const [group, setGroup] = useState('');
   const [q, setQ] = useState<string | null>(null); // null = 검색 닫힘
-  const saved = loadSaved();
+  const saved = loadSaved(learn);
   const word = (q ?? '').trim().toLowerCase();
   const going = (p: Person) => saved.find((x) => x.id === p.id);
   const found = PEOPLE.filter((p) => (SHOWN.includes(p.id) || going(p)) && (!group || p.group === group) && (!word || [p.who, p.role, p.title, p.sub, ...p.traits].some((t) => `${t} ${tt(t)}`.toLowerCase().includes(word))))

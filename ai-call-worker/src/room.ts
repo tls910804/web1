@@ -1,7 +1,7 @@
 import { DurableObject } from 'cloudflare:workers';
 
 // 그룹방: 빈자리가 있는 방에 무작위로 들어가요. 한 방에 최대 6명, 하루 뒤 닫히고 대화는 지워져요.
-// Lobby = 자리 배정(하나), Room = 방 하나하나(메시지 보관·전달)
+// Lobby = 자리 배정(배우는 언어마다 하나), Room = 방 하나하나(메시지 보관·전달)
 export const ROOM = {
   seats: 6,
   hours: 24,
@@ -14,7 +14,16 @@ export const ROOM = {
   maxMsgs: 2000, // 방 하나의 메시지 최대
   dmDays: 7, // 1대1 방이 열려 있는 날
 };
-const QUESTIONS = ['What did you eat today?', "What's your weekend plan?", 'What made you smile today?', 'Coffee or tea? Why?', 'What are you watching these days?', 'Where do you want to travel next?', 'What song do you play on repeat?'];
+// 배우는 언어(허용 목록)와 그 언어로 쓴 오늘의 질문
+const QUESTIONS: Record<string, string[]> = {
+  en: ['What did you eat today?', "What's your weekend plan?", 'What made you smile today?', 'Coffee or tea? Why?', 'What are you watching these days?', 'Where do you want to travel next?', 'What song do you play on repeat?'],
+  ko: ['오늘 뭐 먹었어요?', '주말에 뭐 할 거예요?', '오늘 웃은 일 있었어요?', '커피파예요, 차파예요? 왜요?', '요즘 뭐 봐요?', '다음엔 어디로 여행 가고 싶어요?', '요즘 계속 듣는 노래 있어요?'],
+  ja: ['今日、何食べました？', '週末は何する予定ですか？', '今日、思わず笑ったことは？', 'コーヒー派？それともお茶派？', '最近、何見てますか？', '次はどこに旅行したいですか？', '最近ずっと聴いてる曲は？'],
+  zh: ['今天吃了什么？', '周末打算干什么？', '今天有什么开心的事？', '你爱喝咖啡还是茶？为什么？', '最近在追什么剧？', '下次想去哪儿旅行？', '最近单曲循环的是哪首歌？'],
+  es: ['¿Qué comiste hoy?', '¿Qué planes tienes para el finde?', '¿Qué te hizo sonreír hoy?', '¿Café o té? ¿Por qué?', '¿Qué estás viendo últimamente?', '¿A dónde te gustaría viajar ahora?', '¿Qué canción no dejas de escuchar?'],
+  id: ['Hari ini makan apa?', 'Akhir pekan ini mau ngapain?', 'Apa yang bikin kamu senyum hari ini?', 'Tim kopi atau tim teh? Kenapa?', 'Lagi nonton apa akhir-akhir ini?', 'Habis ini pengin liburan ke mana?', 'Lagu apa yang lagi sering kamu putar?'],
+  vi: ['Hôm nay bạn ăn gì?', 'Cuối tuần này bạn định làm gì?', 'Hôm nay có gì làm bạn cười không?', 'Bạn thích cà phê hay trà? Vì sao?', 'Dạo này bạn đang xem gì?', 'Bạn muốn đi du lịch ở đâu tiếp theo?', 'Dạo này bạn hay nghe bài nào?'],
+};
 
 export interface RoomEnv {
   LOBBY: DurableObjectNamespace<Lobby>;
@@ -31,11 +40,21 @@ export type Msg = { id: number; who: number; text: string; at: number };
 const json = (data: unknown, status: number, origin: string) =>
   Response.json(data, { status, headers: { 'access-control-allow-origin': origin, vary: 'origin' } });
 const clean = (v: unknown, max: number) => (typeof v === 'string' ? v.replace(/[\p{C}\s]+/gu, ' ').trim() : '').slice(0, max);
-const today = () => QUESTIONS[Math.floor(Date.now() / 864e5) % QUESTIONS.length];
+const today = (learn: string) => QUESTIONS[learn][Math.floor(Date.now() / 864e5) % QUESTIONS[learn].length];
 /** 사진은 앱이 줄여 만든 JPEG만 받아요. 아니면 사진 없이 */
 const picture = (v: unknown) => (typeof v === 'string' && v.length <= ROOM.maxPic && /^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]+={0,2}$/.test(v) ? v : '');
-/** 방에는 영어만: 한글·가나·한자가 있으면 앱이 영어로 바꿔서 다시 보내요 */
-const notEnglish = (t: string) => /[\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(t);
+/**
+ * 그 방의 언어가 아닌 글자인지. 그러면 앱이 그 언어로 바꿔서 다시 보내요.
+ * 라틴 문자 언어(en·es·id·vi)끼리는 가리지 않아요. 한국어·일본어·중국어 방에서는 라틴 낱말만 두 개 넘게 쓴 말도 막아요 (OK, BTS 같은 한 낱말은 괜찮아요)
+ */
+const wrongScript = (t: string, learn: string) => {
+  const hangul = /\p{Script=Hangul}/u.test(t), kana = /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(t), han = /\p{Script=Han}/u.test(t);
+  const latin = (t.match(/[\p{Script=Latin}'’]+/gu) ?? []).length > 1;
+  if (learn === 'ko') return kana || han || (latin && !hangul);
+  if (learn === 'ja') return hangul || (!kana && /[你您她们們这這吗嗎么麼呢吧说說谢很]|今天/.test(t)) || (latin && !kana && !han); // 가나 없이 중국어에만 흔한 글자가 있으면 중국어예요
+  if (learn === 'zh') return hangul || kana || (latin && !han);
+  return hangul || kana || han;
+};
 
 export default {
   async fetch(req: Request, env: RoomEnv): Promise<Response> {
@@ -54,15 +73,17 @@ export default {
     if (req.method !== 'POST' || !['/join', '/move', '/leave'].includes(url.pathname)) return json({ error: 'not_found' }, 404, origin);
     const raw = await req.text();
     if (raw.length > ROOM.maxPic + 2000) return json({ error: 'bad_request', field: 'size' }, 413, origin);
-    let b: { device?: unknown; name?: unknown; bio?: unknown; pic?: unknown } | null = null;
+    let b: { device?: unknown; name?: unknown; bio?: unknown; pic?: unknown; learn?: unknown } | null = null;
     try { b = JSON.parse(raw); } catch { /* 아래에서 거절 */ }
     const device = b?.device, me: Me = { name: clean(b?.name, 12), bio: clean(b?.bio, ROOM.maxBio), pic: picture(b?.pic) };
     if (typeof device !== 'string' || !/^[\w-]{8,64}$/.test(device)) return json({ error: 'bad_request', field: 'device' }, 400, origin);
-    const lobby = env.LOBBY.get(env.LOBBY.idFromName('en'));
+    const learn = b?.learn ?? 'en'; // 언어를 안 보내는 예전 앱은 영어 방
+    if (typeof learn !== 'string' || !Object.hasOwn(QUESTIONS, learn)) return json({ error: 'bad_request', field: 'learn' }, 400, origin);
+    const lobby = env.LOBBY.get(env.LOBBY.idFromName(learn)); // 자리와 하루 횟수도 언어마다 따로 세요
     if (url.pathname === '/leave') { await lobby.leave(device); return json({ ok: true }, 200, origin); }
     if (!me.name) return json({ error: 'bad_request', field: 'name' }, 400, origin);
     const ip = req.headers.get('cf-connecting-ip') || 'none';
-    const seat = url.pathname === '/move' ? await lobby.move(device, me, ip) : await lobby.join(device, me, ip);
+    const seat = url.pathname === '/move' ? await lobby.move(device, me, ip, learn) : await lobby.join(device, me, ip, learn);
     return typeof seat === 'string' ? json({ error: seat }, seat === 'limit' ? 429 : 409, origin) : json(seat, 200, origin);
   },
 };
@@ -100,7 +121,7 @@ export class Lobby extends DurableObject<RoomEnv> {
   }
 
   /** 내 자리가 있으면 그 방, 없으면 무작위 방. 갈 방이 없으면 새 방을 열어요 */
-  async join(device: string, me: Me, ip: string): Promise<Seat | 'limit'> {
+  async join(device: string, me: Me, ip: string, learn: string): Promise<Seat | 'limit'> {
     const now = Date.now();
     // 닫힌 방과 어제 기록 치우기
     this.sql.exec('DELETE FROM seats WHERE room IN (SELECT id FROM rooms WHERE until<=?)', now);
@@ -112,26 +133,26 @@ export class Lobby extends DurableObject<RoomEnv> {
       if (!this.allow(ip)) return 'limit';
       let room: Omit<Open, 'n'> | undefined = this.pick();
       if (!room) {
-        room = { id: this.env.ROOM.newUniqueId().toString(), until: now + this.life(), question: today() };
+        room = { id: this.env.ROOM.newUniqueId().toString(), until: now + this.life(), question: today(learn) };
         this.sql.exec('INSERT INTO rooms VALUES(?,?,?)', room.id, room.until, room.question);
       }
       ({ seat, out } = this.sit(device, room));
     }
     // 이미 있던 자리도 다시 알려요: 전에 이 단계가 실패했어도 여기서 이어지고, 바뀐 프로필도 전해져요
-    await this.room(seat.room).add(seat.pass, me, seat.until, seat.question, out);
+    await this.room(seat.room).add(seat.pass, me, seat.until, seat.question, out, learn);
     return seat;
   }
 
   /** 다른 방으로. 사람이 있는 다른 방이 없으면 지금 방에 그대로 있어요 */
-  async move(device: string, me: Me, ip: string): Promise<Seat | 'limit' | 'none'> {
+  async move(device: string, me: Me, ip: string, learn: string): Promise<Seat | 'limit' | 'none'> {
     const old = this.mine(device);
-    if (!old) return this.join(device, me, ip);
+    if (!old) return this.join(device, me, ip, learn);
     const room = this.pick(old.room);
     if (!room) return 'none';
     if (!this.allow(ip)) return 'limit';
     this.sql.exec('DELETE FROM seats WHERE device=?', device);
     const { seat, out } = this.sit(device, room);
-    await this.room(seat.room).add(seat.pass, me, seat.until, seat.question, out);
+    await this.room(seat.room).add(seat.pass, me, seat.until, seat.question, out, learn);
     await this.room(old.room).remove(old.pass);
     return seat;
   }
@@ -151,16 +172,17 @@ export class Room extends DurableObject<RoomEnv> {
     super(ctx, env);
     this.ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping', 'pong')); // 연결 확인은 방을 깨우지 않아요(요금 0)
   }
+  private learn = () => this.sql.exec<{ learn?: string }>('SELECT * FROM info').one().learn ?? 'en'; // 언어 칸이 없던 때 만든 방은 영어
   private open = () => this.sql.exec("SELECT 1 FROM sqlite_master WHERE name='people'").toArray().length > 0;
 
   /** 자리 추가 (Lobby만 불러요). 같은 표로 다시 부르면 바뀐 프로필만 고쳐요. out: 자리를 비울 사람들 */
-  async add(pass: string, me: Me, until: number, question: string, out: string[]) {
+  async add(pass: string, me: Me, until: number, question: string, out: string[], learn: string) {
     if (!this.open()) {
       if (until <= Date.now()) return;
       this.sql.exec(`CREATE TABLE people(id INTEGER PRIMARY KEY, pass TEXT UNIQUE, name TEXT, gone INTEGER DEFAULT 0, bio TEXT, pic TEXT);
         CREATE TABLE msgs(id INTEGER PRIMARY KEY, who INTEGER, text TEXT, at INTEGER);
-        CREATE TABLE info(question TEXT, until INTEGER);`);
-      this.sql.exec('INSERT INTO info VALUES(?,?)', question, until);
+        CREATE TABLE info(question TEXT, until INTEGER, learn TEXT);`);
+      this.sql.exec('INSERT INTO info VALUES(?,?,?)', question, until, learn);
       await this.ctx.storage.setAlarm(until);
     }
     for (const p of out) await this.remove(p);
@@ -203,8 +225,8 @@ export class Room extends DurableObject<RoomEnv> {
     const me = this.sql.exec<Me>('SELECT name,bio,pic FROM people WHERE id=?', who).one();
     const id = this.env.ROOM.newUniqueId(), room = this.env.ROOM.get(id), until = Date.now() + ROOM.dmDays * 864e5;
     const [pa, pb] = [crypto.randomUUID(), crypto.randomUUID()];
-    await room.add(pa, { name: them.name, bio: them.bio ?? '', pic: them.pic ?? '' }, until, '', []);
-    await room.add(pb, { name: me.name, bio: me.bio ?? '', pic: me.pic ?? '' }, until, '', []);
+    await room.add(pa, { name: them.name, bio: them.bio ?? '', pic: them.pic ?? '' }, until, '', [], this.learn());
+    await room.add(pb, { name: me.name, bio: me.bio ?? '', pic: me.pic ?? '' }, until, '', [], this.learn());
     to1(them.id, { t: 'dm', room: id.toString(), pass: pa, until, with: { name: me.name, pic: me.pic ?? '' }, asked: true });
     to1(who, { t: 'dm', room: id.toString(), pass: pb, until, with: { name: them.name, pic: them.pic ?? '' }, asked: false });
   }
@@ -238,7 +260,7 @@ export class Room extends DurableObject<RoomEnv> {
     if (m.t !== 'say') return no('bad');
     const text = typeof m.text === 'string' && m.text.length <= ROOM.maxChars ? clean(m.text, ROOM.maxChars) : '';
     if (!text) return no('length');
-    if (notEnglish(text)) return no('not_english');
+    if (wrongScript(text, this.learn())) return no('not_english'); // 이름은 예전 앱 때문에 그대로: '이 방의 언어가 아니에요'
     const now = Date.now(), last = (this.sent.get(who) ?? []).filter((t) => t > now - 6e4);
     if (last.length >= ROOM.perMinute) return no('slow');
     if (this.sql.exec<{ n: number }>('SELECT COALESCE(MAX(id),0) n FROM msgs').one().n >= ROOM.maxMsgs) return no('full');

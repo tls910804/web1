@@ -73,8 +73,9 @@ export default {
       if ('error' in out) return json(out, 502, origin);
       if (!out?.en) return json({ error: 'no_reply' }, 502, origin);
       const en = out.en.slice(0, 200);
-      const audio = body.mute ? '' : await speak(en, env.GOOGLE_TTS_KEY, body.voice === 'm' ? POLICY.voiceMale : POLICY.voice);
-      if (!audio && !body.mute) return json({ error: 'tts' }, 502, origin); // 목소리 없이 글만 보내지 않아요 (앱은 대본 음성으로 이어가요)
+      const mute = body.mute || (body.learn || 'en') !== 'en'; // 목소리는 영어뿐이에요
+      const audio = mute ? '' : await speak(en, env.GOOGLE_TTS_KEY, body.voice === 'm' ? POLICY.voiceMale : POLICY.voice);
+      if (!audio && !mute) return json({ error: 'tts' }, 502, origin); // 목소리 없이 글만 보내지 않아요 (앱은 대본 음성으로 이어가요)
       await count();
       return json({ en, ko: (out.ko || '').slice(0, 200), audio, left }, 200, origin);
     } catch (e) {

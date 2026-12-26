@@ -12,6 +12,7 @@ const base = String(await w.url);
 const post = async (p, body, origin = O) => { const r = await fetch(new URL(p, base), { method: 'POST', headers: { origin, 'content-type': 'application/json' }, body: JSON.stringify(body) }); return { s: r.status, b: await r.json().catch(() => null) }; };
 const PIC = `data:image/jpeg;base64,/9j/${'A'.repeat(400)}`;
 const enter = (i, more) => post('/join', { device: `device-${i}`, name: `P${i}`, ...more }).then((r) => r.b);
+const join = (i, learn) => post('/join', { device: `device-${i}`, name: `P${i}`, learn });
 const move = (i) => post('/move', { device: `device-${i}`, name: `P${i}` });
 const connect = async (seat, pass = seat.pass, after) => {
   const c = new WebSocket(`${base.replace('http', 'ws')}ws?room=${seat.room}`, { headers: { origin: O } }), got = [];
@@ -57,6 +58,22 @@ try {
 
   assert.equal(await (await connect(six[0], 'wrong')).closed, 4003); const anon = await connect(six[0], ''); anon.say('hi'); assert.equal(await anon.closed, 4003); ok('자리표 없이는 못 들어가요');
   assert.equal((await post('/join', { device: 'device-9', name: 'x' }, 'https://evil.com')).s, 403); assert.equal((await post('/join', { device: 'device-9', name: ' ' })).s, 400); assert.equal((await post('/join', { device: '../x', name: 'x' })).s, 400); ok('다른 사이트·이상한 요청 막기');
+
+  const LANGS = { ko: ['오늘 BTS 노래 들었어요', '私はパンを食べた', 'How are you'], ja: ['今日はラーメン', '안녕하세요', '我今天很好'], zh: ['我今天吃了拉面', 'おはよう', 'How are you'], es: ['¡Hola! Comí paella', '안녕하세요'], id: ['Halo, apa kabar?', '你好'], vi: ['Hôm nay tôi ăn phở', 'おはよう'] };
+  for (const [learn, [good, ...bad]] of Object.entries(LANGS)) {
+    const [s, s2] = [(await join(50, learn)).b, (await join(51, learn)).b]; assert.equal(s.room, s2.room); assert.ok(!seats.some((x) => x.room === s.room));
+    const m = await connect(s); assert.notEqual((await m.until((x) => x.t === 'hi')).question, hi.question);
+    for (const [i, t] of bad.entries()) { m.say(t); for (let k = 0; k < 100 && m.got.filter((x) => x.error === 'not_english').length <= i; k++) await wait(30); assert.equal(m.got.filter((x) => x.error === 'not_english').length, i + 1, `${learn}: ${t}`); }
+    m.say(good); assert.equal((await m.until((x) => x.t === 'msg')).msg.text, good);
+    if (learn === 'ja') { // 1대1 방도 그 언어로
+      const n = await connect(s2), nMe = (await n.until((x) => x.t === 'hi')).me; m.send({ t: 'ask', to: nMe }); const { from } = await n.until((x) => x.t === 'ask'); n.send({ t: 'yes', to: from });
+      const d = await connect(await m.until((x) => x.t === 'dm')); await d.until((x) => x.t === 'hi'); d.say('안녕'); await d.until((x) => x.error === 'not_english'); d.say('やっほー'); await d.until((x) => x.t === 'msg'); d.close(); n.close();
+    }
+    m.close(); for (const i of [50, 51]) assert.equal((await post('/leave', { device: `device-${i}`, learn })).s, 200);
+  }
+  ok('언어마다 방이 나뉘고, 그 언어가 아닌 글자는 막아요 (1대1 방도)');
+  for (const learn of ['fr', '__proto__', 5, '']) assert.equal((await join(52, learn)).s, 400); ok('모르는 언어는 거절해요');
+  assert.deepEqual((await join(1, 'en')).b, await enter(1)); ok('언어를 안 보내는 예전 앱은 영어 방');
 
   b.close(); await wait(150); a.say('While you were away'); await wait(150);
   const again = await connect(six[1], six[1].pass, 1); assert.deepEqual((await again.until((m) => m.t === 'hi')).msgs.map((m) => m.text), ['While you were away']); ok('끊겼다 오면 못 본 말만 받아요');
