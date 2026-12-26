@@ -5,7 +5,7 @@ import { Icon } from '../components/Icon';
 import { ON_LANGS } from '../data';
 import { hasVocab, loadVocab, TOPICS, vocabOf, type Word } from '../data/vocab';
 import { langName, langTag } from '../lib/text';
-import { ding, thud } from './Exercise';
+import { ding, norm, thud } from './Exercise';
 import { buildSteps, cloze, exampleWords, interleave, restoreRun, sameMeaning, dueAt, hintShape, KNOWN, knownLog, nextBox, pickSession, placementIds, todayCount, freeLeft, SESSION, dayOf, weekOf, why, vocabCounts, type Op, type Step } from '../lib/vocab';
 import { useStore } from '../store';
 import { useUi } from '../ui';
@@ -660,7 +660,8 @@ function Session({ code, ids, run, mode, onList, onMore, more }: { code: string;
     if (quick) { setDone((d) => [...d, step.w]); if (c !== step.w) setMiss((m) => [...m, step.w]); markDay(); }
   };
 
-  const same = (a: string) => a.normalize('NFC').trim().toLowerCase().replace(/\s+/g, ' ');
+  // 베트남어는 빈칸 연습과 같은 규칙 (성조 자리 표기, 끝 문장부호)
+  const same = (a: string) => L === 'vi' ? norm(a, L) : a.normalize('NFC').trim().toLowerCase().replace(/\s+/g, ' ');
   const check = () => { if (text.trim() && !result) end(same(text) === same(ans) ? 'ok' : 'wrong'); };
   const again = () => { setRound((r) => r + 1); setPop(true); setList(miss); setSteps(miss.map((w): Step => ({ w, kind: quick ? 'choose' : 'cloze' }))); setAt(0); setDone([]); setMiss([]); setKnew([]); };
   // 오늘 단어 전체를 한 줄로: g 통과, o 연습 중, r 3번째 도전부터(보라), '' 아직 안 푼 단어

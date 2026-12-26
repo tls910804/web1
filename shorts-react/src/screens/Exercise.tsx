@@ -5,7 +5,7 @@ import { Icon } from '../components/Icon';
 import { NO_SPACE } from '../constants';
 import { CARDS } from '../data';
 import { rateResult } from '../lib/srs';
-import { clean, langTag, sentence, trOf, wordInfo, langName } from '../lib/text';
+import { clean, langTag, sentence, trOf, wordInfo, langName, viTone } from '../lib/text';
 import { useStore } from '../store';
 import { SpeedCycle, SpeedSeg } from '../components/SpeedSeg';
 import { useUi } from '../ui';
@@ -28,7 +28,7 @@ export function exKind(item: SavedItem): ExKind | null {
 export const visLen = (s: string) => [...s].reduce((n, c) => n + (/[\u1100-\u11ff\u3000-\u9fff\uac00-\ud7af\uff00-\uffef]/.test(c) ? 2.2 : 1), 0);
 
 export const norm = (s: string, code: string) => {
-  const t = s.toLowerCase().replace(/[¡¿.,!?。、！？'"’“”]/g, '');
+  const t = (code === 'vi' ? viTone(s) : s.normalize('NFC')).toLowerCase().replace(/[¡¿.,!?。、！？'"’“”]/g, '');
   return NO_SPACE[code] ? t.replace(/\s+/g, '') : t.replace(/\s+/g, ' ').trim();
 };
 
