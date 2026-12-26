@@ -1933,75 +1933,12 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .crash h1{margin:0;font-size:22px}
 .crash p{margin:0 0 12px;font-size:15px;line-height:1.6;color:var(--muted)}
 
-/* 그룹방 (Figma "그룹방" 시안 1128:143) */
+/* 그룹방 얼굴과 큰 버튼. 나머지 그룹방 모양은 room.css (그룹방을 열 때만 받아요) */
 .rm-face{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:700;color:#7a2346;background:linear-gradient(#ffd9e3,#fba9c0)}
 .rm-face[data-c="1"]{color:#12263d;background:linear-gradient(#e6f3ff,#8cc8ff)}.rm-face[data-c="2"]{color:#2b5b1c;background:linear-gradient(#e2f5d8,#b0dd9c)}.rm-face[data-c="3"]{color:#4b2f86;background:linear-gradient(#ebe1fd,#c8b0f4)}.rm-face[data-c="4"]{color:#7a4410;background:linear-gradient(#ffe9cf,#fcc98d)}.rm-face[data-c="5"]{color:#14595c;background:linear-gradient(#d5f4f2,#98dcd8)}
 .rm-go{width:100%;text-align:center;min-height:54px;margin-top:14px;border-radius:16px;background:var(--ds-blue);color:var(--ds-on);font-size:16px;font-weight:700;transition:transform .12s ease-out}.rm-go:active{transform:scale(.97)}
-.rm .ct-head{grid-template-columns:44px 1fr auto}.rm .ct-head p{min-width:0;text-align:left}.rm .ct-head b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px;font-weight:700}.rm .ct-head small{display:block;min-height:17px;font-size:12px;color:var(--sub)}
-.rm .ct-head .out{width:auto;display:flex;gap:4px;padding:0 12px;font-size:14px;font-weight:600;color:var(--ds-blue)}.rm .ct-head .out .i{width:18px;height:18px}.rm .ct-head .out:disabled{color:var(--sub);opacity:.6}
-img.rm-face{object-fit:cover;background:var(--ds-track)}.rm-face.big{width:88px;height:88px;font-size:32px}
-.rm-who{flex:none;display:flex;gap:4px;overflow-x:auto;padding:2px 12px 10px;scrollbar-width:none}.rm-who::-webkit-scrollbar{display:none}
-.rm-who button{flex:none;width:56px;display:flex;flex-direction:column;align-items:center;gap:4px}.rm-who .rm-face{position:relative;width:44px;height:44px;opacity:.55}.rm-who .on .rm-face{opacity:1}
-.rm-who small{max-width:56px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:var(--sub)}
-.rm-at{flex:none;align-self:flex-start;border-radius:50%}
-/* 그룹방 첫 안내: 위에서 아래로 연한 파랑이 번지는 카드. 내 얼굴과 이름 → 규칙 3가지 → 프로필 꾸미기 */
-.rm-hi{padding:16px 16px 14px;background:linear-gradient(170deg,var(--ds-tint) 0%,var(--card) 62%);box-shadow:inset 0 0 0 1px rgba(0,132,254,.1),0 10px 28px -18px rgba(0,132,254,.45);animation:rmIn .3s cubic-bezier(.23,1,.32,1)}
-.rm-hi-top{display:flex;align-items:center;gap:12px}
-.rm-hi-me{flex:none;border-radius:50%;transition:transform .12s ease-out}.rm-hi-me:active{transform:scale(.95)}.rm-hi-me .rm-face{width:48px;height:48px;font-size:19px;box-shadow:0 0 0 3px var(--card),0 4px 10px -4px rgba(18,38,61,.25)}
-.rm-hi-top p{flex:1;min-width:0}.rm-hi-top small{display:block;font-size:12px;font-weight:700;color:var(--ds-blue)}.rm-hi-top b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:17px;font-weight:700;letter-spacing:-.02em}
-.rm-hi-x{flex:none;align-self:flex-start;width:36px;height:36px;margin:-6px -6px 0 0;display:grid;place-items:center;border-radius:50%;color:var(--sub);transition:background-color .15s ease}.rm-hi-x:active{background:var(--soft)}.rm-hi-x .i{width:18px;height:18px}
-.rm-hi ul{display:grid;gap:10px;margin:16px 0 0;padding:0;list-style:none}
-.rm-hi li{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.4;color:var(--ink);word-break:keep-all}
-.rm-hi li>i{flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:var(--card);box-shadow:inset 0 0 0 1px rgba(0,132,254,.14);color:var(--ds-blue)}.rm-hi li .i{width:16px;height:16px}
-.rm-hi-pf{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;margin-top:16px;padding:8px 12px 8px 14px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-align:left;transition:transform .12s ease-out,background-color .15s ease}.rm-hi-pf:active{transform:scale(.98);background:var(--soft)}
-.rm-hi-pf>.i:first-child{flex:none;width:20px;height:20px;color:var(--ds-blue)}.rm-hi-pf>span{flex:1;min-width:0;display:grid;gap:1px}.rm-hi-pf b{font-size:14.5px;font-weight:700}.rm-hi-pf small{font-size:12.5px;color:var(--sub)}.rm-hi-pf>.i:last-child{flex:none;width:16px;height:16px;color:var(--sub)}
-@media (prefers-reduced-motion:reduce){.rm-hi{animation:none}}
-.rm-pf{background:none;align-items:center;gap:10px;padding-bottom:calc(var(--cta-b) + 8px);text-align:center}.rm-pf>b{font-size:20px;font-weight:700}.rm-pf>p{color:var(--sub);word-break:keep-all}
-.rm-edit{align-items:stretch;text-align:left}.rm-edit .rm-pic{position:relative;align-self:center}.rm-pic>i:not(.rm-face){position:absolute;right:-2px;bottom:-2px;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--ds-blue);color:var(--ds-on);box-shadow:0 0 0 3px var(--bg)}
-.rm-edit>.ct-chip{align-self:center}.rm-edit label{display:grid;gap:6px}.rm-edit label small{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--sub)}.rm-edit label small span{font-weight:400}
-.rm-in{display:flex;align-items:center;min-height:50px;padding:0 6px 0 16px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}.rm-in:focus-within{box-shadow:inset 0 0 0 2px var(--ds-blue)}
-.rm-in input{flex:1;min-width:0;border:0;outline:none;background:none;color:var(--ink);font:inherit;font-size:16px}.rm-in button{width:44px;height:44px;display:grid;place-items:center;color:var(--sub)}
-.rm-edit .rm-go{margin-top:4px}.rm-edit .rm-go:disabled{opacity:.4}.rm-leave{min-height:44px;text-align:center;color:var(--sub);font-size:14px}
-/* 프로필 꾸미기 창: 제목 → 사진(링) → 입력 칸(옅은 회색) → 안내(파란 상자) → 저장 → 나가기. 아래 여백은 창 기본값만 */
-.rm-edit{gap:14px;padding-bottom:0}
-.rm-edit .rm-ttl{margin:4px 0 0;text-align:center;font-size:17px;font-weight:700;letter-spacing:-.01em}
-.rm-edit .rm-pic{margin:4px 0 2px;border-radius:50%;transition:transform .12s ease-out}.rm-edit .rm-pic:active{transform:scale(.96)}
-.rm-edit .rm-pic .rm-face.big{width:96px;height:96px;font-size:34px;box-shadow:0 0 0 4px var(--card),0 0 0 5px rgba(0,132,254,.2),0 12px 24px -12px rgba(18,38,61,.4)}
-.rm-edit .rm-pic>i:not(.rm-face){right:0;bottom:0;box-shadow:0 0 0 3px var(--card)}
-.rm-edit label small{padding:0 2px;font-weight:600}
-.rm-edit .rm-in{background:var(--bg);box-shadow:none;transition:box-shadow .15s ease,background-color .15s ease}.rm-edit .rm-in:focus-within{background:var(--card);box-shadow:inset 0 0 0 2px var(--ds-blue)}
-.rm-edit>.why{display:flex;gap:8px;margin:0;padding:10px 12px;border-radius:12px;background:var(--ds-tint);color:var(--ink);opacity:.85;font-size:12.5px;line-height:1.45;word-break:keep-all}.rm-edit>.why .i{flex:none;width:15px;height:15px;margin-top:1px;color:var(--ds-blue)}
-.rm-edit .rm-go{margin-top:2px}
-.rm-edit .rm-leave{min-height:40px;margin:-8px 0 -10px}
-.rm .same{margin-top:-8px}.rm-gap{flex:none;width:36px}.rm .ai>div{min-width:0}.rm .nm{display:block;margin:0 0 4px 2px;font-size:12px;color:var(--sub)}
-/* 번역 보기: 말풍선 아래 작은 알약. 열면 파랗게 채워지고 번역은 말풍선 안 점선 아래에 나와요 */
-.rm-tr{position:relative;display:inline-flex;align-items:center;gap:5px;height:28px;margin:6px 0 2px 2px;padding:0 11px 0 9px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 1px 2px rgba(18,38,61,.05);color:var(--sub);font-size:12.5px;font-weight:600;letter-spacing:-.01em;transition:background-color .18s ease,color .18s ease,box-shadow .18s ease,transform .12s ease-out}
-.rm-tr::after{content:'';position:absolute;inset:-8px -4px}.rm-tr:active{transform:scale(.95)}
-.rm-tr .i{width:14px;height:14px;color:var(--ds-blue);transition:transform .25s cubic-bezier(.23,1,.32,1)}
-.rm-tr[aria-expanded="true"]{background:var(--ds-tint);box-shadow:none;color:var(--ds-blue)}.rm-tr[aria-expanded="true"] .i{transform:rotate(-12deg)}
-.rm-tr.wait{color:var(--ds-blue)}.rm-tr.wait .i{animation:rmTr .9s ease-in-out infinite alternate}
-@keyframes rmTr{from{opacity:.35}to{opacity:1}}
-.ct .ai .bub .rm-trtx{margin-top:8px;padding-top:8px;border-top:1px dashed #8cc8ff;color:var(--ink);opacity:.72;animation:rmIn .22s cubic-bezier(.23,1,.32,1)}
-@keyframes rmIn{from{opacity:0;transform:translateY(-3px)}}
-@media (prefers-reduced-motion:reduce){.rm-tr.wait .i,.ct .ai .bub .rm-trtx{animation:none}}
-/* 그룹방 머리: 대화 목록 버튼(1:1 방이 있으면 파란 점) */
-.rm .ct-head .rd{position:relative;color:var(--ink)}.rm .ct-head .rd .i{width:22px;height:22px}.rm .ct-head .rd .dot{position:absolute;top:10px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--ds-blue);box-shadow:0 0 0 2px var(--bg)}
-.rm .ct-head:has(.rd){grid-template-columns:1fr 44px auto;padding-left:16px}
-/* 1:1 요청 */
-.rm-pf>.rm-go{display:flex;align-items:center;justify-content:center;gap:8px}.rm-pf>.rm-go .i{width:20px;height:20px}.rm-pf>.rm-go:disabled{opacity:.4}.rm-pf>.why{color:var(--sub);font-size:12.5px;word-break:keep-all}
-/* 대화 목록 */
-.rm-list .ct-head{grid-template-columns:44px 1fr 44px}.rm-list .ct-head p{text-align:center}.rm-list .ct-head b{font-size:16px;font-weight:700}
-.rm-list .ct-body{gap:0;padding-top:4px}
-.rm-row{display:flex;align-items:center;gap:12px;width:100%;min-height:68px;padding:10px 14px;border-radius:16px;text-align:left;transition:background-color .15s ease}.rm-row:active{background:var(--soft)}
-.rm-row .rm-face{width:48px;height:48px;font-size:18px}.rm-row .rm-face.grp{color:var(--ds-blue);background:var(--ds-tint)}.rm-row .rm-face.grp .i{width:24px;height:24px}
-.rm-row>span{flex:1;min-width:0;display:grid;gap:2px}.rm-row b{font-size:16px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rm-row small{font-size:13px;color:var(--sub)}.rm-row>.i{flex:none;width:18px;height:18px;color:var(--sub)}
-.rm-sub{display:flex;align-items:center;gap:6px;margin:18px 14px 4px;font-size:13px;font-weight:700;color:var(--sub)}.rm-sub small{min-width:20px;height:20px;padding:0 6px;display:grid;place-items:center;border-radius:999px;background:var(--ds-tint);color:var(--ds-blue);font-size:12px}
-.rm-list .rm-none{margin:28px auto}
 /* AI 채팅 첫 화면: 그룹방 탭의 대화 목록 */
 .ch-list{flex:none;align-self:center;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;padding:0 14px;color:var(--ds-blue);font-size:14px;font-weight:600}.ch-list .i{width:18px;height:18px}.ch-list b{min-width:20px;height:20px;padding:0 6px;display:grid;place-items:center;border-radius:999px;background:var(--ds-blue);color:var(--ds-on);font-size:12px}
-.rm-none{margin:auto;align-self:center;max-width:260px;text-align:center;color:var(--sub);word-break:keep-all}.rm-end{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
-:is(.rm-none,.rm-hi li,.rm-pf>p,.rm-pf>.why):lang(ja){word-break:normal}
-.rm .ct-body{padding-top:6px}
 
 /* AI 채팅 첫 화면: 위 탭 → 움직이는 예시 → 특징 → 시작. 예시 바탕은 어두운 화면에서도 밝아서 글씨 색을 고정해요 */
 .ch-home{z-index:auto;padding:env(safe-area-inset-top) 16px 0;overflow-y:auto}

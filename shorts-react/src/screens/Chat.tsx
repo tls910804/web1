@@ -1,4 +1,4 @@
-import { useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { loadSaved, PEOPLE, type Person } from '../lib/chat';
@@ -7,10 +7,25 @@ import { useUi } from '../ui';
 import { Tabs, type Place } from './ChatHome';
 import { ChatTalk } from './ChatTalk';
 import { ChatTrans } from './ChatTrans';
-import { Room, RoomList } from './Room';
 import type { Dm } from '../lib/room';
 import { Grab } from '../components/Layer';
 import { Avatar, personPic } from '../components/Avatar';
+
+// 그룹방 화면(shadcn/ui 부품 포함)은 그룹방을 열 때만 받아요
+type RoomKit = typeof import('./Room');
+let kit: RoomKit | undefined;
+function WithRoom({ tabs, children }: { tabs: ReactNode; children: (k: RoomKit) => ReactNode }) {
+  const [, draw] = useState(0);
+  const [fail, setFail] = useState(false);
+  useEffect(() => { let on = true; if (!kit) import('./Room').then((k) => { kit = k; if (on) draw(1); }, () => on && setFail(true)); return () => { on = false; }; }, []);
+  if (kit) return <>{children(kit)}</>;
+  return (
+    <section className="screen ct ct-tab">
+      {tabs}
+      <div className="ct-body">{fail && <div className="ct-card"><p>{tt('지금은 그룹방에 못 들어가요. 인터넷을 확인하고 다시 해 주세요')}</p><div className="ct-acts"><button className="ct-chip pri" onClick={() => location.reload()}>{tt('다시 시도')}</button></div></div>}</div>
+    </section>
+  );
+}
 
 // AI 채팅 탭: 위쪽 탭으로 대화(말할 때마다 저장돼 계속 이어져요)·번역·그룹방을 오가요. 여기는 그 사이를 오가는 곳과 대화 상대를 고르는 화면
 // 고르기 화면에 보이는 8명(남 4, 여 4). 다른 12명은 대본만 남겨 둬서 하던 대화는 그대로 이어져요
@@ -43,8 +58,8 @@ function Tab({ learn }: { learn: string }) {
   const open = (p: Place | 'list') => { setDm(undefined); setAt(p); };
   const openDm = (d: Dm) => { setDm(d); setAt('room'); };
   const tabs = <Tabs tab={at === 'list' ? 'room' : at} onTab={(p) => { setWho((w) => (w ? { ...w, picked: false } : last())); open(p); }} />;
-  if (at === 'list') return <RoomList tabs={tabs} onRoom={() => open('room')} onDm={openDm} />;
-  if (at === 'room') return <Room key={dm?.room ?? 'group'} tabs={tabs} learn={dm ? dm.learn ?? 'en' : learn} dm={dm} onList={() => open('list')} onDm={openDm} />;
+  if (at === 'list') return <WithRoom tabs={tabs}>{({ RoomList }) => <RoomList tabs={tabs} onRoom={() => open('room')} onDm={openDm} />}</WithRoom>;
+  if (at === 'room') return <WithRoom tabs={tabs}>{({ Room }) => <Room key={dm?.room ?? 'group'} tabs={tabs} learn={dm ? dm.learn ?? 'en' : learn} dm={dm} onList={() => open('list')} onDm={openDm} />}</WithRoom>;
   if (at === 'tr') return <ChatTrans tabs={tabs} />;
   if (who) return <ChatTalk key={who.p.id} tabs={tabs} p={who.p} learn={learn} greet={who.picked} onBack={() => setWho(null)} />;
   return <People tabs={tabs} learn={learn} onOpen={(p) => setWho({ p, picked: true })} />;
