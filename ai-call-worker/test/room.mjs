@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { PIC, start, wait, ok } from './room-kit.mjs';
 
 const LIFE = 40000, IDLE = 8000;
-const { w, base, post, connect } = await start({ IDLE_MS: IDLE, ROOM_MS: LIFE });
+const { w, base, post, raw, connect } = await start({ IDLE_MS: IDLE, ROOM_MS: LIFE });
 const enter = (i, more) => post('/join', { device: `device-${i}`, name: `P${i}`, ...more }).then((r) => r.b);
 const join = (i, learn) => post('/join', { device: `device-${i}`, name: `P${i}`, learn });
 const move = (i) => post('/move', { device: `device-${i}`, name: `P${i}` });
@@ -40,7 +40,7 @@ try {
   a.send({ t: 'bye' }); await a.until((m) => m.error === 'bad'); y.send({ t: 'bye' }); assert.equal(await y.closed, 4001); await x.until((m) => m.t === 'people' && m.people.some((p) => p.gone)); x.close(); ok('1대1 방에서 나가면 상대에게 보여요 (그룹방에서는 못 해요)');
 
   assert.equal(await (await connect(six[0], 'wrong')).closed, 4003); const anon = await connect(six[0], ''); anon.say('hi'); assert.equal(await anon.closed, 4003); ok('자리표 없이는 못 들어가요');
-  assert.equal((await post('/join', { device: 'device-9', name: 'x' }, 'https://evil.com')).s, 403); assert.equal((await post('/join', { device: 'device-9', name: ' ' })).s, 400); assert.equal((await post('/join', { device: '../x', name: 'x' })).s, 400); ok('다른 사이트·이상한 요청 막기');
+  assert.equal((await post('/join', { device: 'device-9', name: 'x' }, 'https://evil.com')).s, 403); assert.equal((await post('/join', { device: 'device-9', name: ' ' })).s, 400); assert.equal((await raw('/join', { device: 'device-9', name: 'x' })).s, 401); ok('다른 사이트·이상한 요청 막기');
 
   const LANGS = { ko: ['오늘 BTS 노래 들었어요', '私はパンを食べた', 'How are you'], ja: ['今日はラーメン', '안녕하세요', '我今天很好'], zh: ['我今天吃了拉面', 'おはよう', 'How are you'], es: ['¡Hola! Comí paella', '안녕하세요'], id: ['Halo, apa kabar?', '你好'], vi: ['Hôm nay tôi ăn phở', 'おはよう'] };
   for (const [learn, [good, ...bad]] of Object.entries(LANGS)) {

@@ -2,7 +2,8 @@ import { DurableObject } from 'cloudflare:workers';
 import { adminPage } from './admin.ts';
 import { Desk, SAFE, WHYS } from './desk.ts';
 import { bad } from './filter.ts';
-export { Desk };
+import { Accounts, auth } from './login.ts';
+export { Accounts, Desk };
 
 // 그룹방: 빈자리가 있는 방에 무작위로 들어가요. 한 방에 최대 6명, 하루 뒤 닫히고 대화는 지워져요.
 // Lobby = 자리 배정(배우는 언어마다 하나), Room = 방 하나하나(메시지 보관·전달)
@@ -33,6 +34,9 @@ export interface RoomEnv {
   LOBBY: DurableObjectNamespace<Lobby>;
   ROOM: DurableObjectNamespace<Room>;
   DESK: DurableObjectNamespace<Desk>;
+  ACCOUNTS: DurableObjectNamespace<Accounts>;
+  GOOGLE_ID?: string; GOOGLE_SECRET?: string; // 구글 로그인 앱의 번호와 비밀값(wrangler secret). 없으면 로그인이 안 돼요
+  LOGIN_TEST?: string; // 시험할 때만: 구글 대신 쓸 가짜 서버 주소
   ADMIN_KEY?: string; // 운영자 비밀값(wrangler secret). 없으면 운영자 기능은 전부 거절해요
   ALLOWED_ORIGINS: string;
   ROOM_MS?: string; // 시험할 때만: 방이 열려 있는 시간
@@ -86,6 +90,7 @@ async function admin(req: Request, env: RoomEnv): Promise<Response> {
 export default {
   async fetch(req: Request, env: RoomEnv): Promise<Response> {
     if (new URL(req.url).pathname === '/admin') return admin(req, env);
+    if (new URL(req.url).pathname.startsWith('/auth/')) return auth(new URL(req.url), req, env);
     const origin = req.headers.get('origin') || '';
     if (!env.ALLOWED_ORIGINS.split(',').map((s) => s.trim()).includes(origin)) return new Response('forbidden', { status: 403 });
     if (req.method === 'OPTIONS') return new Response(null, { headers: { 'access-control-allow-origin': origin, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'origin' } });
@@ -98,24 +103,43 @@ export default {
       try { stub = env.ROOM.get(env.ROOM.idFromString(id)); } catch { return new Response('bad room', { status: 400 }); }
       return stub.fetch(req);
     }
-    if (req.method !== 'POST' || !['/join', '/move', '/leave', '/unblock'].includes(url.pathname)) return json({ error: 'not_found' }, 404, origin);
+    if (req.method !== 'POST' || !['/join', '/move', '/leave', '/unblock', '/session', '/grown', '/logout', '/withdraw'].includes(url.pathname)) return json({ error: 'not_found' }, 404, origin);
     const raw = await req.text();
     if (raw.length > ROOM.maxPic + 2000) return json({ error: 'bad_request', field: 'size' }, 413, origin);
-    let b: { device?: unknown; name?: unknown; bio?: unknown; pic?: unknown; learn?: unknown; id?: unknown } | null = null;
+    let b: { key?: unknown; ticket?: unknown; proof?: unknown; name?: unknown; bio?: unknown; pic?: unknown; learn?: unknown; id?: unknown } | null = null;
     try { b = JSON.parse(raw); } catch { /* 아래에서 거절 */ }
-    const device = b?.device;
+    const str = (v: unknown) => (typeof v === 'string' && /^[0-9a-f]{64}$/.test(v) ? v : '');
+    const people = env.ACCOUNTS.get(env.ACCOUNTS.idFromName('all'));
+    if (url.pathname === '/session') { // 로그인 표를 열쇠로. 다른 폰에서 하던 1대1 대화와 차단한 사람도 같이 줘요
+      const got = await people.open(str(b?.ticket), str(b?.proof));
+      if (!got) return json({ error: 'login' }, 401, origin);
+      const { id, ...mine } = got;
+      return json({ ...mine, ...(await desk(env).mine(id)) }, 200, origin);
+    }
+    const user = str(b?.key) && (await people.who(str(b?.key)));
+    if (!user) return json({ error: 'login' }, 401, origin);
+    const device = user.id; // 계정 번호. 방과 안전 창구는 이걸 기기 번호처럼 써요
+    if (url.pathname === '/logout') { await people.out(str(b?.key)); return json({ ok: true }, 200, origin); }
+    if (url.pathname === '/grown') { await people.grow(device); return json({ ok: true }, 200, origin); }
+    if (url.pathname === '/withdraw') {
+      for (const l of Object.keys(QUESTIONS)) await env.LOBBY.get(env.LOBBY.idFromName(l)).leave(device);
+      await desk(env).forget(device);
+      await people.forget(device); // 맨 나중에: 앞에서 실패하면 다시 할 수 있게
+      return json({ ok: true }, 200, origin);
+    }
     let me: Me = { name: clean(b?.name, 12), bio: clean(b?.bio, ROOM.maxBio), pic: picture(b?.pic) };
-    if (typeof device !== 'string' || !/^[\w-]{8,64}$/.test(device)) return json({ error: 'bad_request', field: 'device' }, 400, origin);
     if (url.pathname === '/unblock') { if (typeof b?.id === 'string') await desk(env).unblock(device, b.id); return json({ ok: true }, 200, origin); }
     const learn = b?.learn ?? 'en'; // 언어를 안 보내는 예전 앱은 영어 방
     if (typeof learn !== 'string' || !Object.hasOwn(QUESTIONS, learn)) return json({ error: 'bad_request', field: 'learn' }, 400, origin);
     const lobby = env.LOBBY.get(env.LOBBY.idFromName(learn)); // 자리와 하루 횟수도 언어마다 따로 세요
     if (url.pathname === '/leave') { await lobby.leave(device); return json({ ok: true }, 200, origin); }
     if (!me.name) return json({ error: 'bad_request', field: 'name' }, 400, origin);
+    if (!user.grown) return json({ error: 'age' }, 403, origin);
     const { ban, plain } = await desk(env).state(device);
     if (ban) return json({ error: 'banned' }, 403, origin);
     if (plain) me = PLAIN;
     for (const field of ['name', 'bio'] as const) { const why = bad(me[field]); if (why) return json({ error: why, field }, 422, origin); }
+    await people.keep(device, me);
     const ip = req.headers.get('cf-connecting-ip') || 'none';
     const seat = url.pathname === '/move' ? await lobby.move(device, me, ip, learn) : await lobby.join(device, me, ip, learn);
     return typeof seat === 'string' ? json({ error: seat }, seat === 'limit' ? 429 : 409, origin) : json(seat, 200, origin);
@@ -274,6 +298,18 @@ export class Room extends DurableObject<RoomEnv> {
     for (const { id } of this.sql.exec<{ id: number }>("UPDATE people SET name=?,bio='',pic='' WHERE device=? RETURNING id", PLAIN.name, device).toArray()) this.all({ t: 'pics', pics: { [id]: '' } });
     this.people();
   }
+  /** 탈퇴한 사람 내보내기. 닫힐 때까지 남는 말에는 별명도 안 남겨요 */
+  forget(device: string) {
+    if (!this.open()) return;
+    for (const { id } of this.sql.exec<{ id: number }>("UPDATE people SET name='-' WHERE device=? RETURNING id", device).toArray()) this.gone(id);
+  }
+  /** 1대1 방이면 이 사람의 자리표 (다른 폰에서 로그인했을 때) */
+  seat(device: string) {
+    if (!this.open() || !this.isDm()) return null;
+    const me = this.sql.exec<{ id: number; pass: string }>('SELECT id,pass FROM people WHERE device=? AND gone=0', device).toArray()[0];
+    const them = me && this.sql.exec<{ name: string; pic: string | null }>('SELECT name,pic FROM people WHERE id<>?', me.id).toArray()[0];
+    return them ? { room: this.ctx.id.toString(), pass: me.pass, until: this.sql.exec<{ until: number }>('SELECT until FROM info').one().until, name: them.name, pic: them.pic ?? '', learn: this.learn() } : null;
+  }
   /** 운영자: 막힌 기기 내보내기 */
   async kick(device: string) {
     if (!this.open()) return;
@@ -300,7 +336,7 @@ export class Room extends DurableObject<RoomEnv> {
   private async block(ws: WebSocket, who: number, to: unknown) {
     const them = typeof to === 'number' ? this.sql.exec<{ name: string; device: string }>('SELECT name,device FROM people WHERE id=?', to).toArray()[0] : undefined, mine = this.device(who);
     if (!them || them.device === mine) return ws.send(JSON.stringify({ t: 'no', error: 'bad' }));
-    const id = await desk(this.env).block(mine, them.device);
+    const id = await desk(this.env).block(mine, them.device, them.name);
     this.sql.exec('INSERT OR IGNORE INTO hides VALUES(?,?)', mine, them.device);
     for (const a of this.asks) if (a === `${who}>${to}` || a === `${to}>${who}`) this.asks.delete(a);
     ws.send(JSON.stringify({ t: 'blocked', id, name: them.name, who: [...this.hidden(who)] })); // id는 차단을 풀 때만 쓰는 번호예요. 기기 번호가 아니에요

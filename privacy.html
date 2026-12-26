@@ -23,7 +23,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <div id="doc">
 <a class="home" href="/">Langshorts</a>
 <h1>개인정보처리방침</h1>
-<p class="lead">Langshorts(이하 '서비스')는 회원가입 없이 쓸 수 있어요. 공부 기록은 내 기기에만 저장하고, AI 기능을 쓸 때만 필요한 글을 잠깐 보내요. 무엇을 왜 보내는지 아래에 적었어요.</p>
+<p class="lead">Langshorts(이하 '서비스')는 회원가입 없이 쓸 수 있고, 그룹방만 로그인해요. 공부 기록은 내 기기에만 저장하고, AI 기능을 쓸 때만 필요한 글을 잠깐 보내요. 무엇을 왜 보내는지 아래에 적었어요.</p>
 
 <section class="card">
 <h2>1. 개인정보를 쓰는 목적</h2>
@@ -42,10 +42,11 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><td>앱을 쓸 때</td><td>저장한 문장, 복습 기록, 설정, AI와 나눈 대화</td><td>내 기기 브라우저(localStorage)에만 저장. 서버로 보내지 않아요. 브라우저 기록을 지우거나 '기록 모두 지우기'를 누르면 사라져요.</td></tr>
 <tr><td>AI 기능을 쓸 때</td><td>내가 쓰거나 말한 글, 바로 앞 대화 몇 줄, 고른 언어, 임의로 만든 기기 번호</td><td>답을 만드는 동안만 처리하고 서버에 보관하지 않아요.</td></tr>
 <tr><td>사용량을 셀 때</td><td>임의 기기 번호와 인터넷 주소(IP)별 하루 사용 횟수</td><td>약 하루(26시간) 뒤 자동 삭제</td></tr>
-<tr><td>그룹방</td><td>별명, 프로필 사진, 자기소개(40자), 보낸 메시지, 임의 기기 번호</td><td>방이 열린 24시간 동안 보관하고, 방이 닫히면 삭제</td></tr>
+<tr><td>그룹방에 로그인할 때</td><td>Google의 회원 번호를 알아볼 수 없게 바꾼 계정 번호, 로그인 상태, 만 14세가 넘었는지, 별명·자기소개·프로필 사진. 이름, 이메일, 비밀번호, 생년월일은 받지 않아요</td><td>탈퇴하면 바로 삭제. 1년 동안 로그인하거나 방에 들어가지 않으면 자동 삭제. 만 14세가 안 됐으면 바로 삭제</td></tr>
+<tr><td>그룹방</td><td>별명, 프로필 사진, 자기소개(40자), 보낸 메시지, 계정 번호</td><td>방이 열린 24시간 동안 보관하고, 방이 닫히면 삭제</td></tr>
 <tr><td>1대1 방</td><td>위와 같음</td><td>방이 열린 7일 동안 보관하고, 방이 닫히면 삭제</td></tr>
-<tr><td>방에서 신고할 때</td><td>신고된 말과 앞뒤 몇 줄, 또는 신고된 별명·자기소개·사진, 신고 이유, 신고된 사람의 임의 기기 번호</td><td>방이 닫힌 뒤에도 30일 동안 보관하고 자동 삭제. 신고한 사람의 기기 번호는 하루 횟수를 세는 데만 쓰고 하루 뒤 삭제</td></tr>
-<tr><td>차단하거나 이용이 막힐 때</td><td>차단한 기기와 차단된 기기의 임의 기기 번호, 운영자가 막은 기기 번호와 별명</td><td>차단은 풀 때까지(길어도 1년), 운영자가 막은 기록은 막은 기간이 끝나거나 풀 때까지 보관</td></tr>
+<tr><td>방에서 신고할 때</td><td>신고된 말과 앞뒤 몇 줄, 또는 신고된 별명·자기소개·사진, 신고 이유, 신고된 사람의 계정 번호</td><td>방이 닫힌 뒤에도 30일 동안 보관하고 자동 삭제. 신고한 사람의 계정 번호는 하루 횟수를 세는 데만 쓰고 하루 뒤 삭제</td></tr>
+<tr><td>차단하거나 이용이 막힐 때</td><td>차단한 사람과 차단된 사람의 계정 번호, 운영자가 막은 계정 번호와 별명</td><td>차단은 풀 때까지(길어도 1년), 운영자가 막은 기록은 막은 기간이 끝나거나 풀 때까지 보관. 이 기록은 탈퇴해도 기한까지 남아요</td></tr>
 <tr><td>알림을 켤 때</td><td>브라우저 푸시 주소, 시간대, 알림 받을 시각</td><td>알림을 끄면 바로 삭제. 앱을 두 달 동안 안 열면 자동 삭제</td></tr>
 <tr><td>접속할 때</td><td>인터넷 주소(IP), 브라우저 정보 같은 접속 기록</td><td>앱·음성 파일을 보내 주는 GitHub와 Cloudflare가 각자 정책에 따라 보관할 수 있어요.</td></tr>
 </table>
@@ -61,6 +62,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><td>Cloudflare, Inc.</td><td>AI·그룹방·알림 서버 운영, 음성 파일 전송(R2)</td><td>위 2번의 서버 처리 항목, 접속 기록</td></tr>
 <tr><td>GitHub, Inc.</td><td>웹사이트와 앱 파일 전송(GitHub Pages)</td><td>접속 기록</td></tr>
 <tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>AI 답·번역·첨삭 만들기, AI 목소리 만들기</td><td>AI 기능에서 보낸 글과 앞 대화 몇 줄. 그룹방·1대1 방에서는 다른 사람이 쓴 말도 들어갈 수 있어요</td></tr>
+<tr><td>Google LLC</td><td>그룹방 로그인</td><td>로그인 화면에서 Google이 직접 받는 정보(Google 개인정보처리방침을 따라요)</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>쇼츠 영상 재생</td><td>영상을 볼 때 YouTube가 직접 받는 정보(YouTube 개인정보처리방침을 따라요)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>글로벌 시가총액 순위 페이지(<a href="/marketcap/">/marketcap/</a>) 광고</td><td>광고 쿠키 등. 이 페이지는 <a href="/marketcap/privacy.html">따로 정한 방침</a>도 있어요.</td></tr>
 </table>
@@ -73,14 +75,14 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 
 <section class="card">
 <h2>5. 이용자의 권리</h2>
-<p>언제든 내 정보를 보거나 고치거나 지워 달라고, 처리를 멈춰 달라고 요청할 수 있어요. 서버에 남는 정보는 대부분 하루~7일 안에 저절로 지워지지만, 그 전에 지우고 싶으면 아래 문의처로 알려 주세요. 만 14세 미만은 보호자의 동의를 받고 써 주세요.</p>
+<p>언제든 내 정보를 보거나 고치거나 지워 달라고, 처리를 멈춰 달라고 요청할 수 있어요. 서버에 남는 정보는 대부분 하루~7일 안에 저절로 지워지지만, 그룹방 계정은 그룹방 › 대화 목록 › 탈퇴하기로 바로 지울 수 있어요. 그 밖에 먼저 지우고 싶은 것이 있으면 아래 문의처로 알려 주세요. 만 14세 미만은 보호자의 동의를 받고 써 주세요.</p>
 </section>
 
 <section class="card">
 <h2>6. 안전하게 지키는 방법</h2>
 <ul>
 <li>모든 통신은 암호화(HTTPS)해요.</li>
-<li>회원가입·비밀번호를 받지 않고, 기기 번호는 임의로 만든 값만 써요.</li>
+<li>비밀번호를 받지 않아요. 기기 번호는 임의로 만든 값만 쓰고, 로그인 계정 번호는 알아볼 수 없게 바꿔서 보관해요.</li>
 <li>서버로 오는 글은 길이와 모양을 확인하고, 필요한 만큼만 짧게 보관해요.</li>
 <li>서버 관리 권한은 운영자만 가지고 있어요.</li>
 </ul>
@@ -95,7 +97,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 
 <section class="card">
 <h2>8. 시행일</h2>
-<p>이 방침은 2026년 12월 22일부터 적용해요. 내용이 바뀌면 이 페이지에 먼저 알려요.</p>
+<p>이 방침은 2026년 12월 27일부터 적용해요. 내용이 바뀌면 이 페이지에 먼저 알려요.</p>
 </section>
 
 <footer><a href="/">Langshorts</a> · <a href="/terms.html">이용약관</a></footer>
@@ -105,7 +107,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <a class="home" href="/">Langshorts</a>
 <h1>Privacy Policy</h1>
 <p class="note">This translation is for reference only. The Korean original prevails.</p>
-<p class="lead">You can use Langshorts (the “Service”) without signing up. Study records are stored only on your device, and the necessary text is sent briefly only when you use AI features. What is sent and why is written below.</p>
+<p class="lead">You can use Langshorts (the “Service”) without signing up. Only group rooms need sign-in. Study records are stored only on your device, and the necessary text is sent briefly only when you use AI features. What is sent and why is written below.</p>
 
 <section class="card">
 <h2>1. Why we use personal information</h2>
@@ -124,10 +126,11 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><td>When you use the app</td><td>Saved sentences, review records, settings, conversations with AI</td><td>Stored only in your device’s browser (localStorage). Not sent to a server. Removed when you clear your browser data or tap “Delete all data”.</td></tr>
 <tr><td>When you use AI features</td><td>Text you write or say, the last few lines of the conversation, the selected language, a randomly generated device number</td><td>Processed only while the answer is being made and not kept on a server.</td></tr>
 <tr><td>When usage is counted</td><td>Daily usage count per random device number and internet address (IP)</td><td>Deleted automatically after about a day (26 hours)</td></tr>
-<tr><td>Group rooms</td><td>Nickname, profile photo, self-introduction (40 characters), messages sent, random device number</td><td>Kept for the 24 hours the room is open, and deleted when the room closes</td></tr>
+<tr><td>When you sign in for group rooms</td><td>An account number made by scrambling your Google member number so it cannot be recognized, sign-in status, whether you are 14 or older, nickname, self-introduction, profile photo. We do not receive your name, email, password or birth date</td><td>Deleted as soon as you delete your account. Deleted automatically if you do not sign in or enter a room for one year. Deleted right away if you are under 14.</td></tr>
+<tr><td>Group rooms</td><td>Nickname, profile photo, self-introduction (40 characters), messages sent, account number</td><td>Kept for the 24 hours the room is open, and deleted when the room closes</td></tr>
 <tr><td>1:1 rooms</td><td>Same as above</td><td>Kept for the 7 days the room is open, and deleted when the room closes</td></tr>
-<tr><td>When something is reported in a room</td><td>The reported message and a few lines around it, or the reported nickname, self-introduction and photo; the reason; the reported person’s random device number</td><td>Kept for 30 days even after the room closes, then deleted automatically. The reporter’s device number is used only to count reports per day and is deleted after a day</td></tr>
-<tr><td>When someone is blocked or stopped from using rooms</td><td>Random device numbers of the person who blocked and the person blocked; device number and nickname of a device stopped by the operator</td><td>Blocks are kept until you unblock (up to 1 year). Operator restrictions are kept until the period ends or the restriction is lifted</td></tr>
+<tr><td>When something is reported in a room</td><td>The reported message and a few lines around it, or the reported nickname, self-introduction and photo; the reason; the reported person’s account number</td><td>Kept for 30 days even after the room closes, then deleted automatically. The reporter’s account number is used only to count reports per day and is deleted after a day</td></tr>
+<tr><td>When someone is blocked or stopped from using rooms</td><td>Account numbers of the person who blocked and the person blocked; account number and nickname of an account stopped by the operator</td><td>Blocks are kept until you unblock (up to 1 year). Operator restrictions are kept until the period ends or the restriction is lifted. These records stay until then even if you delete your account</td></tr>
 <tr><td>When you turn on notifications</td><td>Browser push address, time zone, time to receive notifications</td><td>Deleted as soon as you turn notifications off. Deleted automatically if you do not open the app for two months</td></tr>
 <tr><td>When you connect</td><td>Access records such as internet address (IP) and browser information</td><td>GitHub and Cloudflare, which deliver the app and audio files, may keep them under their own policies.</td></tr>
 </table>
@@ -143,6 +146,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><td>Cloudflare, Inc.</td><td>Running the AI, group room and notification servers; delivering audio files (R2)</td><td>The server-processed items in section 2 above, access records</td></tr>
 <tr><td>GitHub, Inc.</td><td>Delivering website and app files (GitHub Pages)</td><td>Access records</td></tr>
 <tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Making AI answers, translations and corrections; making AI voices</td><td>Text sent from AI features and a few earlier lines of the conversation. In group rooms and 1:1 rooms, this can include what other people wrote</td></tr>
+<tr><td>Google LLC</td><td>Sign-in for group rooms</td><td>Information Google receives directly on its sign-in screen (under Google’s privacy policy)</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>Playing Shorts videos</td><td>Information YouTube receives directly when you watch a video (subject to the YouTube privacy policy)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>Ads on the global market cap ranking page (<a href="/marketcap/">/marketcap/</a>)</td><td>Advertising cookies and similar. This page also has a <a href="/marketcap/privacy.html">separate policy</a>.</td></tr>
 </table>
@@ -155,14 +159,14 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 
 <section class="card">
 <h2>5. Your rights</h2>
-<p>You can ask at any time to see, correct or delete your information, or to stop its processing. Most information left on the server is removed by itself within one to 7 days, but if you want it deleted before then, let us know at the contact below. If you are under 14, please use the Service with your guardian’s consent.</p>
+<p>You can ask at any time to see, correct or delete your information, or to stop its processing. Most information left on the server is removed by itself within one to 7 days, and you can delete your group room account at once with Group room › Chats › Delete account. If you want anything else deleted sooner, let us know at the contact below. If you are under 14, please use the Service with your guardian’s consent.</p>
 </section>
 
 <section class="card">
 <h2>6. How we keep it safe</h2>
 <ul>
 <li>All communication is encrypted (HTTPS).</li>
-<li>We do not collect sign-ups or passwords, and device numbers are only randomly generated values.</li>
+<li>We do not collect passwords. Device numbers are only randomly generated values, and account numbers are kept in a scrambled form that cannot be recognized.</li>
 <li>We check the length and format of text that reaches the server, and keep it only briefly, as much as needed.</li>
 <li>Only the operator has server administration rights.</li>
 </ul>
@@ -178,7 +182,7 @@ Email:<br>
 
 <section class="card">
 <h2>8. Effective date</h2>
-<p>This policy applies from December 22, 2026. If it changes, we will announce it on this page first.</p>
+<p>This policy applies from December 27, 2026. If it changes, we will announce it on this page first.</p>
 </section>
 
 <footer><a href="/">Langshorts</a> · <a href="/terms.html">Terms of Service</a></footer>
@@ -187,7 +191,7 @@ Email:<br>
 <a class="home" href="/">Langshorts</a>
 <h1>プライバシーポリシー</h1>
 <p class="note">この翻訳は参考用です。韓国語の原文が優先します。</p>
-<p class="lead">Langshorts（以下「サービス」）は会員登録なしで利用できます。学習記録はご自身の端末にのみ保存し、AI機能を使うときだけ必要な文章を一時的に送信します。何をなぜ送るのかを以下に記載します。</p>
+<p class="lead">Langshorts（以下「サービス」）は会員登録なしで利用でき、グループルームだけログインが必要です。学習記録はご自身の端末にのみ保存し、AI機能を使うときだけ必要な文章を一時的に送信します。何をなぜ送るのかを以下に記載します。</p>
 
 <section class="card">
 <h2>1. 個人情報を利用する目的</h2>
@@ -206,10 +210,11 @@ Email:<br>
 <tr><td>アプリを使うとき</td><td>保存した文章、復習記録、設定、AIとの会話</td><td>ご自身の端末のブラウザ（localStorage）にのみ保存。サーバーには送りません。ブラウザの履歴を消去するか「記録をすべて削除」を押すと消えます。</td></tr>
 <tr><td>AI機能を使うとき</td><td>書いた、または話した文章、直前の会話数行、選んだ言語、無作為に作った端末番号</td><td>回答を作る間だけ処理し、サーバーには保管しません。</td></tr>
 <tr><td>利用量を数えるとき</td><td>無作為の端末番号とインターネットアドレス（IP）ごとの1日の利用回数</td><td>約1日（26時間）後に自動削除</td></tr>
-<tr><td>グループルーム</td><td>ニックネーム、プロフィール写真、自己紹介（40文字）、送ったメッセージ、無作為の端末番号</td><td>ルームが開いている24時間保管し、ルームが閉じると削除</td></tr>
+<tr><td>グループルームにログインするとき</td><td>Googleの会員番号を元に戻せない形に変えたアカウント番号、ログイン状態、14歳以上かどうか、ニックネーム・自己紹介・プロフィール写真。名前、メール、パスワード、生年月日は受け取りません</td><td>退会するとすぐに削除。1年間ログインもルームへの入室もないと自動削除。14歳未満の場合はすぐに削除</td></tr>
+<tr><td>グループルーム</td><td>ニックネーム、プロフィール写真、自己紹介（40文字）、送ったメッセージ、アカウント番号</td><td>ルームが開いている24時間保管し、ルームが閉じると削除</td></tr>
 <tr><td>1対1ルーム</td><td>上と同じ</td><td>ルームが開いている7日間保管し、ルームが閉じると削除</td></tr>
-<tr><td>ルームで通報するとき</td><td>通報されたメッセージと前後数行、または通報されたニックネーム・自己紹介・写真、通報の理由、通報された人の無作為の端末番号</td><td>ルームが閉じた後も30日間保管し、自動的に削除。通報した人の端末番号は1日の回数を数えるためだけに使い、1日後に削除</td></tr>
-<tr><td>ブロックや利用制限のとき</td><td>ブロックした端末とブロックされた端末の無作為の端末番号、運営者が制限した端末番号とニックネーム</td><td>ブロックは解除するまで（最長1年）、運営者による制限の記録は期間が終わるか解除されるまで保管</td></tr>
+<tr><td>ルームで通報するとき</td><td>通報されたメッセージと前後数行、または通報されたニックネーム・自己紹介・写真、通報の理由、通報された人のアカウント番号</td><td>ルームが閉じた後も30日間保管し、自動的に削除。通報した人のアカウント番号は1日の回数を数えるためだけに使い、1日後に削除</td></tr>
+<tr><td>ブロックや利用制限のとき</td><td>ブロックした人とブロックされた人のアカウント番号、運営者が制限したアカウント番号とニックネーム</td><td>ブロックは解除するまで（最長1年）、運営者による制限の記録は期間が終わるか解除されるまで保管。退会してもこの記録は期限まで残ります</td></tr>
 <tr><td>通知をオンにするとき</td><td>ブラウザのプッシュアドレス、タイムゾーン、通知を受け取る時刻</td><td>通知をオフにするとすぐに削除。アプリを2か月間開かないと自動削除</td></tr>
 <tr><td>接続するとき</td><td>インターネットアドレス（IP）、ブラウザ情報などの接続記録</td><td>アプリ・音声ファイルを配信するGitHubとCloudflareが、それぞれの方針に従って保管することがあります。</td></tr>
 </table>
@@ -225,6 +230,7 @@ Email:<br>
 <tr><td>Cloudflare, Inc.</td><td>AI・グループルーム・通知サーバーの運営、音声ファイルの配信（R2）</td><td>上記2のサーバー処理項目、接続記録</td></tr>
 <tr><td>GitHub, Inc.</td><td>ウェブサイトとアプリのファイル配信（GitHub Pages）</td><td>接続記録</td></tr>
 <tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>AIの回答・翻訳・添削の作成、AI音声の作成</td><td>AI機能で送った文章と直前の会話数行。グループルーム・1対1ルームでは、ほかの人が書いた文が含まれることがあります</td></tr>
+<tr><td>Google LLC</td><td>グループルームのログイン</td><td>ログイン画面でGoogleが直接受け取る情報（Googleのプライバシーポリシーに従います）</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>ショート動画の再生</td><td>動画を見るときにYouTubeが直接受け取る情報（YouTubeのプライバシーポリシーに従います）</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>世界時価総額ランキングページ（<a href="/marketcap/">/marketcap/</a>）の広告</td><td>広告クッキーなど。このページには<a href="/marketcap/privacy.html">別に定めた方針</a>もあります。</td></tr>
 </table>
@@ -237,14 +243,14 @@ Email:<br>
 
 <section class="card">
 <h2>5. 利用者の権利</h2>
-<p>いつでもご自身の情報の閲覧・訂正・削除、処理の停止を請求できます。サーバーに残る情報のほとんどは1日～7日以内に自動的に削除されますが、それより前に削除したい場合は下記の連絡先にお知らせください。14歳未満の方は保護者の同意を得てご利用ください。</p>
+<p>いつでもご自身の情報の閲覧・訂正・削除、処理の停止を請求できます。サーバーに残る情報のほとんどは1日～7日以内に自動的に削除されますが、グループルームのアカウントは グループ › トーク一覧 › 退会する ですぐに削除できます。そのほかに早く削除したいものがある場合は下記の連絡先にお知らせください。14歳未満の方は保護者の同意を得てご利用ください。</p>
 </section>
 
 <section class="card">
 <h2>6. 安全管理の方法</h2>
 <ul>
 <li>すべての通信は暗号化（HTTPS）します。</li>
-<li>会員登録・パスワードは受け付けず、端末番号は無作為に作った値のみを使います。</li>
+<li>パスワードは受け取りません。端末番号は無作為に作った値のみを使い、アカウント番号は元に戻せない形に変えて保管します。</li>
 <li>サーバーに届く文章は長さと形式を確認し、必要な分だけ短期間保管します。</li>
 <li>サーバーの管理権限は運営者のみが持っています。</li>
 </ul>
@@ -260,7 +266,7 @@ Email:<br>
 
 <section class="card">
 <h2>8. 施行日</h2>
-<p>この方針は2026年12月22日から適用します。内容が変わる場合は、このページで先にお知らせします。</p>
+<p>この方針は2026年12月27日から適用します。内容が変わる場合は、このページで先にお知らせします。</p>
 </section>
 
 <footer><a href="/">Langshorts</a> · <a href="/terms.html">利用規約</a></footer>
@@ -269,7 +275,7 @@ Email:<br>
 <a class="home" href="/">Langshorts</a>
 <h1>隐私政策</h1>
 <p class="note">本译文仅供参考，以韩语原文为准。</p>
-<p class="lead">Langshorts（以下简称“本服务”）无需注册即可使用。学习记录只保存在您的设备上，仅在使用 AI 功能时短暂发送必要的文字。发送什么、为什么发送，写在下面。</p>
+<p class="lead">Langshorts（以下简称“本服务”）无需注册即可使用，只有群聊房间需要登录。学习记录只保存在您的设备上，仅在使用 AI 功能时短暂发送必要的文字。发送什么、为什么发送，写在下面。</p>
 
 <section class="card">
 <h2>1. 使用个人信息的目的</h2>
@@ -288,10 +294,11 @@ Email:<br>
 <tr><td>使用应用时</td><td>收藏的句子、复习记录、设置、与 AI 的对话</td><td>只保存在您设备的浏览器（localStorage）中，不发送到服务器。清除浏览器记录或点击“删除全部记录”后即消失。</td></tr>
 <tr><td>使用 AI 功能时</td><td>您写的或说的文字、之前的几行对话、所选语言、随机生成的设备编号</td><td>仅在生成回答期间处理，不保存在服务器上。</td></tr>
 <tr><td>统计使用量时</td><td>按随机设备编号和网络地址（IP）统计的每日使用次数</td><td>约一天（26 小时）后自动删除</td></tr>
-<tr><td>群聊房间</td><td>昵称、头像照片、自我介绍（40 字）、发送的消息、随机设备编号</td><td>在房间开放的 24 小时内保存，房间关闭后删除</td></tr>
+<tr><td>登录群聊房间时</td><td>将 Google 会员编号转换成无法识别的形式后得到的账号编号、登录状态、是否已满 14 岁、昵称、自我介绍、头像照片。我们不会获取姓名、邮箱、密码和出生日期</td><td>注销账号后立即删除。一年内没有登录或进入房间则自动删除。未满 14 岁则立即删除</td></tr>
+<tr><td>群聊房间</td><td>昵称、头像照片、自我介绍（40 字）、发送的消息、账号编号</td><td>在房间开放的 24 小时内保存，房间关闭后删除</td></tr>
 <tr><td>一对一房间</td><td>同上</td><td>在房间开放的 7 天内保存，房间关闭后删除</td></tr>
-<tr><td>在房间中举报时</td><td>被举报的消息及前后几行，或被举报的昵称、自我介绍和照片，举报原因，被举报者的随机设备编号</td><td>房间关闭后仍保存 30 天，之后自动删除。举报者的设备编号仅用于统计每日次数，一天后删除</td></tr>
-<tr><td>屏蔽或被限制使用时</td><td>屏蔽方和被屏蔽方的随机设备编号，运营者限制的设备编号和昵称</td><td>屏蔽记录保存到取消为止（最长 1 年），运营者的限制记录保存到期限结束或解除为止</td></tr>
+<tr><td>在房间中举报时</td><td>被举报的消息及前后几行，或被举报的昵称、自我介绍和照片，举报原因，被举报者的账号编号</td><td>房间关闭后仍保存 30 天，之后自动删除。举报者的账号编号仅用于统计每日次数，一天后删除</td></tr>
+<tr><td>屏蔽或被限制使用时</td><td>屏蔽方和被屏蔽方的账号编号，运营者限制的账号编号和昵称</td><td>屏蔽记录保存到取消为止（最长 1 年），运营者的限制记录保存到期限结束或解除为止。即使注销账号，这些记录也会保留到期限</td></tr>
 <tr><td>开启通知时</td><td>浏览器推送地址、时区、接收通知的时间</td><td>关闭通知后立即删除。两个月未打开应用则自动删除</td></tr>
 <tr><td>访问时</td><td>网络地址（IP）、浏览器信息等访问记录</td><td>传送应用和音频文件的 GitHub 和 Cloudflare 可能按照各自的政策保存。</td></tr>
 </table>
@@ -307,6 +314,7 @@ Email:<br>
 <tr><td>Cloudflare, Inc.</td><td>运营 AI、群聊房间、通知服务器，传送音频文件（R2）</td><td>上述第 2 项中由服务器处理的项目、访问记录</td></tr>
 <tr><td>GitHub, Inc.</td><td>传送网站和应用文件（GitHub Pages）</td><td>访问记录</td></tr>
 <tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>生成 AI 回答、翻译、批改，生成 AI 语音</td><td>在 AI 功能中发送的文字和之前的几行对话。在群聊房间和一对一房间中，可能包含其他人写的内容</td></tr>
+<tr><td>Google LLC</td><td>群聊房间登录</td><td>Google 在登录页面直接获取的信息（遵循 Google 的隐私政策）</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>播放 Shorts 短视频</td><td>观看视频时 YouTube 直接接收的信息（适用 YouTube 隐私政策）</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>全球市值排名页面（<a href="/marketcap/">/marketcap/</a>）广告</td><td>广告 Cookie 等。该页面还有<a href="/marketcap/privacy.html">另行制定的政策</a>。</td></tr>
 </table>
@@ -319,14 +327,14 @@ Email:<br>
 
 <section class="card">
 <h2>5. 用户的权利</h2>
-<p>您可以随时要求查看、更正或删除自己的信息，或停止处理。留在服务器上的信息大多会在一天至 7 天内自动删除，如果想在此之前删除，请通过下面的联系方式告知。未满 14 周岁者请在监护人同意后使用。</p>
+<p>您可以随时要求查看、更正或删除自己的信息，或停止处理。留在服务器上的信息大多会在一天至 7 天内自动删除，群聊账号可通过 群聊 › 聊天列表 › 注销账号 立即删除。如果还有其他想提前删除的内容，请通过下面的联系方式告知。未满 14 周岁者请在监护人同意后使用。</p>
 </section>
 
 <section class="card">
 <h2>6. 安全保护措施</h2>
 <ul>
 <li>所有通信均加密（HTTPS）。</li>
-<li>不要求注册和密码，设备编号只使用随机生成的值。</li>
+<li>不获取密码。设备编号只使用随机生成的值，账号编号以无法识别的形式保存。</li>
 <li>检查发送到服务器的文字的长度和格式，只在必要范围内短期保存。</li>
 <li>只有运营者拥有服务器管理权限。</li>
 </ul>
@@ -342,7 +350,7 @@ Email:<br>
 
 <section class="card">
 <h2>8. 施行日期</h2>
-<p>本政策自 2026 年 12 月 22 日起适用。内容如有变更，会先在本页面告知。</p>
+<p>本政策自 2026 年 12 月 27 日起适用。内容如有变更，会先在本页面告知。</p>
 </section>
 
 <footer><a href="/">Langshorts</a> · <a href="/terms.html">使用条款</a></footer>
@@ -351,7 +359,7 @@ Email:<br>
 <a class="home" href="/">Langshorts</a>
 <h1>Política de privacidad</h1>
 <p class="note">Esta traducción es solo de referencia. Prevalece el original en coreano.</p>
-<p class="lead">Puedes usar Langshorts (en adelante, el «Servicio») sin registrarte. Los registros de estudio se guardan solo en tu dispositivo, y solo cuando usas funciones de IA se envía brevemente el texto necesario. A continuación se explica qué se envía y por qué.</p>
+<p class="lead">Puedes usar Langshorts (en adelante, el «Servicio») sin registrarte; solo las salas de grupo piden iniciar sesión. Los registros de estudio se guardan solo en tu dispositivo, y solo cuando usas funciones de IA se envía brevemente el texto necesario. A continuación se explica qué se envía y por qué.</p>
 
 <section class="card">
 <h2>1. Para qué usamos la información personal</h2>
@@ -370,10 +378,11 @@ Email:<br>
 <tr><td>Al usar la aplicación</td><td>Frases guardadas, registro de repaso, ajustes, conversaciones con la IA</td><td>Solo en el navegador de tu dispositivo (localStorage). No se envían al servidor. Desaparecen si borras los datos del navegador o pulsas «Borrar todos los datos».</td></tr>
 <tr><td>Al usar funciones de IA</td><td>Lo que escribes o dices, las últimas líneas de la conversación, el idioma elegido, un número de dispositivo generado al azar</td><td>Se tratan solo mientras se crea la respuesta y no se conservan en el servidor.</td></tr>
 <tr><td>Al contar el uso</td><td>Número de usos diarios por número de dispositivo aleatorio y dirección de internet (IP)</td><td>Se borran automáticamente al cabo de aproximadamente un día (26 horas)</td></tr>
-<tr><td>Salas de grupo</td><td>Apodo, foto de perfil, presentación (40 caracteres), mensajes enviados, número de dispositivo aleatorio</td><td>Se conservan las 24 horas que la sala está abierta y se borran al cerrarse</td></tr>
+<tr><td>Al iniciar sesión en las salas de grupo</td><td>Un número de cuenta obtenido al convertir tu número de miembro de Google en uno irreconocible, estado de la sesión, si tienes 14 años o más, apodo, presentación y foto de perfil. No recibimos tu nombre, correo, contraseña ni fecha de nacimiento</td><td>Se borran en cuanto eliminas tu cuenta. Se borran automáticamente si no inicias sesión ni entras en una sala durante un año. Si tienes menos de 14 años, se borran al momento</td></tr>
+<tr><td>Salas de grupo</td><td>Apodo, foto de perfil, presentación (40 caracteres), mensajes enviados, número de cuenta</td><td>Se conservan las 24 horas que la sala está abierta y se borran al cerrarse</td></tr>
 <tr><td>Salas 1 a 1</td><td>Igual que arriba</td><td>Se conservan los 7 días que la sala está abierta y se borran al cerrarse</td></tr>
-<tr><td>Al denunciar en una sala</td><td>El mensaje denunciado y unas líneas cercanas, o el apodo, la presentación y la foto denunciados; el motivo; el número de dispositivo aleatorio de la persona denunciada</td><td>Se conservan 30 días aunque la sala se cierre y luego se borran automáticamente. El número de dispositivo de quien denuncia solo se usa para contar las denuncias diarias y se borra al cabo de un día</td></tr>
-<tr><td>Al bloquear o restringir el uso</td><td>Números de dispositivo aleatorios de quien bloquea y de la persona bloqueada; número de dispositivo y apodo de un dispositivo restringido por el operador</td><td>Los bloqueos se conservan hasta que los quites (máximo 1 año). Las restricciones del operador, hasta que termine el plazo o se levanten</td></tr>
+<tr><td>Al denunciar en una sala</td><td>El mensaje denunciado y unas líneas cercanas, o el apodo, la presentación y la foto denunciados; el motivo; el número de cuenta de la persona denunciada</td><td>Se conservan 30 días aunque la sala se cierre y luego se borran automáticamente. El número de cuenta de quien denuncia solo se usa para contar las denuncias diarias y se borra al cabo de un día</td></tr>
+<tr><td>Al bloquear o restringir el uso</td><td>Números de cuenta de quien bloquea y de la persona bloqueada; número de cuenta y apodo de una cuenta restringida por el operador</td><td>Los bloqueos se conservan hasta que los quites (máximo 1 año). Las restricciones del operador, hasta que termine el plazo o se levanten. Estos registros se conservan hasta entonces aunque elimines tu cuenta</td></tr>
 <tr><td>Al activar los avisos</td><td>Dirección push del navegador, zona horaria, hora de los avisos</td><td>Se borran al desactivar los avisos. Se borran automáticamente si no abres la aplicación durante dos meses</td></tr>
 <tr><td>Al conectarte</td><td>Registros de acceso, como la dirección de internet (IP) y la información del navegador</td><td>GitHub y Cloudflare, que envían la aplicación y los archivos de audio, pueden conservarlos según sus propias políticas.</td></tr>
 </table>
@@ -389,6 +398,7 @@ Email:<br>
 <tr><td>Cloudflare, Inc.</td><td>Operación de los servidores de IA, salas de grupo y avisos; envío de archivos de audio (R2)</td><td>Los datos tratados en el servidor del punto 2, registros de acceso</td></tr>
 <tr><td>GitHub, Inc.</td><td>Envío de los archivos del sitio web y la aplicación (GitHub Pages)</td><td>Registros de acceso</td></tr>
 <tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Creación de respuestas, traducciones y correcciones con IA; creación de voces con IA</td><td>El texto enviado en las funciones de IA y unas líneas anteriores de la conversación. En las salas de grupo y 1 a 1 puede incluir lo que escribieron otras personas</td></tr>
+<tr><td>Google LLC</td><td>Inicio de sesión en las salas de grupo</td><td>La información que Google recibe directamente en su pantalla de inicio de sesión (según la política de privacidad de Google)</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>Reproducción de vídeos Shorts</td><td>Información que YouTube recibe directamente al ver un vídeo (se rige por la política de privacidad de YouTube)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>Anuncios en la página del ranking mundial de capitalización bursátil (<a href="/marketcap/">/marketcap/</a>)</td><td>Cookies publicitarias, etc. Esta página tiene además una <a href="/marketcap/privacy.html">política propia</a>.</td></tr>
 </table>
@@ -401,14 +411,14 @@ Email:<br>
 
 <section class="card">
 <h2>5. Tus derechos</h2>
-<p>En cualquier momento puedes pedir ver, corregir o borrar tu información, o que se detenga su tratamiento. La mayor parte de la información que queda en el servidor se borra sola en un plazo de uno a 7 días, pero si quieres borrarla antes, avísanos en el contacto de abajo. Si tienes menos de 14 años, usa el Servicio con el consentimiento de tu tutor.</p>
+<p>En cualquier momento puedes pedir ver, corregir o borrar tu información, o que se detenga su tratamiento. La mayor parte de la información que queda en el servidor se borra sola en un plazo de uno a 7 días, y puedes borrar tu cuenta de las salas al momento en Grupo › Chats › Eliminar cuenta. Si quieres borrar algo más antes, avísanos en el contacto de abajo. Si tienes menos de 14 años, usa el Servicio con el consentimiento de tu tutor.</p>
 </section>
 
 <section class="card">
 <h2>6. Cómo protegemos los datos</h2>
 <ul>
 <li>Todas las comunicaciones van cifradas (HTTPS).</li>
-<li>No pedimos registro ni contraseña, y como número de dispositivo solo usamos valores generados al azar.</li>
+<li>No pedimos contraseña. Como número de dispositivo solo usamos valores generados al azar, y los números de cuenta se guardan en una forma irreconocible.</li>
 <li>Comprobamos la longitud y el formato del texto que llega al servidor y lo conservamos solo brevemente, lo necesario.</li>
 <li>Solo el operador tiene permisos de administración del servidor.</li>
 </ul>
@@ -424,7 +434,7 @@ Correo:<br>
 
 <section class="card">
 <h2>8. Fecha de entrada en vigor</h2>
-<p>Esta política se aplica desde el 22 de diciembre de 2026. Si cambia, lo anunciaremos primero en esta página.</p>
+<p>Esta política se aplica desde el 27 de diciembre de 2026. Si cambia, lo anunciaremos primero en esta página.</p>
 </section>
 
 <footer><a href="/">Langshorts</a> · <a href="/terms.html">Términos de uso</a></footer>
@@ -433,7 +443,7 @@ Correo:<br>
 <a class="home" href="/">Langshorts</a>
 <h1>Kebijakan Privasi</h1>
 <p class="note">Terjemahan ini hanya untuk referensi. Teks asli dalam bahasa Korea yang berlaku.</p>
-<p class="lead">Langshorts (selanjutnya disebut “Layanan”) dapat dipakai tanpa mendaftar. Catatan belajar hanya disimpan di perangkat Anda, dan teks yang diperlukan dikirim sebentar hanya saat memakai fitur AI. Apa yang dikirim dan alasannya ditulis di bawah.</p>
+<p class="lead">Langshorts (selanjutnya disebut “Layanan”) dapat dipakai tanpa mendaftar. Hanya ruang grup yang perlu masuk akun. Catatan belajar hanya disimpan di perangkat Anda, dan teks yang diperlukan dikirim sebentar hanya saat memakai fitur AI. Apa yang dikirim dan alasannya ditulis di bawah.</p>
 
 <section class="card">
 <h2>1. Tujuan penggunaan informasi pribadi</h2>
@@ -452,10 +462,11 @@ Correo:<br>
 <tr><td>Saat memakai aplikasi</td><td>Kalimat tersimpan, catatan ulangan, pengaturan, percakapan dengan AI</td><td>Hanya disimpan di browser perangkat Anda (localStorage). Tidak dikirim ke server. Hilang jika data browser dihapus atau Anda menekan “Hapus semua data”.</td></tr>
 <tr><td>Saat memakai fitur AI</td><td>Teks yang Anda tulis atau ucapkan, beberapa baris percakapan sebelumnya, bahasa pilihan, nomor perangkat buatan acak</td><td>Diproses hanya selama jawaban dibuat dan tidak disimpan di server.</td></tr>
 <tr><td>Saat menghitung pemakaian</td><td>Jumlah pemakaian harian per nomor perangkat acak dan alamat internet (IP)</td><td>Dihapus otomatis setelah sekitar sehari (26 jam)</td></tr>
-<tr><td>Ruang grup</td><td>Nama panggilan, foto profil, perkenalan diri (40 karakter), pesan terkirim, nomor perangkat acak</td><td>Disimpan selama 24 jam ruang dibuka, dan dihapus saat ruang ditutup</td></tr>
+<tr><td>Saat masuk akun untuk ruang grup</td><td>Nomor akun hasil mengubah nomor anggota Google Anda agar tidak bisa dikenali, status masuk, apakah Anda berusia 14 tahun ke atas, nama panggilan, perkenalan diri, foto profil. Kami tidak menerima nama, email, kata sandi, dan tanggal lahir</td><td>Langsung dihapus saat Anda menghapus akun. Dihapus otomatis jika selama satu tahun tidak masuk akun atau masuk ruang. Langsung dihapus jika usia di bawah 14 tahun</td></tr>
+<tr><td>Ruang grup</td><td>Nama panggilan, foto profil, perkenalan diri (40 karakter), pesan terkirim, nomor akun</td><td>Disimpan selama 24 jam ruang dibuka, dan dihapus saat ruang ditutup</td></tr>
 <tr><td>Ruang 1:1</td><td>Sama seperti di atas</td><td>Disimpan selama 7 hari ruang dibuka, dan dihapus saat ruang ditutup</td></tr>
-<tr><td>Saat melapor di ruang</td><td>Pesan yang dilaporkan dan beberapa baris di sekitarnya, atau nama panggilan, perkenalan diri, dan foto yang dilaporkan; alasan; nomor perangkat acak orang yang dilaporkan</td><td>Disimpan 30 hari meskipun ruang sudah ditutup, lalu dihapus otomatis. Nomor perangkat pelapor hanya dipakai untuk menghitung jumlah laporan per hari dan dihapus setelah sehari</td></tr>
-<tr><td>Saat memblokir atau dibatasi</td><td>Nomor perangkat acak orang yang memblokir dan yang diblokir; nomor perangkat dan nama panggilan yang dibatasi pengelola</td><td>Blokir disimpan sampai Anda membukanya (paling lama 1 tahun). Pembatasan oleh pengelola disimpan sampai masanya berakhir atau dicabut</td></tr>
+<tr><td>Saat melapor di ruang</td><td>Pesan yang dilaporkan dan beberapa baris di sekitarnya, atau nama panggilan, perkenalan diri, dan foto yang dilaporkan; alasan; nomor akun orang yang dilaporkan</td><td>Disimpan 30 hari meskipun ruang sudah ditutup, lalu dihapus otomatis. Nomor akun pelapor hanya dipakai untuk menghitung jumlah laporan per hari dan dihapus setelah sehari</td></tr>
+<tr><td>Saat memblokir atau dibatasi</td><td>Nomor akun orang yang memblokir dan yang diblokir; nomor akun dan nama panggilan yang dibatasi pengelola</td><td>Blokir disimpan sampai Anda membukanya (paling lama 1 tahun). Pembatasan oleh pengelola disimpan sampai masanya berakhir atau dicabut. Catatan ini tetap disimpan sampai saat itu meskipun akun dihapus</td></tr>
 <tr><td>Saat menyalakan notifikasi</td><td>Alamat push browser, zona waktu, jam menerima notifikasi</td><td>Langsung dihapus saat notifikasi dimatikan. Dihapus otomatis jika aplikasi tidak dibuka selama dua bulan</td></tr>
 <tr><td>Saat mengakses</td><td>Catatan akses seperti alamat internet (IP) dan informasi browser</td><td>GitHub dan Cloudflare, yang mengirimkan aplikasi dan file audio, dapat menyimpannya sesuai kebijakan masing-masing.</td></tr>
 </table>
@@ -471,6 +482,7 @@ Correo:<br>
 <tr><td>Cloudflare, Inc.</td><td>Pengoperasian server AI, ruang grup, dan notifikasi; pengiriman file audio (R2)</td><td>Data yang diproses server pada nomor 2 di atas, catatan akses</td></tr>
 <tr><td>GitHub, Inc.</td><td>Pengiriman file situs web dan aplikasi (GitHub Pages)</td><td>Catatan akses</td></tr>
 <tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Pembuatan jawaban, terjemahan, dan koreksi AI; pembuatan suara AI</td><td>Teks yang dikirim dari fitur AI dan beberapa baris percakapan sebelumnya. Di ruang grup dan ruang 1:1, ini bisa termasuk tulisan orang lain</td></tr>
+<tr><td>Google LLC</td><td>Masuk akun untuk ruang grup</td><td>Informasi yang diterima langsung oleh Google di layar masuk (mengikuti kebijakan privasi Google)</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>Pemutaran video Shorts</td><td>Informasi yang diterima langsung oleh YouTube saat menonton video (mengikuti kebijakan privasi YouTube)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>Iklan di halaman peringkat kapitalisasi pasar global (<a href="/marketcap/">/marketcap/</a>)</td><td>Cookie iklan dan sejenisnya. Halaman ini juga memiliki <a href="/marketcap/privacy.html">kebijakan tersendiri</a>.</td></tr>
 </table>
@@ -483,14 +495,14 @@ Correo:<br>
 
 <section class="card">
 <h2>5. Hak pengguna</h2>
-<p>Kapan saja Anda dapat meminta untuk melihat, memperbaiki, atau menghapus informasi Anda, atau menghentikan pemrosesannya. Sebagian besar informasi yang tersisa di server terhapus sendiri dalam satu sampai 7 hari, tetapi jika ingin dihapus sebelum itu, beri tahu kontak di bawah. Jika berusia di bawah 14 tahun, pakailah dengan persetujuan wali.</p>
+<p>Kapan saja Anda dapat meminta untuk melihat, memperbaiki, atau menghapus informasi Anda, atau menghentikan pemrosesannya. Sebagian besar informasi yang tersisa di server terhapus sendiri dalam satu sampai 7 hari, dan akun ruang grup bisa langsung dihapus lewat Grup › Daftar obrolan › Hapus akun. Jika ada hal lain yang ingin dihapus lebih cepat, beri tahu kontak di bawah. Jika berusia di bawah 14 tahun, pakailah dengan persetujuan wali.</p>
 </section>
 
 <section class="card">
 <h2>6. Cara menjaga keamanan</h2>
 <ul>
 <li>Semua komunikasi dienkripsi (HTTPS).</li>
-<li>Kami tidak meminta pendaftaran atau kata sandi, dan nomor perangkat hanya memakai nilai buatan acak.</li>
+<li>Kami tidak meminta kata sandi. Nomor perangkat hanya memakai nilai buatan acak, dan nomor akun disimpan dalam bentuk yang tidak bisa dikenali.</li>
 <li>Teks yang masuk ke server diperiksa panjang dan bentuknya, lalu disimpan singkat seperlunya.</li>
 <li>Hanya pengelola yang memegang hak administrasi server.</li>
 </ul>
@@ -506,7 +518,7 @@ Email:<br>
 
 <section class="card">
 <h2>8. Tanggal berlaku</h2>
-<p>Kebijakan ini berlaku mulai 22 Desember 2026. Jika isinya berubah, kami memberitahukannya lebih dulu di halaman ini.</p>
+<p>Kebijakan ini berlaku mulai 27 Desember 2026. Jika isinya berubah, kami memberitahukannya lebih dulu di halaman ini.</p>
 </section>
 
 <footer><a href="/">Langshorts</a> · <a href="/terms.html">Ketentuan Layanan</a></footer>
@@ -515,7 +527,7 @@ Email:<br>
 <a class="home" href="/">Langshorts</a>
 <h1>Chính sách quyền riêng tư</h1>
 <p class="note">Bản dịch này chỉ để tham khảo. Bản gốc tiếng Hàn được ưu tiên áp dụng.</p>
-<p class="lead">Bạn có thể dùng Langshorts (sau đây gọi là “Dịch vụ”) mà không cần đăng ký. Lịch sử học chỉ lưu trên thiết bị của bạn, và chỉ khi dùng tính năng AI mới gửi tạm thời phần văn bản cần thiết. Gửi gì và vì sao được ghi bên dưới.</p>
+<p class="lead">Bạn có thể dùng Langshorts (sau đây gọi là “Dịch vụ”) mà không cần đăng ký, chỉ phòng nhóm cần đăng nhập. Lịch sử học chỉ lưu trên thiết bị của bạn, và chỉ khi dùng tính năng AI mới gửi tạm thời phần văn bản cần thiết. Gửi gì và vì sao được ghi bên dưới.</p>
 
 <section class="card">
 <h2>1. Mục đích sử dụng thông tin cá nhân</h2>
@@ -534,10 +546,11 @@ Email:<br>
 <tr><td>Khi dùng ứng dụng</td><td>Câu đã lưu, lịch sử ôn tập, cài đặt, hội thoại với AI</td><td>Chỉ lưu trong trình duyệt trên thiết bị của bạn (localStorage). Không gửi lên máy chủ. Sẽ mất khi bạn xóa dữ liệu trình duyệt hoặc bấm “Xóa toàn bộ dữ liệu”.</td></tr>
 <tr><td>Khi dùng tính năng AI</td><td>Văn bản bạn viết hoặc nói, vài dòng hội thoại ngay trước đó, ngôn ngữ đã chọn, mã thiết bị tạo ngẫu nhiên</td><td>Chỉ xử lý trong lúc tạo câu trả lời và không lưu trên máy chủ.</td></tr>
 <tr><td>Khi đếm lượng dùng</td><td>Số lần dùng mỗi ngày theo mã thiết bị ngẫu nhiên và địa chỉ internet (IP)</td><td>Tự động xóa sau khoảng một ngày (26 giờ)</td></tr>
-<tr><td>Phòng nhóm</td><td>Biệt danh, ảnh đại diện, giới thiệu bản thân (40 ký tự), tin nhắn đã gửi, mã thiết bị ngẫu nhiên</td><td>Lưu trong 24 giờ phòng mở, và xóa khi phòng đóng</td></tr>
+<tr><td>Khi đăng nhập phòng nhóm</td><td>Mã tài khoản được tạo bằng cách đổi mã thành viên Google thành dạng không nhận ra được, trạng thái đăng nhập, bạn đã đủ 14 tuổi hay chưa, biệt danh, lời giới thiệu, ảnh đại diện. Chúng tôi không nhận tên, email, mật khẩu và ngày sinh</td><td>Xóa ngay khi bạn xóa tài khoản. Tự động xóa nếu trong một năm bạn không đăng nhập hoặc vào phòng. Xóa ngay nếu bạn chưa đủ 14 tuổi</td></tr>
+<tr><td>Phòng nhóm</td><td>Biệt danh, ảnh đại diện, giới thiệu bản thân (40 ký tự), tin nhắn đã gửi, mã tài khoản</td><td>Lưu trong 24 giờ phòng mở, và xóa khi phòng đóng</td></tr>
 <tr><td>Phòng 1:1</td><td>Giống như trên</td><td>Lưu trong 7 ngày phòng mở, và xóa khi phòng đóng</td></tr>
-<tr><td>Khi báo cáo trong phòng</td><td>Tin nhắn bị báo cáo và vài dòng xung quanh, hoặc biệt danh, lời giới thiệu và ảnh bị báo cáo; lý do; mã thiết bị ngẫu nhiên của người bị báo cáo</td><td>Lưu 30 ngày kể cả sau khi phòng đóng, rồi tự động xóa. Mã thiết bị của người báo cáo chỉ dùng để đếm số lần báo cáo mỗi ngày và bị xóa sau một ngày</td></tr>
-<tr><td>Khi chặn hoặc bị hạn chế</td><td>Mã thiết bị ngẫu nhiên của người chặn và người bị chặn; mã thiết bị và biệt danh bị đơn vị vận hành hạn chế</td><td>Việc chặn được lưu đến khi bạn bỏ chặn (tối đa 1 năm). Hạn chế của đơn vị vận hành được lưu đến khi hết hạn hoặc được gỡ</td></tr>
+<tr><td>Khi báo cáo trong phòng</td><td>Tin nhắn bị báo cáo và vài dòng xung quanh, hoặc biệt danh, lời giới thiệu và ảnh bị báo cáo; lý do; mã tài khoản của người bị báo cáo</td><td>Lưu 30 ngày kể cả sau khi phòng đóng, rồi tự động xóa. Mã tài khoản của người báo cáo chỉ dùng để đếm số lần báo cáo mỗi ngày và bị xóa sau một ngày</td></tr>
+<tr><td>Khi chặn hoặc bị hạn chế</td><td>Mã tài khoản của người chặn và người bị chặn; mã tài khoản và biệt danh bị đơn vị vận hành hạn chế</td><td>Việc chặn được lưu đến khi bạn bỏ chặn (tối đa 1 năm). Hạn chế của đơn vị vận hành được lưu đến khi hết hạn hoặc được gỡ. Các hồ sơ này vẫn được giữ đến lúc đó dù bạn xóa tài khoản</td></tr>
 <tr><td>Khi bật thông báo</td><td>Địa chỉ push của trình duyệt, múi giờ, giờ nhận thông báo</td><td>Xóa ngay khi tắt thông báo. Tự động xóa nếu không mở ứng dụng trong hai tháng</td></tr>
 <tr><td>Khi truy cập</td><td>Nhật ký truy cập như địa chỉ internet (IP), thông tin trình duyệt</td><td>GitHub và Cloudflare, nơi gửi tệp ứng dụng và âm thanh, có thể lưu giữ theo chính sách riêng của họ.</td></tr>
 </table>
@@ -553,6 +566,7 @@ Email:<br>
 <tr><td>Cloudflare, Inc.</td><td>Vận hành máy chủ AI, phòng nhóm, thông báo; truyền tệp âm thanh (R2)</td><td>Các mục xử lý trên máy chủ ở mục 2, nhật ký truy cập</td></tr>
 <tr><td>GitHub, Inc.</td><td>Truyền tệp trang web và ứng dụng (GitHub Pages)</td><td>Nhật ký truy cập</td></tr>
 <tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Tạo câu trả lời, bản dịch, phần sửa bài bằng AI; tạo giọng nói AI</td><td>Văn bản gửi từ tính năng AI và vài dòng hội thoại trước đó. Trong phòng nhóm và phòng 1:1, có thể gồm cả lời của người khác</td></tr>
+<tr><td>Google LLC</td><td>Đăng nhập phòng nhóm</td><td>Thông tin Google nhận trực tiếp trên màn hình đăng nhập (theo chính sách quyền riêng tư của Google)</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>Phát video Shorts</td><td>Thông tin YouTube nhận trực tiếp khi bạn xem video (theo chính sách quyền riêng tư của YouTube)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>Quảng cáo trên trang xếp hạng vốn hóa thị trường toàn cầu (<a href="/marketcap/">/marketcap/</a>)</td><td>Cookie quảng cáo, v.v. Trang này còn có <a href="/marketcap/privacy.html">chính sách riêng</a>.</td></tr>
 </table>
@@ -565,14 +579,14 @@ Email:<br>
 
 <section class="card">
 <h2>5. Quyền của người dùng</h2>
-<p>Bạn có thể yêu cầu xem, sửa hoặc xóa thông tin của mình, hoặc ngừng xử lý, vào bất cứ lúc nào. Phần lớn thông tin còn trên máy chủ sẽ tự xóa trong vòng một đến 7 ngày, nhưng nếu muốn xóa trước đó, hãy báo cho chúng tôi theo liên hệ bên dưới. Người dưới 14 tuổi vui lòng dùng khi có sự đồng ý của người giám hộ.</p>
+<p>Bạn có thể yêu cầu xem, sửa hoặc xóa thông tin của mình, hoặc ngừng xử lý, vào bất cứ lúc nào. Phần lớn thông tin còn trên máy chủ sẽ tự xóa trong vòng một đến 7 ngày, và bạn có thể xóa ngay tài khoản phòng nhóm tại Phòng nhóm › Danh sách trò chuyện › Xóa tài khoản. Nếu muốn xóa sớm nội dung khác, hãy báo cho chúng tôi theo liên hệ bên dưới. Người dưới 14 tuổi vui lòng dùng khi có sự đồng ý của người giám hộ.</p>
 </section>
 
 <section class="card">
 <h2>6. Cách bảo vệ an toàn</h2>
 <ul>
 <li>Mọi kết nối đều được mã hóa (HTTPS).</li>
-<li>Không yêu cầu đăng ký hay mật khẩu, mã thiết bị chỉ dùng giá trị tạo ngẫu nhiên.</li>
+<li>Chúng tôi không yêu cầu mật khẩu. Mã thiết bị chỉ dùng giá trị tạo ngẫu nhiên, và mã tài khoản được lưu ở dạng không nhận ra được.</li>
 <li>Văn bản gửi đến máy chủ được kiểm tra độ dài và định dạng, chỉ lưu ngắn hạn ở mức cần thiết.</li>
 <li>Chỉ đơn vị vận hành có quyền quản trị máy chủ.</li>
 </ul>
@@ -588,7 +602,7 @@ Email:<br>
 
 <section class="card">
 <h2>8. Ngày hiệu lực</h2>
-<p>Chính sách này áp dụng từ ngày 22 tháng 12 năm 2026. Nếu nội dung thay đổi, chúng tôi sẽ thông báo trước trên trang này.</p>
+<p>Chính sách này áp dụng từ ngày 27 tháng 12 năm 2026. Nếu nội dung thay đổi, chúng tôi sẽ thông báo trước trên trang này.</p>
 </section>
 
 <footer><a href="/">Langshorts</a> · <a href="/terms.html">Điều khoản sử dụng</a></footer>

@@ -7,6 +7,8 @@ import { lang } from '../lib/text';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import { NATIVE_SHOWN, SHOWN_LANGS } from '../data';
+import { API } from '../lib/login';
+import { Account, openDoc } from './Account';
 import { useLangPick } from './LangPickers';
 import { Flag, byOrder } from '../components/Flag';
 
@@ -67,6 +69,7 @@ export function Settings() {
   return (
     <section className="screen"><div className="page my">
       <h2 className="title" style={{ marginBottom: 14 }}>{tt('마이')}</h2>
+      {API && <Account />}
       {/* 언어: 내 언어 / 배울 언어를 따로 눌러 각자 시트를 열어요 */}
       <div className="my-card list my-lang">
         <button className="my-item" onClick={() => openSheet(<LangSheet tab="native" />)}>
@@ -130,8 +133,8 @@ export function Settings() {
         <Item icon="globe" color="var(--sub)" label={tt('Langshorts 소개')} value={tt('소개 페이지로 가기')} onClick={() => { location.href = '/'; }} />
       </div>
       <div className="my-card list">
-        <Item icon="info" color="var(--sub)" label={tt('이용약관')} value={tt('서비스 규칙 · 그룹방 규칙')} onClick={() => open(`https://langshorts.com/terms.html?lang=${uiLang()}`, '_blank', 'noopener')} />
-        <Item icon="info" color="var(--sub)" label={tt('개인정보처리방침')} value={tt('무엇을 어디에 얼마나 보관하는지')} onClick={() => open(`https://langshorts.com/privacy.html?lang=${uiLang()}`, '_blank', 'noopener')} />
+        <Item icon="info" color="var(--sub)" label={tt('이용약관')} value={tt('서비스 규칙 · 그룹방 규칙')} onClick={() => openDoc('terms')} />
+        <Item icon="info" color="var(--sub)" label={tt('개인정보처리방침')} value={tt('무엇을 어디에 얼마나 보관하는지')} onClick={() => openDoc('privacy')} />
       </div>
       <img className="set-logo" src={`${import.meta.env.BASE_URL}apple-touch-icon.png`} alt="" width={44} height={44} />
       <Note>{tt('Langshorts · 외국어 문장과 뜻은 아직 원어민 검수 전이에요.')}</Note>

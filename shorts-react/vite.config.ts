@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite';
+import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import calls from './src/data/calls.json';
 import cards from './src/data/cards.json';
@@ -26,7 +27,9 @@ function pack(lang: string) {
 // GitHub Pages 하위 경로(/web1/shorts-react/)에서도 동작하도록 상대 경로로 빌드한다.
 export default defineConfig({
   base: './',
-  plugins: [react(), {
+  // shadcn 부품끼리 부르는 주소
+  resolve: { alias: { '@': '/src' } },
+  plugins: [react(), tailwindcss(), {
     name: 'cards-by-lang',
     resolveId: (id) => (id.startsWith('virtual:cards/') ? `\0${id}` : undefined),
     load: (id) => (id.startsWith('\0virtual:cards/') ? `export default JSON.parse(${JSON.stringify(JSON.stringify(pack(id.split('/')[1])))})` : undefined),

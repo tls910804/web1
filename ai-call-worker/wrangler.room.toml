@@ -1,5 +1,6 @@
 # 그룹방 서버 (AI 서버와 따로). 시험: npm run room / 배포: npx wrangler deploy -c wrangler.room.toml
 # 운영자 비밀값은 여기에 적지 않아요: npx wrangler secret put ADMIN_KEY -c wrangler.room.toml (16자 이상). 운영자 화면은 서버 주소/admin
+# 로그인 비밀값도 같은 방법으로 넣어요: GOOGLE_ID, GOOGLE_SECRET (순서는 README.md)
 name = "langshort-room"
 main = "src/room.ts"
 compatibility_date = "2026-11-01"
@@ -17,6 +18,10 @@ class_name = "Room"
 name = "DESK"
 class_name = "Desk"
 
+[[durable_objects.bindings]]
+name = "ACCOUNTS"
+class_name = "Accounts"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Lobby", "Room"]
@@ -24,3 +29,7 @@ new_sqlite_classes = ["Lobby", "Room"]
 [[migrations]]
 tag = "v2"
 new_sqlite_classes = ["Desk"]
+
+[[migrations]]
+tag = "v3"
+new_sqlite_classes = ["Accounts"]

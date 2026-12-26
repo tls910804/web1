@@ -7,8 +7,9 @@
     "deploy": "wrangler deploy",
     "test": "node --experimental-strip-types --test src/filter.test.ts src/policy.test.ts src/push.test.ts",
     "check": "tsc --noEmit",
-    "room": "wrangler dev -c wrangler.room.toml --port 8789 --var ALLOWED_ORIGINS:http://localhost:5181,http://localhost:5175,http://localhost:5176",
-    "test:room": "node test/room.mjs && node test/room-safe.mjs",
+    "room": "wrangler dev -c wrangler.room.toml --port 8789 --var ALLOWED_ORIGINS:http://localhost:5181,http://localhost:5175,http://localhost:5176 --var LOGIN_TEST:http://127.0.0.1:8791 --var GOOGLE_ID:g-app --var GOOGLE_SECRET:test-secret",
+    "fake-login": "node test/fake-login.mjs",
+    "test:room": "node test/login.mjs && node test/room.mjs && node test/room-safe.mjs",
     "push": "wrangler dev -c wrangler.push.toml --port 8790 --test-scheduled --var ALLOWED_ORIGINS:http://localhost:5185,http://localhost:5175"
   },
   "devDependencies": {

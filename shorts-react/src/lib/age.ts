@@ -7,3 +7,6 @@ export function opensAt(birth: string, now = Date.now()): number | null {
   const years = (now - t.getTime()) / (365.25 * 864e5);
   return years < 3 || years > 120 ? null : new Date(y + MIN, m - 1, d).getTime();
 }
+
+/** 그 달의 날 수. 해를 아직 안 골랐으면 2월은 29일까지, 달을 안 골랐으면 31일까지 */
+export const daysIn = (y: number, m: number) => (m ? new Date(y || 2000, m, 0).getDate() : 31);

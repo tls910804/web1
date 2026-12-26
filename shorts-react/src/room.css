@@ -1,0 +1,81 @@
+/* 그룹방 모양. Room.tsx가 불러서 그룹방을 열 때만 받아요.
+   shadcn/ui 부품은 Tailwind로 그려요. 클래스는 모두 tw: 로 시작해서 앱의 .grid 같은 이름과 안 부딪히고, 초기화(preflight)는 안 넣어서 다른 화면은 그대로예요 */
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+/* 층(layer)에 넣으면 styles.css의 button{…} 기본값에 져서 그냥 둬요 */
+@import "tailwindcss/utilities.css" prefix(tw) source(none);
+@source "./screens/Room.tsx";
+@source "./components/ui";
+@custom-variant dark (&:is([data-theme="dark"] *));
+
+/* shadcn 색과 글자를 앱 변수에 이어요. 어두운 화면과 글자 크기 설정(--fs)도 따라와요 */
+@theme inline {
+  --color-background:var(--card); --color-foreground:var(--ink);
+  --color-card:var(--card); --color-card-foreground:var(--ink);
+  --color-primary:var(--blue); --color-primary-foreground:var(--ds-on);
+  --color-secondary:var(--soft); --color-secondary-foreground:var(--ink);
+  --color-muted:var(--soft); --color-muted-foreground:var(--sub);
+  --color-accent:var(--soft); --color-accent-foreground:var(--ink);
+  --color-destructive:var(--try-ink);
+  --color-border:var(--line); --color-input:color-mix(in srgb,var(--ink) 20%,transparent); --color-ring:var(--blue);
+  --text-xs:calc(12.5px * var(--fs)); --text-sm:calc(14px * var(--fs)); --text-base:calc(16px * var(--fs)); --text-lg:calc(17px * var(--fs));
+}
+/* 앱은 늘 휴대폰 너비라 넓은 화면용 모양은 안 써요 */
+@theme { --breakpoint-*:initial; }
+:where([data-slot]){margin:0;min-width:0;border:0 solid var(--line)}button:where([data-slot]){border:0 solid var(--line)}
+
+:is(.rm,.rm-list,.rm-sheet):lang(ko){word-break:keep-all}
+:is(.rm,.rm-list,.rm-sheet) :is(:lang(ja),:lang(zh)){word-break:normal}
+.rm-sheet{display:flex;flex-direction:column;gap:14px;z-index:auto;background:none;padding-bottom:4px}
+img.rm-face{object-fit:cover;background:var(--ds-track)}.rm-face.big{width:88px;height:88px;font-size:32px}
+.rm-list .ct-head p{text-align:center;font-size:16px}
+.rm-list .ct-head+.ct-body{padding-top:4px;gap:4px}
+.rm-card{flex:none;background:var(--card);border-radius:20px}
+
+/* 1:1 방의 머리 */
+.rm .ct-head{grid-template-columns:44px 1fr auto}.rm .ct-head p{min-width:0}.rm .ct-head b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px}.rm .ct-head small{display:block;min-height:17px;font-size:12px;color:var(--sub)}
+/* 그룹방의 머리: 오늘의 질문(다 보여요) → 방 버튼 3개 → 사람들 */
+.rm-top{flex:none;padding:10px 16px 0}
+.rm-top small{display:block;font-size:calc(12.5px * var(--fs));color:var(--sub)}.rm-top small b{color:var(--ds-blue)}
+.rm-top h1{margin:2px 0 0;font-size:calc(18px * var(--fs));font-weight:700;line-height:1.35;overflow-wrap:anywhere;text-wrap:balance}
+.rm-acts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.rm-acts button{position:relative;padding-inline:4px;gap:5px;font-size:calc(13px * var(--fs));white-space:normal;line-height:1.2;text-align:left}
+.rm-acts .dot{position:absolute;top:7px;right:8px;width:8px;height:8px;border-radius:50%;background:var(--ds-blue)}
+.rm-who{flex:none;display:flex;gap:4px;overflow-x:auto;padding:10px 12px 8px;scrollbar-width:none}.rm-who::-webkit-scrollbar{display:none}
+.rm-who button{flex:none;width:56px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.rm-who span{position:relative}.rm-who .rm-face{width:44px;height:44px;opacity:.5}.rm-who .on .rm-face{opacity:1}
+.rm-who .on span::after{content:'';position:absolute;right:0;bottom:0;width:12px;height:12px;border-radius:50%;background:var(--good);box-shadow:0 0 0 2px var(--bg)}
+.rm-who small{max-width:56px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:var(--sub)}
+/* 글을 쓰는 동안에는 대화가 넓게 보이게 버튼과 사람 줄도 접어요 */
+.rm:has(.ct-foot:focus-within) :is(.rm-acts,.rm-who){display:none}
+.rm .ct-body{padding-top:8px}
+/* 키가 작은 폰: 첫 안내의 버튼까지 한 번에 보이게 */
+@media (max-height:720px){.rm-who small,.rm:has(.rm-hi) .rm-who{display:none}.rm:has(.rm-hi) .rm-top{padding-bottom:6px}}
+/* 추천 버튼은 보이는 크기 그대로, 누르는 자리만 44px */
+.rm .ct-ask button{position:relative}.rm .ct-ask button::after{content:'';position:absolute;inset:-5px}
+
+/* 첫 안내: 위에서 아래로 연한 파랑이 번지는 카드 */
+.rm-hi{background:linear-gradient(170deg,var(--ds-tint) 0%,var(--card) 62%);box-shadow:inset 0 0 0 1px rgba(0,132,254,.12),0 10px 28px -18px rgba(0,132,254,.45);animation:rmIn .3s cubic-bezier(.23,1,.32,1)}
+.rm-hi-top{display:flex;align-items:center;gap:12px;font-size:calc(17px * var(--fs));font-weight:700;letter-spacing:-.02em}.rm-hi-top b{min-width:0;overflow-wrap:anywhere}
+.rm-hi ul{display:grid;gap:8px;margin:12px 0 14px;padding:0;list-style:none}
+.rm-hi li{display:flex;align-items:center;gap:10px;font-size:calc(14px * var(--fs));line-height:1.4}
+.rm-hi li>i{flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:var(--card);box-shadow:inset 0 0 0 1px rgba(0,132,254,.14);color:var(--ds-blue)}.rm-hi li .i{width:16px;height:16px}
+.rm-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.rm-two>button{white-space:normal;line-height:1.25;padding-inline:8px}
+
+/* 말풍선 */
+.rm .bub{font-size:calc(16px * var(--fs))}.rm .bub small{font-size:calc(14px * var(--fs))}
+.rm .same{margin-top:-6px}.rm-gap{flex:none;width:36px}.rm .ai>div{min-width:0}.rm .nm{display:block;margin:0 0 4px 2px;font-size:12px;color:var(--sub)}
+.rm-at{position:relative;flex:none;align-self:flex-start;border-radius:50%}.rm-at::after{content:'';position:absolute;inset:-4px}
+/* 번역 보기와 신고: 말풍선 아래 작은 알약. 번역을 열면 파랗게 채워져요 */
+.rm-tools{display:flex;gap:12px;margin:8px 0 2px 2px}
+.rm-tools .i{color:var(--ds-blue)}.rm-tools .flag .i{color:var(--sub)}
+.rm-tools [aria-expanded="true"]{background:var(--ds-tint);border-color:transparent;color:var(--ds-blue)}
+.rm-tools [aria-busy="true"] .i{animation:rmTr .9s ease-in-out infinite alternate}
+@keyframes rmTr{from{opacity:.35}to{opacity:1}}
+.ct .ai .bub .rm-trtx{margin-top:8px;padding-top:8px;border-top:1px dashed #8cc8ff;color:var(--ink);opacity:.72;animation:rmIn .22s cubic-bezier(.23,1,.32,1)}
+@keyframes rmIn{from{opacity:0;transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.rm-hi,.rm-tools .i,.ct .ai .bub .rm-trtx{animation:none!important}}
+
+/* 내 프로필 사진 */
+.rm-pic{position:relative;align-self:center;margin:2px 0;border-radius:50%;transition:transform .12s ease-out}.rm-pic:active{transform:scale(.96)}
+.rm-pic .rm-face.big{width:96px;height:96px;font-size:34px;box-shadow:0 0 0 4px var(--card),0 0 0 5px rgba(0,132,254,.2),0 12px 24px -12px rgba(18,38,61,.4)}
+.rm-pic>i:not(.rm-face){position:absolute;right:0;bottom:0;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--ds-blue);color:var(--ds-on);box-shadow:0 0 0 3px var(--card)}
