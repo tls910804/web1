@@ -477,16 +477,27 @@ const pages=[...document.querySelectorAll('.pg')],segs=document.querySelectorAll
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const i=pages.indexOf(e.target);e.target.classList.add('on');segs.forEach((s,k)=>s.classList.toggle('on',k<=i));e.target.dispatchEvent(new Event('enter'))}),{threshold:.55});
 pages.forEach(p=>io.observe(p));
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// 소리: 미리 만든 Edge 음성 파일(home/audio, tools/audio/gen_home.py). 파일이 없거나 못 받으면 기기 음성
+const au=new Audio(),syn=window.speechSynthesis,V={en:'en-US',ko:'ko-KR',ja:'ja-JP',zh:'zh-CN',es:'es-ES',id:'id-ID',vi:'vi-VN'};let playing=null,primed=false;
+const fnv=s=>new TextEncoder().encode(s).reduce((h,b)=>Math.imul(h^b,0x01000193)>>>0,0x811c9dc5).toString(16).padStart(8,'0');
+// 멈추면 done(false), 끝까지 읽었으면 done(true)
+function hush(){const d=playing;playing=null;au.pause();syn?.cancel();d?.(false)}
+function say(text,lang,rate,done){hush();playing=done;let fell=false;
+  // 아이폰은 누른 순간 한 번 말해 둬야, 파일이 실패한 뒤에도 기기 음성이 나와요
+  if(syn&&!primed){primed=true;syn.speak(new SpeechSynthesisUtterance(''))}
+  const over=()=>{if(playing===done){playing=null;done(true)}};
+  const device=()=>{if(playing!==done||fell)return;fell=true;if(!syn)return over();
+    const u=new SpeechSynthesisUtterance(text);u.lang=V[lang]||'en-US';u.rate=rate;u.onend=u.onerror=over;syn.speak(u)};
+  au.onended=over;au.onerror=device;au.src=`/home/audio/${lang}-${fnv(text)}.m4a`;au.defaultPlaybackRate=au.playbackRate=rate;
+  au.play().catch(e=>{if(e.name!=='AbortError')device()})}
 </script>
 <script>
-// 2장: 듣기(기기 음성), 속도, 표현 누르면 뜻 시트
+// 2장: 듣기, 속도, 표현 누르면 뜻 시트
 (()=>{
   const c=document.getElementById('c1'),sheet=c.querySelector('.sheet'),key=c.querySelector('.key');let rate=1;
   c.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{rate=+b.dataset.r;c.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
   document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>{
-    if(!('speechSynthesis' in window))return;
-    speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(b.dataset.say);u.lang=LZ?LZ.voice:'en-US';u.rate=rate;
-    b.classList.add('now');u.onend=u.onerror=()=>b.classList.remove('now');speechSynthesis.speak(u)});
+    say(b.dataset.say,LZ?LZ.L:'en',rate,()=>b.classList.remove('now'));b.classList.add('now')});
   key.onclick=()=>{key.querySelector('.hint')?.remove();sheet.classList.add('open');sheet.querySelector('.sh-x').focus({preventScroll:true})};
   sheet.querySelector('.sh-x').onclick=()=>{sheet.classList.remove('open');key.focus({preventScroll:true})};
 })();
@@ -497,7 +508,6 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const deck=document.querySelector('.deck'),pg=deck.closest('.pg'),cards=[...deck.children],snd=document.querySelector('.snd');let rate=1;
   document.querySelectorAll('.listen .seg button').forEach(b=>b.onclick=()=>{rate=+b.dataset.r;document.querySelectorAll('.listen .seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
   let i=0,y0=null,dy=0,t0=0,timer=0,live=false,sound=false;
-  const V={en:'en-US',ko:'ko-KR',ja:'ja-JP',zh:'zh-CN',es:'es-ES',id:'id-ID',vi:'vi-VN'};
   const show=()=>{};
   const go=()=>{const a=cards[i];i=(i+1)%cards.length;const b=cards[i];
     a.classList.remove('now','drag');a.style.translate='';a.classList.add('gone');
@@ -508,12 +518,11 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const step=()=>{clearTimeout(timer);if(!live||reduce)return;
     const ws=cards[i].querySelector('.ws'),txt=[...ws.querySelectorAll('.w')].map(w=>w.textContent).join(ws.lang==='en'||ws.lang==='es'||ws.lang==='id'||ws.lang==='vi'||ws.lang==='ko'?' ':'');
     const next=ms=>{clearTimeout(timer);timer=setTimeout(()=>{if(live&&y0===null){go();step()}},ms)};
-    if(!sound||!('speechSynthesis' in window))return next(3200);
-    speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=V[ws.lang]||'en-US';u.rate=rate;
-    let done=false;u.onend=u.onerror=()=>{if(!done){done=true;next(1400)}};speechSynthesis.speak(u);next(7000)};
+    if(!sound)return next(3200);
+    say(txt,ws.lang,rate,ended=>{if(ended)next(1400)});next(7000)};
   snd.onclick=()=>{sound=!sound;snd.setAttribute('aria-pressed',sound);snd.setAttribute('aria-label',sound?T('sndoff','소리 끄기'):T('snd','소리 켜기'));snd.querySelector('.snd-h')?.remove();
-    if(!sound)speechSynthesis?.cancel();step()};
-  new IntersectionObserver(es=>es.forEach(e=>{live=e.isIntersecting;if(live)step();else{clearTimeout(timer);if(sound)speechSynthesis.cancel()}}),{threshold:.55}).observe(pg);
+    if(!sound)hush();step()};
+  new IntersectionObserver(es=>es.forEach(e=>{live=e.isIntersecting;if(live)step();else{clearTimeout(timer);if(sound)hush()}}),{threshold:.55}).observe(pg);
   deck.addEventListener('pointerdown',e=>{if(y0!==null)return;clearTimeout(timer);y0=e.clientY;t0=Date.now();dy=0;deck.setPointerCapture(e.pointerId);cards[i].classList.add('drag')});
   deck.addEventListener('pointermove',e=>{if(y0===null)return;dy=e.clientY-y0;cards[i].style.translate=`0 ${dy<0?dy*.8:Math.sqrt(dy)*3}px`});
   const end=()=>{if(y0===null)return;y0=null;const c=cards[i];c.classList.remove('drag');c.style.translate='';const fl=Math.abs(dy)>10&&Math.abs(dy)/(Date.now()-t0)>.11;if(fl&&Math.abs(dy)<=50)dy=Math.sign(dy)*51;
