@@ -10,6 +10,7 @@ import { NATIVE_LANGS, ON_LANGS } from './data';
 import { dueNotifications, syncPush } from './lib/notify';
 import { useActions } from './lib/useActions';
 import { speechOk } from './lib/speech';
+import { langTag } from './lib/text';
 import { streakOf } from './lib/srs';
 import { useStore } from './store';
 import { useUi } from './ui';
@@ -46,6 +47,9 @@ export function App() {
   useEffect(() => {
     if (need) loadCards(need.split(',')).then((changed) => { if (changed) set({}); }); // 상태를 새로 만들어 목록을 다시 세게 해요
   }, [need, online, set]);
+
+  // 화면 언어: 글꼴(styles.css의 --f-ui)과 화면 읽어 주기가 이걸 봐요
+  useEffect(() => { document.documentElement.lang = langTag(state.native); }, [state.native]);
 
   // 화면 테마 · 글자 크기
   useEffect(() => {

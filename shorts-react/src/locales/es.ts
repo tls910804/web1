@@ -621,6 +621,7 @@ export const es: Record<string, string> = {
   "학습 방식": "Forma de estudiar",
   "한 문장씩 넘기며 배우는 외국어": "Aprende un idioma frase a frase",
   "한 문장씩 카드로 · 모든 언어": "Una frase por tarjeta · todos los idiomas",
+  "짧은 이야기로 · 모든 언어": "Historias cortas · todos los idiomas",
   "한국어로 시작하기": "Empezar en coreano",
   "해 봄": "Intentado",
   "해석": "Traducción",

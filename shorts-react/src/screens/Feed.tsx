@@ -361,7 +361,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
           <div className="tip" onClick={(e) => e.stopPropagation()}>
             <b>{tt('둘러보기는 두 가지예요')}</b>
             <p><i className="t"><Icon name="copy" /></i><span><b>{tt('문장')}</b><small>{tt('한 문장씩 카드로 · 모든 언어')}</small></span></p>
-            <p><i className="v"><Icon name="play" /></i><span><b>{tt('쇼츠')}</b><small>{tt('영상 속 장면으로 · 지금은 영어만')}</small></span></p>
+            <p><i className="v"><Icon name="book" /></i><span><b>{tt('문단')}</b><small>{tt('짧은 이야기로 · 모든 언어')}</small></span></p>
             <p className="g-word"><i className="w"><Icon name="info" /></i><span><b>{tt('단어를 눌러 보세요')}</b><small>{tt('뜻과 발음이 나와요')}</small></span></p>
             <button onClick={closeGuide}>{tt('알겠어요')}</button>
           </div>

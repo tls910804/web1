@@ -1,5 +1,9 @@
 /* 글꼴: 화면 글자는 Pretendard, 배우는 언어의 문장은 그 나라 기기의 기본 글꼴 */
-:root{--f-ui:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif;--f-latin:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--f-ja:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP","Noto Sans CJK JP",sans-serif;--f-hans:"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;--f-hant:"PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+:root{--f-ko:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif;--f-ui:var(--f-ko);--f-latin:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--f-ja:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP","Noto Sans CJK JP",sans-serif;--f-hans:"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;--f-hant:"PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+/* Pretendard에는 한자와 베트남어 성조 글자가 없어서 한 단어에 글꼴이 섞여요 → 이 화면 언어들은 기기 글꼴로 (html lang은 App.tsx가 맞춰요) */
+:root:lang(ja){--f-ui:-apple-system,BlinkMacSystemFont,"Hiragino Sans",var(--f-ja)}
+:root:lang(zh-Hans){--f-ui:-apple-system,BlinkMacSystemFont,var(--f-hans)}
+:root:lang(vi){--f-ui:var(--f-latin)}
 :root{
   --cta-b:max(24px, env(safe-area-inset-bottom)); /* 하단 CTA와 화면 아래 끝 사이 간격 (앱 전체 공통) */
   --ink:#191b1e; --muted:#7c8087; --sub:#55595f; --icon:#8a8e95;
@@ -399,7 +403,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .sched .heavy b{color:var(--danger)}
 
 /* 언어별 문장 글꼴 */
-:is(.w,.item .en,.sheet .big,.expr b,.rc-expr b):lang(ko){font-family:var(--f-ui)}
+:is(.w,.item .en,.sheet .big,.expr b,.rc-expr b):lang(ko){font-family:var(--f-ko)}
 :is(.w,.item .en,.sheet .big,.expr b,.rc-expr b):lang(ja){font-family:var(--f-ja)}
 :is(.w,.item .en,.sheet .big,.expr b,.rc-expr b):is(:lang(zh-Hans),:lang(zh-CN)){font-family:var(--f-hans)}
 :is(.w,.item .en,.sheet .big,.expr b,.rc-expr b):is(:lang(zh-Hant),:lang(zh-TW),:lang(zh-HK)){font-family:var(--f-hant)}
@@ -2146,7 +2150,7 @@ button.vb-book{padding:12px 16px}button.vb-book:active{scale:.98}
 .para-words button small{font-size:12px;color:var(--muted)}
 .para-words button.on{border-color:var(--blue-2);background:var(--blue-4)}
 /* 언어별 글꼴 (원문·해석 모두) */
-.para [lang]:lang(ko){font-family:var(--f-ui);word-break:keep-all}
+.para [lang]:lang(ko){font-family:var(--f-ko);word-break:keep-all}
 .para [lang]:lang(ja){font-family:var(--f-ja)}
 .para [lang]:lang(zh-Hans){font-family:var(--f-hans)}
 .para-nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:28px}

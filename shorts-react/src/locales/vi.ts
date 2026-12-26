@@ -616,6 +616,7 @@ export const vi: Record<string, string> = {
   "학습 방식": "Cách học",
   "한 문장씩 넘기며 배우는 외국어": "Học ngoại ngữ từng câu một",
   "한 문장씩 카드로 · 모든 언어": "Mỗi thẻ một câu · mọi ngôn ngữ",
+  "짧은 이야기로 · 모든 언어": "Truyện ngắn · mọi ngôn ngữ",
   "한국어로 시작하기": "Bắt đầu bằng tiếng Hàn",
   "해 봄": "Đã thử",
   "해석": "Bản dịch",
