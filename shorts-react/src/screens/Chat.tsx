@@ -1,10 +1,10 @@
-import { useState, type CSSProperties } from 'react';
+import { useState, type CSSProperties, type ReactNode } from 'react';
 import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { loadSaved, PEOPLE, type Person } from '../lib/chat';
 import { useStore } from '../store';
 import { useUi } from '../ui';
-import { ChatHome, type Place } from './ChatHome';
+import { Tabs, type Place } from './ChatHome';
 import { ChatTalk } from './ChatTalk';
 import { ChatTrans } from './ChatTrans';
 import { Room, RoomList } from './Room';
@@ -12,7 +12,7 @@ import type { Dm } from '../lib/room';
 import { Grab } from '../components/Layer';
 import { Avatar, personPic } from '../components/Avatar';
 
-// AI 채팅 탭: 첫 화면에서 대화(말할 때마다 저장돼 계속 이어져요)·번역·그룹방으로 가요. 여기는 그 사이를 오가는 곳과 대화 상대를 고르는 화면
+// AI 채팅 탭: 위쪽 탭으로 대화(말할 때마다 저장돼 계속 이어져요)·번역·그룹방을 오가요. 여기는 그 사이를 오가는 곳과 대화 상대를 고르는 화면
 // 고르기 화면에 보이는 8명(남 4, 여 4). 다른 12명은 대본만 남겨 둬서 하던 대화는 그대로 이어져요
 const SHOWN = ['p-samantha', 'p-jake', 'p-olivia', 'p-ethan', 'p-mia', 'p-liam', 'p-priya', 'p-noah'];
 const GROUPS = ['일상', '여행', '식당·쇼핑', '회사', '병원·생활'];
@@ -35,25 +35,23 @@ export function Chat() {
 }
 
 function Tab({ learn }: { learn: string }) {
-  const [at, setAt] = useState<Place | 'home' | 'list'>('home');
+  const [at, setAt] = useState<Place | 'list'>('talk');
   const [dm, setDm] = useState<Dm | undefined>(); // 열어 둔 1대1 방
-  const [tab, setTab] = useState<Place>('talk'); // 첫 화면에서 보던 탭
   // 대화를 열면 하던 대화로 바로. 처음이면 사람 고르기(null)부터
   const last = () => { const p = PEOPLE.find((x) => x.id === loadSaved(learn)[0]?.id); return p ? { p, picked: false } : null; };
   const [who, setWho] = useState<{ p: Person; picked: boolean } | null>(last);
-  const home = () => setAt('home');
+  const open = (p: Place | 'list') => { setDm(undefined); setAt(p); };
   const openDm = (d: Dm) => { setDm(d); setAt('room'); };
-  const list = () => { setDm(undefined); setAt('list'); };
-  if (at === 'home') return <ChatHome tab={tab} onTab={setTab} onOpen={(p) => { setDm(undefined); setAt(p); }} onList={list} />;
-  if (at === 'list') return <RoomList onBack={home} onRoom={() => { setDm(undefined); setAt('room'); }} onDm={openDm} />;
-  if (at === 'room') return <Room key={dm?.room ?? 'group'} learn={dm ? dm.learn ?? 'en' : learn} dm={dm} onHome={home} onList={list} onDm={openDm} />;
-  if (at === 'tr') return <ChatTrans onHome={home} />;
-  if (who) return <ChatTalk key={who.p.id} p={who.p} learn={learn} greet={who.picked} onBack={() => setWho(null)} />;
-  return <People learn={learn} onHome={() => { setWho(last()); home(); }} onOpen={(p) => setWho({ p, picked: true })} />;
+  const tabs = <Tabs tab={at === 'list' ? 'room' : at} onTab={(p) => { setWho((w) => (w ? { ...w, picked: false } : last())); open(p); }} />;
+  if (at === 'list') return <RoomList tabs={tabs} onRoom={() => open('room')} onDm={openDm} />;
+  if (at === 'room') return <Room key={dm?.room ?? 'group'} tabs={tabs} learn={dm ? dm.learn ?? 'en' : learn} dm={dm} onList={() => open('list')} onDm={openDm} />;
+  if (at === 'tr') return <ChatTrans tabs={tabs} />;
+  if (who) return <ChatTalk key={who.p.id} tabs={tabs} p={who.p} learn={learn} greet={who.picked} onBack={() => setWho(null)} />;
+  return <People tabs={tabs} learn={learn} onOpen={(p) => setWho({ p, picked: true })} />;
 }
 
-/** 사람 고르기: 시작 버튼을 누르거나 대화에서 뒤로 가면 나와요 */
-function People({ learn, onHome, onOpen: open }: { learn: string; onHome: () => void; onOpen: (p: Person) => void }) {
+/** 사람 고르기: 하던 대화가 없거나 대화에서 뒤로 가면 나와요 */
+function People({ tabs, learn, onOpen: open }: { tabs: ReactNode; learn: string; onOpen: (p: Person) => void }) {
   const { openSheet, closeLayer } = useUi();
   const [group, setGroup] = useState('');
   const [q, setQ] = useState<string | null>(null); // null = 검색 닫힘
@@ -64,12 +62,7 @@ function People({ learn, onHome, onOpen: open }: { learn: string; onHome: () => 
     .sort((a, b) => Number(!!going(b)) - Number(!!going(a)) || SHOWN.indexOf(a.id) - SHOWN.indexOf(b.id)); // 하던 대화가 맨 위, 나머지는 SHOWN 순서
   return (
     <section className="screen cx-home cx-list">
-      <div className="cx-bar">
-        <button className="rd" aria-label={tt('뒤로')} onClick={onHome}><Icon name="back" /></button>
-        <h1>{tt('다른 사람')}</h1>
-        <button className="rd" aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => setQ(q === null ? '' : null)}><Icon name="search" /></button>
-      </div>
-      {q !== null && <input className="cx-find" type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={tt('이름이나 상황으로 찾기')} aria-label={tt('검색')} />}
+      {tabs}
       {saved.length > 0 && (
         // 대화 중인 친구: 누르면 하던 대화로
         <nav className="cx-going" aria-label={tt('대화 중 {n}', { n: saved.length })}>
@@ -78,7 +71,11 @@ function People({ learn, onHome, onOpen: open }: { learn: string; onHome: () => 
           ); })}
         </nav>
       )}
-      <h2 className="cx-ask">{tt('누구랑 얘기할까요?')}</h2>
+      <div className="cx-bar">
+        <h1>{tt('누구랑 얘기할까요?')}</h1>
+        <button className="rd" aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => setQ(q === null ? '' : null)}><Icon name="search" /></button>
+      </div>
+      {q !== null && <input className="cx-find" type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={tt('이름이나 상황으로 찾기')} aria-label={tt('검색')} />}
       <div className="cx-chips">
         {['', ...GROUPS].map((g) => <button key={g} className={`cx-chip${group === g ? ' on' : ''}`} aria-pressed={group === g} onClick={() => setGroup(g)}>{g ? tt(g) : tt('전체')}</button>)}
       </div>

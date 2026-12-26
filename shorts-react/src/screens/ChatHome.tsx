@@ -83,7 +83,19 @@ function Typing({ native, learn }: { native: string; learn: string }) {
   );
 }
 
-/** AI 채팅 탭의 첫 화면: 위 탭으로 기능을 고르면 움직이는 예시, 특징, 시작 버튼이 나와요 */
+/** 위쪽 탭: AI 채팅 · 번역 · 그룹방. 세 시작 화면이 같이 써요 */
+export function Tabs({ tab, onTab }: { tab: Place; onTab: (p: Place) => void }) {
+  const names: [Place, string][] = [['talk', tt('AI 채팅')], ['tr', tt('번역')], ...(roomOn ? [['room', tt('그룹방')] as [Place, string]] : [])]; // 그룹방은 서버 주소(VITE_ROOM_API)가 있을 때만
+  return (
+    <nav className="ch-tabs" role="tablist">
+      {names.map(([id, name]) => <button key={id} role="tab" aria-selected={id === tab} onClick={() => onTab(id)}>{name}</button>)}
+      <i aria-hidden="true" style={{ width: `${100 / names.length}%`, translate: `${Math.max(0, names.findIndex(([id]) => id === tab)) * 100}% 0` }} />
+    </nav>
+  );
+}
+
+// 지금은 안 써요: 바로 시작 화면이 나오게 바꿨고, 앱이 커지면 소개 화면으로 다시 쓰려고 남겨 둬요
+/** AI 채팅 탭의 소개 화면: 위 탭으로 기능을 고르면 움직이는 예시, 특징, 시작 버튼이 나와요 */
 export function ChatHome({ tab, onTab, onOpen, onList }: { tab: Place; onTab: (p: Place) => void; onOpen: (p: Place) => void; onList: () => void }) {
   const { state } = useStore();
   const learn = state.learn[0], ex = SHOW[learn] ?? SHOW.en, l = langIn(learn), tag = langTag(learn);
@@ -116,13 +128,10 @@ export function ChatHome({ tab, onTab, onOpen, onList }: { tab: Place; onTab: (p
       ]],
       points: [['users', tt('*최대 6명*이 함께 {l}로 얘기해요', { l })], ['chat', tt('*오늘의 질문*으로 쉽게 시작해요')], ['clock', tt('하루가 지나면 대화가 *사라져요*')]] }] satisfies Page[] : []),
   ];
-  const at = Math.max(0, pages.findIndex((p) => p.id === tab)), p = pages[at];
+  const p = pages.find((x) => x.id === tab) ?? pages[0];
   return (
     <section className="screen ct ch-home">
-      <nav className="ch-tabs" role="tablist">
-        {pages.map((x, i) => <button key={x.id} role="tab" aria-selected={i === at} onClick={() => onTab(x.id)}>{x.name}</button>)}
-        <i aria-hidden="true" style={{ width: `${100 / pages.length}%`, translate: `${at * 100}% 0` }} />
-      </nav>
+      <Tabs tab={p.id} onTab={onTab} />
       <div className="ch-stage" data-c={p.id} aria-hidden="true" {...{ inert: '' }}>{p.scenes ? <Motion key={p.id} scenes={p.scenes} /> : <Typing native={uiLang()} learn={learn} />}</div>
       <ul role="tabpanel" aria-label={p.name}>{p.points.map(([icon, t]) => <li key={t}><i><Icon name={icon} /></i><span>{t.split('*').map((x, i) => (i % 2 ? <b key={i}>{x}</b> : x))}</span></li>)}</ul>
       <button className="rm-go" onClick={() => onOpen(p.id)}>{p.go}</button>

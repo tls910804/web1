@@ -1,29 +1,12 @@
 // 그룹방 서버 시험: 진짜 서버를 내 컴퓨터에서 켜고 사람 여러 명처럼 들어가 봐요. node test/room.mjs
 import assert from 'node:assert/strict';
-import { unstable_startWorker } from 'wrangler';
-import { WebSocket } from 'undici';
-import { mkdtempSync } from 'node:fs';
-import { tmpdir } from 'node:os';
-import { join as path } from 'node:path';
+import { PIC, start, wait, ok } from './room-kit.mjs';
 
-const O = 'http://test.local', LIFE = 40000, IDLE = 8000, wait = (ms) => new Promise((r) => setTimeout(r, ms));
-const w = await unstable_startWorker({ config: 'wrangler.room.toml', bindings: { ALLOWED_ORIGINS: { type: 'plain_text', value: O }, IDLE_MS: { type: 'plain_text', value: String(IDLE) }, ROOM_MS: { type: 'plain_text', value: String(LIFE) } }, dev: { server: { port: 0 }, inspector: false, logLevel: 'error', persist: mkdtempSync(path(tmpdir(), 'room-')) } });
-const base = String(await w.url);
-const post = async (p, body, origin = O) => { const r = await fetch(new URL(p, base), { method: 'POST', headers: { origin, 'content-type': 'application/json' }, body: JSON.stringify(body) }); return { s: r.status, b: await r.json().catch(() => null) }; };
-const PIC = `data:image/jpeg;base64,/9j/${'A'.repeat(400)}`;
+const LIFE = 40000, IDLE = 8000;
+const { w, base, post, connect } = await start({ IDLE_MS: IDLE, ROOM_MS: LIFE });
 const enter = (i, more) => post('/join', { device: `device-${i}`, name: `P${i}`, ...more }).then((r) => r.b);
 const join = (i, learn) => post('/join', { device: `device-${i}`, name: `P${i}`, learn });
 const move = (i) => post('/move', { device: `device-${i}`, name: `P${i}` });
-const connect = async (seat, pass = seat.pass, after) => {
-  const c = new WebSocket(`${base.replace('http', 'ws')}ws?room=${seat.room}`, { headers: { origin: O } }), got = [];
-  c.addEventListener('message', (e) => got.push(JSON.parse(e.data)));
-  const closed = new Promise((r) => c.addEventListener('close', (e) => r(e.code)));
-  await new Promise((r, j) => { c.addEventListener('open', r); c.addEventListener('error', j); });
-  if (pass) c.send(JSON.stringify({ t: 'hi', pass, after }));
-  const until = async (f) => { for (let i = 0; i < 100; i++) { const x = got.find(f); if (x) return x; await wait(30); } throw new Error('안 왔어요: ' + JSON.stringify(got)); };
-  return { got, closed, until, say: (text) => c.send(JSON.stringify({ t: 'say', text })), send: (o) => c.send(JSON.stringify(o)), close: () => c.close() };
-};
-const ok = (t) => console.log('ok', t);
 try {
   await enter(0); await post('/leave', { device: 'device-0' }); // 서버를 먼저 깨워요
   const t0 = Date.now(), seats = await Promise.all([1, 2, 3, 4, 5, 6, 7].map((i) => enter(i)));
@@ -51,7 +34,7 @@ try {
   a.send({ t: 'ask', to: bMe }); assert.equal((await b.until((m) => m.t === 'ask')).from, hi.me);
   b.send({ t: 'yes', to: hi.me }); const da = await a.until((m) => m.t === 'dm'), db = await b.until((m) => m.t === 'dm');
   assert.equal(da.room, db.room); assert.notEqual(da.pass, db.pass); assert.ok(da.asked && !db.asked && da.with.name === b.got.findLast((m) => m.t === 'people').people.find((x) => x.id === bMe).name); ok('1대1 요청을 수락하면 둘만의 방이 생겨요');
-  const [x, y] = await Promise.all([connect(da), connect(db)]); const xh = await x.until((m) => m.t === 'hi'); assert.equal(xh.question, ''); assert.ok(xh.until > Date.now() + 6 * 864e5);
+  const [x, y] = await Promise.all([connect(da), connect(db)]); const xh = await x.until((m) => m.t === 'hi'); await y.until((m) => m.t === 'hi'); assert.equal(xh.question, ''); assert.ok(xh.until > Date.now() + 6 * 864e5);
   x.say('Just us now'); assert.equal((await y.until((m) => m.t === 'msg')).msg.text, 'Just us now'); assert.ok(!b.got.some((m) => m.t === 'msg' && m.msg.text === 'Just us now')); ok('1대1 방 말은 둘에게만 가요');
   x.send({ t: 'ask', to: (await y.until((m) => m.t === 'hi')).me }); await x.until((m) => m.error === 'bad'); ok('1대1 방 안에서는 또 요청 못 해요');
   a.send({ t: 'bye' }); await a.until((m) => m.error === 'bad'); y.send({ t: 'bye' }); assert.equal(await y.closed, 4001); await x.until((m) => m.t === 'people' && m.people.some((p) => p.gone)); x.close(); ok('1대1 방에서 나가면 상대에게 보여요 (그룹방에서는 못 해요)');
@@ -90,4 +73,5 @@ try {
   for (let i = 0; i < 25; i++) a.say(`msg ${i}`); await a.until((m) => m.error === 'slow'); ok('도배 막기');
   assert.equal(await a.closed, 4000); const next = await enter(1); assert.notEqual(next.room, seats[0].room); assert.equal(await (await connect(seats[0])).closed, 4000); ok('시간이 지나면 닫히고 새 방으로 가요');
   for (let i = 20; i < 140; i++) if (!(await enter(i))?.room) { ok('같은 주소에서 너무 많이 못 들어와요'); break; } else assert.ok(i < 139);
+  for (const headers of [{}, { authorization: 'Bearer ' }, { authorization: 'Bearer undefined' }]) for (const method of ['GET', 'POST']) assert.equal((await fetch(new URL('/admin', base), { method, headers, body: method === 'POST' ? '{"do":"list"}' : undefined })).status, 403); ok('운영자 비밀값을 안 넣은 서버는 운영자 기능을 전부 거절해요');
 } catch (e) { console.error(e); process.exitCode = 1; } finally { await w.dispose(); setTimeout(() => process.exit(), 300); }

@@ -44,6 +44,8 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><td>사용량을 셀 때</td><td>임의 기기 번호와 인터넷 주소(IP)별 하루 사용 횟수</td><td>약 하루(26시간) 뒤 자동 삭제</td></tr>
 <tr><td>그룹방</td><td>별명, 프로필 사진, 자기소개(40자), 보낸 메시지, 임의 기기 번호</td><td>방이 열린 24시간 동안 보관하고, 방이 닫히면 삭제</td></tr>
 <tr><td>1대1 방</td><td>위와 같음</td><td>방이 열린 7일 동안 보관하고, 방이 닫히면 삭제</td></tr>
+<tr><td>방에서 신고할 때</td><td>신고된 말과 앞뒤 몇 줄, 또는 신고된 별명·자기소개·사진, 신고 이유, 신고된 사람의 임의 기기 번호</td><td>방이 닫힌 뒤에도 30일 동안 보관하고 자동 삭제. 신고한 사람의 기기 번호는 하루 횟수를 세는 데만 쓰고 하루 뒤 삭제</td></tr>
+<tr><td>차단하거나 이용이 막힐 때</td><td>차단한 기기와 차단된 기기의 임의 기기 번호, 운영자가 막은 기기 번호와 별명</td><td>차단은 풀 때까지(길어도 1년), 운영자가 막은 기록은 막은 기간이 끝나거나 풀 때까지 보관</td></tr>
 <tr><td>알림을 켤 때</td><td>브라우저 푸시 주소, 시간대, 알림 받을 시각</td><td>알림을 끄면 바로 삭제. 앱을 두 달 동안 안 열면 자동 삭제</td></tr>
 <tr><td>접속할 때</td><td>인터넷 주소(IP), 브라우저 정보 같은 접속 기록</td><td>앱·음성 파일을 보내 주는 GitHub와 Cloudflare가 각자 정책에 따라 보관할 수 있어요.</td></tr>
 </table>
@@ -58,7 +60,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><th>회사</th><th>맡기는 일</th><th>넘어가는 정보</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>AI·그룹방·알림 서버 운영, 음성 파일 전송(R2)</td><td>위 2번의 서버 처리 항목, 접속 기록</td></tr>
 <tr><td>GitHub, Inc.</td><td>웹사이트와 앱 파일 전송(GitHub Pages)</td><td>접속 기록</td></tr>
-<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>AI 답·번역·첨삭 만들기, AI 목소리 만들기</td><td>AI 기능에서 보낸 글과 앞 대화 몇 줄</td></tr>
+<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>AI 답·번역·첨삭 만들기, AI 목소리 만들기</td><td>AI 기능에서 보낸 글과 앞 대화 몇 줄. 그룹방·1대1 방에서는 다른 사람이 쓴 말도 들어갈 수 있어요</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>쇼츠 영상 재생</td><td>영상을 볼 때 YouTube가 직접 받는 정보(YouTube 개인정보처리방침을 따라요)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>글로벌 시가총액 순위 페이지(<a href="/marketcap/">/marketcap/</a>) 광고</td><td>광고 쿠키 등. 이 페이지는 <a href="/marketcap/privacy.html">따로 정한 방침</a>도 있어요.</td></tr>
 </table>
@@ -124,6 +126,8 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><td>When usage is counted</td><td>Daily usage count per random device number and internet address (IP)</td><td>Deleted automatically after about a day (26 hours)</td></tr>
 <tr><td>Group rooms</td><td>Nickname, profile photo, self-introduction (40 characters), messages sent, random device number</td><td>Kept for the 24 hours the room is open, and deleted when the room closes</td></tr>
 <tr><td>1:1 rooms</td><td>Same as above</td><td>Kept for the 7 days the room is open, and deleted when the room closes</td></tr>
+<tr><td>When something is reported in a room</td><td>The reported message and a few lines around it, or the reported nickname, self-introduction and photo; the reason; the reported person’s random device number</td><td>Kept for 30 days even after the room closes, then deleted automatically. The reporter’s device number is used only to count reports per day and is deleted after a day</td></tr>
+<tr><td>When someone is blocked or stopped from using rooms</td><td>Random device numbers of the person who blocked and the person blocked; device number and nickname of a device stopped by the operator</td><td>Blocks are kept until you unblock (up to 1 year). Operator restrictions are kept until the period ends or the restriction is lifted</td></tr>
 <tr><td>When you turn on notifications</td><td>Browser push address, time zone, time to receive notifications</td><td>Deleted as soon as you turn notifications off. Deleted automatically if you do not open the app for two months</td></tr>
 <tr><td>When you connect</td><td>Access records such as internet address (IP) and browser information</td><td>GitHub and Cloudflare, which deliver the app and audio files, may keep them under their own policies.</td></tr>
 </table>
@@ -138,7 +142,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><th>Company</th><th>Entrusted work</th><th>Information passed on</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>Running the AI, group room and notification servers; delivering audio files (R2)</td><td>The server-processed items in section 2 above, access records</td></tr>
 <tr><td>GitHub, Inc.</td><td>Delivering website and app files (GitHub Pages)</td><td>Access records</td></tr>
-<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Making AI answers, translations and corrections; making AI voices</td><td>Text sent from AI features and a few earlier lines of the conversation</td></tr>
+<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Making AI answers, translations and corrections; making AI voices</td><td>Text sent from AI features and a few earlier lines of the conversation. In group rooms and 1:1 rooms, this can include what other people wrote</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>Playing Shorts videos</td><td>Information YouTube receives directly when you watch a video (subject to the YouTube privacy policy)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>Ads on the global market cap ranking page (<a href="/marketcap/">/marketcap/</a>)</td><td>Advertising cookies and similar. This page also has a <a href="/marketcap/privacy.html">separate policy</a>.</td></tr>
 </table>
@@ -204,6 +208,8 @@ Email:<br>
 <tr><td>利用量を数えるとき</td><td>無作為の端末番号とインターネットアドレス（IP）ごとの1日の利用回数</td><td>約1日（26時間）後に自動削除</td></tr>
 <tr><td>グループルーム</td><td>ニックネーム、プロフィール写真、自己紹介（40文字）、送ったメッセージ、無作為の端末番号</td><td>ルームが開いている24時間保管し、ルームが閉じると削除</td></tr>
 <tr><td>1対1ルーム</td><td>上と同じ</td><td>ルームが開いている7日間保管し、ルームが閉じると削除</td></tr>
+<tr><td>ルームで通報するとき</td><td>通報されたメッセージと前後数行、または通報されたニックネーム・自己紹介・写真、通報の理由、通報された人の無作為の端末番号</td><td>ルームが閉じた後も30日間保管し、自動的に削除。通報した人の端末番号は1日の回数を数えるためだけに使い、1日後に削除</td></tr>
+<tr><td>ブロックや利用制限のとき</td><td>ブロックした端末とブロックされた端末の無作為の端末番号、運営者が制限した端末番号とニックネーム</td><td>ブロックは解除するまで（最長1年）、運営者による制限の記録は期間が終わるか解除されるまで保管</td></tr>
 <tr><td>通知をオンにするとき</td><td>ブラウザのプッシュアドレス、タイムゾーン、通知を受け取る時刻</td><td>通知をオフにするとすぐに削除。アプリを2か月間開かないと自動削除</td></tr>
 <tr><td>接続するとき</td><td>インターネットアドレス（IP）、ブラウザ情報などの接続記録</td><td>アプリ・音声ファイルを配信するGitHubとCloudflareが、それぞれの方針に従って保管することがあります。</td></tr>
 </table>
@@ -218,7 +224,7 @@ Email:<br>
 <tr><th>会社</th><th>委託する業務</th><th>渡る情報</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>AI・グループルーム・通知サーバーの運営、音声ファイルの配信（R2）</td><td>上記2のサーバー処理項目、接続記録</td></tr>
 <tr><td>GitHub, Inc.</td><td>ウェブサイトとアプリのファイル配信（GitHub Pages）</td><td>接続記録</td></tr>
-<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>AIの回答・翻訳・添削の作成、AI音声の作成</td><td>AI機能で送った文章と直前の会話数行</td></tr>
+<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>AIの回答・翻訳・添削の作成、AI音声の作成</td><td>AI機能で送った文章と直前の会話数行。グループルーム・1対1ルームでは、ほかの人が書いた文が含まれることがあります</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>ショート動画の再生</td><td>動画を見るときにYouTubeが直接受け取る情報（YouTubeのプライバシーポリシーに従います）</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>世界時価総額ランキングページ（<a href="/marketcap/">/marketcap/</a>）の広告</td><td>広告クッキーなど。このページには<a href="/marketcap/privacy.html">別に定めた方針</a>もあります。</td></tr>
 </table>
@@ -284,6 +290,8 @@ Email:<br>
 <tr><td>统计使用量时</td><td>按随机设备编号和网络地址（IP）统计的每日使用次数</td><td>约一天（26 小时）后自动删除</td></tr>
 <tr><td>群聊房间</td><td>昵称、头像照片、自我介绍（40 字）、发送的消息、随机设备编号</td><td>在房间开放的 24 小时内保存，房间关闭后删除</td></tr>
 <tr><td>一对一房间</td><td>同上</td><td>在房间开放的 7 天内保存，房间关闭后删除</td></tr>
+<tr><td>在房间中举报时</td><td>被举报的消息及前后几行，或被举报的昵称、自我介绍和照片，举报原因，被举报者的随机设备编号</td><td>房间关闭后仍保存 30 天，之后自动删除。举报者的设备编号仅用于统计每日次数，一天后删除</td></tr>
+<tr><td>屏蔽或被限制使用时</td><td>屏蔽方和被屏蔽方的随机设备编号，运营者限制的设备编号和昵称</td><td>屏蔽记录保存到取消为止（最长 1 年），运营者的限制记录保存到期限结束或解除为止</td></tr>
 <tr><td>开启通知时</td><td>浏览器推送地址、时区、接收通知的时间</td><td>关闭通知后立即删除。两个月未打开应用则自动删除</td></tr>
 <tr><td>访问时</td><td>网络地址（IP）、浏览器信息等访问记录</td><td>传送应用和音频文件的 GitHub 和 Cloudflare 可能按照各自的政策保存。</td></tr>
 </table>
@@ -298,7 +306,7 @@ Email:<br>
 <tr><th>公司</th><th>委托的工作</th><th>传递的信息</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>运营 AI、群聊房间、通知服务器，传送音频文件（R2）</td><td>上述第 2 项中由服务器处理的项目、访问记录</td></tr>
 <tr><td>GitHub, Inc.</td><td>传送网站和应用文件（GitHub Pages）</td><td>访问记录</td></tr>
-<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>生成 AI 回答、翻译、批改，生成 AI 语音</td><td>在 AI 功能中发送的文字和之前的几行对话</td></tr>
+<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>生成 AI 回答、翻译、批改，生成 AI 语音</td><td>在 AI 功能中发送的文字和之前的几行对话。在群聊房间和一对一房间中，可能包含其他人写的内容</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>播放 Shorts 短视频</td><td>观看视频时 YouTube 直接接收的信息（适用 YouTube 隐私政策）</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>全球市值排名页面（<a href="/marketcap/">/marketcap/</a>）广告</td><td>广告 Cookie 等。该页面还有<a href="/marketcap/privacy.html">另行制定的政策</a>。</td></tr>
 </table>
@@ -364,6 +372,8 @@ Email:<br>
 <tr><td>Al contar el uso</td><td>Número de usos diarios por número de dispositivo aleatorio y dirección de internet (IP)</td><td>Se borran automáticamente al cabo de aproximadamente un día (26 horas)</td></tr>
 <tr><td>Salas de grupo</td><td>Apodo, foto de perfil, presentación (40 caracteres), mensajes enviados, número de dispositivo aleatorio</td><td>Se conservan las 24 horas que la sala está abierta y se borran al cerrarse</td></tr>
 <tr><td>Salas 1 a 1</td><td>Igual que arriba</td><td>Se conservan los 7 días que la sala está abierta y se borran al cerrarse</td></tr>
+<tr><td>Al denunciar en una sala</td><td>El mensaje denunciado y unas líneas cercanas, o el apodo, la presentación y la foto denunciados; el motivo; el número de dispositivo aleatorio de la persona denunciada</td><td>Se conservan 30 días aunque la sala se cierre y luego se borran automáticamente. El número de dispositivo de quien denuncia solo se usa para contar las denuncias diarias y se borra al cabo de un día</td></tr>
+<tr><td>Al bloquear o restringir el uso</td><td>Números de dispositivo aleatorios de quien bloquea y de la persona bloqueada; número de dispositivo y apodo de un dispositivo restringido por el operador</td><td>Los bloqueos se conservan hasta que los quites (máximo 1 año). Las restricciones del operador, hasta que termine el plazo o se levanten</td></tr>
 <tr><td>Al activar los avisos</td><td>Dirección push del navegador, zona horaria, hora de los avisos</td><td>Se borran al desactivar los avisos. Se borran automáticamente si no abres la aplicación durante dos meses</td></tr>
 <tr><td>Al conectarte</td><td>Registros de acceso, como la dirección de internet (IP) y la información del navegador</td><td>GitHub y Cloudflare, que envían la aplicación y los archivos de audio, pueden conservarlos según sus propias políticas.</td></tr>
 </table>
@@ -378,7 +388,7 @@ Email:<br>
 <tr><th>Empresa</th><th>Tarea encargada</th><th>Información que se transfiere</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>Operación de los servidores de IA, salas de grupo y avisos; envío de archivos de audio (R2)</td><td>Los datos tratados en el servidor del punto 2, registros de acceso</td></tr>
 <tr><td>GitHub, Inc.</td><td>Envío de los archivos del sitio web y la aplicación (GitHub Pages)</td><td>Registros de acceso</td></tr>
-<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Creación de respuestas, traducciones y correcciones con IA; creación de voces con IA</td><td>El texto enviado en las funciones de IA y unas líneas anteriores de la conversación</td></tr>
+<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Creación de respuestas, traducciones y correcciones con IA; creación de voces con IA</td><td>El texto enviado en las funciones de IA y unas líneas anteriores de la conversación. En las salas de grupo y 1 a 1 puede incluir lo que escribieron otras personas</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>Reproducción de vídeos Shorts</td><td>Información que YouTube recibe directamente al ver un vídeo (se rige por la política de privacidad de YouTube)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>Anuncios en la página del ranking mundial de capitalización bursátil (<a href="/marketcap/">/marketcap/</a>)</td><td>Cookies publicitarias, etc. Esta página tiene además una <a href="/marketcap/privacy.html">política propia</a>.</td></tr>
 </table>
@@ -444,6 +454,8 @@ Correo:<br>
 <tr><td>Saat menghitung pemakaian</td><td>Jumlah pemakaian harian per nomor perangkat acak dan alamat internet (IP)</td><td>Dihapus otomatis setelah sekitar sehari (26 jam)</td></tr>
 <tr><td>Ruang grup</td><td>Nama panggilan, foto profil, perkenalan diri (40 karakter), pesan terkirim, nomor perangkat acak</td><td>Disimpan selama 24 jam ruang dibuka, dan dihapus saat ruang ditutup</td></tr>
 <tr><td>Ruang 1:1</td><td>Sama seperti di atas</td><td>Disimpan selama 7 hari ruang dibuka, dan dihapus saat ruang ditutup</td></tr>
+<tr><td>Saat melapor di ruang</td><td>Pesan yang dilaporkan dan beberapa baris di sekitarnya, atau nama panggilan, perkenalan diri, dan foto yang dilaporkan; alasan; nomor perangkat acak orang yang dilaporkan</td><td>Disimpan 30 hari meskipun ruang sudah ditutup, lalu dihapus otomatis. Nomor perangkat pelapor hanya dipakai untuk menghitung jumlah laporan per hari dan dihapus setelah sehari</td></tr>
+<tr><td>Saat memblokir atau dibatasi</td><td>Nomor perangkat acak orang yang memblokir dan yang diblokir; nomor perangkat dan nama panggilan yang dibatasi pengelola</td><td>Blokir disimpan sampai Anda membukanya (paling lama 1 tahun). Pembatasan oleh pengelola disimpan sampai masanya berakhir atau dicabut</td></tr>
 <tr><td>Saat menyalakan notifikasi</td><td>Alamat push browser, zona waktu, jam menerima notifikasi</td><td>Langsung dihapus saat notifikasi dimatikan. Dihapus otomatis jika aplikasi tidak dibuka selama dua bulan</td></tr>
 <tr><td>Saat mengakses</td><td>Catatan akses seperti alamat internet (IP) dan informasi browser</td><td>GitHub dan Cloudflare, yang mengirimkan aplikasi dan file audio, dapat menyimpannya sesuai kebijakan masing-masing.</td></tr>
 </table>
@@ -458,7 +470,7 @@ Correo:<br>
 <tr><th>Perusahaan</th><th>Pekerjaan yang dipercayakan</th><th>Informasi yang diteruskan</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>Pengoperasian server AI, ruang grup, dan notifikasi; pengiriman file audio (R2)</td><td>Data yang diproses server pada nomor 2 di atas, catatan akses</td></tr>
 <tr><td>GitHub, Inc.</td><td>Pengiriman file situs web dan aplikasi (GitHub Pages)</td><td>Catatan akses</td></tr>
-<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Pembuatan jawaban, terjemahan, dan koreksi AI; pembuatan suara AI</td><td>Teks yang dikirim dari fitur AI dan beberapa baris percakapan sebelumnya</td></tr>
+<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Pembuatan jawaban, terjemahan, dan koreksi AI; pembuatan suara AI</td><td>Teks yang dikirim dari fitur AI dan beberapa baris percakapan sebelumnya. Di ruang grup dan ruang 1:1, ini bisa termasuk tulisan orang lain</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>Pemutaran video Shorts</td><td>Informasi yang diterima langsung oleh YouTube saat menonton video (mengikuti kebijakan privasi YouTube)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>Iklan di halaman peringkat kapitalisasi pasar global (<a href="/marketcap/">/marketcap/</a>)</td><td>Cookie iklan dan sejenisnya. Halaman ini juga memiliki <a href="/marketcap/privacy.html">kebijakan tersendiri</a>.</td></tr>
 </table>
@@ -524,6 +536,8 @@ Email:<br>
 <tr><td>Khi đếm lượng dùng</td><td>Số lần dùng mỗi ngày theo mã thiết bị ngẫu nhiên và địa chỉ internet (IP)</td><td>Tự động xóa sau khoảng một ngày (26 giờ)</td></tr>
 <tr><td>Phòng nhóm</td><td>Biệt danh, ảnh đại diện, giới thiệu bản thân (40 ký tự), tin nhắn đã gửi, mã thiết bị ngẫu nhiên</td><td>Lưu trong 24 giờ phòng mở, và xóa khi phòng đóng</td></tr>
 <tr><td>Phòng 1:1</td><td>Giống như trên</td><td>Lưu trong 7 ngày phòng mở, và xóa khi phòng đóng</td></tr>
+<tr><td>Khi báo cáo trong phòng</td><td>Tin nhắn bị báo cáo và vài dòng xung quanh, hoặc biệt danh, lời giới thiệu và ảnh bị báo cáo; lý do; mã thiết bị ngẫu nhiên của người bị báo cáo</td><td>Lưu 30 ngày kể cả sau khi phòng đóng, rồi tự động xóa. Mã thiết bị của người báo cáo chỉ dùng để đếm số lần báo cáo mỗi ngày và bị xóa sau một ngày</td></tr>
+<tr><td>Khi chặn hoặc bị hạn chế</td><td>Mã thiết bị ngẫu nhiên của người chặn và người bị chặn; mã thiết bị và biệt danh bị đơn vị vận hành hạn chế</td><td>Việc chặn được lưu đến khi bạn bỏ chặn (tối đa 1 năm). Hạn chế của đơn vị vận hành được lưu đến khi hết hạn hoặc được gỡ</td></tr>
 <tr><td>Khi bật thông báo</td><td>Địa chỉ push của trình duyệt, múi giờ, giờ nhận thông báo</td><td>Xóa ngay khi tắt thông báo. Tự động xóa nếu không mở ứng dụng trong hai tháng</td></tr>
 <tr><td>Khi truy cập</td><td>Nhật ký truy cập như địa chỉ internet (IP), thông tin trình duyệt</td><td>GitHub và Cloudflare, nơi gửi tệp ứng dụng và âm thanh, có thể lưu giữ theo chính sách riêng của họ.</td></tr>
 </table>
@@ -538,7 +552,7 @@ Email:<br>
 <tr><th>Công ty</th><th>Công việc ủy thác</th><th>Thông tin được chuyển</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>Vận hành máy chủ AI, phòng nhóm, thông báo; truyền tệp âm thanh (R2)</td><td>Các mục xử lý trên máy chủ ở mục 2, nhật ký truy cập</td></tr>
 <tr><td>GitHub, Inc.</td><td>Truyền tệp trang web và ứng dụng (GitHub Pages)</td><td>Nhật ký truy cập</td></tr>
-<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Tạo câu trả lời, bản dịch, phần sửa bài bằng AI; tạo giọng nói AI</td><td>Văn bản gửi từ tính năng AI và vài dòng hội thoại trước đó</td></tr>
+<tr><td>Google LLC (Gemini API, Cloud Text-to-Speech)</td><td>Tạo câu trả lời, bản dịch, phần sửa bài bằng AI; tạo giọng nói AI</td><td>Văn bản gửi từ tính năng AI và vài dòng hội thoại trước đó. Trong phòng nhóm và phòng 1:1, có thể gồm cả lời của người khác</td></tr>
 <tr><td>Google LLC (YouTube)</td><td>Phát video Shorts</td><td>Thông tin YouTube nhận trực tiếp khi bạn xem video (theo chính sách quyền riêng tư của YouTube)</td></tr>
 <tr><td>Google LLC (AdSense)</td><td>Quảng cáo trên trang xếp hạng vốn hóa thị trường toàn cầu (<a href="/marketcap/">/marketcap/</a>)</td><td>Cookie quảng cáo, v.v. Trang này còn có <a href="/marketcap/privacy.html">chính sách riêng</a>.</td></tr>
 </table>

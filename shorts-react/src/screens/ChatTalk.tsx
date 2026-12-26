@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { tt, uiLang } from '../i18n';
 import { Avatar } from '../components/Avatar';
 import { Icon } from '../components/Icon';
@@ -28,7 +28,7 @@ const near = (said: string, ref: string, learn: string) => {
 type Draft = { src: string; r: { text: string; words: Word[] } | 'wait' | null };
 
 /** AI와 대화. 말할 때마다 이 기기에 저장해서 다음에 그대로 이어져요. 처음이면 입력칸 위에 추천 답을 띄워 둬요 */
-export function ChatTalk({ p, learn, greet, onBack }: { p: Person; learn: string; greet: boolean; onBack: () => void }) {
+export function ChatTalk({ tabs, p, learn, greet, onBack }: { tabs: ReactNode; p: Person; learn: string; greet: boolean; onBack: () => void }) {
   const { speak } = useUi();
   const { logAct } = useActions();
   const [turns] = useState(() => turnsOf(p, learn)); // 배우는 말로 된 대본
@@ -139,7 +139,8 @@ export function ChatTalk({ p, learn, greet, onBack }: { p: Person; learn: string
   const tag = langTag(learn);
   const face = <Avatar id={p.id} className="ct-face" />;
   return (
-    <section className="screen ct ct-talk">
+    <section className="screen ct ct-talk ct-tab">
+      {tabs}
       <header className="ct-head">
         <button aria-label={tt('뒤로')} onClick={() => { hush(); onBack(); }}><Icon name="back" /></button>
         <h1>{p.who} · {tt(p.title)}</h1><span />

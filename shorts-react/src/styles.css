@@ -1859,8 +1859,10 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .ct-pill button{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--sub)}.ct-pill button .i{width:20px;height:20px}.ct-pill button:disabled{opacity:.45}
 .ct-pill .txt{width:auto;padding:0 14px;border-radius:999px}.ct-pill .ct-xhelp.on{background:var(--ds-tint);color:var(--ds-blue)}.ct-pill :is(.ct-xsend,.mic.on){background:var(--ds-blue);color:var(--ds-on)}
 .ct-pill .mic{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.ct-tr{z-index:auto}.ct-tr .ct-foot{padding-bottom:calc(var(--tab-b) + 58px + 12px)}.ct-tr .ct-foot:focus-within{padding-bottom:var(--cta-b)}
-.app:has(.ct-talk) .tabs,.app:has(.ct-tr .ct-foot:focus-within) .tabs{display:none}
+/* 위쪽 탭이 있는 시작 화면: 아래 메뉴 자리를 비워 두고, 글을 쓰는 동안엔 위쪽 탭과 아래 메뉴를 접어요 */
+.ct-tab{z-index:auto}.ct-tab .ct-foot{padding-bottom:calc(var(--tab-b) + 58px + 12px)}.ct-tab .ct-foot:focus-within{padding-bottom:var(--cta-b)}
+.ct-tab:not(:has(.ct-foot))::after{content:'';flex:none;height:calc(var(--tab-b) + 58px + 12px)}
+.app:has(.ct-talk:not(.ct-tab)) .tabs,.app:has(.ct-tab .ct-foot:focus-within) .tabs{display:none}
 /* 처음 보여 주는 움직이는 예시 */
 .ct-r{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility .45s}.ct-r.on{grid-template-rows:1fr;opacity:1;visibility:visible}.ct-r>div{min-height:0;min-width:0;overflow:hidden}
 @media (prefers-reduced-motion:reduce){.ct *,.ct *::after{animation:none!important;transition:none!important}}
@@ -1984,7 +1986,7 @@ img.rm-face{object-fit:cover;background:var(--ds-track)}.rm-face.big{width:88px;
 @media (prefers-reduced-motion:reduce){.rm-tr.wait .i,.ct .ai .bub .rm-trtx{animation:none}}
 /* 그룹방 머리: 대화 목록 버튼(1:1 방이 있으면 파란 점) */
 .rm .ct-head .rd{position:relative;color:var(--ink)}.rm .ct-head .rd .i{width:22px;height:22px}.rm .ct-head .rd .dot{position:absolute;top:10px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--ds-blue);box-shadow:0 0 0 2px var(--bg)}
-.rm .ct-head:has(.rd){grid-template-columns:44px 1fr 44px auto}
+.rm .ct-head:has(.rd){grid-template-columns:1fr 44px auto;padding-left:16px}
 /* 1:1 요청 */
 .rm-pf>.rm-go{display:flex;align-items:center;justify-content:center;gap:8px}.rm-pf>.rm-go .i{width:20px;height:20px}.rm-pf>.rm-go:disabled{opacity:.4}.rm-pf>.why{color:var(--sub);font-size:12.5px;word-break:keep-all}
 /* 대화 목록 */
@@ -1998,6 +2000,7 @@ img.rm-face{object-fit:cover;background:var(--ds-track)}.rm-face.big{width:88px;
 /* AI 채팅 첫 화면: 그룹방 탭의 대화 목록 */
 .ch-list{flex:none;align-self:center;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;padding:0 14px;color:var(--ds-blue);font-size:14px;font-weight:600}.ch-list .i{width:18px;height:18px}.ch-list b{min-width:20px;height:20px;padding:0 6px;display:grid;place-items:center;border-radius:999px;background:var(--ds-blue);color:var(--ds-on);font-size:12px}
 .rm-none{margin:auto;align-self:center;max-width:260px;text-align:center;color:var(--sub);word-break:keep-all}.rm-end{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+:is(.rm-none,.rm-hi li,.rm-pf>p,.rm-pf>.why):lang(ja){word-break:normal}
 .rm .ct-body{padding-top:6px}
 
 /* AI 채팅 첫 화면: 위 탭 → 움직이는 예시 → 특징 → 시작. 예시 바탕은 어두운 화면에서도 밝아서 글씨 색을 고정해요 */
@@ -2007,6 +2010,9 @@ img.rm-face{object-fit:cover;background:var(--ds-track)}.rm-face.big{width:88px;
 .ch-tabs{flex:none;position:relative;display:flex;margin:0 -16px 16px;border-bottom:1px solid var(--line)}
 .ch-tabs button{flex:1 1 0;min-width:0;justify-content:center;text-align:center;min-height:56px;padding:0 4px;font-size:clamp(15px,4.6vw,18px);font-weight:600;color:var(--muted);transition:color .2s}.ch-tabs [aria-selected="true"]{color:var(--ink);font-weight:700}
 .ch-tabs>i{position:absolute;left:0;bottom:-1px;height:3px;border-radius:3px;background:var(--ds-blue);transition:translate .3s cubic-bezier(.23,1,.32,1)}
+:is(.ct-tab,.cx-list)>.ch-tabs{margin:0;padding-top:env(safe-area-inset-top);background:var(--bg)}.ch-tabs+.ct-head{padding-block:4px}.ch-tabs+.ct-body{padding-top:14px}
+.ct-tab:has(.ct-foot:focus-within)>.ch-tabs{height:env(safe-area-inset-top);border:0;overflow:hidden;visibility:hidden}
+.cx-list{padding-top:0}.cx-list>.ch-tabs{position:sticky;top:0;z-index:2;margin:0 -16px;background:var(--cx-bg)}
 .ch-stage{flex:1 1 auto;min-height:260px;display:grid;padding:18px;border-radius:24px;overflow:hidden;font-size:15px;color:#191b1e;background:radial-gradient(90% 60% at 0 0,#e6f3ff,transparent),radial-gradient(90% 60% at 100% 100%,#efe6ff,transparent),#fff;animation:chIn .25s ease-out}
 .ch-stage .sc{grid-area:1/1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:12px;visibility:hidden}.ch-stage .sc.on{visibility:visible}
 .ch-stage[data-c="tr"]{background:linear-gradient(#fff,#e6f3ff)}.ch-stage[data-c="room"]{background:radial-gradient(90% 60% at 0 0,#dcf6ea,transparent),radial-gradient(90% 60% at 100% 100%,#e6f3ff,transparent),#fff}

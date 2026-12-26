@@ -160,7 +160,7 @@ export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, bus
         {has && !mic.listening
           ? <button type="submit" className="ct-xsend" aria-label={tt('보내기')} disabled={busy}><Send /></button>
           : <button type="button" className={`mic${mic.listening ? ' on' : ''}`} aria-label={mic.listening ? tt('보내기') : tt('말하기')} disabled={busy || !Recognition}
-              onPointerDown={mic.down} onPointerUp={mic.up} onPointerCancel={mic.cancel} onContextMenu={(e) => e.preventDefault()}><Icon name="mic" /></button>}
+              onMouseDown={(e) => e.preventDefault()} onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); mic.down(); }} onPointerUp={mic.up} onPointerCancel={mic.cancel} onContextMenu={(e) => e.preventDefault()}><Icon name="mic" /></button>}
       </div>
     </form>
   );

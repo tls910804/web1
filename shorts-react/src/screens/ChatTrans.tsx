@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { tt, uiLang } from '../i18n';
 import { Icon } from '../components/Icon';
 import { aiLimited, aiTranslate } from '../lib/callAi';
@@ -14,7 +14,7 @@ const AGAIN: Record<string, string> = {
 };
 
 // 번역 모드: 앞 문장과 상관없이 쓴 문장만 바꿔요. 모국어로 쓰면 배우는 말로, 배우는 말로 쓰면 모국어로
-export function ChatTrans({ onHome }: { onHome: () => void }) {
+export function ChatTrans({ tabs }: { tabs: ReactNode }) {
   const { state } = useStore();
   const { toast } = useUi();
   const native = uiLang(), learn = state.learn[0];
@@ -43,8 +43,8 @@ export function ChatTrans({ onHome }: { onHome: () => void }) {
   const tries = [tt('오늘 좀 늦을 것 같아요'), ...(AGAIN[learn] ? [AGAIN[learn]] : []), tt('이거 포장해 주세요')];
 
   return (
-    <section className="screen ct ct-tr">
-      <header className="ct-head"><button aria-label={tt('뒤로')} onClick={onHome}><Icon name="back" /></button><h1>{tt('번역')}</h1><span /></header>
+    <section className="screen ct ct-tab">
+      {tabs}
       <div className="ct-body" ref={box} aria-live="polite">
         {!list.length && !wait && (
           <div className="ct-empty">
