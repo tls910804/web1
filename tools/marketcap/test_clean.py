@@ -47,6 +47,22 @@ assert rebase(wk, dt.datetime(2026, 12, 25, 10), "week", week=True) == ("2026-12
 assert rebase(wk, dt.datetime(2026, 12, 28, 23), "week", week=True) == ("2026-12-28", {"A": 1, "B": 2})  # 다음 월요일 아침: 새로
 print("week ok")
 
+import io, urllib.error
+from retry import load
+class Op:
+    def __init__(self, *a): self.a = list(a)
+    def open(self, req, timeout):
+        x = self.a.pop(0)
+        if isinstance(x, Exception): raise x
+        return io.StringIO(x)
+H = lambda c: urllib.error.HTTPError("u", c, "", {}, None)
+for first in (TimeoutError(), H(500), urllib.error.URLError("x")): assert load(Op(first, "1"), "u", 1, 0) == 1
+for bad in ((H(429), "1"), (H(404), "1"), (TimeoutError(), TimeoutError(), "1")):  # 막히면 바로, 두 번 늦으면 그만
+    op = Op(*bad)
+    try: load(op, "u", 1, 0); assert False
+    except OSError: assert op.a == ["1"]
+print("retry ok")
+
 from extra import year_div
 DAY = 86400
 ch = lambda *ds: {"chart": {"result": [{"meta": {"regularMarketPrice": 183700}, "events": {"dividends": {str(t): {"date": t * DAY, "amount": a} for t, a in ds}}}]}}

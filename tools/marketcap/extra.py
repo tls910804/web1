@@ -105,13 +105,14 @@ def main(prev):
         return out
 
     # Yahoo의 배당률은 최근 배당 한 번을 1년 내내 주는 걸로 쳐서, 특별 배당이 있으면 크게 틀려요(삼성전자 10%).
-    # 배당률을 보여 주는 회사만 실제 1년 치를 더해요. dy=[확인한 날, 1년 치 배당금]. 한 번에 DIVS개씩, 7일마다 다시
+    # 배당률을 보여 주는 회사만 실제 1년 치를 더해요. dp=[확인한 날, 1년 치 배당금]. 한 번에 DIVS개씩, 7일마다 다시.
+    # 1개월 단위로 물어야 해요. 3개월로 물으면 매달 주는 배당(리얼티인컴)이 빠져요
     today = dt.datetime.now(dt.timezone.utc).date()
     kr = json.loads(Path(__file__).with_name("kr.json").read_text())
     pay = [r for i, r in enumerate(rows) if (i < 1000 or r["symbol"] in kr) and r.get("div") and r.get("price")]
-    old = {r["symbol"]: r["dy"] for r in prev.get("rows", []) if r.get("dy")}
+    old = {r["symbol"]: r["dp"] for r in prev.get("rows", []) if r.get("dp")}
     def paid(r):
-        d = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(r['symbol'])}?range=2y&interval=3mo&events=div")
+        d = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(r['symbol'])}?range=2y&interval=1mo&events=div")
         try: old[r["symbol"]] = [str(today), round(year_div(d, dt.datetime.now().timestamp()) * r["price"], 6)]
         except (KeyError, IndexError, TypeError, ZeroDivisionError): pass  # 못 받으면 지난번 값 그대로
 
@@ -143,9 +144,9 @@ def main(prev):
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
     SCACHE.write_text(json.dumps(scache, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
     for r in pay:  # 아직 확인 못 한 회사는 틀린 숫자 대신 비워 둬요
-        r["dy"] = old.get(r["symbol"])
-        r["div"] = round(r["dy"][1] / r["price"] * 100, 2) or None if r["dy"] else None
-    print("dividends", sum(1 for r in pay if r["dy"]), "of", len(pay))
+        r["dp"] = old.get(r["symbol"])
+        r["div"] = round(r["dp"][1] / r["price"] * 100, 2) or None if r["dp"] else None
+    print("dividends", sum(1 for r in pay if r["dp"]), "of", len(pay))
     for r in rows:
         if r["symbol"] in cache: r["country"] = cache[r["symbol"]]
         if scache.get(r["symbol"]): r["sector"] = scache[r["symbol"]]

@@ -1,5 +1,6 @@
 # 나라별로 시가총액 큰 순으로 받아 달러로 합치고 상위 N개만 data_all.json에 저장
 import json, time, sys, urllib.request, http.cookiejar, urllib.parse
+from retry import load
 REGIONS = "ae ar at au be br ca ch cl cn co cz de dk ee eg es fi fr gb gr hk hu id ie il in is it jp kr kw lk lt lv mx my nl no nz pe ph pk pl pt qa ro ru sa se sg th tr tw us ve vn za".split()
 N = 11000
 UNIT = {"GBp": ("GBP", .01), "ZAc": ("ZAR", .01), "ILA": ("ILS", .01)}  # 가격 단위만 센트/펜스. 시가총액은 큰 단위라 가격만 바꿔요
@@ -17,7 +18,7 @@ def screener(region, off):
             "query": {"operator": "AND", "operands": [{"operator": "eq", "operands": ["region", region]}, {"operator": "gt", "operands": ["intradaymarketcap", 0]}]},
             "userId": "", "userIdType": "guid"}
     r = urllib.request.Request("https://query1.finance.yahoo.com/v1/finance/screener?crumb=" + crumb, json.dumps(body).encode(), {"Content-Type": "application/json"})
-    return json.load(op.open(r, timeout=30))["finance"]["result"][0]["quotes"]
+    return load(op, r, 30)["finance"]["result"][0]["quotes"]
 
 fx = {"USD": 1.0}
 def rate(c):
@@ -26,7 +27,7 @@ def rate(c):
     if c not in fx:
         calls += 1
         u = "https://query1.finance.yahoo.com/v7/finance/quote?" + urllib.parse.urlencode({"symbols": c + "USD=X", "crumb": crumb})
-        res = json.load(op.open(u, timeout=20))["quoteResponse"]["result"]
+        res = load(op, u, 20)["quoteResponse"]["result"]
         fx[c] = res[0]["regularMarketPrice"] if res else None
     return fx[c]
 
