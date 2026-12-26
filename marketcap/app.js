@@ -484,31 +484,41 @@ function drawMy(){
   my.querySelectorAll('.st[data-s]').forEach(b0=>b0.onclick=()=>{stars.delete(b0.dataset.s);saveStars();draw();drawMine();drawMy()});
 }
 const loginBtn=document.getElementById('login');
-loginBtn.onclick=()=>me?confirm(t('logout.q'))&&MCAuth.logout():MCAuth.login();
+loginBtn.onclick=()=>{if(window.MCAuth)me?confirm(t('logout.q'))&&MCAuth.logout():MCAuth.login()};
 // 오늘 방문자 수: 관리자로 로그인했을 때만 서버가 숫자를 줘요 (다른 사람은 403이라 안 보여요)
 let visTimer;
+// 지난번에 본 이름·방문자 수를 이 기기에 기억해 두고 먼저 보여 줘요. 로그아웃하면 지워요
+const keep=(k,v)=>{try{v?localStorage.setItem(k,JSON.stringify(v)):localStorage.removeItem(k)}catch(e){}},kept=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const kstDay=()=>new Date(Date.now()+324e5).toISOString().slice(0,10);
+function showVis(v){const el=document.getElementById('vis');
+  el.querySelector('summary').innerHTML=`👀&nbsp;<i>오늘&nbsp;</i>${num(v.today)}<i>명</i>`;
+  el.querySelector('div').innerHTML=`오늘 <b>${num(v.today)}명</b><br>어제 <b>${num(v.yesterday)}명</b><br>최근 7일 <b>${num(v.week)}명</b>`;el.hidden=false}
 async function drawVis(){
   const el=document.getElementById('vis');clearTimeout(visTimer);
   try{
-    const k=await MCAuth.token?.();if(!k){el.hidden=true;return}
+    const k=await MCAuth.token?.();if(!k){el.hidden=true;keep('mc-vis');return}
     const r=await fetch(API+'/visits',{headers:{authorization:'Bearer '+k}});
-    if(r.status===403){el.hidden=true;return}
+    if(r.status===403){el.hidden=true;keep('mc-vis');return}
     if(r.ok){localStorage.setItem('mc-nohit','1');// 관리자 기기는 방문자로 안 세요
-      const v=await r.json();el.querySelector('summary').innerHTML=`👀&nbsp;<i>오늘&nbsp;</i>${num(v.today)}<i>명</i>`;
-      el.querySelector('div').innerHTML=`오늘 <b>${num(v.today)}명</b><br>어제 <b>${num(v.yesterday)}명</b><br>최근 7일 <b>${num(v.week)}명</b>`;el.hidden=false}
+      const v=await r.json();showVis(v);keep('mc-vis',{day:kstDay(),v})}
   }catch(e){}
   visTimer=setTimeout(drawVis,6e4);
 }
-addEventListener('mc-auth',e=>{
-  drawVis();
-  me=e.detail.user;
-  // 로그인하면 이 기기 ★과 계정 ★을 합쳐서 양쪽에 저장해요
-  if(me){const c=e.detail.cloud;c.forEach(s=>stars.add(s));if(stars.size!==c.length)saveStars();else localStorage.setItem('mc-stars',JSON.stringify([...stars]))}
-  // 로그아웃 상태: 구글 공식 버튼(바로 뜸). 안 되면 예전 버튼
+function face(){
   loginBtn.hidden=!me;gbtn.innerHTML='';gbtn.hidden=!!me;
-  if(!me)MCAuth.button(gbtn,L).then(ok=>{if(!ok){loginBtn.hidden=false;gbtn.hidden=true}});
   loginBtn.innerHTML=me?`${me.photo?`<img src="${esc(me.photo)}" alt="" referrerpolicy="no-referrer">`:''}<span>${t('my.tab.on')}</span>`:`<span>${t('login')}</span>`;
   loginBtn.setAttribute('aria-label',me?t('logout.q'):t('login'));
+}
+me=kept('mc-me');if(me){face();const v=kept('mc-vis');if(v?.day===kstDay())showVis(v.v)}
+addEventListener('mc-auth',e=>{
+  me=e.detail.user;keep('mc-me',me);drawVis();face();
+  // 로그아웃 상태: 구글 공식 버튼(바로 뜸). 안 되면 예전 버튼
+  if(!me)MCAuth.button(gbtn,L).then(ok=>{if(!ok&&!me){loginBtn.hidden=false;gbtn.hidden=true}});
+  if(rows.length)drawMy();
+});
+// 로그인하면 이 기기 ★과 계정 ★을 합쳐서 양쪽에 저장해요
+addEventListener('mc-stars',e=>{
+  const c=e.detail;c.forEach(s=>stars.add(s));if(stars.size!==c.length)saveStars();else localStorage.setItem('mc-stars',JSON.stringify([...stars]));
   if(rows.length){draw();drawMine();drawMy()}
 });
 
