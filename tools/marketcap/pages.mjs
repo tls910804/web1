@@ -164,7 +164,7 @@ function page({ L, title, desc, url, alt, body, ld, home, langs = LANGS }) {
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head><body><main><header class="top"><a class="home" href="${home}?lang=${L}"><img class="bm" src="/marketcap/logo-96.png" srcset="/marketcap/logo-192.png 2x" width="28" height="28" alt="">${esc(PAGE[L].home)}</a><span>${esc(I18N[L].title)}</span></header>
 ${body}
-<footer><nav class="langs" aria-label="Language">${langs.map(l => `<a href="${alt(l)}" hreflang="${l}" lang="${l}">${LN[l]}</a>`).join('')}</nav></footer>
+<footer><nav class="langs" aria-label="Language">${langs.map(l => `<a href="${alt(l)}" hreflang="${l}" lang="${l}">${LN[l]}</a>`).join('')}</nav><p><a href="/">Langshorts${L === 'ko' ? '(랭쇼츠)' : ''}</a></p></footer>
 </main></body></html>
 `;
 }

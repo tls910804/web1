@@ -42,8 +42,9 @@ def run(cut):
                 if mc and rt: out.append({"symbol": x["symbol"], "name": x.get("longName") or x.get("shortName") or x["symbol"], "cap_usd": mc * rt,
                     "price": (x.get("regularMarketPrice") or 0) * (UNIT[c][1] if c in UNIT else 1), "currency": UNIT.get(c, (c,))[0] if c in UNIT else c, "change_pct": x.get("regularMarketChangePercent"), "earn": x.get("earningsTimestampStart"), "earn_last": x.get("earningsTimestamp"), "div": x.get("dividendYield"), "hd": round(x["fiftyTwoWeekHighChangePercent"], 3) if x.get("fiftyTwoWeekHighChangePercent") is not None else None,
                     "vol_usd": (x.get("averageDailyVolume3Month") or 0) * (x.get("regularMarketPrice") or 0) * rt * (UNIT[c][1] if c in UNIT else 1)})
-            last = qs[-1]; lm = (last.get("marketCap") or 0) * (rate(last.get("currency") or "USD") or 0)
-            if len(qs) < 250 or lm < cut: break
+            # Yahoo가 시가총액을 가끔 비워서 줘요. 맨 끝 회사만 보면 거기서 끝난 줄 알고 나머지를 통째로 놓쳐요
+            last = next((x for x in reversed(qs) if x.get("marketCap") and rate(x.get("currency") or "USD")), None)
+            if len(qs) < 250 or last and last["marketCap"] * rate(last.get("currency") or "USD") < cut: break
             off += 250
             time.sleep(0.15)
     return out
