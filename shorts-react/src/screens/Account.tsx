@@ -34,50 +34,59 @@ const QUIT = { ok: '탈퇴했어요', login: '로그인 기한이 끝났어요. 
 export function useAccount() {
   const { toast, openDialog } = useUi();
   return {
-    askOut: () => openDialog(tt('로그아웃할까요?'), tt('이 기기에서 대화 목록과 프로필이 사라져요. 다시 로그인하면 돌아와요'), [{ label: tt('취소'), kind: 'light' }, { label: tt('로그아웃'), kind: 'dark', fn: () => { logout(); toast(tt('로그아웃했어요')); } }]),
-    askQuit: () => openDialog(tt('탈퇴할까요?'), tt('프로필, 대화 목록, 차단한 사람을 지우고 모든 방에서 나가요. 되돌릴 수 없어요'), [{ label: tt('취소'), kind: 'light' }, { label: tt('탈퇴하기'), kind: 'dark', fn: async () => toast(tt(QUIT[await withdraw()])) }]),
+    askOut: () => openDialog(tt('로그아웃할까요?'), `${tt('이 기기에서 대화 목록과 프로필이 사라져요. 다시 로그인하면 돌아와요')}\n${tt('공부 기록은 그대로 남아요')}`, [{ label: tt('취소'), kind: 'light' }, { label: tt('로그아웃'), kind: 'dark', fn: () => { logout(); toast(tt('로그아웃했어요')); } }]),
+    askQuit: () => openDialog(tt('탈퇴할까요?'), `${tt('프로필, 대화 목록, 차단한 사람을 지우고 모든 방에서 나가요. 되돌릴 수 없어요')}\n${tt('공부 기록은 그대로 남아요')}`, [{ label: tt('취소'), kind: 'light' }, { label: tt('탈퇴하기'), kind: 'dark', fn: async () => toast(tt(QUIT[await withdraw()])) }]),
   };
 }
 
-const Line = ({ icon, title, sub }: { icon: 'user' | 'shield'; title: string; sub: string }) => (
+const Line = ({ icon, title, sub, children }: { icon: 'user' | 'shield'; title: string; sub: string; children?: ReactNode }) => (
   <div className="my-item">
     <span className="my-ic" style={{ color: 'var(--sub)', background: 'color-mix(in srgb, var(--sub) 13%, transparent)' }}><Icon name={icon} /></span>
     <span className="my-tx"><b>{title}</b><small>{sub}</small></span>
+    {children}
   </div>
 );
-const Tap = ({ title, sub, onClick }: { title: string; sub: string; onClick: () => void }) => (
-  <button className="my-item" onClick={onClick}><span className="my-tx"><b>{title}</b><small>{sub}</small></span><span className="my-chev"><Icon name="chev" /></span></button>
-);
 
-/** 마이 탭의 내 계정 */
+/** 마이 탭 맨 위의 내 계정. 탈퇴하기는 자주 안 쓰니 아래 '기타'에 있어요 (Quit) */
 export function Account() {
   const gate = useGate();
-  const { askOut, askQuit } = useAccount();
-  if (gate === 'login') return <Card><SignIn /></Card>;
+  const { askOut } = useAccount();
+  if (gate === 'login') return <SignIn />;
   if (gate === 'young') return <Card><Young /></Card>;
   // 나이를 아직 안 물은 사람의 별명은 앱이 임시로 지은 것일 수 있어서 안 보여 줘요
   const name = gate === 'ok' && load<Partial<Me> | null>('room-me', null)?.name;
   return (
     <Card>
-      <Line icon="user" title={name || tt('로그인했어요')} sub={name ? tt('로그인했어요') : gate === 'age' ? tt('그룹방에 처음 들어갈 때 별명과 생년월일을 물어요') : tt('그룹방에 들어갈 수 있어요')} />
-      <Tap title={tt('로그아웃')} sub={tt('공부 기록은 그대로 남아요')} onClick={askOut} />
-      <Tap title={tt('탈퇴하기')} sub={tt('그룹방 계정만 지워요. 공부 기록은 그대로 남아요')} onClick={askQuit} />
+      <Line icon="user" title={name || tt('로그인했어요')} sub={name ? tt('로그인했어요') : gate === 'age' ? tt('그룹방에 처음 들어갈 때 별명과 생년월일을 물어요') : tt('그룹방에 들어갈 수 있어요')}>
+        <button className="my-out" onClick={askOut}>{tt('로그아웃')}</button>
+      </Line>
     </Card>
+  );
+}
+/** 마이 탭 '기타'의 탈퇴하기. 로그인했을 때만 보여요 */
+export function Quit() {
+  const gate = useGate();
+  const { askQuit } = useAccount();
+  if (gate !== 'ok' && gate !== 'age') return null;
+  return (
+    <button className="my-item" onClick={askQuit}>
+      <span className="my-ic" style={{ color: 'var(--sub)', background: 'color-mix(in srgb, var(--sub) 13%, transparent)' }}><Icon name="user" /></span>
+      <span className="my-tx"><b>{tt('탈퇴하기')}</b><small>{tt('그룹방 계정만 지워요. 공부 기록은 그대로 남아요')}</small></span>
+      <span className="my-chev"><Icon name="chev" /></span>
+    </button>
   );
 }
 const Card = ({ children }: { children: ReactNode }) => <div className="my-card list my-acct">{children}</div>;
 
+/** 버튼 하나만 둬요 (사용자 결정). 약관은 마이 탭 맨 아래와 그룹방 로그인 화면에 있어요 */
 function SignIn() {
   const { busy, err, start } = useLogin('settings');
-  return <>
-    <Line icon="user" title={tt('내 계정')} sub={tt('공부 기록은 이 기기에만 남아요. 그룹방만 로그인이 필요해요.')} />
+  return (
     <div className="my-login">
       <button className="my-google" disabled={busy} onClick={start}>{GOOGLE}{tt('Google로 계속하기')}</button>
-      <p role="status" className={err && 'err'}>{err || (busy && tt('로그인하는 중이에요'))}</p>
-      <small>{tt('이름과 이메일은 받지 않아요')}<br />{tt('계속하면 아래 내용에 동의하게 돼요')}</small>
-      <div><button onClick={() => openDoc('terms')}>{tt('이용약관')}</button><button onClick={() => openDoc('privacy')}>{tt('개인정보처리방침')}</button></div>
+      <p role="status">{err}</p>
     </div>
-  </>;
+  );
 }
 /** 만 14세가 안 된 사람. 인터넷이 끊겨 못 지운 계정이 있으면 여기서도 지워요 */
 function Young() {

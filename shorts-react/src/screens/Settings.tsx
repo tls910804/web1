@@ -8,7 +8,7 @@ import { useStore } from '../store';
 import { useUi } from '../ui';
 import { NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { API } from '../lib/login';
-import { Account, openDoc } from './Account';
+import { Account, openDoc, Quit } from './Account';
 import { useLangPick } from './LangPickers';
 import { Flag, byOrder } from '../components/Flag';
 
@@ -135,6 +135,7 @@ export function Settings() {
       <div className="my-card list">
         <Item icon="info" color="var(--sub)" label={tt('이용약관')} value={tt('서비스 규칙 · 그룹방 규칙')} onClick={() => openDoc('terms')} />
         <Item icon="info" color="var(--sub)" label={tt('개인정보처리방침')} value={tt('무엇을 어디에 얼마나 보관하는지')} onClick={() => openDoc('privacy')} />
+        {API && <Quit />}
       </div>
       <img className="set-logo" src={`${import.meta.env.BASE_URL}apple-touch-icon.png`} alt="" width={44} height={44} />
       <Note>{tt('Langshorts · 외국어 문장과 뜻은 아직 원어민 검수 전이에요.')}</Note>
