@@ -28,6 +28,7 @@ import { Study } from './screens/Study';
 import { Call } from './screens/Call'; // AI 전화 숨김 중: SurpriseCall 다시 import
 import { Chat } from './screens/Chat';
 import { Rest } from './screens/Rest';
+import { cameTo } from './lib/login';
 import { StoryScreen } from './screens/Story';
 import { Sub } from './screens/Sub';
 import { Vocab } from './screens/Vocab';
@@ -141,7 +142,8 @@ export function App() {
       if (!s.onboarded) { go('onboarding'); return; }
       // 연속 일수는 공부 기록(streakOf) 하나로 세요. state.streak은 "지난번 열었을 때의 연속 일수"로만 써서 끊김을 알아채요
       const now = streakOf(s.log);
-      if (s.streak > 0 && !now) {
+      if (cameTo) go(cameTo); // 로그인하고 돌아왔어요
+      else if (s.streak > 0 && !now) {
         setStreakWas(s.streak);
         set({ best: Math.max(s.best || 0, s.streak), streak: 0 });
         go('streak');

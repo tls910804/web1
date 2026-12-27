@@ -4,14 +4,13 @@ import { readdirSync } from 'node:fs';
 import { join as path } from 'node:path';
 import { PIC, start, wait, ok } from './room-kit.mjs';
 
-const KEY = 'test-only-key-0123456789', LIFE = 24000; // 시험용 값
-const { w, base, post, connect, persist } = await start({ ROOM_MS: LIFE, DAY_MS: 1000, ADMIN_KEY: KEY });
+const KEY = 'test-only-key-0123456789'; // 시험용 값
+const { w, base, post, connect, persist } = await start({ DAY_MS: 1000, ADMIN_KEY: KEY });
 const join = (n, more, p = '/join') => post(p, { device: `secret-device-${n}`, name: n, ...more });
 const admin = async (body, key = KEY) => { const r = await fetch(new URL('/admin', base), { method: 'POST', headers: { authorization: `Bearer ${key}` }, body: JSON.stringify(body) }); return { s: r.status, b: await r.json().catch(() => null) }; };
 const inRoom = async (n, more) => { const { b } = await join(n, more), c = await connect(b); c.me = (await c.until((m) => m.t === 'hi')).me; c.seat = b; return c; };
 const names = (c) => c.got.filter((m) => m.t === 'people').pop().people.filter((p) => !p.gone).map((p) => p.name).sort();
 try {
-  const t0 = Date.now();
   const [a, b, c] = [await inRoom('Ana'), await inRoom('Ben', { bio: 'I like dogs', pic: PIC }), await inRoom('Cat')];
   await a.until((m) => m.t === 'people' && m.people.length === 3);
 
@@ -71,10 +70,7 @@ try {
   for (const k of [a, b, c, a3, b3, c3, c4, x, y, spam]) assert.ok(!/secret-device/.test(JSON.stringify(k.got))); for (const k of [a3, b3, c4]) for (const s of [a, b, c, b3, c3].filter((s) => s !== k)) assert.ok(!JSON.stringify(k.got).includes(s.seat.pass)); ok('기기 번호와 자리표는 어디에도 안 새요');
 
   // 아무도 안 와도 제때 지워지기: 저장 파일을 직접 봐요
-  await wait(Math.max(0, t0 + LIFE + 3000 - Date.now())); assert.equal((await admin({ do: 'list' })).b.reports.some((r) => r.text === 'BAD LINE'), true); ok('방이 닫힌 뒤에도 신고 기록은 남아요');
   const { DatabaseSync } = await import('node:sqlite'); const rows = (sql) => readdirSync(path(persist, 'v3', 'do'), { recursive: true }).filter((f) => f.endsWith('.sqlite')).flatMap((f) => { const d = new DatabaseSync(path(persist, 'v3', 'do', f), { readOnly: true }); try { return d.prepare(sql).all(); } catch { return []; } finally { d.close(); } });
-  for (let i = 0; i < 40 && (rows('SELECT * FROM seats').length || rows('SELECT * FROM rooms').length); i++) await wait(500);
-  assert.deepEqual([rows('SELECT * FROM seats'), rows('SELECT * FROM rooms')], [[], []]); assert.ok(rows('SELECT * FROM ips').length); ok('방이 닫히면 아무도 안 와도 기기 번호가 지워져요');
   for (let i = 0; i < 80 && rows('SELECT * FROM reports').length; i++) await wait(500);
   assert.deepEqual([rows('SELECT * FROM reports'), rows('SELECT * FROM tries'), rows('SELECT * FROM live WHERE until<' + Date.now())], [[], [], []]); ok('보관 기간이 지나면 신고 기록이 저절로 지워져요');
 } catch (e) { console.error(e); process.exitCode = 1; } finally { await w.dispose(); setTimeout(() => process.exit(), 300); }

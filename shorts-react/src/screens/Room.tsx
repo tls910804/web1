@@ -14,22 +14,23 @@ import { CONTACT, type ICON } from '../constants';
 import { aiFix, aiLimited, aiOn, aiSuggest, aiTranslate, type Fix, type Word } from '../lib/callAi';
 import { daysIn, opensAt } from '../lib/age';
 import { load, put } from '../lib/chat';
+import { grow, logout, tooYoung, useGate, withdraw } from '../lib/login';
 import { needsLearn } from '../lib/native';
 import { langIn, langTag } from '../lib/text';
 import { dropDm, leaveRoom, loadBlocks, loadDms, moveRoom, saveDm, shrink, unblock, useRoom, type Dm, type Me, type NoWhy, type Person, type RoomEvent, type Why } from '../lib/room';
 import { sfx } from '../lib/sfx';
 import { useUi } from '../ui';
+import { GOOGLE, openDoc, useAccount, useLogin } from './Account';
 import { AskTip, Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, useMic, Words } from './ChatParts';
 
-// 그룹방: 모르는 사람들과 배우는 말로 얘기하는 하루짜리 방 (언어마다 따로). 들어가면 서버가 빈자리 있는 방을 무작위로 골라 줘요
+// 그룹방: 모르는 사람들과 배우는 말로 얘기하는 방 (언어마다 따로). 들어가면 서버가 빈자리 있는 방을 무작위로 골라 줘요
 const ME_KEY = 'room-me';
 const SEEN_KEY = 'room-seen'; // 처음 안내를 닫았는지
-const AGE_KEY = 'room-age'; // 만 14세가 넘었으면 true, 아니면 들어올 수 있는 때. 이 기기에만 있어요
 const NAMES = ['Sunny', 'Mango', 'Cloud', 'Pebble', 'Coco', 'Maple', 'Pixel', 'Olive', 'Comet', 'Peach', 'Waffle', 'Breeze', 'Kiwi', 'Panda', 'Mocha', 'Star'];
 const anyName = () => NAMES[Math.floor(Math.random() * NAMES.length)];
 const WHY: Record<NoWhy, string> = {
   not_english: '방에는 {l}만 보낼 수 있어요', length: '너무 길어요. 조금 줄여 주세요', slow: '너무 빨라요. 잠시 뒤에 다시 보내 주세요',
-  full: '이 방에는 더 쓸 수 없어요', lost: '연결이 끊겨서 못 보냈어요. 다시 보내 주세요',
+  lost: '연결이 끊겨서 못 보냈어요. 다시 보내 주세요',
   away: '지금 방에 없는 사람이에요', expired: '요청이 끝났어요. 다시 요청해 달라고 해 주세요',
   swear: '욕설이 들어 있어서 못 보내요', contact: '전화번호, 이메일, 링크, 메신저 아이디는 보낼 수 없어요', reports: '오늘은 신고를 더 할 수 없어요. 급하면 문의 이메일로 알려 주세요',
 };
@@ -46,13 +47,18 @@ function loadMe(): Me {
   return me;
 }
 
+type RoomProps = { tabs: ReactNode; learn: string; onList: () => void; onDm: (d: Dm) => void; dm?: Dm };
 /** dm이 있으면 그 1대1 방, 없으면 그룹방. onDm: 1대1 방 열기, onList: 대화 목록 */
-export function Room({ tabs, learn, onList, onDm, dm }: { tabs: ReactNode; learn: string; onList: () => void; onDm: (d: Dm) => void; dm?: Dm }) {
+export function Room(p: RoomProps) {
+  const gate = useGate();
+  return gate === 'ok' ? <Inside {...p} /> : <Gate at={gate} tabs={p.tabs} />;
+}
+const Gate = ({ at, tabs }: { at: 'login' | 'age' | 'young'; tabs: ReactNode }) => (at === 'login' ? <Login tabs={tabs} /> : at === 'age' ? <Age tabs={tabs} /> : <Young tabs={tabs} />);
+
+function Inside({ tabs, learn, onList, onDm, dm }: RoomProps) {
   const [me, setMe] = useState(loadMe);
   const [turn, setTurn] = useState(0); // 다른 방으로 가면 화면을 처음부터 다시 그려요
-  const [grown, setGrown] = useState(() => { const v = load<true | number>(AGE_KEY, 0); return v === true || (v > 0 && v <= Date.now()); });
   const save = (m: Me) => { put(ME_KEY, m); setMe(m); };
-  if (!grown) return <Age tabs={tabs} onOk={() => setGrown(true)} />;
   return <Talk key={`${dm?.room}${turn}`} tabs={tabs} me={me} learn={learn} dm={dm} onMe={save} onList={onList} onDm={onDm} onMoved={() => setTurn((t) => t + 1)} />;
 }
 
@@ -70,13 +76,55 @@ function Note({ icon, title, text, top, children }: { icon?: keyof typeof ICON; 
   );
 }
 
+/** 그룹방에 들어가기 전 로그인 */
+function Login({ tabs }: { tabs: ReactNode }) {
+  const { busy, err, start } = useLogin('chat');
+  return (
+    <section className="screen ct ct-tab rm-list">
+      {tabs}
+      <div className="ct-body tw:pt-4">
+        <Empty className="rm-card tw:gap-5 tw:px-4 tw:py-6">
+          <EmptyHeader>
+            <EmptyMedia variant="icon"><Icon name="users" /></EmptyMedia>
+            <EmptyTitle className="tw:font-bold">{tt('그룹방은 로그인하고 들어가요')}</EmptyTitle>
+            <EmptyDescription>{tt('이름과 이메일은 받지 않아요')}</EmptyDescription>
+          </EmptyHeader>
+          <EmptyContent className="tw:max-w-none tw:gap-2">
+            {/* 색은 구글이 정한 것 */}
+            <Button size="lg" className="tw:whitespace-normal tw:!border tw:!border-[#747775] tw:!bg-white tw:!text-[#1f1f1f] tw:dark:!border-[#8e918f] tw:dark:!bg-[#131314] tw:dark:!text-[#e3e3e3]" disabled={busy} onClick={start}>{GOOGLE}{tt('Google로 계속하기')}</Button>
+            <p role="status" className={`tw:text-sm tw:empty:hidden ${err ? 'tw:text-destructive' : 'tw:text-muted-foreground'}`}>{err || (busy && tt('로그인하는 중이에요'))}</p>
+            <p className="tw:mt-3 tw:text-xs tw:text-muted-foreground">{tt('계속하면 아래 내용에 동의하게 돼요')}</p>
+            <div className="tw:-mt-2 tw:flex tw:flex-wrap tw:justify-center">
+              <Button variant="link" className="tw:text-xs" onClick={() => openDoc('terms')}>{tt('이용약관')}</Button>
+              <Button variant="link" className="tw:text-xs" onClick={() => openDoc('privacy')}>{tt('개인정보처리방침')}</Button>
+            </div>
+          </EmptyContent>
+        </Empty>
+        <p className="tw:mt-1 tw:text-center tw:text-sm tw:text-muted-foreground">{tt('AI 채팅과 번역은 로그인 없이 쓸 수 있어요')}</p>
+      </div>
+    </section>
+  );
+}
+
 type Part = 'year' | 'month' | 'day';
 const PART: Record<Part, string> = { year: '태어난 해', month: '태어난 달', day: '태어난 날' };
-/** 처음 들어갈 때 나이 확인. 생년월일은 서버로 안 보내요. 만 14세가 안 됐으면 들어올 수 있는 때만 이 기기에 남겨요 */
-function Age({ tabs, onOk }: { tabs: ReactNode; onOk: () => void }) {
+/** 만 14세가 안 됐어요. 계정은 바로 지우고, 인터넷이 끊겨 못 지웠으면 이 화면을 다시 볼 때 지워요 */
+function Young({ tabs }: { tabs: ReactNode }) {
+  useEffect(() => { withdraw(); }, []);
+  return (
+    <section className="screen ct ct-tab rm-list">
+      {tabs}
+      <div className="ct-body tw:pt-4"><Note top icon="shield" title={tt('아직 그룹방에 들어갈 수 없어요')} text={tt('그룹방은 만 14세부터 쓸 수 있어요. AI 채팅과 번역은 그대로 쓸 수 있어요')} /></div>
+    </section>
+  );
+}
+
+/** 로그인하고 처음 한 번만: 생년월일과 별명. 생년월일은 서버로 안 보내고 만 14세가 넘었다는 것만 알려요 */
+function Age({ tabs }: { tabs: ReactNode }) {
+  const [name, setName] = useState(() => loadMe().name);
+  const [busy, setBusy] = useState(false);
   const [b, setB] = useState<Record<Part, string>>({ year: '', month: '', day: '' });
   const [err, setErr] = useState('');
-  const [young, setYoung] = useState(() => load<true | number>(AGE_KEY, 0) !== 0); // 나이가 안 됐다고 이미 답했어요
   const tag = langTag(uiLang()), this_ = new Date().getFullYear(), days = daysIn(+b.year, +b.month);
   const show = (o: Intl.DateTimeFormatOptions, y: number, m = 0, d = 1) => new Intl.DateTimeFormat(tag, o).format(new Date(y, m, d));
   // 칸 순서는 그 언어에서 날짜를 쓰는 순서대로
@@ -92,24 +140,26 @@ function Age({ tabs, onOk }: { tabs: ReactNode; onOk: () => void }) {
     setB(gone ? { ...n, day: '' } : n);
     setErr(gone ? tt('그 달에는 없는 날이에요. 날을 다시 골라 주세요') : '');
   };
-  const check = (e: FormEvent) => {
+  const check = async (e: FormEvent) => {
     e.preventDefault();
+    if (!name.trim()) return;
     if (order.some((k) => !b[k])) return setErr(tt('세 칸을 모두 골라 주세요'));
     const at = opensAt([b.year, b.month.padStart(2, '0'), b.day.padStart(2, '0')].join('-'));
     if (at === null) return setErr(tt('날짜를 다시 확인해 주세요'));
-    const ok = at <= Date.now();
-    put(AGE_KEY, ok || at);
-    if (ok) onOk(); else setYoung(true);
+    if (at > Date.now()) return tooYoung(at);
+    put(ME_KEY, { ...loadMe(), name: name.trim() });
+    setBusy(true);
+    if (!(await grow())) { setBusy(false); setErr(tt('연결이 끊겼어요. 잠시 뒤에 다시 해 주세요')); }
   };
   const full = order.every((k) => b[k]);
   return (
     <section className="screen ct ct-tab rm-list">
       {tabs}
       <div className="ct-body tw:pt-4">
-        {young ? <Note top icon="shield" title={tt('아직 그룹방에 들어갈 수 없어요')} text={tt('그룹방은 만 14세부터 쓸 수 있어요. AI 채팅과 번역은 그대로 쓸 수 있어요')} />
-          : <form className="rm-card tw:p-3 tw:pt-5" noValidate onSubmit={check}>
+        <form className="rm-card tw:p-3 tw:pt-5" noValidate onSubmit={check}>
             <FieldSet className="tw:gap-4 tw:p-0">
-              <FieldLegend className="tw:mb-4 tw:w-full tw:p-0 tw:text-center tw:text-lg tw:font-bold">{tt('생년월일을 알려 주세요')}</FieldLegend>
+              <FieldLegend className="tw:mb-4 tw:w-full tw:p-0 tw:text-center tw:text-lg tw:font-bold">{tt('처음 한 번만 알려 주세요')}</FieldLegend>
+              <NameField id="b-name" name={name} onName={setName} />
               <div className="tw:grid tw:grid-cols-3 tw:gap-1.5">
                 {order.map((k) => (
                   <Field key={k} className="tw:justify-end tw:gap-1.5">
@@ -122,10 +172,11 @@ function Age({ tabs, onOk }: { tabs: ReactNode; onOk: () => void }) {
                 ))}
               </div>
               <div id="b-err"><FieldError>{err}</FieldError></div>
-              <Safe>{tt('그룹방을 쓸 수 있는 나이인지 확인할 때만 써요. 서버로 보내지 않아요')}</Safe>
-              <Button type="submit" size="lg">{tt('확인')}</Button>
+              <Safe>{tt('생년월일은 서버로 보내지 않아요. 만 14세가 넘었는지만 남겨요')}</Safe>
+              <Button type="submit" size="lg" disabled={busy}>{tt('시작하기')}</Button>
             </FieldSet>
-          </form>}
+          </form>
+        <Button variant="link" className="tw:mx-auto tw:mt-1 tw:flex tw:text-sm" onClick={logout}>{tt('다른 계정으로 로그인')}</Button>
       </div>
     </section>
   );
@@ -145,9 +196,15 @@ function Row({ face, title, sub, onClick, children }: { face?: ReactNode; title:
 }
 const Head = ({ text, n }: { text: string; n: number }) => <h2 className="tw:mx-3 tw:mt-5 tw:mb-1 tw:text-sm tw:font-bold tw:text-muted-foreground">{text}{n > 0 && ` ${n}`}</h2>;
 
-/** 대화 목록: 맨 위 그룹방, 아래로 1대1 방 (이 기기에 저장된 자리표) */
-export function RoomList({ tabs, onRoom, onDm }: { tabs: ReactNode; onRoom: () => void; onDm: (d: Dm) => void }) {
+type ListProps = { tabs: ReactNode; onRoom: () => void; onDm: (d: Dm) => void };
+/** 대화 목록: 맨 위 그룹방, 아래로 1대1 방, 맨 아래 내 계정 */
+export function RoomList(p: ListProps) {
+  const gate = useGate();
+  return gate === 'ok' ? <List {...p} /> : <Gate at={gate} tabs={p.tabs} />;
+}
+function List({ tabs, onRoom, onDm }: ListProps) {
   const { toast } = useUi();
+  const { askOut, askQuit } = useAccount();
   const dms = loadDms();
   const [blocks, setBlocks] = useState(loadBlocks);
   const free = async (b: { id: string; name: string }) => { const ok = await unblock(b.id); setBlocks(loadBlocks()); toast(ok ? tt('{n}님의 차단을 풀었어요', { n: b.name }) : tt('지금은 풀지 못했어요. 잠시 뒤에 다시 해 주세요')); };
@@ -159,7 +216,7 @@ export function RoomList({ tabs, onRoom, onDm }: { tabs: ReactNode; onRoom: () =
         <p><b>{tt('대화 목록')}</b></p>
       </header>
       <div className="ct-body">
-        <Row face={<i className="rm-face tw:!bg-none tw:!bg-(--ds-tint) tw:!text-primary" aria-hidden="true"><Icon name="users" /></i>} title={tt('그룹방')} sub={tt('최대 6명 · 하루 뒤에 닫혀요')} onClick={onRoom} />
+        <Row face={<i className="rm-face tw:!bg-none tw:!bg-(--ds-tint) tw:!text-primary" aria-hidden="true"><Icon name="users" /></i>} title={tt('그룹방')} sub={tt('최대 6명까지 들어와요')} onClick={onRoom} />
         <Head text={tt('1:1 대화')} n={dms.length} />
         {dms.length ? dms.map((d) => <Row key={d.room} face={<Face name={d.name} pic={d.pic} c={d.name.charCodeAt(0)} />} title={d.name} sub={left(d.until)} onClick={() => onDm(d)} />)
           : <Note top title={tt('아직 1:1 대화가 없어요')} text={tt('그룹방에서 사람을 누르면 1:1 대화를 요청할 수 있어요')} />}
@@ -169,6 +226,9 @@ export function RoomList({ tabs, onRoom, onDm }: { tabs: ReactNode; onRoom: () =
             <Button variant="outline" aria-label={tt('{n}님 차단 풀기', { n: b.name })} onClick={() => free(b)}>{tt('차단 풀기')}</Button>
           </Row>
         ))}
+        <Head text={tt('내 계정')} n={0} />
+        <Row title={tt('로그아웃')} onClick={askOut} />
+        <Row title={tt('탈퇴하기')} onClick={askQuit} />
       </div>
     </section>
   );
@@ -212,6 +272,21 @@ function Report({ name, text, onPick }: { name: string; text?: string; onPick: (
   );
 }
 
+/** 별명 칸: 비우면 바로 알려 주고, 옆 버튼으로 무작위 별명을 골라요 */
+function NameField({ id, name, onName }: { id: string; name: string; onName: (v: string) => void }) {
+  const empty = !name.trim();
+  return (
+    <Field className="tw:gap-1.5">
+      <FieldLabel htmlFor={id}>{tt('별명')}</FieldLabel>
+      <div className="tw:flex tw:gap-2 tw:text-base">
+        <Input id={id} className="tw:flex-1" value={name} maxLength={12} autoComplete="off" aria-invalid={empty} aria-describedby={`${id}-err`} onChange={(e) => onName(e.target.value)} />
+        <Button type="button" variant="outline" className="tw:h-12" onClick={() => onName(anyName())}><Icon name="repeat" />{tt('다른 별명')}</Button>
+      </div>
+      <div id={`${id}-err`}>{empty && <FieldError>{tt('별명을 써 주세요')}</FieldError>}</div>
+    </Field>
+  );
+}
+
 /** 내 프로필 고치기: 사진, 별명, 자기소개 */
 function EditMe({ me, c, onSave }: { me: Me; c: number; onSave: (m: Me) => void }) {
   const { toast } = useUi();
@@ -229,14 +304,7 @@ function EditMe({ me, c, onSave }: { me: Me; c: number; onSave: (m: Me) => void 
       <button className="rm-pic" aria-label={tt('프로필 사진 고르기')} onClick={() => file.current?.click()}><Face name={m.name} pic={m.pic} c={c} big /><i><Icon name="plus" /></i></button>
       <input ref={file} type="file" accept="image/*" hidden onChange={(e) => { pick(e.target.files?.[0]); e.target.value = ''; }} />
       {m.pic && <Button variant="ghost" className="tw:-my-2 tw:self-center" onClick={() => setM({ ...m, pic: '' })}>{tt('사진 빼기')}</Button>}
-      <Field className="tw:gap-1.5">
-        <FieldLabel htmlFor="me-name">{tt('별명')}</FieldLabel>
-        <div className="tw:flex tw:gap-2 tw:text-base">
-          <Input id="me-name" className="tw:flex-1" value={m.name} maxLength={12} aria-invalid={empty} aria-describedby="me-err" onChange={(e) => setM({ ...m, name: e.target.value })} />
-          <Button variant="outline" className="tw:h-12" onClick={() => setM({ ...m, name: anyName() })}><Icon name="repeat" />{tt('다른 별명')}</Button>
-        </div>
-        <div id="me-err">{empty && <FieldError>{tt('별명을 써 주세요')}</FieldError>}</div>
-      </Field>
+      <NameField id="me-name" name={m.name} onName={(name) => setM({ ...m, name })} />
       <Field className="tw:gap-1.5 tw:text-base">
         <FieldLabel htmlFor="me-bio" className="tw:justify-between">{tt('자기소개')} <span className="tw:font-normal tw:text-muted-foreground">{m.bio.length}/40</span></FieldLabel>
         <Input id="me-bio" value={m.bio} maxLength={40} placeholder={tt('예: 영화 좋아하는 대학생이에요')} onChange={(e) => setM({ ...m, bio: e.target.value })} />
@@ -365,6 +433,11 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
     if (!alive.current) return;
     setMoving(false);
     if (got === 'ok') { toast(tt('다른 방에 들어왔어요')); onMoved(); }
+    // shortcut: 결제가 아직 없어서 안내만. 결제 붙일 때 여기서 시작
+    else if (got === 'pay') openDialog(tt('오늘의 무료 이동을 다 썼어요'), tt('프리미엄이면 다른 방으로 마음껏 옮길 수 있어요. 무료로는 하루에 한 번 옮길 수 있어요.'), [
+      { label: tt('닫기') },
+      { label: tt('프리미엄 시작하기'), kind: 'dark', fn: () => toast(tt('프리미엄은 준비 중이에요')) },
+    ]);
     else toast(got === 'none' ? tt('지금은 갈 수 있는 다른 방이 없어요. 조금 뒤에 다시 해 주세요') : got === 'limit' ? tt('오늘은 방을 더 바꿀 수 없어요') : tt('지금은 방을 못 바꿨어요. 잠시 뒤에 다시 해 주세요'));
   };
   const leaveDm = () => openDialog(tt('대화방에서 나갈까요?'), tt('나가면 이 대화는 다시 볼 수 없어요'), [
@@ -389,7 +462,7 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
         <p><b>{dm.name}</b><small role="status">{r.at === 'on' ? `${other?.gone ? tt('대화방을 나갔어요') : other?.on ? tt('접속 중') : tt('지금은 없어요')} · ${left(r.until)}` : r.at === 'wait' ? tt('연결하는 중…') : ''}</small></p>
         <Button variant="ghost" onClick={leaveDm}>{tt('나가기')}</Button>
       </header> : (r.at === 'on' || (r.at === 'wait' && r.question)) && <header className="rm-top">
-        <small role="status"><b>{tt('오늘의 질문')}</b> · {r.at === 'on' ? `${tt('{n}명', { n: here.length })} · ${left(r.until)}` : tt('연결하는 중…')}</small>
+        <small role="status"><b>{tt('오늘의 질문')}</b> · {r.at === 'on' ? `${tt('{n}명', { n: here.length })}` : tt('연결하는 중…')}</small>
         <h1 lang={tag}>{r.question}</h1>
         <div className="rm-acts">
           <Button variant="secondary" onClick={onList}><Icon name="chat" />{tt('대화 목록')}{loadDms().length > 0 && <i className="dot" />}</Button>
@@ -412,7 +485,7 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
             <ul>
               <li><i><Icon name="globe" /></i>{tt('{l}로만 보내요. 내 언어로 쓰면 {l}로 바꿔 드려요', { l })}</li>
               <li><i><Icon name="shield" /></i>{tt('전화번호, 주소, 다른 앱 아이디는 남기지 마세요')}</li>
-              <li><i><Icon name="clock" /></i>{tt('하루 뒤에 방이 닫히고 대화도 지워져요')}</li>
+              <li><i><Icon name="clock" /></i>{tt('방은 닫히지 않아요. 다른 방으로는 하루 한 번 무료로 옮겨요')}</li>
             </ul>
             <div className="rm-two"><Button variant="outline" onClick={editMe}>{tt('프로필 꾸미기')}</Button><Button onClick={read}>{tt('알겠어요')}</Button></div>
           </div>
@@ -466,7 +539,7 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
           </div>
         </>}
         {r.at === 'wait' && slow && r.msgs.length > 0 && <Alert role="status" className="tw:rounded-xl"><Icon name="offline" /><AlertDescription>{tt('연결이 끊겼어요. 다시 잇고 있어요')}</AlertDescription></Alert>}
-        {r.at === 'closed' && <Note icon="clock" title={dm ? tt('대화방이 닫혔어요') : tt('하루가 지나서 방이 닫혔어요')}>{dm ? list : <><Button onClick={onMoved}>{tt('새 방 보기')}</Button>{list}</>}</Note>}
+        {r.at === 'closed' && <Note icon="clock" title={tt('대화방이 닫혔어요')}>{list}</Note>}
         {r.at === 'limit' && <Note icon="clock" title={tt('오늘은 새 방에 더 들어갈 수 없어요')}>{list}</Note>}
         {r.at === 'banned' && <Note icon="shield" title={tt('지금은 그룹방을 쓸 수 없어요')} text={tt('규칙을 어겨서 이용이 막혔어요. 잘못된 것 같으면 문의 이메일로 알려 주세요')}>{CONTACT && <Button asChild><a href={`mailto:${CONTACT}`} className="tw:no-underline">{tt('문의하기')}</a></Button>}{list}</Note>}
         {(r.at === 'swear' || r.at === 'contact') && <Note icon="user" title={tt(BAD_ME[r.at])}><Button onClick={editMe}>{tt('프로필 꾸미기')}</Button>{list}</Note>}

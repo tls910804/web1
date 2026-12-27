@@ -9,7 +9,8 @@ import { useStore } from '../store';
 import { Words } from './ChatParts';
 
 export type Place = 'talk' | 'tr' | 'room';
-type Page = { id: Place; name: string; scenes?: ReactNode[][]; points: [keyof typeof ICON, string][]; go: string }; // scenes가 없으면 번역 예시(Typing), points: 아이콘, 설명(*별표* 안은 파란 포인트 단어)
+type Point = [keyof typeof ICON, string];
+type Page = { id: Place; name: string; scenes?: ReactNode[][]; points: Point[]; go: string }; // scenes가 없으면 번역 예시(Typing), points: 아이콘, 설명(*별표* 안은 파란 포인트 단어)
 const BEAT = 850, REST = 3; // 하나씩 나오는 간격(ms), 다 나온 뒤 쉬는 박자 수
 // 번역 예시: [내 언어로 쓰는 말, 배우는 말로 쓰는 말]. 둘 다 질문이에요(대답하지 않고 번역만 하는 걸 보여 주려고)
 const ASK: Record<string, [string, string]> = {
@@ -65,7 +66,7 @@ function Typing({ native, learn }: { native: string; learn: string }) {
   const names = (top: number) => <div className="nm">{[a, b].map((x, i) => <span key={x} className={on(i === top)}>{tt(lang(x).ko)}</span>)}</div>;
   return (
     <div className="sc on">
-      <div className="it on"><p className="cap">{tt('어떤 말로 써도')}<small>{tt('알아서 바꿔 드려요')}</small></p></div>
+      <div className="it on"><p className="cap">{tt('무엇을 쓰든 그대로 번역해요')}<small>{tt('질문에도 대답하지 않아요')}</small></p></div>
       <div className="tx">
         {names(from)}
         <div className="src">{src.map((t, i) => {
@@ -79,6 +80,22 @@ function Typing({ native, learn }: { native: string; learn: string }) {
           <div key={w} className={on(i === at && n < end && (still || n >= done + WORDS))}><Words lang={b} words={[w, w + 1].map((x) => ({ w: KEY[b][x], m: KEY[a][x] }))} /></div>
         ))}</div>
       </div>
+    </div>
+  );
+}
+
+const Points = ({ name, points }: { name: string; points: Point[] }) => (
+  <ul className="ch-points" role="tabpanel" aria-label={name}>{points.map(([icon, t]) => <li key={t}><i><Icon name={icon} /></i><span>{t.split('*').map((x, i) => (i % 2 ? <b key={i}>{x}</b> : x))}</span></li>)}</ul>
+);
+const trPoints = (): Point[] => [['book', tt('*주요 단어의 뜻*도 같이 알려 줘요')], ['swap', tt('언어를 안 골라도 *자동으로* 바꿔 줘요')]];
+
+/** 번역 탭의 설명: 움직이는 예시와 특징. 글을 쓰기 시작하면 사라져요 (ChatTrans) */
+export function TransIntro({ learn }: { learn: string }) {
+  return (
+    <div className="tr-intro">
+      <p className="sr">{tt('무엇을 쓰든 그대로 번역해요')}. {tt('질문에도 대답하지 않아요')}</p>
+      <div className="ch-stage" data-c="tr" aria-hidden="true" {...{ inert: '' }}><Typing native={uiLang()} learn={learn} /></div>
+      <Points name={tt('번역')} points={trPoints()} />
     </div>
   );
 }
@@ -117,7 +134,7 @@ export function ChatHome({ tab, onTab, onOpen, onList }: { tab: Place; onTab: (p
       ],
       points: [['lang', tt('내 언어로 써도 *{l}로 바꿔* 줘요', { l })], ['pencil', tt('더 *자연스러운 문장*을 알려 줘요')], ['spark', tt('할 말이 안 떠오르면 *추천*해 줘요')]] },
     { id: 'tr', name: tt('번역'), go: tt('번역하기'),
-      points: [['swap', tt('언어를 안 골라도 *자동으로* 바꿔 줘요')], ['lang', tt('질문을 써도 대답 없이 *그대로 번역*해요')], ['book', tt('*주요 단어의 뜻*도 같이 알려 줘요')]] },
+      points: trPoints() },
     ...(roomOn ? [{ id: 'room', name: tt('그룹방'), go: tt('그룹방 들어가기'), // 서버 주소(VITE_ROOM_API)가 있을 때만
       scenes: [[
         <p className="cap">{tt('여럿이 함께 {l}로', { l })}<small>{tt('최대 6명까지 들어와요')}</small></p>,
@@ -126,14 +143,14 @@ export function ChatHome({ tab, onTab, onOpen, onList }: { tab: Place; onTab: (p
         <div className="l"><i className="rm-face" data-c="1">L</i><p lang={tag}>{ex.talk[1]}</p></div>,
         <div className="r"><p lang={tag}>{ex.talk[2]}</p></div>,
       ]],
-      points: [['users', tt('*최대 6명*이 함께 {l}로 얘기해요', { l })], ['chat', tt('*오늘의 질문*으로 쉽게 시작해요')], ['clock', tt('하루가 지나면 대화가 *사라져요*')]] }] satisfies Page[] : []),
+      points: [['users', tt('*최대 6명*이 함께 {l}로 얘기해요', { l })], ['chat', tt('*오늘의 질문*으로 쉽게 시작해요')], ['clock', tt('방이 닫히지 않아서 대화가 *계속 남아요*')]] }] satisfies Page[] : []),
   ];
   const p = pages.find((x) => x.id === tab) ?? pages[0];
   return (
     <section className="screen ct ch-home">
       <Tabs tab={p.id} onTab={onTab} />
       <div className="ch-stage" data-c={p.id} aria-hidden="true" {...{ inert: '' }}>{p.scenes ? <Motion key={p.id} scenes={p.scenes} /> : <Typing native={uiLang()} learn={learn} />}</div>
-      <ul role="tabpanel" aria-label={p.name}>{p.points.map(([icon, t]) => <li key={t}><i><Icon name={icon} /></i><span>{t.split('*').map((x, i) => (i % 2 ? <b key={i}>{x}</b> : x))}</span></li>)}</ul>
+      <Points name={p.name} points={p.points} />
       <button className="rm-go" onClick={() => onOpen(p.id)}>{p.go}</button>
       {p.id === 'room' && <button className="ch-list" onClick={onList}><Icon name="chat" />{tt('대화 목록')}{loadDms().length > 0 && <b>{loadDms().length}</b>}</button>}
     </section>

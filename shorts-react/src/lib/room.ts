@@ -1,9 +1,8 @@
 // 그룹방 서버(ai-call-worker/src/room.ts)와 이어 주는 곳. 대화는 이 기기에 저장하지 않아요
 import { useEffect, useRef, useState } from 'react';
-import { device } from './callAi';
 import { load, put } from './chat';
+import { API, post } from './login';
 
-const API = import.meta.env.VITE_ROOM_API as string | undefined;
 /** 서버 주소가 없으면 그룹방을 안 보여 줘요 */
 export const roomOn = !!API;
 
@@ -14,9 +13,9 @@ export type Person = { id: number; name: string; bio: string | null; gone: boole
 /** swear·contact: 별명이나 소개가 걸러져서 못 들어갔어요 */
 type Room = { at: 'wait' | 'on' | 'closed' | 'limit' | 'banned' | 'swear' | 'contact'; id: string; me: number; question: string; until: number; msgs: RoomMsg[]; people: Person[]; pics: Record<number, string> };
 /** lost: 보내는 사이 연결이 끊긴 말 */
-export type NoWhy = 'not_english' | 'length' | 'slow' | 'full' | 'lost' | 'away' | 'expired' | 'swear' | 'contact' | 'reports';
+export type NoWhy = 'not_english' | 'length' | 'slow' | 'lost' | 'away' | 'expired' | 'swear' | 'contact' | 'reports';
 export type Why = 'abuse' | 'sexual' | 'contact' | 'spam' | 'other';
-/** 1대1 방 자리표. 이 기기에만 저장해요 */
+/** 1대1 방 자리표. 다른 폰에서 로그인하면 서버가 다시 줘요 */
 export type Dm = { room: string; pass: string; until: number; name: string; pic: string; learn?: string }; // learn: 그 방의 언어. 없으면 영어
 /** 방에서 오는 1대1 소식: ask 요청이 왔어요, nope 거절했어요, dm 방이 생겼어요(asked: 내가 요청한 쪽). reported·blocked: 내 신고와 차단이 됐어요 */
 export type RoomEvent = { t: 'ask' | 'nope'; from: number } | { t: 'reported'; to: number } | { t: 'blocked'; id: string; name: string; who: number[] } | { t: 'dm'; room: string; pass: string; until: number; with: { name: string; pic: string }; asked: boolean };
@@ -34,18 +33,11 @@ export const unblock = async (id: string) => {
 };
 const BEAT = 10 * 6e4; // 방을 보는 동안 이만큼마다 아직 있다고 알려요 (서버는 30분 소식이 없으면 자리를 내줄 수 있어요)
 
-async function post<T>(path: string, body: object = {}): Promise<{ status: number; d: T | null; error?: string }> {
-  try {
-    const r = await fetch(`${API}${path}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ device: device(), ...body }), signal: AbortSignal.timeout(10000) });
-    const d = await r.json();
-    return r.ok ? { status: r.status, d: d as T } : { status: r.status, d: null, error: d.error };
-  } catch { return { status: 0, d: null }; }
-}
 export const leaveRoom = async (learn: string) => !!(await post('/leave', { learn })).d;
-/** 사람이 있는 다른 방으로. 'none': 갈 방이 없어요 */
+/** 사람이 있는 다른 방으로. 'none': 갈 방이 없어요, 'pay': 오늘 무료 횟수를 다 썼어요 */
 export const moveRoom = async (me: Me, learn: string) => {
   const { status, d } = await post('/move', { ...me, learn });
-  return d ? 'ok' : status === 409 ? 'none' : status === 429 ? 'limit' : 'fail';
+  return d ? 'ok' : status === 409 ? 'none' : status === 402 ? 'pay' : status === 429 ? 'limit' : 'fail';
 };
 
 /** 고른 사진을 가운데만 192px 정사각형 JPEG로 줄여요. 위치 같은 사진 정보는 다시 그리면서 빠져요 */
@@ -79,6 +71,7 @@ export function useRoom(me: Me, learn: string, onNo: (why: NoWhy, text: string, 
       const { status, d, error } = dm ? { status: 200, d: dm, error: '' } : await post<{ room: string; pass: string }>('/join', { ...prof.current, learn });
       if (dead) return;
       if (status === 429) { setRoom((r) => ({ ...r, at: 'limit' })); return; }
+      if (error === 'login' || error === 'age') return; // 문 앞 화면(useGate)으로 바뀌어요
       if (error === 'banned' || error === 'swear' || error === 'contact') { setRoom((r) => ({ ...r, at: error })); return; }
       if (!d) { again(); return; }
       if (id !== d.room) { id = d.room; last = 0; setRoom((r) => ({ ...r, id: d.room, msgs: [], people: [], pics: {} })); } // 쉬는 사이 방이 바뀌었으면 처음부터
@@ -115,7 +108,7 @@ export function useRoom(me: Me, learn: string, onNo: (why: NoWhy, text: string, 
       w.onclose = (e) => {
         clearInterval(beat);
         if (dead) return;
-        if (e.code === 4005) setRoom((r) => ({ ...r, at: 'banned' })); else if (e.code === 4000 || (dm && (e.code === 4001 || e.code === 4003))) { back('lost'); setRoom((r) => ({ ...r, at: 'closed' })); } else again();
+        if (e.code === 4005) setRoom((r) => ({ ...r, at: 'banned' })); else if (dm && [4000, 4001, 4003].includes(e.code)) { back('lost'); setRoom((r) => ({ ...r, at: 'closed' })); } else again();
       };
     };
     open();

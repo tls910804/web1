@@ -23,7 +23,9 @@ async function person(){
   const p=el('section','p'),h=el('header',''),log=el('div','log'),f=el('form',''),i=el('input',''),s=el('button','go','보내기'),title=el('b','',name),sub=el('small','','들어가는 중…');
   i.placeholder='영어로 써 보세요';i.setAttribute('aria-label',name+' 입력');h.append(title,sub);f.append(i,s);p.append(h,log,f);all.append(p);
   const add=(n)=>{log.append(n);log.scrollTop=1e9};
-  const r=await fetch(API+'/join',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({device,name})}).then(r=>r.json()).catch(()=>({error:'off'}));
+  const key=await fetch('http://127.0.0.1:8791/key?'+new URLSearchParams({room:API,as:device})).then(r=>r.json()).then(r=>r.key).catch(()=>'');
+  if(!key){sub.textContent='가짜 로그인 서버(npm run fake-login)를 켜 주세요';return}
+  const r=await fetch(API+'/join',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({key,name})}).then(r=>r.json()).catch(()=>({error:'off'}));
   if(!r.room){sub.textContent=r.error==='limit'?'오늘 들어올 수 있는 횟수를 넘었어요':'서버에 못 이었어요';return}
   if(!rooms.includes(r.room))rooms.push(r.room);title.textContent=`${name} · ${rooms.indexOf(r.room)+1}번 방`;
   const ws=new WebSocket(API.replace('http','ws')+'/ws?room='+r.room);let me,people={};
@@ -35,7 +37,7 @@ async function person(){
     if(m.t==='people'){people=Object.fromEntries(m.people.map(x=>[x.id,x.name]));sub.textContent=m.people.filter(x=>!x.gone).length+'명 · '+m.people.filter(x=>x.on).length+'명 접속 중';wait.forEach(show);wait=[]}
     if(m.t==='msg')show(m.msg);if(m.t==='no')add(el('div','sys',SAY[m.error]||'다시 해 주세요'))};
   f.onsubmit=e=>{e.preventDefault();if(i.value.trim())ws.send(JSON.stringify({t:'say',text:i.value}));i.value=''};
-  const out=el('button','','나가기');out.type='button';out.onclick=()=>fetch(API+'/leave',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({device})});f.append(out);
+  const out=el('button','','나가기');out.type='button';out.onclick=()=>fetch(API+'/leave',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({key})});f.append(out);
 }
 add.onclick=person;(async()=>{for(let n=0;n<3;n++)await person()})();
 </script></html>

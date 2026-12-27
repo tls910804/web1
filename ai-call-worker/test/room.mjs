@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict';
 import { PIC, start, wait, ok } from './room-kit.mjs';
 
-const LIFE = 40000, IDLE = 8000;
-const { w, base, post, connect } = await start({ IDLE_MS: IDLE, ROOM_MS: LIFE });
+const KEEP = 8000;
+const { w, base, post, raw, connect } = await start({ KEEP_MS: KEEP });
 const enter = (i, more) => post('/join', { device: `device-${i}`, name: `P${i}`, ...more }).then((r) => r.b);
 const join = (i, learn) => post('/join', { device: `device-${i}`, name: `P${i}`, learn });
 const move = (i) => post('/move', { device: `device-${i}`, name: `P${i}` });
@@ -40,7 +40,7 @@ try {
   a.send({ t: 'bye' }); await a.until((m) => m.error === 'bad'); y.send({ t: 'bye' }); assert.equal(await y.closed, 4001); await x.until((m) => m.t === 'people' && m.people.some((p) => p.gone)); x.close(); ok('1대1 방에서 나가면 상대에게 보여요 (그룹방에서는 못 해요)');
 
   assert.equal(await (await connect(six[0], 'wrong')).closed, 4003); const anon = await connect(six[0], ''); anon.say('hi'); assert.equal(await anon.closed, 4003); ok('자리표 없이는 못 들어가요');
-  assert.equal((await post('/join', { device: 'device-9', name: 'x' }, 'https://evil.com')).s, 403); assert.equal((await post('/join', { device: 'device-9', name: ' ' })).s, 400); assert.equal((await post('/join', { device: '../x', name: 'x' })).s, 400); ok('다른 사이트·이상한 요청 막기');
+  assert.equal((await post('/join', { device: 'device-9', name: 'x' }, 'https://evil.com')).s, 403); assert.equal((await post('/join', { device: 'device-9', name: ' ' })).s, 400); assert.equal((await raw('/join', { device: 'device-9', name: 'x' })).s, 401); ok('다른 사이트·이상한 요청 막기');
 
   const LANGS = { ko: ['오늘 BTS 노래 들었어요', '私はパンを食べた', 'How are you'], ja: ['今日はラーメン', '안녕하세요', '我今天很好'], zh: ['我今天吃了拉面', 'おはよう', 'How are you'], es: ['¡Hola! Comí paella', '안녕하세요'], id: ['Halo, apa kabar?', '你好'], vi: ['Hôm nay tôi ăn phở', 'おはよう'] };
   for (const [learn, [good, ...bad]] of Object.entries(LANGS)) {
@@ -62,16 +62,15 @@ try {
   const again = await connect(six[1], six[1].pass, 1); assert.deepEqual((await again.until((m) => m.t === 'hi')).msgs.map((m) => m.text), ['While you were away']); ok('끊겼다 오면 못 본 말만 받아요');
   await post('/leave', { device: seats.indexOf(six[1]) >= 0 ? `device-${seats.indexOf(six[1]) + 1}` : '' }); assert.equal(await again.closed, 4001);
   await a.until((m) => m.t === 'people' && m.people.filter((p) => !p.gone).length === 5);
-  if (Date.now() - t0 < LIFE * 0.7) { const solo = seats.indexOf(one) + 1, moved = await move(solo);
+  { const solo = seats.indexOf(one) + 1, moved = await move(solo);
     assert.equal(moved.b.room, six[0].room); assert.equal(await other.closed, 4001); ok('다른 방으로 옮기면 전에 있던 방에서는 나가요');
-    assert.equal((await move(solo)).s, 409); assert.equal((await enter(solo)).room, six[0].room); ok('사람 있는 다른 방이 없으면 그대로 있어요'); } else console.log('-- 느려서 빈자리 채우기는 건너뜀');
+    assert.equal((await move(solo)).s, 409); assert.equal((await enter(solo)).room, six[0].room); ok('사람 있는 다른 방이 없으면 그대로 있어요'); }
 
-  await wait(Math.max(0, t0 + IDLE + 300 - Date.now()) + 1500); const early = seats.indexOf(six[0]) + 1; await enter(early);
+  await wait(Math.max(0, t0 + KEEP + 300 - Date.now()) + 1500); const early = seats.indexOf(six[0]) + 1; await enter(early);
   for (let i = 10; i < 14; i++) await enter(i); const c = await connect(await enter(early)); const p = await c.until((m) => m.t === 'people');
   assert.ok(p.people.filter((x) => !x.gone).length <= 6); assert.equal((await enter(early)).room, six[0].room); ok('오래 안 온 자리부터 비워서 6명을 넘지 않아요');
 
   for (let i = 0; i < 25; i++) a.say(`msg ${i}`); await a.until((m) => m.error === 'slow'); ok('도배 막기');
-  assert.equal(await a.closed, 4000); const next = await enter(1); assert.notEqual(next.room, seats[0].room); assert.equal(await (await connect(seats[0])).closed, 4000); ok('시간이 지나면 닫히고 새 방으로 가요');
   for (let i = 20; i < 140; i++) if (!(await enter(i))?.room) { ok('같은 주소에서 너무 많이 못 들어와요'); break; } else assert.ok(i < 139);
   for (const headers of [{}, { authorization: 'Bearer ' }, { authorization: 'Bearer undefined' }]) for (const method of ['GET', 'POST']) assert.equal((await fetch(new URL('/admin', base), { method, headers, body: method === 'POST' ? '{"do":"list"}' : undefined })).status, 403); ok('운영자 비밀값을 안 넣은 서버는 운영자 기능을 전부 거절해요');
 } catch (e) { console.error(e); process.exitCode = 1; } finally { await w.dispose(); setTimeout(() => process.exit(), 300); }

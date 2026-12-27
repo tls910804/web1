@@ -26,6 +26,7 @@ export class Desk extends DurableObject<RoomEnv> {
       CREATE TABLE IF NOT EXISTS stops(id INTEGER PRIMARY KEY AUTOINCREMENT, device TEXT, kind TEXT, name TEXT, until INTEGER, UNIQUE(device,kind));
       CREATE TABLE IF NOT EXISTS live(device TEXT, room TEXT, until INTEGER, PRIMARY KEY(device,room));
       ${TABLES.map((t) => `CREATE INDEX IF NOT EXISTS ${t}_until ON ${t}(until);`).join('')} CREATE INDEX IF NOT EXISTS tries_device ON tries(device);`);
+    if (!this.sql.exec("SELECT 1 FROM pragma_table_info('blocks') WHERE name='name'").toArray().length) this.sql.exec("ALTER TABLE blocks ADD COLUMN name TEXT DEFAULT ''"); // 예전에 만든 표에는 별명 칸이 없어요
   }
   /** 때가 지난 기록을 지우고, 다음에 지울 때를 맞춰 둬요. stops의 until이 비어 있으면 풀 때까지 */
   private async tidy() {
@@ -50,12 +51,25 @@ export class Desk extends DurableObject<RoomEnv> {
   }
 
   /** 돌려주는 번호는 차단한 사람만 받고, 풀 때 써요 */
-  async block(by: string, target: string) {
-    const { id } = this.sql.exec<{ id: string }>('INSERT INTO blocks VALUES(?,?,?,?) ON CONFLICT(by,target) DO UPDATE SET until=excluded.until RETURNING id', crypto.randomUUID(), by, target, this.days(SAFE.blockDays)).one();
+  async block(by: string, target: string, name: string) {
+    const { id } = this.sql.exec<{ id: string }>('INSERT INTO blocks(id,by,target,until,name) VALUES(?,?,?,?,?) ON CONFLICT(by,target) DO UPDATE SET until=excluded.until,name=excluded.name RETURNING id', crypto.randomUUID(), by, target, this.days(SAFE.blockDays), name).one();
     await this.tidy();
     return id;
   }
   unblock(by: string, id: string) { this.sql.exec('DELETE FROM blocks WHERE by=? AND id=?', by, id); }
+
+  /** 다른 폰에서 로그인했을 때 이어 줄 1대1 방과 차단 목록 */
+  async mine(device: string) {
+    const dms = [];
+    for (const l of this.live(device)) { const s = await this.env.ROOM.get(this.env.ROOM.idFromString(l)).seat(device); if (s) dms.push(s); }
+    return { dms, blocks: this.sql.exec<{ id: string; name: string }>('SELECT id,name FROM blocks WHERE by=? AND until>? ORDER BY until DESC', device, Date.now()).toArray() };
+  }
+  /** 탈퇴: 방에서 내보내고 이 사람이 한 차단을 지워요. 정지, 신고 기록, 남이 이 사람을 차단한 것은 기한까지 남아요 (탈퇴로 피하지 못하게) */
+  async forget(device: string) {
+    for (const l of this.live(device)) await this.env.ROOM.get(this.env.ROOM.idFromString(l)).forget(device);
+    this.sql.exec('DELETE FROM live WHERE device=?', device);
+    this.sql.exec('DELETE FROM blocks WHERE by=?', device);
+  }
 
   /** 신고한 사람은 신고 기록에 남기지 않아요 (하루 횟수만 따로 세요). 너무 많으면 false */
   async report(from: string, r: Report) {

@@ -7,6 +7,7 @@ import { useUi } from '../ui';
 import { Tabs, type Place } from './ChatHome';
 import { ChatTalk } from './ChatTalk';
 import { ChatTrans } from './ChatTrans';
+import { cameTo } from '../lib/login';
 import type { Dm } from '../lib/room';
 import { Grab } from '../components/Layer';
 import { Avatar, personPic } from '../components/Avatar';
@@ -49,8 +50,10 @@ export function Chat() {
   return <Tab key={learn} learn={learn} />;
 }
 
+let shown = false; // 돌아온 뒤 그룹방을 한 번 보여 줬는지
 function Tab({ learn }: { learn: string }) {
-  const [at, setAt] = useState<Place | 'list'>('talk');
+  const [at, setAt] = useState<Place | 'list'>(() => (cameTo === 'chat' && !shown ? 'room' : 'talk')); // 로그인하고 막 돌아왔으면 그룹방부터
+  useEffect(() => { shown = true; }, []);
   const [dm, setDm] = useState<Dm | undefined>(); // 열어 둔 1대1 방
   // 대화를 열면 하던 대화로 바로. 처음이면 사람 고르기(null)부터
   const last = () => { const p = PEOPLE.find((x) => x.id === loadSaved(learn)[0]?.id); return p ? { p, picked: false } : null; };
