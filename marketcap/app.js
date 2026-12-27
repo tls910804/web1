@@ -146,7 +146,7 @@ function drawKr(){
   const fav=C.fav.filter(s=>by[s]).map(s=>by[s]).sort((a,b)=>(b.change_pct||0)-(a.change_pct||0));
   const home=rows.filter(isHome);
   const up=home.filter(r=>r.change_pct>0).length,dn=home.filter(r=>r.change_pct<0).length,ix=HIX.map(s=>markets.find(m=>m.symbol===s)).filter(Boolean);
-  const cats=hCats(home),foc=document.activeElement?.id==='krq',cl=kr_.querySelector('.chips')?.scrollLeft||0;
+  const cats=hCats(home),foc=document.activeElement?.id==='krq',cl=kr_.querySelector('.chips')?.scrollLeft||0,rl=kr_.querySelector('.rv')?.scrollLeft||0;
   const item=r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div>${chg(r.change_pct)}</li>`;
   const top100=home.filter(r=>rk[r.symbol]<=100).length,sum=home.reduce((a,r)=>a+r.cap_usd,0);
   // 상장 시장으로 묶은 나라별 합계
@@ -154,24 +154,20 @@ function drawKr(){
   const ctry=Object.entries(tot).sort((a,b)=>b[1]-a[1]),hr=ctry.findIndex(x=>x[0]===C.home[0])+1;
   const show=ctry.slice(0,10);if(hr>10)show.push(ctry[hr-1]);const max=ctry[0][1];
   const vs=(a,b,la,lb)=>{const w=a.cap_usd/(a.cap_usd+b.cap_usd)*100,na=la||nm(a),nb=lb||nm(b),big=a.cap_usd>=b.cap_usd;
-    return `<li class="vs"><div class="vn"><div>${logo(a)}<span>${na}</span></div><div>${logo(b)}<span>${nb}</span></div></div>
-    <div class="vb" role="img" aria-label="${na} ${w.toFixed(0)}%, ${nb} ${(100-w).toFixed(0)}%"><i style="width:${w}%"></i><i style="flex:1"></i></div>
-    <div class="vt"><span><b>${capD(a.cap_usd)}</b>${rk[a.symbol]?`<em>${WR(rk[a.symbol])}</em>`:''}</span><span><b>${capD(b.cap_usd)}</b>${rk[b.symbol]?`<em>${WR(rk[b.symbol])}</em>`:''}</span></div>
-    <div class="vt"><span>${t('vs.big',big?na:nb,(Math.max(a.cap_usd,b.cap_usd)/Math.min(a.cap_usd,b.cap_usd)).toFixed(2))}</span></div></li>`};
+    return `<li><div class="vn">${logo(a)}<b>${na}</b><b>${nb}</b>${logo(b)}</div><div class="vb" role="img" aria-label="${t('vs.big',big?na:nb,(Math.max(a.cap_usd,b.cap_usd)/Math.min(a.cap_usd,b.cap_usd)).toFixed(2))}"><i style="width:${w}%"></i><i style="flex:1"></i></div><div class="vt"><span>${capTxt(a.cap_usd)}</span><span>${capTxt(b.cap_usd)}</span></div></li>`};
   const rivals=C.rival.filter(([a,b])=>by[a]&&by[b]).map(([a,b])=>vs(by[a],by[b]));
   if(C.home[0]!=='US'&&by.AAPL)rivals.push(vs({symbol:'_H',name:DN.of(C.home[0]),cap_usd:sum},by.AAPL,t('vs.total',DN.of(C.home[0]),num(home.length)),t('vs.apple')));
   const r=rate();
   kr_.innerHTML=`<div class="kg">
-  <section class="card wide"><h2>${t('hm.mk',C.home.map(c=>DN.of(c)).join('·'))}</h2>
-    <div class="hx">${ix.map(m=>`<div data-d="${esc(m.symbol)}" tabindex="0" role="button"><span>${esc(MN(m.symbol)[0])}</span><b>${num(m.price,2)}</b><em class="${m.change_pct>=0?'up':'dn'}">${pct(m.change_pct)}</em></div>`).join('')}</div>
-    <div class="hb" aria-hidden="true"><i style="flex:${up}"></i><i style="flex:${home.length-up-dn}"></i><i style="flex:${dn}"></i></div>
-    <div class="ht"><span class="up">${t('hm.up',num(up))}</span><span class="dn">${t('hm.dn',num(dn))}</span></div><p class="fn">${t('hm.fn',num(home.length))}</p></section>
+  <section class="card wide thin" aria-label="${t('hm.mk',C.home.map(c=>DN.of(c)).join('·'))}">
+    <div class="hx">${ix.map(m=>`<div data-d="${esc(m.symbol)}" tabindex="0" role="button">${esc(MN(m.symbol)[0])} <b>${num(m.price,2)}</b> <em class="${m.change_pct>=0?'up':'dn'}">${pct(m.change_pct)}</em></div>`).join('')}</div>
+    <div class="ht"><span class="up">${t('hm.up',num(up))}</span><div class="hb" aria-hidden="true"><i style="flex:${up}"></i><i style="flex:${home.length-up-dn}"></i><i style="flex:${dn}"></i></div><span class="dn">${t('hm.dn',num(dn))}</span></div></section>
+  <section class="card wide thin"><h2>${t('h.rival')}</h2><ul class="rv">${rivals.join('')}</ul></section>
   <section class="card wide"><h2>${t('h.list')} <small>${t('h.list.s',top100)}</small></h2>
     <div class="hf"><input id="krq" type="search" value="${esc(hQ)}" placeholder="${t('hm.q')}" aria-label="${t('hm.q')}"><select id="krs" aria-label="${t('hm.sort')}">${Object.keys(HSORT).filter(k=>k==='cap'||home.filter(r=>HSORT[k](r)!=null).length>9).map(k=>`<option value="${k}"${k===hSort?' selected':''}>${t('hm.s.'+k)}</option>`).join('')}</select></div>
     ${C.seg?`<div class="seg" role="group" aria-label="${t('h.list')}">${['all',...C.seg].map(k=>`<button data-ks="${k}">${t('seg.'+k)}</button>`).join('')}</div>`:''}
     ${cats.length?`<div class="chips" role="group" aria-label="${t('hm.cat')}">${[['',t('th.t.all')],...cats].map(([k,n])=>`<button data-kc="${esc(k)}">${esc(n)}</button>`).join('')}</div>`:''}
     <p class="fn" id="krt" hidden>${t('mov.s')}</p><ul class="kl kk" id="krl"></ul><button class="more" id="krm" hidden></button></section>
-  <section class="card"><h2>${t('h.rival')}</h2><ul>${rivals.join('')}</ul></section>
   <section class="card"><h2>${t('h.ctry')} <small>${t('h.ctry.s',DN.of(C.home[0]),hr)}</small></h2>
     <ul class="cb">${show.map(([c,v])=>`<li class="${C.home.includes(c)?'me':''}"><span class="n">${ctry.findIndex(x=>x[0]===c)+1}</span><span>${flag(c)} ${DN.of(c)}</span><span class="v">${capD(v)}</span><span class="bar" style="width:${Math.max(1,v/max*100)}%"></span></li>`).join('')}</ul></section>
   <section class="card"><h2>${t('h.fav')} <small>${t('h.fav.s')}</small></h2>
@@ -179,6 +175,7 @@ function drawKr(){
     <ul class="kl">${fav.map(item).join('')}</ul></section>
   </div>`;
   drawHome();pack();
+  kr_.querySelector('.rv').scrollLeft=rl;
   if(foc)krq.focus({preventScroll:true});if(kr_.querySelector('.chips'))kr_.querySelector('.chips').scrollLeft=cl;
   krq.oninput=()=>{hQ=krq.value;hN=30;drawHome()};
   krs.onchange=()=>{hSort=krs.value;hN=30;drawHome()};

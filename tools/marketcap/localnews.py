@@ -119,7 +119,9 @@ def fear():
 
 if __name__ == "__main__":  # data_all.json에 뉴스와 공포·탐욕 지수를 넣어요. 못 받은 건 지난번 것을 써요 (Yahoo와 상관없이 돌아요)
     from extra import load_prev
-    data, prev = json.load(open("data_all.json")), load_prev()
+    data = json.load(open("data_all.json"))
+    try: prev = load_prev()
+    except (OSError, ValueError): prev = {}
     old, cold = prev.get("hot") or {}, prev.get("chot") or {}
     try: data["fng"] = fear()
     except Exception as e:

@@ -123,3 +123,22 @@ C = lambda s, n, c: {"symbol": s, "shortName": n + " USD", "marketCap": c, "regu
 g = fetch_crypto(lambda u: {"finance": {"result": [{"quotes": [C("TON11419-USD", "Toncoin", 9), C("GRAM-USD", "Gram", 5), C("WBTC-USD", "Wrapped Bitcoin", 8), C("BTC-USD", "Bitcoin", 10), {**C("BLAST28480-USD", "Blast", 7), "regularMarketChangePercent": 1666808.9}]}]}} if "screener" in u else None)
 assert [x["symbol"] for x in g] == ["BTC-USD", "GRAM-USD"], g
 print("coins ok")
+
+# 지난 데이터 읽기: 잠깐 고장(503)이면 다시 읽고, 끝까지 안 되면 멈춰요. 맨 처음(404)만 빈 값
+import io, urllib.error, extra
+def fake(*steps):
+    it = iter(steps)
+    def go(*a, **k):
+        s = next(it)
+        if isinstance(s, int): raise urllib.error.HTTPError("u", s, "x", {}, None)
+        return io.StringIO(s)
+    return go
+real = extra.urllib.request.urlopen
+try:
+    extra.urllib.request.urlopen = fake(503, 503, '{"a": 1}'); assert extra.load_prev((0, 0, 0)) == {"a": 1}
+    extra.urllib.request.urlopen = fake(404); assert extra.load_prev((0,)) == {}
+    extra.urllib.request.urlopen = fake(503, 503)
+    try: extra.load_prev((0,)); raise SystemExit("멈춰야 해요")
+    except urllib.error.HTTPError: pass
+finally: extra.urllib.request.urlopen = real
+print("prev ok")

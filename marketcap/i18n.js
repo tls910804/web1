@@ -414,7 +414,6 @@ const HM_TEXT={
  'mk':['한국 시장','{0} market','{0}市場','{0}市场','Mercado de {0}','Pasar {0}'],
  'up':['오른 회사 {0}곳','{0} rose','上昇 {0}社','上涨 {0}家','Suben {0}','Naik {0}'],
  'dn':['내린 회사 {0}곳','{0} fell','下落 {0}社','下跌 {0}家','Bajan {0}','Turun {0}'],
- 'fn':['마지막으로 시장이 열린 날의 하루 변화예요. 아래 {0}개 회사로 세었어요.','Change on the last trading day, counting the {0} companies below.','最後に市場が開いた日の1日の変化です。下の{0}社で数えています。','最近一个交易日的变化，按下方{0}家公司统计。','Cambio del último día de mercado, entre las {0} empresas de abajo.','Perubahan pada hari bursa terakhir, dari {0} perusahaan di bawah.'],
  'q':['회사 이름 찾기','Find a company','会社名で探す','查找公司','Buscar empresa','Cari perusahaan'],
  'sort':['순서','Order','並び順','排序','Orden','Urutan'],
  'cat':['종류','Type','業種','行业','Sector','Jenis'],

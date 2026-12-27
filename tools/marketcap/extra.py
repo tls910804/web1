@@ -1,6 +1,6 @@
 # data_all.json에 본사 국가(country)와 최근 30일 종가(spark, 0~99)를 붙여요
 # 국가는 거의 안 바뀌어서 country.json과 지난번에 올린 데이터에서 다시 쓰고, 모르는 회사만 한 번에 MAX개까지 물어봐요
-import json, sys, datetime as dt, urllib.request, urllib.error, urllib.parse, http.cookiejar
+import json, sys, time, datetime as dt, urllib.request, urllib.error, urllib.parse, http.cookiejar
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 CACHE = Path(__file__).with_name("country.json")
@@ -49,9 +49,16 @@ def rebase(prev, now, field="base", week=False):
     if prev.get("rows"): return day, {r["symbol"]: i + 1 for i, r in enumerate(prev["rows"][:1000])}
     return day, None
 
-def load_prev():
-    try: return json.load(urllib.request.urlopen(PREV, timeout=30))
-    except Exception as e: print("지난 데이터 없음:", e); return {}
+def load_prev(waits=(5, 15, 30)):
+    """지난번 데이터. 못 읽었는데 그냥 넘어가면 모아 둔 배당·국가·어제 순위가 지워져요.
+    몇 번 더 물어보고, 그래도 안 되면 멈춰서 사이트에는 지난번 것이 그대로 남게 해요"""
+    for w in (*waits, None):
+        try: return json.load(urllib.request.urlopen(PREV, timeout=30))
+        except (OSError, ValueError) as e:
+            if getattr(e, "code", 0) == 404: print("지난 데이터 없음"); return {}  # 맨 처음 한 번
+            print("지난 데이터 다시 읽기:", e)
+            if w is None: raise
+            time.sleep(w)
 
 def add_base(prev):
     data = json.load(open("data_all.json"))
