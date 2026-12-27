@@ -20,6 +20,11 @@ def screener(region, off):
     r = urllib.request.Request("https://query1.finance.yahoo.com/v1/finance/screener?crumb=" + crumb, json.dumps(body).encode(), {"Content-Type": "application/json"})
     return load(op, r, 30)["finance"]["result"][0]["quotes"]
 
+def year(x):
+    """1년 동안 주가가 몇 % 바뀌었는지. 상장한 지 1년이 안 된 회사는 비워 둬요"""
+    first, v = x.get("firstTradeDateMilliseconds"), x.get("fiftyTwoWeekChangePercent")
+    return round(v, 1) if v is not None and first and first < (time.time() - 370 * 86400) * 1000 else None
+
 fx = {"USD": 1.0}
 def rate(c):
     global calls
@@ -41,7 +46,7 @@ def run(cut):
             for x in qs:
                 c = x.get("currency") or "USD"; rt = rate(c); mc = x.get("marketCap")
                 if mc and rt: out.append({"symbol": x["symbol"], "name": x.get("longName") or x.get("shortName") or x["symbol"], "cap_usd": mc * rt,
-                    "price": (x.get("regularMarketPrice") or 0) * (UNIT[c][1] if c in UNIT else 1), "currency": UNIT.get(c, (c,))[0] if c in UNIT else c, "change_pct": x.get("regularMarketChangePercent"), "earn": x.get("earningsTimestampStart"), "earn_last": x.get("earningsTimestamp"), "div": x.get("dividendYield"), "hd": round(x["fiftyTwoWeekHighChangePercent"], 3) if x.get("fiftyTwoWeekHighChangePercent") is not None else None,
+                    "price": (x.get("regularMarketPrice") or 0) * (UNIT[c][1] if c in UNIT else 1), "currency": UNIT.get(c, (c,))[0] if c in UNIT else c, "change_pct": x.get("regularMarketChangePercent"), "earn": x.get("earningsTimestampStart"), "earn_last": x.get("earningsTimestamp"), "div": x.get("dividendYield"), "y1": year(x), "hd": round(x["fiftyTwoWeekHighChangePercent"], 3) if x.get("fiftyTwoWeekHighChangePercent") is not None else None,
                     "vol_usd": (x.get("averageDailyVolume3Month") or 0) * (x.get("regularMarketPrice") or 0) * rt * (UNIT[c][1] if c in UNIT else 1)})
             # Yahoo가 시가총액을 가끔 비워서 줘요. 맨 끝 회사만 보면 거기서 끝난 줄 알고 나머지를 통째로 놓쳐요
             last = next((x for x in reversed(qs) if x.get("marketCap") and rate(x.get("currency") or "USD")), None)

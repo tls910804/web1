@@ -409,6 +409,45 @@ const THEMES={
 const TH_TEXT={all:['전체','All','すべて','全部','Todas','Semua'],ai:['AI','AI','AI','AI','IA','AI'],chip:['반도체','Chips','半導体','半导体','Chips','Chip'],robot:['로봇','Robots','ロボット','机器人','Robots','Robot'],ev:['전기차·배터리','EVs & batteries','EV・電池','电动车·电池','Coches eléctricos y baterías','Mobil listrik & baterai'],defense:['방산','Defense','防衛','军工','Defensa','Pertahanan'],space:['우주','Space','宇宙','航天','Espacio','Antariksa'],nuke:['원자력','Nuclear power','原子力','核电','Energía nuclear','Nuklir'],quantum:['양자컴퓨터','Quantum computers','量子コンピューター','量子计算机','Computación cuántica','Komputer kuantum'],ship:['조선','Shipbuilding','造船','造船','Construcción naval','Galangan kapal'],drug:['비만약','Weight-loss drugs','肥満症の薬','减肥药','Fármacos para adelgazar','Obat penurun berat badan'],
  h:['테마','Themes','テーマ','主题','Temas','Tema'],note:['랭쇼츠가 고른 {0}곳이에요. 사라고 권하는 목록은 아니에요.','{0} companies picked by Langshorts. Not a recommendation to buy.','Langshortsが選んだ{0}社です。購入をすすめるものではありません。','由Langshorts挑选的{0}家公司，不构成买入建议。','{0} empresas elegidas por Langshorts. No es una recomendación de compra.','{0} perusahaan pilihan Langshorts. Bukan ajakan membeli.']};
 ['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in TH_TEXT)I18N[l]['th.t.'+k]=TH_TEXT[k][i]});
+// 내 나라 회사 순위 (6개 언어)
+const HM_TEXT={
+ 'mk':['한국 시장','{0} market','{0}市場','{0}市场','Mercado de {0}','Pasar {0}'],
+ 'up':['오른 회사 {0}곳','{0} rose','上昇 {0}社','上涨 {0}家','Suben {0}','Naik {0}'],
+ 'dn':['내린 회사 {0}곳','{0} fell','下落 {0}社','下跌 {0}家','Bajan {0}','Turun {0}'],
+ 'fn':['마지막으로 시장이 열린 날의 하루 변화예요. 아래 {0}개 회사로 세었어요.','Change on the last trading day, counting the {0} companies below.','最後に市場が開いた日の1日の変化です。下の{0}社で数えています。','最近一个交易日的变化，按下方{0}家公司统计。','Cambio del último día de mercado, entre las {0} empresas de abajo.','Perubahan pada hari bursa terakhir, dari {0} perusahaan di bawah.'],
+ 'q':['회사 이름 찾기','Find a company','会社名で探す','查找公司','Buscar empresa','Cari perusahaan'],
+ 'sort':['순서','Order','並び順','排序','Orden','Urutan'],
+ 'cat':['종류','Type','業種','行业','Sector','Jenis'],
+ 'none':['맞는 회사가 없어요.','No matching companies.','該当する会社がありません。','没有符合的公司。','No hay empresas que coincidan.','Tidak ada perusahaan yang cocok.'],
+ 'y1':['1년 동안 {0}','{0} in 1 year','1年で {0}','1年 {0}','{0} en 1 año','{0} dalam 1 tahun'],
+ 'div':['1년 배당 {0}','{0} yearly dividend','年間配当 {0}','年股息 {0}','Dividendo anual {0}','Dividen setahun {0}'],
+ 's.cap':['큰 회사 순','Largest','大きい会社順','市值最大','Más grandes','Terbesar'],
+ 's.up':['하루 많이 오른 순','Top gainers, 1 day','1日の上昇順','1天涨幅最大','Más suben, 1 día','Naik terbanyak, 1 hari'],
+ 's.dn':['하루 많이 내린 순','Top losers, 1 day','1日の下落順','1天跌幅最大','Más bajan, 1 día','Turun terbanyak, 1 hari'],
+ 's.y1':['1년 많이 오른 순','Top gainers, 1 year','1年の上昇順','1年涨幅最大','Más suben, 1 año','Naik terbanyak, 1 tahun'],
+ 's.div':['배당 많은 순','Highest dividend','配当の多い順','股息最高','Mayor dividendo','Dividen tertinggi'],
+};
+['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in HM_TEXT)I18N[l]['hm.'+k]=HM_TEXT[k][i]});
+// 한국 회사 종류 단추. 직접 나눴어요. 여러 사업을 하는 지주회사는 뺐어요
+const KR_CAT={
+ '반도체':SET('005930 000660 402340 042700 036930 058470 222800 000990 403870 031980 240810 039030 095340 281820 095610 064760 131290 357780 440110 005290 080220 098460 084370 036540 067310 323280 232140 131970 140860 089030 420770 356860 030530'),
+ '자동차':SET('005380 000270 012330 161390 018880 005850 204320 007340 000240 073240 011210 437730'),
+ '배터리':SET('373220 006400 247540 086520 003670 066970 020150 450080 078600 005070 011790 082920'),
+ '은행·증권·보험':SET('032830 105560 055550 086790 000810 316140 138040 006800 024110 005830 323410 005940 071050 016360 039490 029780 377300 175330 138930 001450 088350 031210 139130 085620 003690 279570 003540 001720 003530 100790 030190'),
+ '바이오·제약':SET('207940 068270 196170 0126Z0 326030 128940 000100 000250 008930 310210 028300 009420 302440 298380 141080 087010 226950 214450 140410 145020 068760 237690 347850 214150 214370 006280 950260 007390 096530 195940 0009K0 069620 039200 086450 290650 468530 328130'),
+ '게임·연예':SET('259960 352820 036570 251270 181710 263750 462870 035900 293490 192080 030000'),
+ '인터넷·통신':SET('035420 035720 018260 017670 030200 032640 064400 307950 022100 053800 023590 0091L0 012750'),
+ '전자·부품':SET('009150 066570 011070 034220 007660 353200 007810 178320 204270 043260 218410 489790 065350 010170 032500'),
+ '조선':SET('329180 009540 042660 010140 443060 267250 082740 439260 097230 071970'),
+ '방산·우주':SET('012450 272210 047810 079550 064350 103140 099320 347700'),
+ '로봇·기계':SET('277810 108490 454910 241560 267270 017800 319400 058610'),
+ '전기·에너지':SET('034020 010120 298040 267260 062040 001440 006260 000500 103590 229640 060370 052690 051600 036460 336260 112610 475150 083650 032820 096770 010950 078930 018670'),
+ '화장품·옷':SET('278470 090430 051900 192820 161890 111770 383220 257720 081660 483650 241710'),
+ '음식':SET('033780 003230 271560 097950 026960 004370 006040 280360 007310 000080 005300 003380'),
+ '건설·부동산':SET('028260 028050 000720 047040 006360 375500 294870 002380 300720 012630 395400 330590'),
+ '화학·철강':SET('005490 051910 010130 009830 004020 010060 011780 004800 457190 011170 014680 001430 120110 298020 006120 000210'),
+ '쇼핑·여행·운송':SET('011200 086280 180640 003490 028670 000120 282330 004170 023530 139480 007070 069960 005440 035250 008770 089860 047050 001120 001740 021240'),
+};
 const isStable=x=>/USD|^DAI$|^GHO$|^EUR|^U$/.test(tick(x))&&x.price>.9&&x.price<1.3;
 const CSLUG=x=>(x.name.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-'+tick(x).toLowerCase().replace(/[^a-z0-9]+/g,'')).replace(/-+/g,'-').replace(/^-|-$/g,'')||x.symbol.toLowerCase();
 const COIN_NAMES={

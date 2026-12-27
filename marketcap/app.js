@@ -117,13 +117,36 @@ function drawMine(){
 const MKT={KS:'KR',KQ:'KR',T:'JP',TW:'TW',TWO:'TW',SS:'CN',SZ:'CN',HK:'HK',L:'GB',PA:'FR',DE:'DE',F:'DE',NS:'IN',BO:'IN',SR:'SA',TO:'CA',V:'CA',AX:'AU',SW:'CH',AS:'NL',MI:'IT',MC:'ES',ST:'SE',CO:'DK',OL:'NO',HE:'FI',BR:'BE',SA:'BR',MX:'MX',JK:'ID',BK:'TH',KL:'MY',SI:'SG',TA:'IL',JO:'ZA',IS:'TR',QA:'QA',AE:'AE',SN:'CL',WA:'PL',VI:'AT',LS:'PT',IR:'IE',NZ:'NZ'};
 const mkt=s=>{const m=s.match(/\.([A-Z]+)$/);return m?MKT[m[1]]||null:'US'};
 const isHome=r=>C.home.includes(mkt(r.symbol));
-let hSeg='all',hN=10;  // 우리나라 회사 목록: 10개부터 50개씩 끝까지
+// 우리나라 회사 순위: 30개부터 50개씩 끝까지. 시장·종류로 나누고, 순서를 바꾸고, 이름으로 찾아요
+let hSeg='all',hN=30,hCat='',hSort='cap',hQ='';
+const HIX={ko:['^KS11','^KQ11'],en:['^GSPC','^IXIC'],ja:['^N225'],zh:['000001.SS','^HSI'],es:['^IBEX','^MXX'],id:['^JKSE']}[LANG]||[];
+// 배당은 실제로 준 돈을 확인한 회사(dp)만 줄 세워요. 확인 전 숫자는 크게 틀릴 수 있어요
+const HSORT={cap:r=>r.cap_usd,up:r=>r.change_pct,dn:r=>r.change_pct==null?null:-r.change_pct,y1:r=>r.y1,div:r=>r.dp&&r.div||null};
+const hCats=l=>LANG==='ko'?Object.keys(KR_CAT).map(k=>[k,k]):Object.entries(l.reduce((o,r)=>(r.sector&&(o[r.sector]=(o[r.sector]||0)+1),o),{})).filter(x=>x[1]>2).sort((x,y)=>y[1]-x[1]).map(([k])=>[k,SEC(k)]);
+const hIn=(r,k)=>LANG==='ko'?KR_CAT[k].has(r.symbol.slice(0,6)):r.sector===k;
+// 많이 오른·내린·배당 순은 큰 회사 500곳 안에서만. 회사가 수천 곳인 나라는 이름 모를 작은 회사가 맨 위를 채워서요
+const HTOP=500;
+function hRows(home){
+  const v=HSORT[hSort],l=(hSort==='cap'?home:home.slice(0,HTOP)).filter(r=>(hSeg==='all'||r.symbol.endsWith('.'+hSeg))&&(!hCat||hIn(r,hCat))&&v(r)!=null);
+  if(hSort!=='cap')l.sort((a,b)=>v(b)-v(a));
+  const s=hQ.trim().toLowerCase();
+  return l.map((r,i)=>[r,i+1]).filter(([r])=>!s||(r.name+' '+r.symbol+' '+(NAMES[r.symbol]||'')).toLowerCase().includes(s));
+}
+function drawHome(){
+  const home=rows.filter(isHome),l=hRows(home);krt.hidden=hSort==='cap'||home.length<=HTOP;
+  const sub=r=>hSort==='y1'?`<span class="${r.y1>=0?'up':'dn'}">${t('hm.y1',(r.y1>0?'+':'')+num(Math.round(r.y1))+'%')}</span>`:hSort==='div'?`<span>${t('hm.div',num(r.div,1)+'%')}</span>`:`<span>${r.price!=null?own(r):'-'} <em class="${r.change_pct>=0?'up':'dn'}">${pct(r.change_pct)}</em></span>`;
+  krl.innerHTML=l.slice(0,hN).map(([r,n])=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${n}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${WR(rk[r.symbol])}${move(r.symbol)}</span></div><span class="ks">${spark(r.spark)}</span><div class="hv"><b>${capTxt(r.cap_usd)}</b>${sub(r)}</div></li>`).join('')||`<li class="muted">${t('hm.none')}</li>`;
+  krm.hidden=l.length<=30;krm.textContent=hN<l.length?`${t('more+50')} (${num(hN)}/${num(l.length)})`:t('fold');
+  krm.onclick=()=>{const f=hN>=l.length;hN=f?30:hN+50;drawHome();if(f)krl.closest('.card').scrollIntoView({block:'start'})};
+  kr_.querySelectorAll('[data-ks]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ks===hSeg));
+  kr_.querySelectorAll('[data-kc]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kc===hCat));
+}
 function drawKr(){
   if(!rows.length)return;
   const fav=C.fav.filter(s=>by[s]).map(s=>by[s]).sort((a,b)=>(b.change_pct||0)-(a.change_pct||0));
   const home=rows.filter(isHome);
-  const list=home.filter(r=>hSeg==='all'||r.symbol.endsWith('.'+hSeg));
-  const kitem=(r,i)=>`<li data-d="${r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div><span class="ks">${spark(r.spark)}</span>${chg(r.change_pct)}</li>`;
+  const up=home.filter(r=>r.change_pct>0).length,dn=home.filter(r=>r.change_pct<0).length,ix=HIX.map(s=>markets.find(m=>m.symbol===s)).filter(Boolean);
+  const cats=hCats(home),foc=document.activeElement?.id==='krq',cl=kr_.querySelector('.chips')?.scrollLeft||0;
   const item=r=>`<li data-d="${r.symbol}" tabindex="0">${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?`<b class="kp">${r.currency==='USD'?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)}</b> · `:''}${WR(rk[r.symbol])}${move(r.symbol)} · ${capD(r.cap_usd)}</span></div>${chg(r.change_pct)}</li>`;
   const top100=home.filter(r=>rk[r.symbol]<=100).length,sum=home.reduce((a,r)=>a+r.cap_usd,0);
   // 상장 시장으로 묶은 나라별 합계
@@ -139,10 +162,15 @@ function drawKr(){
   if(C.home[0]!=='US'&&by.AAPL)rivals.push(vs({symbol:'_H',name:DN.of(C.home[0]),cap_usd:sum},by.AAPL,t('vs.total',DN.of(C.home[0]),num(home.length)),t('vs.apple')));
   const r=rate();
   kr_.innerHTML=`<div class="kg">
-  <section class="card"><h2>${t('h.list')} <small>${t('h.list.s',top100)}</small></h2>
-    ${C.seg?`<div class="seg" role="group" aria-label="${t('h.list')}">${['all',...C.seg].map(k=>`<button data-ks="${k}" aria-pressed="${k===hSeg}">${t('seg.'+k)}</button>`).join('')}</div>`:''}
-    <ul class="kl kk">${list.slice(0,hN).map(kitem).join('')}</ul>
-    ${list.length>10?`<button class="more" id="krm">${hN<list.length?`${t('more+50')} (${num(hN)}/${num(list.length)})`:t('fold')}</button>`:''}</section>
+  <section class="card wide"><h2>${t('hm.mk',C.home.map(c=>DN.of(c)).join('·'))}</h2>
+    <div class="hx">${ix.map(m=>`<div data-d="${esc(m.symbol)}" tabindex="0" role="button"><span>${esc(MN(m.symbol)[0])}</span><b>${num(m.price,2)}</b><em class="${m.change_pct>=0?'up':'dn'}">${pct(m.change_pct)}</em></div>`).join('')}</div>
+    <div class="hb" aria-hidden="true"><i style="flex:${up}"></i><i style="flex:${home.length-up-dn}"></i><i style="flex:${dn}"></i></div>
+    <div class="ht"><span class="up">${t('hm.up',num(up))}</span><span class="dn">${t('hm.dn',num(dn))}</span></div><p class="fn">${t('hm.fn',num(home.length))}</p></section>
+  <section class="card wide"><h2>${t('h.list')} <small>${t('h.list.s',top100)}</small></h2>
+    <div class="hf"><input id="krq" type="search" value="${esc(hQ)}" placeholder="${t('hm.q')}" aria-label="${t('hm.q')}"><select id="krs" aria-label="${t('hm.sort')}">${Object.keys(HSORT).filter(k=>k==='cap'||home.filter(r=>HSORT[k](r)!=null).length>9).map(k=>`<option value="${k}"${k===hSort?' selected':''}>${t('hm.s.'+k)}</option>`).join('')}</select></div>
+    ${C.seg?`<div class="seg" role="group" aria-label="${t('h.list')}">${['all',...C.seg].map(k=>`<button data-ks="${k}">${t('seg.'+k)}</button>`).join('')}</div>`:''}
+    ${cats.length?`<div class="chips" role="group" aria-label="${t('hm.cat')}">${[['',t('th.t.all')],...cats].map(([k,n])=>`<button data-kc="${esc(k)}">${esc(n)}</button>`).join('')}</div>`:''}
+    <p class="fn" id="krt" hidden>${t('mov.s')}</p><ul class="kl kk" id="krl"></ul><button class="more" id="krm" hidden></button></section>
   <section class="card"><h2>${t('h.rival')}</h2><ul>${rivals.join('')}</ul></section>
   <section class="card"><h2>${t('h.ctry')} <small>${t('h.ctry.s',DN.of(C.home[0]),hr)}</small></h2>
     <ul class="cb">${show.map(([c,v])=>`<li class="${C.home.includes(c)?'me':''}"><span class="n">${ctry.findIndex(x=>x[0]===c)+1}</span><span>${flag(c)} ${DN.of(c)}</span><span class="v">${capD(v)}</span><span class="bar" style="width:${Math.max(1,v/max*100)}%"></span></li>`).join('')}</ul></section>
@@ -150,8 +178,12 @@ function drawKr(){
     ${FX&&r?`<p class="fxl">${t('fxl',num(r,r<10?3:1),CUR)}</p>`:''}
     <ul class="kl">${fav.map(item).join('')}</ul></section>
   </div>`;
-  if(window.krm)krm.onclick=()=>{hN=hN<list.length?hN+50:10;drawKr()};pack();
-  kr_.querySelectorAll('[data-ks]').forEach(b=>b.onclick=()=>{hSeg=b.dataset.ks;hN=10;drawKr()});
+  drawHome();pack();
+  if(foc)krq.focus({preventScroll:true});if(kr_.querySelector('.chips'))kr_.querySelector('.chips').scrollLeft=cl;
+  krq.oninput=()=>{hQ=krq.value;hN=30;drawHome()};
+  krs.onchange=()=>{hSort=krs.value;hN=30;drawHome()};
+  kr_.querySelectorAll('[data-ks]').forEach(b=>b.onclick=()=>{hSeg=b.dataset.ks;hN=30;drawHome()});
+  kr_.querySelectorAll('[data-kc]').forEach(b=>b.onclick=()=>{hCat=b.dataset.kc===hCat?'':b.dataset.kc;hN=30;drawHome();const c=b.parentNode;c.scrollTo({left:b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2,behavior:'smooth'})});
 }
 const kr_=document.getElementById('kr');
 // 카드 판(.kg): 넓은 화면에선 카드를 높이에 맞춰 왼쪽·오른쪽 줄에 나눠 담고, 짧은 줄 마지막 카드를 늘려 빈 공간을 없애요
