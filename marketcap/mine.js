@@ -16,7 +16,7 @@ const won=v=>{v=Math.abs(v);if(!KO){const o={style:'currency',currency:ME};retur
   const k=Math.round(v/1e3),m=Math.floor(k/10);return m+'만'+(k%10?` ${k%10}천`:'')+' 원'};
 const sg=v=>z(v)?won(0):(v>0?'+':'−')+won(v),cls=v=>z(v)?'':v>0?'up':'dn',pc=v=>(Math.abs(v)<.005?'':v>0?'+':'−')+Math.abs(v).toLocaleString(L,{minimumFractionDigits:2,maximumFractionDigits:2})+'%';
 const LOC={ko:['005930.KS','000660.KS'],ja:['7203.T','6758.T'],zh:['0700.HK','600519.SS'],es:['ITX.MC','SAN.MC'],id:['BBCA.JK','BBRI.JK']}[LANG]||['MSFT','GOOGL'],POP=[...LOC,'NVDA','TSLA','AAPL','BTC-USD'];
-let D,err,by={},mine=[],lost=[],more=false,pane='own',mode='day',sel=null,when='';
+let D,err,by={},mine=[],lost=[],more=false,every=false,pane='earn',mode='day',sel=null,when='';
 try{mine=(JSON.parse(localStorage.getItem(KEY))||[]).filter(x=>typeof x?.s==='string'&&x.q>=0&&x.q<=MAXQ)}catch{}// lost = 저장돼 있지만 지금 자료에 값이 없는 주식. 지우지 않아요
 const name=r=>r.coin?cname(r):NAMES[r.symbol]||r.name.replace(/,?\s+(Inc\.?|Corporation|Corp\.?|Company|Co\.,? ?Ltd\.?|Ltd\.?|Limited|plc|PLC|N\.V\.|S\.A\.|AG|SE)$/,'');
 const code=r=>r.coin?tick(r):r.symbol.replace(/\.K[SQ]$/,''),qty=(r,q)=>r.coin?(KO?num(q,8)+'개':num(q,8)+' '+tick(r)):tr(q===1?'sh1':'sh',num(q,8));
@@ -30,7 +30,25 @@ function say(c){if(!c.l.length)return'';const best=[...c.l].sort((a,b)=>b.day-a.
   if(c.l.length>1&&b.day>=Z&&c.day>=0)return tr('best',who(b.r));if(c.l.length>1&&w.day<=-Z&&c.day<0)return tr('worst',who(w.r));return''}
 
 // ---- 화면 ----
-const own=c=>`<ul>${mine.map((x,i)=>c.l.find(o=>o.i===i)||{x,i,r:by[x.s],value:split(by[x.s],x.q,D.fx,ME).value,no:1}).sort((a,b)=>b.value-a.value).map(o=>`<li><button class="row" data-e="${o.i}" aria-label="${esc(tr('edit',name(o.r)))}">${logo(o.r)}<span class="wn"><b>${esc(name(o.r))}</b><span>${o.x.q?qty(o.r,o.x.q):esc(code(o.r))}${o.x.d?' · '+dd(o.x.d):''}</span></span><span class="num">${o.x.q?`<b>${won(o.value)}</b>`:`<b class="${cls(o.r.change_pct||0)}">${pc(o.r.change_pct||0)}</b>`}${!o.x.q?`<span class="m">${tr('addq')}</span>`:o.no?`<span class="m">${tr('setd')}</span>`:`<span class="${cls(o.day)}">${sg(o.day)} (${pc(rate(o))})</span>`}</span></button></li>`).join('')}</ul><p class="fn">${tr('tap')}</p><p class="fn" style="margin-top:4px">${tr('at',when)}${SP}${tr(mode==='day'?'n1':'n2')}</p>`;
+// cur = 펼친 주식(mine 안의 그것). 고치면 바로 저장돼요. gone = 방금 뺀 주식(되돌리기)
+let cur=null,note='',ask=0,gone=null,gt;
+const GAIN=(x,m)=>x.q?m==='day'?split(by[x.s],x.q,D.fx,ME):since(by[x.s],x,D.fx,ME):null,gn=g=>`${sg(g.day)} (${pc(rate(g))})`;
+const rowIn=x=>{const r=by[x.s],g=GAIN(x,mode),p=r.change_pct||0;return`${logo(r)}<span class="wn"><b>${esc(name(r))}</b><span>${x.q?qty(r,x.q):esc(code(r))}${x.d?' · '+new Date(x.d+'T00:00').toLocaleDateString(L,{year:'2-digit',month:'numeric',day:'numeric'}):''}</span></span><span class="num">${x.q?`<b>${won(split(r,x.q,D.fx,ME).value)}</b>`:`<b class="${cls(p)}">${pc(p)}</b>`}${!x.q?`<span class="go">${tr('addq')}</span>`:g?`<span class="${cls(g.day)}">${gn(g)}</span>`:`<span class="go">${tr('setd')}</span>`}</span>`};
+const QS=r=>r.coin?[.1,1,10]:[1,10,100],AGO=[[30,'a1'],[365,'a2'],[1095,'a3']];
+const res=x=>['day','all'].map(m=>[m,GAIN(x,m)]).filter(y=>y[1]).map(([m,g])=>`<div class="res"><span>${tr(m==='day'?'day':'far')}</span><b class="${cls(g.day)}">${gn(g)}</b></div>`).join('');
+const editor=x=>{const r=by[x.s];return`<div class="ed"><label for="n">${tr(r.coin?'lc':'ls')}</label><div class="qty"><button class="btn out" data-d="-1" aria-label="${tr('dec')}">${ic('minus')}</button><div class="nq"><input id="n" type="number" inputmode="decimal" min="0" max="${MAXQ}" step="any" placeholder="0" value="${x.q||''}"><div class="qk">${QS(r).map(v=>`<button data-n="${v}" aria-pressed="${x.q===v}" aria-label="${qty(r,v)}">${num(v,1)}${KO?r.coin?'개':'주':''}</button>`).join('')}</div></div><button class="btn out" data-d="1" aria-label="${tr('inc')}">${ic('plus')}</button></div>
+   <label for="d">${tr('bd')} <span class="m">${tr('opt')}</span></label><div class="qk">${AGO.map(([n,k])=>`<button data-g="${n}" aria-pressed="${x.d===iso(-n)}">${tr(k)}</button>`).join('')}</div><div class="date"><input id="d" type="date" min="${iso(-5*365+7)}" max="${iso(0)}" value="${x.d||''}"><button class="btn gh" data-a="clear" ${x.d?'':'hidden'}>${tr('clr')}</button></div>
+   <div id="buy" ${x.d?'':'hidden'}><label for="p">${tr(r.coin?'pc':'ps',esc(CN(r.currency)))}</label><input id="p" type="number" inputmode="decimal" min="0" step="any" value="${x.p||''}"></div><p class="fn" id="bn" aria-live="polite">${note||(x.d?'':tr('b0'))}</p><div id="gain">${res(x)}</div>
+   <div class="foot"><button class="btn out red" data-r="${esc(x.s)}">${tr('del')}</button><button class="btn pri" data-a="done">${tr('done')}</button></div></div>`};
+const item=x=>`<li${x===cur?' class="on"':''}><div class="rw"><button class="row" data-e="${esc(x.s)}" aria-expanded="${x===cur}">${rowIn(x)}</button><button class="btn gh icon rm" data-r="${esc(x.s)}" aria-label="${esc(tr('rm',name(by[x.s])))}">${ic('x')}</button></div>${x===cur?editor(x):''}</li>`;
+const undo=()=>gone?`<div class="un" role="status"><span>${esc(tr('gone',jo(name(by[gone.x.s]),'을','를')))}</span><button class="btn gh" data-a="undo">${tr('undo')}</button></div>`:'';
+const has=()=>mine.some(x=>x.q);
+// 산 뒤로를 고르면 목록 위에 모두 합친 수익도 보여요
+const tot=()=>{if(mode==='day'||!has())return'';const c=calc(),n=mine.filter(x=>x.q).length;if(c.l.length===1)return'';return c.l.length?`<div class="res"><span>${tr('allp')}</span><b class="${cls(c.day)}">${gn(c)}</b></div>${n>c.l.length?`<p class="fn">${tr('only',c.l.length)}</p>`:''}`:`<p class="fn">${tr('nodate')}</p>`};
+const list=()=>{const l=[...mine].reverse(),v=every||l.length<=4?l:l.filter((x,i)=>i<3||x===cur);return`<div class="my"><div class="mh"><h3>${tr('own')}</h3><div class="tabs mode" role="group" aria-label="${tr('period')}" ${has()?'':'hidden'}><button data-w="day" aria-pressed="${mode==='day'}">${tr('day')}</button><button data-w="all" aria-pressed="${mode==='all'}">${tr('all')}</button></div></div><div id="tot">${tot()}</div>${undo()}<ul>${v.map(item).join('')}</ul>${v.length<l.length?`<button class="btn out wide" data-a="every">${tr('see',l.length)}</button>`:''}<p class="fn">${tr('tap')}</p></div>`};
+const det=()=>{const c=calc(),f=c.l.some(o=>o.r.currency!==ME),t=say(c),dk=cls(c.day);
+  return`${c.l.length?`<div class="sum ${f?'two':''}"><div><p class="total">${won(c.value)}</p><p class="chg"><span class="${dk}">${sg(c.day)}</span><span class="badge ${dk}">${pc(rate(c))}</span></p>${t?`<p class="m" style="margin-top:6px">${t}</p>`:''}</div>
+   ${f?`<div class="split"><div><span>${ic('up')}${tr('stock')}</span><b class="${cls(c.stock)}">${sg(c.stock)}</b></div><div><span>${ic('fx')}${tr('fx')}</span><b class="${cls(c.rate)}">${sg(c.rate)}</b></div></div>`:''}</div>`:''}<div class="body"><div class="tabs" role="tablist" aria-label="${tr('det')}">${PANES.map(([k,n])=>`<button role="tab" id="tb-${k}" data-p="${k}" aria-selected="${k===pane}" aria-controls="pane" tabindex="${k===pane?0:-1}">${n}</button>`).join('')}</div><div class="pane" id="pane" role="tabpanel" aria-labelledby="tb-${pane}">${pane==='earn'?earn():divs()}</div><p class="fn">${tr('at',when)}${SP}${tr(mode==='day'?'n1':'n2')}</p></div>`};
 function earn(){const now=Date.now()/1000,day=t=>{const d=new Date(t*1000);return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5},l=mine.map(x=>by[x.s]).filter(r=>r.earn&&day(r.earn)>=day(now)).sort((a,b)=>a.earn-b.earn);
   return l.length?`<ul>${l.map(r=>{const n=day(r.earn)-day(now),d=new Date(r.earn*1000);return`<li class="ev">${logo(r)}<span class="wn"><b>${esc(name(r))}</b><span>${d.toLocaleDateString(L,{month:'long',day:'numeric'})}</span></span><span class="badge">${n?n===1?tr('tmr'):tr('ind',n):tr('today')}</span></li>`}).join('')}</ul><p class="fn">${tr('en')}</p>`:`<p class="fn">${tr('e0')}</p>`}
 const MON=(i,k)=>new Date(2026,i,1).toLocaleDateString(L,{month:LANG==='zh'?'short':k}),pays=r=>r.dp?.[2];
@@ -40,44 +58,40 @@ function divs(){if(!mine.some(x=>x.q))return`<p class="fn">${tr('dq0')}</p>`;con
   return`<p class="av">${tr('av',won(T/12))}</p><p class="m">${tr('yr',won(T))}</p><div class="bars" role="group" aria-label="${tr('dg')}">${s.map((v,i)=>`<button data-m="${i}" aria-pressed="${i===sel}" aria-label="${MON(i,'long')} ${won(v)}"><i class="${v?'':'z'}" ${v?`style="height:${Math.max(6,v/mx*84)}px"`:''}></i>${MON(i,'short').slice(0,3)}</button>`).join('')}</div>
    <div class="mon"><b>${MON(sel,'long')} ${won(s[sel])}</b><ul>${m[sel].sort((a,b)=>b[1]-a[1]).map(([r,v])=>`<li><span>${esc(name(r))}</span><span>${won(v)}</span></li>`).join('')}</ul></div>${one.length?`<p class="fn">${tr('one',one.join(', '))}</p>`:''}${nn}<p class="fn">${tr('dn')}</p>`}
 const dd=d=>new Date(d+'T00:00').toLocaleDateString(L,{year:'numeric',month:KO?'long':'short',day:'numeric'});
-const PANES=['own','earn','div'].map(k=>[k,tr(k)]);
+const PANES=['earn','div'].map(k=>[k,tr(k)]);
 const lostn=()=>lost.length&&D?`<span style="display:block">${tr('lost',lost.length)}</span>`:'';
 const chip=r=>`<button class="pk" data-q="${esc(r.symbol)}">${logo(r)}${esc(name(r))}</button>`;
 // 오늘의 세 줄: 내 돈(또는 많이 움직인 주식) · 다가오는 실적 발표 · 가장 많이 오른 테마
 function lines(){const c=calc('day'),li=[],row=(k,i,b,m)=>li.push(`<li><button class="ln" data-l="${k}"><span class="li">${ic(i)}</span><span class="wn"><b>${b}</b><span>${m}</span></span>${ic('right')}</button></li>`),V=v=>`<em class="${cls(v)}">`;
-  if(c.l.length)row('own','up',z(c.day)?tr('l0'):tr(c.day>0?'lup':'ldn',`${V(c.day)}${won(c.day)}</em>`),say(c)||tr('ltot',won(c.value)));
-  else{const r=mine.map(x=>by[x.s]).sort((a,b)=>Math.abs(b.change_pct||0)-Math.abs(a.change_pct||0))[0],p=r.change_pct||0;row('own','up',Math.abs(p)<.005?tr('p0',esc(jo(name(r),'은','는'))):tr(p>0?'pup':'pdn',esc(jo(name(r),'이','가')),`${V(p)}${pc(Math.abs(p)).slice(1)}</em>`),tr('ps'))}
+  if(c.l.length)row('own','up',z(c.day)?tr('l0'):tr(c.day>0?'lup':'ldn',`${V(c.day)}${won(c.day)}</em>`),tr('ltot',won(c.value)));
+  else{const r=mine.map(x=>by[x.s]).sort((a,b)=>Math.abs(b.change_pct||0)-Math.abs(a.change_pct||0))[0],p=r.change_pct||0;row('own','up',Math.abs(p)<.005?tr('p0',esc(jo(name(r),'은','는'))):tr(p>0?'pup':'pdn',esc(jo(name(r),'이','가')),`${V(p)}${pc(Math.abs(p)).slice(1)}</em>`),tr('psh'))}
   const day=t=>{const d=new Date(t*1000);return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5},now=day(Date.now()/1000),near=l=>l.filter(r=>r.earn&&day(r.earn)>=now).sort((a,b)=>a.earn-b.earn)[0],m=near(mine.map(x=>by[x.s])),e=m||near(D.rows.slice(0,30));
   if(e){const n=day(e.earn)-now;row(m?'earn':'co:'+esc(e.symbol),'cal',tr(n?n===1?'er1':'ern':'er0',esc(name(e)),n),`${new Date(e.earn*1000).toLocaleDateString(L,{month:'long',day:'numeric'})} · ${tr('ers')}`)}
   const T=Object.keys(THEMES).map(k=>{const v=[...THEMES[k]].map(s=>by[s]?.change_pct).filter(Number.isFinite);return[k,v.reduce((a,b)=>a+b,0)/v.length]}).filter(x=>Number.isFinite(x[1])).sort((a,b)=>b[1]-a[1])[0];
   if(T&&Math.abs(T[1])>=.005){const n=t('th.t.'+T[0]);row('th:'+T[0],'bars',`${tr(T[1]<0?'tdn':'tup',jo(n,'이','가'))} <em class="${cls(T[1])}">${pc(T[1])}</em>`,tr('ts',n))}
   return`<ul class="lns">${li.join('')}</ul>`}
 function draw(){const v=$('#view');
-  if(!mine.length){v.innerHTML=`<div class="first"><h2>${tr('fh')}</h2><p class="m">${err?tr('err'):tr('fs')}${lostn()}</p><div class="pks">${D?POP.filter(s=>by[s]).map(s=>chip(by[s])).join(''):POP.map(()=>'<span class="pk sk"></span>').join('')}</div><button class="btn out wide" data-a="add" ${D?'':'disabled'}>${ic('search')}${tr('fb')}</button></div>`;return}
+  if(!mine.length){v.innerHTML=`<div class="first">${D?undo():''}<h2>${tr('fh')}</h2><p class="m">${err?tr('err'):tr('fs')}${lostn()}</p><div class="pks">${D?POP.filter(s=>by[s]).map(s=>chip(by[s])).join(''):POP.map(()=>'<span class="pk sk"></span>').join('')}</div><button class="btn out wide" data-a="add" ${D?'':'disabled'}>${ic('search')}${tr('fb')}</button></div>`;return}
   if(!D){v.innerHTML=`<div class="head"><div><h2>${tr('lh')}</h2>${err?`<p class="m">${tr('err')}</p>`:''}</div></div><div class="sum" ${err?'hidden':''} aria-hidden="true"><div class="sk" style="width:44%;height:34px"></div><div class="sk" style="width:60%"></div><div class="sk" style="height:62px"></div></div>`;return}
-  const c=calc(),all=mine.reduce((a,x)=>a+split(by[x.s],x.q,D.fx,ME).value,0),f=c.l.some(o=>o.r.currency!==ME),t=say(c),dk=cls(c.day),miss=mode==='all'?mine.filter(x=>x.q).length-c.l.length:0,has=mine.some(x=>x.q);
   const left=POP.filter(s=>by[s]&&!mine.some(x=>x.s===s));
-  v.innerHTML=`<div class="head"><div><h2>${tr('lh')}</h2></div><div class="acts">${c.before?`<button class="btn out icon" data-a="share" aria-label="${tr('shr')}">${ic('share')}</button>`:''}<button class="btn out" data-a="add">${ic('plus')}${tr('add')}</button></div></div>
-   ${lines()}${lost.length?`<p class="m s lo">${lostn()}</p>`:''}${mine.length<3&&left.length?`<div class="mo"><span class="m">${tr('lmo')}</span><div class="pks">${left.map(s=>chip(by[s])).join('')}</div></div>`:''}
-   ${more?`<div class="det">${has?`<div class="sum ${f?'two':''}"><div><p class="total">${won(all)}</p><div class="tabs mode" role="group" aria-label="${tr('period')}"><button data-w="day" aria-pressed="${mode==='day'}">${tr('day')}</button><button data-w="all" aria-pressed="${mode==='all'}">${tr('all')}</button></div>
-   ${c.l.length?`<p class="chg"><span class="${dk}">${sg(c.day)}</span><span class="badge ${dk}">${pc(rate(c))}</span></p>`:`<p class="m" style="margin-top:8px">${tr('nodate')}</p>`}${t?`<p class="m" style="margin-top:6px">${t}</p>`:''}${miss&&c.l.length?`<p class="m s" style="margin-top:4px">${tr('only',c.l.length)}</p>`:''}</div>
-   ${f?`<div class="split"><div><span>${ic('up')}${tr('stock')}</span><b class="${cls(c.stock)}">${sg(c.stock)}</b></div><div><span>${ic('fx')}${tr('fx')}</span><b class="${cls(c.rate)}">${sg(c.rate)}</b></div></div>`:''}</div>`:''}<div class="body"><div class="tabs" role="tablist" aria-label="${tr('det')}">${PANES.map(([k,n])=>`<button role="tab" id="tb-${k}" data-p="${k}" aria-selected="${k===pane}" aria-controls="pane" tabindex="${k===pane?0:-1}">${n}</button>`).join('')}</div><div class="pane" id="pane" role="tabpanel" aria-labelledby="tb-${pane}">${pane==='own'?own(c):pane==='earn'?earn():divs()}</div></div></div>`:''}
+  v.innerHTML=`<div class="head"><div><h2>${tr('lh')}</h2></div><div class="acts"><button class="btn out icon" data-a="share" aria-label="${tr('shr')}" ${calc().before?'':'hidden'}>${ic('share')}</button><button class="btn out" data-a="add">${ic('plus')}${tr('add')}</button></div></div>
+   ${lines()}${lost.length?`<p class="m s lo">${lostn()}</p>`:''}${list()}${mine.length<3&&left.length?`<div class="mo"><span class="m">${tr('lmo')}</span><div class="pks">${left.map(s=>chip(by[s])).join('')}</div></div>`:''}
+   ${more?`<div class="det" tabindex="-1">${det()}</div>`:''}
    <button class="more" data-a="more" aria-expanded="${more}">${more?tr('less'):tr('lopen')}${ic('down')}</button>`}
+// 쓰는 중에는 입력칸을 그대로 두고 숫자만 바꿔요 (다시 그리면 자판이 닫혀요)
+function live(){$('.lns').outerHTML=lines();$('li.on .row').innerHTML=rowIn(cur);$('#gain').innerHTML=res(cur);$('#tot').innerHTML=tot();$('.my .mode').hidden=!has();$('[data-a=share]').hidden=!calc().before;Q.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===cur.q));Q.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',$('#d').value===iso(-b.dataset.g)));Q.querySelectorAll('.my [data-w]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===mode));if($('.det'))$('.det').innerHTML=det()}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...mine,...lost]))}catch{}};
 
-const put=s=>{if(mine.some(x=>x.s===s))return openQty(s);mine.push({s,q:0});save();if($('#add').open)$('#add').close();draw()};
-// ---- 넣기·고치기 창 ----
-let cur=null;// {s,q,i} i가 있으면 고치기
+const open=x=>{cur=x;note='';ask++;draw();const e=$('li.on');if(e)e.scrollIntoView({block:'nearest'})};
+const put=s=>{gone=null;let x=mine.find(x=>x.s===s);if(!x){x={s,q:0};mine.push(x);save()}if($('#add').open)$('#add').close();open(x)};
+const setQ=v=>{cur.q=v>0?+Math.min(MAXQ,v).toFixed(8):0;save();live()};
+const drop=s=>{const i=mine.findIndex(x=>x.s===s);gone={x:mine[i],i};mine.splice(i,1);if(gone.x===cur)cur=null;if(!mine.some(x=>x.d))mode='day';sel=null;if(!mine.length)more=every=false;save();draw();$('[data-a=undo]').focus({preventScroll:true});clearTimeout(gt);gt=setTimeout(()=>{gone=null;$('.un')?.remove()},1e4)};
+// ---- 이름 찾는 창 ----
 const opt=r=>`<button class="opt" data-s="${esc(r.symbol)}">${logo(r)}<span class="wn"><b>${esc(name(r))}</b><span>${esc(code(r))}${r.coin?' · '+tr('coin'):''}</span></span></button>`;
 function find(){const q=$('#q').value.trim().toLowerCase(),z=q.replace(/\s/g,''),o=$('#opts');if(!z){$('#lab').textContent=tr('pop');o.innerHTML=POP.filter(s=>by[s]).map(s=>opt(by[s])).join('');return}
   const hit=r=>{const n=[name(r),r.name].map(x=>x.toLowerCase()),c=code(r).toLowerCase();return c===z||n.includes(q)?4:n.some(x=>x.replace(/ /g,'').startsWith(z))?3:c.startsWith(z)?2:r.key.includes(z)?1:0};
   const f=Object.values(by).map(r=>[hit(r),r]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]||b[1].cap_usd-a[1].cap_usd).slice(0,6);$('#lab').textContent=tr('hit');o.innerHTML=f.map(x=>opt(x[1])).join('')||`<p>${tr('none')}</p>`}
-function openFind(){cur=null;$('#addh').textContent=tr('addb');$('#addb').innerHTML=`<div class="in">${ic('search')}<input id="q" type="search" autocomplete="off" placeholder="${tr('ph')}" aria-label="${tr('ph')}"></div><p class="lab" id="lab"></p><div class="opts" id="opts"></div>`;$('#q').oninput=find;$('#q').onkeydown=e=>{if(e.key==='Enter')$('#opts .opt')?.click()};find();if(!$('#add').open)$('#add').showModal();$('#q').focus()}
-function openQty(s,i=-1){const r=by[s];if(i<0)i=mine.findIndex(x=>x.s===s);cur={s,i,q:r.coin?.1:10,...(i>=0?mine[i]:{})};$('#addh').textContent=tr(i>=0?'ed':r.coin?'qc':'qs');
-  $('#addb').innerHTML=`<div class="pick">${logo(r)}<span class="wn"><b>${esc(name(r))}</b><span>${esc(code(r))}</span></span><span class="num"><b id="wv"></b><span class="m">${tr('now')}</span></span></div><label for="n">${tr(r.coin?'lc':'ls')}</label><div class="qty"><button class="btn out" data-d="-1" aria-label="${tr('dec')}">${ic('minus')}</button><input id="n" type="number" inputmode="decimal" min="0" max="${MAXQ}" step="any" placeholder="0" value="${cur.q||''}"><button class="btn out" data-d="1" aria-label="${tr('inc')}">${ic('plus')}</button></div>
-   <label for="d">${tr('bd')} <span class="m">${tr('opt')}</span></label><div class="date"><input id="d" type="date" min="${iso(-5*365+7)}" max="${iso(0)}" value="${cur.d||''}"><button class="btn gh" data-a="clear" ${cur.d?'':'hidden'}>${tr('clr')}</button></div>
-   <div id="buy" ${cur.d?'':'hidden'}><label for="p">${tr(r.coin?'pc':'ps',esc(CN(r.currency)))}</label><input id="p" type="number" inputmode="decimal" min="0" step="any" value="${cur.p||''}"></div><p class="fn" id="bn" style="margin-top:6px" aria-live="polite">${cur.d?'':tr('b0')}</p><p class="res" id="gain" hidden></p><div class="foot">${i>=0?`<button class="btn out red" data-a="del">${tr('del')}</button>`:`<button class="btn out" data-a="back">${tr('back')}</button>`}<button class="btn pri" data-a="ok">${tr(i>=0?'save':'add')}</button></div>`;
-  $('#n').oninput=e=>{const v=+e.target.value;cur.q=v>0?Math.min(MAXQ,v):0;qv()};$('#n').onkeydown=e=>{if(e.key==='Enter'&&!$('[data-a=ok]').disabled)$('[data-a=ok]').click()};$('#d').onchange=e=>pickDay(e.target.value);$('#p').oninput=e=>{cur.p=+e.target.value>0?+e.target.value:0;qv()};qv();if(!$('#add').open)$('#add').showModal();$('#n').focus();$('#n').select()}
+function openFind(){$('#addh').textContent=tr('addb');$('#addb').innerHTML=`<div class="in">${ic('search')}<input id="q" type="search" autocomplete="off" placeholder="${tr('ph')}" aria-label="${tr('ph')}"></div><p class="lab" id="lab"></p><div class="opts" id="opts"></div>`;$('#q').oninput=find;$('#q').onkeydown=e=>{if(e.key==='Enter')$('#opts .opt')?.click()};find();if(!$('#add').open)$('#add').showModal();$('#q').focus()}
 const iso=n=>new Date(Date.now()+n*864e5-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10),CN=c=>!KO?c:({KRW:'원',USD:'달러',JPY:'엔',EUR:'유로',CNY:'위안',HKD:'홍콩달러',GBP:'파운드'}[c]||c);
 const chs={},ch=(s,rg)=>chs[s+rg]??=fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(!d.c?.length)throw 0;return d}).catch(e=>{delete chs[s+rg];throw e});
 // 산 날의 값과 환율. 1년 안쪽은 그날 값, 그 전은 그 주 값(서버가 주마다 하나씩만 줘요)
@@ -86,22 +100,25 @@ const near=d=>d>iso(-355),rng=d=>near(d)?'1y':'5y';
 async function rateOn(c,d){if(c===ME)return 1;const one=async k=>k==='USD'?1:onDay(await ch(k+'=X',rng(d)),d)?.c||0,[a,b]=await Promise.all([one(ME),one(c)]);return a&&b?a/b:0}
 // 언어를 바꿔 돈이 달라졌으면 산 날 환율을 새로 받아요
 async function reRate(){const l=mine.filter(x=>x.d&&x.c!==ME);if(!l.length)return;await Promise.all(l.map(async x=>{try{const w=await rateOn(by[x.s].currency,x.d);if(w)Object.assign(x,{w,c:ME})}catch{}}));save();draw()}
-async function pickDay(d){const me=cur,r=by[cur.s],n=$('#bn');if(!d||d<$('#d').min||d>$('#d').max){Object.assign(cur,{d:'',p:0,w:0});$('#buy').hidden=$('[data-a=clear]').hidden=true;n.textContent=d?tr('b5'):tr('b0');return qv()}
-  Object.assign(cur,{d,p:0,w:0,busy:1});$('[data-a=clear]').hidden=false;$('#buy').hidden=true;n.textContent=tr('bw');qv();
-  try{const[a,w]=await Promise.all([ch(r.symbol,rng(d)),rateOn(r.currency,d)]);if(cur!==me||me.d!==d||!$('#p'))return;const v=onDay(a,d);me.busy=0;
-    if(!v||!w){me.d='';me.w=0;n.textContent=tr('bn');return qv()}
-    me.p=+(v.c*(/^(GBp|ZAc|ILA)$/.test(a.cur)?.01:1)).toPrecision(6);me.w=w;me.c=ME;$('#p').value=me.p;$('#buy').hidden=false;const vd=new Date(v.t*1000).toISOString().slice(0,10);
-    n.textContent=(near(d)?vd===d?tr('f1'):tr('f2',dd(vd)):tr('f3'))+SP+tr('fx2');qv()
-  }catch{if(cur!==me||me.d!==d||!$('#bn'))return;me.busy=0;me.d='';n.textContent=tr('bf');qv()}}
-const qv=()=>{$('#wv').textContent=won(split(by[cur.s],cur.q,D.fx,ME).value);$('[data-a=ok]').disabled=!cur.q||!!cur.busy||!!(cur.d&&!cur.p);const g=cur.d&&since(by[cur.s],cur,D.fx,ME),e=$('#gain');e.hidden=!g||!cur.q;if(g)e.innerHTML=`<span>${tr('far')}</span><b class="${cls(g.day)}">${sg(g.day)} (${pc(rate(g))})</b>`};
-const ACT={add:openFind,back:openFind,more(){more=!more;draw();$('.more').focus({preventScroll:true})},
-  ok(){const o={s:cur.s,q:cur.q,...(cur.d&&cur.w?{d:cur.d,p:cur.p,w:cur.w,c:cur.c}:{})};if(cur.i>=0)mine[cur.i]=o;else mine.push(o);if(o.d)mode='all';save();$('#add').close();draw()},
-  clear(){$('#d').value='';pickDay('');$('#d').focus()},del(){mine.splice(cur.i,1);sel=null;if(!mine.length)more=false;save();$('#add').close();draw()},async share(){await pic();$('#shr').showModal()}};
-Q.addEventListener('click',e=>{const T=k=>e.target.closest(k);let b;if((b=T('[data-a]')))return ACT[b.dataset.a]();if((b=T('[data-s]')))return put(b.dataset.s);if((b=T('[data-q]')))return put(b.dataset.q);
-  if((b=T('[data-l]'))){const[k,x]=b.dataset.l.split(':');if(k==='th'){if(theme!==x)document.querySelector(`#ths [data-h="${x}"]`).click();const e=document.getElementById('q').parentElement;e.style.scrollMarginTop='72px';return e.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}if(k==='co')return openDetail(x);more=true;pane=k;draw();$('.det').scrollIntoView({block:'nearest'});$('#tb-'+k).focus({preventScroll:true});return}if((b=T('[data-e]')))return openQty(mine[b.dataset.e].s,+b.dataset.e);
-  if((b=T('[data-w]'))){mode=b.dataset.w;if(mode==='all'&&!mine.some(x=>x.w))more=true,pane='own';draw();$(`[data-w=${mode}]`).focus({preventScroll:true});return}if((b=T('[data-p]'))){pane=b.dataset.p;draw();$('#tb-'+pane).focus({preventScroll:true});return}if((b=T('[data-m]'))){sel=+b.dataset.m;draw();$(`[data-m="${sel}"]`).focus({preventScroll:true});return}
-  if((b=T('[data-d]'))){cur.q=+Math.min(MAXQ,Math.max(0,cur.q+b.dataset.d*(by[cur.s].coin?.1:1))).toFixed(8);$('#n').value=cur.q;return qv()}if(T('[data-x]')||e.target.tagName==='DIALOG')e.target.closest('dialog').close()});
-Q.addEventListener('keydown',e=>{if(!e.target.closest('[role=tab]')||!/^Arrow(Left|Right)$/.test(e.key))return;const i=PANES.findIndex(p=>p[0]===pane);pane=PANES[(i+(e.key==='ArrowRight'?1:2))%3][0];draw();$('#tb-'+pane).focus()});
+async function pickDay(d){const x=cur,r=by[x.s],k=++ask,say=s=>{note=s;if($('#bn'))$('#bn').textContent=s},off=()=>{for(const k of['d','p','w','c'])delete x[k];save()},show=()=>{if(cur!==x)return;$('#p').value=x.p||'';$('#buy').hidden=$('[data-a=clear]').hidden=!x.d;live()};
+  off();if(!d||d<$('#d').min||d>$('#d').max){say(d?tr('b5'):tr('b0'));return show()}
+  say(tr('bw'));show();
+  try{const[a,w]=await Promise.all([ch(r.symbol,rng(d)),rateOn(r.currency,d)]);if(k!==ask||cur!==x)return;const v=onDay(a,d);if(!v||!w)return say(tr('bn'));
+    Object.assign(x,{d,p:+(v.c*(/^(GBp|ZAc|ILA)$/.test(a.cur)?.01:1)).toPrecision(6),w,c:ME});mode='all';save();const vd=new Date(v.t*1000).toISOString().slice(0,10);
+    say((near(d)?vd===d?tr('f1'):tr('f2',dd(vd)):tr('f3'))+SP+tr('fx2'));show()
+  }catch{if(k===ask&&cur===x)say(tr('bf'))}}
+const ACT={add:openFind,more(){more=!more;draw();$('.more').focus({preventScroll:true})},every(){every=true;draw()},done(){const s=cur.s;open(null);$(`[data-e="${s}"]`)?.focus({preventScroll:true})},
+  undo(){clearTimeout(gt);const{x,i}=gone;gone=null;if(!mine.some(y=>y.s===x.s))mine.splice(i,0,x);save();draw();$(`[data-e="${x.s}"]`)?.focus({preventScroll:true})},
+  clear(){$('#d').value='';pickDay('')},async share(){await pic();$('#shr').showModal()}};
+Q.addEventListener('input',e=>{const v=+e.target.value;if(e.target.id==='n')setQ(v);if(e.target.id==='p'){cur.p=v>0?v:0;save();live()}});
+Q.addEventListener('change',e=>{if(e.target.id==='d')pickDay(e.target.value)});
+Q.addEventListener('click',e=>{const T=k=>e.target.closest(k);let b;if((b=T('[data-a]')))return ACT[b.dataset.a]();if((b=T('[data-s]')))return put(b.dataset.s);if((b=T('[data-q]')))return put(b.dataset.q);if((b=T('[data-r]')))return drop(b.dataset.r);
+  if((b=T('[data-l]'))){const[k,x]=b.dataset.l.split(':');if(k==='th'){if(theme!==x)document.querySelector(`#ths [data-h="${x}"]`).click();const e=document.getElementById('q').parentElement;e.style.scrollMarginTop='72px';return e.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}if(k==='co')return openDetail(x);if(k==='own'&&!has())return open(mine.at(-1));more=true;if(k==='earn')pane=k;draw();$('.det').scrollIntoView({block:'nearest'});$('.det').focus({preventScroll:true});return}
+  if((b=T('[data-e]'))){const s=b.dataset.e;open(cur?.s===s?null:mine.find(x=>x.s===s));$(`[data-e="${s}"]`).focus({preventScroll:true});return}
+  if((b=T('[data-w]'))){mode=b.dataset.w;draw();$(`[data-w=${mode}]`).focus({preventScroll:true});return}if((b=T('[data-p]'))){pane=b.dataset.p;draw();$('#tb-'+pane).focus({preventScroll:true});return}if((b=T('[data-m]'))){sel=+b.dataset.m;draw();$(`[data-m="${sel}"]`).focus({preventScroll:true});return}
+  if((b=T('[data-n]'))){$('#n').value=b.dataset.n;return setQ(+b.dataset.n)}if((b=T('[data-d]'))){setQ(cur.q+b.dataset.d*(by[cur.s].coin?.1:1));$('#n').value=cur.q||'';return}if((b=T('[data-g]'))){const d=iso(-b.dataset.g);$('#d').value=d;return pickDay(d)}
+  if(T('[data-x]')||e.target.tagName==='DIALOG')e.target.closest('dialog').close()});
+Q.addEventListener('keydown',e=>{if(!e.target.closest('[role=tab]')||!/^Arrow(Left|Right)$/.test(e.key))return;const i=PANES.findIndex(p=>p[0]===pane);pane=PANES[(i+1)%2][0];draw();$('#tb-'+pane).focus()});
 
 // ---- 공유 그림 ----
 async function pict(show){await document.fonts.load('700 60px "Pretendard Variable"',tr('h')).catch(()=>{});const c=calc(),p=rate(c),W=1080,v=document.createElement('canvas');v.width=W;const l=[...c.l].filter(o=>o.before).sort((a,b)=>rate(b)-rate(a)).slice(0,3),H=v.height=800+l.length*132;const x=v.getContext('2d'),F=(w,s)=>x.font=`${w} ${s}px "Pretendard Variable",Pretendard,sans-serif`;
@@ -114,10 +131,10 @@ let blob;const pic=async()=>{blob=await pict($('#amt').checked);URL.revokeObject
 $('#send').onclick=async()=>{const f=new File([blob],KO?'내주식성적표.png':'my-stocks.png',{type:'image/png'});if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]})}catch{}return}const a=document.createElement('a');a.href=$('#pic').src;a.download=f.name;a.click()};
 
 // app.js가 자료를 받을 때마다 불러요. 환율이 없는 작은 예비 자료면 계산할 수 없어요
-window.mineSet=d=>{if($('#add').open)return;// 고치는 중에 순서가 바뀌면 엉뚱한 주식이 바뀌어요. 다음 갱신 때 받아요
+window.mineSet=d=>{if($('#add').open)return;
   if(!d?.fx?.[ME]||!d.fx.KRW){if(!D){err=true;draw()}return}
   const b={};for(const r of [...(d.crypto||[]).map(r=>({...r,coin:1,currency:'USD'})),...(d.etf||[]).map(r=>({...r,etf:1,currency:'USD'})),...d.rows])if(d.fx[r.currency]&&r.price){r.key=(name(r)+r.name+code(r)).toLowerCase().replace(/ /g,'');b[r.symbol]=r}
-  by=b;D=d;err=false;const n=mine.length,all=[...mine,...lost];mine=all.filter(x=>by[x.s]);lost=all.filter(x=>!by[x.s]);reRate()
+  by=b;D=d;err=false;const n=mine.length,all=[...mine,...lost];mine=all.filter(x=>by[x.s]);lost=all.filter(x=>!by[x.s]);if(!mine.includes(cur))cur=null;if(gone&&!by[gone.x.s])gone=null;reRate()
   when=new Date(d.updated.replace(' UTC','Z').replace(' ','T')).toLocaleString(L,{month:'long',day:'numeric',hour:'numeric',minute:'2-digit'});if(mine.length!==n||!$('#view').contains(Q.activeElement))draw()};
 draw();
 })();
