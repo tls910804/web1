@@ -4,13 +4,15 @@ import { tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { Expr } from '../components/Rows';
+import { CardChapterSheet } from '../components/CardChapterSheet';
 import { fitCard, TipBox } from '../components/TipBox';
 import { CARDS } from '../data';
 import { SpeedSeg } from '../components/SpeedSeg';
 import { WordChips } from '../components/WordChips';
 import { romanOf } from '../lib/romanCard';
 import { cardsStatus } from '../lib/cards';
-import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
+import { cardChapters, resumeCard, seenIds } from '../lib/course';
+import { allCats, countFeed, feedCards, feedLang, allCards, tabList, videoCards } from '../lib/feed';
 import { PARAS } from '../data/paragraph';
 import { countParas } from '../lib/paraOrder';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
@@ -81,9 +83,8 @@ export function VideoBlock({ video, active, onSpoken }: { video: NonNullable<Car
   return <div className={video.full ? 'vfull' : 'vid'} style={video.ratio ? { '--ar': video.ratio } as React.CSSProperties : undefined}><div ref={ref} /></div>;
 }
 
-// 지난번에 보던 문장 (앱을 새로 열었을 때 한 번만 써요)
-const FEED_AT = 'feed-at';
-let resumeId = (() => { try { return localStorage.getItem(FEED_AT) || ''; } catch { return ''; } })();
+// 지금 펼쳐 둔 목록 (언어·난이도·탭·주제). 바뀌면 이어서 볼 문장으로 가고, 그대로면 다른 탭에 다녀와도 자리를 지켜요
+let listAt = '';
 // 이번에 틀린 퀴즈의 문장 id. 다른 탭에 다녀와도 카드 순서가 그대로이게 화면 밖에 둬요
 let missedIds: string[] = [];
 
@@ -105,17 +106,17 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const spokenOf = (c: Card) => (spoken?.id === c.id ? spoken.i : undefined);
   const onSpoken = (c: Card) => (i: number | undefined) => setSpoken(i === undefined ? undefined : { id: c.id, i });
 
-  const catList = useMemo(() => allCats(state), [state]);
+  const lang = feedLang(state);
+  // 카드를 넘길 때마다 state가 바뀌어서(본 문장 기록), 목록은 이 값들이 바뀔 때만 다시 만들어요
+  const listDeps = [lang, state.learn, state.custom, state.known, state.level, CARDS.length];
+  /* eslint-disable react-hooks/exhaustive-deps */
+  const catList = useMemo(() => allCats(state), listDeps);
   const activeCats = useMemo(() => cats.filter((c) => catList.includes(c)), [cats, catList]);
-  const tabs = useMemo(() => tabList(state), [state]);
+  const tabs = useMemo(() => tabList(state), listDeps);
   const activeTab = tabs.includes(tab) ? tab : '';
-  const textCards = useMemo(() => {
-    const l = feedCards(state, activeCats, activeTab);
-    if (!import.meta.env.DEV) return l;
-    // 로컬에서만: 단어 뜻 샘플 카드(en160)를 맨 앞에 (배포한 앱에는 안 나와요)
-    const first = CARDS.filter((c) => c.id === 'en160');
-    return [...first, ...l.filter((c) => c.id !== 'en160')];
-  }, [state, activeCats, activeTab]);
+  const textCards = useMemo(() => feedCards(state, activeCats, activeTab), [...listDeps, activeCats, activeTab]);
+  const chs = useMemo(() => cardChapters(CARDS, lang), [lang, CARDS.length]);
+  /* eslint-enable react-hooks/exhaustive-deps */
   const [missed, setMissed] = useState(missedIds);
   const items = useMemo(() => withQuizzes(textCards, missed), [textCards, missed]); // 5장마다 퀴즈 카드, 틀리면 3장 뒤에 한 번 더
   const vidCards = useMemo(() => videoCards(state), [state]);
@@ -136,33 +137,56 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     navigator.vibrate?.(ok ? 8 : [10, 40, 10]);
     // 퀴즈를 3개 연속 맞히면 한 단계 어려운 문장을 딱 한 번 권해요 (안 누르면 다시 안 물어요)
     runOk.current = ok ? runOk.current + 1 : 0;
-    const up = state.level === '초급' ? '중급' : state.level === '중급' ? '고급' : '';
-    if (runOk.current >= 3 && up && !state.levelAsked) {
+    const up = LEVELS[LEVELS.indexOf(state.level) + 1] ?? '';
+    if (runOk.current >= 3 && up && state.level !== '전체' && !state.levelAsked) {
       set({ levelAsked: true });
       setTimeout(() => toast(tt('{n}개 연속 정답이에요! {lv} 문장도 볼까요?', { n: runOk.current, lv: tt(up) }), tt('{lv} 보기', { lv: tt(up) }),
-        () => { resumeId = ''; set({ level: up, levelPicked: true }); setIndex(0); }), 600);
+        () => set({ level: up, levelPicked: true })), 600);
     }
   };
 
   // 목록이 바뀌면 현재 위치로 다시 스크롤한다
   const listKey = useMemo(() => cards.map((c) => c.id).join(), [cards]);
   const lo = Math.max(0, index - 3), hi = Math.min(cards.length, index + 4);
+  const loading = cardsStatus([lang]) === 'load';
+  const filterKey = [lang, state.level, activeTab, ...activeCats].join('|');
+  const [jump, setJump] = useState(0); // 챕터를 고를 때마다 1씩
+  const goId = useRef(''); // 옮겨 가는 중인 문장. 도착하기 전에 잠깐 그려진 카드는 본 것으로 치지 않아요
   useLayoutEffect(() => {
     const el = listRef.current;
     let at = Math.min(index, Math.max(cards.length - 1, 0));
-    const back = onlyVideo || !resumeId ? -1 : cards.findIndex((c) => c.id === resumeId);
-    if (back > 0 && back < cards.length - 1) setIndex(at = back); // 끝까지 다 봤으면 처음부터
+    if (!onlyVideo && !loading && cards.length && listAt !== filterKey) {
+      listAt = filterKey;
+      goId.current = resumeCard(textCards, state.feedAt, seenIds(state));
+      setIndex(at = Math.max(0, cards.findIndex((c) => c.id === goId.current)));
+    }
     if (el) el.scrollTop = at * el.clientHeight;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [listKey]);
-
-  // 보던 문장을 기억해요 (퀴즈 카드는 빼고)
-  useEffect(() => {
-    if (onlyVideo || !cur || cur.quiz) return;
-    if (cur.id === resumeId) resumeId = '';
-    try { localStorage.setItem(FEED_AT, cur.id); } catch { /* 못 적으면 다음에 처음부터 */ }
+  }, [listKey, filterKey, loading, jump]);
+  // 멀리 옮길 때는 그 자리 카드가 그려진 뒤에 한 번 더 맞춰요: 멈출 카드가 없으면 스크롤이 몇 장 어긋난 곳에 멈춰요
+  useLayoutEffect(() => {
+    const el = listRef.current;
+    if (el && goId.current && goId.current === curId) el.scrollTop = index * el.clientHeight;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [curId]);
+  }, [index, jump]);
+
+  // 보던 문장과 본 문장을 기억해요 (퀴즈 카드는 빼고)
+  useEffect(() => {
+    if (onlyVideo || loading || !cur || cur.quiz || (goId.current && goId.current !== cur.id)) return;
+    goId.current = '';
+    set((s) => ({ feedAt: cur.id, seen: s.seen.includes(cur.id) ? s.seen : [...s.seen, cur.id] }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [curId, loading, jump]);
+
+  // 챕터에서 고른 문장으로. 필터 때문에 목록에 없으면 필터를 풀어요
+  const openCard = (id: string) => {
+    if (!feedCards({ ...state, feedAt: id }, activeCats, activeTab).some((c) => c.id === id)) { set({ level: '전체' }); setTab(''); setCats([]); }
+    listAt = '';
+    set({ feedAt: id });
+    setJump((n) => n + 1);
+  };
+  const nowId = cur?.quiz?.id ?? curId ?? '';
+  const chAt = chs.findIndex((c) => c.list.some((x) => x.id === nowId));
 
   // 자동재생: 카드가 바뀌거나 자동재생을 켜면 발음을 들려준다
   useEffect(() => {
@@ -187,7 +211,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     const el = listRef.current;
     if (!el || !el.clientHeight) return;
     const i = Math.round(el.scrollTop / el.clientHeight);
-    if (i !== atRef.current) { if (!onlyVideo) resumeId = ''; setIndex(i); }
+    if (i !== atRef.current) { goId.current = ''; setIndex(i); }
   };
   const onScroll = () => {
     const el = listRef.current;
@@ -255,6 +279,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     toast(v === 1 ? tt('보통 속도로 들려줘요') : tt('{name}({v}×) 들려줘요', { name, v }));
   };
   const openFilter = () => setMenu(true);
+  const filtered = !!activeTab || state.level !== '전체' || activeCats.length > 0;
 
   const hasCards = allCards(state).length > 0;
   const startStudy = (from: number) => {
@@ -318,7 +343,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
           <article className={`card${c.id === curId ? ' cur' : ''}`} key={c.id}>
             <div className={`card-body${c.video ? ' has-vid' : ''}${hid(c) ? ' tr-off' : ''}`} onClick={(e) => { if (hid(c) && (e.target as Element).closest('.tr-cover,.expr,.tip')) reveal(c.id); }}>
               {!onlyVideo && <div className="band">
-                <span className="band-l"><b className="band-lang">{LANG_ABBR[c.lang] || c.lang.toUpperCase()}</b><em>{EMOJI[c.cat] || '💬'} {tt(c.cat)}</em>{state.level === '전체' && <small className="band-lv">· {tt(levelOf(c))}</small>}</span>
+                <span className="band-l"><b className="band-lang">{LANG_ABBR[c.lang] || c.lang.toUpperCase()}</b><em>{EMOJI[c.cat] || '💬'} {tt(c.cat)}</em>{(state.level === '전체' || state.level === '초급') && <small className="band-lv">· {tt(levelOf(c))}</small>}</span>
               </div>}
               {c.video && <VideoBlock video={c.video} active={c.id === curId} onSpoken={onSpoken(c)} />}
               {onlyVideo && <div className="sh-meta"><span>{tt(c.cat)} · {langName(c.lang)}</span><span>{i + 1} / {cards.length}</span></div>}
@@ -347,14 +372,18 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
       {!onlyVideo && <div className="feed-top">
         <div className="ft-row">
           {modeSw}
-          <button className={`ft-btn${menu ? ' open' : ''}`} aria-expanded={menu} onClick={() => setMenu(!menu)}>
-            {EMOJI[activeTab || '전체']} {tt(activeTab || '전체')}{state.level !== '전체' && ` · ${tt(state.level)}`}{activeCats.length > 0 && ` +${activeCats.length}`}<Icon name="chev" />
-          </button>
+          {chs.length > 0 && (
+            <button className="ft-btn ft-ch" aria-haspopup="dialog" onClick={() => { setMenu(false); openSheet(<CardChapterSheet lang={lang} now={nowId} onPick={openCard} />); }}>
+              {chAt < 0 ? tt('챕터') : <>{tt('챕터 {n}', { n: chAt + 1 })}<small>{chs[chAt].list.findIndex((x) => x.id === nowId) + 1}/{chs[chAt].list.length}</small></>}<Icon name="chev" />
+            </button>
+          )}
+          <button className={`ft-set ft-fil${filtered ? ' on' : ''}`} aria-expanded={menu} onClick={() => setMenu(!menu)}
+            aria-label={[tt('필터'), tt(activeTab || '전체'), ...(state.level !== '전체' ? [tt(state.level)] : []), ...activeCats.map((c) => tt(c))].join(' · ')}><Icon name="filter" /></button>
           <button className="ft-set" aria-label={tt('카드 설정')} onClick={() => openSheet(<AutoSheet />)}><Icon name="gear" /></button>
         </div>
       </div>}
       {menu && <FilterMenu tabs={tabs} tab={activeTab} cats={activeCats} onClose={() => setMenu(false)}
-        onApply={(level, t, picked) => { resumeId = ''; set({ level, levelPicked: true }); setTab(t); setCats(picked); setIndex(0); setMenu(false); }} />}
+        onApply={(level, t, picked) => { set({ level, levelPicked: true }); setTab(t); setCats(picked); setMenu(false); }} />}
 
       {guide && (
         <Dim className="feed-guide" onClick={closeGuide}>
@@ -460,7 +489,7 @@ function QuizCard({ item, picked, native, onPick }: { item: Item; picked?: strin
 // 카드 헤더 언어 표시 (국기는 작게 그리면 알아보기 어려워서 글자로)
 export const LANG_ABBR: Record<string, string> = { en: 'EN', ko: 'KO', ja: 'JP', zh: 'CN', es: 'ES', id: 'ID' };
 const EMOJI: Record<string, string> = { 전체: '🌐', 일상: '🏠', 슬랭: '😎', '일·업무': '💼', 여행: '✈️', 연애: '💕', '드라마·영화': '🎬', 감정: '💛', '카페·식당': '☕', 회사: '🏢', 병원: '🏥', 쇼핑: '🛍️', 약속: '📅', 연락: '📞', 집: '🛋️', 학교: '🎒', '내 문장': '✏️' };
-const LV_HINT: Record<string, string> = { 전체: '모든 난이도', 초급: '짧고 자주 쓰는 말', 중급: '관용 표현', 고급: '긴 문장과 뉘앙스' };
+const LV_HINT: Record<string, string> = { 전체: '모든 난이도', 입문: '인사와 아주 짧은 말', 초급: '짧고 자주 쓰는 말', 중급: '관용 표현', 고급: '긴 문장과 뉘앙스' };
 
 /** 둘러보기 필터: 위 버튼 바로 아래로 펼친다. 난이도 한 개 · 상황 한 개 · 세부 주제 여러 개 */
 function FilterMenu({ tabs, tab, cats, onApply, onClose }: { tabs: string[]; tab: string; cats: string[]; onApply: (level: string, tab: string, cats: string[]) => void; onClose: () => void }) {
@@ -485,7 +514,7 @@ function FilterMenu({ tabs, tab, cats, onApply, onClose }: { tabs: string[]; tab
         <div className="fm-seg">
           {LEVELS.map((l, i) => (
             <button key={l} className={lv === l ? 'on' : ''} aria-pressed={lv === l} onClick={() => setLv(l)}>
-              {tt(l)}<span className="fm-bars" aria-hidden>{[1, 2, 3].map((k) => <i key={k} className={k <= i ? 'f' : ''} />)}</span>
+              {tt(l)}<span className="fm-bars" aria-hidden>{[1, 2, 3, 4].map((k) => <i key={k} className={k <= i ? 'f' : ''} />)}</span>
             </button>
           ))}
         </div>

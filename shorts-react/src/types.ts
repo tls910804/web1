@@ -15,7 +15,9 @@ export interface Card {
   trKey?: Record<string, string>;
   /** 빈칸에 써도 '좋은 표현'으로 받아 주는 다른 답 (예: over the moon → thrilled) */
   alt?: string[];
-  /** 초급(A1~A2 흔한 말) · 중급(B1~B2 관용 표현) · 고급(C1 긴 문장·뉘앙스). 없으면 길이로 추정 */
+  /** 배우는 차례. 언어마다 0부터, 쉬운 것부터 (tools/sentences/order.py). 직접 추가한 문장에는 없어요 */
+  o?: number;
+  /** 입문(인사·한마디) · 초급(A1~A2 흔한 말) · 중급(B1~B2 관용 표현) · 고급(C1 긴 문장·뉘앙스). 없으면 길이로 추정 */
   level?: string;
   /** 유튜브 영상 카드: 이 구간(초)을 카드 위에서 재생한다 */
   /** full: 카드 전체를 영상으로 채우고 자막을 위에 겹친다, ratio: 영상 가로/세로 비율 */
@@ -96,6 +98,9 @@ export interface AppState {
   /** 마지막에 본 문단과 다 들은 문단들 (lib/paraOrder.ts paraKey) */
   paraAt: string;
   paraDone: string[];
+  /** 둘러보기에서 마지막에 본 문장과 지금까지 본 문장들 (카드 id, lib/course.ts) */
+  feedAt: string;
+  seen: string[];
   /** 카드별 퀴즈·공부 결과 (lib/quiz.ts) */
   quiz: Record<string, { ok: number; no: number; t: number; last: 0 | 1 }>;
 }

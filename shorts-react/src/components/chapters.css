@@ -1,0 +1,33 @@
+/* 챕터 버튼과 목록 시트. shortcut: 문단 브랜치 styles.css 끝의 .pch-* 와 같은 내용이라, 합친 뒤에는 한쪽만 남겨요 */
+.ft-ch{flex:none;margin-left:auto}
+.ft-ch small{font-size:12px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.pch-note{margin:-8px 0 0;font-size:14px;color:var(--sub)}
+.pch-langs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:none}
+.pch-langs button{flex:none;height:36px;padding:0 14px;border:0;border-radius:999px;background:var(--soft);font-size:14px;font-weight:600;color:var(--sub)}
+.pch-langs .on{background:var(--blue-soft);color:var(--blue-2)}
+.sheet:has(.pch-list){height:80%;overflow:hidden;padding-bottom:0}
+.pch-list{position:relative;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;margin:0 -8px;padding:0 0 var(--cta-b);list-style:none}
+.pch-list::-webkit-scrollbar{display:none}
+.pch-list h4{margin:14px 8px 6px;font-size:14px;font-weight:700;color:var(--ink)}
+.pch-list li:first-child h4{margin-top:0}
+.pch-list button{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px;border:0;border-radius:14px;background:none;text-align:left;transition:background-color 160ms ease}
+.pch-list button:active{background:var(--soft)}
+.pch-list button.on{background:var(--blue-4)}
+.pch-list i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--soft);font:600 14px var(--f-latin);color:var(--sub);font-variant-numeric:tabular-nums}
+.pch-list .on i{background:var(--blue);color:#fff}
+.pch-list i.fin{background:var(--good-soft);color:var(--good-ink)}
+.pch-list i .i{width:18px;height:18px;stroke:currentColor;stroke-width:2.4}
+.pch-list span{flex:1;min-width:0}
+.pch-list b{display:block;font-size:15px;font-weight:600;color:var(--ink)}
+.pch-list small{display:block;margin-top:1px;overflow:hidden;font-size:13px;color:var(--muted);text-overflow:ellipsis;white-space:nowrap}
+.pch-list em{flex:none;font:500 13px var(--f-ui);color:var(--muted);font-variant-numeric:tabular-nums}
+.ft-fil.on{background:var(--blue-soft);border-color:transparent;color:var(--blue-2)}
+/* 글자가 긴 언어(Capítulo 101 등)는 좁은 폰에서 탭 아이콘과 몇 번째인지를 빼서 한 줄에 */
+@media (max-width:430px){
+  .feed-top .ft-row:has(.ft-ch){gap:7px}
+  html:not(:lang(ko),:lang(ja),:lang(zh)) .feed-top .mode-tabs .i{display:none}
+}
+@media (max-width:380px){html:not(:lang(ko),:lang(ja),:lang(zh)) .ft-ch small{display:none}}
+/* 난이도가 다섯 칸이 돼서, 글자가 긴 언어는 작게 · 두 줄이 돼도 막대는 아래에 나란히 */
+.fm-seg button{min-width:0;justify-content:space-between}
+@media (max-width:430px){html:not(:lang(ko),:lang(ja),:lang(zh)) .fm-seg button{font-size:12px;letter-spacing:-.02em}}

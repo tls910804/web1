@@ -5,7 +5,7 @@ export const STORE_KEY = 'sentence-shorts-v1';
 export const CONTACT = 'langshorts.official@gmail.com';
 export const DAY = 24 * 60 * 60 * 1000;
 export const NO_SPACE: Record<string, boolean> = { ja: true, zh: true };
-export const LEVELS = ['전체', '초급', '중급', '고급'];
+export const LEVELS = ['전체', '입문', '초급', '중급', '고급'];
 
 // 복습 방식별 간격(일). 단계가 오를수록 다음 간격을 쓴다.
 export const MODES: Record<ModeKey, { name: string; days: number[] }> = {

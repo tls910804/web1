@@ -81,7 +81,7 @@ export function Sub() {
   let body = null;
   if (sub === 'langs') {
     const n = state.learn.length;
-    body = <><Header title={tt('언어')} /><p className="desc">{tt('{n}개 언어 · 카드 {c}장이 섞여서 나와요', { n, c: allCards(state).length })}</p><LangPickers /></>;
+    body = <><Header title={tt('언어')} /><p className="desc">{tt('{n}개 언어 · 문장 {c}개를 배울 수 있어요', { n, c: allCards(state).length })}</p><LangPickers /></>;
   }
   if (sub === 'learn') {
     body = (

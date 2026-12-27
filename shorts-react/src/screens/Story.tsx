@@ -3,7 +3,7 @@ import { tt } from '../i18n';
 import { Icon } from '../components/Icon';
 import { Code } from './Settings';
 import { STORIES } from '../data';
-import { LEVELS } from '../constants';
+import { LEVELS as ALL_LEVELS } from '../constants';
 import { stopAudio } from '../lib/audio';
 import { speechOk } from '../lib/speech';
 import { langTag, sentence, trOf } from '../lib/text';
@@ -15,6 +15,8 @@ import { useUi } from '../ui';
 const hush = () => { stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
 // shortcut: 끝나는 순간을 모르는 음성(브라우저 음성)도 있어서 글자 수로 길이를 어림한다. 문단 음성 파일이 생기면 onended로 바꾸기
 const guessMs = (text: string, slow: boolean) => Math.max(1600, text.length * (slow ? 95 : 72) + 700);
+
+const LEVELS = ALL_LEVELS.filter((l) => l !== '입문'); // 이야기에는 입문이 없어요
 
 /** 이야기: 짧은 대화를 한 번에 듣고, 문장마다 뜻을 보고 저장한다 */
 export function StoryScreen() {

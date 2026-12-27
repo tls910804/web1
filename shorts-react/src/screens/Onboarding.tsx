@@ -95,7 +95,7 @@ export function Onboarding() {
           <>
             <div className="ob-top"><Dots at={1} /><button className="ob-natpill" onClick={() => setStep(1)}>{tt('뜻은')} <b>{tt(lang(state.native).ko)}</b><Icon name="chev" /></button></div>
             <h2 className="title ob-q">{tt('어떤 언어를')}<br />{tt('배울까요?')}</h2>
-            <p className="desc">{tt('여러 개 골라도 돼요. 고른 언어 문장이 섞여서 나와요.')}</p>
+            <p className="desc">{tt('여러 개 골라도 돼요. 둘러보기의 챕터 버튼에서 언어를 바꿔 볼 수 있어요.')}</p>
             <div className="lg-grid ob-grid">
               {SHOWN_LANGS.filter((l) => l.code !== state.native).map((l) => {
                 const on = state.learn.includes(l.code);

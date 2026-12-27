@@ -1,7 +1,7 @@
 // 정답 확인·필터 개수 자체 점검. 실행: npm run test
 import assert from 'node:assert/strict';
 import { diff, findMiss, norm, blankOf, exKind, alike, altOf } from '../screens/Exercise';
-import { countFeed, tabOf, TABS, timed, videoCards } from './feed';
+import { countFeed, feedCards, feedLang, tabOf, TABS, timed, videoCards } from './feed';
 import { GRAD_AT, interval, rateResult, streakInfo, wrongNote } from './srs';
 import { normalize } from '../store';
 import { dayKey } from './text';
@@ -44,14 +44,20 @@ assert.equal(exKind(item('s', 4)), 'dictation');
 assert.equal(exKind(item('s', 1)), 'type');
 
 // 필터 개수: 전체 = 상황 탭별 합, 이미 아는 문장은 빠져요
-const s = { learn: ['en'], custom: [], known: [], level: '전체' } as unknown as AppState;
+const s = { learn: ['en'], custom: [], known: [], level: '전체', feedAt: '' } as unknown as AppState;
 const all = countFeed(s, '전체', []);
 assert.equal(all, CARDS.filter((c) => c.lang === 'en').length);
 assert.equal(TABS.reduce((n, t) => n + countFeed(s, '전체', [], t), 0), all);
 assert.equal(countFeed({ ...s, known: ['en1'] } as AppState, '전체', []), all - 1);
 assert.ok(TABS.includes(tabOf(en)));
 const lv = ['초급', '중급', '고급'].reduce((n, l) => n + countFeed(s, l, []), 0);
-assert.equal(lv, all, '난이도별 합도 전체와 같아야 해요');
+assert.equal(lv, all, '난이도별 합도 전체와 같아야 해요 (초급에 입문이 들어 있어요)');
+assert.ok(countFeed(s, '입문', []) > 0 && countFeed(s, '초급', []) > countFeed(s, '입문', []));
+// 여러 언어를 배워도 한 번에 한 언어만: 마지막에 본 문장의 언어
+const two = { ...s, learn: ['en', 'ja'] } as AppState;
+assert.ok(feedCards(two, []).every((c) => c.lang === 'en') && feedCards(two, [])[0].o === 0);
+assert.ok(feedCards({ ...two, feedAt: 'ja5' } as AppState, []).every((c) => c.lang === 'ja'));
+assert.equal(feedLang({ ...s, feedAt: 'ja5' } as AppState), 'en'); // 더는 안 배우는 언어
 
 // 오답 노트: 약점은 GRAD_AT번 연속 맞혀야 졸업, 틀리면 처음부터
 const w = { ...item('s', 0), lapses: 2 } as SavedItem;
