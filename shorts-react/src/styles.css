@@ -174,7 +174,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .dialog{position:absolute;left:24px;right:24px;top:50%;transform:translateY(-50%);background:var(--card);border-radius:24px;padding:22px 20px 20px;z-index:11;box-shadow:0 16px 48px rgba(26,31,51,.16);animation:pop .18s ease-out}
 @keyframes pop{from{opacity:0;transform:translateY(-46%)}to{opacity:1;transform:translateY(-50%)}}
 .dialog h3{margin:0 0 8px;font-size:19px}
-.dialog p{margin:0 0 18px;font-size:14px;line-height:1.55;color:var(--muted)}
+.dialog p{margin:0 0 18px;white-space:pre-line;font-size:14px;line-height:1.55;color:var(--muted)}
 .dialog .acts2{display:flex;gap:10px}
 .dialog .acts2 .btn{min-height:48px;font-size:15px;padding:12px}
 
@@ -1418,15 +1418,13 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .my-lang .val{flex:none;max-width:42%;font-size:14px;font-weight:600;line-height:1.35;text-align:right;word-break:keep-all}
 .my-lang .val.b{color:var(--ink)}
 /* 마이 탭의 내 계정. 구글 버튼 색은 구글이 정한 것 */
-.my-card.list.my-acct{margin:0 0 12px}
-.my-login{display:flex;flex-direction:column;align-items:center;gap:8px;padding:2px 14px 6px;text-align:center}
+.my-card.list.my-acct{margin:0 0 12px}.my-acct .my-tx{overflow-wrap:anywhere}
+.my-out{flex:none;min-height:44px;margin:-6px 0;padding:0 8px;background:none;border:0;color:var(--blue);font-size:14px;font-weight:600}
+.my-login{margin:0 0 12px;text-align:center}
 .my-google{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:6px 14px;border:1px solid #747775;border-radius:14px;background:#fff;color:#1f1f1f;font-size:15px;font-weight:700}
 .my-google:disabled{opacity:.5}
 [data-theme=dark] .my-google{border-color:#8e918f;background:#131314;color:#e3e3e3}
-.my-login p{margin:0;font-size:13.5px;color:var(--sub)}.my-login p:empty{display:none}.my-login p.err{color:var(--try-ink)}
-.my-login small{line-height:1.5}
-.my-login div{display:flex;flex-wrap:wrap;justify-content:center;margin-top:-8px}
-.my-login div button{min-height:44px;padding:0 12px;background:none;border:0;color:var(--blue);font-size:12.5px;font-weight:600}
+.my-login p{margin:8px 0 0;font-size:13.5px;color:var(--try-ink)}.my-login p:empty{display:none}
 
 /* 오답 노트 (배울래요) */
 .wn-sub{margin:-4px 0 12px;font-size:13px;color:var(--muted)}

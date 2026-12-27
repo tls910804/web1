@@ -1331,5 +1331,5 @@ export const vi: Record<string, string> = {
   "지금은 탈퇴하지 못했어요. 잠시 뒤에 다시 해 주세요": "Chưa xóa được tài khoản. Vui lòng thử lại sau",
   "공부 기록은 이 기기에만 남아요. 그룹방만 로그인이 필요해요.": "Dữ liệu học chỉ lưu trên thiết bị này. Chỉ phòng nhóm cần đăng nhập.",
   "그룹방 로그인": "Đăng nhập phòng nhóm",
-  "Google로 로그인하면 회원 번호를 알아볼 수 없게 바꿔서 서버(Cloudflare)에 보관해요. 이름, 이메일, 생년월일은 받지 않고, 만 14세가 넘었는지와 프로필만 함께 남겨요. 그룹방 › 대화 목록 › 탈퇴하기를 누르면 바로 지워요. 이용이 막힌 기록과 신고된 내용은 정해진 기간까지 남아요.": "Khi bạn đăng nhập bằng Google, mã thành viên được đổi thành dạng không nhận ra được rồi lưu trên máy chủ (Cloudflare). Chúng tôi không nhận tên, email và ngày sinh, chỉ lưu việc bạn đã đủ 14 tuổi hay chưa và hồ sơ. Bấm Phòng nhóm › Danh sách trò chuyện › Xóa tài khoản để xóa ngay. Hồ sơ hạn chế và nội dung bị báo cáo được giữ đến hết thời hạn.",
+  "Google로 로그인하면 회원 번호를 알아볼 수 없게 바꿔서 서버(Cloudflare)에 보관해요. 이름, 이메일, 생년월일은 받지 않고, 만 14세가 넘었는지와 프로필만 함께 남겨요. 마이 › 탈퇴하기나 그룹방 › 대화 목록 › 탈퇴하기를 누르면 바로 지워요. 이용이 막힌 기록과 신고된 내용은 정해진 기간까지 남아요.": "Khi bạn đăng nhập bằng Google, mã thành viên được đổi thành dạng không nhận ra được rồi lưu trên máy chủ (Cloudflare). Chúng tôi không nhận tên, email và ngày sinh, chỉ lưu việc bạn đã đủ 14 tuổi hay chưa và hồ sơ. Bấm Tôi › Xóa tài khoản hoặc Phòng nhóm › Danh sách trò chuyện › Xóa tài khoản để xóa ngay. Hồ sơ hạn chế và nội dung bị báo cáo được giữ đến hết thời hạn.",
 };
