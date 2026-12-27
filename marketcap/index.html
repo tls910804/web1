@@ -213,6 +213,49 @@ main>h1+.sub{font-size:14px;color:#71717a;margin:8px 0 24px}
 <section class="card" id="mine" hidden></section>
 </div>
 <div id="world">
+<div id="ms"><template shadowrootmode="open"><style>
+/* shadcn/ui 값 (zinc). 기본 버튼만 사이트 파랑 */
+:host{display:block;margin:0 0 14px;--fg:#09090b;--mfg:#71717a;--bd:#e4e4e7;--muted:#f4f4f5;--pri:#0084fe;--pri-h:#0070d9;--rise:#d3291f;--fall:#0070d9;--ring:rgba(0,132,254,.35);color:var(--fg);font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums}
+:host(:not(:lang(ja),:lang(zh))){word-break:keep-all}
+*{box-sizing:border-box}[hidden]{display:none!important}p,h2,h3,ul{margin:0;padding:0}ul{list-style:none}button,input{font:inherit;color:inherit}button{border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:none;box-shadow:0 0 0 3px var(--ring)}
+.m{color:var(--mfg)}.s{font-size:13px}.up{color:var(--rise)}.dn{color:var(--fall)}
+.card{background:#fff;border:1px solid var(--bd);border-radius:10px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.head{display:flex;align-items:flex-start;gap:12px;padding:16px 16px 0}.head>div:first-child{flex:1;min-width:0}h2{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;line-height:1.4}
+.acts{display:flex;gap:8px;flex:none}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 14px;border-radius:8px;font-size:14px;font-weight:500;white-space:nowrap;transition:background .15s}.btn:after{content:'';position:absolute;inset:-4px 0}
+.btn.pri{background:var(--pri);color:#fff;font-weight:600}.btn.out{border:1px solid var(--bd);background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.05)}.btn.icon{width:36px;padding:0}.btn.wide{width:100%;height:44px}.btn.red{color:var(--rise)}.btn:disabled{opacity:.5;cursor:default}
+@media(hover:hover){.btn.pri:hover:not(:disabled){background:var(--pri-h)}.btn.out:hover,.btn.gh:hover,.row:hover,.opt:hover{background:var(--muted)}}
+.badge{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:500;background:var(--muted);color:#3f3f46}.badge.up{background:#fdecea;color:var(--rise)}.badge.dn{background:#e6f3ff;color:#005fb8}
+.sum{display:grid;gap:14px;padding:12px 16px 14px}.total{font-size:24px;font-weight:700;letter-spacing:-.03em;line-height:1.3}.chg{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:15px;font-weight:600}
+.split{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--bd);border-radius:8px}.split>div{padding:10px 14px;min-width:0}.split>div+div{border-left:1px solid var(--bd)}.split span{display:flex;align-items:center;gap:6px;color:var(--mfg);font-size:13px}.split svg{width:14px;height:14px}.split b{display:block;margin-top:2px;font-size:14px;font-weight:600;letter-spacing:-.02em}
+.more{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:44px;border-top:1px solid var(--bd);border-radius:0 0 9px 9px;font-weight:500;color:#3f3f46}.more svg{transition:transform .2s}.more[aria-expanded=true] svg{transform:rotate(180deg)}@media(hover:hover){.more:hover{background:#fafafa}}
+.body{padding:14px 16px 16px;border-top:1px solid var(--bd)}
+.tabs{display:inline-flex;max-width:100%;padding:3px;border-radius:9px;background:var(--muted)}.tabs button{height:32px;padding:0 14px;font-size:13px;border-radius:7px;font-weight:500;color:var(--mfg);white-space:nowrap}.tabs button[aria-selected=true]{background:#fff;color:var(--fg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.pane{margin-top:8px}.row,.ev{display:flex;align-items:center;gap:12px;width:100%;padding:11px 8px;text-align:left}.pane ul{margin:0 -8px}.pane li+li{border-top:1px solid var(--muted)}.row{border-radius:8px}
+.logo{width:34px;height:34px;flex:none;border-radius:8px;border:1px solid var(--bd);background:#fff;color:var(--mfg);display:grid;place-items:center;font-size:13px;font-weight:600;position:relative;overflow:hidden}.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:3px}
+.wn{flex:1;min-width:0}.wn b,.wn span,.num b,.num span{display:block}.wn b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wn span,.num span{font-size:13px}.wn span{color:var(--mfg)}.num{text-align:right;flex:none}.num b{font-weight:600}
+.bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:14px 0 12px}.bars button{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:112px;padding:0;font-size:11px;letter-spacing:-.02em;color:var(--mfg);border-radius:6px}.bars i{width:100%;max-width:44px;background:#cfe6ff;border-radius:4px}.bars i.z{height:3px;background:var(--bd)!important}.bars [aria-pressed=true]{color:var(--fg);font-weight:600}.bars [aria-pressed=true] i{background:var(--pri)}
+.mon{border:1px solid var(--bd);border-radius:8px;padding:10px 14px}.mon b{font-weight:600}.pane .mon ul{margin:4px 0 0}.mon li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;color:#3f3f46}.pane .mon li+li{border:0}
+.av{font-size:16px;font-weight:600;letter-spacing:-.02em;margin-top:8px}.fn{font-size:12px;color:var(--mfg);margin-top:12px}
+.empty{display:flex;align-items:center;gap:14px;padding:16px}.empty .ic{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:8px;background:var(--muted)}.empty .ic svg{width:20px;height:20px}.empty>div:nth-child(2){flex:1;min-width:0}.empty h2{display:block}
+.sk{height:14px;border-radius:6px;background:var(--muted)}
+dialog{border:1px solid var(--bd);border-radius:12px;padding:20px;width:min(440px,calc(100vw - 28px));max-height:86dvh;overflow:auto;color:var(--fg);box-shadow:0 10px 30px rgba(0,0,0,.14)}#add{margin-top:max(9vh,20px)}dialog::backdrop{background:rgba(9,9,11,.5)}
+.dh{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}.dh>div{flex:1}.dh h3{font-size:16px;font-weight:600;line-height:1.4}.dh .btn{margin:-6px -8px 0 0;color:var(--mfg)}
+.in{position:relative}.in svg{position:absolute;left:12px;top:14px;color:var(--mfg)}input[type=search],input[type=number]{width:100%;height:44px;border:1px solid var(--bd);border-radius:8px;background:#fff;font-size:16px;box-shadow:0 1px 2px rgba(0,0,0,.05);appearance:none;-webkit-appearance:none}input[type=search]{padding:0 12px 0 36px}input::placeholder{color:var(--mfg)}input:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px var(--ring)}
+.lab{font-size:13px;color:var(--mfg);margin:14px 0 4px}.opt{display:flex;align-items:center;gap:12px;width:100%;padding:8px;border-radius:8px;text-align:left;min-height:52px}.opts{min-height:324px;margin:0 -8px}.opts p{padding:20px 8px;color:var(--mfg)}
+.pick{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--bd);border-radius:8px}.qty{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;margin-top:6px}.qty .btn{height:44px;width:44px;padding:0}.qty input{text-align:center;font-weight:600;-moz-appearance:textfield}.qty input::-webkit-inner-spin-button{display:none}label{display:block;font-weight:500;margin-top:16px}.foot{display:flex;gap:8px;margin-top:18px}.foot .btn{flex:1;height:44px}
+#pic{display:block;width:100%;max-height:52dvh;object-fit:contain;border-radius:8px}.ck{display:flex;align-items:center;gap:10px;min-height:48px;margin:8px 0 0}.ck input{width:18px;height:18px;accent-color:var(--pri)}
+@media(min-width:760px){.sum.two{grid-template-columns:minmax(0,1fr) minmax(320px,440px);align-items:center}.total{font-size:26px}.head,.sum{padding-left:20px;padding-right:20px}.body{padding:16px 20px 20px}.empty{padding:16px 20px}}
+@media(max-width:560px){.empty{flex-wrap:wrap}.empty .acts{width:100%}.empty .acts .btn{flex:1;height:44px}.tabs{display:flex}.tabs button{flex:1;padding:0 6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.tabs.mode{margin-top:10px}.tabs.mode button{padding:0 12px;flex:none}.tabs.mode [aria-pressed=true]{background:#fff;color:var(--fg);box-shadow:0 1px 2px rgba(0,0,0,.08)}.mode{display:inline-flex!important}
+.date{display:flex;gap:8px;margin-top:6px}input[type=date]{flex:1;min-width:0;height:44px;padding:0 12px;border:1px solid var(--bd);border-radius:8px;background:#fff;font-size:16px;box-shadow:0 1px 2px rgba(0,0,0,.05);-webkit-appearance:none;appearance:none;text-align:left}input[type=date]::-webkit-date-and-time-value{text-align:left}.date .btn{height:44px}#p{margin-top:6px;padding:0 12px}label .m{font-weight:400;font-size:13px}
+.res{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;padding:10px 14px;border-radius:8px;background:var(--muted)}.res b{font-weight:600}
+</style><section class="card"><div id="view"></div></section>
+<dialog id="add" aria-labelledby="addh"><div class="dh"><div><h3 id="addh"></h3></div><button class="btn gh icon" data-x></button></div><div id="addb"></div></dialog>
+<dialog id="shr" aria-labelledby="shrh"><div class="dh"><div><h3 id="shrh" data-t="shr"></h3></div><button class="btn gh icon" data-x></button></div><img id="pic"><label class="ck"><input type="checkbox" id="amt"><span data-t="amt"></span></label><button class="btn pri wide" id="send" data-t="send"></button></dialog></template></div>
 <section id="hot" class="hot" hidden></section>
 <div class="bar"><input id="q" data-ip="search"><button id="fav" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg><span data-i="fav"></span></button></div>
 <div class="tw"><table><thead><tr><th><span hidden data-i="th.fav"></span></th><th>#</th><th data-i="th.co"></th><th data-i="th.cap"></th><th data-i="th.price"></th><th data-i="th.today"></th><th data-i="th.30d"></th><th style="text-align:left" data-i="th.ctry"></th></tr></thead><tbody id="b"></tbody></table></div>
@@ -221,5 +264,5 @@ main>h1+.sub{font-size:14px;color:#71717a;margin:8px 0 24px}
 <dialog id="sheet" class="sheet" data-ia="detail"></dialog>
 </main>
 <nav id="links" class="links"><a href="ko/">세계 시가총액 순위</a><a href="ko/country/kr/">대한민국 기업 시가총액 순위</a><a href="ko/country/us/">미국 기업 시가총액 순위</a><a href="ko/crypto/">코인 시가총액 순위</a><a href="ko/etf/">ETF 순자산 순위</a><a href="ko/fx/">오늘의 환율</a><a href="ko/vs/">회사 비교</a></nav>
-<script src="names.js?v=1"></script><script src="i18n.js?v=26"></script><script src="app.js?v=42"></script><script src="coins.js?v=2"></script><script src="fx.js?v=3"></script><script>load();setInterval(load,300000)</script><script type="module" src="auth.js?v=6"></script>
+<script src="names.js?v=1"></script><script src="i18n.js?v=27"></script><script src="app.js?v=43"></script><script src="coins.js?v=2"></script><script src="fx.js?v=3"></script><script src="mine_calc.js?v=1"></script><script src="mine.js?v=1"></script><script>load();setInterval(load,300000)</script><script type="module" src="auth.js?v=6"></script>
 </body></html>

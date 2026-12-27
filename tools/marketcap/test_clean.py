@@ -3,11 +3,12 @@ import json, os, subprocess, sys, tempfile
 def row(s, n, cap, vol): return {"symbol": s, "name": n, "cap_usd": cap, "vol_usd": vol, "currency": "USD"}
 raw = [row("PG", "The Procter & Gamble Company", 404e9, 9e8), row("KO", "The Coca-Cola Company", 402e9, 8e8),
        row("ANT", "Anthropic, PBC Class A Common Stock", 2073e9, 9e9), row("1ANT.DE", "Anthropic PBC                 R", 1911e9, 1e7),
+       row("SKM", "SK Telecom Co., Ltd.", 11e9, 9e8), row("017670.KS", "SK Telecom Co.,Ltd", 11.8e9, 1e7),
        row("PAMPA.SN", "Pampa Investments S.A.", 2276e9, 4e8)]
 d = tempfile.mkdtemp(); json.dump(raw, open(d + "/raw_all.json", "w"))
 subprocess.run([sys.executable, os.path.abspath("clean.py")], cwd=d, check=True, capture_output=True)
 got = [r["symbol"] for r in json.load(open(d + "/data_all.json"))["rows"]]
-assert got == ["ANT", "PG", "KO"], got
+assert got == ["ANT", "PG", "KO", "017670.KS"], got
 print("ok")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -63,7 +64,7 @@ for bad in ((H(429), "1"), (H(404), "1"), (TimeoutError(), TimeoutError(), "1"))
     except OSError: assert op.a == ["1"]
 print("retry ok")
 
-from extra import year_div
+from extra import year_div, year_divs
 DAY = 86400
 ch = lambda *ds: {"chart": {"result": [{"meta": {"regularMarketPrice": 183700}, "events": {"dividends": {str(t): {"date": t * DAY, "amount": a} for t, a in ds}}}]}}
 assert round(year_div(ch((1000, 370), (1091, 566), (1182, 372), (1273, 374), (1365, 4601)), 1450 * DAY) * 100, 2) == 3.22  # 삼성전자: 특별 배당은 한 번만
@@ -72,6 +73,11 @@ assert year_div(ch((1000, 1837)), 1370 * DAY) == .01  # 올해 배당이 며칠 
 assert year_div(ch((1000, 1837), (1149, 1837), (1310, 1837)), 1377 * DAY) == .02  # 1년에 두 번(공상은행): 세 번 세지 않아요
 assert year_div(ch((1000, 1837)), 1500 * DAY) == 0  # 배당을 끊은 회사
 assert year_div({"chart": {"result": [{"meta": {"regularMarketPrice": 1}}]}}, 0) == 0
+au = ch((1000, 1837), (1181, 1837)); au["chart"]["result"][0]["meta"]["gmtoffset"] = 36000
+for x in au["chart"]["result"][0]["events"]["dividends"].values(): x["date"] -= 3600  # 호주: 그 나라 날짜로는 다음 날
+assert [m for m, _ in year_divs(au, 1200 * DAY)] == [9, 3]  # 1972-09-27, 1973-03-27
+au["chart"]["result"][0]["events"]["dividends"] = {"1": {"date": 1185 * DAY + 82800, "amount": 1}}
+assert year_divs(au, 1200 * DAY)[0][0] == 4  # 세계 시각 3월 31일 23시 = 호주 4월 1일
 print("dividend ok")
 
 from extra import ago

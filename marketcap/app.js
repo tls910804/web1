@@ -552,9 +552,9 @@ async function load(){
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
       sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};fxset(d.fx);
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();drawFx();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();drawFx();mineSet(d);const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
-  sub.textContent=t('loadfail');
+  sub.textContent=t('loadfail');mineSet();
 }
 b.onclick=e=>{const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();draw();drawMine()};
 fav.onclick=()=>{onlyFav=!onlyFav;fav.classList.toggle('on',onlyFav);fav.setAttribute('aria-pressed',onlyFav);page=0;draw()};
