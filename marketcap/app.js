@@ -41,7 +41,7 @@ const nat=n=>{const c=CODE[n];return c?flag(c)+' '+DN.of(c):n||'-'};
 const spark=v=>v?`<svg class="sp" width="100" height="30" viewBox="-1 -2 101 104" preserveAspectRatio="none" aria-label="${t('sp',t(v.at(-1)>=v[0]?'rise':'fall'))}" role="img"><polyline fill="none" stroke="${v.at(-1)>=v[0]?'#e0352b':'#0070d9'}" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${v.map((y,i)=>(i*99/(v.length-1)).toFixed(1)+','+(99-y)).join(' ')}"/></svg>`:'-';
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>',STARO='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>';
 let hot_={},cx=[],etf=[],etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s)||FXP(s);
-let wbase=null,base=null,rk={},by={},onlyFav=false,krw=0,markets=[];
+let wbase=null,base=null,rk={},by={},onlyFav=false,theme='',krw=0,markets=[];
 const stars=new Set(JSON.parse(localStorage.getItem('mc-stars')||'[]'));
 // ★ 저장: 이 기기 + 로그인했으면 계정에도 (auth.js)
 const saveStars=()=>{localStorage.setItem('mc-stars',JSON.stringify([...stars]));window.MCAuth?.save(stars)};
@@ -535,12 +535,13 @@ const since=s=>{const m=Math.round((s*1000-Date.now())/6e4),f=new Intl.RelativeT
 
 function draw(){
   const q=document.getElementById('q').value.toLowerCase();
-  const hit=rows.map((r,i)=>({r,i})).filter(({r})=>(r.name+r.symbol+(NAMES[r.symbol]||'')).toLowerCase().includes(q)&&(!onlyFav||stars.has(r.symbol)));
+  const T=THEMES[theme],hit=(T?rows.filter(r=>T.has(r.symbol)):rows).map((r,i)=>({r,i})).filter(({r})=>(r.name+r.symbol+(NAMES[r.symbol]||'')).toLowerCase().includes(q)&&(!onlyFav||stars.has(r.symbol)));
   const pages=Math.max(1,Math.ceil(hit.length/SIZE));page=Math.min(page,pages-1);
+  thn.hidden=!T;if(T)thn.textContent=t('th.t.note',num(hit.length));
   info.textContent=t('pageinfo',page+1,pages,num(hit.length));prev.disabled=page==0;next.disabled=page>=pages-1;
   b.innerHTML=hit.slice(page*SIZE,(page+1)*SIZE).map(({r,i})=>{
     const c=r.change_pct,on=stars.has(r.symbol);
-    return `<tr data-d="${r.symbol}" tabindex="0"><td><button class="st${on?' on':''}" data-s="${r.symbol}" aria-pressed="${on}" aria-label="${esc(r.name)} ${t('tag.fav')}">${on?STAR:STARO}</button></td><td>${i+1}${move(r.symbol,1)}</td><td><div class="co">${logo(r)}<div>${nm(r)}<br><span class="sym">${NAMES[r.symbol]?esc(r.name)+' · ':''}${r.symbol}</span></div></div></td><td>${FX&&rate()?`${capTxt(r.cap_usd)}<br><small class="lc">${fmt(r.cap_usd)}</small>`:fmt(r.cap_usd)}</td><td>${r.currency==='USD'&&lp(r.price)?`${lp(r.price)}<br><small class="lc">${r.price.toLocaleString(L)} USD</small>`:own(r)}</td><td class="${c>=0?'up':'dn'}">${pct(c)}</td><td>${spark(r.spark)}</td><td class="nat">${nat(r.country)}</td></tr>`}).join('');
+    return `<tr data-d="${r.symbol}" tabindex="0"><td><button class="st${on?' on':''}" data-s="${r.symbol}" aria-pressed="${on}" aria-label="${esc(r.name)} ${t('tag.fav')}">${on?STAR:STARO}</button></td><td>${i+1}${T?'':move(r.symbol,1)}</td><td><div class="co">${logo(r)}<div>${nm(r)}<br><span class="sym">${NAMES[r.symbol]?esc(r.name)+' · ':''}${r.symbol}</span></div></div></td><td>${FX&&rate()?`${capTxt(r.cap_usd)}<br><small class="lc">${fmt(r.cap_usd)}</small>`:fmt(r.cap_usd)}</td><td>${r.currency==='USD'&&lp(r.price)?`${lp(r.price)}<br><small class="lc">${r.price.toLocaleString(L)} USD</small>`:own(r)}</td><td class="${c>=0?'up':'dn'}">${pct(c)}</td><td>${spark(r.spark)}</td><td class="nat">${nat(r.country)}</td></tr>`}).join('');
 }
 // 데이터 주소: 자동 갱신이 올리는 GitHub 파일 → 예전 Worker(110개) → 같은 폴더 파일. 미리보기는 MC_SRC로 바꿔요
 const SRC=window.MC_SRC||['https://raw.githubusercontent.com/tls910804/web1/marketcap-data/data.json','https://marketcap-proto.ai-call-worker.workers.dev/','data_all.json'];
@@ -557,6 +558,11 @@ async function load(){
   sub.textContent=t('loadfail');mineSet();
 }
 b.onclick=e=>{const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();draw();drawMine()};
-fav.onclick=()=>{onlyFav=!onlyFav;fav.classList.toggle('on',onlyFav);fav.setAttribute('aria-pressed',onlyFav);page=0;draw()};
-q.oninput=()=>{page=0;draw()};
+// 테마·관심·검색은 한 번에 하나만. 겹치면 빈 화면이 되기 쉬워요
+ths.setAttribute('aria-label',t('th.t.h'));ths.innerHTML=['all',...Object.keys(THEMES)].map(k=>`<button data-h="${k}" aria-pressed="${k==='all'}">${t('th.t.'+k)}</button>`).join('');
+const setTheme=k=>{theme=k;ths.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.h===(k||'all')))};
+const setFav=v=>{onlyFav=v;fav.classList.toggle('on',v);fav.setAttribute('aria-pressed',v)};
+ths.onclick=e=>{const k=e.target.closest('button')?.dataset.h;if(!k)return;setTheme(k==='all'||k===theme?'':k);setFav(false);q.value='';page=0;draw()};
+fav.onclick=()=>{setFav(!onlyFav);setTheme('');page=0;draw()};
+q.oninput=()=>{setTheme('');page=0;draw()};
 prev.onclick=()=>{page--;draw();scrollTo(0,0)};next.onclick=()=>{page++;draw();scrollTo(0,0)};
