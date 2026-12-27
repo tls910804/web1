@@ -113,7 +113,7 @@ h1 em,h2 em{font-style:normal;color:var(--blue)}
 .listen{position:absolute;z-index:3;top:12px;right:10px;display:flex;align-items:center;gap:4px}
 .listen .seg{background:var(--card);border:1px solid var(--line)}
 .snd[aria-pressed=true]{color:var(--blue)}
-.snd-h{left:auto;right:-4px;top:calc(100% + 9px);bottom:auto;translate:none}.snd-h::after{left:auto;right:15px;top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--blue)}
+.snd-h{left:auto;right:-4px;top:calc(100% + 9px);bottom:auto;translate:none;animation:blink 1.8s ease-in-out 4}@keyframes blink{50%{opacity:.45}}.snd-h::after{left:auto;right:15px;top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--blue)}
 .dv,.expr,.ftop,.acts,.study{display:none}
 .deck .band{padding-right:150px}.deck .band>span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dk-ctl{display:flex;align-items:center;gap:14px;font:600 14px var(--latin);color:var(--muted)}
