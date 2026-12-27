@@ -284,6 +284,31 @@ const FX_TEXT={
  'fx.n':['참고용 환율이에요. 은행이나 환전소에서는 수수료가 붙어 조금 달라요.','For reference. Banks and exchange counters add a fee, so their rates differ.','参考レートです。銀行や両替所では手数料がかかり、少し異なります。','仅供参考。银行和兑换点会收取手续费，实际汇率略有不同。','Cambio de referencia. Los bancos y casas de cambio cobran comisión, así que su precio varía.','Kurs acuan. Bank dan money changer mengenakan biaya, jadi kursnya sedikit berbeda.'],
 };
 ['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in FX_TEXT)I18N[l][k]=FX_TEXT[k][i]});
+// 환율 탭: 지금 바꾸면 어때요 + 여행 가격표
+const FN_TEXT={
+ 'fn.h':["지금 바꾸면 어때요?", "Is now a good rate?", "今両替するとどう？", "现在兑换划算吗？", "¿Cómo está el cambio hoy?", "Bagaimana kurs sekarang?"],
+ 'fn.wait':["1년치와 비교하는 중이에요", "Comparing with the past year", "過去1年と比べています", "正在与过去一年比较", "Comparando con el último año", "Membandingkan dengan setahun terakhir"],
+ 'fn.err':["지금은 1년치를 불러오지 못했어요", "Could not load the past year right now", "過去1年のデータを読み込めませんでした", "暂时无法加载过去一年的数据", "No se pudo cargar el último año", "Data setahun terakhir belum bisa dimuat"],
+ 'fn.k0':["1년 중 거의 제일 싸요", "Near its cheapest in a year", "この1年でほぼ最安です", "接近一年来最便宜", "Casi en su precio más bajo del año", "Hampir termurah dalam setahun"],
+ 'fn.k1':["1년 중 싼 편이에요", "On the cheap side this past year", "この1年では安いほうです", "在一年里算便宜", "Más bien barato este último año", "Tergolong murah dalam setahun"],
+ 'fn.k2':["1년 중 보통이에요", "About average for the past year", "この1年ではふつうです", "在一年里算中等", "En la media del último año", "Biasa saja dalam setahun"],
+ 'fn.k3':["1년 중 비싼 편이에요", "On the pricey side this past year", "この1年では高いほうです", "在一年里算贵", "Más bien caro este último año", "Tergolong mahal dalam setahun"],
+ 'fn.k4':["1년 중 거의 제일 비싸요", "Near its most expensive in a year", "この1年でほぼ最高値です", "接近一年来最贵", "Casi en su precio más alto del año", "Hampir termahal dalam setahun"],
+ 'fn.lo':["제일 쌀 때", "Cheapest", "最安", "最便宜时", "Más barato", "Termurah"],
+ 'fn.avg':["평균", "Average", "平均", "平均", "Media", "Rata-rata"],
+ 'fn.hi':["제일 비쌀 때", "Most expensive", "最高", "最贵时", "Más caro", "Termahal"],
+ 'fn.days':["지난 1년에서 지금보다 쌌던 날은 100일 중 {0}일이에요.", "Over the past year it was cheaper than now on {0} out of 100 days.", "過去1年で今より安かった日は、100日のうち{0}日です。", "过去一年里，每100天有{0}天比现在便宜。", "En el último año estuvo más barato que ahora {0} de cada 100 días.", "Dalam setahun terakhir, {0} dari 100 hari lebih murah daripada sekarang."],
+ 'fn.amt':["{0}만 원을 바꾸면", "If you exchange {0}{1}", "{0}万円を両替すると", "兑换{0}元", "Si cambias {0}{1}", "Kalau menukar {0}juta rupiah"],
+ 'fn.need':["바꿀 금액을 적어 주세요.", "Enter an amount to exchange.", "両替する金額を入力してください。", "请输入要兑换的金额。", "Escribe el importe que quieres cambiar.", "Isi jumlah yang mau ditukar."],
+ 'fn.get':["{0} 받아요", "You get {0}", "{0}受け取れます", "可得到{0}", "Recibes {0}", "Kamu dapat {0}"],
+ 'fn.more':["1년 평균 때보다 약 {0} 더 받아요.", "About {0} more than at the one-year average.", "1年の平均より約{0}多くなります。", "比一年平均多约{0}。", "Unos {0} más que con la media del año.", "Sekitar {0} lebih banyak daripada rata-rata setahun."],
+ 'fn.less':["1년 평균 때보다 약 {0} 덜 받아요.", "About {0} less than at the one-year average.", "1年の平均より約{0}少なくなります。", "比一年平均少约{0}。", "Unos {0} menos que con la media del año.", "Sekitar {0} lebih sedikit daripada rata-rata setahun."],
+ 'fn.n':["은행에서 바꿀 때는 수수료가 붙어서 조금 덜 받아요. 앞으로 오를지 내릴지는 알 수 없어요.", "Banks add a fee, so you get a little less. No one can tell which way the rate will go.", "銀行では手数料がかかり、受け取る額は少し減ります。今後上がるか下がるかは分かりません。", "银行会收手续费，实际到手会少一些。之后是涨是跌无法得知。", "Los bancos cobran comisión, así que recibirás algo menos. Nadie sabe si subirá o bajará.", "Bank mengenakan biaya, jadi yang diterima sedikit lebih kecil. Naik atau turunnya nanti tidak bisa dipastikan."],
+ 'fn.t':["{0} 여행 가격표", "Travel price table: {0}", "{0}の旅行早見表", "{0}旅行价格表", "Tabla de precios para viajar: {0}", "Tabel harga untuk liburan: {0}"],
+ 'fn.pic':["사진으로 저장", "Save as a picture", "画像で保存", "保存为图片", "Guardar como imagen", "Simpan sebagai gambar"],
+ 'fn.date':["{0} 환율", "Rates on {0}", "{0}のレート", "{0}汇率", "Cambio del {0}", "Kurs {0}"],
+};
+['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in FN_TEXT)I18N[l][k]=FN_TEXT[k][i]});
 // 원자재 탭 글자
 const CMD_TEXT={
  'tab.cmd':['원자재','Commodities','商品市況','大宗商品','Materias primas','Komoditas'],
@@ -353,14 +378,12 @@ const MS_TEXT={
  fx2:['실제로 산 값으로 고치면 더 정확해요.','Change it to what you really paid for a better result.','実際に買った価格に直すと、より正確です。','改成实际买入价会更准确。','Cámbialo por lo que pagaste para más precisión.','Ubah ke harga beli Anda agar lebih akurat.'],
  far:['지금까지','So far','これまで','至今','Hasta hoy','Sejauh ini'],del:['빼기','Remove','削除','删除','Quitar','Hapus'],
  shr:['성적표 공유','Share','成績表を共有','分享成绩单','Compartir','Bagikan'],amt:['금액도 보여주기','Show amounts','金額も表示','显示金额','Mostrar importes','Tampilkan nominal'],send:['그림 보내기','Send image','画像を送る','发送图片','Enviar imagen','Kirim gambar'],
+ tot:['모두 합친 금액','Total value','合計金額','总金额','Valor total','Nilai total'],tot0:['가진 개수를 적으면 모두 합친 금액이 보여요.','Enter how many you own to see your total.','持っている数を入れると合計金額が出ます。','填上持有数量，就能看到总金额。','Escribe cuántas tienes para ver el total.','Isi jumlah yang dimiliki untuk melihat totalnya.'],totn:['개수를 적은 {0}개만 더했어요.','Only adds up the {0} with an amount entered.','数を入れた{0}件だけの合計です。','只合计了填有数量的{0}只。','Solo suma las que tienen cantidad: {0}.','Hanya menjumlahkan {0} yang sudah diisi jumlahnya.'],
  allp:['산 뒤로 지금까지','Since I bought','購入してから今まで','买入至今','Desde la compra','Sejak beli'],nowv:['지금 {0}','{0} now','現在 {0}','现值{0}','Ahora {0}','Kini {0}'],
- // 첫 화면: 처음 온 사람(f), 오늘 볼 것 세 줄(l·p·er·t)
- fh:['궁금한 주식을 하나 눌러 보세요','Tap a stock you’re curious about','気になる株を1つタップしてください','点一只你感兴趣的股票','Toca una acción que te interese','Ketuk satu saham yang menarik bagi Anda'],fs:['누르기만 하면 오늘 볼 것을 세 줄로 알려드려요.','One tap shows what to look at today, in three lines.','タップするだけで、今日のチェックポイントを3行でお知らせします。','点一下，用三行告诉你今天该看什么。','Con un toque verás en tres líneas lo importante de hoy.','Sekali ketuk, hal penting hari ini tampil dalam tiga baris.'],fb:['다른 주식 찾기','Find another stock','ほかの株を探す','查找其他股票','Buscar otra acción','Cari saham lain'],
- lh:['오늘 볼 것','What to see today','今日のチェック','今日看点','Para ver hoy','Hari ini'],lmo:['더 넣기','Add more','もっと追加','继续添加','Añadir más','Tambah lagi'],lopen:['내 주식 성적표 보기','See my stocks','マイ株の成績表を見る','查看我的股票成绩单','Ver mis acciones','Lihat saham saya'],
- l0:['하루 동안 그대로예요','No change in 1 day','1日で変わりありません','1天内没有变化','Sin cambios en 1 día','Tidak berubah dalam 1 hari'],lup:['하루 동안 {0} 벌었어요','You made {0} in 1 day','1日で{0}増えました','1天赚了{0}','Ganaste {0} en 1 día','Anda untung {0} dalam 1 hari'],ldn:['하루 동안 {0} 줄었어요','You lost {0} in 1 day','1日で{0}減りました','1天亏了{0}','Perdiste {0} en 1 día','Anda rugi {0} dalam 1 hari'],ltot:['모두 {0}','{0} in total','合計 {0}','合计{0}','{0} en total','Total {0}'],
- p0:['{0} 하루 동안 그대로예요','{0} did not change','{0}は変わりありません','{0}没有变化','{0} no cambió','{0} tidak berubah'],pup:['{0} {1} 올랐어요','{0} rose {1}','{0}が{1}上がりました','{0}上涨{1}','{0} subió {1}','{0} naik {1}'],pdn:['{0} {1} 내렸어요','{0} fell {1}','{0}が{1}下がりました','{0}下跌{1}','{0} bajó {1}','{0} turun {1}'],psh:['몇 개 가졌는지 넣으면 번 돈도 보여드려요','Add how many you have to see your gain','持っている数を入れると損益も分かります','填上持有数量即可看到盈亏','Añade cuántas tienes para ver tu ganancia','Isi jumlahnya untuk melihat hasil Anda'],
- er0:['{0} 실적 발표가 오늘이에요','{0} reports earnings today','{0}の決算発表は今日です','{0}今天公布财报','{0} publica resultados hoy','{0} merilis laporan hari ini'],er1:['{0} 실적 발표가 내일이에요','{0} reports earnings tomorrow','{0}の決算発表は明日です','{0}明天公布财报','{0} publica resultados mañana','{0} merilis laporan besok'],ern:['{0} 실적 발표가 {1}일 뒤예요','{0} reports earnings in {1} days','{0}の決算発表は{1}日後です','{0}将在{1}天后公布财报','{0} publica resultados en {1} días','{0} merilis laporan {1} hari lagi'],ers:['얼마나 벌었는지 발표하는 날','the day it says how much it earned','どれだけ稼いだかを発表する日','公布赚了多少钱的日子','el día que dice cuánto ganó','hari pengumuman laba'],
- tup:['{0} 가장 많이 올랐어요','Top theme: {0}','いちばん上がったテーマ：{0}','涨幅最大的主题：{0}','El tema que más subió: {0}','Tema yang paling naik: {0}'],tdn:['{0} 가장 덜 내렸어요','Theme that fell least: {0}','いちばん下げが小さいテーマ：{0}','跌幅最小的主题：{0}','El tema que menos bajó: {0}','Tema yang turun paling sedikit: {0}'],ts:['누르면 {0} 회사만 보여요','Tap to see only these companies','タップするとこのテーマの会社だけ表示します','点一下只看这些公司','Toca para ver solo estas empresas','Ketuk untuk melihat perusahaan ini saja'],dq0:['개수를 넣으면 배당이 얼마인지 보여드려요.','Add how many you have to see your dividends.','持っている数を入れると配当が分かります。','填上持有数量即可看到股息。','Añade cuántas tienes para ver tus dividendos.','Isi jumlahnya untuk melihat dividen Anda.'],
+ // 처음 온 사람이 보는 화면(f)과 더 보기 단추
+ fh:['궁금한 주식을 하나 눌러 보세요','Tap a stock you’re curious about','気になる株を1つタップしてください','点一只你感兴趣的股票','Toca una acción que te interese','Ketuk satu saham yang menarik bagi Anda'],fs:['가진 개수를 적으면 얼마를 벌었는지 바로 보여드려요.','Enter how many you own and see how much you made.','持っている数を入れると、いくら増えたかすぐに分かります。','填上持有数量，马上看到赚了多少。','Escribe cuántas tienes y verás cuánto has ganado.','Isi jumlah yang dimiliki dan langsung lihat hasilnya.'],fb:['다른 주식 찾기','Find another stock','ほかの株を探す','查找其他股票','Buscar otra acción','Cari saham lain'],
+ lmo:['더 넣기','Add more','もっと追加','继续添加','Añadir más','Tambah lagi'],lopen:['내 주식 성적표 보기','See my stocks','マイ株の成績表を見る','查看我的股票成绩单','Ver mis acciones','Lihat saham saya'],
+ dq0:['개수를 넣으면 배당이 얼마인지 보여드려요.','Add how many you have to see your dividends.','持っている数を入れると配当が分かります。','填上持有数量即可看到股息。','Añade cuántas tienes para ver tus dividendos.','Isi jumlahnya untuk melihat dividen Anda.'],
 };
 ['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in MS_TEXT){if(MS_TEXT[k].length!==6)throw Error('ms.'+k);I18N[l]['ms.'+k]=MS_TEXT[k][i]}});
 const CCAT={

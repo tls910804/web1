@@ -66,6 +66,65 @@ function fxpick(btn,cur,done){
   // 폰에서는 자판이 목록을 가리지 않게, 검색 칸은 직접 누를 때만 열려요
   (matchMedia('(pointer:coarse)').matches?fxst:fxq).focus();
 }
+// ---- 지금 바꾸면 어때요 + 여행 가격표: 외국 돈 fnc가 내 돈(CUR)으로 1년 중 싼지 비싼지 ----
+// 언어마다 자주 가는 나라 순서, 돈마다 여행 가서 자주 보는 금액
+const FNL={ko:'JPY USD EUR CNY VND THB TWD PHP GBP HKD',en:'EUR JPY GBP KRW MXN CAD THB CNY AUD VND USD',ja:'USD KRW EUR TWD THB CNY VND GBP HKD PHP',zh:'JPY KRW USD THB EUR HKD SGD MYR VND GBP',es:'USD EUR GBP JPY CHF MXN THB KRW BRL COP',id:'USD SGD MYR JPY SAR THB KRW CNY EUR AUD'}[LANG].split(' ').filter(c=>c!==CUR);
+const FNP={JPY:[100,500,1e3,3e3,5e3,1e4],KRW:[1e3,5e3,1e4,3e4,5e4,1e5],CNY:[1,10,20,50,100,500],VND:[1e4,5e4,1e5,2e5,5e5,1e6],THB:[20,50,100,300,500,1e3],TWD:[50,100,200,500,1e3,2e3],PHP:[20,50,100,200,500,1e3],MXN:[20,50,100,200,500,1e3],HKD:[10,20,50,100,500,1e3],COP:[2e3,5e3,1e4,2e4,5e4,1e5],SAR:[5,10,50,100,200,500],MYR:[5,10,20,50,100,200],BRL:[5,10,20,50,100,200]},fnp=c=>FNP[c]||[1,5,10,20,50,100];
+const FNK=LANG==='ko'?{JPY:['엔화','엔'],USD:['달러','달러'],EUR:['유로','유로'],CNY:['위안','위안'],VND:['베트남 동','동'],THB:['태국 밧','밧'],TWD:['대만 달러','대만 달러'],PHP:['필리핀 페소','페소'],GBP:['영국 파운드','파운드'],HKD:['홍콩 달러','홍콩 달러']}:{};
+const fnn=c=>FNK[c]?.[0]||CN.of(c),fnf=(v,c,d=0)=>num(v,d)+(FNK[c]?.[1]||' '+c);
+// 내 돈 표시. 센트가 있는 돈은 둘째 자리까지, 1보다 작으면 네 자리 숫자로
+const fnd=v=>v<10?2:v<100?1:0,FNC=!['KRW','JPY','IDR'].includes(CUR),fnm=v=>{const d=FNC||CUR==='JPY'&&v<1e3?2:fnd(v),s=FNC&&v<1?fxnum(v):v.toLocaleString(L,{minimumFractionDigits:FNC?2:0,maximumFractionDigits:d});return LANG==='ko'?s+'원':s+' '+CUR};
+// 바꿀 금액 칸: [처음 숫자, 한 칸이 얼마인지]. 만 원·万円·juta rupiah처럼 익숙한 단위로 적어요
+const FNA={KRW:[100,1e4],JPY:[10,1e4],IDR:[10,1e6],CNY:[1e4,1]}[CUR]||[1e3,1];
+let fnc=FNL[0],fna=FNA[0],fnrun=0,fnon=false;const fnmem={};
+try{const s=JSON.parse(localStorage.getItem('mc-fxnow'))||{};if(FNL.includes(s.c))fnc=s.c;if(s[CUR]>0)fna=s[CUR]}catch{}
+const fnkeep=()=>{try{const s=JSON.parse(localStorage.getItem('mc-fxnow'))||{};localStorage.setItem('mc-fxnow',JSON.stringify({...s,c:fnc,[CUR]:fna}))}catch{}};
+// 하루만 톡 튄 값(원본 자료 오류)은 빼요: 앞뒤 5일의 가운데 값보다 3% 넘게 벗어난 날
+const fnclean=v=>v.filter((x,i)=>{const w=v.slice(Math.max(0,i-2),i+3).sort((a,b)=>a-b);return Math.abs(x/w[w.length>>1]-1)<.03});
+// k: 0 거의 제일 쌈 … 4 거의 제일 비쌈. 평균보다 쌀 때만 싸다고, 비쌀 때만 비싸다고 말해요
+const fnplace=(v,p)=>{const a=[...v,p],lo=Math.min(...a),hi=Math.max(...a),avg=a.reduce((x,y)=>x+y)/a.length,at=hi>lo?(p-lo)/(hi-lo):.5;
+  return{lo,hi,avg,at,mid:hi>lo?(avg-lo)/(hi-lo):.5,low:Math.round(v.filter(x=>x<p).length/v.length*100),k:p<avg&&at<.12?0:p<avg&&at<.38?1:p>avg&&at>.88?4:p>avg&&at>.62?3:2}};
+const fnget=c=>fnmem[c]||=fxchart(c+CUR+'=X','1y').then(d=>{const v=fnclean(d.c.filter(x=>x>0&&isFinite(x)));if(v.length<60)throw 0;return v}).catch(e=>{delete fnmem[c];throw e});
+const fnprice=()=>FXP(fnc+CUR+'=X').price,fnrows=()=>fnp(fnc).map(n=>[fnf(n,fnc),fnm(n*fnprice())]);
+function fngain(v){
+  if(!(fna>0)){fno.textContent=t('fn.need');return}
+  const p=fnprice(),w=fna*FNA[1],g=w/p,d=v&&g-w/fnplace(v,p).avg,a=Math.abs(d);
+  fno.innerHTML=t('fn.get',`<b>${fnf(g,fnc,fnd(g))}</b>`)+(v?`<span>${t(d>=0?'fn.more':'fn.less',fnf(+a.toPrecision(3),fnc,fnd(a)))}</span>`:'');
+}
+async function fxNow(){
+  if(!fxd[fnc]){fnc=FNL.find(c=>fxd[c]);if(!fnc){fxn.hidden=fntb.hidden=true;return}}
+  const my=++fnrun,c=fnc,m=FXP(c+CUR+'=X'),u=fxunit(m),head=k=>`<p class="fnr">${fnf(u,c)} = ${fnm(m.price*u)}</p><p class="fns">${t(k)}</p>`;
+  fnchips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
+  if(!fnmem[c])fnv.innerHTML=head('fn.wait');
+  fnh.textContent=t('fn.t',fnn(c));fnt.innerHTML=fnrows().map(([a,b])=>`<li><span>${a}</span><b>${b}</b></li>`).join('');fngain();
+  if(!fnon)return;  // 1년치는 이 칸이 화면에 보일 때 처음 받아요
+  let v;try{v=await fnget(c)}catch{if(my===fnrun)fnv.innerHTML=head('fn.err');return}
+  if(my!==fnrun)return;
+  const s=fnplace(v,m.price),pc=x=>(x*100).toFixed(1)+'%',lab=[['fn.lo',s.lo],['fn.avg',s.avg],['fn.hi',s.hi]].map(([k,x])=>[t(k),fnm(x*u)]);
+  fnv.innerHTML=head('fn.k'+s.k)+`<div class="fnb" role="img" aria-label="${lab.map(x=>x.join(' ')).join(', ')}"><em style="left:${pc(Math.min(.75,Math.max(.25,s.mid)))}">${lab[1].join(' ')}</em><u style="left:${pc(s.mid)}"></u><i style="left:${pc(s.at)}"></i></div><div class="fnl"><span>${lab[0][0]}<b>${lab[0][1]}</b></span><span>${lab[2][0]}<b>${lab[2][1]}</b></span></div><p class="fnn">${t('fn.days',s.low)}</p>`;
+  fngain(v);
+}
+const fnhtml=()=>{const[a,b]=t('fn.amt','|',CUR).split('|');return`<section class="card" id="fxn"><h2>${t('fn.h')}</h2><div class="chips" id="fnchips" role="group" aria-label="${t('fx.a')}">${[fnc,...FNL.filter(c=>c!==fnc)].filter(c=>fxd[c]).map(c=>`<button data-c="${c}">${flag(c.slice(0,2))} ${esc(fnn(c))}</button>`).join('')}</div><div id="fnv" aria-live="polite"></div>
+    <div class="fng"><label>${a}<input id="fnamt" type="number" inputmode="decimal" min="0" value="${fna}">${b}</label><output id="fno" for="fnamt"></output></div><p class="fnn">${t('fn.n')}</p></section>
+    <section class="card" id="fntb"><h2 id="fnh"></h2><ul class="fnt" id="fnt"></ul><button class="fxmore" id="fnpic">${t('fn.pic')}</button></section>`};
+function fnbind(){
+  const see=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){see.disconnect();fnon=true;fxNow()}},{rootMargin:'300px'});see.observe(fxn);
+  fnchips.onclick=e=>{const b=e.target.closest('[data-c]');if(b){fnc=b.dataset.c;fnkeep();fxNow()}};
+  fnamt.oninput=()=>{fna=+fnamt.value||0;if(fna>0)fnkeep();const c=fnc;fngain();fnget(c).then(v=>{if(c===fnc)fngain(v)},()=>{})};
+  fnpic.onclick=async()=>{fnpic.disabled=true;try{await fnsave()}finally{fnpic.disabled=false}};
+}
+// 여행 가격표를 사진 한 장으로
+async function fnsave(){
+  await document.fonts.load('700 60px "Pretendard Variable"',fnh.textContent).catch(()=>{});
+  const r=fnrows(),W=1080,cv=document.createElement('canvas');cv.width=W;cv.height=430+r.length*130;const x=cv.getContext('2d');
+  const put=(s,X,Y,w,z,col,al='left')=>{do x.font=`${w} ${z}px "Pretendard Variable",Pretendard,sans-serif`;while(x.measureText(s).width>W-160&&(z-=2)>20);x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y)};
+  x.fillStyle='#fff';x.fillRect(0,0,W,cv.height);put(fnh.textContent,80,140,700,64,'#191b1e');put(t('fn.date',new Date().toLocaleDateString(L,{year:'numeric',month:'long',day:'numeric'})),80,205,500,36,'#6b7077');
+  r.forEach(([a,b],i)=>{const y=350+i*130;put(a,80,y,500,48,'#55595f');put(b,W-80,y,700,52,'#191b1e','right');x.fillStyle='#e5e7eb';x.fillRect(80,y+42,W-160,2)});
+  put('langshorts.com/marketcap',W/2,cv.height-50,600,32,'#6b7077','center');
+  const f=new File([await new Promise(o=>cv.toBlob(o,'image/png'))],`${fnc}-${CUR}.png`,{type:'image/png'});
+  if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]}))return navigator.share({files:[f]}).catch(()=>{});
+  const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+}
 function drawFx(){
   const box=document.getElementById('fx'),ks=Object.keys(fxd);
   if(ks.length<2||!fxd[CUR]){box.innerHTML=`<section class="card"><p class="muted" style="margin:0">${t('mk.empty')}</p></section>`;return}
@@ -74,6 +133,7 @@ function drawFx(){
     box.innerHTML=`<section class="card"><h2>${t('fx.h')}</h2><div class="fxc"><div>${sel('fxa')}<input id="fxamt" type="number" inputmode="decimal" min="0" value="${fxunit(FXP(fxA+fxB+'=X'))}" aria-label="${t('fx.amt')}"></div>
     <button id="fxsw" aria-label="${t('fx.sw')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h15l-4-4M20 15H5l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <div>${sel('fxb')}<output id="fxout" for="fxamt fxa fxb"></output></div></div><p id="fxone" class="fxone"></p><p class="muted" style="margin:4px 0 0">${t('fx.n')}</p></section>
+    ${fnhtml()}
     <section class="card" id="fxp"></section>
     <section class="card"><h2>${t('fx.t')} <small>${t('fx.s',esc(CN.of(CUR)))}</small></h2><ul id="fxl" class="kl fxl"></ul></section>`;
     const face=(b,c,l)=>{b.innerHTML=`<span aria-hidden="true">${flag(c.slice(0,2))}</span><span class="fxn"><b>${c}</b> <small>${esc(CN.of(c))}</small></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;b.setAttribute('aria-label',`${t(l)}: ${c} ${CN.of(c)}`)};
@@ -83,9 +143,9 @@ function drawFx(){
     fxa.onclick=()=>fxpick(fxa,fxA,c=>{if(c===fxB)fxB=fxA;fxA=c;put()});
     fxb.onclick=()=>fxpick(fxb,fxB,c=>{if(c===fxA)fxA=fxB;fxB=c;put()});
     fxsw.onclick=()=>{const v=(+fxamt.value||0)*FXP(fxA+fxB+'=X').price;fxamt.value=+(v<1?v.toPrecision(4):v.toFixed(2));[fxA,fxB]=[fxB,fxA];put()};
-    put();
+    put();fnbind();
   }else fxcalc();
-  drawPow();
+  fxNow();drawPow();
   fxl.innerHTML=ks.filter(c=>c!==CUR).map(c=>{const m=FXP(c+CUR+'=X'),u=fxunit(m);
     return`<li data-d="${m.symbol}" tabindex="0">${fxflag(c)}<div class="wn"><b>${esc(CN.of(c))}</b><span>${num(u)} ${c}</span></div><div class="kv"><b>${fxmoney(m.price*u,CUR)}</b><span>${m.chg30==null?'':t('d30',(m.chg30>0?'+':'')+m.chg30+'%')}</span></div>${spark(m.spark)}${chg(m.change_pct)}</li>`}).join('');
 }
