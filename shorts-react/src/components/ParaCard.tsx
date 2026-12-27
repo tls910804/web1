@@ -38,6 +38,7 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
   const { state } = useStore();
   const { findSaved, toggleSave } = useActions();
   const { lang, m } = para, native = state.native;
+  const isKey = (i: number) => !!m.k?.includes(i); // 숙어·문형이 있는 문장만 파랗게
   const [title, ...lines] = src, [titleTr, ...linesTr] = tr;
   const n = lines.length;
   const srcTag = langTag(lang), trTag = langTag(native);
@@ -107,55 +108,53 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
   const saved = at >= 0 && !!findSaved('s', cards[at]);
 
   return (
-    <>
-      <div className="para-scroll">
-        <article className="para-card">
-          <header className="para-head">
-            <span className="para-meta"><b>{LANG_ABBR[lang] || lang.toUpperCase()}</b>{tt(m.cat)} · {tt(m.level)}</span>
-            <h1 lang={srcTag}>{title}</h1>
-            <p lang={trTag}>{titleTr}</p>
-            <div className="para-prog" role="progressbar" aria-valuemin={0} aria-valuemax={n} aria-valuenow={heard.size} aria-label={tt('들은 문장')}>
-              <i><i style={{ transform: `scaleX(${heard.size / n})` }} /></i>
-              <span className={done ? 'fin' : ''}>{done ? <><Icon name="check" />{tt('다 들었어요')}</> : tt('들은 문장 {a}/{b}', { a: heard.size, b: n })}</span>
-            </div>
-          </header>
-
-          <div className="para-view" role="radiogroup" aria-label={tt('보기 방식')}>
-            <button role="radio" aria-checked={!both} className={both ? '' : 'on'} onClick={() => setBoth(false)}>{tt('원문만')}</button>
-            <button role="radio" aria-checked={both} className={both ? 'on' : ''} onClick={() => setBoth(true)}>{tt('해석 같이')}</button>
+    <div className="para-main">
+      <article className="para-card">
+        <header className="para-head">
+          <span className="para-meta"><b>{LANG_ABBR[lang] || lang.toUpperCase()}</b>{tt(m.cat)} · {tt(m.level)}</span>
+          <h1 lang={srcTag}>{title}</h1>
+          <p><small>{tt('제목')}</small> · <span lang={trTag}>{titleTr}</span></p>
+          <div className="para-prog" role="progressbar" aria-valuemin={0} aria-valuemax={n} aria-valuenow={heard.size} aria-label={tt('들은 문장')}>
+            <i><i style={{ transform: `scaleX(${heard.size / n})` }} /></i>
+            <span className={done ? 'fin' : ''}>{done ? <><Icon name="check" />{tt('다 들었어요')}</> : tt('들은 문장 {a}/{b}', { a: heard.size, b: n })}</span>
           </div>
+        </header>
 
-          <div className={`para-text${at >= 0 ? ' focus' : ''}${both ? ' both' : ''}`}>
-            {lines.map((l, i) => (
-              <Fragment key={i}>
-                {i > 0 && !both && !NO_SPACE[lang] && ' '}
-                <span role="button" tabIndex={0} className={`s${i === at ? ' cur' : ''}`}
-                  onClick={() => pick(i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(i); } }}>
-                  <span className="en" lang={srcTag}>{i === at || both ? <Marked line={l} /> : plain(l)}</span>
-                  {findSaved('s', cards[i]) && <svg className="sv" viewBox="0 0 24 24" aria-label={tt('저장함')}><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z" /></svg>}
-                  {both && <span className="ko" lang={trTag}><Marked line={linesTr[i]} /></span>}
-                </span>
-              </Fragment>
+        <div className="para-view" role="radiogroup" aria-label={tt('보기 방식')}>
+          <button role="radio" aria-checked={!both} className={both ? '' : 'on'} onClick={() => setBoth(false)}>{tt('원문만')}</button>
+          <button role="radio" aria-checked={both} className={both ? 'on' : ''} onClick={() => setBoth(true)}>{tt('해석 같이')}</button>
+        </div>
+
+        <div className={`para-text${at >= 0 ? ' focus' : ''}${playing ? ' live' : ''}${both ? ' both' : ''}`}>
+          {lines.map((l, i) => (
+            <Fragment key={i}>
+              {i > 0 && !both && !NO_SPACE[lang] && ' '}
+              <span role="button" tabIndex={0} className={`s${i === at ? ' cur' : ''}`}
+                onClick={() => pick(i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(i); } }}>
+                <span className="en" lang={srcTag}>{isKey(i) && (i === at || both) ? <Marked line={l} /> : plain(l)}</span>
+                {findSaved('s', cards[i]) && <svg className="sv" viewBox="0 0 24 24" aria-label={tt('저장함')}><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z" /></svg>}
+                {both && <span className="ko" lang={trTag}>{isKey(i) ? <Marked line={linesTr[i]} /> : plain(linesTr[i])}</span>}
+              </span>
+            </Fragment>
+          ))}
+        </div>
+
+        {!!m.k?.length && <section className="para-words">
+          <h2>{tt('이 문단의 표현')}</h2>
+          <ul>
+            {lines.map((l, i) => isKey(i) && (
+              <li key={i}><button className={i === at ? 'on' : ''} onClick={() => pick(i)}><span lang={srcTag}>{mark(l, 0)}</span><small lang={trTag}>{mark(linesTr[i], 0)}</small></button></li>
             ))}
-          </div>
+          </ul>
+        </section>}
 
-          <section className="para-words">
-            <h2>{tt('이 문단의 표현')}</h2>
-            <ul>
-              {lines.map((l, i) => (
-                <li key={i}><button className={i === at ? 'on' : ''} onClick={() => pick(i)}><span lang={srcTag}>{mark(l, 0)}</span><small lang={trTag}>{mark(linesTr[i], 0)}</small></button></li>
-              ))}
-            </ul>
-          </section>
+        <nav className="para-nav">
+          <Button kind="light" disabled={!onPrev} onClick={onPrev}>{tt('이전 문단')}</Button>
+          <Button kind="dark" disabled={!onNext} onClick={onNext}>{tt('다음 문단')}</Button>
+        </nav>
+      </article>
 
-          <nav className="para-nav">
-            <Button kind="light" disabled={!onPrev} onClick={onPrev}>{tt('이전 문단')}</Button>
-            <Button kind="dark" disabled={!onNext} onClick={onNext}>{tt('다음 문단')}</Button>
-          </nav>
-        </article>
-      </div>
-
-      {/* 듣기 바: 어디까지 내려가도 같은 자리에 있어요. 문장을 고르면 그 문장 뜻이 나와요 */}
+      {/* 듣기 바: 글 카드 아래 늘 같은 자리에 있어요. 문장을 고르면 그 문장 뜻이 나와요 */}
       <div className="para-bar">
         <div className="pb-top">
           <span className="pb-n">{at >= 0 ? <><b>{at + 1}</b> / {n}</> : tt('{n}문장', { n })}</span>
@@ -164,8 +163,8 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
         </div>
         <div className="pb-text" aria-live="polite">
           {at < 0 ? <p className="pb-ko pb-dim">{tt('문장을 누르면 뜻이 나와요')}</p>
-            : both ? <p key={at} className="pb-ko pb-key"><b lang={srcTag}>{mark(lines[at], 0)}</b><span lang={trTag}>{mark(linesTr[at], 0)}</span></p>
-            : <p key={at} className="pb-ko" lang={trTag}><Marked line={linesTr[at]} /></p>}
+            : both && isKey(at) ? <p key={at} className="pb-ko pb-key"><b lang={srcTag}>{mark(lines[at], 0)}</b><span lang={trTag}>{mark(linesTr[at], 0)}</span></p>
+            : <p key={at} className="pb-ko" lang={trTag}>{isKey(at) ? <Marked line={linesTr[at]} /> : plain(linesTr[at])}</p>}
         </div>
         {at >= 0 && (
           <ul key={at} className="pb-words" aria-label={tt('이 문장의 단어')}>
@@ -183,6 +182,6 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
           <SpeedSeg play={(v) => { speed.current = v; }} /> {/* 속도만 바꾸고 바로 읽지는 않아요 */}
         </div>
       </div>
-    </>
+    </div>
   );
 }

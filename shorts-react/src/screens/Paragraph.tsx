@@ -2,34 +2,33 @@ import { useEffect, useMemo, useState } from 'react';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
 import { Icon } from '../components/Icon';
+import { ChapterSheet } from '../components/ChapterSheet';
 import { ParaCard } from '../components/ParaCard';
 import { loadParas, PARAS, PARA_TEXT } from '../data/paragraph';
 import { feedCards, videoCards } from '../lib/feed';
-import { orderParas, paraKey } from '../lib/paraOrder';
+import { chapters, paraKey, paraLangs, resume } from '../lib/paraOrder';
 import { useStore } from '../store';
-import type { AppState } from '../types';
 import { useUi } from '../ui';
-
-// 앱을 켤 때 한 번 정해요: 듣거나 저장하는 사이에 순서가 바뀌지 않게. 다 들은 문단은 다음에 켤 때 뒤로 가요
-let start: { done: string[]; likes: Record<string, number>; at: string } | undefined;
-function begin(s: AppState) {
-  const likes: Record<string, number> = {};
-  s.saved.forEach((x) => { likes[x.card.cat] = (likes[x.card.cat] ?? 0) + 1; });
-  return { done: s.paraDone, likes, at: s.paraDone.includes(s.paraAt) ? '' : s.paraAt }; // 다 들은 문단에서 껐으면 새 문단부터
-}
 
 export function Paragraph() {
   const ui = useUi();
   const { state, set } = useStore();
   const { learn, level, native } = state;
-  const from = (start ??= begin(state));
-  const list = useMemo(() => orderParas(PARAS, { learn, level, done: from.done, likes: from.likes }), [learn, level, from]);
-  const [cur, setCur] = useState(from.at);
-  const i = Math.max(0, list.findIndex((r) => paraKey(r.lang, r.m.id) === cur));
-  const para = list[i];
-  const key = para && paraKey(para.lang, para.m.id);
-  useEffect(() => { if (key) { from.at = key; set({ paraAt: key }); } }, [key, from, set]);
-  const move = (d: number) => (list[i + d] ? () => setCur(paraKey(list[i + d].lang, list[i + d].m.id)) : undefined);
+  const langs = useMemo(() => paraLangs(learn), [learn]);
+  const [at, setAt] = useState(state.paraAt);
+  // 보던 문단의 언어를 더는 안 배우면 첫 번째 언어로
+  const now = langs.find((l) => at.startsWith(`${l}/`) || at === paraKey(l, 'saturday')) ?? langs[0];
+  const chs = useMemo(() => (now ? chapters(PARAS, now) : []), [now]);
+  const flat = useMemo(() => chs.flatMap((c) => c.list), [chs]);
+  // 들어올 때 한 번: 다 들은 문단에서 나갔으면 그다음부터
+  const [opened, setOpened] = useState(false);
+  const cur = opened && flat.some((m) => paraKey(now, m.id) === at) ? at : now ? resume(chs, now, at, state.paraDone, level) : '';
+  useEffect(() => { setOpened(true); if (cur) { setAt(cur); set({ paraAt: cur }); } }, [cur, set]);
+  const i = flat.findIndex((m) => paraKey(now, m.id) === cur);
+  const para = useMemo(() => (flat[i] ? { lang: now, m: flat[i] } : undefined), [flat, i, now]);
+  const key = cur;
+  const move = (d: number) => (flat[i + d] ? () => setAt(paraKey(now, flat[i + d].id)) : undefined);
+  const chapter = chs.findIndex((c) => !!para && c.list.includes(para.m));
 
   const lang = para?.lang;
   const [failed, setFailed] = useState(false);
@@ -52,9 +51,14 @@ export function Paragraph() {
         <div className="ft-row">
           <div className="mode-tabs">
             <button onClick={() => ui.go('feed')}><Icon name="copy" />{tt('문장')}<small>{textN}</small></button>
-            <button className="on" aria-current="page"><Icon name="book" />{tt('문단')}<small>{list.length}</small></button>
+            <button className="on" aria-current="page"><Icon name="book" />{tt('문단')}<small>{flat.length}</small></button>
             <button hidden onClick={() => ui.go('shorts')}><Icon name="play" />{tt('쇼츠')}<small>{vidN}</small></button>
           </div>
+          {para && (
+            <button className="ft-btn" aria-haspopup="dialog" onClick={() => ui.openSheet(<ChapterSheet langs={langs} now={key} onPick={setAt} />)}>
+              {tt('챕터 {n}', { n: chapter + 1 })}<small>{chs[chapter].list.indexOf(para.m) + 1}/{chs[chapter].list.length}</small><Icon name="chev" />
+            </button>
+          )}
         </div>
       </div>
 
