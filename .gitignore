@@ -18,4 +18,7 @@ tools/audio/backup-gemini-raw/
 tools/audio/backup-old-changes/
 shorts-react/public/listen.html
 tools/audio/.r2_done
-tools/audio/para-out/
+
+# 문단 음성 (R2에만 올려요. 미리보기용 링크도 깃에 안 넣어요)
+tools/audio/para-out
+shorts-react/public/audio/para/??

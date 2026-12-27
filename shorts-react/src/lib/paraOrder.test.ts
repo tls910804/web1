@@ -1,29 +1,31 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { countParas, orderParas, paraKey, type ParaMeta } from './paraOrder.ts';
+import { chapters, paraKey, paraLangs, resume, type ParaMeta } from './paraOrder.ts';
 import { lineCard, plain } from './paraText.ts';
 
-const m = (id: string, level: string, cat: string, en: number, ja = en, place = 'all'): ParaMeta => ({ id, level, cat, place, d: [en, 0, ja, 0, 0, 0, 0] });
-const ids = (l: ReturnType<typeof orderParas>) => l.map((r) => r.m.id).join('');
+const m = (id: string, level: string, en: number, ja = en): ParaMeta => ({ id, level, cat: '집', place: 'all', o: [en, 0, ja, 0, 0, 0, 0] });
+const ids = (l: ReturnType<typeof chapters>) => l.map((c) => c.list.map((x) => x.id).join('')).join('|');
 
-// 난이도 순서, 같은 난이도는 그 언어로 쉬운 것부터
-const list = [m('c', '고급', '집', 1), m('b', '중급', '집', 1), m('y', '초급', '여행', 9, 1), m('x', '초급', '일상', 2, 8)];
-assert.equal(ids(orderParas(list, { learn: ['en'], level: '전체' })), 'xybc');
-assert.equal(ids(orderParas(list, { learn: ['ja'], level: '초급' })), 'yx');
-// 언어 번갈아, 개수는 언어마다 세요
-const two = orderParas(list, { learn: ['en', 'ja'], level: '전체' });
-assert.deepEqual(two.map((r) => r.lang), ['en', 'ja', 'en', 'ja', 'en', 'ja', 'en', 'ja']);
-assert.equal(countParas(list, ['en', 'ja'], '전체'), two.length);
-assert.equal(countParas(list, ['en'], '초급'), 2);
-// 다 들은 것은 뒤로 (그 언어 것만)
-assert.equal(ids(orderParas(list, { learn: ['en'], level: '초급', done: [paraKey('en', 'x'), paraKey('ja', 'y')] })), 'yx');
-// 그 나라 이야기 → 많이 저장한 분류. 다음 묶음(11번째부터)은 앞으로 못 와요
-const many = Array.from({ length: 11 }, (_, i) => m(String.fromCharCode(97 + i), '초급', `분류${i}`, i, i, i === 5 || i === 10 ? 'en' : 'all'));
-assert.equal(ids(orderParas(many, { learn: ['en'], level: '전체', likes: { 분류3: 2, 분류1: 1 } })), 'fdbaceghijk');
-// 같은 분류가 연달아 안 나와요
-const crowd = ['집', '집', '집', '여행', '일상'].map((c, i) => m(`${i}`, '초급', c, i));
-const cats = orderParas(crowd, { learn: ['en'], level: '전체' }).map((r) => r.m.cat);
-assert.ok(cats.every((c, i) => c !== cats[i - 1]), cats.join());
+// 초급→고급, 그 언어의 차례대로
+const list = [m('c', '고급', 3), m('b', '중급', 2), m('y', '초급', 1, 0), m('x', '초급', 0, 1)];
+assert.equal(ids(chapters(list, 'en')), 'xy|b|c');
+assert.equal(ids(chapters(list, 'ja')), 'yx|b|c');
+// 10개씩, 끝에 조금 남으면 앞 챕터에
+assert.deepEqual(chapters(Array.from({ length: 21 }, (_, i) => m(`${i}`, '초급', i)), 'en').map((c) => c.list.length), [10, 11]);
+// 이어 보기: 보던 것 → 다 들었으면 그다음 → 뒤에 없으면 앞에서 안 들은 것. 처음이면 고른 난이도부터
+const chs = chapters(list, 'en'), go = (last: string, done: string[] = [], lv = '') => resume(chs, 'en', last, done, lv);
+assert.equal(go(''), 'en/x');
+assert.equal(go('', [], '중급'), 'en/b');
+{
+  const c = chapters([...list, m('s', '입문', -1)], 'en');
+  assert.equal(ids(c), 's|xy|b|c');
+  assert.equal(resume(c, 'en', '', [], '초급'), 'en/s'); // 초급을 골랐어도 첫걸음부터
+}
+assert.equal(go('en/y'), 'en/y');
+assert.equal(go('en/y', ['en/y']), 'en/b');
+assert.equal(go('en/c', ['en/c', 'en/x']), 'en/y');
+assert.equal(go('en/c', ['en/x', 'en/y', 'en/b', 'en/c']), 'en/x');
+assert.deepEqual(paraLangs(['fr', 'ko']), ['ko']);
 // 예전 토요일 문단은 음성·저장 이름이 그대로
 assert.equal(paraKey('en', 'saturday'), 'saturday');
 assert.equal(paraKey('ko', 'saturday'), 'ko/saturday');
@@ -31,11 +33,12 @@ assert.equal(paraKey('ko', 'saturday'), 'ko/saturday');
 // 실제 데이터: 빠지거나 겹치는 문단이 없고, 7개 언어 파일이 목차와 문장·번호까지 맞아요
 const read = (n: string) => JSON.parse(readFileSync(new URL(`../data/para/${n}.json`, import.meta.url), 'utf8'));
 const index = read('index') as ParaMeta[], langs = ['en', 'ko', 'ja', 'zh', 'es', 'id', 'vi'];
-const all = orderParas(index, { learn: langs, level: '전체' });
-assert.equal(new Set(all.map((r) => paraKey(r.lang, r.m.id))).size, index.length * 7);
-// 두 언어를 같이 배우면 같은 이야기가 가까이에서 또 안 나와요
-const pair = orderParas(index, { learn: ['en', 'ko'], level: '전체' }).map((r) => r.m.id);
-assert.ok(pair.every((id, i) => !pair.slice(Math.max(0, i - 20), i).includes(id) || i > 100), '같은 이야기가 너무 가까워요');
+for (const l of langs) {
+  const c = chapters(index, l);
+  assert.equal(new Set(c.flatMap((x) => x.list.map((p) => p.id))).size, index.length, l);
+  assert.ok(c.every((x) => x.list.length >= 5), l);
+  assert.equal(c[0].list[0].id, 'start-01', l);
+}
 const nums = (s: string) => [...s.matchAll(/\[(\d) /g)].map((x) => x[1]).sort().join();
 const en = read('en') as Record<string, string[]>;
 for (const l of langs) {

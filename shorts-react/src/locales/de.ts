@@ -561,6 +561,7 @@ export const de: Record<string, string> = {
   "첫 단어 힌트 보기": "Tipp: erstes Wort",
   "첫 단어: {w}": "Erstes Wort: {w}",
   "첫 카드 보러 가기": "Erste Karte ansehen",
+  "입문": "Erste Schritte",
   "초급": "Anfänger",
   "촘촘하게": "Dicht",
   "최고 {n}일": "Rekord {n} Tage",
@@ -831,4 +832,8 @@ export const de: Record<string, string> = {
   "개인정보처리방침": "Datenschutzerklärung",
   "무엇을 어디에 얼마나 보관하는지": "Was wir wo und wie lange speichern",
   "문단": "Absätze",
+  "챕터": "Kapitel",
+  "챕터 {n}": "Kapitel {n}",
+  "쉬운 것부터 차례대로예요. 챕터 1부터 하나씩 들어 보세요.": "Vom Leichten zum Schweren. Fang mit Kapitel 1 an und geh der Reihe nach vor.",
+  "제목": "Titel",
 };

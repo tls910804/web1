@@ -12,7 +12,7 @@ import { romanOf } from '../lib/romanCard';
 import { cardsStatus } from '../lib/cards';
 import { allCats, countFeed, feedCards, allCards, tabList, videoCards } from '../lib/feed';
 import { PARAS } from '../data/paragraph';
-import { countParas } from '../lib/paraOrder';
+import { paraLangs } from '../lib/paraOrder';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
 import { ding, KoLine } from './Exercise';
 import { LEVELS } from '../constants';
@@ -146,7 +146,11 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 
   // 목록이 바뀌면 현재 위치로 다시 스크롤한다
   const listKey = useMemo(() => cards.map((c) => c.id).join(), [cards]);
-  const lo = Math.max(0, index - 3), hi = Math.min(cards.length, index + 4);
+  // 카드를 만들어 두는 가운데 자리. 멈추지 않고 계속 넘기면 index보다 먼저 따라가요
+  const [mid, setMid] = useState(index);
+  useLayoutEffect(() => setMid(index), [index]);
+  const lo = Math.max(0, mid - 3), hi = Math.min(cards.length, mid + 4);
+  const from = Math.max(0, lo - 15), to = Math.min(cards.length, hi + 15); // 그 밖의 15장은 빈 카드: 멈출 자리가 없으면 수십 장이 한 번에 넘어가요
   useLayoutEffect(() => {
     const el = listRef.current;
     let at = Math.min(index, Math.max(cards.length - 1, 0));
@@ -199,6 +203,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
       actsRef.current.style.opacity = off && !matchMedia('(prefers-reduced-motion:reduce)').matches ? `${1 - off * 2}` : '';
     }
     if (i !== passed.current) { passed.current = i; navigator.vibrate?.(6); if (!onlyVideo) flick(); }
+    if (Math.abs(i - mid) >= 2) setMid(i);
     // scrollend가 없는 브라우저를 위해: 120ms 동안 움직임이 없으면 멈춘 걸로
     clearTimeout(settle.current);
     settle.current = window.setTimeout(commit, 120);
@@ -271,7 +276,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const modeSw = (
     <div className="mode-tabs">
       <button className={onlyVideo ? '' : 'on'} onClick={() => ui.go('feed')}><Icon name="copy" />{tt('문장')}<small>{textCards.length}</small></button>
-      <button onClick={() => ui.go('para')}><Icon name="book" />{tt('문단')}<small>{countParas(PARAS, state.learn, state.level)}</small></button>
+      <button onClick={() => ui.go('para')}><Icon name="book" />{tt('문단')}<small>{paraLangs(state.learn).length && PARAS.length}</small></button>
       <button hidden className={onlyVideo ? 'on sh' : ''} onClick={() => ui.go('shorts')}> {/* 쇼츠 탭은 당분간 숨김 */}<Icon name="play" />{tt('쇼츠')}<small>{vidCards.length}</small></button>
     </div>
   );
@@ -298,8 +303,8 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
           </div>
         ) : <>
           {/* 카드가 2,000장이 넘어서, 지금 카드 앞뒤 3장만 만들고 나머지는 위아래 빈 공간 하나씩으로 채워요 (스크롤 길이는 그대로) */}
-          <div style={{ height: `${lo * 100}%` }} aria-hidden />
-          {cards.slice(lo, hi).map((c, k) => { const i = lo + k; return (
+          <div style={{ height: `${from * 100}%` }} aria-hidden />
+          {cards.slice(from, to).map((c, k) => { const i = from + k; return i < lo || i >= hi ? <article className="card" key={c.id} aria-hidden /> : (
           c.video?.full || (overlay && c.video) ? (
           <article className={`card full${c.id === curId ? ' cur' : ''}`} key={c.id}>
             <div className="card-body vcard">
@@ -330,7 +335,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
             </div>
           </article>
           )); })}
-          <div style={{ height: `${(cards.length - hi) * 100}%` }} aria-hidden />
+          <div style={{ height: `${(cards.length - to) * 100}%` }} aria-hidden />
         </>}
       </div>
 

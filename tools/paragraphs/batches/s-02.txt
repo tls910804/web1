@@ -1,0 +1,89 @@
+@ start-11 | 입문 | 약속 | all
+en | What time is it? | [0 What time is it] [1 now]? | It is [0 seven o'clock]. | [0 What time] is [1 dinner]? | [1 Dinner] is [0 at eight]. | But [0 I am hungry] [1 now]!
+ko | 몇 시예요? | [1 지금] [0 몇 시예요]? | [0 일곱 시]예요. | [1 저녁]은 [0 몇 시]예요? | [1 저녁]은 [0 여덟 시에] 먹어요. | 그런데 [1 지금] [0 배고파요]!
+ja | 何時ですか | [1 今]、[0 何時ですか]。 | [0 七時]です。 | [1 晩ご飯]は[0 何時]ですか。 | [1 晩ご飯]は[0 八時]です。 | でも、[1 今][0 お腹がすきました]！
+zh | 几点了？ | [1 现在][0 几点了]？ | [0 七点]了。 | [1 晚饭][0 几点]吃？ | [1 晚饭][0 八点]吃。 | 可是我[1 现在][0 饿了]！
+es | ¿Qué hora es? | ¿[0 Qué hora es] [1 ahora]? | Son [0 las siete]. | ¿[0 A qué hora] es la [1 cena]? | La [1 cena] es [0 a las ocho]. | ¡Pero [1 ahora] [0 tengo hambre]!
+id | Jam Berapa? | [1 Sekarang] [0 jam berapa]? | [0 Jam tujuh]. | [1 Makan malam] [0 jam berapa]? | [1 Makan malam] [0 jam delapan]. | Tapi [1 sekarang] [0 saya lapar]!
+vi | Mấy giờ rồi? | [1 Bây giờ] là [0 mấy giờ]? | [0 Bảy giờ]. | [1 Bữa tối] lúc [0 mấy giờ]? | [1 Bữa tối] [0 lúc tám giờ]. | Nhưng [1 bây giờ] [0 mình đói rồi]!
+
+@ start-12 | 입문 | 약속 | all
+en | Today is Friday | [0 What day is it] [1 today]? | [1 Today] is [0 Friday]. | [1 Tomorrow] is [0 Saturday]. | [1 Saturday] is [0 a day off]. | [0 I love] [1 Friday]!
+ko | 오늘은 금요일 | [1 오늘] [0 무슨 요일이에요]? | [1 오늘]은 [0 금요일]이에요. | [1 내일]은 [0 토요일]이에요. | [1 토요일]은 [0 쉬는 날]이에요. | 저는 [1 금요일]이 [0 정말 좋아요]!
+ja | 今日は金曜日 | [1 今日]は[0 何曜日ですか]。 | [1 今日]は[0 金曜日]です。 | [1 明日]は[0 土曜日]です。 | [1 土曜日]は[0 休みの日]です。 | 私は[1 金曜日]が[0 大好きです]！
+zh | 今天星期五 | [1 今天][0 星期几]？ | [1 今天]是[0 星期五]。 | [1 明天]是[0 星期六]。 | [1 星期六][0 休息]。 | [0 我最喜欢][1 星期五]！
+es | Hoy es viernes | ¿[0 Qué día es] [1 hoy]? | [1 Hoy] es [0 viernes]. | [1 Mañana] es [0 sábado]. | El [1 sábado] es [0 día libre]. | ¡[0 Me encanta] el [1 viernes]!
+id | Hari Ini Jumat | [1 Hari ini] [0 hari apa]? | [1 Hari ini] [0 hari Jumat]. | [1 Besok] [0 hari Sabtu]. | [1 Sabtu] itu [0 hari libur]. | [0 Saya suka sekali] [1 hari Jumat]!
+vi | Hôm nay là thứ Sáu | [1 Hôm nay] là [0 thứ mấy]? | [1 Hôm nay] là [0 thứ Sáu]. | [1 Ngày mai] là [0 thứ Bảy]. | [1 Thứ Bảy] là [0 ngày nghỉ]. | [0 Mình rất thích] [1 thứ Sáu]!
+
+@ start-13 | 입문 | 카페·식당 | all
+en | I like tea | [0 Do you like] [1 coffee]? | No, [0 I don't like] [1 coffee]. | Then [0 what do you like]? | [0 I like] [1 tea]. | [0 I like] [1 cake] too!
+ko | 저는 차를 좋아해요 | [1 커피] [0 좋아해요]? | 아니요, [1 커피]는 [0 안 좋아해요]. | 그럼 [0 뭐 좋아해요]? | [1 차]를 [0 좋아해요]. | [1 케이크]도 [0 좋아해요]!
+ja | お茶が好きです | [1 コーヒー]は[0 好きですか]。 | いいえ、[1 コーヒー]は[0 好きじゃないです]。 | じゃあ、[0 何が好きですか]。 | [1 お茶]が[0 好きです]。 | [1 ケーキ]も[0 好きです]！
+zh | 我喜欢茶 | [0 你喜欢][1 咖啡]吗？ | 不，[0 我不喜欢][1 咖啡]。 | 那[0 你喜欢什么]？ | [0 我喜欢][1 茶]。 | 我也[0 喜欢][1 蛋糕]！
+es | Me gusta el té | ¿[0 Te gusta] el [1 café]? | No, [0 no me gusta] el [1 café]. | Entonces, ¿[0 qué te gusta]? | [0 Me gusta] el [1 té]. | ¡También [0 me gusta] la [1 tarta]!
+id | Saya Suka Teh | [0 Kamu suka] [1 kopi]? | Tidak, [0 saya tidak suka] [1 kopi]. | Lalu [0 kamu suka apa]? | [0 Saya suka] [1 teh]. | Saya juga [0 suka] [1 kue]!
+vi | Mình thích trà | [0 Bạn thích] [1 cà phê] không? | Không, [0 mình không thích] [1 cà phê]. | Vậy [0 bạn thích gì]? | [0 Mình thích] [1 trà]. | Mình cũng [0 thích] [1 bánh ngọt]!
+
+@ start-14 | 입문 | 여행 | all
+en | Left or right? | [0 Excuse me]. | [0 Where is] the [1 toilet]? | It is [0 over there]. | On the [1 left], [0 right]? | No, it is [0 on the right].
+ko | 왼쪽이에요, 오른쪽이에요? | [0 저기요]. | [1 화장실]이 [0 어디예요]? | [0 저쪽]이에요. | [1 왼쪽][0 이죠]? | 아니요, [0 오른쪽에] 있어요.
+ja | 左ですか、右ですか | [0 すみません]。 | [1 トイレ]は[0 どこですか]。 | [0 あちら]です。 | [1 左][0 ですよね]。 | いいえ、[0 右に]あります。
+zh | 左边还是右边？ | [0 请问一下]。 | [1 洗手间][0 在哪儿]？ | [0 在那边]。 | 在[1 左边]，[0 对吧]？ | 不，[0 在右边]。
+es | ¿Izquierda o derecha? | [0 Perdona]. | ¿[0 Dónde está] el [1 baño]? | Está [0 allí]. | A la [1 izquierda], ¿[0 verdad]? | No, está [0 a la derecha].
+id | Kiri atau Kanan? | [0 Permisi]. | [1 Toilet] [0 di mana]? | [0 Di sebelah sana]. | Di [1 kiri], [0 kan]? | Bukan, [0 di kanan].
+vi | Bên trái hay bên phải? | [0 Xin lỗi cho mình hỏi]. | [1 Nhà vệ sinh] [0 ở đâu]? | [0 Ở đằng kia]. | Bên [1 trái], [0 đúng không]? | Không, [0 ở bên phải].
+
+@ start-15 | 입문 | 집 | all
+en | No bread today | [0 I am hungry]. | [0 What do you want]? | [0 I want] [1 bread]. | [0 There is no] [1 bread]. | But [0 there is] [1 rice]!
+ko | 오늘은 빵이 없어요 | [0 배고파요]. | [0 뭐 먹고 싶어요]? | [1 빵] [0 먹고 싶어요]. | [1 빵]은 [0 없어요]. | 그런데 [1 밥]은 [0 있어요]!
+ja | 今日はパンがありません | [0 お腹がすきました]。 | [0 何が食べたいですか]。 | [1 パン]が[0 食べたいです]。 | [1 パン]は[0 ありません]。 | でも、[1 ご飯]は[0 あります]！
+zh | 今天没有面包 | [0 我饿了]。 | [0 你想吃什么]？ | [0 我想吃][1 面包]。 | [0 没有][1 面包]。 | 不过[0 有][1 米饭]！
+es | Hoy no hay pan | [0 Tengo hambre]. | ¿[0 Qué quieres]? | [0 Quiero] [1 pan]. | [0 No hay] [1 pan]. | ¡Pero [0 hay] [1 arroz]!
+id | Hari Ini Tidak Ada Roti | [0 Saya lapar]. | [0 Mau makan apa]? | [0 Saya mau] [1 roti]. | [0 Tidak ada] [1 roti]. | Tapi [0 ada] [1 nasi]!
+vi | Hôm nay không có bánh mì | [0 Mình đói rồi]. | [0 Bạn muốn ăn gì]? | [0 Mình muốn ăn] [1 bánh mì]. | [0 Không có] [1 bánh mì]. | Nhưng [0 có] [1 cơm]!
+
+@ start-16 | 입문 | 일상 | all
+en | Rain or snow? | [0 How is] the [1 weather] today? | It is [0 very] [1 cold]. | [0 Is it raining] [1 now]? | No, [0 it is snowing]. | Wow, [0 let's go] [1 outside]!
+ko | 비예요, 눈이에요? | 오늘 [1 날씨] [0 어때요]? | [0 아주] [1 추워요]. | [1 지금] [0 비가 와요]? | 아니요, [0 눈이 와요]. | 와, [1 밖에] [0 나가요]!
+ja | 雨ですか、雪ですか | 今日の[1 天気]は[0 どうですか]。 | [0 とても][1 寒いです]。 | [1 今]、[0 雨が降っていますか]。 | いいえ、[0 雪が降っています]。 | わあ、[1 外]に[0 行きましょう]！
+zh | 下雨还是下雪？ | 今天[1 天气][0 怎么样]？ | [0 很][1 冷]。 | [1 现在][0 在下雨吗]？ | 没有，[0 在下雪]。 | 哇，[0 我们去][1 外面]吧！
+es | ¿Lluvia o nieve? | ¿[0 Qué tal] el [1 tiempo] hoy? | Hace [0 mucho] [1 frío]. | ¿[0 Está lloviendo] [1 ahora]? | No, [0 está nevando]. | ¡Hala, [0 vamos] [1 fuera]!
+id | Hujan atau Salju? | [0 Bagaimana] [1 cuaca] hari ini? | [1 Dingin] [0 sekali]. | [1 Sekarang] [0 hujan, ya]? | Tidak, [0 turun salju]. | Wah, [0 ayo] ke [1 luar]!
+vi | Mưa hay tuyết? | [1 Thời tiết] hôm nay [0 thế nào]? | [0 Rất] [1 lạnh]. | [1 Bây giờ] [0 trời đang mưa à]? | Không, [0 tuyết đang rơi]. | Ồ, [0 mình ra] [1 ngoài] đi!
+
+@ start-17 | 입문 | 집 | all
+en | Whose room is it? | [0 This is] my [1 room]. | [0 There is] a [1 bed]. | [0 There is] a [1 desk] too. | A [1 cat] is [0 on the bed]. | So [0 this is] the [1 cat]'s room.
+ko | 누구 방이에요? | [0 여기는] 제 [1 방]이에요. | [1 침대]가 [0 있어요]. | [1 책상]도 [0 있어요]. | [1 고양이]가 [0 침대 위에] 있어요. | 그래서 [0 여기는] [1 고양이] 방이에요.
+ja | 誰の部屋ですか | [0 ここは]私の[1 部屋]です。 | [1 ベッド]が[0 あります]。 | [1 机]も[0 あります]。 | [1 猫]が[0 ベッドの上に]います。 | だから、[0 ここは][1 猫]の部屋です。
+zh | 这是谁的房间？ | [0 这是]我的[1 房间]。 | [0 有]一张[1 床]。 | 还[0 有]一张[1 桌子]。 | [1 猫][0 在床上]。 | 所以[0 这是][1 猫]的房间。
+es | ¿De quién es la habitación? | [0 Esta es] mi [1 habitación]. | [0 Hay] una [1 cama]. | También [0 hay] un [1 escritorio]. | Un [1 gato] está [0 en la cama]. | Así que [0 esta es] la habitación del [1 gato].
+id | Kamar Siapa Ini? | [0 Ini] [1 kamar] saya. | [0 Ada] [1 tempat tidur]. | [0 Ada] [1 meja] juga. | [1 Kucing] ada [0 di atas tempat tidur]. | Jadi, [0 ini] kamar [1 kucing].
+vi | Phòng của ai? | [0 Đây là] [1 phòng] của mình. | [0 Có] một cái [1 giường]. | Cũng [0 có] một cái [1 bàn]. | Con [1 mèo] ở [0 trên giường]. | Vậy [0 đây là] phòng của [1 mèo].
+
+@ start-18 | 입문 | 여행 | all
+en | One more time | [0 Do you understand]? | [1 Sorry], [0 I don't understand]. | Please [0 speak] [1 slowly]. | [0 One more time], please. | Ah, [0 I understand] [1 now]!
+ko | 한 번 더요 | [0 이해했어요]? | [1 죄송해요], [0 이해 못 했어요]. | [1 천천히] [0 말해] 주세요. | [0 한 번 더] 말해 주세요. | 아, [1 이제] [0 알겠어요]!
+ja | もう一度 | [0 わかりますか]。 | [1 すみません]、[0 わかりません]。 | [1 ゆっくり][0 話して]ください。 | [0 もう一度]お願いします。 | あ、[1 今][0 わかりました]！
+zh | 再说一遍 | [0 你明白吗]？ | [1 对不起]，[0 我不明白]。 | 请[1 慢慢][0 说]。 | 请[0 再说一遍]。 | 啊，[1 现在][0 我明白了]！
+es | Una vez más | ¿[0 Entiendes]? | [1 Perdón], [0 no entiendo]. | [0 Habla] [1 despacio], por favor. | [0 Una vez más], por favor. | ¡Ah, [1 ahora] [0 entiendo]!
+id | Sekali Lagi | [0 Kamu mengerti]? | [1 Maaf], [0 saya tidak mengerti]. | Tolong [0 bicara] [1 pelan-pelan]. | Tolong [0 sekali lagi]. | Ah, [1 sekarang] [0 saya mengerti]!
+vi | Một lần nữa | [0 Bạn hiểu không]? | [1 Xin lỗi], [0 mình không hiểu]. | Bạn [0 nói] [1 chậm] thôi nhé. | [0 Một lần nữa] nhé. | À, [1 bây giờ] [0 mình hiểu rồi]!
+
+@ start-19 | 입문 | 일상 | all
+en | Up at seven | I [0 get up] [1 at seven]. | I [0 wash] my [1 face]. | I [0 drink] [1 water]. | I [0 go to] [1 school]. | Oh no, [0 today is] [1 Sunday]!
+ko | 일곱 시에 일어나요 | [1 일곱 시에] [0 일어나요]. | [1 얼굴]을 [0 씻어요]. | [1 물]을 [0 마셔요]. | [1 학교]에 [0 가요]. | 앗, [0 오늘은] [1 일요일]이에요!
+ja | 七時に起きます | [1 七時に][0 起きます]。 | [1 顔]を[0 洗います]。 | [1 水]を[0 飲みます]。 | [1 学校]に[0 行きます]。 | あっ、[0 今日は][1 日曜日]です！
+zh | 七点起床 | 我[1 七点][0 起床]。 | 我[0 洗][1 脸]。 | 我[0 喝][1 水]。 | 我[0 去][1 学校]。 | 哎呀，[0 今天是][1 星期天]！
+es | A las siete | [0 Me levanto] [1 a las siete]. | [0 Me lavo] la [1 cara]. | [0 Bebo] [1 agua]. | [0 Voy a] la [1 escuela]. | ¡Ay, [0 hoy es] [1 domingo]!
+id | Bangun Jam Tujuh | Saya [0 bangun] [1 jam tujuh]. | Saya [0 mencuci] [1 muka]. | Saya [0 minum] [1 air]. | Saya [0 pergi ke] [1 sekolah]. | Aduh, [0 hari ini] [1 hari Minggu]!
+vi | Dậy lúc bảy giờ | Mình [0 thức dậy] [1 lúc bảy giờ]. | Mình [0 rửa] [1 mặt]. | Mình [0 uống] [1 nước]. | Mình [0 đi đến] [1 trường]. | Ôi, [0 hôm nay là] [1 Chủ nhật]!
+
+@ start-20 | 입문 | 연락 | all
+en | Where are you now? | [0 Hello]? | [0 Where are you] [1 now]? | [0 I am at] [1 home]. | [0 What are you doing]? | [0 I am waiting for] my [1 pizza].
+ko | 지금 어디예요? | [0 여보세요]? | [1 지금] [0 어디예요]? | [1 집]에 [0 있어요]. | [0 뭐 하고 있어요]? | [1 피자]를 [0 기다리고 있어요].
+ja | 今どこですか | [0 もしもし]。 | [1 今]、[0 どこですか]。 | [1 家]に[0 います]。 | [0 何をしていますか]。 | [1 ピザ]を[0 待っています]。
+zh | 你现在在哪儿？ | [0 喂]？ | 你[1 现在][0 在哪儿]？ | [0 我在][1 家]。 | [0 你在做什么]？ | [0 我在等][1 披萨]。
+es | ¿Dónde estás ahora? | ¿[0 Diga]? | ¿[0 Dónde estás] [1 ahora]? | [0 Estoy en] [1 casa]. | ¿[0 Qué haces]? | [0 Estoy esperando] mi [1 pizza].
+id | Kamu di Mana Sekarang? | [0 Halo]? | [0 Kamu di mana] [1 sekarang]? | [0 Saya di] [1 rumah]. | [0 Kamu sedang apa]? | [0 Saya sedang menunggu] [1 piza].
+vi | Bây giờ bạn ở đâu? | [0 A lô]? | [1 Bây giờ] [0 bạn ở đâu]? | [0 Mình ở] [1 nhà]. | [0 Bạn đang làm gì]? | [0 Mình đang đợi] [1 pizza].

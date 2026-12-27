@@ -1,0 +1,89 @@
+@ start-21 | 입문 | 쇼핑 | all
+en | Too big | This [1 shirt] is [0 pretty]. | [0 Do you have] a [1 blue] one? | [0 Yes, here it is]. | It is [0 too] [1 big]. | [0 Do you have] a [1 small] one?
+ko | 너무 커요 | 이 [1 셔츠] [0 예뻐요]. | [1 파란색] [0 있어요]? | [0 네, 여기 있어요]. | [0 너무] [1 커요]. | [1 작은 거] [0 있어요]?
+ja | 大きすぎます | この[1 シャツ]、[0 きれいですね]。 | [1 青いの]は[0 ありますか]。 | [0 はい、こちらです]。 | ちょっと[1 大き][0 すぎます]。 | [1 小さいの]は[0 ありますか]。
+zh | 太大了 | 这件[1 衬衫][0 很好看]。 | [0 有][1 蓝色]的吗？ | [0 有，在这儿]。 | [0 太][1 大]了。 | [0 有][1 小]的吗？
+es | Demasiado grande | Esta [1 camisa] es [0 bonita]. | ¿[0 Tienes] una [1 azul]? | [0 Sí, aquí está]. | Es [0 demasiado] [1 grande]. | ¿[0 Tienes] una [1 pequeña]?
+id | Terlalu Besar | [1 Kemeja] ini [0 bagus]. | [0 Ada] yang [1 biru]? | [0 Ada, ini dia]. | Ini [0 terlalu] [1 besar]. | [0 Ada] yang [1 kecil]?
+vi | To quá | Cái [1 áo sơ mi] này [0 đẹp]. | [0 Có] cái [1 màu xanh dương] không? | [0 Có, đây ạ]. | Cái này [1 to] [0 quá]. | [0 Có] cái [1 nhỏ] không?
+
+@ start-22 | 입문 | 약속 | all
+en | See you at six | [0 Are you free] [1 tomorrow]? | Yes, [0 I am free]. | [0 Let's eat] [1 together]. | [0 Sounds good]. What [1 time]? | [0 See you] [1 at six]!
+ko | 여섯 시에 만나요 | [1 내일] [0 시간 있어요]? | 네, [0 시간 있어요]. | [1 같이] [0 밥 먹어요]. | [0 좋아요]. 몇 [1 시]에요? | [1 여섯 시에] [0 만나요]!
+ja | 六時に会いましょう | [1 明日]、[0 時間がありますか]。 | はい、[0 あります]。 | [1 一緒に][0 食べましょう]。 | [0 いいですね]。何[1 時]ですか。 | [1 六時に][0 会いましょう]！
+zh | 六点见 | [1 明天][0 你有空吗]？ | 有，[0 我有空]。 | 我们[1 一起][0 吃饭吧]。 | [0 好啊]。几[1 点]？ | [1 六点][0 见]！
+es | Nos vemos a las seis | ¿[0 Estás libre] [1 mañana]? | Sí, [0 estoy libre]. | [0 Vamos a comer] [1 juntos]. | [0 Me parece bien]. ¿A qué [1 hora]? | ¡[0 Nos vemos] [1 a las seis]!
+id | Sampai Jumpa Jam Enam | [1 Besok] [0 kamu ada waktu]? | Ya, [0 saya ada waktu]. | [0 Ayo makan] [1 bersama]. | [0 Boleh]. [1 Jam] berapa? | [0 Sampai jumpa] [1 jam enam]!
+vi | Hẹn gặp lúc sáu giờ | [1 Ngày mai] [0 bạn rảnh không]? | Có, [0 mình rảnh]. | [1 Cùng nhau] [0 đi ăn nhé]. | [0 Được đấy]. Mấy [1 giờ]? | [0 Hẹn gặp bạn] [1 lúc sáu giờ]!
+
+@ start-23 | 입문 | 카페·식당 | all
+en | Two of those | [0 How many people]? | [0 Two people]. The [1 menu], please. | [0 What is good] [1 here]? | The [1 chicken] is [0 delicious]. | [0 Then] [1 two] of those, please!
+ko | 그거 두 개요 | [0 몇 분이세요]? | [0 두 명]이요. [1 메뉴판] 주세요. | [1 여기]는 [0 뭐가 맛있어요]? | [1 닭고기]가 [0 맛있어요]. | [0 그럼] 그거 [1 두 개] 주세요!
+ja | それを二つ | [0 何名様ですか]。 | [0 二人]です。[1 メニュー]をください。 | [1 ここ]は[0 何がおいしいですか]。 | [1 鶏肉]が[0 おいしいです]。 | [0 じゃあ]、それを[1 二つ]ください！
+zh | 要两份 | [0 几位]？ | [0 两位]。请给我[1 菜单]。 | [1 这里][0 什么好吃]？ | [1 鸡肉][0 很好吃]。 | [0 那]请给我[1 两份]！
+es | Dos de esos | ¿[0 Cuántos sois]? | [0 Somos dos]. La [1 carta], por favor. | ¿[0 Qué está bueno] [1 aquí]? | El [1 pollo] está [0 buenísimo]. | ¡[0 Entonces], [1 dos], por favor!
+id | Minta Dua | [0 Berapa orang]? | [0 Dua orang]. Minta [1 menunya]. | [1 Di sini] [0 apa yang enak]? | [1 Ayamnya] [0 enak]. | [0 Kalau begitu], minta [1 dua]!
+vi | Cho mình hai phần | [0 Mấy người ạ]? | [0 Hai người]. Cho mình xem [1 thực đơn]. | [1 Ở đây] [0 món gì ngon]? | [1 Thịt gà] [0 ngon lắm]. | [0 Vậy] cho mình [1 hai phần]!
+
+@ start-24 | 입문 | 여행 | all
+en | The airport bus | Does this [1 bus] [0 go to] the [2 airport]? | No, [0 it doesn't go] [1 there]. | [0 Which] [1 bus] goes there? | [0 Take] [1 number three]. | [0 Thank you so much]!
+ko | 공항 가는 버스 | 이 [1 버스] [2 공항]에 [0 가요]? | 아니요, [1 거기]는 [0 안 가요]. | [0 어느] [1 버스]가 가요? | [1 삼 번]을 [0 타세요]. | [0 정말 고맙습니다]!
+ja | 空港へ行くバス | この[1 バス]は[2 空港]に[0 行きますか]。 | いいえ、[1 そこ]には[0 行きません]。 | [0 どの][1 バス]が行きますか。 | [1 三番]に[0 乗ってください]。 | [0 本当にありがとうございます]！
+zh | 去机场的公交车 | 这辆[1 公交车][0 去][2 机场]吗？ | 不，[0 不去][1 那儿]。 | [0 哪辆][1 公交车]去？ | [0 坐][1 三路]。 | [0 非常感谢]！
+es | El autobús del aeropuerto | ¿Este [1 autobús] [0 va al] [2 aeropuerto]? | No, [0 no va] [1 allí]. | ¿[0 Qué] [1 autobús] va? | [0 Coge] el [1 número tres]. | ¡[0 Muchas gracias]!
+id | Bus ke Bandara | [1 Bus] ini [0 pergi ke] [2 bandara]? | Tidak, [0 tidak pergi] [1 ke sana]. | [1 Bus] [0 yang mana] yang ke sana? | [0 Naik] [1 nomor tiga]. | [0 Terima kasih banyak]!
+vi | Xe buýt ra sân bay | [1 Xe buýt] này có [0 đi đến] [2 sân bay] không? | Không, xe này [0 không đi] [1 đến đó]. | [1 Xe buýt] [0 nào] đi đến đó? | Bạn [0 đi] xe [1 số ba] nhé. | [0 Cảm ơn bạn nhiều]!
+
+@ start-25 | 입문 | 병원 | all
+en | My head hurts | [0 Where does it hurt]? | My [1 head] [0 hurts]. | [0 Do you have] a [1 fever]? | Yes, [0 a little]. | [0 Take] this [1 medicine] and rest.
+ko | 머리가 아파요 | [0 어디가 아파요]? | [1 머리]가 [0 아파요]. | [1 열]이 [0 있어요]? | 네, [0 조금] 있어요. | 이 [1 약]을 [0 먹고] 쉬세요.
+ja | 頭が痛いです | [0 どこが痛いですか]。 | [1 頭]が[0 痛いです]。 | [1 熱]は[0 ありますか]。 | はい、[0 少し]あります。 | この[1 薬]を[0 飲んで]、休んでください。
+zh | 我头疼 | [0 哪儿疼]？ | 我[1 头][0 疼]。 | [1 发烧][0 了吗]？ | 嗯，[0 有一点儿]。 | [0 吃]这个[1 药]，好好休息。
+es | Me duele la cabeza | ¿[0 Dónde te duele]? | [0 Me duele] la [1 cabeza]. | ¿[0 Tienes] [1 fiebre]? | Sí, [0 un poco]. | [0 Toma] esta [1 medicina] y descansa.
+id | Kepala Saya Sakit | [0 Sakit di mana]? | [1 Kepala] saya [0 sakit]. | [0 Apakah ada] [1 demam]? | Ya, [0 sedikit]. | [0 Minum] [1 obat] ini dan istirahat.
+vi | Mình bị đau đầu | [0 Bạn đau ở đâu]? | Mình [0 đau] [1 đầu]. | [0 Bạn có bị] [1 sốt] không? | Có, [0 một chút]. | Bạn [0 uống] [1 thuốc] này rồi nghỉ nhé.
+
+@ start-26 | 입문 | 학교 | all
+en | Can you swim? | [0 Can you] [1 swim]? | No, [0 I can't] [1 swim]. | [0 Can you] [1 cook]? | Yes, [0 I can] [1 cook]. | [0 Great], I am [1 hungry]!
+ko | 수영할 수 있어요? | [1 수영][0 할 수 있어요]? | 아니요, [1 수영] [0 못 해요]. | [1 요리][0 할 수 있어요]? | 네, [1 요리][0 할 수 있어요]. | [0 잘됐네요], 저 [1 배고파요]!
+ja | 泳げますか | [1 水泳]が[0 できますか]。 | いいえ、[1 水泳]は[0 できません]。 | [1 料理]が[0 できますか]。 | はい、[1 料理]は[0 できます]。 | [0 よかった]、私は[1 お腹がすいています]！
+zh | 你会游泳吗？ | [0 你会][1 游泳]吗？ | 不，[0 我不会][1 游泳]。 | [0 你会][1 做饭]吗？ | 会，[0 我会][1 做饭]。 | [0 太好了]，我[1 饿了]！
+es | ¿Sabes nadar? | ¿[0 Sabes] [1 nadar]? | No, [0 no sé] [1 nadar]. | ¿[0 Sabes] [1 cocinar]? | Sí, [0 sé] [1 cocinar]. | ¡[0 Genial], tengo [1 hambre]!
+id | Bisa Berenang? | [0 Kamu bisa] [1 berenang]? | Tidak, [0 saya tidak bisa] [1 berenang]. | [0 Kamu bisa] [1 memasak]? | Ya, [0 saya bisa] [1 memasak]. | [0 Bagus], saya [1 lapar]!
+vi | Bạn biết bơi không? | [0 Bạn biết] [1 bơi] không? | Không, [0 mình không biết] [1 bơi]. | [0 Bạn biết] [1 nấu ăn] không? | Có, [0 mình biết] [1 nấu ăn]. | [0 Tuyệt quá], mình đang [1 đói]!
+
+@ start-27 | 입문 | 드라마·영화 | all
+en | Movie night yesterday | [0 What did you do] [1 yesterday]? | I [0 met] a [1 friend]. | We [0 watched] a [1 movie]. | [0 Was it] [1 fun]? | I don't know. [0 I fell asleep].
+ko | 어제 본 영화 | [1 어제] [0 뭐 했어요]? | [1 친구]를 [0 만났어요]. | 같이 [1 영화]를 [0 봤어요]. | [1 재미][0 있었어요]? | 몰라요. [0 잠들었어요].
+ja | 昨日の映画 | [1 昨日]、[0 何をしましたか]。 | [1 友達]に[0 会いました]。 | 一緒に[1 映画]を[0 見ました]。 | [1 面白][0 かったですか]。 | わかりません。[0 寝てしまいました]。
+zh | 昨天的电影 | 你[1 昨天][0 做什么了]？ | 我[0 见了][1 朋友]。 | 我们[0 看了][1 电影]。 | [1 有意思][0 吗]？ | 不知道。[0 我睡着了]。
+es | La película de ayer | ¿[0 Qué hiciste] [1 ayer]? | [0 Quedé con] un [1 amigo]. | [0 Vimos] una [1 película]. | ¿[0 Fue] [1 divertida]? | No lo sé. [0 Me dormí].
+id | Film Kemarin | [0 Kamu melakukan apa] [1 kemarin]? | Saya [0 bertemu] [1 teman]. | Kami [0 menonton] [1 film]. | [0 Apakah filmnya] [1 seru]? | Tidak tahu. [0 Saya tertidur].
+vi | Bộ phim hôm qua | [1 Hôm qua] [0 bạn làm gì]? | Mình [0 gặp] [1 bạn]. | Bọn mình [0 xem] [1 phim]. | Phim [0 có] [1 hay] không? | Mình không biết. [0 Mình ngủ mất].
+
+@ start-28 | 입문 | 감정 | all
+en | Happy today | [0 You look] [1 happy]. | Yes, I am [0 so] [1 happy]. | [0 Why]? | [1 Today] is [0 my birthday]. | [0 Happy birthday]!
+ko | 오늘 기분 좋아요 | [1 기분 좋아] [0 보여요]. | 네, [0 정말] [1 기분 좋아요]. | [0 왜요]? | [1 오늘]이 [0 제 생일]이에요. | [0 생일 축하해요]!
+ja | 今日はうれしい | [1 うれし][0 そうですね]。 | はい、[0 とても][1 うれしいです]。 | [0 どうしてですか]。 | [1 今日]は[0 私の誕生日]です。 | [0 お誕生日おめでとうございます]！
+zh | 今天很开心 | [0 你看起来]很[1 开心]。 | 是的，我[0 特别][1 开心]。 | [0 为什么]？ | [1 今天]是[0 我的生日]。 | [0 生日快乐]！
+es | Hoy estoy feliz | [0 Pareces] [1 feliz]. | Sí, estoy [0 muy] [1 feliz]. | ¿[0 Por qué]? | [1 Hoy] es [0 mi cumpleaños]. | ¡[0 Feliz cumpleaños]!
+id | Senang Hari Ini | [0 Kamu kelihatan] [1 senang]. | Ya, saya [1 senang] [0 sekali]. | [0 Kenapa]? | [1 Hari ini] [0 ulang tahun saya]. | [0 Selamat ulang tahun]!
+vi | Hôm nay mình vui | [0 Trông bạn] [1 vui] thế. | Ừ, mình [0 rất] [1 vui]. | [0 Tại sao vậy]? | [1 Hôm nay] là [0 sinh nhật mình]. | [0 Chúc mừng sinh nhật]!
+
+@ start-29 | 입문 | 회사 | all
+en | My job | [0 What do you do]? | I [0 work at] a [1 bakery]. | [0 Is] the [1 work] hard? | Yes, [0 but] it is [1 fun]. | And the [1 bread] is [0 free]!
+ko | 제가 하는 일 | [0 무슨 일 하세요]? | [1 빵집]에서 [0 일해요]. | [1 일]이 [0 힘들어요]? | 네, [0 하지만] [1 재미있어요]. | 그리고 [1 빵]이 [0 공짜예요]!
+ja | 私の仕事 | [0 お仕事は何ですか]。 | [1 パン屋]で[0 働いています]。 | [1 仕事]は[0 大変ですか]。 | はい、[0 でも][1 楽しいです]。 | それに、[1 パン]が[0 無料です]！
+zh | 我的工作 | [0 你做什么工作]？ | 我[0 在][1 面包店]工作。 | [1 工作][0 累吗]？ | 累，[0 但是][1 很有意思]。 | 而且[1 面包][0 免费]！
+es | Mi trabajo | ¿[0 A qué te dedicas]? | [0 Trabajo en] una [1 panadería]. | ¿[0 Es duro] el [1 trabajo]? | Sí, [0 pero] es [1 divertido]. | ¡Y el [1 pan] es [0 gratis]!
+id | Pekerjaan Saya | [0 Apa pekerjaan kamu]? | Saya [0 bekerja di] [1 toko roti]. | [0 Apakah] [1 pekerjaannya] berat? | Ya, [0 tapi] [1 menyenangkan]. | Dan [1 rotinya] [0 gratis]!
+vi | Công việc của mình | [0 Bạn làm nghề gì]? | Mình [0 làm ở] [1 tiệm bánh]. | [1 Công việc] [0 có vất vả không]? | Có, [0 nhưng] [1 vui]. | Mà [1 bánh] còn [0 miễn phí] nữa!
+
+@ start-30 | 입문 | 여행 | all
+en | To the sea tomorrow | [0 I will go to] the [1 sea] tomorrow. | [0 Who are you going with]? | I will go [0 by myself]. | [0 Can I go] [1 with you]? | [0 Of course]! Let's go [1 together].
+ko | 내일은 바다로 | 내일 [1 바다]에 [0 갈 거예요]. | [0 누구랑 가요]? | [0 혼자] 갈 거예요. | [1 같이] [0 가도 돼요]? | [0 물론이죠]! [1 같이] 가요.
+ja | 明日は海へ | 明日、[1 海]に[0 行くつもりです]。 | [0 誰と行きますか]。 | [0 一人で]行きます。 | [1 一緒に][0 行ってもいいですか]。 | [0 もちろんです]！[1 一緒に]行きましょう。
+zh | 明天去海边 | 明天[0 我要去][1 海边]。 | [0 你和谁去]？ | 我[0 一个人]去。 | [0 我可以][1 跟你一起]去吗？ | [0 当然可以]！我们[1 一起]去吧。
+es | Mañana, al mar | Mañana [0 voy a ir al] [1 mar]. | ¿[0 Con quién vas]? | Voy [0 solo]. | ¿[0 Puedo ir] [1 contigo]? | ¡[0 Claro que sí]! Vamos [1 juntos].
+id | Besok ke Laut | Besok [0 saya akan pergi ke] [1 laut]. | [0 Kamu pergi dengan siapa]? | Saya pergi [0 sendirian]. | [0 Boleh saya ikut] [1 denganmu]? | [0 Tentu saja]! Ayo pergi [1 bersama].
+vi | Ngày mai ra biển | Ngày mai [0 mình sẽ đi] [1 biển]. | [0 Bạn đi với ai]? | Mình đi [0 một mình]. | [0 Mình đi] [1 cùng bạn] được không? | [0 Tất nhiên rồi]! Mình đi [1 cùng nhau] nhé.
