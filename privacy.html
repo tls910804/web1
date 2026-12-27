@@ -43,7 +43,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><td>AI 기능을 쓸 때</td><td>내가 쓰거나 말한 글, 바로 앞 대화 몇 줄, 고른 언어, 임의로 만든 기기 번호</td><td>답을 만드는 동안만 처리하고 서버에 보관하지 않아요.</td></tr>
 <tr><td>사용량을 셀 때</td><td>임의 기기 번호와 인터넷 주소(IP)별 하루 사용 횟수</td><td>약 하루(26시간) 뒤 자동 삭제</td></tr>
 <tr><td>그룹방에 로그인할 때</td><td>Google의 회원 번호를 알아볼 수 없게 바꾼 계정 번호, 로그인 상태, 만 14세가 넘었는지, 별명·자기소개·프로필 사진. 이름, 이메일, 비밀번호, 생년월일은 받지 않아요</td><td>탈퇴하면 바로 삭제. 1년 동안 로그인하거나 방에 들어가지 않으면 자동 삭제. 만 14세가 안 됐으면 바로 삭제</td></tr>
-<tr><td>그룹방</td><td>별명, 프로필 사진, 자기소개(40자), 보낸 메시지, 계정 번호</td><td>방이 열린 24시간 동안 보관하고, 방이 닫히면 삭제</td></tr>
+<tr><td>그룹방</td><td>별명, 프로필 사진, 자기소개(40자), 보낸 메시지, 계정 번호</td><td>방이 닫히지 않아 계속 보관하고, 탈퇴하거나 1년 동안 쓰지 않으면 삭제</td></tr>
 <tr><td>1대1 방</td><td>위와 같음</td><td>방이 열린 7일 동안 보관하고, 방이 닫히면 삭제</td></tr>
 <tr><td>방에서 신고할 때</td><td>신고된 말과 앞뒤 몇 줄, 또는 신고된 별명·자기소개·사진, 신고 이유, 신고된 사람의 계정 번호</td><td>방이 닫힌 뒤에도 30일 동안 보관하고 자동 삭제. 신고한 사람의 계정 번호는 하루 횟수를 세는 데만 쓰고 하루 뒤 삭제</td></tr>
 <tr><td>차단하거나 이용이 막힐 때</td><td>차단한 사람과 차단된 사람의 계정 번호, 운영자가 막은 계정 번호와 별명</td><td>차단은 풀 때까지(길어도 1년), 운영자가 막은 기록은 막은 기간이 끝나거나 풀 때까지 보관. 이 기록은 탈퇴해도 기한까지 남아요</td></tr>
@@ -75,7 +75,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 
 <section class="card">
 <h2>5. 이용자의 권리</h2>
-<p>언제든 내 정보를 보거나 고치거나 지워 달라고, 처리를 멈춰 달라고 요청할 수 있어요. 서버에 남는 정보는 대부분 하루~7일 안에 저절로 지워지지만, 그룹방 계정은 그룹방 › 대화 목록 › 탈퇴하기로 바로 지울 수 있어요. 그 밖에 먼저 지우고 싶은 것이 있으면 아래 문의처로 알려 주세요. 만 14세 미만은 보호자의 동의를 받고 써 주세요.</p>
+<p>언제든 내 정보를 보거나 고치거나 지워 달라고, 처리를 멈춰 달라고 요청할 수 있어요. 서버에 남는 정보는 대부분 하루~7일 안에 저절로 지워지지만, 그룹방 계정과 그룹방에 쓴 말은 그룹방 › 대화 목록 › 탈퇴하기로 바로 지울 수 있어요. 그 밖에 먼저 지우고 싶은 것이 있으면 아래 문의처로 알려 주세요. 만 14세 미만은 보호자의 동의를 받고 써 주세요.</p>
 </section>
 
 <section class="card">
@@ -127,7 +127,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 <tr><td>When you use AI features</td><td>Text you write or say, the last few lines of the conversation, the selected language, a randomly generated device number</td><td>Processed only while the answer is being made and not kept on a server.</td></tr>
 <tr><td>When usage is counted</td><td>Daily usage count per random device number and internet address (IP)</td><td>Deleted automatically after about a day (26 hours)</td></tr>
 <tr><td>When you sign in for group rooms</td><td>An account number made by scrambling your Google member number so it cannot be recognized, sign-in status, whether you are 14 or older, nickname, self-introduction, profile photo. We do not receive your name, email, password or birth date</td><td>Deleted as soon as you delete your account. Deleted automatically if you do not sign in or enter a room for one year. Deleted right away if you are under 14.</td></tr>
-<tr><td>Group rooms</td><td>Nickname, profile photo, self-introduction (40 characters), messages sent, account number</td><td>Kept for the 24 hours the room is open, and deleted when the room closes</td></tr>
+<tr><td>Group rooms</td><td>Nickname, profile photo, self-introduction (40 characters), messages sent, account number</td><td>Rooms do not close, so this is kept until you delete your account or do not use it for one year, and then deleted</td></tr>
 <tr><td>1:1 rooms</td><td>Same as above</td><td>Kept for the 7 days the room is open, and deleted when the room closes</td></tr>
 <tr><td>When something is reported in a room</td><td>The reported message and a few lines around it, or the reported nickname, self-introduction and photo; the reason; the reported person’s account number</td><td>Kept for 30 days even after the room closes, then deleted automatically. The reporter’s account number is used only to count reports per day and is deleted after a day</td></tr>
 <tr><td>When someone is blocked or stopped from using rooms</td><td>Account numbers of the person who blocked and the person blocked; account number and nickname of an account stopped by the operator</td><td>Blocks are kept until you unblock (up to 1 year). Operator restrictions are kept until the period ends or the restriction is lifted. These records stay until then even if you delete your account</td></tr>
@@ -159,7 +159,7 @@ td{overflow-wrap:break-word}:lang(ja),:lang(zh){word-break:normal}main:lang(ja),
 
 <section class="card">
 <h2>5. Your rights</h2>
-<p>You can ask at any time to see, correct or delete your information, or to stop its processing. Most information left on the server is removed by itself within one to 7 days, and you can delete your group room account at once with Group room › Chats › Delete account. If you want anything else deleted sooner, let us know at the contact below. If you are under 14, please use the Service with your guardian’s consent.</p>
+<p>You can ask at any time to see, correct or delete your information, or to stop its processing. Most information left on the server is removed by itself within one to 7 days, and you can delete your group room account and what you wrote there at once with Group room › Chats › Delete account. If you want anything else deleted sooner, let us know at the contact below. If you are under 14, please use the Service with your guardian’s consent.</p>
 </section>
 
 <section class="card">
@@ -211,7 +211,7 @@ Email:<br>
 <tr><td>AI機能を使うとき</td><td>書いた、または話した文章、直前の会話数行、選んだ言語、無作為に作った端末番号</td><td>回答を作る間だけ処理し、サーバーには保管しません。</td></tr>
 <tr><td>利用量を数えるとき</td><td>無作為の端末番号とインターネットアドレス（IP）ごとの1日の利用回数</td><td>約1日（26時間）後に自動削除</td></tr>
 <tr><td>グループルームにログインするとき</td><td>Googleの会員番号を元に戻せない形に変えたアカウント番号、ログイン状態、14歳以上かどうか、ニックネーム・自己紹介・プロフィール写真。名前、メール、パスワード、生年月日は受け取りません</td><td>退会するとすぐに削除。1年間ログインもルームへの入室もないと自動削除。14歳未満の場合はすぐに削除</td></tr>
-<tr><td>グループルーム</td><td>ニックネーム、プロフィール写真、自己紹介（40文字）、送ったメッセージ、アカウント番号</td><td>ルームが開いている24時間保管し、ルームが閉じると削除</td></tr>
+<tr><td>グループルーム</td><td>ニックネーム、プロフィール写真、自己紹介（40文字）、送ったメッセージ、アカウント番号</td><td>ルームは閉じないため保管を続け、退会するか1年間利用しないと削除</td></tr>
 <tr><td>1対1ルーム</td><td>上と同じ</td><td>ルームが開いている7日間保管し、ルームが閉じると削除</td></tr>
 <tr><td>ルームで通報するとき</td><td>通報されたメッセージと前後数行、または通報されたニックネーム・自己紹介・写真、通報の理由、通報された人のアカウント番号</td><td>ルームが閉じた後も30日間保管し、自動的に削除。通報した人のアカウント番号は1日の回数を数えるためだけに使い、1日後に削除</td></tr>
 <tr><td>ブロックや利用制限のとき</td><td>ブロックした人とブロックされた人のアカウント番号、運営者が制限したアカウント番号とニックネーム</td><td>ブロックは解除するまで（最長1年）、運営者による制限の記録は期間が終わるか解除されるまで保管。退会してもこの記録は期限まで残ります</td></tr>
@@ -243,7 +243,7 @@ Email:<br>
 
 <section class="card">
 <h2>5. 利用者の権利</h2>
-<p>いつでもご自身の情報の閲覧・訂正・削除、処理の停止を請求できます。サーバーに残る情報のほとんどは1日～7日以内に自動的に削除されますが、グループルームのアカウントは グループ › トーク一覧 › 退会する ですぐに削除できます。そのほかに早く削除したいものがある場合は下記の連絡先にお知らせください。14歳未満の方は保護者の同意を得てご利用ください。</p>
+<p>いつでもご自身の情報の閲覧・訂正・削除、処理の停止を請求できます。サーバーに残る情報のほとんどは1日～7日以内に自動的に削除されますが、グループルームのアカウントとそこに書いたメッセージは グループ › トーク一覧 › 退会する ですぐに削除できます。そのほかに早く削除したいものがある場合は下記の連絡先にお知らせください。14歳未満の方は保護者の同意を得てご利用ください。</p>
 </section>
 
 <section class="card">
@@ -295,7 +295,7 @@ Email:<br>
 <tr><td>使用 AI 功能时</td><td>您写的或说的文字、之前的几行对话、所选语言、随机生成的设备编号</td><td>仅在生成回答期间处理，不保存在服务器上。</td></tr>
 <tr><td>统计使用量时</td><td>按随机设备编号和网络地址（IP）统计的每日使用次数</td><td>约一天（26 小时）后自动删除</td></tr>
 <tr><td>登录群聊房间时</td><td>将 Google 会员编号转换成无法识别的形式后得到的账号编号、登录状态、是否已满 14 岁、昵称、自我介绍、头像照片。我们不会获取姓名、邮箱、密码和出生日期</td><td>注销账号后立即删除。一年内没有登录或进入房间则自动删除。未满 14 岁则立即删除</td></tr>
-<tr><td>群聊房间</td><td>昵称、头像照片、自我介绍（40 字）、发送的消息、账号编号</td><td>在房间开放的 24 小时内保存，房间关闭后删除</td></tr>
+<tr><td>群聊房间</td><td>昵称、头像照片、自我介绍（40 字）、发送的消息、账号编号</td><td>房间不会关闭，因此持续保存，注销账号或一年未使用时删除</td></tr>
 <tr><td>一对一房间</td><td>同上</td><td>在房间开放的 7 天内保存，房间关闭后删除</td></tr>
 <tr><td>在房间中举报时</td><td>被举报的消息及前后几行，或被举报的昵称、自我介绍和照片，举报原因，被举报者的账号编号</td><td>房间关闭后仍保存 30 天，之后自动删除。举报者的账号编号仅用于统计每日次数，一天后删除</td></tr>
 <tr><td>屏蔽或被限制使用时</td><td>屏蔽方和被屏蔽方的账号编号，运营者限制的账号编号和昵称</td><td>屏蔽记录保存到取消为止（最长 1 年），运营者的限制记录保存到期限结束或解除为止。即使注销账号，这些记录也会保留到期限</td></tr>
@@ -327,7 +327,7 @@ Email:<br>
 
 <section class="card">
 <h2>5. 用户的权利</h2>
-<p>您可以随时要求查看、更正或删除自己的信息，或停止处理。留在服务器上的信息大多会在一天至 7 天内自动删除，群聊账号可通过 群聊 › 聊天列表 › 注销账号 立即删除。如果还有其他想提前删除的内容，请通过下面的联系方式告知。未满 14 周岁者请在监护人同意后使用。</p>
+<p>您可以随时要求查看、更正或删除自己的信息，或停止处理。留在服务器上的信息大多会在一天至 7 天内自动删除，群聊账号和您在群聊中发送的消息可通过 群聊 › 聊天列表 › 注销账号 立即删除。如果还有其他想提前删除的内容，请通过下面的联系方式告知。未满 14 周岁者请在监护人同意后使用。</p>
 </section>
 
 <section class="card">
@@ -379,7 +379,7 @@ Email:<br>
 <tr><td>Al usar funciones de IA</td><td>Lo que escribes o dices, las últimas líneas de la conversación, el idioma elegido, un número de dispositivo generado al azar</td><td>Se tratan solo mientras se crea la respuesta y no se conservan en el servidor.</td></tr>
 <tr><td>Al contar el uso</td><td>Número de usos diarios por número de dispositivo aleatorio y dirección de internet (IP)</td><td>Se borran automáticamente al cabo de aproximadamente un día (26 horas)</td></tr>
 <tr><td>Al iniciar sesión en las salas de grupo</td><td>Un número de cuenta obtenido al convertir tu número de miembro de Google en uno irreconocible, estado de la sesión, si tienes 14 años o más, apodo, presentación y foto de perfil. No recibimos tu nombre, correo, contraseña ni fecha de nacimiento</td><td>Se borran en cuanto eliminas tu cuenta. Se borran automáticamente si no inicias sesión ni entras en una sala durante un año. Si tienes menos de 14 años, se borran al momento</td></tr>
-<tr><td>Salas de grupo</td><td>Apodo, foto de perfil, presentación (40 caracteres), mensajes enviados, número de cuenta</td><td>Se conservan las 24 horas que la sala está abierta y se borran al cerrarse</td></tr>
+<tr><td>Salas de grupo</td><td>Apodo, foto de perfil, presentación (40 caracteres), mensajes enviados, número de cuenta</td><td>Las salas no se cierran, así que se conservan hasta que eliminas tu cuenta o pasas un año sin usarla, y entonces se borran</td></tr>
 <tr><td>Salas 1 a 1</td><td>Igual que arriba</td><td>Se conservan los 7 días que la sala está abierta y se borran al cerrarse</td></tr>
 <tr><td>Al denunciar en una sala</td><td>El mensaje denunciado y unas líneas cercanas, o el apodo, la presentación y la foto denunciados; el motivo; el número de cuenta de la persona denunciada</td><td>Se conservan 30 días aunque la sala se cierre y luego se borran automáticamente. El número de cuenta de quien denuncia solo se usa para contar las denuncias diarias y se borra al cabo de un día</td></tr>
 <tr><td>Al bloquear o restringir el uso</td><td>Números de cuenta de quien bloquea y de la persona bloqueada; número de cuenta y apodo de una cuenta restringida por el operador</td><td>Los bloqueos se conservan hasta que los quites (máximo 1 año). Las restricciones del operador, hasta que termine el plazo o se levanten. Estos registros se conservan hasta entonces aunque elimines tu cuenta</td></tr>
@@ -411,7 +411,7 @@ Email:<br>
 
 <section class="card">
 <h2>5. Tus derechos</h2>
-<p>En cualquier momento puedes pedir ver, corregir o borrar tu información, o que se detenga su tratamiento. La mayor parte de la información que queda en el servidor se borra sola en un plazo de uno a 7 días, y puedes borrar tu cuenta de las salas al momento en Grupo › Chats › Eliminar cuenta. Si quieres borrar algo más antes, avísanos en el contacto de abajo. Si tienes menos de 14 años, usa el Servicio con el consentimiento de tu tutor.</p>
+<p>En cualquier momento puedes pedir ver, corregir o borrar tu información, o que se detenga su tratamiento. La mayor parte de la información que queda en el servidor se borra sola en un plazo de uno a 7 días, y puedes borrar tu cuenta de las salas y lo que escribiste en ellas al momento en Grupo › Chats › Eliminar cuenta. Si quieres borrar algo más antes, avísanos en el contacto de abajo. Si tienes menos de 14 años, usa el Servicio con el consentimiento de tu tutor.</p>
 </section>
 
 <section class="card">
@@ -463,7 +463,7 @@ Correo:<br>
 <tr><td>Saat memakai fitur AI</td><td>Teks yang Anda tulis atau ucapkan, beberapa baris percakapan sebelumnya, bahasa pilihan, nomor perangkat buatan acak</td><td>Diproses hanya selama jawaban dibuat dan tidak disimpan di server.</td></tr>
 <tr><td>Saat menghitung pemakaian</td><td>Jumlah pemakaian harian per nomor perangkat acak dan alamat internet (IP)</td><td>Dihapus otomatis setelah sekitar sehari (26 jam)</td></tr>
 <tr><td>Saat masuk akun untuk ruang grup</td><td>Nomor akun hasil mengubah nomor anggota Google Anda agar tidak bisa dikenali, status masuk, apakah Anda berusia 14 tahun ke atas, nama panggilan, perkenalan diri, foto profil. Kami tidak menerima nama, email, kata sandi, dan tanggal lahir</td><td>Langsung dihapus saat Anda menghapus akun. Dihapus otomatis jika selama satu tahun tidak masuk akun atau masuk ruang. Langsung dihapus jika usia di bawah 14 tahun</td></tr>
-<tr><td>Ruang grup</td><td>Nama panggilan, foto profil, perkenalan diri (40 karakter), pesan terkirim, nomor akun</td><td>Disimpan selama 24 jam ruang dibuka, dan dihapus saat ruang ditutup</td></tr>
+<tr><td>Ruang grup</td><td>Nama panggilan, foto profil, perkenalan diri (40 karakter), pesan terkirim, nomor akun</td><td>Ruang tidak ditutup, jadi data disimpan sampai Anda menghapus akun atau tidak memakainya selama satu tahun, lalu dihapus</td></tr>
 <tr><td>Ruang 1:1</td><td>Sama seperti di atas</td><td>Disimpan selama 7 hari ruang dibuka, dan dihapus saat ruang ditutup</td></tr>
 <tr><td>Saat melapor di ruang</td><td>Pesan yang dilaporkan dan beberapa baris di sekitarnya, atau nama panggilan, perkenalan diri, dan foto yang dilaporkan; alasan; nomor akun orang yang dilaporkan</td><td>Disimpan 30 hari meskipun ruang sudah ditutup, lalu dihapus otomatis. Nomor akun pelapor hanya dipakai untuk menghitung jumlah laporan per hari dan dihapus setelah sehari</td></tr>
 <tr><td>Saat memblokir atau dibatasi</td><td>Nomor akun orang yang memblokir dan yang diblokir; nomor akun dan nama panggilan yang dibatasi pengelola</td><td>Blokir disimpan sampai Anda membukanya (paling lama 1 tahun). Pembatasan oleh pengelola disimpan sampai masanya berakhir atau dicabut. Catatan ini tetap disimpan sampai saat itu meskipun akun dihapus</td></tr>
@@ -495,7 +495,7 @@ Correo:<br>
 
 <section class="card">
 <h2>5. Hak pengguna</h2>
-<p>Kapan saja Anda dapat meminta untuk melihat, memperbaiki, atau menghapus informasi Anda, atau menghentikan pemrosesannya. Sebagian besar informasi yang tersisa di server terhapus sendiri dalam satu sampai 7 hari, dan akun ruang grup bisa langsung dihapus lewat Grup › Daftar obrolan › Hapus akun. Jika ada hal lain yang ingin dihapus lebih cepat, beri tahu kontak di bawah. Jika berusia di bawah 14 tahun, pakailah dengan persetujuan wali.</p>
+<p>Kapan saja Anda dapat meminta untuk melihat, memperbaiki, atau menghapus informasi Anda, atau menghentikan pemrosesannya. Sebagian besar informasi yang tersisa di server terhapus sendiri dalam satu sampai 7 hari, dan akun ruang grup dan pesan yang Anda tulis di sana bisa langsung dihapus lewat Grup › Daftar obrolan › Hapus akun. Jika ada hal lain yang ingin dihapus lebih cepat, beri tahu kontak di bawah. Jika berusia di bawah 14 tahun, pakailah dengan persetujuan wali.</p>
 </section>
 
 <section class="card">
@@ -547,7 +547,7 @@ Email:<br>
 <tr><td>Khi dùng tính năng AI</td><td>Văn bản bạn viết hoặc nói, vài dòng hội thoại ngay trước đó, ngôn ngữ đã chọn, mã thiết bị tạo ngẫu nhiên</td><td>Chỉ xử lý trong lúc tạo câu trả lời và không lưu trên máy chủ.</td></tr>
 <tr><td>Khi đếm lượng dùng</td><td>Số lần dùng mỗi ngày theo mã thiết bị ngẫu nhiên và địa chỉ internet (IP)</td><td>Tự động xóa sau khoảng một ngày (26 giờ)</td></tr>
 <tr><td>Khi đăng nhập phòng nhóm</td><td>Mã tài khoản được tạo bằng cách đổi mã thành viên Google thành dạng không nhận ra được, trạng thái đăng nhập, bạn đã đủ 14 tuổi hay chưa, biệt danh, lời giới thiệu, ảnh đại diện. Chúng tôi không nhận tên, email, mật khẩu và ngày sinh</td><td>Xóa ngay khi bạn xóa tài khoản. Tự động xóa nếu trong một năm bạn không đăng nhập hoặc vào phòng. Xóa ngay nếu bạn chưa đủ 14 tuổi</td></tr>
-<tr><td>Phòng nhóm</td><td>Biệt danh, ảnh đại diện, giới thiệu bản thân (40 ký tự), tin nhắn đã gửi, mã tài khoản</td><td>Lưu trong 24 giờ phòng mở, và xóa khi phòng đóng</td></tr>
+<tr><td>Phòng nhóm</td><td>Biệt danh, ảnh đại diện, giới thiệu bản thân (40 ký tự), tin nhắn đã gửi, mã tài khoản</td><td>Phòng không đóng nên thông tin được lưu cho đến khi bạn xóa tài khoản hoặc không sử dụng trong một năm, sau đó bị xóa</td></tr>
 <tr><td>Phòng 1:1</td><td>Giống như trên</td><td>Lưu trong 7 ngày phòng mở, và xóa khi phòng đóng</td></tr>
 <tr><td>Khi báo cáo trong phòng</td><td>Tin nhắn bị báo cáo và vài dòng xung quanh, hoặc biệt danh, lời giới thiệu và ảnh bị báo cáo; lý do; mã tài khoản của người bị báo cáo</td><td>Lưu 30 ngày kể cả sau khi phòng đóng, rồi tự động xóa. Mã tài khoản của người báo cáo chỉ dùng để đếm số lần báo cáo mỗi ngày và bị xóa sau một ngày</td></tr>
 <tr><td>Khi chặn hoặc bị hạn chế</td><td>Mã tài khoản của người chặn và người bị chặn; mã tài khoản và biệt danh bị đơn vị vận hành hạn chế</td><td>Việc chặn được lưu đến khi bạn bỏ chặn (tối đa 1 năm). Hạn chế của đơn vị vận hành được lưu đến khi hết hạn hoặc được gỡ. Các hồ sơ này vẫn được giữ đến lúc đó dù bạn xóa tài khoản</td></tr>
@@ -579,7 +579,7 @@ Email:<br>
 
 <section class="card">
 <h2>5. Quyền của người dùng</h2>
-<p>Bạn có thể yêu cầu xem, sửa hoặc xóa thông tin của mình, hoặc ngừng xử lý, vào bất cứ lúc nào. Phần lớn thông tin còn trên máy chủ sẽ tự xóa trong vòng một đến 7 ngày, và bạn có thể xóa ngay tài khoản phòng nhóm tại Phòng nhóm › Danh sách trò chuyện › Xóa tài khoản. Nếu muốn xóa sớm nội dung khác, hãy báo cho chúng tôi theo liên hệ bên dưới. Người dưới 14 tuổi vui lòng dùng khi có sự đồng ý của người giám hộ.</p>
+<p>Bạn có thể yêu cầu xem, sửa hoặc xóa thông tin của mình, hoặc ngừng xử lý, vào bất cứ lúc nào. Phần lớn thông tin còn trên máy chủ sẽ tự xóa trong vòng một đến 7 ngày, và bạn có thể xóa ngay tài khoản phòng nhóm và những gì bạn đã viết ở đó tại Phòng nhóm › Danh sách trò chuyện › Xóa tài khoản. Nếu muốn xóa sớm nội dung khác, hãy báo cho chúng tôi theo liên hệ bên dưới. Người dưới 14 tuổi vui lòng dùng khi có sự đồng ý của người giám hộ.</p>
 </section>
 
 <section class="card">

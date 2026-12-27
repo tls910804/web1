@@ -13,7 +13,7 @@ export type Person = { id: number; name: string; bio: string | null; gone: boole
 /** swear·contact: 별명이나 소개가 걸러져서 못 들어갔어요 */
 type Room = { at: 'wait' | 'on' | 'closed' | 'limit' | 'banned' | 'swear' | 'contact'; id: string; me: number; question: string; until: number; msgs: RoomMsg[]; people: Person[]; pics: Record<number, string> };
 /** lost: 보내는 사이 연결이 끊긴 말 */
-export type NoWhy = 'not_english' | 'length' | 'slow' | 'full' | 'lost' | 'away' | 'expired' | 'swear' | 'contact' | 'reports';
+export type NoWhy = 'not_english' | 'length' | 'slow' | 'lost' | 'away' | 'expired' | 'swear' | 'contact' | 'reports';
 export type Why = 'abuse' | 'sexual' | 'contact' | 'spam' | 'other';
 /** 1대1 방 자리표. 다른 폰에서 로그인하면 서버가 다시 줘요 */
 export type Dm = { room: string; pass: string; until: number; name: string; pic: string; learn?: string }; // learn: 그 방의 언어. 없으면 영어
@@ -34,10 +34,10 @@ export const unblock = async (id: string) => {
 const BEAT = 10 * 6e4; // 방을 보는 동안 이만큼마다 아직 있다고 알려요 (서버는 30분 소식이 없으면 자리를 내줄 수 있어요)
 
 export const leaveRoom = async (learn: string) => !!(await post('/leave', { learn })).d;
-/** 사람이 있는 다른 방으로. 'none': 갈 방이 없어요 */
+/** 사람이 있는 다른 방으로. 'none': 갈 방이 없어요, 'pay': 오늘 무료 횟수를 다 썼어요 */
 export const moveRoom = async (me: Me, learn: string) => {
   const { status, d } = await post('/move', { ...me, learn });
-  return d ? 'ok' : status === 409 ? 'none' : status === 429 ? 'limit' : 'fail';
+  return d ? 'ok' : status === 409 ? 'none' : status === 402 ? 'pay' : status === 429 ? 'limit' : 'fail';
 };
 
 /** 고른 사진을 가운데만 192px 정사각형 JPEG로 줄여요. 위치 같은 사진 정보는 다시 그리면서 빠져요 */
@@ -108,7 +108,7 @@ export function useRoom(me: Me, learn: string, onNo: (why: NoWhy, text: string, 
       w.onclose = (e) => {
         clearInterval(beat);
         if (dead) return;
-        if (e.code === 4005) setRoom((r) => ({ ...r, at: 'banned' })); else if (e.code === 4000 || (dm && (e.code === 4001 || e.code === 4003))) { back('lost'); setRoom((r) => ({ ...r, at: 'closed' })); } else again();
+        if (e.code === 4005) setRoom((r) => ({ ...r, at: 'banned' })); else if (dm && [4000, 4001, 4003].includes(e.code)) { back('lost'); setRoom((r) => ({ ...r, at: 'closed' })); } else again();
       };
     };
     open();

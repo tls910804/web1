@@ -23,14 +23,14 @@ import { useUi } from '../ui';
 import { GOOGLE, openDoc, useAccount, useLogin } from './Account';
 import { AskTip, Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, useMic, Words } from './ChatParts';
 
-// 그룹방: 모르는 사람들과 배우는 말로 얘기하는 하루짜리 방 (언어마다 따로). 들어가면 서버가 빈자리 있는 방을 무작위로 골라 줘요
+// 그룹방: 모르는 사람들과 배우는 말로 얘기하는 방 (언어마다 따로). 들어가면 서버가 빈자리 있는 방을 무작위로 골라 줘요
 const ME_KEY = 'room-me';
 const SEEN_KEY = 'room-seen'; // 처음 안내를 닫았는지
 const NAMES = ['Sunny', 'Mango', 'Cloud', 'Pebble', 'Coco', 'Maple', 'Pixel', 'Olive', 'Comet', 'Peach', 'Waffle', 'Breeze', 'Kiwi', 'Panda', 'Mocha', 'Star'];
 const anyName = () => NAMES[Math.floor(Math.random() * NAMES.length)];
 const WHY: Record<NoWhy, string> = {
   not_english: '방에는 {l}만 보낼 수 있어요', length: '너무 길어요. 조금 줄여 주세요', slow: '너무 빨라요. 잠시 뒤에 다시 보내 주세요',
-  full: '이 방에는 더 쓸 수 없어요', lost: '연결이 끊겨서 못 보냈어요. 다시 보내 주세요',
+  lost: '연결이 끊겨서 못 보냈어요. 다시 보내 주세요',
   away: '지금 방에 없는 사람이에요', expired: '요청이 끝났어요. 다시 요청해 달라고 해 주세요',
   swear: '욕설이 들어 있어서 못 보내요', contact: '전화번호, 이메일, 링크, 메신저 아이디는 보낼 수 없어요', reports: '오늘은 신고를 더 할 수 없어요. 급하면 문의 이메일로 알려 주세요',
 };
@@ -216,7 +216,7 @@ function List({ tabs, onRoom, onDm }: ListProps) {
         <p><b>{tt('대화 목록')}</b></p>
       </header>
       <div className="ct-body">
-        <Row face={<i className="rm-face tw:!bg-none tw:!bg-(--ds-tint) tw:!text-primary" aria-hidden="true"><Icon name="users" /></i>} title={tt('그룹방')} sub={tt('최대 6명 · 하루 뒤에 닫혀요')} onClick={onRoom} />
+        <Row face={<i className="rm-face tw:!bg-none tw:!bg-(--ds-tint) tw:!text-primary" aria-hidden="true"><Icon name="users" /></i>} title={tt('그룹방')} sub={tt('최대 6명까지 들어와요')} onClick={onRoom} />
         <Head text={tt('1:1 대화')} n={dms.length} />
         {dms.length ? dms.map((d) => <Row key={d.room} face={<Face name={d.name} pic={d.pic} c={d.name.charCodeAt(0)} />} title={d.name} sub={left(d.until)} onClick={() => onDm(d)} />)
           : <Note top title={tt('아직 1:1 대화가 없어요')} text={tt('그룹방에서 사람을 누르면 1:1 대화를 요청할 수 있어요')} />}
@@ -433,6 +433,11 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
     if (!alive.current) return;
     setMoving(false);
     if (got === 'ok') { toast(tt('다른 방에 들어왔어요')); onMoved(); }
+    // shortcut: 결제가 아직 없어서 안내만. 결제 붙일 때 여기서 시작
+    else if (got === 'pay') openDialog(tt('오늘의 무료 이동을 다 썼어요'), tt('프리미엄이면 다른 방으로 마음껏 옮길 수 있어요. 무료로는 하루에 한 번 옮길 수 있어요.'), [
+      { label: tt('닫기') },
+      { label: tt('프리미엄 시작하기'), kind: 'dark', fn: () => toast(tt('프리미엄은 준비 중이에요')) },
+    ]);
     else toast(got === 'none' ? tt('지금은 갈 수 있는 다른 방이 없어요. 조금 뒤에 다시 해 주세요') : got === 'limit' ? tt('오늘은 방을 더 바꿀 수 없어요') : tt('지금은 방을 못 바꿨어요. 잠시 뒤에 다시 해 주세요'));
   };
   const leaveDm = () => openDialog(tt('대화방에서 나갈까요?'), tt('나가면 이 대화는 다시 볼 수 없어요'), [
@@ -457,7 +462,7 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
         <p><b>{dm.name}</b><small role="status">{r.at === 'on' ? `${other?.gone ? tt('대화방을 나갔어요') : other?.on ? tt('접속 중') : tt('지금은 없어요')} · ${left(r.until)}` : r.at === 'wait' ? tt('연결하는 중…') : ''}</small></p>
         <Button variant="ghost" onClick={leaveDm}>{tt('나가기')}</Button>
       </header> : (r.at === 'on' || (r.at === 'wait' && r.question)) && <header className="rm-top">
-        <small role="status"><b>{tt('오늘의 질문')}</b> · {r.at === 'on' ? `${tt('{n}명', { n: here.length })} · ${left(r.until)}` : tt('연결하는 중…')}</small>
+        <small role="status"><b>{tt('오늘의 질문')}</b> · {r.at === 'on' ? `${tt('{n}명', { n: here.length })}` : tt('연결하는 중…')}</small>
         <h1 lang={tag}>{r.question}</h1>
         <div className="rm-acts">
           <Button variant="secondary" onClick={onList}><Icon name="chat" />{tt('대화 목록')}{loadDms().length > 0 && <i className="dot" />}</Button>
@@ -480,7 +485,7 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
             <ul>
               <li><i><Icon name="globe" /></i>{tt('{l}로만 보내요. 내 언어로 쓰면 {l}로 바꿔 드려요', { l })}</li>
               <li><i><Icon name="shield" /></i>{tt('전화번호, 주소, 다른 앱 아이디는 남기지 마세요')}</li>
-              <li><i><Icon name="clock" /></i>{tt('하루 뒤에 방이 닫히고 대화도 지워져요')}</li>
+              <li><i><Icon name="clock" /></i>{tt('방은 닫히지 않아요. 다른 방으로는 하루 한 번 무료로 옮겨요')}</li>
             </ul>
             <div className="rm-two"><Button variant="outline" onClick={editMe}>{tt('프로필 꾸미기')}</Button><Button onClick={read}>{tt('알겠어요')}</Button></div>
           </div>
@@ -534,7 +539,7 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
           </div>
         </>}
         {r.at === 'wait' && slow && r.msgs.length > 0 && <Alert role="status" className="tw:rounded-xl"><Icon name="offline" /><AlertDescription>{tt('연결이 끊겼어요. 다시 잇고 있어요')}</AlertDescription></Alert>}
-        {r.at === 'closed' && <Note icon="clock" title={dm ? tt('대화방이 닫혔어요') : tt('하루가 지나서 방이 닫혔어요')}>{dm ? list : <><Button onClick={onMoved}>{tt('새 방 보기')}</Button>{list}</>}</Note>}
+        {r.at === 'closed' && <Note icon="clock" title={tt('대화방이 닫혔어요')}>{list}</Note>}
         {r.at === 'limit' && <Note icon="clock" title={tt('오늘은 새 방에 더 들어갈 수 없어요')}>{list}</Note>}
         {r.at === 'banned' && <Note icon="shield" title={tt('지금은 그룹방을 쓸 수 없어요')} text={tt('규칙을 어겨서 이용이 막혔어요. 잘못된 것 같으면 문의 이메일로 알려 주세요')}>{CONTACT && <Button asChild><a href={`mailto:${CONTACT}`} className="tw:no-underline">{tt('문의하기')}</a></Button>}{list}</Note>}
         {(r.at === 'swear' || r.at === 'contact') && <Note icon="user" title={tt(BAD_ME[r.at])}><Button onClick={editMe}>{tt('프로필 꾸미기')}</Button>{list}</Note>}

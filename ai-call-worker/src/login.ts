@@ -1,5 +1,5 @@
 import { DurableObject } from 'cloudflare:workers';
-import type { Me, RoomEnv } from './room.ts';
+import { quit, type Me, type RoomEnv } from './room.ts';
 
 // 구글 로그인. 이름과 이메일은 달라고 하지 않고, 구글이 주는 회원 번호도 되돌릴 수 없게 바꿔서만 남겨요.
 // 순서: 앱 → /auth/google → 구글 → /auth/google/callback → 앱(#login=한 번짜리 표) → /session(표를 로그인 열쇠로 바꿔요)
@@ -65,13 +65,18 @@ export class Accounts extends DurableObject<RoomEnv> {
       CREATE INDEX IF NOT EXISTS session_user ON sessions(user);`);
     if (!this.sql.exec('SELECT 1 FROM salt').toArray().length) this.sql.exec('INSERT INTO salt VALUES(?)', random());
   }
+  private year = () => Number(this.env.YEAR_MS) || KEEP;
   private async tidy() {
-    const now = Date.now(), T = ['users', 'sessions', 'tickets'];
+    const now = Date.now(), T = ['sessions', 'tickets'];
     for (const t of T) this.sql.exec(`DELETE FROM ${t} WHERE until<=?`, now);
-    const { next } = this.sql.exec<{ next: number | null }>(`SELECT MIN(u) next FROM (${T.map((t) => `SELECT MIN(until) u FROM ${t}`).join(' UNION ALL ')})`).one();
+    const { next } = this.sql.exec<{ next: number | null }>(`SELECT MIN(u) next FROM (${['users', ...T].map((t) => `SELECT MIN(until) u FROM ${t}`).join(' UNION ALL ')})`).one();
     if (next) await this.ctx.storage.setAlarm(next);
   }
-  alarm() { return this.tidy(); }
+  /** 1년 동안 안 쓴 계정은 방에 남은 말까지 지워요 */
+  async alarm() {
+    for (const { id } of this.sql.exec<{ id: string }>('SELECT id FROM users WHERE until<=?', Date.now()).toArray()) { await quit(this.env, id); this.forget(id); }
+    await this.tidy();
+  }
 
   /** 로그인이 끝난 사람에게 2분짜리 한 번 쓰는 표. c: 로그인을 시작한 앱만 아는 값의 해시 */
   async ticket(sub: string, c: string) {
@@ -89,7 +94,7 @@ export class Accounts extends DurableObject<RoomEnv> {
     if (!t || t.c !== await sha(proof)) return null;
     const key = random(), now = Date.now();
     this.sql.exec('INSERT INTO sessions VALUES(?,?,?)', await sha(key), t.user, now + SESSION);
-    const u = this.sql.exec<Me & { grown: number }>('INSERT INTO users(id,until) VALUES(?,?) ON CONFLICT(id) DO UPDATE SET until=excluded.until RETURNING grown,name,bio,pic', t.user, now + KEEP).one();
+    const u = this.sql.exec<Me & { grown: number }>('INSERT INTO users(id,until) VALUES(?,?) ON CONFLICT(id) DO UPDATE SET until=excluded.until RETURNING grown,name,bio,pic', t.user, now + this.year()).one();
     await this.tidy();
     return { key, id: t.user, grown: !!u.grown, me: u.name ? { name: u.name, bio: u.bio, pic: u.pic } : null };
   }
@@ -100,7 +105,7 @@ export class Accounts extends DurableObject<RoomEnv> {
   }
   grow(id: string) { this.sql.exec('UPDATE users SET grown=1 WHERE id=?', id); }
   /** 프로필을 다른 폰에서도 쓰게 남겨요 */
-  keep(id: string, me: Me) { this.sql.exec('UPDATE users SET name=?,bio=?,pic=?,until=? WHERE id=?', me.name, me.bio, me.pic, Date.now() + KEEP, id); }
+  keep(id: string, me: Me) { this.sql.exec('UPDATE users SET name=?,bio=?,pic=?,until=? WHERE id=?', me.name, me.bio, me.pic, Date.now() + this.year(), id); }
   async out(key: string) { this.sql.exec('DELETE FROM sessions WHERE key=?', await sha(key)); }
   forget(id: string) { for (const q of ['DELETE FROM sessions WHERE user=?', 'DELETE FROM tickets WHERE user=?', 'DELETE FROM users WHERE id=?']) this.sql.exec(q, id); }
 }
