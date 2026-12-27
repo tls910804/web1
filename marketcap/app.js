@@ -173,7 +173,7 @@ function pack(){
 addEventListener('resize',()=>{clearTimeout(pack.t);pack.t=setTimeout(pack,200)});
 // 고른 탭이 화면 밖에 있으면 가운데로
 const tabView=()=>{const a=document.querySelector('.tabs [aria-selected=true]'),n=a.parentNode;n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2};addEventListener('resize',tabView);
-function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','fx','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','fx','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
+function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','cmd','fx','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','cmd','fx','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
 addEventListener('hashchange',tab);tab();
 
 // 5. 세계 시장 탭: 금·코인·지수·원자재·환율·금리
@@ -182,6 +182,7 @@ const AB={'GC=F':['Au','#f5c542','#5c4300'],'SI=F':['Ag','#d9dde3','#3b4048'],'B
 const badge=s=>{const b=AB[s],f=FXP(s);return f?fxflag(f.a):b?`<span class="logo" aria-hidden="true" style="background:${b[1]};color:${b[2]};font-size:15px">${b[0]}</span>`:`<span class="logo" aria-hidden="true">${esc(MN(s)[0][0])}</span>`};
 const mval=m=>{const p=m.price,s=m.symbol;if(p==null)return'-';if(m.a)return fxval(m);
   if(s===FX)return LANG==='ko'?num(p,1)+'원':new Intl.NumberFormat(L,{style:'currency',currency:CUR,maximumFractionDigits:p<10?3:1}).format(p);
+  if(m.cur==='EUR'){const e='€'+num(p,2);return CUR==='EUR'||!fxd.EUR?e:sw(p/fxd.EUR.p,e)}
   if(s==='^TNX')return p.toFixed(2)+'%';
   if(s==='^VIX'||s==='DX-Y.NYB')return p.toFixed(1);
   if(s[0]==='^'||s==='000001.SS')return num(p);
@@ -237,8 +238,8 @@ function seo(s){
   const u=new URLSearchParams(location.search),r=s&&by[s],tmp=document.createElement('i');
   s?u.set('c',s):u.delete('c');history.replaceState(null,'',location.pathname+(u.size?'?'+u:'')+location.hash);
   tmp.innerHTML=s?dname(s):'';const n=tmp.textContent;
-  document.title=s?`${n} ${t(FXP(s)?'fx.r':'d.cap')}${r?' · '+WR(rk[s]):''} | ${t('title')}`:t('title')+SITEN;
-  meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t(FXP(s)?'fx.r':'d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
+  document.title=s?`${n} ${t(FXP(s)?'fx.r':CMX(s)?'c.price':'d.cap')}${r?' · '+WR(rk[s]):''} | ${t('title')}`:t('title')+SITEN;
+  meta('meta[name=description]',['meta',{name:'description'}]).content=s?`${n} (${s}) ${t(FXP(s)?'fx.r':CMX(s)?'c.price':'d.cap')}${r?' '+capTxt(r.cap_usd)+' · '+WR(rk[s]):''}`:t('title');
   // 상위 회사는 검색용 정적 페이지(/marketcap/<언어>/<slug>/)가 원본이에요. 1000위 근처는 매일 바뀌어 900위까지만
   const c=s?'?'+new URLSearchParams({c:s,lang:LANG}):'',ci=cx.findIndex(x=>x.symbol===s);
   meta('link[rel=canonical]',['link',{rel:'canonical'}]).href=r&&rk[s]<=900||r&&KR_NAMES[s]&&/ko|en/.test(LANG)?`${SITE}${LANG}/${SLUG(s,r.name)}/`:ci>=0&&ci<150?`${SITE}${LANG}/crypto/${CSLUG(cx[ci])}/`:SITE+c;
@@ -258,15 +259,15 @@ sheet.addEventListener('touchend',drop);sheet.addEventListener('touchcancel',dro
 const RG=[['1mo','r.1mo'],['1y','r.1y'],['5y','r.5y']],CRG=[['1d','r.1d'],['7d','r.7d'],...RG];
 let dSym=null,dRange='1y',dChart=null;
 async function openDetail(s){
-  const k=cx.find(x=>x.symbol===s);dSym=s;dRange=k?'7d':'1y';dChart=null;const r=by[s],m=k||markets.find(x=>x.symbol===s)||XA(s),c=r?r.change_pct:m?.change_pct;
+  const k=cx.find(x=>x.symbol===s);dSym=s;dRange=k?'7d':'1y';dChart=null;const r=by[s],m=k||CMX(s)||markets.find(x=>x.symbol===s)||XA(s),c=r?r.change_pct:m?.change_pct;
   sheet.innerHTML=`<div class="sh-h">${r?logo(r):k?clogo(k):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(k?tick(k):m?.a?m.a+'/'+m.b:s)}</span></div>${k?star(s):''}
     ${r?`<button class="st${stars.has(s)?' on':''}" data-s="${s}" aria-pressed="${stars.has(s)}" aria-label="${t('tag.fav')}">${stars.has(s)?STAR:STARO}</button>`:''}<button class="x" aria-label="${t('close')}">✕</button></div>
   <div class="sh-n">${r?`<div><span>${t('d.rank')}</span><b>${R(rk[s])}${move(s)}</b></div><div><span>${t('d.cap')}</span><b>${capD(r.cap_usd)}</b></div>`:k?`<div><span>${t('c.rank.d')}</span><b>${R(cx.indexOf(k)+1)}</b></div><div><span>${t('d.cap')}</span><b>${capD(k.cap_usd)}</b></div>`:''}
-    <div><span>${t(k?'c.price':m?.a?'fx.r':'d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
+    <div><span>${t(k||CMX(s)?'c.price':m?.a?'fx.r':'d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
   <div class="seg" role="group" aria-label="${t('period')}">${(k?CRG:RG).map(([k,l])=>`<button data-r="${k}" aria-pressed="${k===dRange}">${t(l)}</button>`).join('')}</div>
   <div id="dch" class="dch"><p class="muted">${t('loading')}</p></div>
   <div class="calc"><h3>${t('calc.h')}</h3><label>${t('calc.l',`<input id="amt" type="number" inputmode="numeric" min="1" value="${C.amt[1]}">`,'<span id="ago"></span>',C.amt[2]||CUR)}</label><p id="calc" class="muted">-</p></div>
-  ${k?coinInfo(k):''}${r?.hd!=null?`<div class="dinfo"><dl><div><dt>${t('d.hd')}</dt><dd class="${r.hd>-.02?'up':'dn'}">${hdTxt(r.hd)}</dd></div></dl></div>`:''}
+  ${k?coinInfo(k):''}${CMX(s)?cmInfo(m):''}${r?.hd!=null?`<div class="dinfo"><dl><div><dt>${t('d.hd')}</dt><dd class="${r.hd>-.02?'up':'dn'}">${hdTxt(r.hd)}</dd></div></dl></div>`:''}
   <div id="dinfo" class="dinfo"></div><div id="dnews"></div>
   ${simList(r).length?`<div class="dsub"><h3>${t('sim.h')} <small>${t('sim.s')}</small></h3><ul class="kl">${simList(r).map(x=>krow(x,rk[x.symbol]-1,chg(x.change_pct))).join('')}</ul></div>`:''}`;
   if(!sheet.open)sheet.showModal();sheet.scrollTop=0;
@@ -287,7 +288,7 @@ async function chart(){
     const v=d.c,lo=Math.min(...v),hi=Math.max(...v),up=v.at(-1)>=v[0],W=600,H=180;
     const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(H-(y-lo)/(hi-lo||1)*H).toFixed(1)}`).join(' ');
     const ch=(v.at(-1)/v[0]-1)*100,col=up?'var(--rise)':'var(--fall)',per=t('during',t('r.'+rg)),coin=cx.some(x=>x.symbol===s);
-    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>coin?lp(x)||px(x):FXP(s)?fxnum(x*fxunit(FXP(s))):x.toLocaleString(L);
+    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>coin?lp(x)||px(x):FXP(s)?fxnum(x*fxunit(FXP(s))):CMX(s)?(d.cur==='EUR'?'€':'$')+num(d.cur==='USX'?x/100:x,2):x.toLocaleString(L);
     dch.innerHTML=`<div class="dch-t"><b class="${up?'up':'dn'}">${ch>0?'+':''}${ch.toFixed(1)}%</b> <span class="muted">${per}</span></div>
     <svg viewBox="0 -6 ${W} ${H+12}" preserveAspectRatio="none" role="img" aria-label="${per} ${ch.toFixed(1)}%"><polygon points="0,${H+6} ${pts} ${W},${H+6}" fill="${col}" opacity=".08"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
     <div class="dch-x"><span>${day(d.t[0])}</span><span>${t('hilo',val(hi),val(lo))}</span><span>${day(d.t.at(-1))}</span></div>`;
@@ -553,7 +554,7 @@ async function load(){
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
       sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};fxset(d.fx);
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();drawFx();mineSet(d);const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();cmd=d.cmd||[];drawCmd();drawFx();mineSet(d);const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||CMX(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');mineSet();
 }

@@ -33,6 +33,19 @@ mk = {m["symbol"]: m for m in fetch_markets(lambda u: fake if "quote?" in u else
 assert abs(mk["GC=F"]["cap_usd"] - 2000 * 222000 * 32150.7) < 1 and mk["GC=F"]["chg30"] == 5.26 and mk["BTC-USD"]["cap_usd"] == 1.8e12
 print("markets ok")
 
+from markets import fetch_cmd
+N, DAY = 1_800_000_000, 86400
+cq = {"quoteResponse": {"result": [{"symbol": "ZC=F", "currency": "USX", "regularMarketPrice": 450.0, "regularMarketChangePercent": 1.0, "regularMarketTime": N},
+                                   {"symbol": "TIO=F", "currency": "USD", "regularMarketPrice": 161.9, "regularMarketTime": N - 900 * DAY},
+                                   {"symbol": "HRC=F", "currency": "USD", "regularMarketPrice": 9.0, "regularMarketTime": N - 900 * DAY}]}}
+cs = {"spark": {"result": [{"symbol": "TIO=F", "response": [{"timestamp": [N - 2 * DAY, N - DAY], "indicators": {"quote": [{"close": [80.0, 88.0]}]}}]}]}}
+cm = {m["symbol"]: m for m in fetch_cmd(lambda u: cq if "quote?" in u else cs, N)}
+cq["quoteResponse"]["result"][0]["regularMarketChangePercent"] = 0.0  # 장이 쉬는 동안 0%로 와요
+rest = lambda at: {m["symbol"]: m for m in fetch_cmd(lambda u: cq if "quote?" in u else cs, N, [{"symbol": "ZC=F", "at": at, "change_pct": 1.0}])}["ZC=F"]["change_pct"]
+assert rest(N) == 1.0 and rest(N - 60) == 0  # 새 거래가 없으면 지난 변동, 있으면 새 값
+assert cm["ZC=F"]["price"] == 4.5 and cm["TIO=F"]["price"] == 88.0 and cm["TIO=F"]["change_pct"] == 10.0 and "HRC=F" not in cm and cm["TIO=F"]["at"] == N - DAY  # 센트, 멈춘 값, 오래된 값
+print("cmd ok")
+
 from markets import fetch_fx
 D = 86400
 fq = {"quoteResponse": {"result": [{"symbol": "KRW=X", "regularMarketPrice": 1300.0, "regularMarketChangePercent": 1.0}, {"symbol": "USDINR=X", "regularMarketPrice": 90.0}]}}

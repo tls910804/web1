@@ -284,6 +284,19 @@ const FX_TEXT={
  'fx.n':['참고용 환율이에요. 은행이나 환전소에서는 수수료가 붙어 조금 달라요.','For reference. Banks and exchange counters add a fee, so their rates differ.','参考レートです。銀行や両替所では手数料がかかり、少し異なります。','仅供参考。银行和兑换点会收取手续费，实际汇率略有不同。','Cambio de referencia. Los bancos y casas de cambio cobran comisión, así que su precio varía.','Kurs acuan. Bank dan money changer mengenakan biaya, jadi kursnya sedikit berbeda.'],
 };
 ['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in FX_TEXT)I18N[l][k]=FX_TEXT[k][i]});
+// 원자재 탭 글자
+const CMD_TEXT={
+ 'tab.cmd':['원자재','Commodities','商品市況','大宗商品','Materias primas','Komoditas'],
+ 'cm.n':['이름','Name','名前','名称','Nombre','Nama'],
+ 'cm.e':['기름·가스','Oil & gas','石油・ガス','石油·天然气','Petróleo y gas','Minyak & gas'],'cm.m':['금속','Metals','金属','金属','Metales','Logam'],'cm.f':['농산물·가축','Farm goods','農産物・家畜','农产品·牲畜','Agricultura y ganado','Hasil tani & ternak'],
+ 'cm.empty':['원자재 가격은 다음 갱신 때부터 보여요','Commodity prices will appear after the next update','商品価格は次回の更新から表示されます','大宗商品价格将在下次更新后显示','Los precios aparecerán en la próxima actualización','Harga muncul setelah pembaruan berikutnya'],
+ 'cm.fn':['국제 거래소에서 대량으로 사고파는 도매 가격이에요. 가게에서 사는 값과는 달라요.','Wholesale prices for bulk trades on world exchanges, not shop prices.','国際取引所で大量に売買される卸売価格です。お店の値段とは異なります。','这是国际交易所大宗买卖的批发价，与商店售价不同。','Precios mayoristas de las bolsas mundiales, no de tienda.','Harga grosir di bursa dunia, bukan harga toko.'],
+ 'cm.per':['1{0}에 약 {1}','≈ {1} per {0}','1{0}あたり約{1}','每{0}约{1}','≈ {1} por {0}','≈ {1} per {0}'],
+ 'cm.base':['거래 가격','Trading price','取引価格','交易价格','Precio de bolsa','Harga bursa'],'cm.easy':['익숙한 단위로','In everyday units','身近な単位で','换算成常用单位','En unidades comunes','Dalam satuan sehari-hari'],
+ 'cm.where':['거래소','Exchange','取引所','交易所','Bolsa','Bursa'],'cm.ny':['미국 뉴욕','New York, US','米国・ニューヨーク','美国纽约','Nueva York, EE. UU.','New York, AS'],'cm.chi':['미국 시카고','Chicago, US','米国・シカゴ','美国芝加哥','Chicago, EE. UU.','Chicago, AS'],
+ 'cm.when':['가격 시각','Price as of','価格の時刻','价格时间','Hora del precio','Waktu harga'],
+};
+['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in CMD_TEXT)I18N[l][k]=CMD_TEXT[k][i]});
 // 코인 기호·갈래·주소: 앱(coins.js)과 검색용 페이지(pages.mjs)가 같이 써요
 const TICK={'USD136148-USD':'USD1','USD0-USD':'USD0','38590-USD':'币安人生'};
 const tick=x=>TICK[x.symbol]||x.symbol.replace(/\d*-USD$/,'');
@@ -293,7 +306,7 @@ const SET=s=>new Set(s.split(' '));
 const MS_TEXT={
  h:['내 주식 성적표','My stocks','マイ株の成績表','我的股票成绩单','Mis acciones','Saham saya'],
  err:['자료를 못 불러왔어요. 새로고침해 주세요.','Could not load the data. Please refresh.','データを読み込めませんでした。再読み込みしてください。','数据加载失败，请刷新页面。','No se pudieron cargar los datos. Actualiza la página.','Data gagal dimuat. Muat ulang halaman.'],
- addb:['내 주식 넣기','Add my stocks','自分の株を追加','添加我的股票','Añadir acciones','Tambah saham'],add:['넣기','Add','追加','添加','Añadir','Tambah'],
+ addb:['내 주식 추가하기','Add my stocks','自分の株を追加','添加我的股票','Añadir acciones','Tambah saham'],
  period:['기간','Period','期間','期间','Periodo','Periode'],day:['하루 동안','1 day','1日','1天','1 día','1 hari'],all:['산 뒤로','Since I bought','購入してから','买入以来','Desde la compra','Sejak beli'],
  stock:['주가로','Share price','株価','股价','Precio','Harga saham'],fx:['환율로','Exchange rate','為替','汇率','Tipo de cambio','Kurs'],
  nodate:['산 날을 넣으면 지금까지 얼마 벌었는지 보여드려요. 아래 주식을 눌러 넣어 보세요.','Add the date you bought to see your total gain. Tap a stock below.','購入日を入れると、これまでの損益が分かります。下の株をタップしてください。','填上买入日期，就能看到至今的盈亏。请点下面的股票。','Añade la fecha de compra para ver tu ganancia total. Toca una acción abajo.','Isi tanggal beli untuk melihat total hasil Anda. Ketuk saham di bawah.'],
@@ -343,7 +356,7 @@ const MS_TEXT={
  allp:['산 뒤로 지금까지','Since I bought','購入してから今まで','买入至今','Desde la compra','Sejak beli'],nowv:['지금 {0}','{0} now','現在 {0}','现值{0}','Ahora {0}','Kini {0}'],
  // 첫 화면: 처음 온 사람(f), 오늘 볼 것 세 줄(l·p·er·t)
  fh:['궁금한 주식을 하나 눌러 보세요','Tap a stock you’re curious about','気になる株を1つタップしてください','点一只你感兴趣的股票','Toca una acción que te interese','Ketuk satu saham yang menarik bagi Anda'],fs:['누르기만 하면 오늘 볼 것을 세 줄로 알려드려요.','One tap shows what to look at today, in three lines.','タップするだけで、今日のチェックポイントを3行でお知らせします。','点一下，用三行告诉你今天该看什么。','Con un toque verás en tres líneas lo importante de hoy.','Sekali ketuk, hal penting hari ini tampil dalam tiga baris.'],fb:['다른 주식 찾기','Find another stock','ほかの株を探す','查找其他股票','Buscar otra acción','Cari saham lain'],
- lh:['오늘 볼 것','What to see today','今日のチェック','今日看点','Para ver hoy','Hari ini'],lmo:['더 넣기','Add more','もっと追加','继续添加','Añadir más','Tambah lagi'],lopen:['내 주식 성적표 보기','See my stocks','マイ株の成績表を見る','查看我的股票成绩单','Ver mis acciones','Lihat saham saya'],addq:['개수 넣기','Add amount','数量を入れる','填数量','Añadir cantidad','Isi jumlah'],
+ lh:['오늘 볼 것','What to see today','今日のチェック','今日看点','Para ver hoy','Hari ini'],lmo:['더 넣기','Add more','もっと追加','继续添加','Añadir más','Tambah lagi'],lopen:['내 주식 성적표 보기','See my stocks','マイ株の成績表を見る','查看我的股票成绩单','Ver mis acciones','Lihat saham saya'],
  l0:['하루 동안 그대로예요','No change in 1 day','1日で変わりありません','1天内没有变化','Sin cambios en 1 día','Tidak berubah dalam 1 hari'],lup:['하루 동안 {0} 벌었어요','You made {0} in 1 day','1日で{0}増えました','1天赚了{0}','Ganaste {0} en 1 día','Anda untung {0} dalam 1 hari'],ldn:['하루 동안 {0} 줄었어요','You lost {0} in 1 day','1日で{0}減りました','1天亏了{0}','Perdiste {0} en 1 día','Anda rugi {0} dalam 1 hari'],ltot:['모두 {0}','{0} in total','合計 {0}','合计{0}','{0} en total','Total {0}'],
  p0:['{0} 하루 동안 그대로예요','{0} did not change','{0}は変わりありません','{0}没有变化','{0} no cambió','{0} tidak berubah'],pup:['{0} {1} 올랐어요','{0} rose {1}','{0}が{1}上がりました','{0}上涨{1}','{0} subió {1}','{0} naik {1}'],pdn:['{0} {1} 내렸어요','{0} fell {1}','{0}が{1}下がりました','{0}下跌{1}','{0} bajó {1}','{0} turun {1}'],psh:['몇 개 가졌는지 넣으면 번 돈도 보여드려요','Add how many you have to see your gain','持っている数を入れると損益も分かります','填上持有数量即可看到盈亏','Añade cuántas tienes para ver tu ganancia','Isi jumlahnya untuk melihat hasil Anda'],
  er0:['{0} 실적 발표가 오늘이에요','{0} reports earnings today','{0}の決算発表は今日です','{0}今天公布财报','{0} publica resultados hoy','{0} merilis laporan hari ini'],er1:['{0} 실적 발표가 내일이에요','{0} reports earnings tomorrow','{0}の決算発表は明日です','{0}明天公布财报','{0} publica resultados mañana','{0} merilis laporan besok'],ern:['{0} 실적 발표가 {1}일 뒤예요','{0} reports earnings in {1} days','{0}の決算発表は{1}日後です','{0}将在{1}天后公布财报','{0} publica resultados en {1} días','{0} merilis laporan {1} hari lagi'],ers:['얼마나 벌었는지 발표하는 날','the day it says how much it earned','どれだけ稼いだかを発表する日','公布赚了多少钱的日子','el día que dice cuánto ganó','hari pengumuman laba'],

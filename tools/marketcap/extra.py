@@ -135,11 +135,13 @@ def main(prev):
     try: data["krw"] = fx["quoteResponse"]["result"][0]["regularMarketPrice"]
     except (TypeError, KeyError, IndexError): print("환율 못 받음")
     try:
-        from markets import fetch_fx, fetch_markets
+        from markets import fetch_cmd, fetch_fx, fetch_markets
         mk = fetch_markets(get)
         if mk: data["markets"] = mk
         fxs = fetch_fx(get) or prev.get("fx")
         if fxs: data["fx"] = fxs
+        cmd = fetch_cmd(get, dt.datetime.now().timestamp(), prev.get("cmd")) or prev.get("cmd")
+        if cmd: data["cmd"] = cmd
     except Exception as e: print("시장 데이터 못 받음:", e)
     try:
         from assets import fetch_crypto, fetch_etf
