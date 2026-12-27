@@ -1,25 +1,35 @@
 import { CARDS } from '../data';
 import videos from '../data/videos.json';
 import type { AppState, Card } from '../types';
+import { byOrder } from './course';
 import { levelOf } from './text';
 
 export const allCards = (s: AppState): Card[] => CARDS.concat(s.custom).filter((c) => s.learn.includes(c.lang));
 
+/** 둘러보기는 한 번에 한 언어만, 배우는 차례대로 보여줘요: 마지막에 본 문장의 언어, 없으면 배우는 첫 언어 */
+export function feedLang(s: AppState) {
+  const l = s.custom.find((c) => c.id === s.feedAt)?.lang ?? s.feedAt.slice(0, 2);
+  return s.learn.includes(l) ? l : s.learn[0];
+}
+const langCards = (s: AppState) => { const l = feedLang(s); return allCards(s).filter((c) => c.lang === l); };
+
 export function allCats(s: AppState) {
   const cats: string[] = [];
-  allCards(s).forEach((c) => { if (!TABS.includes(c.cat) && !cats.includes(c.cat)) cats.push(c.cat); });
+  langCards(s).forEach((c) => { if (!TABS.includes(c.cat) && !cats.includes(c.cat)) cats.push(c.cat); });
   return cats;
 }
 
 export const TABS = ['일상', '슬랭', '일·업무', '여행', '연애', '드라마·영화'];
 export const tabOf = (c: Card) => c.tab ?? (c.cat === '회사' ? '일·업무' : c.cat === '여행' ? '여행' : '일상');
-/** 학습 중인 언어에 카드가 있는 탭만 보여준다 */
-export const tabList = (s: AppState) => TABS.filter((t) => allCards(s).some((c) => tabOf(c) === t));
+/** 지금 보는 언어에 카드가 있는 탭만 보여준다 */
+export const tabList = (s: AppState) => TABS.filter((t) => langCards(s).some((c) => tabOf(c) === t));
 
 function matches(s: AppState, c: Card, level: string, cats: string[], tab: string) {
   if (s.known.includes(c.id)) return false;
   if (tab && tabOf(c) !== tab) return false;
-  if (level !== '전체' && levelOf(c) !== level && c.cat !== '내 문장') return false;
+  const lv = levelOf(c);
+  // 초급에는 입문도 넣어요: 입문이 생기기 전에 초급을 골라 둔 사람에게 쉬운 문장이 사라지지 않게
+  if (level !== '전체' && lv !== level && !(level === '초급' && lv === '입문') && c.cat !== '내 문장') return false;
   return !cats.length || cats.includes(c.cat);
 }
 
@@ -38,7 +48,7 @@ const VIDEO_CARD: Card = {
 export const timed = (c: Card) => c.video?.times?.length === c.words.length;
 const VIDEO_CARDS: Card[] = [VIDEO_CARD, ...(videos as Card[])].filter(timed);
 
-export const feedCards = (s: AppState, cats: string[], tab = '') => allCards(s).filter((c) => matches(s, c, s.level, cats, tab));
+export const feedCards = (s: AppState, cats: string[], tab = '') => byOrder(langCards(s).filter((c) => matches(s, c, s.level, cats, tab)));
 /** 쇼츠 탭: 영상 카드만. 둘러보기에는 섞지 않는다 */
 export const videoCards = (s: AppState) => VIDEO_CARDS.filter((v) => s.learn.includes(v.lang) && !s.known.includes(v.id));
-export const countFeed = (s: AppState, level: string, cats: string[], tab = '') => allCards(s).filter((c) => matches(s, c, level, cats, tab)).length;
+export const countFeed = (s: AppState, level: string, cats: string[], tab = '') => langCards(s).filter((c) => matches(s, c, level, cats, tab)).length;
