@@ -544,16 +544,18 @@ function draw(){
 }
 // 데이터 주소: 자동 갱신이 올리는 GitHub 파일 → 예전 Worker(110개) → 같은 폴더 파일. 미리보기는 MC_SRC로 바꿔요
 const SRC=window.MC_SRC||['https://raw.githubusercontent.com/tls910804/web1/marketcap-data/data.json','https://marketcap-proto.ai-call-worker.workers.dev/','data_all.json'];
+// 큰 데이터(SRC[0])는 1초 뒤 한 번 더 받아 봐요. 이미 화면에 있으면 작은 예비 데이터로 바꾸지 않아요
 async function load(){
-  for(const u of SRC){
+  for(const[i,u]of[SRC[0],...SRC].entries()){
+    if(i>1&&load.full)return;
+    if(i===1)await new Promise(r=>setTimeout(r,1000));
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
       sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};fxset(d.fx);
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();drawFx();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;if(c0&&(by[c0]||XA(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();drawFx();const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');
 }
-load();setInterval(load,300000);
 b.onclick=e=>{const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();draw();drawMine()};
 fav.onclick=()=>{onlyFav=!onlyFav;fav.classList.toggle('on',onlyFav);fav.setAttribute('aria-pressed',onlyFav);page=0;draw()};
 q.oninput=()=>{page=0;draw()};
