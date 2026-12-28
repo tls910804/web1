@@ -7,6 +7,7 @@ import { sentence, trOf } from '../lib/text';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import type { Card } from '../types';
+import { saveFile } from '../lib/saveFile';
 
 /** 공유 카드 배경 3가지 (시안 15) */
 const BGS: [string, string][] = [['#7b8cff', '#c77dff'], ['#2b3240', '#454d5c'], ['#ffd29a', '#ff9aa8']];
@@ -85,10 +86,9 @@ export function ShareSheet({ card }: { card: Card }) {
   const save = async () => {
     const blob = await toBlob(cv());
     if (!blob) return;
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = 'langshort-card.png'; a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-    toast(tt('이미지를 저장했어요'));
+    try {
+      if (await saveFile(new File([blob], 'langshort-card.png', { type: 'image/png' }))) toast(tt('이미지를 저장했어요'));
+    } catch { toast(tt('내보내지 못했어요')); }
   };
   const share = async () => {
     const blob = await toBlob(cv());

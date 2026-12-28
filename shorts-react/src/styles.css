@@ -49,7 +49,7 @@ button:disabled{opacity:.4;cursor:default}input,textarea{font:inherit;color:inhe
   .app{top:50%;height:min(100dvh - 40px,880px);transform:translate(-50%,-50%);border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.15)}
 }
 .screen{position:absolute;inset:0;overflow:hidden;background:var(--bg)}
-/* 아이폰 상태바(시간·배터리) 아래부터 화면 시작. 휴식 장면은 배경이 꽉 차야 해서 제외 */
+/* 아이폰 상태바(시간·배터리) 아래부터 화면 시작 → 안쪽에서 위 여백을 또 더하지 않아요. 휴식 장면은 배경이 꽉 차야 해서 제외 */
 .screen:not(.rest){top:env(safe-area-inset-top,0px)}
 .glow{background:var(--bg)}
 .page{position:absolute;inset:0;padding:28px 16px 110px;overflow-y:auto;overscroll-behavior:contain}
@@ -1758,7 +1758,7 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 /* 사진 자리 (사람 색 + 사람 모양) */
 /* AI 채팅 첫 화면과 목록: 디자인 시스템 값 (파랑 #0084fe, 글자 12·14·16·20·26·28, 간격 4~32, 모서리 12·16·20) */
 .cx-home,.cx-pf{--ds-blue:#0084fe;--ds-blue-soft:#e6f3ff;--ds-on:#fff}
-.cx-home{display:flex;flex-direction:column;gap:16px;padding:calc(env(safe-area-inset-top) + 12px) 16px calc(var(--tab-b) + 58px + 16px);overflow-y:auto}
+.cx-home{display:flex;flex-direction:column;gap:16px;padding:12px 16px calc(var(--tab-b) + 58px + 16px);overflow-y:auto}
 :root[data-theme="dark"] :is(.cx-home,.cx-pf){--ds-blue:#0084fe;--ds-blue-soft:#12263d;--ds-on:#121417}
 .cx-home>*{flex:none}
 .cx-bar{display:flex;align-items:center;gap:4px;margin:0 -8px}.cx-bar h1{flex:1;margin:0;font-size:26px;font-weight:700}
@@ -1810,7 +1810,7 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .ct{--ds-blue:#0084fe;--ds-on:#fff;--ds-tint:#e6f3ff;--ds-track:#e3e6ec;display:flex;flex-direction:column;z-index:8;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.45}
 :root[data-theme="dark"] .ct{--ds-blue:#0084fe;--ds-on:#121417;--ds-tint:#12263d;--ds-track:#262a30}
 .ct p{margin:0}.ct .i{width:18px;height:18px;flex:none}
-.ct-head{flex:none;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:calc(env(safe-area-inset-top) + 12px) 8px 8px}
+.ct-head{flex:none;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:12px 8px 8px}
 .ct-head>button{width:44px;height:44px;display:grid;place-items:center}.ct-head>button .i{width:24px;height:24px}
 .ct-head h1{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center;font-size:16px;font-weight:700}
 .ct-body{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;gap:14px;padding:0 16px 14px}
@@ -1945,14 +1945,14 @@ svg.play{width:11px;height:11px;fill:#fff;stroke:none}
 .ch-list{flex:none;align-self:center;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;padding:0 14px;color:var(--ds-blue);font-size:14px;font-weight:600}.ch-list .i{width:18px;height:18px}.ch-list b{min-width:20px;height:20px;padding:0 6px;display:grid;place-items:center;border-radius:999px;background:var(--ds-blue);color:var(--ds-on);font-size:12px}
 
 /* AI 채팅 첫 화면: 위 탭 → 움직이는 예시 → 특징 → 시작. 예시 바탕은 어두운 화면에서도 밝아서 글씨 색을 고정해요 */
-.ch-home{z-index:auto;padding:env(safe-area-inset-top) 16px 0;overflow-y:auto}
+.ch-home{z-index:auto;padding:0 16px;overflow-y:auto}
 /* 아래 탭 바 자리. 아이폰 Safari는 스크롤 칸의 아래 padding을 빼먹어서 빈 칸으로 둬요 */
 .ch-home::after{content:'';flex:none;height:calc(var(--tab-b) + 58px + 14px)}
 .ch-tabs{flex:none;position:relative;display:flex;margin:0 -16px 16px;border-bottom:1px solid var(--line)}
 .ch-tabs button{flex:1 1 0;min-width:0;justify-content:center;text-align:center;min-height:56px;padding:0 4px;font-size:clamp(15px,4.6vw,18px);font-weight:600;color:var(--muted);transition:color .2s}.ch-tabs [aria-selected="true"]{color:var(--ink);font-weight:700}
 .ch-tabs>i{position:absolute;left:0;bottom:-1px;height:3px;border-radius:3px;background:var(--ds-blue);transition:translate .3s cubic-bezier(.23,1,.32,1)}
-:is(.ct-tab,.cx-list)>.ch-tabs{margin:0;padding-top:env(safe-area-inset-top);background:var(--bg)}.ch-tabs+.ct-head{padding-block:4px}.ch-tabs+.ct-body{padding-top:14px}
-.ct-tab:has(.ct-foot:focus-within)>.ch-tabs{height:env(safe-area-inset-top);border:0;overflow:hidden;visibility:hidden}
+:is(.ct-tab,.cx-list)>.ch-tabs{margin:0;background:var(--bg)}.ch-tabs+.ct-head{padding-block:4px}.ch-tabs+.ct-body{padding-top:14px}
+.ct-tab:has(.ct-foot:focus-within)>.ch-tabs{height:0;border:0;overflow:hidden;visibility:hidden}
 .cx-list{padding-top:0}.cx-list>.ch-tabs{position:sticky;top:0;z-index:2;margin:0 -16px;background:var(--cx-bg)}
 .ch-stage{flex:1 1 auto;min-height:260px;display:grid;padding:18px;border-radius:24px;overflow:hidden;font-size:15px;color:#191b1e;background:radial-gradient(90% 60% at 0 0,#e6f3ff,transparent),radial-gradient(90% 60% at 100% 100%,#efe6ff,transparent),#fff;animation:chIn .25s ease-out}
 .ch-stage .sc{grid-area:1/1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:12px;visibility:hidden}.ch-stage .sc.on{visibility:visible}

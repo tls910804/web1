@@ -1,4 +1,4 @@
-import { CONTACT, MODES, PREMIUM_ON } from '../constants';
+import { CONTACT, IN_APP, MODES, PREMIUM_ON } from '../constants';
 import { tt, uiLang } from '../i18n';
 import { Icon } from '../components/Icon';
 import { SheetHead } from '../components/Layer';
@@ -153,8 +153,8 @@ export function Settings() {
         {/* 임시: 온보딩 확인용, 나중에 지운다 */}
         <Item icon="undo" color="var(--sub)" label={tt('처음 화면 다시 보기')} value={tt('언어 고르기부터 다시 시작')} onClick={() => go('onboarding')} />
         <Item icon="info" color="var(--sub)" label={tt('개인정보 안내')} value={CONTACT ? tt('무엇을 저장하고 보내는지 · 문의처') : tt('무엇을 저장하고 보내는지')} onClick={() => openSub('privacy')} />
-        <Item icon="repeat" color="var(--sub)" label={tt('새로 고침')} value={tt('새로 배포한 내용 받기')} onClick={() => location.reload()} />
-        <Item icon="globe" color="var(--sub)" label={tt('Langshorts 소개')} value={tt('소개 페이지로 가기')} onClick={() => { location.href = '/'; }} />
+        {!IN_APP && <Item icon="repeat" color="var(--sub)" label={tt('새로 고침')} value={tt('새로 배포한 내용 받기')} onClick={() => location.reload()} />}
+        {!IN_APP && <Item icon="globe" color="var(--sub)" label={tt('Langshorts 소개')} value={tt('소개 페이지로 가기')} onClick={() => { location.href = '/'; }} />}
       </div>
       <div className="my-card list">
         <Item icon="info" color="var(--sub)" label={tt('이용약관')} value={tt('서비스 규칙 · 그룹방 규칙')} onClick={() => openDoc('terms')} />

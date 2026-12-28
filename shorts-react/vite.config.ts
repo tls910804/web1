@@ -27,6 +27,7 @@ function pack(lang: string) {
 // GitHub Pages 하위 경로(/web1/shorts-react/)에서도 동작하도록 상대 경로로 빌드한다.
 export default defineConfig({
   base: './',
+  build: { copyPublicDir: !process.env.IOS_APP }, // 아이폰 앱에는 음성(940MB)을 빼고 필요한 파일만 넣어요 (npm run build:ios)
   // shadcn 부품끼리 부르는 주소
   resolve: { alias: { '@': '/src' } },
   plugins: [react(), tailwindcss(), {
@@ -36,6 +37,7 @@ export default defineConfig({
   }, {
     name: 'content-json', // 모든 내용을 하나로 묶은 파일. 문장 모아보기(sentences.html)가 읽어요
     generateBundle() {
+      if (process.env.IOS_APP) return; // 모아보기 페이지는 앱에 없어요
       const c = { cards, gloss, stories, videos, calls };
       this.emitFile({ type: 'asset', fileName: 'content.json', source: JSON.stringify(c) });
     },

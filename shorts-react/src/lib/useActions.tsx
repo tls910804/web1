@@ -9,6 +9,7 @@ import { NotifyPrompt } from '../screens/Sheets';
 import { dueItems, rateResult, RETRY, streakOf, weakItems, wrongNote } from './srs';
 import { startOfDay, todayKey, wordInfo } from './text';
 import type { AppState, Card, Rate, SavedItem } from '../types';
+import { saveFile } from './saveFile';
 
 export function itemId(kind: 's' | 'w', card: Card, wi: number, native: string) {
   if (kind === 's') return `s:${card.id}`;
@@ -100,16 +101,11 @@ export function useActions() {
 
   const startToday = useCallback((s: AppState, weakOnly = false) => startReview((weakOnly ? weakItems(s) : dueItems(s).slice(0, s.daily)).map((x) => x.id)), [startReview]);
 
-  const exportData = useCallback(() => {
+  const exportData = useCallback(async () => {
     try {
       const next = { ...state, lastBackup: Date.now() };
-      const blob = new Blob([JSON.stringify(next, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = `sentence-shorts-${new Date().toISOString().slice(0, 10)}.json`;
-      document.body.appendChild(a);
-      a.click();
-      setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+      const name = `sentence-shorts-${new Date().toISOString().slice(0, 10)}.json`;
+      if (!await saveFile(new File([JSON.stringify(next, null, 2)], name, { type: 'application/json' }))) return;
       set({ lastBackup: next.lastBackup });
       toast(tt('파일로 내보냈어요'));
     } catch {
