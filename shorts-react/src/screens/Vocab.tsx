@@ -10,7 +10,7 @@ import { buildSteps, cloze, exampleWords, interleave, restoreRun, sameMeaning, d
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import { useActions } from '../lib/useActions';
-import { NO_SPACE } from '../constants';
+import { NO_SPACE, PREMIUM_ON } from '../constants';
 import type { AppState, Card } from '../types';
 
 /** 단어장 id의 언어 (듣기·글자 모양용) */
@@ -115,8 +115,8 @@ function Books({ code, codes, onPick, home }: { code: string; codes: string[]; o
   const topics = TOPICS[book] ?? {};
   const topic = topics[state.vocabTopic] ? state.vocabTopic : '';
   const inTopic = (i: number) => !topic || topics[topic].includes(words[i][0]);
-  // 한 번에 10개씩. 새 단어는 무료 30개까지, 그다음은 프리미엄. 복습은 언제나 무료
-  const left = freeLeft(state.vocabFree.n);
+  // 한 번에 10개씩. 새 단어는 무료 30개까지, 그다음은 프리미엄(PREMIUM_ON일 때만). 복습은 언제나 무료
+  const left = PREMIUM_ON ? freeLeft(state.vocabFree.n) : Infinity;
   // 고른 주제 먼저, 모자라면 다른 단어로 채워서 늘 10개씩
   const pickFrom = (log: typeof state.vocab) => {
     const q = pickSession(keys, log, Date.now(), SESSION, inTopic, left);

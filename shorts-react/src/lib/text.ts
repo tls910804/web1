@@ -24,7 +24,9 @@ export function trOf(obj: Record<string, string> | undefined, native: string): s
   return obj[native] || obj.ko || obj.en || Object.values(obj)[0] || '';
 }
 
-export const sentence = (card: Card) => card.words.join(NO_SPACE[card.lang] ? '' : ' ');
+/** 조각 i 앞의 띄어쓰기. 한국어 '이에요·예요·이다'는 앞말에 붙여 써요 */
+export const gap = (card: Card, i: number) => (!i || NO_SPACE[card.lang] || (card.lang === 'ko' && /^(이에요|예요|이다)[.?!]*$/.test(card.words[i])) ? '' : ' ');
+export const sentence = (card: Card) => card.words.map((w, i) => gap(card, i) + w).join('');
 /** 베트남어: 조합형/완성형(NFD/NFC)과 성조 자리 표기(hòa = hoà, thủy = thuỷ)를 하나로. 성조 자체가 다르면 그대로 다른 말 */
 export const viTone = (s: string) => s.normalize('NFD')
   .replace(/(o(?=.[ae])|(?<!q)u(?=.y))([\u0300\u0301\u0303\u0309\u0323])([aey])(?![\p{L}\p{M}])/giu, '$1$3$2')

@@ -1,4 +1,4 @@
-import { CONTACT, MODES } from '../constants';
+import { CONTACT, MODES, PREMIUM_ON } from '../constants';
 import { tt, uiLang } from '../i18n';
 import { Icon } from '../components/Icon';
 import { Note } from '../components/Rows';
@@ -87,7 +87,7 @@ export function Settings() {
       </div>
 
       {/* shortcut: 결제가 아직 없어서 버튼은 안내만 띄움, 결제 붙일 때 연결 */}
-      <div className="my-pro">
+      {PREMIUM_ON && <div className="my-pro">
         <div className="top"><span className="lb">PREMIUM</span><span className="pill">{tt('연 이용권 7일 무료')}</span></div>
         <h3>{tt('AI 채팅은 더 많이,')}<br />{tt('새 단어는 끝까지')}</h3>
         <ul>
@@ -99,7 +99,7 @@ export function Settings() {
           <div className="price"><b>9,900</b><small>{tt('원 / 월')}</small><span>{tt('1년 59,000원 · 한 달 약 4,900원')}</span></div>
           <button onClick={soon}>{tt('시작하기')}</button>
         </div>
-      </div>
+      </div>}
 
       <div className="group-t">{tt('바로 바꾸기')}</div>
       <div className="my-quick">

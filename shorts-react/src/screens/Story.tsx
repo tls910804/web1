@@ -6,7 +6,7 @@ import { STORIES } from '../data';
 import { LEVELS as ALL_LEVELS } from '../constants';
 import { stopAudio } from '../lib/audio';
 import { speechOk } from '../lib/speech';
-import { langTag, sentence, trOf } from '../lib/text';
+import { langTag, sentence, trOf, gap } from '../lib/text';
 import { useActions } from '../lib/useActions';
 import type { Story } from '../lib/story';
 import { useStore } from '../store';
@@ -75,7 +75,7 @@ function Reader({ story, onBack }: { story: Story; onBack: () => void }) {
           return (
             <div key={c.id} className={`sy-line${at === i ? ' now' : ''}`} onClick={() => { stop(); speak(sentence(c), c.lang); }}>
               <p className="s" lang={langTag(c.lang)}>
-                {c.words.map((w, k) => <span key={k} className={c.key.includes(k) ? 'k' : ''}>{w}{NO_GAP.has(c.lang) ? '' : ' '}</span>)}
+                {c.words.map((w, k) => <span key={k} className={c.key.includes(k) ? 'k' : ''}>{w}{gap(c, k + 1)}</span>)}
               </p>
               {showTr && <p className="t">{trOf(c.tr, state.native)}</p>}
               {showTr && c.expr && <p className="e"><b lang={langTag(c.lang)}>{c.expr}</b>{trOf(c.mean, state.native)}</p>}
@@ -97,5 +97,3 @@ function Reader({ story, onBack }: { story: Story; onBack: () => void }) {
     </section>
   );
 }
-
-const NO_GAP = new Set(['ja', 'zh']);

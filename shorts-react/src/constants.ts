@@ -3,6 +3,8 @@ import type { FontKey, ModeKey, ThemeKey } from './types';
 export const STORE_KEY = 'sentence-shorts-v1';
 /** 개인정보 안내에 보여 줄 문의 이메일. 비어 있으면 문의 줄이 안 나와요 */
 export const CONTACT = 'langshorts.official@gmail.com';
+/** 결제가 아직 없어서 프리미엄 안내와 새 단어 30개 제한을 꺼 뒀어요. 결제를 붙이면 true로 */
+export const PREMIUM_ON: boolean = false;
 export const DAY = 24 * 60 * 60 * 1000;
 export const NO_SPACE: Record<string, boolean> = { ja: true, zh: true };
 export const LEVELS = ['전체', '입문', '초급', '중급', '고급'];

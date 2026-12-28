@@ -4,11 +4,10 @@ import { Dim } from '../components/Dim';
 import { tt } from '../i18n';
 import { Button } from '../components/Button';
 import { Icon } from '../components/Icon';
-import { NO_SPACE } from '../constants';
 import { stopAudio } from '../lib/audio';
 import { speechOk } from '../lib/speech';
 import { useActions } from '../lib/useActions';
-import { clean, langTag, sentence, trOf, langName } from '../lib/text';
+import { clean, gap, langTag, sentence, trOf, langName } from '../lib/text';
 import { streakOf } from '../lib/srs';
 import { markQuiz } from '../lib/quiz';
 import { useStore } from '../store';
@@ -161,7 +160,7 @@ export function Study() {
             ? <Blank key={c.id} card={c} onEnd={(ok, alt) => { if (ok) ding(); set((s) => ({ quiz: markQuiz(s.quiz, c.id, ok), ...(endless && !again && { studyAt: { id: queue.slice(i + 1).find((x) => x.key.length)?.id ?? '', n: s.studyAt.id === c.id ? s.studyAt.n + 1 : 1 } }) })); setRes((r) => [...r, { card: c, ok, alt, k: i }]); setTimeout(() => setPhase((p) => (p === 'blank' ? 'result' : p)), ok ? 450 : 200); }} />
             : (
               <div className="st-en">
-                <p className="st-s" lang={langTag(c.lang)}>{c.words.map((w, k) => <span key={k} className={c.key.includes(k) ? 'key' : ''}>{w}{NO_SPACE[c.lang] ? '' : ' '}</span>)}</p>
+                <p className="st-s" lang={langTag(c.lang)}>{c.words.map((w, k) => <span key={k} className={c.key.includes(k) ? 'key' : ''}>{w}{gap(c, k + 1)}</span>)}</p>
                 {phase === 'result' && last?.alt && last.card.id === c.id && <p className="st-alt">{tt('그 말도 맞아요. 이 문장에서는 이 표현을 배워요')}</p>}
                 {phase === 'result' && c.expr && <p className="st-expr"><b lang={langTag(c.lang)}>{c.expr}</b> = {trOf(c.mean, state.native)}</p>}
               </div>

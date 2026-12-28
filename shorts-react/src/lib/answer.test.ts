@@ -4,10 +4,11 @@ import { diff, findMiss, norm, blankOf, exKind, alike, altOf } from '../screens/
 import { countFeed, feedCards, feedLang, tabOf, TABS, timed, videoCards } from './feed';
 import { GRAD_AT, interval, rateResult, streakInfo, wrongNote } from './srs';
 import { normalize } from '../store';
-import { dayKey } from './text';
+import { dayKey, sentence } from './text';
 import { DAY } from '../constants';
 import { CARDS, GLOSS } from '../data';
 import allCards from '../data/cards.json';
+import manifest from '../../public/audio/manifest.json';
 import allGloss from '../data/gloss.json';
 import type { AppState, SavedItem } from '../types';
 
@@ -136,3 +137,9 @@ assert.equal(norm('Khoẻ, Thuỷ!', 'vi'), norm('khỏe thủy', 'vi'));
 assert.ok('hoàn'.startsWith(norm('hòa', 'vi'))); // 쓰는 중에 틀렸다고 하지 않아요
 assert.equal(norm('quỳ', 'vi'), 'quỳ');
 assert.ok(!alike('hoa', 'hòa', 'vi') && !alike('hóa', 'hòa', 'vi') && !alike('ban', 'bạn', 'vi') && !alike('bân', 'bạn', 'vi') && !alike('den', 'đen', 'vi'));
+// 한국어 '이에요·예요·이다'는 앞말에 붙여 써요. 붙인 문장도 음성 목록에 있어야 해요
+for (const [id, want] of [['ko1', '지금 가는 중이에요.'], ['ko95', '지금 몇 시예요?'], ['ko348', '그거 좋은 생각이다.']]) {
+  const s = sentence(CARDS.find((c) => c.id === id)!);
+  assert.equal(s, want);
+  assert.ok(`ko|${s}` in manifest, s);
+}

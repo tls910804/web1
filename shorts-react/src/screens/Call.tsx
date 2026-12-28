@@ -1,3 +1,4 @@
+import { PREMIUM_ON } from '../constants';
 import { useEffect, useRef, useState } from 'react';
 import { Dim } from '../components/Dim';
 import { tt, uiLang } from '../i18n';
@@ -170,7 +171,7 @@ export function Call() {
             <small>{tt('내일 0시에 다시 {n}번 열려요', { n: FREE_CALLS })}</small>
             <button onClick={() => go('saved')}><span>{tt('배울래요 복습하기')}</span><i>›</i></button>
             <button onClick={() => go('vocab')}><span>{tt('단어장 공부하기')}</span><i>›</i></button>
-            <button className="pro" onClick={() => go('settings')}>{tt('기다리지 않고 더 통화하려면 프리미엄')} ›</button>
+            {PREMIUM_ON && <button className="pro" onClick={() => go('settings')}>{tt('기다리지 않고 더 통화하려면 프리미엄')} ›</button>}
           </div>
         )}
       </div>

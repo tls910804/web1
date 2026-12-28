@@ -69,11 +69,14 @@ function kanaSyl(kata, st, verb) {
 }
 const FIX = { 試: 'シ' }; // 사전에 읽기가 없는 글자 (試着)
 const PART = { は: 'wa', へ: 'e', を: 'o' };
+const GREET = { こんにちは: 'kon·ni·chi·wa', こんばんは: 'kon·ban·wa' }; // 사전이 한 낱말로 봐서 끝의 は를 ha로 읽어요
 const CONTENT_POS = ['名詞', '動詞', '形容詞', '副詞', '連体詞', '接続詞', '感動詞', '接頭詞', 'フィラー'];
 const tokenizer = await new Promise((ok, no) => kuromoji.builder({ dicPath: join(mods, 'kuromoji/dict') }).build((e, t) => (e ? no(e) : ok(t))));
 const ja = {};
 for (const c of cards.filter((x) => x.lang === 'ja')) {
   ja[c.id] = c.words.map((w) => {
+    const greet = GREET[w.replace(/[。、！？]/g, '')];
+    if (greet) return greet;
     let out = '';
     let prev = null;
     const st = { gem: false, tail: '', carry: false };

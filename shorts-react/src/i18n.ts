@@ -8,7 +8,7 @@ export const uiLang = () => cur;
 
 export function tt(src: string, p?: Record<string, string | number>) {
   // 한국어가 아닌데 그 언어 번역이 없으면 영어로 (한국어 원문보다 읽기 쉬워요)
-  let s = LOCALES[cur]?.[src] ?? (cur === 'ko' ? undefined : LOCALES.en[src]) ?? src;
+  let s = (p?.n === 1 ? LOCALES[cur]?.[`${src}|1`] : undefined) ?? LOCALES[cur]?.[src] ?? (cur === 'ko' ? undefined : LOCALES.en[src]) ?? src;
   if (p) s = s.replace(/\{(\w+)\}/g, (_, k) => String(p[k] ?? ''));
   return s;
 }
