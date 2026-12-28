@@ -52,6 +52,10 @@ interface Ui {
   setRv: (r: ReviewSession | null) => void;
   study: StudySession | null;
   setStudy: (s: StudySession | null) => void;
+  /** 실력 테스트를 볼 언어와, 나가면 돌아갈 화면 */
+  level: { lang: string; back: Screen };
+  /** 이 언어의 실력 테스트를 열어요. 나가면 열었던 화면으로 돌아가요 */
+  openLevel: (lang: string) => void;
   streakWas: number;
   setStreakWas: (n: number) => void;
 }
@@ -74,6 +78,7 @@ export function UiProvider({ children }: { children: ReactNode }) {
   const [statsRange, setStatsRange] = useState<'week' | 'month'>('week');
   const [rv, setRv] = useState<ReviewSession | null>(null);
   const [study, setStudy] = useState<StudySession | null>(null);
+  const [level, setLevel] = useState<Ui['level']>({ lang: 'en', back: 'feed' });
   const [streakWas, setStreakWas] = useState(0);
   const voiceWarned = useRef<Record<string, boolean>>({});
   const toastId = useRef(0);
@@ -95,6 +100,11 @@ export function UiProvider({ children }: { children: ReactNode }) {
     setSub(name);
     go('sub');
   }, [screen, sub, go]);
+
+  const openLevel = useCallback((lang: string) => {
+    setLevel({ lang, back: screen });
+    go('level');
+  }, [screen, go]);
 
   const goBack = useCallback(() => {
     if (subStack.length) {
@@ -138,9 +148,9 @@ export function UiProvider({ children }: { children: ReactNode }) {
     screen, go, sub, openSub, goBack, layer, openSheet, openDialog, closeLayer, selection, setSelection,
     toast, toastNode, dismissToast, speak,
     cats, setCats, tab, setTab, index, setIndex, savedTab, setSavedTab, savedFilter, setSavedFilter,
-    statsRange, setStatsRange, rv, setRv, study, setStudy, streakWas, setStreakWas,
+    statsRange, setStatsRange, rv, setRv, study, setStudy, level, openLevel, streakWas, setStreakWas,
   }), [study, screen, go, sub, openSub, goBack, layer, openSheet, openDialog, closeLayer, selection, toast, toastNode, dismissToast, speak,
-    cats, tab, index, savedTab, savedFilter, statsRange, rv, streakWas]);
+    cats, tab, index, savedTab, savedFilter, statsRange, rv, level, openLevel, streakWas]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

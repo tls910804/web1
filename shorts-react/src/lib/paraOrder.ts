@@ -26,12 +26,12 @@ export function chapters(all: ParaMeta[], lang: string): Chapter[] {
   });
 }
 
-/** 이어서 볼 문단: 마지막에 본 것. 그걸 다 들었으면 그 뒤에서, 없으면 앞에서 아직 안 들은 것. 처음이면 고른 난이도의 첫 문단 (초급이면 입문부터) */
-export function resume(chs: Chapter[], lang: string, last: string, done: string[], level = ''): string {
+/** 이어서 볼 문단: 마지막에 본 것. 그걸 다 들었으면 그 뒤에서, 없으면 앞에서 아직 안 들은 것. 처음이면 실력 테스트로 정한 챕터(start)부터, 테스트를 안 했으면 고른 난이도의 첫 문단 (초급이면 입문부터) */
+export function resume(chs: Chapter[], lang: string, last: string, done: string[], level = '', start = -1): string {
   const heard = new Set(done), flat = chs.flatMap((c) => c.list), key = (m: ParaMeta) => paraKey(lang, m.id);
   const at = flat.findIndex((m) => key(m) === last);
   if (at >= 0 && !heard.has(last)) return last;
-  const from = at >= 0 ? at : Math.max(0, level === '초급' ? 0 : flat.findIndex((m) => m.level === level));
+  const from = at >= 0 ? at : start >= 0 ? flat.indexOf(chs[start].list[0]) : Math.max(0, level === '초급' ? 0 : flat.findIndex((m) => m.level === level));
   const next = flat.slice(from).find((m) => !heard.has(key(m))) ?? flat.find((m) => !heard.has(key(m))) ?? flat[0];
   return next ? key(next) : '';
 }

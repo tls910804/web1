@@ -3,6 +3,7 @@ import { setSfx } from './lib/audio';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { STORE_KEY } from './constants';
 import { NATIVE_LANGS, ON_LANGS } from './data';
+import { askedBefore } from './lib/level';
 import type { AppState } from './types';
 
 const defaults: AppState = {
@@ -44,6 +45,7 @@ const defaults: AppState = {
   paraDone: [],
   feedAt: '',
   seen: [],
+  testAt: {},
   quiz: {},
 };
 
@@ -74,12 +76,14 @@ export function normalize(raw: Partial<AppState>): AppState {
   });
   s.paraDone = s.paraDone.filter((x) => typeof x === 'string');
   s.seen = s.seen.filter((x) => typeof x === 'string');
+  s.testAt = Object.fromEntries(Object.entries(s.testAt).filter(([, v]) => Number.isInteger(v) && v >= -1 && v <= 11));
   if (!s.best || s.best < s.streak) s.best = s.streak;
   // 숨긴 언어를 배울 언어로 골라 둔 경우 빼요 (내 언어는 11개 다 돼요)
   // 내 언어도 배울 언어와 같은 6개만 (번역·팁이 있는 언어). 예전에 다른 언어를 골랐으면 영어로
   if (!NATIVE_LANGS.includes(s.native)) s.native = 'en';
   s.learn = s.learn.filter((c) => ON_LANGS.includes(c) && c !== s.native);
   if (!s.learn.length) s.learn = [s.native === 'en' ? 'ja' : 'en']; // 내 언어가 바뀌어 배울 언어가 비면 (LangPickers와 같은 규칙)
+  if (raw.onboarded && !raw.testAt) s.testAt = askedBefore(s); // 실력 테스트가 생기기 전부터 쓰던 사람에게는 갑자기 권하지 않아요
   return s;
 }
 

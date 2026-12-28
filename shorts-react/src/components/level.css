@@ -1,0 +1,28 @@
+/* 실력 테스트. 문제 화면의 뼈대(.vb-*)는 단어장 수준 테스트와 같이 써요. 여기서는 아래 탭이 없어서 그 자리를 비우지 않아요 */
+.lt .vb-session{padding-bottom:0}
+.lt .vb-head button{min-height:44px;font-size:14px}
+.lt .vb-body{padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.lt-ask{margin:0;font-size:16px;line-height:1.55;color:var(--sub)}
+.lt-s,.lt-p,.lt-tr{margin:0;overflow-wrap:anywhere}
+.lt-s{margin-top:auto;font-size:calc(24px * var(--fs));font-weight:700;line-height:1.45}
+.lt .vb-paper .lt-s mark{display:inline-block;min-width:72px;padding:0 8px;border-radius:10px;background:var(--blue-soft);color:var(--blue-2)}
+.lt-tr{font-size:calc(16px * var(--fs));line-height:1.5;color:var(--sub)}
+.lt-p{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:18px;background:rgba(0,132,254,.07);text-align:left;font-size:calc(16px * var(--fs));line-height:1.5}
+.lt-p p{margin:0}
+.lt .vb-opts button{font-size:calc(15px * var(--fs));line-height:1.4}
+.lt .vb-opts button.ok,.lt .vb-opts button.no{padding-left:44px;padding-right:16px;font-weight:500}
+.lt .vb-opts button .vb-mk{left:12px}
+.lt .vb-end{gap:12px}
+.lt-go{display:flex;flex-direction:column;gap:10px;margin:12px 0 auto}
+.lt-go button{display:flex;align-items:center;gap:12px;min-height:72px;padding:12px 16px;border-radius:20px;background:var(--card);box-shadow:var(--shadow-card);text-align:left}
+.lt-go i{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--blue);color:#fff}
+.lt-go i svg{width:20px;height:20px}
+.lt-go span{flex:1;min-width:0;display:flex;flex-direction:column}
+.lt-go small{font-size:13px;color:var(--muted)}.lt-go b{font-size:17px}
+.lt-go em{font-style:normal;font-weight:700;color:var(--blue-2)}
+.lt .vb-end .rc-chip{align-self:center}
+.lt .vb-end p{text-wrap:balance}
+.lt :lang(ko),.lt .vb-end{word-break:keep-all;overflow-wrap:anywhere}
+.lt .vb-paper:has(.lt-p){padding-top:18px;gap:10px}
+.lt .vb-paper:has(.lt-p) .vb-opts{gap:8px}
+.lt .vb-paper:has(.lt-p) .vb-opts button{padding-top:9px;padding-bottom:9px}

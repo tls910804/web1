@@ -4,6 +4,7 @@ import { diff, findMiss, norm, blankOf, exKind, alike, altOf } from '../screens/
 import { countFeed, feedCards, feedLang, tabOf, TABS, timed, videoCards } from './feed';
 import { GRAD_AT, interval, rateResult, streakInfo, wrongNote } from './srs';
 import { normalize } from '../store';
+import { answerOf } from './quiz';
 import { dayKey } from './text';
 import { DAY } from '../constants';
 import { CARDS, GLOSS } from '../data';
@@ -96,6 +97,10 @@ assert.equal(normalize({ log: 'x' } as unknown as Partial<AppState>).log.constru
 const pt = normalize({ native: 'pt', learn: ['en'] } as Partial<AppState>);
 assert.equal(pt.native, 'en'); assert.deepEqual(pt.learn, ['ja']);
 assert.equal(normalize({ native: 'ja', learn: ['en'] } as Partial<AppState>).native, 'ja');
+// 실력 테스트: 처음 온 사람은 비어 있고, 쓰던 사람은 배우던 언어를 권한 것으로 채워요. 틀린 값은 버려요
+assert.deepEqual(normalize({}).testAt, {});
+assert.deepEqual(normalize({ onboarded: true, learn: ['en', 'ja'] } as Partial<AppState>).testAt, { en: -1, ja: -1 });
+assert.deepEqual(normalize({ onboarded: true, learn: ['en', 'ja'], testAt: { en: 5, ko: 99, zh: 'x' } } as unknown as Partial<AppState>).testAt, { en: 5 });
 
 // 영상: 단어 수만큼 시간이 있어야 보여줘요
 const vid = (times?: number[]) => ({ words: ['a', 'b'], video: { id: 'x', start: 0, end: 1, times } }) as unknown as Parameters<typeof timed>[0];
@@ -136,3 +141,6 @@ assert.equal(norm('Khoẻ, Thuỷ!', 'vi'), norm('khỏe thủy', 'vi'));
 assert.ok('hoàn'.startsWith(norm('hòa', 'vi'))); // 쓰는 중에 틀렸다고 하지 않아요
 assert.equal(norm('quỳ', 'vi'), 'quỳ');
 assert.ok(!alike('hoa', 'hòa', 'vi') && !alike('hóa', 'hòa', 'vi') && !alike('ban', 'bạn', 'vi') && !alike('bân', 'bạn', 'vi') && !alike('den', 'đen', 'vi'));
+// 중국어 쉼표(，)와 쌍반점도 정답에서 떼요: 정답만 티 나거나, 부호를 안 쳤다고 틀리면 안 돼요
+assert.equal(norm('打包，', 'zh'), norm('打包', 'zh'));
+assert.deepEqual(CARDS.filter((c) => c.key.length && /[;:，；：]$/.test(answerOf(c))).map((c) => c.id), []);

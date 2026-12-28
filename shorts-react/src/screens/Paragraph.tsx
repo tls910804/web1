@@ -3,9 +3,11 @@ import { tt } from '../i18n';
 import { Button } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { ChapterSheet } from '../components/ChapterSheet';
+import { useLevelAsk } from '../components/LevelAsk';
 import { ParaCard } from '../components/ParaCard';
 import { loadParas, PARAS, PARA_TEXT } from '../data/paragraph';
 import { feedCards, videoCards } from '../lib/feed';
+import { startOf } from '../lib/level';
 import { chapters, paraKey, paraLangs, resume } from '../lib/paraOrder';
 import { useStore } from '../store';
 import { useUi } from '../ui';
@@ -22,8 +24,9 @@ export function Paragraph() {
   const flat = useMemo(() => chs.flatMap((c) => c.list), [chs]);
   // 들어올 때 한 번: 다 들은 문단에서 나갔으면 그다음부터
   const [opened, setOpened] = useState(false);
-  const cur = opened && flat.some((m) => paraKey(now, m.id) === at) ? at : now ? resume(chs, now, at, state.paraDone, level) : '';
+  const cur = opened && flat.some((m) => paraKey(now, m.id) === at) ? at : now ? resume(chs, now, at, state.paraDone, level, startOf(chs, state.testAt[now])) : '';
   useEffect(() => { setOpened(true); if (cur) { setAt(cur); set({ paraAt: cur }); } }, [cur, set]);
+  useLevelAsk(now);
   const i = flat.findIndex((m) => paraKey(now, m.id) === cur);
   const para = useMemo(() => (flat[i] ? { lang: now, m: flat[i] } : undefined), [flat, i, now]);
   const key = cur;
