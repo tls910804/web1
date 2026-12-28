@@ -53,13 +53,25 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
   const done = heard.size === n;
 
   // 음성 파일: public/audio/para/<언어>/<id>-<문장 번호>.m4a (배포 때 R2에도 올려야 해요). 없으면 기기 음성으로 읽어요
-  const file = (i: number) => `${AUDIO_BASE}para/${paraKey(lang, m.id)}-${i}.m4a`;
+  // v=2: 문장 끝 빈 소리를 자른 파일. 1년 캐시라 파일을 바꿔 올리면 숫자를 올려야 기기가 새로 받아요
+  const file = (i: number) => `${AUDIO_BASE}para/${paraKey(lang, m.id)}-${i}.m4a?v=2`;
   const noFile = useRef(false);
+  const blobs = useRef(new Map<number, string>()); // 미리 받아 둔 문장: 다음 문장이 기다림 없이 바로 이어져요
+  const gone = useRef(false);
+  const warm = (i: number) => {
+    if (i >= n || blobs.current.has(i) || noFile.current) return;
+    fetch(file(i)).then(async (r) => {
+      if (!r.ok || r.headers.get('content-type')?.includes('html')) { if (i === 0) noFile.current = true; return; }
+      const b = await r.blob();
+      if (!gone.current && !blobs.current.has(i)) blobs.current.set(i, URL.createObjectURL(b));
+    }).catch(() => {});
+  };
   useEffect(() => {
     // 누르기 전에 미리 알아 둬요: 아이폰은 누른 순간에 바로 읽어야 기기 음성이 나와요
-    let on = true;
-    fetch(file(0)).then((r) => { if (on && (!r.ok || r.headers.get('content-type')?.includes('html'))) noFile.current = true; }).catch(() => {});
-    return () => { on = false; };
+    gone.current = false;
+    const m = blobs.current;
+    warm(0);
+    return () => { gone.current = true; m.forEach((u) => URL.revokeObjectURL(u)); m.clear(); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -84,7 +96,7 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
       speak(plain(lines[i]), lang, { speed: speed.current, onEnd: end });
       if (!speechOk()) end(false);
     };
-    if (noFile.current) { stopAudio(); device(); } else playSrc(file(i), speed.current, end, device);
+    if (noFile.current) { stopAudio(); device(); } else playSrc(blobs.current.get(i) ?? file(i), speed.current, end, device);
   };
   /** 문장 하나만 읽어요 */
   const pick = (i: number) => {
@@ -99,8 +111,8 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
     const step = (i: number) => {
       if (run.current !== my) return;
       if (i >= n) { setPlaying(false); return; }
-      setAt(i); hear(i);
-      say(i, () => setTimeout(() => step(i + 1), 280));
+      setAt(i); hear(i); warm(i + 1);
+      say(i, () => step(i + 1)); // 파일 앞뒤의 짧은 빈 소리(0.3초쯤)가 문장 사이 쉼이에요
     };
     step(from);
   };
