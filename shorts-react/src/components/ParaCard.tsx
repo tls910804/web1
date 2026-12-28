@@ -2,6 +2,7 @@ import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { NO_SPACE } from '../constants';
 import { tt } from '../i18n';
 import { AUDIO_BASE, playSrc, stopAudio } from '../lib/audio';
+import { decode, joinPcm, wav } from '../lib/joinAudio';
 import { paraKey, type ParaRef } from '../lib/paraOrder';
 import { lineCard, mark, plain, segs } from '../lib/paraText';
 import { speechOk } from '../lib/speech';
@@ -56,26 +57,31 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
   // v=2: 문장 끝 빈 소리를 자른 파일. 1년 캐시라 파일을 바꿔 올리면 숫자를 올려야 기기가 새로 받아요
   const file = (i: number) => `${AUDIO_BASE}para/${paraKey(lang, m.id)}-${i}.m4a?v=2`;
   const noFile = useRef(false);
-  const blobs = useRef(new Map<number, string>()); // 미리 받아 둔 문장: 다음 문장이 기다림 없이 바로 이어져요
+  const blobs = useRef(new Map<number, string>()); // 미리 받아 둔 문장 파일
+  const pcms = useRef(new Map<number, Float32Array>()); // 이어 듣기용으로 풀어 둔 소리
+  const joined = useRef(''); // 이어 붙인 소리 주소
+  const timer = useRef(0);
   const gone = useRef(false);
-  const warm = (i: number) => {
-    if (i >= n || blobs.current.has(i) || noFile.current) return;
-    fetch(file(i)).then(async (r) => {
-      if (!r.ok || r.headers.get('content-type')?.includes('html')) { if (i === 0) noFile.current = true; return; }
-      const b = await r.blob();
-      if (!gone.current && !blobs.current.has(i)) blobs.current.set(i, URL.createObjectURL(b));
-    }).catch(() => {});
+  const load = async (i: number) => {
+    const r = await fetch(file(i));
+    if (!r.ok || r.headers.get('content-type')?.includes('html')) { if (i === 0) noFile.current = true; return; }
+    const b = await r.blob();
+    if (gone.current) return;
+    blobs.current.set(i, URL.createObjectURL(b));
+    pcms.current.set(i, await decode(await b.arrayBuffer()));
   };
   useEffect(() => {
     // 누르기 전에 미리 알아 둬요: 아이폰은 누른 순간에 바로 읽어야 기기 음성이 나와요
     gone.current = false;
-    const m = blobs.current;
-    warm(0);
-    return () => { gone.current = true; m.forEach((u) => URL.revokeObjectURL(u)); m.clear(); };
+    const m = blobs.current, p = pcms.current;
+    load(0).catch(() => {}).then(() => {
+      if (!gone.current && !noFile.current) for (let i = 1; i < n; i++) load(i).catch(() => {}); // 못 받은 문장이 있으면 문장마다 따로 틀어요
+    });
+    return () => { gone.current = true; m.forEach((u) => URL.revokeObjectURL(u)); m.clear(); p.clear(); URL.revokeObjectURL(joined.current); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const stop = () => { run.current++; setPlaying(false); stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
+  const stop = () => { run.current++; clearInterval(timer.current); setPlaying(false); stopAudio(); if (speechOk()) speechSynthesis.cancel(); };
   useEffect(() => stop, []); // eslint-disable-line react-hooks/exhaustive-deps
   const hear = (i: number) => setHeard((h) => (h.has(i) ? h : new Set(h).add(i)));
   useEffect(() => { if (done && !wasDone) onDone(); }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -111,8 +117,29 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
     const step = (i: number) => {
       if (run.current !== my) return;
       if (i >= n) { setPlaying(false); return; }
-      setAt(i); hear(i); warm(i + 1);
-      say(i, () => step(i + 1)); // 파일 앞뒤의 짧은 빈 소리(0.3초쯤)가 문장 사이 쉼이에요
+      setAt(i); hear(i);
+      const parts = lines.slice(i).map((_, k) => pcms.current.get(i + k));
+      if (parts.every((p) => !!p)) flow(i, parts);
+      else say(i, () => step(i + 1)); // 아직 다 못 받았으면 이 문장만 틀고, 다음 문장에서 다시 봐요
+    };
+    /** i부터 끝까지 한 덩어리로 이어서 틀어요 */
+    const flow = (i: number, parts: Float32Array[]) => {
+      const { pcm, starts } = joinPcm(parts), rate = speed.current;
+      let k = 0;
+      const reach = (to: number) => { while (k < to) hear(i + ++k); setAt(i + k); };
+      const off = () => clearInterval(timer.current);
+      URL.revokeObjectURL(joined.current);
+      joined.current = URL.createObjectURL(wav(pcm));
+      const a = playSrc(joined.current, rate, () => { off(); if (run.current !== my) return; reach(parts.length - 1); setPlaying(false); },
+        () => { off(); if (run.current === my) say(i + k, () => step(i + k + 1)); });
+      off();
+      timer.current = window.setInterval(() => {
+        if (run.current !== my || a.src !== joined.current) return off();
+        const to = starts.filter((t) => t <= a.currentTime).length - 1;
+        if (to <= k) return;
+        if (speed.current !== rate) { off(); step(i + k + 1); } // 속도를 바꾸면 다음 문장부터 그 속도로
+        else reach(to);
+      }, 40);
     };
     step(from);
   };

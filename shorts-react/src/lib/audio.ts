@@ -109,7 +109,7 @@ export function stopAudio() {
 /** 서버가 보낸 음성(AI 전화 즉석 대사)을 같은 재생기로 틀어요 (아이폰 잠금 풀린 재생기라야 소리가 나요). onFail: 파일이 없거나 못 받았을 때 */
 export function playSrc(src: string, rate = 1, onEnd?: () => void, onFail?: () => void) {
   stopAudio();
-  const a = getPlayer();
+  const a = routed && rate !== 1 ? getPlain() : getPlayer();
   ctx?.resume().catch(() => {});
   const my = token;
   a.onended = onEnd ? () => { if (token === my) onEnd(); } : null; // 다른 소리로 바뀌었으면 안 불러요
@@ -118,6 +118,7 @@ export function playSrc(src: string, rate = 1, onEnd?: () => void, onFail?: () =
   a.defaultPlaybackRate = a.playbackRate = rate;
   current = a;
   a.play().catch(() => {});
+  return a;
 }
 
 export function playAudio(text: string, lang: string, rate: number, repeat = 1): boolean {
