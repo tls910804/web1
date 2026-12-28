@@ -2191,7 +2191,7 @@ button.vb-book{padding:12px 16px}button.vb-book:active{scale:.98}
    JS 대신 scroll-driven animation이라 화면(컴포지터)에서 바로 그려져요. 지원 안 되면 효과 없이 그냥 넘어가요 */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .screen:not(.shorts) .feed .card{view-timeline:--cardv block}
+    .screen:not(.shorts) .feed .card:not([aria-hidden]){view-timeline:--cardv block} /* 빈 카드 천여 장에는 안 걸어요: 느린 폰에서 끊겨요 */
     .screen:not(.shorts) .feed .card>.card-body{animation:cardFlow linear both;animation-timeline:--cardv;will-change:transform,opacity}
   }
 }

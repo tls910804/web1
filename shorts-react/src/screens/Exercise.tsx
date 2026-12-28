@@ -28,7 +28,7 @@ export function exKind(item: SavedItem): ExKind | null {
 export const visLen = (s: string) => [...s].reduce((n, c) => n + (/[\u1100-\u11ff\u3000-\u9fff\uac00-\ud7af\uff00-\uffef]/.test(c) ? 2.2 : 1), 0);
 
 export const norm = (s: string, code: string) => {
-  const t = (code === 'vi' ? viTone(s) : s.normalize('NFC')).toLowerCase().replace(/[¡¿.,!?。、！？'"’“”]/g, '');
+  const t = (code === 'vi' ? viTone(s) : s.normalize('NFC')).toLowerCase().replace(/[¡¿.,;:!?。、，；：！？'"’“”]/g, '');
   return NO_SPACE[code] ? t.replace(/\s+/g, '') : t.replace(/\s+/g, ' ').trim();
 };
 

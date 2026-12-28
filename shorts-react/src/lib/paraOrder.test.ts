@@ -14,6 +14,7 @@ assert.equal(ids(chapters(list, 'ja')), 'yx|b|c');
 assert.deepEqual(chapters(Array.from({ length: 21 }, (_, i) => m(`${i}`, '초급', i)), 'en').map((c) => c.list.length), [10, 11]);
 // 이어 보기: 보던 것 → 다 들었으면 그다음 → 뒤에 없으면 앞에서 안 들은 것. 처음이면 고른 난이도부터
 const chs = chapters(list, 'en'), go = (last: string, done: string[] = [], lv = '') => resume(chs, 'en', last, done, lv);
+assert.equal(resume(chs, 'en', '', [], '입문', chs.length - 1), paraKey('en', chs[chs.length - 1].list[0].id)); // 실력 테스트로 정한 챕터가 먼저
 assert.equal(go(''), 'en/x');
 assert.equal(go('', [], '중급'), 'en/b');
 {

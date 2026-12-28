@@ -15,6 +15,8 @@ import { cardChapters, resumeCard, seenIds } from '../lib/course';
 import { allCats, countFeed, feedCards, feedLang, allCards, tabList, videoCards } from '../lib/feed';
 import { PARAS } from '../data/paragraph';
 import { paraLangs } from '../lib/paraOrder';
+import { startOf } from '../lib/level';
+import { useLevelAsk } from '../components/LevelAsk';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
 import { ding, KoLine } from './Exercise';
 import { LEVELS } from '../constants';
@@ -85,6 +87,8 @@ export function VideoBlock({ video, active, onSpoken }: { video: NonNullable<Car
 
 // 지금 펼쳐 둔 목록 (언어·난이도·탭·주제). 바뀌면 이어서 볼 문장으로 가고, 그대로면 다른 탭에 다녀와도 자리를 지켜요
 let listAt = '';
+/** 다음에 열 때 state.feedAt의 문장으로 가요 (실력 테스트가 시작 챕터를 정한 뒤) */
+export const forgetPlace = () => { listAt = ''; };
 // 이번에 틀린 퀴즈의 문장 id. 다른 탭에 다녀와도 카드 순서가 그대로이게 화면 밖에 둬요
 let missedIds: string[] = [];
 
@@ -151,7 +155,6 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const [mid, setMid] = useState(index);
   useLayoutEffect(() => setMid(index), [index]);
   const lo = Math.max(0, mid - 3), hi = Math.min(cards.length, mid + 4);
-  const from = Math.max(0, lo - 15), to = Math.min(cards.length, hi + 15); // 그 밖의 15장은 빈 카드: 멈출 자리가 없으면 수십 장이 한 번에 넘어가요
   const loading = cardsStatus([lang]) === 'load';
   const filterKey = [lang, state.level, activeTab, ...activeCats].join('|');
   const [jump, setJump] = useState(0); // 챕터를 고를 때마다 1씩
@@ -161,7 +164,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     let at = Math.min(index, Math.max(cards.length - 1, 0));
     if (!onlyVideo && !loading && cards.length && listAt !== filterKey) {
       listAt = filterKey;
-      goId.current = resumeCard(textCards, state.feedAt, seenIds(state));
+      goId.current = resumeCard(textCards, state.feedAt, seenIds(state), chs[startOf(chs, state.testAt[lang])]?.list[0].o);
       setIndex(at = Math.max(0, cards.findIndex((c) => c.id === goId.current)));
       setMid(at); // 같이 옮겨야 그 자리 카드가 바로 그려져요
     }
@@ -308,6 +311,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   );
   // 처음 한 번만: 문장 / 쇼츠가 무엇인지 알려 준다
   const [guide, setGuide] = useState(() => { try { return !onlyVideo && !localStorage.getItem('feed-guide'); } catch { return false; } });
+  useLevelAsk(lang, onlyVideo || loading || guide);
   const closeGuide = () => { setGuide(false); try { localStorage.setItem('feed-guide', '1'); } catch { /* 다음에 또 보여도 괜찮음 */ } };
 
   return (
@@ -328,9 +332,8 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
             {hasCards && <Button kind="line" auto style={{ marginTop: 12, minHeight: 44, fontSize: 14 }} onClick={openFilter}>{tt('필터 열기')}</Button>}
           </div>
         ) : <>
-          {/* 카드가 2,000장이 넘어서, 지금 카드 앞뒤 3장만 만들고 나머지는 위아래 빈 공간 하나씩으로 채워요 (스크롤 길이는 그대로) */}
-          <div style={{ height: `${from * 100}%` }} aria-hidden />
-          {cards.slice(from, to).map((c, k) => { const i = from + k; return i < lo || i >= hi ? <article className="card" key={c.id} aria-hidden /> : (
+          {/* 카드가 2,000장이 넘어서 앞뒤 3장만 내용을 그려요. 나머지 빈 카드도 빼면 안 돼요: 사파리에서 멈출 자리의 순번이 밀려 카드가 끝까지 저절로 넘어가요 */}
+          {cards.map((c, i) => i < lo || i >= hi ? <article className="card" key={c.id} aria-hidden /> : (
           c.video?.full || (overlay && c.video) ? (
           <article className={`card full${c.id === curId ? ' cur' : ''}`} key={c.id}>
             <div className="card-body vcard">
@@ -360,8 +363,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
               {!onlyVideo && <QuizRecord rec={state.quiz[c.id]} />}
             </div>
           </article>
-          )); })}
-          <div style={{ height: `${(cards.length - to) * 100}%` }} aria-hidden />
+          )))}
         </>}
       </div>
 

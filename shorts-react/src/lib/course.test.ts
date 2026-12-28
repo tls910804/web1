@@ -37,6 +37,8 @@ assert.equal(resumeCard(l3, 'gone', seen('a')), 'b'); // 필터로 빠졌으면 
 assert.equal(resumeCard(l3, 'z', seen()), 'z'); // 챕터에서 고른 마지막 문장
 assert.equal(resumeCard(l3, 'z', seen('a', 'b', 'z')), 'a'); // 다 봤으면 처음부터
 assert.equal(resumeCard([], 'z', seen()), '');
+assert.equal(resumeCard(l3, '', seen(), 1), 'b'); // 실력 테스트로 정한 자리부터
+assert.equal(resumeCard(l3, '', seen('b', 'z'), 1), 'a'); // 거기부터 다 봤으면 앞에서
 const st = { seen: ['a'], known: ['b'], quiz: { q: {} }, saved: [{ kind: 's', card: { id: 's1' } }, { kind: 'w', card: { id: 'w1' } }] } as unknown as AppState;
 assert.deepEqual([...seenIds(st)], ['a', 'b', 'q', 's1']); // 저장한 단어만으로는 본 게 아니에요
 

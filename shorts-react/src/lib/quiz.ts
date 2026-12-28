@@ -11,7 +11,7 @@ export const QUIZ_EVERY = 5;
 const AGAIN_AFTER = 3;
 
 const hash = (s: string) => { let h = 0; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) | 0; return h >>> 0; };
-const trim = (w: string) => w.replace(/^[¡¿\s]+|[.,!?。、！？\s]+$/g, '');
+const trim = (w: string) => w.replace(/^[¡¿\s]+|[.,;:!?。、，；：！？\s]+$/g, '');
 /** 빈칸 정답: 핵심 표현 조각들 (일본어·중국어는 띄어 쓰지 않아요) */
 export const answerOf = (c: Card) => trim(c.key.map((i) => c.words[i]).join(c.lang === 'ja' || c.lang === 'zh' ? '' : ' '));
 

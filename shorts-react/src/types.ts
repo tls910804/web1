@@ -101,13 +101,15 @@ export interface AppState {
   /** 둘러보기에서 마지막에 본 문장과 지금까지 본 문장들 (카드 id, lib/course.ts) */
   feedAt: string;
   seen: string[];
+  /** 실력 테스트 결과: 언어 → 시작하는 칸 0~11 (lib/level.ts). -1은 권했지만 결과가 없음 */
+  testAt: Record<string, number>;
   /** 카드별 퀴즈·공부 결과 (lib/quiz.ts) */
   quiz: Record<string, { ok: number; no: number; t: number; last: 0 | 1 }>;
 }
 
 export type Screen =
   | 'splash' | 'onboarding' | 'feed' | 'shorts' | 'saved' | 'stats' | 'settings'
-  | 'sub' | 'review' | 'review-done' | 'add' | 'streak' | 'study' | 'call' | 'rest' | 'shorts2' | 'story' | 'vocab' | 'chat' | 'para';
+  | 'sub' | 'review' | 'review-done' | 'add' | 'streak' | 'study' | 'call' | 'rest' | 'shorts2' | 'story' | 'vocab' | 'chat' | 'para' | 'level';
 
 export type SubName = 'langs' | 'learn' | 'review-mode' | 'notify' | 'display' | 'data' | 'privacy';
 

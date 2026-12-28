@@ -23,9 +23,9 @@ export function cardChapters(all: Card[], lang: string): CardChapter[] {
 export const seenIds = (s: Pick<AppState, 'seen' | 'known' | 'quiz' | 'saved'>) =>
   new Set([...s.seen, ...s.known, ...Object.keys(s.quiz), ...s.saved.filter((x) => x.kind === 's').map((x) => x.card.id)]);
 
-/** 이어서 볼 문장: 마지막에 본 것. 목록에 없거나 끝까지 다 봤으면 아직 안 본 첫 문장, 그것도 없으면 처음 */
-export function resumeCard(list: Card[], last: string, seen: Set<string>): string {
+/** 이어서 볼 문장: 마지막에 본 것. 목록에 없거나 끝까지 다 봤으면 아직 안 본 첫 문장, 그것도 없으면 처음. from: 실력 테스트로 정한 시작 차례(o), 거기서부터 먼저 찾아요 */
+export function resumeCard(list: Card[], last: string, seen: Set<string>, from = 0): string {
   const at = list.findIndex((c) => c.id === last);
   if (at >= 0 && !(at === list.length - 1 && seen.has(last))) return last;
-  return (list.find((c) => !seen.has(c.id)) ?? list[0])?.id ?? '';
+  return (list.find((c) => (c.o ?? 0) >= from && !seen.has(c.id)) ?? list.find((c) => !seen.has(c.id)) ?? list[0])?.id ?? '';
 }
