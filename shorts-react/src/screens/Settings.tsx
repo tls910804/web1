@@ -1,6 +1,7 @@
 import { CONTACT, MODES, PREMIUM_ON } from '../constants';
 import { tt, uiLang } from '../i18n';
 import { Icon } from '../components/Icon';
+import { SheetHead } from '../components/Layer';
 import { Note } from '../components/Rows';
 import { notifySummary } from '../lib/notify';
 import { lang } from '../lib/text';
@@ -49,6 +50,28 @@ function LangSheet({ tab }: { tab: 'learn' | 'native' }) {
   );
 }
 
+/** 결과가 있으면(0 이상) 다시 보기, 없거나 권하기만 했으면(-1) 보기 */
+const levelText = (at = -1) => (at >= 0 ? tt('실력 테스트 다시 보기') : tt('실력 테스트 보기'));
+
+/** 배울 언어가 여럿일 때 어느 언어의 실력 테스트를 볼지 골라요 */
+function LevelSheet() {
+  const { state } = useStore();
+  const { openLevel } = useUi();
+  return (
+    <div className="lg-sheet">
+      <SheetHead title={tt('어떤 언어를 테스트할까요?')} />
+      <div className="lg-flags">
+        {state.learn.map((c) => (
+          <button key={c} onClick={() => openLevel(c)}>
+            <Flag code={c} size={28} />
+            <span className="nm"><b>{tt(lang(c).ko)}</b><small>{levelText(state.testAt[c])}</small></span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /** 색 아이콘 + 이름 + 지금 값(아래 줄) */
 function Item({ icon, color, label, value, onClick }: { icon: IconName; color: string; label: string; value: string; onClick: () => void }) {
   return (
@@ -63,7 +86,7 @@ function Item({ icon, color, label, value, onClick }: { icon: IconName; color: s
 /** 마이 탭 (예전 설정 탭) */
 export function Settings() {
   const { state, set } = useStore();
-  const { openSub, go, toast, openSheet } = useUi();
+  const { openSub, go, toast, openSheet, openLevel } = useUi();
   const dark = state.theme === 'system' ? !!window.matchMedia?.('(prefers-color-scheme: dark)').matches : state.theme === 'dark';
   const soon = () => toast(tt('프리미엄은 준비 중이에요'));
   return (
@@ -116,6 +139,7 @@ export function Settings() {
       <div className="group-t">{tt('학습')}</div>
       <div className="my-card list">
         <Item icon="book" color="var(--sub)" label={tt('학습 방식')} value={`${state.auto ? tt('자동재생') : tt('수동')} · ${tt(MODES[state.mode].name)}`} onClick={() => openSub('learn')} />
+        {state.learn.length > 0 && <Item icon="check" color="var(--sub)" label={levelText(Math.min(...state.learn.map((c) => state.testAt[c] ?? -1)))} value={tt('시작할 챕터를 찾아 드려요')} onClick={() => (state.learn.length > 1 ? openSheet(<LevelSheet />) : openLevel(state.learn[0]))} />}
         <Item icon="bell" color="var(--sub)" label={tt('알림')} value={notifySummary(state)} onClick={() => openSub('notify')} />
         <button className="my-item" role="switch" aria-checked={state.sfx} onClick={() => set({ sfx: !state.sfx })}>
           <span className="my-ic" style={{ color: 'var(--sub)', background: 'color-mix(in srgb, var(--sub) 13%, transparent)' }}><Icon name="speak" /></span>
