@@ -180,7 +180,7 @@ const bySec = new Map(SECTORS.map(([k, v]) => [k, v])), byCtry = new Map(COUNTRI
 function company(x, r, i) {
   const { L, T, P, num, cap, nm, nat, sec, wr, date } = x;
   const n = nm(r), s = r.symbol, k = i + 1, url = `${SITE}${L}/${slug(r)}/`;
-  const g1 = r.g1 ? 1 / r.g1 - 1 : null, asof = date(upd);
+  const asof = date(upd);
   const price = r.price == null ? null : L === 'ko' && r.currency === 'KRW' ? num(r.price) + '원' : `${r.price.toLocaleString(x.loc)} ${r.currency || ''}`.trim();
   const title = f(P.title, n, s, num(k)), desc = f(P.desc, n, s, cap(r.cap_usd), num(k), asof) + (price ? (L === 'ja' || L === 'zh' ? '' : ' ') + f(P.pr, price) : '');
   const ex = isExtra.has(r), pool = ex ? KR.filter(o => has(o, L)) : rows, at = pool.indexOf(r), near = pool.slice(Math.max(0, at - 3), at + 4), kd = KRD[s];
@@ -189,7 +189,7 @@ function company(x, r, i) {
   const list = [
     [T['d.rank'], wr(k)], [T['d.cap'], cap(r.cap_usd)],
     [T['d.price'], price && esc(price)],
-    [P.y1, g1 != null ? pc(x, g1 * 100) : null], [P.y5, g5 != null ? pc(x, g5 * 100) : null],
+    [P.y1, pc(x, r.y1, 0)], [P.y5, g5 != null ? pc(x, g5 * 100, 0) : null],
     [T['i.sector'], r.sector ? esc(sec(r.sector)) : null], [T['i.hq'], r.country ? esc(nat(r.country)) : null],
     [T['i.next'], r.earn && r.earn * 1000 > upd ? date(new Date(r.earn * 1000)) : null],
     [P.div, r.div ? num(r.div, 2) + '%' : null],
@@ -315,17 +315,17 @@ const head = (h1, desc) => `<article class="card"><h1 style="margin:0 0 6px;font
 function vsPage(x, v) {
   const { L, T, P, num, cap, nm, nat, sec, wr, date } = x, { a, b } = v, A = nm(a), B = nm(b), asof = date(upd), url = `${SITE}${L}/vs/${v.k}/`;
   const q = a.cap_usd / b.cap_usd, title = f(P.vsT, A, B), desc = f(P.vsL, A, B, cap(a.cap_usd), cap(b.cap_usd), num(q, q < 1.01 ? 3 : q < 10 ? 2 : 0), asof);
-  const g = (r, k) => r[k] ? (1 / r[k] - 1) * 100 : null, best = k => { const [m, n] = [g(a, k), g(b, k)]; return m == null || n == null || m === n ? null : m > n ? A : B; };
+  const g = (r, k) => k === 'y1' ? r.y1 ?? null : r[k] ? (1 / r[k] - 1) * 100 : null, best = k => { const [m, n] = [g(a, k), g(b, k)]; return m == null || n == null || m === n ? null : m > n ? A : B; };
   const px = r => r.price == null ? null : `${r.price.toLocaleString(x.loc)} ${esc(r.currency || '')}`;
   const line = (h, fn) => { const m = fn(a), n = fn(b); return m || n ? `<tr><th scope="row">${esc(h)}</th><td>${m || '-'}</td><td>${n || '-'}</td></tr>` : ''; };
   const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › <a href="../">${esc(P.vsH)}</a> › ${esc(A)} vs ${esc(B)}</nav>
 ${head(`${A} vs ${B}`, desc)}
 <section class="card"><div class="bars">${[[a, A], [b, B]].map(([r, n]) => `<div><p><b>${esc(n)}</b><span>${cap(r.cap_usd)}</span></p><i style="width:${Math.max(.6, r.cap_usd / a.cap_usd * 100).toFixed(1)}%"></i></div>`).join('')}</div></section>
 <section class="card"><table class="vs"><thead><tr><td></td>${[[a, A], [b, B]].map(([r, n]) => `<th scope="col"><a href="../../${slug(r)}/">${esc(n)}</a></th>`).join('')}</tr></thead><tbody>${[
-    line(T['d.rank'], r => esc(wr(rank[r.symbol]))), line(T['d.cap'], r => cap(r.cap_usd)), line(T['d.price'], px), line(P.y1, r => pc(x, g(r, 'g1'))), line(P.y5, r => pc(x, g(r, 'g5'))), line(P.div, r => r.div ? num(r.div, 2) + '%' : null),
+    line(T['d.rank'], r => esc(wr(rank[r.symbol]))), line(T['d.cap'], r => cap(r.cap_usd)), line(T['d.price'], px), line(P.y1, r => pc(x, g(r, 'y1'), 0)), line(P.y5, r => pc(x, g(r, 'g5'), 0)), line(P.div, r => r.div ? num(r.div, 2) + '%' : null),
     line(T['i.sector'], r => r.sector && esc(sec(r.sector))), line(T['i.hq'], r => r.country && esc(nat(r.country)))].join('')}</tbody></table>
 <a class="go" href="../../../?lang=${L}">${esc(P.all)}</a></section>
-${story(P.coS, [q > 1.0001 && f(P.vsU, B, num((q - 1) * 100, q < 1.1 ? 2 : 0), A), best('g1') && f(P.vsR, best('g1')), best('g5') && f(P.vsR5, best('g5'))])}
+${story(P.coS, [q > 1.0001 && f(P.vsU, B, num((q - 1) * 100, q < 1.1 ? 2 : 0), A), best('y1') && f(P.vsR, best('y1')), best('g5') && f(P.vsR5, best('g5'))])}
 <section class="card"><h2>${esc(P.vsM)}</h2><p class="chips">${VS.filter(o => o !== v && o.langs.includes(L) && [o.a, o.b].some(r => r === a || r === b)).concat(VS.filter(o => o !== v && o.langs.includes(L) && ![o.a, o.b].some(r => r === a || r === b))).slice(0, 8).map(o => vsChip(x, o, '../../')).join('')}</p></section>
 <footer>${esc(f(P.asof, asof))}</footer>`;
   return page({ L, title, desc, url, alt: l => `${SITE}${l}/vs/${v.k}/`, body, ld: crumb([P.list, `${SITE}${L}/`], [P.vsH, `${SITE}${L}/vs/`], [`${A} vs ${B}`, url]), home: '../../../', langs: v.langs });

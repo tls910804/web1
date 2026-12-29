@@ -95,10 +95,15 @@ print("dividend ok")
 
 from extra import ago
 Y = 365 * 86400
-assert ago([10, None, 20, 40], [0, Y * 2, Y * 4, Y * 5]) == {"g1": 0.5, "g5": 0.25}  # 1년 전 20, 5년 전 10, 지금 40
+assert ago([10, None, 20, 40], [0, Y * 2, Y * 4, Y * 5]) == {"g5": 0.25}  # 5년 전 10, 지금 40
 assert ago([10, 20], [0, Y]) is None
-assert "g5" not in ago([10, 20, 40], [Y * 3, Y * 4, Y * 5])  # 상장 2년: 5년 전 없음
+assert ago([10, 20, 40], [Y * 3, Y * 4, Y * 5]) is None  # 상장 2년: 5년 전 없음
 print("ago ok")
+
+from top import top
+tp = top({"updated": "u", "krw": 1, "rows": [{"symbol": str(i), "name": "n", "cap_usd": 9, "dp": 1} for i in range(150)], "base": {"0": 2, "140": 1}, "markets": [{"symbol": "KRW=X"}, {"symbol": "GC=F"}]})
+assert len(tp["rows"]) == 100 and tp["n"] == 150 and tp["base"] == {"0": 2} and "dp" not in tp["rows"][0] and len(tp["markets"]) == 1
+print("top ok")
 
 from localnews import KEY, clean, companies, pick
 assert clean("코스피 급등 | 증권 | 신문") == "코스피 급등" and clean("英伟达大涨领衔芯片股_财经_网") == "英伟达大涨领衔芯片股"

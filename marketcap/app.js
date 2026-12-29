@@ -462,7 +462,7 @@ async function drawCmp(){
 function drawLab(){
   if(!rows.length)return;
   // 순위 되감기: 지금 상위 200곳의 1년·5년 전 가격으로 그때 시총을 어림해요
-  const then=rows.slice(0,200).filter(r=>r[past]).map(r=>({r,v:r.cap_usd*r[past]})).sort((a,b)=>b.v-a.v).slice(0,10);
+  const then=rows.slice(0,200).map(r=>({r,v:r.cap_usd*(past==='y1'?r.y1!=null&&1/(1+r.y1/100):r[past])})).filter(x=>x.v>0).sort((a,b)=>b.v-a.v).slice(0,10);
   const nt={};rows.forEach(r=>{if(!r.country)return;const x=nt[r.country]||(nt[r.country]={v:0,n:0,top:r});x.v+=r.cap_usd;x.n++});
   const na=Object.entries(nt).sort((a,b)=>b[1].v-a[1].v),nmax=na[0]?.[1].v||1,hc=n=>C.home.includes(CODE[n]),hi=na.findIndex(x=>hc(x[0]));
   const nshow=na.slice(0,15);if(hi>=15)nshow.push(na[hi]);
@@ -475,7 +475,7 @@ function drawLab(){
     <div class="seg" role="group" aria-label="${t('period')}">${RG.map(([k,l])=>`<button data-cr="${k}" aria-pressed="${k===cmpR}">${t(l)}</button>`).join('')}</div></div>
     <div id="cmpch" class="dch"></div></section>
   <section class="card"><h2>${t('rw.h')} <small>${t('rw.s')}</small></h2>
-    <div class="seg" role="group" aria-label="${t('rw.h')}">${[['g5','rw.5'],['g1','rw.1']].map(([k,l])=>`<button data-pa="${k}" aria-pressed="${k===past}">${t(l)}</button>`).join('')}</div>
+    <div class="seg" role="group" aria-label="${t('rw.h')}">${[['g5','rw.5'],['y1','rw.1']].map(([k,l])=>`<button data-pa="${k}" aria-pressed="${k===past}">${t(l)}</button>`).join('')}</div>
     <ul class="kl rw">${then.map((x,i)=>`<li data-d="${x.r.symbol}" tabindex="0"><span class="n">${i+1}</span>${logo(x.r)}<div class="wn"><b>${nm(x.r)}</b><span>${t('rw.then',capTxt(x.v))}</span></div><span class="now">${t('rw.now',R(rk[x.r.symbol]))}</span></li>`).join('')}</ul>
     <p class="muted fn">${t('rw.fn')}</p></section>
   <section class="card"><h2>${t('nt.h')} <small>${t('nt.s')}</small></h2>
@@ -566,26 +566,36 @@ const since=s=>{const m=Math.round((s*1000-Date.now())/6e4),f=new Intl.RelativeT
 function draw(){
   const q=document.getElementById('q').value.toLowerCase();
   const T=THEMES[theme],hit=(T?rows.filter(r=>T.has(r.symbol)):rows).map((r,i)=>({r,i})).filter(({r})=>(r.name+r.symbol+(NAMES[r.symbol]||'')).toLowerCase().includes(q)&&(!onlyFav||stars.has(r.symbol)));
+  if(rows.length)tw.classList.remove('w0');
   const pages=Math.max(1,Math.ceil(hit.length/SIZE));page=Math.min(page,pages-1);
   thn.hidden=!T;if(T)thn.textContent=t('th.t.note',num(hit.length));
   info.textContent=t('pageinfo',page+1,pages,num(hit.length));prev.disabled=page==0;next.disabled=page>=pages-1;
   b.innerHTML=hit.slice(page*SIZE,(page+1)*SIZE).map(({r,i})=>{
     const c=r.change_pct,on=stars.has(r.symbol);
-    return `<tr data-d="${r.symbol}" tabindex="0"><td><button class="st${on?' on':''}" data-s="${r.symbol}" aria-pressed="${on}" aria-label="${esc(r.name)} ${t('tag.fav')}">${on?STAR:STARO}</button></td><td>${i+1}${T?'':move(r.symbol,1)}</td><td><div class="co">${logo(r)}<div>${nm(r)}<br><span class="sym">${NAMES[r.symbol]?esc(r.name)+' · ':''}${r.symbol}</span></div></div></td><td>${FX&&rate()?`${capTxt(r.cap_usd)}<br><small class="lc">${fmt(r.cap_usd)}</small>`:fmt(r.cap_usd)}</td><td>${r.currency==='USD'&&lp(r.price)?`${lp(r.price)}<br><small class="lc">${r.price.toLocaleString(L)} USD</small>`:own(r)}</td><td class="${c>=0?'up':'dn'}">${pct(c)}</td><td>${spark(r.spark)}</td><td class="nat">${nat(r.country)}</td></tr>`}).join('');
+    return `<tr data-d="${r.symbol}" tabindex="0"><td><button class="st${on?' on':''}" data-s="${r.symbol}" aria-pressed="${on}" aria-label="${esc(r.name)} ${t('tag.fav')}">${on?STAR:STARO}</button></td><td>${i+1}${T?'':move(r.symbol,1)}</td><td><div class="co">${logo(r)}<div>${nm(r)}<br><span class="sym">${NAMES[r.symbol]?`<i>${esc(r.name)} · </i>`:''}${r.symbol}</span></div></div></td><td>${FX&&rate()?`${capTxt(r.cap_usd)}<br><small class="lc">${fmt(r.cap_usd)}</small>`:fmt(r.cap_usd)}</td><td>${r.currency==='USD'&&lp(r.price)?`${lp(r.price)}<br><small class="lc">${r.price.toLocaleString(L)} USD</small>`:own(r)}</td><td class="${c>=0?'up':'dn'}">${pct(c)}</td><td>${spark(r.spark)}</td><td class="nat">${nat(r.country)}</td></tr>`}).join('');
 }
 // 데이터 주소: 자동 갱신이 올리는 GitHub 파일 → 예전 Worker(110개) → 같은 폴더 파일. 미리보기는 MC_SRC로 바꿔요
 const SRC=window.MC_SRC||['https://raw.githubusercontent.com/tls910804/web1/marketcap-data/data.json','https://marketcap-proto.ai-call-worker.workers.dev/','data_all.json'];
 // 큰 데이터(SRC[0])는 1초 뒤 한 번 더 받아 봐요. 이미 화면에 있으면 작은 예비 데이터로 바꾸지 않아요
+// 업데이트 시간은 보는 사람의 시간으로
+const subT=(d,n)=>{sub.textContent=t('sub',num(n),new Date(d.updated.replace(' UTC','Z').replace(' ','T')).toLocaleString(L,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}))};
+// 큰 데이터를 받는 동안 상위 100곳(top.json)으로 순위표만 먼저 그려요. 못 받으면 그냥 넘어가요
+async function quick(){
+  try{const d=await(await fetch(SRC[0].replace(/[^/]*$/,'top.json'),{signal:AbortSignal.timeout(5000)})).json();if(rows.length||!d.rows.length)return;
+    rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));krw=d.krw||0;markets=d.markets||[];fxset(d.fx);
+    subT(d,d.n);draw();pg.hidden=true}catch(e){console.warn(e)}
+}
 async function load(){
+  if(!load.done)await quick();
   for(const[i,u]of[SRC[0],...SRC].entries()){
     if(i>1&&load.full)return;
     if(i===1)await new Promise(r=>setTimeout(r,1000));
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
-      rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));
-      sub.textContent=t('sub',num(rows.length),d.updated);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};fxset(d.fx);
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();cmd=d.cmd||[];drawCmd();drawFx();mineSet(d);const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||CMX(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));pg.hidden=false;
+      subT(d,rows.length);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};fxset(d.fx);
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();cmd=d.cmd||[];drawCmd();drawFx();mineSet(d);ms.classList.remove('w0');const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||CMX(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
-  sub.textContent=t('loadfail');mineSet();
+  sub.textContent=t('loadfail');mineSet();ms.classList.remove('w0');tw.classList.remove('w0');
 }
 b.onclick=e=>{const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.s;stars.has(x)?stars.delete(x):stars.add(x);saveStars();draw();drawMine()};
 // 테마·관심·검색은 한 번에 하나만. 겹치면 빈 화면이 되기 쉬워요

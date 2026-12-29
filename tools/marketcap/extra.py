@@ -16,14 +16,11 @@ def norm(closes):
     return [round((x - lo) / (hi - lo) * 99) if hi > lo else 50 for x in v]
 
 def ago(closes, ts):
-    """5년 치 분기 종가에서 1년 전·5년 전 가격이 지금의 몇 배였는지 (순위 되감기용)"""
+    """5년 치 주간 종가에서 5년 전 가격이 지금의 몇 배였는지. 1년 전은 y1(fetch_all.py)을 써요"""
     pts = [(t, c) for t, c in zip(ts, closes) if c]
     if len(pts) < 3: return None
     now_t, now_c = pts[-1]
-    one = min(pts, key=lambda p: abs(now_t - 365 * 86400 - p[0]))
-    out = {"g1": round(one[1] / now_c, 4)}
-    if now_t - pts[0][0] > 4.5 * 365 * 86400: out["g5"] = round(pts[0][1] / now_c, 4)
-    return out
+    return {"g5": round(pts[0][1] / now_c, 4)} if now_t - pts[0][0] > 4.9 * 365 * 86400 else None
 
 def year_divs(d, now):
     """최근 1년 동안 실제로 준 배당 하나하나: [(그 나라 날짜로 몇 월, 배당금 ÷ 지금 주가)]. d는 Yahoo chart(events=div) 응답.
@@ -105,8 +102,8 @@ def main(prev):
             except (KeyError, IndexError, TypeError): pass
         return out
 
-    def hist(chunk):  # 상위 회사만: 1년 전·5년 전 가격 비율
-        d = get("https://query1.finance.yahoo.com/v7/finance/spark?range=5y&interval=3mo&symbols=" + urllib.parse.quote(",".join(chunk)))
+    def hist(chunk):  # 상위 회사만: 5년 전 가격 비율. 3개월 간격으로 받으면 몇 달 어긋나서 1주 간격으로
+        d = get("https://query1.finance.yahoo.com/v7/finance/spark?range=5y&interval=1wk&symbols=" + urllib.parse.quote(",".join(chunk)))
         out = {}
         for x in (d or {}).get("spark", {}).get("result") or []:
             try:
