@@ -1,8 +1,10 @@
 // 그룹방 로그인(구글). 서버는 ai-call-worker/src/login.ts. 앱에는 로그인 열쇠만 남아요
 import { useSyncExternalStore } from 'react';
+import { IN_APP } from '../constants';
 import { load, put } from './chat';
 
-export const API = import.meta.env.VITE_ROOM_API as string | undefined;
+// 아이폰 앱에서는 구글 로그인이 앱으로 못 돌아와서 아직 그룹방을 안 보여 줘요
+export const API = IN_APP ? undefined : (import.meta.env.VITE_ROOM_API as string | undefined);
 const KEY = 'room-login', PROOF = 'room-proof'; // PROOF: 로그인을 시작한 이 앱만 아는 값. 남이 만든 로그인 주소로는 못 들어오게 해요
 const FROM = 'room-from'; // 로그인을 시작한 화면
 const AGE = 'room-age'; // 만 14세가 넘었으면 true, 아니면 들어올 수 있는 때

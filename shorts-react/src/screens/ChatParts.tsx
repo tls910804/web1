@@ -144,6 +144,9 @@ type Mic = ReturnType<typeof useMic>;
 
 export const MicWarn = ({ err }: { err: string }) => (err ? <div className="ct-card ct-xwarn" role="alert"><b>{micMsg(err)[0]}</b><p>{micMsg(err)[1]}</p></div> : null);
 
+/** 글을 쓰다가 버튼을 누르면 키보드가 먼저 닫히며 화면이 밀려서 첫 탭이 빗나가요 → 키보드를 그대로 둬요 (화면 전체에 걸어요) */
+export const keepKeyboard = (e: { target: EventTarget; preventDefault: () => void }) => { if (document.activeElement?.tagName === 'INPUT' && (e.target as Element).closest('button')) e.preventDefault(); };
+
 /** 아래 입력칸. 글을 쓰면 마이크 자리가 보내기로 바뀌어요 */
 export function Foot({ value, onChange, onSend, placeholder, mic, max, lang, busy, extra, inputRef }: {
   value: string; onChange: (v: string) => void; onSend: () => void; placeholder: string; mic: Mic; max: number; lang?: string; busy: boolean;

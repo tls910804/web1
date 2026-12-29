@@ -7,7 +7,7 @@ import { lang, langTag } from '../lib/text';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 import { TransIntro } from './ChatHome';
-import { Dots, Foot, Hear, MicWarn, SaveSentence, useMic, Words } from './ChatParts';
+import { Dots, Foot, Hear, keepKeyboard, MicWarn, SaveSentence, useMic, Words } from './ChatParts';
 
 // 번역 모드: 앞 문장과 상관없이 쓴 문장만 바꿔요. 모국어로 쓰면 배우는 말로, 배우는 말로 쓰면 모국어로
 export function ChatTrans({ tabs }: { tabs: ReactNode }) {
@@ -40,7 +40,7 @@ export function ChatTrans({ tabs }: { tabs: ReactNode }) {
   const n = tt(lang(native).ko), l = tt(lang(learn).ko);
 
   return (
-    <section className="screen ct ct-tab">
+    <section className="screen ct ct-tab" onMouseDown={keepKeyboard}>
       {tabs}
       <div className="ct-body" ref={box} aria-live="polite">
         {list.map((x, i) => {

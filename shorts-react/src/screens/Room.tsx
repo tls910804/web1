@@ -21,7 +21,7 @@ import { dropDm, leaveRoom, loadBlocks, loadDms, moveRoom, saveDm, shrink, unblo
 import { sfx } from '../lib/sfx';
 import { useUi } from '../ui';
 import { GOOGLE, openDoc, useAccount, useLogin } from './Account';
-import { AskTip, Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, useMic, Words } from './ChatParts';
+import { AskTip, Dots, FixCard, FixWait, Foot, Hear, keepKeyboard, MicWarn, Rise, Send, useMic, Words } from './ChatParts';
 
 // 그룹방: 모르는 사람들과 배우는 말로 얘기하는 방 (언어마다 따로). 들어가면 서버가 빈자리 있는 방을 무작위로 골라 줘요
 const ME_KEY = 'room-me';
@@ -455,7 +455,7 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
   const list = <Button variant="outline" onClick={onList}><Icon name="chat" />{tt('대화 목록')}</Button>;
 
   return (
-    <section className={`screen ct ct-talk rm${dm ? '' : ' ct-tab'}`}>
+    <section className={`screen ct ct-talk rm${dm ? '' : ' ct-tab'}`} onMouseDown={keepKeyboard}>
       {!dm && tabs}
       {dm ? <header className="ct-head">
         <button aria-label={tt('뒤로')} onClick={onList}><Icon name="back" /></button>

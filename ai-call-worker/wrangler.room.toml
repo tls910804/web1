@@ -6,7 +6,7 @@ main = "src/room.ts"
 compatibility_date = "2026-11-01"
 
 [vars]
-ALLOWED_ORIGINS = "https://langshorts.com,https://www.langshorts.com,http://localhost:5176"
+ALLOWED_ORIGINS = "https://langshorts.com,https://www.langshorts.com,http://localhost:5175,http://localhost:5176"
 
 [[durable_objects.bindings]]
 name = "LOBBY"

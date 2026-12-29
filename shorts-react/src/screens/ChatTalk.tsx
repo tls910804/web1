@@ -11,7 +11,7 @@ import { useActions } from '../lib/useActions';
 import { sfx } from '../lib/sfx';
 import { useUi } from '../ui';
 import { closeness, hush, ko } from './Call';
-import { AskTip, Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, Tappable, useMic, WordPeek, Words } from './ChatParts';
+import { AskTip, Dots, FixCard, FixWait, Foot, Hear, keepKeyboard, MicWarn, Rise, Send, Tappable, useMic, WordPeek, Words } from './ChatParts';
 
 // 대본이 끝나도 대화는 이어져요. 그때 AI에게 주는 안내
 const FREE = 'React to what they said, then ask one new easy question that fits this chat. Do not say goodbye.';
@@ -139,7 +139,7 @@ export function ChatTalk({ tabs, p, learn, greet, onBack }: { tabs: ReactNode; p
   const tag = langTag(learn);
   const face = <Avatar id={p.id} className="ct-face" />;
   return (
-    <section className="screen ct ct-talk ct-tab">
+    <section className="screen ct ct-talk ct-tab" onMouseDown={keepKeyboard}>
       {tabs}
       <header className="ct-head">
         <button aria-label={tt('뒤로')} onClick={() => { hush(); onBack(); }}><Icon name="back" /></button>
