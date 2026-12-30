@@ -105,6 +105,7 @@ function coinInd(){
   const go=e=>{const l=e.target.closest('[data-cc]');if(l&&(e.type==='click'||e.key==='Enter')){cCat=l.dataset.cc;cSeg='rank';cN=50;coinSeg(1);scrollTo(0,0)}};
   const fg=cbody.querySelector('.fgl');
   if(fg&&v.length>1)hover(fg.parentNode,v.map((_,i)=>i/(v.length-1)),i=>({dots:[[1-v[i]/100,fngCol(v[i])]],html:`<b>${v[i]} ${fngName(v[i])}</b><span>${new Date(Date.now()-(v.length-1-i)*864e5).toLocaleDateString(L)}</span>`}));
+  if(fg&&v.length>1)axes(fg.closest('section'),[0,25,50,75,100].map(y=>[1-y/100,String(y)]),xsteps(v.map((_,i)=>Date.now()/1000-(v.length-1-i)*86400),i=>i/(v.length-1)));
   cbody.querySelector('.ccl').onclick=go;cbody.querySelector('.ccl').onkeydown=go;pack();
 }
 function coinNews(){

@@ -316,6 +316,23 @@ function hover(box,xs,at){
     o.innerHTML=`<i style="left:${x*100}%"></i>${dots.map(([y,c])=>`<u style="left:${x*100}%;top:${y*100}%;background:${c}"></u>`).join('')}<p style="${x<.5?'left':'right'}:calc(${(x<.5?x:1-x)*100}% + 10px);${dots[0][0]<.5?'bottom':'top'}:4px">${html}</p>`};
   w.onpointerleave=e=>{if(e.pointerType==='mouse')o.hidden=true};
 }
+// 그래프 구간 표시: ys는 가로줄과 값, xs는 세로줄과 날짜. 둘 다 [0~1, 글자]
+function axes(box,ys,xs){
+  const w=box.querySelector('.hv'),a=document.createElement('div');a.className='ax';a.setAttribute('aria-hidden','true');w.replaceWith(a);a.append(w);
+  w.insertAdjacentHTML('afterbegin',ys.map(([y])=>`<s style="top:${y*100}%"></s>`).join('')+xs.map(([x])=>`<s class="v" style="left:${x*100}%"></s>`).join(''));
+  a.insertAdjacentHTML('beforeend',`<div class="ay"><em>${ys.reduce((m,y)=>y[1].length>m.length?y[1]:m,'')}</em>${ys.map(([y,l])=>`<span style="top:${y*100}%">${l}</span>`).join('')}</div><div class="axx">${xs.map(([x,l])=>`<span style="left:${x*100}%">${l}</span>`).join('')}</div>`);
+}
+// 딱 떨어지는 간격 가운데 줄이 3개 이상 나오는 가장 넓은 것
+const steps=(lo,hi)=>{if(!(hi>lo))return[lo];const p=10**Math.floor(Math.log10((hi-lo)/4)),o=s=>{const a=[];for(let i=Math.ceil(lo/s);i*s<=hi;i++)a.push(+(i*s).toPrecision(10));return a};return[10,5,2.5,2,1].map(k=>o(k*p)).find(a=>a.length>2)||[lo,hi]};
+const axn=(v,cur,n=0)=>{const o=Math.abs(v)>=1e6?{notation:'compact',maximumFractionDigits:2}:{minimumFractionDigits:n,maximumFractionDigits:n};
+  return cur==='KRW'&&LANG==='ko'?v.toLocaleString(L,o)+'원':/^[A-Z]{3}$/.test(cur||'')?v.toLocaleString(L,{style:'currency',currency:cur,currencyDisplay:'narrowSymbol',minimumFractionDigits:0,...o}):v.toLocaleString(L,o)};
+// 날짜 구간: 3년 넘으면 해마다, 넉 달 넘으면 석 달마다, 짧으면 똑같은 간격 네 곳. at(i)는 i번째 점의 가로 자리
+const xsteps=(ts,at)=>{
+  const D=ts.map(x=>new Date(x*1000)),n=ts.length,days=(ts[n-1]-ts[0])/86400,f=(d,o)=>d.toLocaleString(L,o),ok=x=>x>.05&&x<.95;
+  const cut=k=>D.map((d,i)=>i).filter(i=>i&&k(D[i])!==k(D[i-1]));
+  if(days>1100)return cut(d=>d.getFullYear()).map(i=>[at(i),f(D[i],{year:'numeric'})]).filter(x=>ok(x[0]));
+  if(days>120)return cut(d=>d.getFullYear()*4+Math.floor(d.getMonth()/3)).map(i=>[at(i),f(D[i],D[i].getMonth()<3?{year:'numeric'}:{month:'short'})]).filter(x=>ok(x[0]));
+  return[.125,.375,.625,.875].map(p=>Math.round(p*(n-1))).filter((i,j,a)=>i!==a[j-1]).map(i=>[at(i),f(D[i],days<2?{hour:'numeric',minute:'2-digit'}:{month:'numeric',day:'numeric'})])};
 const cprice=(x,cur)=>own({price:+(Math.abs(x)<1?x.toPrecision(4):x.toFixed(2)),currency:cur});
 async function chart(){
   const s=dSym,rg=dRange;dch.innerHTML=`<p class="muted">${t('loading')}</p>`;
@@ -328,8 +345,12 @@ async function chart(){
       full=x=>m?`${fxmoney(x*fxunit(m),m.b)} <small>${num(fxunit(m))} ${m.a}</small>`:by[s]||etf.some(z=>z.symbol===s)||etk.some(z=>z.symbol===s)?cprice(x,d.cur):coin||CMX(s)?val(x):num(x,2);// 지수는 돈이 아니라 숫자만
     dch.innerHTML=`<div class="dch-t"><b class="${up?'up':'dn'}">${ch>0?'+':''}${ch.toFixed(1)}%</b> <span class="muted">${per}</span></div>
     <svg viewBox="0 -6 ${W} ${H+12}" preserveAspectRatio="none" role="img" aria-label="${per} ${ch.toFixed(1)}%"><polygon points="0,${H+6} ${pts} ${W},${H+6}" fill="${col}" opacity=".08"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
-    <div class="dch-x"><span>${day(d.t[0])}</span><span>${t('hilo',val(hi),val(lo))}</span><span>${day(d.t.at(-1))}</span></div>`;
+    <div class="dch-x"><span>${t('hilo',val(hi),val(lo))}</span></div>`;
     hover(dch,v.map((_,i)=>i/(v.length-1)),i=>({dots:[[(H-(v[i]-lo)/(hi-lo||1)*H+6)/(H+12),col]],html:`<b>${full(v[i])}</b><span>${day(d.t[i])}</span>`}));
+    // 화면에 보이는 돈(코인은 내 돈, 환율은 100엔처럼)으로 딱 떨어지게 끊어요
+    const kr=coin&&lp(1)?rate():m?fxunit(m):d.cur==='USX'?.01:1,cu=m?m.b:coin?(lp(1)?CUR:'USD'):d.cur==='USX'?'USD':CMX(s)||by[s]||etf.some(z=>z.symbol===s)||etk.some(z=>z.symbol===s)?d.cur:'';
+    const ys=steps(lo*kr,hi*kr),dn=Math.max(...ys.map(y=>(String(y).split('.')[1]||'').length));// 소수 자리는 줄마다 같게
+    axes(dch,ys.map(x=>[(H-(x/kr-lo)/(hi-lo||1)*H+6)/(H+12),axn(x,cu,dn)]),xsteps(d.t,i=>i/(v.length-1)));
     calc();
   }catch(e){if(dSym===s)dch.innerHTML=`<p class="muted">${t('chartfail')}</p>`}
 }
@@ -470,6 +491,7 @@ async function drawCmp(){
     const li=(r,p,c,d)=>`<span><i style="background:${c}"></i>${nm(r)} <b>${cprice(p[2],d.cur)}</b> ${p[1]>0?'+':''}${p[1].toFixed(1)}%</span>`,yf=p=>(+Y(p[1])+6)/(H+12);
     hover(box,A.map(p=>X(p[0])/W),i=>{const p=A[i],q=B.findLast(z=>z[0]<=p[0])||B[0];
       return{dots:[[yf(p),'#0084fe'],[yf(q),'#f08c3a']],html:`<span>${rg==='1d'?new Date(p[0]*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(p[0]*1000).toLocaleDateString(L)}</span>${li(by[a],p,'#0084fe',da)}${li(by[b],q,'#f08c3a',db)}`}});
+    axes(box,steps(lo,hi).map(x=>[yf([0,x]),(x>0?'+':'')+num(x,1)+'%']),xsteps(A.map(p=>p[0]),i=>X(A[i][0])/W));
   }catch(e){box.innerHTML=`<p class="muted">${t('chartfail')}</p>`}
 }
 function drawLab(){
