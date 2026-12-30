@@ -40,7 +40,7 @@ const flag=c=>String.fromCodePoint(...[...c].map(x=>127397+x.charCodeAt(0)));
 const nat=n=>{const c=CODE[n];return c?flag(c)+' '+DN.of(c):n||'-'};
 const spark=v=>v?`<svg class="sp" width="100" height="30" viewBox="-1 -2 101 104" preserveAspectRatio="none" aria-label="${t('sp',t(v.at(-1)>=v[0]?'rise':'fall'))}" role="img"><polyline fill="none" stroke="${v.at(-1)>=v[0]?'#e0352b':'#0070d9'}" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${v.map((y,i)=>(i*99/(v.length-1)).toFixed(1)+','+(99-y)).join(' ')}"/></svg>`:'-';
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>',STARO='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3.2l2.6 5.5 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.4l6-.7z"/></svg>';
-let hot_={},cx=[],etf=[],etMore=false;const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s)||FXP(s);
+let hot_={},cx=[],etf=[],etk=[];const XA=s=>cx.find(x=>x.symbol===s)||etf.find(x=>x.symbol===s)||etk.find(x=>x.symbol===s)||FXP(s);
 let wbase=null,base=null,rk={},by={},onlyFav=false,theme='',krw=0,markets=[];
 const stars=new Set(JSON.parse(localStorage.getItem('mc-stars')||'[]'));
 // ★ 저장: 이 기기 + 로그인했으면 계정에도 (auth.js)
@@ -202,14 +202,14 @@ function pack(){
 addEventListener('resize',()=>{clearTimeout(pack.t);pack.t=setTimeout(pack,200)});
 // 고른 탭이 화면 밖에 있으면 가운데로
 const tabView=()=>{const a=document.querySelector('.tabs [aria-selected=true]'),n=a.parentNode;n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2};addEventListener('resize',tabView);
-function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','cmd','fx','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','cmd','fx','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
+function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','etf','cmd','fx','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','etf','cmd','fx','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
 addEventListener('hashchange',tab);tab();
 
 // 5. 세계 시장 탭: 금·코인·지수·원자재·환율·금리
 const MN=s=>(D.mn?.[s]||I18N.en.mn[s]||[s,'']);
 const AB={'GC=F':['Au','#f5c542','#5c4300'],'SI=F':['Ag','#d9dde3','#3b4048'],'BTC-USD':['₿','#f7931a','#fff'],'ETH-USD':['Ξ','#627eea','#fff']};
 const badge=s=>{const b=AB[s],f=FXP(s);return f?fxflag(f.a):b?`<span class="logo" aria-hidden="true" style="background:${b[1]};color:${b[2]};font-size:15px">${b[0]}</span>`:`<span class="logo" aria-hidden="true">${esc(MN(s)[0][0])}</span>`};
-const mval=m=>{const p=m.price,s=m.symbol;if(p==null)return'-';if(m.a)return fxval(m);
+const mval=m=>{const p=m.price,s=m.symbol;if(p==null)return'-';if(m.a)return fxval(m);if(m.currency)return own(m);
   if(s===FX)return LANG==='ko'?num(p,1)+'원':new Intl.NumberFormat(L,{style:'currency',currency:CUR,maximumFractionDigits:p<10?3:1}).format(p);
   if(m.cur==='EUR'){const e='€'+num(p,2);return CUR==='EUR'||!fxd.EUR?e:sw(p/fxd.EUR.p,e)}
   if(s==='^TNX')return p.toFixed(2)+'%';
@@ -245,13 +245,9 @@ function drawMk(){
   <section class="card"><h2>${t('mk.idx')}</h2><ul class="kl ml">${list([...C.idx,'^GSPC','^IXIC','^DJI','^N225','^HSI','000001.SS','^KS11'])}</ul></section>
   <section class="card"><h2>${t('mk.gold')}</h2><ul class="kl ml">${list(['GC=F','SI=F','BTC-USD','ETH-USD'])}</ul></section>
   <section class="card"><h2>${t('mk.fx')}</h2><ul class="kl ml">${list(['CL=F',FX,'DX-Y.NYB','^TNX','^VIX'])}</ul></section>
-  ${etf.length?`<section class="card"><h2>${t('etf.h')} <small>${t('etf.s')}</small></h2><ul class="kl">${etf.slice(0,etMore?100:20).map((x,i)=>arow(x,i,`${esc(x.symbol)}${x.fee!=null?' · '+t('etf.fee',num(x.fee,2)):''}`)).join('')}</ul><button class="more" id="etm">${t(etMore?'fold':'more.all')}</button></section>`:''}
   </div><p class="muted" style="margin:14px 4px 0">${t('mk.fn')}</p>`;
-  if(etf.length)etm.onclick=()=>{etMore=!etMore;drawMk()};
   pack();
 }
-// ETF 한 줄: 순위 · 로고 · 이름 · 순자산 · 오늘 (코인 탭은 coins.js)
-const arow=(x,i,sub)=>`<li data-d="${esc(x.symbol)}" tabindex="0"><span class="wrk">${i+1}</span>${logo(x)}<div class="wn"><b>${esc(x.name)}</b><span>${sub}</span></div><div class="kv"><b>${capD(x.cap_usd)}</b></div>${chg(x.change_pct)}</li>`;
 
 // 6. 회사 상세 · 그때 샀다면 · 실적 발표 · 주간 정리 · 김치 프리미엄 · 업종 지도 · 아침 알림
 const API='https://marketcap-proto.ai-call-worker.workers.dev';
@@ -289,7 +285,7 @@ const RG=[['1mo','r.1mo'],['1y','r.1y'],['5y','r.5y']],CRG=[['1d','r.1d'],['7d',
 let dSym=null,dRange='1y',dChart=null;
 async function openDetail(s){
   const k=cx.find(x=>x.symbol===s);dSym=s;dRange=k?'7d':'1y';dChart=null;const r=by[s],m=k||CMX(s)||markets.find(x=>x.symbol===s)||XA(s),c=r?r.change_pct:m?.change_pct;
-  sheet.innerHTML=`<div class="sh-h">${r?logo(r):k?clogo(k):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(k?tick(k):m?.a?m.a+'/'+m.b:s)}</span></div>${k?star(s):''}
+  sheet.innerHTML=`<div class="sh-h">${r?logo(r):k?clogo(k):etf.includes(m)||etk.includes(m)?elogo(m):badge(s)}<div class="wn"><b>${dname(s)}</b><span>${r?esc(r.name)+' · ':''}${esc(k?tick(k):m?.a?m.a+'/'+m.b:s)}</span></div>${k?star(s):''}
     ${r?`<button class="st${stars.has(s)?' on':''}" data-s="${s}" aria-pressed="${stars.has(s)}" aria-label="${t('tag.fav')}">${stars.has(s)?STAR:STARO}</button>`:''}<button class="x" aria-label="${t('close')}">✕</button></div>
   <div class="sh-n">${r?`<div><span>${t('d.rank')}</span><b>${R(rk[s])}${move(s)}</b></div><div><span>${t('d.cap')}</span><b>${capD(r.cap_usd)}</b></div>`:k?`<div><span>${t('c.rank.d')}</span><b>${R(cx.indexOf(k)+1)}</b></div><div><span>${t('d.cap')}</span><b>${capD(k.cap_usd)}</b></div>`:''}
     <div><span>${t(k||CMX(s)?'c.price':m?.a?'fx.r':'d.price')}</span><b>${r?(r.currency==='USD'&&r.price!=null?sw(r.price,r.price.toLocaleString(L)+' USD'):own(r)):m?mval(m):'-'}</b></div><div><span>${t('d.today')}</span><b class="${c>=0?'up':'dn'}">${pct(c)}</b></div></div>
@@ -592,8 +588,8 @@ async function load(){
     if(i===1)await new Promise(r=>setTimeout(r,1000));
     try{const d=await(await fetch(u)).json();if(!d.rows.length)continue;
       rows=d.rows;base=d.base||null;rk=Object.fromEntries(rows.map((r,i)=>[r.symbol,i+1]));by=Object.fromEntries(rows.map(r=>[r.symbol,r]));pg.hidden=false;
-      subT(d,rows.length);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};fxset(d.fx);
-      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();cmd=d.cmd||[];drawCmd();drawFx();mineSet(d);ms.classList.remove('w0');const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||CMX(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
+      subT(d,rows.length);krw=d.krw||0;markets=d.markets||[];cx=d.crypto||[];etf=d.etf||[];etk=d.etk||[];wbase=d.week||null;hot_=d.hot||{};fng=d.fng||null;chot=d.chot||{};fxset(d.fx);
+      draw();drawCal();drawWeek();drawMap();drawMile();drawLab();if(CUR==='KRW')loadKimchi();drawWar();drawMov();drawMine();drawMy();drawKr();drawMk();drawCoin();drawEtf();cmd=d.cmd||[];drawCmd();drawFx();mineSet(d);ms.classList.remove('w0');const c0=!load.done&&new URLSearchParams(location.search).get('c');load.done=1;load.full=i<2;if(c0&&(by[c0]||XA(c0)||CMX(c0)||markets.some(x=>x.symbol===c0)))openDetail(c0);return}catch(e){console.error(e)}
   }
   sub.textContent=t('loadfail');mineSet();ms.classList.remove('w0');tw.classList.remove('w0');
 }

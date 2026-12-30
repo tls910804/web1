@@ -71,9 +71,9 @@ def main(prev):
     crumb = urllib.parse.quote(op.open("https://query1.finance.yahoo.com/v1/test/getcrumb", timeout=15).read().decode())
     blocked, failed = [], []
 
-    def get(url):
+    def get(url, body=None):
         if blocked: return None  # 한 번 막히면(429) 더 부르지 않아요
-        try: return json.load(op.open(url + "&crumb=" + crumb, timeout=20))
+        try: return json.load(op.open(urllib.request.Request(url + "&crumb=" + crumb, body and json.dumps(body).encode(), {"Content-Type": "application/json"} if body else {}), timeout=20))
         except urllib.error.HTTPError as e:
             (blocked if e.code == 429 else failed).append(e.code)
         except Exception: failed.append(0)
@@ -148,8 +148,8 @@ def main(prev):
         if cmd: data["cmd"] = cmd
     except Exception as e: print("시장 데이터 못 받음:", e)
     try:
-        from assets import fetch_crypto, fetch_etf
-        for k, f in (("crypto", fetch_crypto), ("etf", fetch_etf)):
+        from assets import fetch_crypto, fetch_etf, fetch_etk
+        for k, f in (("crypto", fetch_crypto), ("etf", fetch_etf), ("etk", fetch_etk)):
             v = f(get)
             if v: data[k] = v
             elif prev.get(k): data[k] = prev[k]  # 못 받으면 지난번 것 그대로

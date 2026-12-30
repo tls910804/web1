@@ -147,3 +147,20 @@ try:
     except urllib.error.HTTPError: pass
 finally: extra.urllib.request.urlopen = real
 print("prev ok")
+
+# ETF: 이름으로 갈래 나누기, 한국 ETF 이름, 한 쪽이라도 못 받으면 지난번 것 쓰기
+from assets import fetch_etf, fetch_etk, kind, kr_name, land
+for n, g in (("Vanguard S&P 500 ETF", "st"), ("ProShares UltraPro QQQ", "lv"), ("PGIM Ultra Short Bond ETF", "bd"), ("SPDR Gold Shares", "gd"), ("Goldman Sachs S&P 500 Premium Income ETF", "dv"),
+             ("Global X Defense Tech ETF", "th"), ("iShares MSCI South Korea ETF", "wd"), ("State Street SPDR Dow Jones Industrial Average ETF Trust", "st"), ("iShares Core 40/60 Moderate Allocation ETF", None)): assert kind(n) == g, (n, kind(n))
+for n, g in (("KODEX 200", "st"), ("KODEX INVERSE", "lv"), ("TIGER 미국S&P500", "wd"), ("KODEX 반도체", "th"), ("TIGER 국고채30년", "bd")): assert kind(n, True) == g, (n, kind(n, True))
+for n, c in (("TIGER 미국S&P500", "us"), ("TIGER 차이나항셍테크", "cn"), ("TIGER China Global Leaders Top3 Plus", "cn"), ("KODEX 아시아AI반도체exChina액티브", "gl"), ("KODEX China Humanoid Robot", "cn"), ("TIGER 코스닥글로벌", None), ("KODEX MACHINARY & EQUIPMENT", None), ("ACE 인도네시아MSCI", "ot"), ("KODEX 인도Nifty50", "in"),
+             ("RISE 미국30년국채엔화노출", "us"), ("TIGER 200커뮤니케이션서비스", None), ("TIGER 일본니케이225", "jp"), ("KODEX 200", None)): assert land(n) == c, (n, land(n))
+kq = [{"symbol": f"{i}.KS", "shortName": n, "regularMarketPrice": 10, "averageDailyVolume3Month": v} for i, (n, v) in enumerate((("KODEX 200", 9), ("TIGER 미국배당다우존스", 8), ("SOL Global Gold", 7), ("TIGER MSCIKOREATotalReturn", 6), ("KODEX 인버스", None)))]
+assert [(x["g"], x.get("c")) for x in fetch_etk(lambda u, b: {"finance": {"result": [{"quotes": kq}]}})] == [("st", None), ("dv", "us"), ("gd", None), ("st", None)]
+assert kr_name("한국투자 KINDEX200 증권상장지수투자신탁(주식)", "ACE 200") == "ACE 200"
+assert kr_name("신한SOL조선TOP3플러스증권상장지수투자신탁[주식]", "SOL Shipbuilding TOP3 Plus Leve") == "SOL 조선TOP3플러스 레버리지"
+assert kr_name("Samsung Kodex Semiconductor Front-End Process Etf", "KODEX Semiconductor Front-End P") == "KODEX Semiconductor Front-End Process"
+pg = [{"symbol": f"E{i}", "longName": "x", "netAssets": 1000 - i, "regularMarketPrice": 1} for i in range(250)]
+assert len(fetch_etf(lambda u, b: {"finance": {"result": [{"quotes": pg if b["offset"] < 250 else pg[:9]}]}})) == 250
+assert fetch_etf(lambda u, b: {"finance": {"result": [{"quotes": pg}]}} if b["offset"] < 250 else None) is None
+print("etf ok")
