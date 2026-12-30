@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Dim } from '../components/Dim';
-import { tt } from '../i18n';
+import { chapterShort, tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { Expr } from '../components/Rows';
@@ -382,7 +382,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
           {modeSw}
           {chs.length > 0 && (
             <button className="ft-btn ft-ch" aria-haspopup="dialog" onClick={() => { setMenu(false); openSheet(<CardChapterSheet lang={lang} now={nowId} onPick={openCard} />); }}>
-              {chAt < 0 ? tt('챕터') : <>{tt('챕터 {n}', { n: chAt + 1 })}<small>{chs[chAt].list.findIndex((x) => x.id === nowId) + 1}/{chs[chAt].list.length}</small></>}<Icon name="chev" />
+              {chAt < 0 ? tt('챕터') : <>{chapterShort(chAt + 1)}<small>{chs[chAt].list.findIndex((x) => x.id === nowId) + 1}/{chs[chAt].list.length}</small></>}<Icon name="chev" />
             </button>
           )}
           <button className={`ft-set ft-fil${filtered ? ' on' : ''}`} aria-expanded={menu} onClick={() => setMenu(!menu)}

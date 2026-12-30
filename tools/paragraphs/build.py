@@ -7,9 +7,8 @@ import collections, glob, json, math, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', '..', 'shorts-react', 'src', 'data', 'para')
 LANGS = ['en', 'ko', 'ja', 'zh', 'es', 'id', 'vi']
-LINES = {'입문': 5, '초급': 5, '중급': 6, '고급': 7}
-ODD = {'saturday': 6}  # 규칙이 생기기 전에 음성까지 만들어 둔 문단만 예외
-CATS = {'일상', '감정', '회사', '여행', '카페·식당', '쇼핑', '연애', '병원', '드라마·영화', '학교', '약속', '연락', '집'}
+LINES = {'입문': 5, '초급': 5, '중급': 6, '고급': 7, '심화': 7}
+CATS = {'일상', '감정', '회사', '여행', '카페·식당', '쇼핑', '연애', '병원', '드라마·영화', '학교', '약속', '연락', '집', '과학', '뉴스', '비문학', '문학'}
 MARK = re.compile(r'\[(\d) ([^\[\]]+)\]')
 plain = lambda s: MARK.sub(r'\2', s)
 with open(os.path.join(HERE, 'keep.txt'), encoding='utf-8') as f:
@@ -28,7 +27,7 @@ def parse(text, name=''):
         _, lv, cat, place = rows[0]; n0 = len(errs)
         if lv not in LINES or cat not in CATS or place not in LANGS + ['all']: bad(f'난이도·분류·배경: {rows[0][1:]}'); continue
         if [r[0] for r in rows[1:]] != LANGS: bad(f'언어 줄: {[r[0] for r in rows[1:]]}'); continue
-        want, need = None, ODD.get(pid, LINES[lv])
+        want, need = None, LINES[lv]
         for r in rows[1:]:
             lang, title, lines = r[0], r[1], r[2:]
             if len(lines) != need: bad(f'{lang} 문장 {len(lines)}개 (필요 {need}개)'); break
@@ -72,7 +71,7 @@ def course(paras, lang, freq):
     out, known, last = [], set(), ''
     for lv in LINES:
         rest = [p for p in paras if p['level'] == lv]
-        if lv == '입문':  # 첫걸음은 쓴 차례가 곧 배우는 차례예요 (batches/s-*.txt)
+        if lv == '입문':  # 첫걸음은 쓴 차례가 곧 배우는 차례예요 (batches/n1-*.txt)
             out += [p['id'] for p in rest]; known |= set().union(*(words[p['id']] for p in rest)); continue
         while rest:
             # 같은 분류가 연달아 나오지 않게 조금 뒤로
@@ -92,7 +91,7 @@ def test():
     q = lambda i, lv, s: {'id': i, 'level': lv, 'cat': i, 'text': {'en': {'l': [s]}}}
     ps = [q('hard', '중급', 'hi'), q('long', '초급', 'i am at the big old house now'), q('short', '초급', 'i am here'), q('first', '입문', 'hello my dear old friend'), q('next', '입문', 'hi')]
     assert course(ps, 'en', collections.Counter(t for p in ps for t in toks('en', p['text']['en']['l'][0]))) == {'first': 0, 'next': 1, 'short': 2, 'long': 3, 'hard': 4}
-    print('ok paragraphs')
+    print('ok paragraphs'); import ipa; ipa.test()
 
 
 def main():
@@ -123,6 +122,11 @@ def main():
         for m in meta: m['o'].append(s[m['id']])
         with open(os.path.join(OUT, f'{l}.json'), 'w', encoding='utf-8') as f:
             f.write('{\n' + ',\n'.join(json.dumps(p['id']) + ':' + json.dumps([p['text'][l]['t'], *p['text'][l]['l']], ensure_ascii=False, separators=(',', ':')) for p in paras) + '\n}\n')
+    import ipa
+    rows = [[plain(s) for s in [p['text']['en']['t'], *p['text']['en']['l']]] for p in paras]
+    got = iter(ipa.ipa([s for r in rows for s in r]))
+    with open(os.path.join(OUT, 'ipa_en.json'), 'w', encoding='utf-8') as f:  # 영어 발음기호. en.json과 줄이 같아요
+        f.write('{\n' + ',\n'.join(json.dumps(p['id']) + ':' + json.dumps([next(got) for _ in r], ensure_ascii=False, separators=(',', ':')) for p, r in zip(paras, rows)) + '\n}\n')
     with open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8') as f:
         f.write('[\n' + ',\n'.join(json.dumps(m, ensure_ascii=False, separators=(',', ':')) for m in meta) + '\n]\n')
 

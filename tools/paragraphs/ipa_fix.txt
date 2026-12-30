@@ -1,0 +1,97 @@
+# espeak-ng가 틀리거나 사전과 다르게 내는 말. 낱말 | 발음 | (있으면) 이 조각이 든 문장에서만
+a | ə
+an | ən
+of | əv
+to | tə
+into | ˈɪntuː
+onto | ˈɑːntuː
+on | ɑːn
+want | wɑːnt
+wanted | ˈwɑːntɪd
+wanting | ˈwɑːntɪŋ
+quality | ˈkwɑːləti
+curiosity | ˌkjʊriˈɑːsəti
+office | ˈɔːfɪs
+offices | ˈɔːfɪsɪz
+dog | dɔːɡ
+dogs | dɔːɡz
+dog's | dɔːɡz
+live | lɪv
+lives | lɪvz
+close | kloʊz | had to close
+use | juːz
+use | juːs | makes use of
+used | juːst | used to
+read | red | Last week, I read
+read | red | I read that successful
+read | red | I have read them
+read | red | and read half a novel
+read | red | She read it twice
+fourteen | ˌfɔːrˈtiːn
+fifteen | ˌfɪfˈtiːn
+thirteenth | ˌθɜːrˈtiːnθ
+movies | ˈmuːviz
+recipe | ˈresəpi
+real | ˈriːəl
+really | ˈriːəli
+theater | ˈθiːətər
+created | kriˈeɪtɪd
+rebuild | ˌriːˈbɪld
+rebuilt | ˌriːˈbɪlt
+conversation | ˌkɑːnvərˈseɪʃən
+conversations | ˌkɑːnvərˈseɪʃənz
+invitation | ˌɪnvɪˈteɪʃən
+explanations | ˌekspləˈneɪʃənz
+accurate | ˈækjərət
+particular | pərˈtɪkjələr
+medicine | ˈmedɪsən
+opposite | ˈɑːpəzɪt
+recognize | ˈrekəɡnaɪz
+recognized | ˈrekəɡnaɪzd
+stonecutters | ˈstoʊnkʌtərz
+handwritten | ˈhændˌrɪtən
+route | ruːt
+whatever | wʌtˈevər
+whenever | wenˈevər
+wherever | werˈevər
+whereas | werˈæz
+unable | ʌnˈeɪbəl
+uneasy | ʌnˈiːzi
+chlorophyll | ˈklɔːrəfɪl
+capsule | ˈkæpsəl
+batik | bəˈtiːk
+ginkgo | ˈɡɪŋkoʊ
+octopuses | ˈɑːktəpəsɪz
+tulips | ˈtuːlɪps
+kimchi | ˈkɪmtʃi
+pho | fʌ
+jun | dʒuːn
+busan | ˈbuːsɑːn
+kyoto | kiˈoʊtoʊ
+osaka | oʊˈsɑːkə
+surabaya | ˌsʊrəˈbaɪə
+mercator | mərˈkeɪtər
+notre | ˌnoʊtrə
+dame | ˈdɑːm
+# 날짜와 연도 (읽는 대로)
+5 | fɪfθ | July 5
+7 | ˈsevənθ | December 7
+18 | ˌeɪˈtiːnθ | November 18
+20 | ˈtwentiəθ | April 20
+24 | ˈtwenti fɔːrθ | September 24
+30 | ˈθɜːrtiəθ | September 30
+120 | wʌn ˈhʌndrɪd ˈtwenti
+142 | wʌn ˈhʌndrɪd ˈfɔːrti tuː
+1569 | ˌfɪfˈtiːn ˈsɪksti naɪn
+1882 | ˌeɪˈtiːn ˈeɪti tuː
+1883 | ˌeɪˈtiːn ˈeɪti θriː
+1923 | ˌnaɪnˈtiːn ˈtwenti θriː
+1959 | ˌnaɪnˈtiːn ˈfɪfti naɪn
+1960s | ˌnaɪnˈtiːn ˈsɪkstiz
+1973 | ˌnaɪnˈtiːn ˈsevənti θriː
+1977 | ˌnaɪnˈtiːn ˈsevənti ˈsevən
+2019 | ˈtwenti ˌnaɪnˈtiːn
+2023 | ˈtwenti ˈtwenti θriː
+2024 | ˈtwenti ˈtwenti fɔːr
+2025 | ˈtwenti ˈtwenti faɪv
+suspect | səˈspekt

@@ -36,7 +36,7 @@ for (const lang of LANGS) {
   for (const chs of [cc, pc]) {
     const at = Array.from({ length: 12 }, (_, r) => chapterAt(chs, r));
     assert.equal(at[0], 0);
-    assert.ok(at.every((c, r) => chs[c].level === levelAt(r) && (!r || c > at[r - 1])), `${lang}: 시작 챕터는 칸마다 뒤로 가야 해요`);
+    assert.ok(at.every((c, r) => chs[c].level === levelAt(r) && (!r || c > at[r - 1] || (chs === pc && c === at[r - 1]))), `${lang}: 시작 챕터는 칸마다 뒤로 가야 해요 (문단은 난이도에 챕터가 둘뿐이면 같아도 돼요)`);
   }
   const native = lang === 'ko' ? 'en' : 'ko';
   const byTr = new Map(cc.flatMap((c) => c.list).map((c) => [c.tr[native], c.tr.en ?? c.words.join(' ')]));

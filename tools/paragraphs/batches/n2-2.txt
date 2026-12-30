@@ -1,0 +1,161 @@
+@ n2-03 | 초급 | 회사 | all
+en | Going to work by bike | I [0 started riding] a [1 bike] to work this spring. | It [0 takes about] thirty [1 minutes] from my house. | I [0 ride along] the [1 river] every morning. | On [1 rainy] days, I [0 take the subway]. | I [0 feel better] when I arrive at the [1 office].
+ko | 자전거로 출근하기 | 저는 올봄부터 [1 자전거]를 [0 타기 시작했어요]. | 집에서 회사까지 삼십 [1 분] [0 정도 걸려요]. | 아침마다 [1 강]을 [0 따라 달려요]. | [1 비 오는] 날에는 [0 지하철을 타요]. | [1 회사]에 도착하면 [0 기분이 좋아요].
+ja | 自転車で通勤する | 私は今年の春から[1 自転車]に[0 乗り始めました]。 | 家から会社まで三十[1 分][0 ぐらいかかります]。 | 毎朝、[1 川]に[0 沿って走ります]。 | [1 雨]の日は[0 地下鉄に乗ります]。 | [1 会社]に着くと、[0 気分がいいです]。
+zh | 骑自行车上班 | 今年春天，我[0 开始骑][1 自行车]上班。 | 从我家到公司[0 大约需要]三十[1 分钟]。 | 我每天早上[0 沿着][1 河]骑。 | [1 下雨]天，我[0 坐地铁]。 | 到[1 公司]的时候，我[0 心情很好]。
+es | Al trabajo en bici | Esta primavera [0 empecé a ir] en [1 bici] al trabajo. | [0 Tardo unos] treinta [1 minutos] desde mi casa. | Todas las mañanas [0 voy por la orilla] del [1 río]. | Los días de [1 lluvia] [0 voy en metro]. | [0 Me siento mejor] cuando llego a la [1 oficina].
+id | Bersepeda ke Kantor | Saya [0 mulai naik] [1 sepeda] ke kantor sejak bulan Maret. | Dari rumah, perjalanannya [0 sekitar] tiga puluh [1 menit]. | Setiap pagi saya bersepeda [0 menyusuri] [1 sungai]. | Pada hari [1 hujan], saya [0 naik kereta bawah tanah]. | Saya [0 merasa lebih segar] saat tiba di [1 kantor].
+vi | Đi làm bằng xe đạp | Mùa xuân năm nay, mình [0 bắt đầu đi] [1 xe đạp] đi làm. | Từ nhà đến công ty [0 mất khoảng] ba mươi [1 phút]. | Sáng nào mình cũng đạp xe [0 dọc theo] [1 bờ sông]. | Những ngày [1 mưa], mình [0 đi tàu điện ngầm]. | Khi đến [1 công ty], mình [0 thấy dễ chịu hơn].
+
+@ n2-04 | 초급 | 일상 | all
+en | Saturday at the library | On Saturdays, I [0 often go to] the [1 library]. | I [0 look for] an empty [1 seat] near the window. | I can [0 borrow] five [1 books] at a time. | Last week, I read a [1 travel] book [0 all afternoon]. | The library is [1 free], and it is [0 always quiet].
+ko | 토요일의 도서관 | 저는 토요일에 [1 도서관]에 [0 자주 가요]. | 창가에 있는 빈 [1 자리]를 [0 찾아요]. | [1 책]은 한 번에 다섯 권까지 [0 빌릴 수 있어요]. | 지난주에는 [0 오후 내내] [1 여행] 책을 읽었어요. | 도서관은 [1 무료]이고 [0 항상 조용해요].
+ja | 土曜日の図書館 | 土曜日は[1 図書館]に[0 よく行きます]。 | 窓の近くの空いている[1 席]を[0 探します]。 | [1 本]は一度に五冊まで[0 借りられます]。 | 先週は[0 午後ずっと][1 旅行]の本を読みました。 | 図書館は[1 無料]で、[0 いつも静かです]。
+zh | 星期六的图书馆 | 星期六我[0 常常去][1 图书馆]。 | 我会[0 找]一个靠窗的空[1 座位]。 | 一次可以[0 借]五本[1 书]。 | 上周我[0 整个下午]都在看一本[1 旅行]书。 | 图书馆是[1 免费]的，而且[0 总是很安静]。
+es | Un sábado en la biblioteca | Los sábados [0 voy a menudo a] la [1 biblioteca]. | [0 Busco] un [1 asiento] libre cerca de la ventana. | Se pueden [0 pedir prestados] cinco [1 libros] a la vez. | La semana pasada leí un libro de [1 viajes] [0 toda la tarde]. | La biblioteca es [1 gratis] y [0 siempre está tranquila].
+id | Hari Sabtu di Perpustakaan | Pada hari Sabtu, saya [0 sering pergi ke] [1 perpustakaan]. | Saya [0 mencari] [1 kursi] kosong di dekat jendela. | Kita bisa [0 meminjam] lima [1 buku] sekaligus. | Minggu lalu saya membaca buku [1 perjalanan] [0 sepanjang sore]. | Perpustakaan itu [1 gratis] dan [0 selalu tenang].
+vi | Thứ Bảy ở thư viện | Thứ Bảy mình [0 hay đến] [1 thư viện]. | Mình [0 tìm] một [1 chỗ] trống gần cửa sổ. | Mỗi lần có thể [0 mượn] năm quyển [1 sách]. | Tuần trước, mình đọc sách [1 du lịch] [0 suốt buổi chiều]. | Thư viện [1 miễn phí] và [0 lúc nào cũng yên tĩnh].
+
+@ n2-05 | 초급 | 카페·식당 | ko
+en | Spicy food | [0 At first], I could not eat [1 spicy] food. | My [1 mouth] was hot, and I [0 drank a lot of] water. | My [1 friend] told me to eat it [0 with rice]. | [0 Little by little], I [1 got used to] the taste. | Now I [0 look for] spicy [1 soup] on cold days.
+ko | 매운 음식 | [0 처음에는] [1 매운] 음식을 못 먹었어요. | [1 입]이 너무 매워서 물을 [0 많이 마셨어요]. | [1 친구]가 [0 밥이랑 같이] 먹어 보라고 했어요. | [0 조금씩] 그 맛에 [1 익숙해졌어요]. | 이제는 추운 날에 매운 [1 국물]을 [0 찾아요].
+ja | 辛い食べ物 | [0 最初は]、[1 辛い]物が食べられませんでした。 | [1 口]の中が辛くて、水を[0 たくさん飲みました]。 | [1 友だち]が[0 ご飯と一緒に]食べてみてと言いました。 | [0 少しずつ]、その味に[1 慣れました]。 | 今では、寒い日に辛い[1 スープ]を[0 探します]。
+zh | 辣的食物 | [0 一开始]，我吃不了[1 辣]的东西。 | [1 嘴]里很辣，我[0 喝了很多]水。 | [1 朋友]让我[0 和米饭一起]吃。 | [0 慢慢地]，我[1 习惯了]那个味道。 | 现在天冷的时候，我会[0 找]辣的[1 汤]喝。
+es | Comida picante | [0 Al principio], no podía comer comida [1 picante]. | Me ardía la [1 boca] y [0 bebía mucha] agua. | Mi [1 amigo] me dijo que la comiera [0 con arroz]. | [0 Poco a poco], [1 me acostumbré] al sabor. | Ahora, los días de frío, [0 busco] una [1 sopa] picante.
+id | Makanan Pedas | [0 Awalnya], saya tidak bisa makan makanan [1 pedas]. | [1 Mulut] saya terasa panas dan saya [0 minum banyak] air. | [1 Teman] saya menyuruh saya memakannya [0 dengan nasi]. | [0 Sedikit demi sedikit], saya [1 terbiasa] dengan rasanya. | Sekarang saya [0 mencari] [1 sup] pedas saat cuaca dingin.
+vi | Món ăn cay | [0 Lúc đầu], mình không ăn được đồ [1 cay]. | [1 Miệng] mình cay quá nên mình [0 uống rất nhiều] nước. | [1 Bạn] mình bảo mình ăn [0 cùng với cơm]. | [0 Dần dần], mình [1 quen] với vị đó. | Bây giờ, những ngày lạnh, mình lại [0 tìm] món [1 canh] cay.
+
+@ n2-06 | 초급 | 병원 | all
+en | A day with a cold | Yesterday, I [0 had a] [1 cold]. | My [1 throat] hurt, so I [0 went to see a doctor]. | The [1 doctor] told me to [0 get some rest]. | I [0 took] the [1 medicine] and slept for ten hours. | [1 Today] I [0 feel much better].
+ko | 감기 걸린 날 | 어제 저는 [1 감기]에 [0 걸렸어요]. | [1 목]이 아파서 [0 병원에 갔어요]. | [1 의사] 선생님이 [0 푹 쉬라고] 했어요. | 저는 [1 약]을 [0 먹고] 열 시간 동안 잤어요. | [1 오늘]은 [0 훨씬 좋아졌어요].
+ja | 風邪をひいた日 | 昨日、[1 風邪]を[0 ひきました]。 | [1 のど]が痛くて、[0 病院に行きました]。 | [1 お医者さん]に[0 ゆっくり休む]ように言われました。 | [1 薬]を[0 飲んで]、十時間寝ました。 | [1 今日]は[0 ずっとよくなりました]。
+zh | 感冒的一天 | 昨天我[0 得了][1 感冒]。 | 我[1 嗓子]疼，所以[0 去看了医生]。 | [1 医生]让我[0 好好休息]。 | 我[0 吃了][1 药]，睡了十个小时。 | [1 今天]我[0 好多了]。
+es | Un día con resfriado | Ayer [0 tenía un] [1 resfriado]. | Me dolía la [1 garganta], así que [0 fui al médico]. | La [1 doctora] me dijo que [0 descansara]. | [0 Me tomé] el [1 medicamento] y dormí diez horas. | [1 Hoy] [0 me encuentro mucho mejor].
+id | Hari Saat Saya Flu | Kemarin saya [0 terkena] [1 flu]. | [1 Tenggorokan] saya sakit, jadi saya [0 pergi ke dokter]. | [1 Dokter] menyuruh saya [0 beristirahat]. | Saya [0 minum] [1 obat] dan tidur selama sepuluh jam. | [1 Hari ini] saya [0 merasa jauh lebih baik].
+vi | Ngày bị cảm | Hôm qua mình [0 bị] [1 cảm]. | Mình đau [1 họng] nên đã [0 đi khám]. | [1 Bác sĩ] bảo mình [0 nghỉ ngơi]. | Mình [0 uống] [1 thuốc] rồi ngủ mười tiếng. | [1 Hôm nay] mình [0 thấy khỏe hơn nhiều].
+
+@ n2-07 | 초급 | 연락 | all
+en | Calling my mother | My [1 mother] lives [0 far away from] me. | I [0 call her] every [1 Sunday] evening. | We [0 talk about] food and the [1 weather]. | She always asks me about my [1 dinner] [0 first]. | I [0 feel warm] when I hear her [1 voice].
+ko | 엄마와의 전화 | [1 엄마]는 저와 [0 멀리 떨어져] 살아요. | 저는 [1 일요일] 저녁마다 엄마한테 [0 전화해요]. | 우리는 음식이나 [1 날씨] [0 이야기를 해요]. | 엄마는 항상 [1 저녁]을 먹었는지 [0 먼저] 물어봐요. | 엄마 [1 목소리]를 들으면 [0 마음이 따뜻해져요].
+ja | 母への電話 | [1 母]は私から[0 遠く離れた]所に住んでいます。 | 私は毎週[1 日曜日]の夜、母に[0 電話します]。 | 食べ物や[1 天気]の[0 話をします]。 | 母はいつも、[1 晩ごはん]を食べたかどうかを[0 最初に]聞きます。 | 母の[1 声]を聞くと、[0 心が温かくなります]。
+zh | 给妈妈打电话 | [1 妈妈]住在[0 离我很远]的地方。 | 每个[1 星期天]晚上，我都[0 给她打电话]。 | 我们会[0 聊聊]吃的和[1 天气]。 | 妈妈总是[0 先]问我吃没吃[1 晚饭]。 | 听到妈妈的[1 声音]，我[0 心里很温暖]。
+es | Llamar a mi madre | Mi [1 madre] vive [0 lejos de] mí. | [0 La llamo] todos los [1 domingos] por la noche. | [0 Hablamos de] la comida y del [1 tiempo]. | [0 Lo primero que] siempre me pregunta es por la [1 cena]. | [0 Siento calor en el corazón] cuando oigo su [1 voz].
+id | Menelepon Ibu | [1 Ibu] saya tinggal [0 jauh dari] saya. | Saya [0 meneleponnya] setiap [1 Minggu] malam. | Kami [0 mengobrol tentang] makanan dan [1 cuaca]. | Ibu selalu menanyakan [1 makan malam] saya [0 lebih dulu]. | [0 Hati saya terasa hangat] saat mendengar [1 suaranya].
+vi | Gọi điện cho mẹ | [1 Mẹ] sống [0 xa] mình. | Tối [1 Chủ nhật] nào mình cũng [0 gọi điện cho mẹ]. | Hai mẹ con [0 nói chuyện về] đồ ăn và [1 thời tiết]. | Mẹ luôn hỏi mình ăn [1 tối] chưa [0 trước tiên]. | Nghe [1 giọng] mẹ, mình [0 thấy ấm lòng].
+
+@ n2-08 | 초급 | 일상 | all
+en | Learning to swim | I am [0 learning to] [1 swim] this year. | I [0 was afraid of] the [1 water] before. | My [1 teacher] is kind and [0 speaks slowly]. | [0 Last month], I swam ten [1 meters] for the first time. | I [0 want to] swim in the [1 sea] next summer.
+ko | 수영 배우기 | 저는 올해 [1 수영]을 [0 배우고 있어요]. | 전에는 [1 물]을 [0 무서워했어요]. | [1 선생님]은 친절하고 [0 천천히 말해요]. | [0 지난달에] 처음으로 십 [1 미터]를 헤엄쳤어요. | 내년 여름에는 [1 바다]에서 [0 수영하고 싶어요].
+ja | 水泳を習う | 私は今年、[1 水泳]を[0 習っています]。 | 前は[1 水]が[0 怖かったです]。 | [1 先生]は優しくて、[0 ゆっくり話します]。 | [0 先月]、初めて十[1 メートル]泳ぎました。 | 来年の夏は[1 海]で[0 泳ぎたいです]。
+zh | 学游泳 | 今年我在[0 学][1 游泳]。 | 我以前[0 很怕][1 水]。 | [1 老师]很和气，[0 说话很慢]。 | [0 上个月]，我第一次游了十[1 米]。 | 明年夏天我[0 想]在[1 海]里游泳。
+es | Aprender a nadar | Este año estoy [0 aprendiendo a] [1 nadar]. | Antes [0 me daba miedo] el [1 agua]. | Mi [1 profesora] es amable y [0 habla despacio]. | [0 El mes pasado] nadé diez [1 metros] por primera vez. | El verano que viene [0 quiero] nadar en el [1 mar].
+id | Belajar Berenang | Tahun ini saya [0 sedang belajar] [1 berenang]. | Dulu saya [0 takut pada] [1 air]. | [1 Guru] saya ramah dan [0 berbicara pelan]. | [0 Bulan lalu], saya berenang sepuluh [1 meter] untuk pertama kalinya. | Tahun depan saya [0 ingin] berenang di [1 laut].
+vi | Học bơi | Năm nay mình đang [0 học] [1 bơi]. | Trước đây mình [0 sợ] [1 nước]. | [1 Cô giáo] mình hiền và [0 nói chậm rãi]. | [0 Tháng trước], lần đầu tiên mình bơi được mười [1 mét]. | Mùa hè năm sau mình [0 muốn] bơi ở [1 biển].
+
+@ n2-09 | 초급 | 집 | all
+en | A small plant | I [0 bought] a small [1 plant] last month. | I [0 put it] next to the [1 window]. | I [0 water it] every three [1 days]. | This morning, I [0 found] a new [1 leaf]. | It is very small, but I was [0 so] [1 happy].
+ko | 작은 화분 | 지난달에 작은 [1 화분]을 하나 [0 샀어요]. | [1 창문] 옆에 [0 놓았어요]. | 사흘에 한 [1 번]씩 [0 물을 줘요]. | 오늘 아침에 새 [1 잎]을 [0 발견했어요]. | 아주 작지만 [0 정말] [1 기뻤어요].
+ja | 小さな鉢植え | 先月、小さな[1 鉢植え]を[0 買いました]。 | [1 窓]のそばに[0 置きました]。 | 三[1 日]に一回、[0 水をやります]。 | 今朝、新しい[1 葉]を[0 見つけました]。 | とても小さいですが、[0 本当に][1 うれしかったです]。
+zh | 一盆小植物 | 上个月我[0 买了]一盆小[1 植物]。 | 我把它[0 放在][1 窗户]旁边。 | 我每三[1 天][0 浇一次水]。 | 今天早上，我[0 发现了]一片新[1 叶子]。 | 它很小，可是我[0 特别][1 高兴]。
+es | Una planta pequeña | El mes pasado [0 compré] una [1 planta] pequeña. | [0 La puse] al lado de la [1 ventana]. | [0 La riego] cada tres [1 días]. | Esta mañana [0 he visto] una [1 hoja] nueva. | Es muy pequeña, pero me ha dado [0 mucha] [1 alegría].
+id | Tanaman Kecil | Bulan lalu saya [0 membeli] sebuah [1 tanaman] kecil. | Saya [0 menaruhnya] di dekat [1 jendela]. | Saya [0 menyiramnya] tiga [1 hari] sekali. | Tadi pagi saya [0 menemukan] [1 daun] baru. | Daunnya kecil sekali, tetapi saya [0 sangat] [1 senang].
+vi | Chậu cây nhỏ | Tháng trước mình [0 mua] một [1 chậu cây] nhỏ. | Mình [0 đặt nó] cạnh [1 cửa sổ]. | Cứ ba [1 ngày] mình [0 tưới nước] một lần. | Sáng nay mình [0 phát hiện] một chiếc [1 lá] mới. | Nó rất nhỏ, nhưng mình [0 vô cùng] [1 vui].
+
+@ n2-10 | 초급 | 드라마·영화 | all
+en | A movie alone | I [0 went to the movies] [1 alone] last night. | There were [0 only a few] people in the [1 theater]. | The movie was [0 about] a [1 family] on an island. | I [0 cried a little] at the [1 end]. | I walked home and [0 thought about] the [1 story].
+ko | 혼자 본 영화 | 어젯밤에 [1 혼자] [0 영화를 보러 갔어요]. | [1 극장]에는 사람이 [0 몇 명밖에 없었어요]. | 섬에 사는 한 [1 가족][0 에 대한] 영화였어요. | [1 마지막]에는 [0 조금 울었어요]. | 집까지 걸어가면서 영화 [1 이야기]를 [0 생각했어요].
+ja | 一人で見た映画 | 昨日の夜、[1 一人で][0 映画を見に行きました]。 | [1 映画館]には人が[0 少ししかいませんでした]。 | 島に住むある[1 家族][0 についての]映画でした。 | [1 最後]に[0 少し泣きました]。 | 家まで歩きながら、その[1 物語]のことを[0 考えました]。
+zh | 一个人看电影 | 昨天晚上，我[1 一个人][0 去看了电影]。 | [1 电影院]里[0 只有几个]人。 | 电影[0 讲的是]一个住在岛上的[1 家庭]。 | 看到[1 最后]，我[0 哭了一会儿]。 | 我走路回家，一路上[0 想着]那个[1 故事]。
+es | Una película a solas | Anoche [0 fui al cine] [1 por mi cuenta]. | Había [0 muy poca] gente en la [1 sala]. | La película [0 trataba de] una [1 familia] que vivía en una isla. | [0 Lloré un poco] al [1 final]. | Volví a casa andando y [0 pensé en] la [1 historia].
+id | Menonton Film Sendirian | Tadi malam saya [0 pergi menonton film] [1 sendirian]. | [0 Hanya ada beberapa] orang di [1 bioskop]. | Filmnya [0 tentang] sebuah [1 keluarga] di sebuah pulau. | Saya [0 menangis sedikit] pada bagian [1 akhir]. | Saya berjalan pulang sambil [0 memikirkan] [1 ceritanya].
+vi | Xem phim một mình | Tối qua mình [0 đi xem phim] [1 một mình]. | Trong [1 rạp] [0 chỉ có vài] người. | Phim [0 kể về] một [1 gia đình] sống trên đảo. | Đến đoạn [1 cuối], mình [0 khóc một chút]. | Mình đi bộ về nhà và [0 nghĩ về] [1 câu chuyện] đó.
+
+@ n2-11 | 초급 | 여행 | vi
+en | Morning at the beach | [0 Last summer], I went to a [1 beach] in Vietnam. | I [0 got up early] to see the [1 sunrise]. | Many people were [0 already] [1 swimming] at five in the morning. | After that, I ate hot [1 noodles] [0 near the beach]. | I still [0 remember] that [1 morning] well.
+ko | 바닷가의 아침 | [0 작년 여름에] 베트남의 한 [1 바닷가]에 갔어요. | [1 해 뜨는 것]을 보려고 [0 일찍 일어났어요]. | 새벽 다섯 시인데 [0 벌써] 많은 사람들이 [1 수영하고] 있었어요. | 그 후에 [0 바닷가 근처에서] 따뜻한 [1 쌀국수]를 먹었어요. | 저는 아직도 그 [1 아침]을 잘 [0 기억해요].
+ja | 海辺の朝 | [0 去年の夏]、ベトナムの[1 海辺]に行きました。 | [1 日の出]を見るために[0 早く起きました]。 | 朝の五時なのに、[0 もう]たくさんの人が[1 泳いで]いました。 | そのあと、[0 海の近くで]温かい[1 麺]を食べました。 | 今でもあの[1 朝]をよく[0 覚えています]。
+zh | 海边的早晨 | [0 去年夏天]，我去了越南的一个[1 海边]。 | 为了看[1 日出]，我[0 很早就起床了]。 | 早上五点，[0 已经]有很多人在[1 游泳]了。 | 后来我[0 在海边附近]吃了热乎乎的[1 河粉]。 | 我现在还清楚地[0 记得]那个[1 早晨]。
+es | Una mañana en la playa | [0 El verano pasado] fui a una [1 playa] de Vietnam. | [0 Madrugué] para ver el [1 amanecer]. | A las cinco de la mañana, [0 ya] había mucha gente [1 nadando]. | Después comí unos [1 fideos] calientes [0 cerca de la playa]. | Todavía [0 recuerdo] bien aquella [1 mañana].
+id | Pagi di Pantai | [0 Tahun lalu] saya pergi ke sebuah [1 pantai] di Vietnam. | Saya [0 bangun pagi-pagi] untuk melihat [1 matahari terbit]. | Pukul lima pagi, [0 sudah] banyak orang yang [1 berenang]. | Setelah itu, saya makan [1 mi] hangat [0 di dekat pantai]. | Saya masih [0 ingat] [1 pagi] itu dengan jelas.
+vi | Buổi sáng ở bãi biển | [0 Mùa hè năm ngoái], mình đi một [1 bãi biển] ở Việt Nam. | Mình [0 dậy sớm] để ngắm [1 bình minh]. | Mới năm giờ sáng mà [0 đã] có nhiều người [1 bơi] rồi. | Sau đó, mình ăn [1 phở] nóng [0 gần bãi biển]. | Mình vẫn [0 nhớ] rõ [1 buổi sáng] hôm đó.
+
+@ n2-12 | 초급 | 여행 | ja
+en | Lost in Kyoto | I [0 got lost] in a small [1 street] in Kyoto. | My [1 phone] was off, so I [0 could not see] the map. | I [0 asked] an old [1 man] for help. | He [0 walked with me] to the [1 station]. | I [0 said thank you] many [1 times].
+ko | 교토에서 길을 잃은 날 | 교토의 좁은 [1 골목]에서 [0 길을 잃었어요]. | [1 휴대폰]이 꺼져서 지도를 [0 볼 수 없었어요]. | 저는 한 [1 할아버지]께 길을 [0 물어봤어요]. | 할아버지는 [1 역]까지 [0 같이 걸어가 주셨어요]. | 저는 여러 [1 번] [0 고맙다고 했어요].
+ja | 京都で道に迷った日 | 京都の細い[1 道]で[0 迷ってしまいました]。 | [1 携帯]の電源が切れて、地図が[0 見られませんでした]。 | 私は[1 おじいさん]に道を[0 聞きました]。 | おじいさんは[1 駅]まで[0 一緒に歩いてくれました]。 | 私は何[1 度]も[0 お礼を言いました]。
+zh | 在京都迷路 | 我在京都的一条小[1 巷子]里[0 迷路了]。 | [1 手机]没电了，我[0 看不了]地图。 | 我向一位[1 老爷爷][0 问路]。 | 他[0 陪我走]到了[1 车站]。 | 我[0 说了]好几[1 遍]谢谢。
+es | Perderse en Kioto | [0 Me perdí] en una [1 calle] pequeña de Kioto. | El [1 móvil] estaba apagado y [0 no podía ver] el mapa. | [0 Le pedí ayuda] a un [1 señor] mayor. | Él [0 me acompañó] andando hasta la [1 estación]. | [0 Le di las gracias] muchas [1 veces].
+id | Tersesat di Kyoto | Saya [0 tersesat] di sebuah [1 gang] kecil di Kyoto. | [1 Ponsel] saya mati, jadi saya [0 tidak bisa melihat] peta. | Saya [0 bertanya] kepada seorang [1 kakek]. | Beliau [0 berjalan bersama saya] sampai ke [1 stasiun]. | Saya [0 mengucapkan terima kasih] [1 berkali-kali].
+vi | Lạc đường ở Kyoto | Mình [0 bị lạc] trong một con [1 ngõ] nhỏ ở Kyoto. | [1 Điện thoại] hết pin nên mình [0 không xem được] bản đồ. | Mình [0 hỏi đường] một [1 ông cụ]. | Ông [0 đi cùng mình] đến tận [1 nhà ga]. | Mình đã [0 cảm ơn] ông nhiều [1 lần].
+
+@ n2-13 | 초급 | 집 | all
+en | Moving day | I [0 moved to] a new [1 apartment] last week. | My two friends [0 helped me] [1 carry] the boxes. | [0 It took] four [1 hours]. | We [0 were very tired], so we ordered some [1 chicken]. | There were no chairs, so we [0 sat on] the [1 floor].
+ko | 이사한 날 | 지난주에 새 [1 아파트]로 [0 이사했어요]. | 친구 두 명이 상자 [1 옮기는] 것을 [0 도와줬어요]. | 네 [1 시간]이 [0 걸렸어요]. | 우리는 [0 너무 피곤해서] [1 치킨]을 시켰어요. | 의자가 없어서 [1 바닥]에 [0 앉아서] 먹었어요.
+ja | 引っ越しの日 | 先週、新しい[1 アパート]に[0 引っ越しました]。 | 友だちが二人、箱を[1 運ぶ]のを[0 手伝ってくれました]。 | 四[1 時間][0 かかりました]。 | みんな[0 とても疲れたので]、[1 チキン]を注文しました。 | いすがなくて、[1 床]に[0 座って]食べました。
+zh | 搬家那天 | 上周我[0 搬进了]新[1 公寓]。 | 两个朋友[0 帮我][1 搬]箱子。 | 一共[0 花了]四个[1 小时]。 | 我们[0 都很累]，就点了[1 炸鸡]。 | 没有椅子，我们就[0 坐在][1 地板]上吃。
+es | Día de mudanza | La semana pasada [0 me mudé a] un [1 piso] nuevo. | Dos amigos [0 me ayudaron] a [1 llevar] las cajas. | [0 Tardamos] cuatro [1 horas]. | [0 Teníamos mucho cansancio], así que pedimos [1 pollo]. | No había sillas y [0 nos sentamos en] el [1 suelo].
+id | Hari Pindah Rumah | Minggu lalu saya [0 pindah ke] [1 apartemen] baru. | Dua teman [0 membantu saya] [1 mengangkat] kardus. | [0 Butuh waktu] empat [1 jam]. | Kami [0 sangat lelah], jadi kami memesan [1 ayam goreng]. | Tidak ada kursi, jadi kami [0 duduk di] [1 lantai].
+vi | Ngày chuyển nhà | Tuần trước mình [0 chuyển đến] một [1 căn hộ] mới. | Hai người bạn [0 giúp mình] [1 khiêng] thùng đồ. | Việc đó [0 mất] bốn [1 tiếng]. | Cả bọn [0 mệt quá] nên gọi [1 gà rán]. | Không có ghế nên chúng mình [0 ngồi trên] [1 sàn] ăn.
+
+@ n2-14 | 초급 | 집 | all
+en | Making tomato pasta | On Friday nights, I [0 make] tomato [1 pasta]. | First, I [0 cut] an [1 onion] and some garlic. | Then I cook them with tomatoes [0 for ten] [1 minutes]. | I [0 add] a little [1 cheese] at the end. | It is [1 easy], and it [0 tastes good].
+ko | 토마토 파스타 만들기 | 금요일 밤에는 토마토 [1 파스타]를 [0 만들어요]. | 먼저 [1 양파]하고 마늘을 [0 썰어요]. | 그다음에 토마토를 넣고 십 [1 분] [0 동안] 끓여요. | 마지막에 [1 치즈]를 조금 [0 넣어요]. | 만들기 [1 쉽고] [0 맛있어요].
+ja | トマトパスタを作る | 金曜日の夜は、トマト[1 パスタ]を[0 作ります]。 | まず、[1 玉ねぎ]とにんにくを[0 切ります]。 | それからトマトを入れて、十[1 分][0 間]煮ます。 | 最後に[1 チーズ]を少し[0 入れます]。 | [1 簡単で]、[0 おいしいです]。
+zh | 做番茄意面 | 星期五晚上，我会[0 做]番茄[1 意面]。 | 先[0 切][1 洋葱]和大蒜。 | 然后放入番茄，[0 煮十][1 分钟]。 | 最后[0 加]一点[1 奶酪]。 | 做起来很[1 简单]，也[0 很好吃]。
+es | Pasta con tomate | Los viernes por la noche [0 hago] [1 pasta] con tomate. | Primero [0 corto] una [1 cebolla] y un poco de ajo. | Luego los cocino con tomate [0 durante diez] [1 minutos]. | Al final [0 añado] un poco de [1 queso]. | Es [1 fácil] y [0 está muy rica].
+id | Membuat Pasta Tomat | Pada Jumat malam, saya [0 membuat] [1 pasta] tomat. | Pertama, saya [0 memotong] [1 bawang bombai] dan bawang putih. | Lalu saya memasaknya dengan tomat [0 selama sepuluh] [1 menit]. | Terakhir, saya [0 menambahkan] sedikit [1 keju]. | Cara membuatnya [1 mudah] dan [0 rasanya enak].
+vi | Nấu mì Ý sốt cà chua | Tối thứ Sáu, mình [0 nấu] [1 mì Ý] sốt cà chua. | Đầu tiên, mình [0 thái] [1 hành tây] và tỏi. | Sau đó cho cà chua vào nấu [0 trong mười] [1 phút]. | Cuối cùng, mình [0 cho thêm] một ít [1 phô mai]. | Món này [1 dễ] làm mà [0 lại ngon].
+
+@ n2-15 | 초급 | 일상 | all
+en | The umbrella on the bus | Yesterday, I [0 left] my [1 umbrella] on the bus. | It was a blue one [0 from] my [1 sister]. | I [0 called] the bus [1 company] this morning. | They [0 were keeping it] in the [1 office]. | I will [0 pick it up] [1 tomorrow].
+ko | 버스에 두고 내린 우산 | 어제 버스에 [1 우산]을 [0 두고 내렸어요]. | [1 여동생]이 [0 선물해 준] 파란 우산이에요. | 오늘 아침에 버스 [1 회사]에 [0 전화했어요]. | [1 사무실]에서 우산을 [0 보관하고 있었어요]. | [1 내일] [0 찾으러 갈 거예요].
+ja | バスに忘れた傘 | 昨日、バスに[1 傘]を[0 忘れました]。 | [1 妹]が[0 くれた]青い傘です。 | 今朝、バス[1 会社]に[0 電話しました]。 | [1 事務所]で傘を[0 預かってくれていました]。 | [1 明日]、[0 取りに行きます]。
+zh | 忘在公交车上的雨伞 | 昨天我把[1 雨伞][0 忘在]公交车上了。 | 那是[1 妹妹][0 送给我的]蓝色雨伞。 | 今天早上，我给公交[1 公司][0 打了电话]。 | 雨伞[0 就放在]他们的[1 办公室]里。 | 我[1 明天][0 去拿]。
+es | El paraguas del autobús | Ayer [0 me dejé] el [1 paraguas] en el autobús. | Es azul y [0 me lo regaló] mi [1 hermana]. | Esta mañana [0 he llamado] a la [1 empresa] de autobuses. | [0 Lo tenían guardado] en la [1 oficina]. | [1 Mañana] iré a [0 recogerlo].
+id | Payung di Bus | Kemarin [1 payung] saya [0 tertinggal] di bus. | Payung biru itu [0 pemberian] [1 adik] saya. | Tadi pagi saya [0 menelepon] [1 perusahaan] bus. | Payung itu [0 disimpan] di [1 kantor] mereka. | [1 Besok] saya akan [0 mengambilnya].
+vi | Chiếc ô trên xe buýt | Hôm qua mình [0 để quên] [1 ô] trên xe buýt. | Đó là chiếc ô màu xanh [1 em gái] [0 tặng mình]. | Sáng nay mình [0 gọi điện] cho [1 công ty] xe buýt. | Họ [0 đang giữ nó] ở [1 văn phòng]. | [1 Ngày mai] mình sẽ [0 đến lấy].
+
+@ n2-16 | 초급 | 회사 | all
+en | My first day at work | Today was my [0 first day] at a new [1 company]. | I [0 arrived] thirty minutes [1 early]. | There were many [1 names], and I [0 could not remember] them all. | At lunch, my [1 team] took me to a [0 nearby] restaurant. | I was [1 nervous], but it was a [0 good day].
+ko | 첫 출근 날 | 오늘은 새 [1 회사]에 [0 처음 가는 날]이었어요. | 저는 삼십 분 [1 일찍] [0 도착했어요]. | [1 이름]이 너무 많아서 다 [0 외울 수 없었어요]. | 점심에는 [1 팀] 사람들과 [0 근처] 식당에 갔어요. | [1 긴장했지만] [0 좋은 하루였어요].
+ja | 初めての出勤日 | 今日は新しい[1 会社]の[0 初日]でした。 | 三十分[1 早く][0 着きました]。 | [1 名前]が多くて、全部は[0 覚えられませんでした]。 | お昼は[1 チーム]の人たちと[0 近くの]食堂に行きました。 | [1 緊張しました]が、[0 いい一日でした]。
+zh | 第一天上班 | 今天是我在新[1 公司]的[0 第一天]。 | 我[1 提前]三十分钟[0 到了]。 | [1 名字]太多了，我[0 记不住]所有的人。 | 中午，[1 团队]的同事带我去了[0 附近的]餐厅。 | 虽然很[1 紧张]，但这是[0 不错的一天]。
+es | Mi primer día de trabajo | Hoy ha sido mi [0 primer día] en una [1 empresa] nueva. | [0 He llegado] treinta minutos [1 antes]. | Había muchos [1 nombres] y [0 no podía recordarlos] todos. | Al mediodía, mi [1 equipo] me llevó a un restaurante [0 cercano]. | Tenía [1 nervios], pero ha sido un [0 buen día].
+id | Hari Pertama Bekerja | Hari ini adalah [0 hari pertama] saya di [1 perusahaan] baru. | Saya [0 tiba] tiga puluh menit [1 lebih awal]. | Ada banyak [1 nama], dan saya [0 tidak bisa mengingat] semuanya. | Saat makan siang, [1 tim] saya mengajak saya ke restoran [0 terdekat]. | Saya [1 gugup], tetapi ini [0 hari yang baik].
+vi | Ngày đầu đi làm | Hôm nay là [0 ngày đầu tiên] của mình ở [1 công ty] mới. | Mình [0 đến] [1 sớm] ba mươi phút. | Có nhiều [1 tên] quá nên mình [0 không nhớ hết được]. | Buổi trưa, cả [1 nhóm] đưa mình đến một quán [0 gần đó]. | Mình hơi [1 hồi hộp], nhưng đó là một [0 ngày tốt lành].
+
+@ n2-17 | 초급 | 쇼핑 | all
+en | A winter coat | I [0 needed] a warm [1 coat] for winter. | I [0 tried on] three coats at the [1 store]. | The black one was [0 too] [1 big] for me. | The [1 brown] one [0 was just right]. | It was a little expensive, but I [0 will wear it] for many [1 years].
+ko | 겨울 코트 | 겨울에 입을 따뜻한 [1 코트]가 [0 필요했어요]. | [1 가게]에서 세 벌을 [0 입어 봤어요]. | 검은색 코트는 저한테 [0 너무] [1 컸어요]. | [1 갈색] 코트가 [0 딱 맞았어요]. | 조금 비쌌지만 몇 [1 년] 동안 [0 입을 거예요].
+ja | 冬のコート | 冬に着る暖かい[1 コート]が[0 必要でした]。 | [1 店]で三着[0 着てみました]。 | 黒いコートは私には[0 とても][1 大きかったです]。 | [1 茶色]のコートが[0 ちょうどよかったです]。 | 少し高かったですが、何[1 年]も[0 着るつもりです]。
+zh | 冬天的大衣 | 冬天我[0 需要]一件暖和的[1 大衣]。 | 我在[1 店]里[0 试穿了]三件。 | 黑色的那件对我来说[0 太][1 大]了。 | [1 棕色]的那件[0 正合适]。 | 虽然有点贵，但我[0 会穿]很多[1 年]。
+es | Un abrigo de invierno | [0 Necesitaba] un [1 abrigo] calentito para el invierno. | En la [1 tienda] [0 me probé] tres abrigos. | El negro me quedaba [0 demasiado] [1 grande]. | El [1 marrón] [0 me quedaba perfecto]. | Era un poco caro, pero [0 lo llevaré] muchos [1 años].
+id | Mantel Musim Dingin | Saya [0 membutuhkan] [1 mantel] hangat untuk musim dingin. | Saya [0 mencoba] tiga mantel di [1 toko]. | Yang hitam [0 terlalu] [1 besar] untuk saya. | Yang [1 cokelat] [0 pas sekali]. | Harganya agak mahal, tetapi saya [0 akan memakainya] selama [1 bertahun-tahun].
+vi | Áo khoác mùa đông | Mình [0 cần] một chiếc [1 áo khoác] ấm cho mùa đông. | Mình [0 thử] ba chiếc ở [1 cửa hàng]. | Chiếc màu đen [0 quá] [1 rộng] so với mình. | Chiếc màu [1 nâu] thì [0 vừa vặn]. | Giá hơi đắt, nhưng mình [0 sẽ mặc nó] nhiều [1 năm].
+
+@ n2-18 | 초급 | 약속 | all
+en | Waiting for a friend | I am [0 waiting for] my [1 friend] at the station. | He is [0 always] ten minutes [1 late]. | So I [0 bring] a [1 book] with me. | I [0 read] a few [1 pages] and watch the people. | I [0 don't mind] this short [1 time].
+ko | 친구를 기다리는 시간 | 저는 역에서 [1 친구]를 [0 기다리고 있어요]. | 그 친구는 [0 항상] 십 분씩 [1 늦어요]. | 그래서 저는 [1 책]을 [0 가지고 와요]. | 몇 [1 쪽] [0 읽다가] 지나가는 사람들을 봐요. | 저는 이 짧은 [1 시간]이 [0 싫지 않아요].
+ja | 友だちを待つ時間 | 私は駅で[1 友だち]を[0 待っています]。 | その友だちは[0 いつも]十分[1 遅れます]。 | だから、[1 本]を[0 持ってきます]。 | 何[1 ページ]か[0 読んで]、通る人を眺めます。 | この短い[1 時間]は[0 嫌いではありません]。
+zh | 等朋友的时间 | 我正在车站[0 等][1 朋友]。 | 他[0 总是][1 迟到]十分钟。 | 所以我会[0 带]一本[1 书]来。 | 我[0 看]几[1 页]书，再看看路过的人。 | 我[0 并不讨厌]这段短短的[1 时间]。
+es | Esperar a un amigo | Estoy [0 esperando a] mi [1 amigo] en la estación. | [0 Siempre] llega diez minutos [1 tarde]. | Por eso [0 me traigo] un [1 libro]. | [0 Leo] unas [1 páginas] y miro a la gente. | [0 No me importa] este [1 rato] corto.
+id | Menunggu Teman | Saya sedang [0 menunggu] [1 teman] di stasiun. | Dia [0 selalu] [1 terlambat] sepuluh menit. | Jadi, saya [0 membawa] sebuah [1 buku]. | Saya [0 membaca] beberapa [1 halaman] dan melihat orang-orang lewat. | Saya [0 tidak keberatan] dengan [1 waktu] yang singkat ini.
+vi | Lúc chờ bạn | Mình đang [0 chờ] [1 bạn] ở ga. | Bạn ấy [0 lúc nào cũng] [1 muộn] mười phút. | Vì vậy mình [0 mang theo] một quyển [1 sách]. | Mình [0 đọc] vài [1 trang] rồi ngắm người qua lại. | Mình [0 không ngại] khoảng [1 thời gian] ngắn này.
+
+@ n2-19 | 초급 | 감정 | all
+en | The first snow | This morning, I [0 looked out] the [1 window]. | [0 Everything was] [1 white]. | The [1 street] was quieter [0 than usual]. | I [0 put on] my [1 gloves] and went outside. | I [0 walked slowly] on the clean [1 snow].
+ko | 첫눈 | 오늘 아침에 [1 창밖]을 [0 내다봤어요]. | [0 온 세상이] [1 하얬어요]. | [1 길]은 [0 평소보다] 조용했어요. | 저는 [1 장갑]을 [0 끼고] 밖으로 나갔어요. | 깨끗한 [1 눈] 위를 [0 천천히 걸었어요].
+ja | 初雪 | 今朝、[1 窓]の外を[0 眺めました]。 | [0 何もかも][1 真っ白でした]。 | [1 通り]は[0 いつもより]静かでした。 | 私は[1 手袋]を[0 して]外に出ました。 | きれいな[1 雪]の上を[0 ゆっくり歩きました]。
+zh | 第一场雪 | 今天早上，我[0 看了看][1 窗外]。 | [0 到处都是][1 白色]的。 | [1 街道][0 比平时]更安静。 | 我[0 戴上][1 手套]出了门。 | 我在干净的[1 雪]上[0 慢慢地走]。
+es | La primera nieve | Esta mañana [0 he mirado por] la [1 ventana]. | [0 Todo estaba] [1 blanco]. | La [1 calle] estaba más tranquila [0 que de costumbre]. | [0 Me he puesto] los [1 guantes] y he salido. | [0 He caminado despacio] sobre la [1 nieve] limpia.
+id | Salju Pertama | Tadi pagi saya [0 melihat ke luar] [1 jendela]. | [0 Semuanya] [1 putih]. | [1 Jalanan] lebih sepi [0 daripada biasanya]. | Saya [0 memakai] [1 sarung tangan] lalu keluar. | Saya [0 berjalan pelan-pelan] di atas [1 salju] yang bersih.
+vi | Trận tuyết đầu mùa | Sáng nay mình [0 nhìn ra ngoài] [1 cửa sổ]. | [0 Mọi thứ đều] [1 trắng xóa]. | [1 Đường phố] yên tĩnh [0 hơn mọi khi]. | Mình [0 đeo] [1 găng tay] rồi ra ngoài. | Mình [0 đi chậm rãi] trên lớp [1 tuyết] sạch.
+
+@ n2-20 | 초급 | 집 | all
+en | The piano upstairs | [0 Someone] plays the [1 piano] upstairs. | The [1 sound] starts [0 at about] seven in the evening. | [0 At first], there were many [1 mistakes]. | [0 These days], the [1 song] is much smoother. | I [0 turn off] the [1 TV] and listen.
+ko | 위층의 피아노 소리 | 위층에서 [0 누군가] [1 피아노]를 쳐요. | [1 소리]는 저녁 일곱 시[0 쯤] 시작돼요. | [0 처음에는] [1 틀리는] 곳이 많았어요. | [0 요즘은] [1 노래]가 훨씬 부드러워졌어요. | 저는 [1 텔레비전]을 [0 끄고] 들어요.
+ja | 上の階のピアノ | 上の階で[0 誰かが][1 ピアノ]を弾いています。 | [1 音]は夜の七時[0 ごろ]に始まります。 | [0 最初は]、[1 間違い]がたくさんありました。 | [0 最近は]、[1 曲]がずっと滑らかになりました。 | 私は[1 テレビ]を[0 消して]聞きます。
+zh | 楼上的钢琴声 | 楼上[0 有人]在弹[1 钢琴]。 | [1 声音][0 大约]从晚上七点开始。 | [0 刚开始]，[1 错误]很多。 | [0 最近]，[1 曲子]流畅多了。 | 我会[0 关掉][1 电视]，静静地听。
+es | El piano de arriba | [0 Alguien] toca el [1 piano] en el piso de arriba. | El [1 sonido] empieza [0 sobre las] siete de la tarde. | [0 Al principio] había muchos [1 errores]. | [0 Últimamente], la [1 canción] suena mucho más fluida. | Yo [0 apago] la [1 tele] y escucho.
+id | Suara Piano dari Lantai Atas | [0 Seseorang] bermain [1 piano] di lantai atas. | [1 Suaranya] mulai terdengar [0 sekitar] pukul tujuh malam. | [0 Awalnya], ada banyak [1 kesalahan]. | [0 Akhir-akhir ini], [1 lagunya] jauh lebih lancar. | Saya [0 mematikan] [1 TV] dan mendengarkannya.
+vi | Tiếng piano tầng trên | [0 Có ai đó] chơi [1 piano] ở tầng trên. | [1 Tiếng đàn] bắt đầu [0 vào khoảng] bảy giờ tối. | [0 Lúc đầu], có rất nhiều [1 lỗi]. | [0 Dạo này], [1 bản nhạc] đã mượt hơn nhiều. | Mình [0 tắt] [1 ti vi] rồi lắng nghe.

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { tt } from '../i18n';
+import { chapterShort, tt } from '../i18n';
 import { Button } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { ChapterSheet } from '../components/ChapterSheet';
@@ -9,6 +9,8 @@ import { loadParas, PARAS, PARA_TEXT } from '../data/paragraph';
 import { feedCards, videoCards } from '../lib/feed';
 import { startOf } from '../lib/level';
 import { chapters, paraKey, paraLangs, resume } from '../lib/paraOrder';
+import { plain } from '../lib/paraText';
+import { ROMAN } from '../lib/roman';
 import { useStore } from '../store';
 import { useUi } from '../ui';
 
@@ -40,7 +42,7 @@ export function Paragraph() {
     if (!lang) return;
     let on = true;
     setFailed(false);
-    loadParas([lang, native]).then(() => { if (on) redraw((n) => n + 1); }, () => { if (on) setFailed(true); });
+    loadParas([lang, native, ...(lang === 'en' ? ['ipa_en'] : [])]).then(() => { if (on) redraw((n) => n + 1); }, () => { if (on) setFailed(true); });
     return () => { on = false; };
   }, [lang, native]);
   const src = para && PARA_TEXT[para.lang]?.[para.m.id], tr = para && PARA_TEXT[native]?.[para.m.id];
@@ -59,14 +61,14 @@ export function Paragraph() {
           </div>
           {para && (
             <button className="ft-btn" aria-haspopup="dialog" onClick={() => ui.openSheet(<ChapterSheet langs={langs} now={key} onPick={setAt} />)}>
-              {tt('챕터 {n}', { n: chapter + 1 })}<small>{chs[chapter].list.indexOf(para.m) + 1}/{chs[chapter].list.length}</small><Icon name="chev" />
+              {chapterShort(chapter + 1)}<small>{chs[chapter].list.indexOf(para.m) + 1}/{chs[chapter].list.length}</small><Icon name="chev" />
             </button>
           )}
         </div>
       </div>
 
       {para && src && tr ? (
-        <ParaCard key={key} para={para} src={src} tr={tr} done={state.paraDone.includes(key)}
+        <ParaCard key={key} para={para} src={src} tr={tr} pron={PARA_TEXT[`ipa_${para.lang}`]?.[para.m.id] ?? (ROMAN[para.lang] && src.map((l) => ROMAN[para.lang](plain(l))))} done={state.paraDone.includes(key)}
           onDone={() => set((s) => ({ paraDone: [...s.paraDone, key] }))} onPrev={move(-1)} onNext={move(1)} />
       ) : (
         <div className="empty" role="status">

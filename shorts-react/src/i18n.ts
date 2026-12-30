@@ -12,3 +12,6 @@ export function tt(src: string, p?: Record<string, string | number>) {
   if (p) s = s.replace(/\{(\w+)\}/g, (_, k) => String(p[k] ?? ''));
   return s;
 }
+
+/** 위 줄 버튼용 짧은 '챕터 3'. 긴 말(Chapter·Chapitre·Capítulo)은 줄여야 필터·설정까지 한 줄에 들어가요 */
+export const chapterShort = (n: number) => tt('챕터 {n}', { n }).replace(/^(?:(Ch)apter|(Chap)itre|(Cap)ítulo) /, '$1$2$3. ');

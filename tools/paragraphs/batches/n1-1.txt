@@ -1,0 +1,89 @@
+@ n1-01 | 입문 | 일상 | all
+en | Hello, I am Jun | [0 Hello]. | [0 My name is] Jun. | [0 I live in] [1 Busan]. | [0 I like] [1 the sea]. | [0 Nice to meet you].
+ko | 안녕하세요, 준이에요 | [0 안녕하세요]. | [0 제 이름은] 준이에요. | 저는 [1 부산]에 [0 살아요]. | 저는 [1 바다]를 [0 좋아해요]. | [0 만나서 반가워요].
+ja | こんにちは、ジュンです | [0 こんにちは]。 | [0 私の名前は]ジュンです。 | 私は[1 釜山]に[0 住んでいます]。 | 私は[1 海]が[0 好きです]。 | [0 よろしくお願いします]。
+zh | 你好，我叫俊 | [0 你好]。 | [0 我叫]俊。 | [0 我住在][1 釜山]。 | [0 我喜欢][1 大海]。 | [0 很高兴认识你]。
+es | Hola, me llamo Jun | [0 Hola]. | [0 Me llamo] Jun. | [0 Vivo en] [1 Busan]. | [0 Me gusta] [1 el mar]. | [0 Mucho gusto].
+id | Halo, Nama Saya Jun | [0 Halo]. | [0 Nama saya] Jun. | [0 Saya tinggal di] [1 Busan]. | [0 Saya suka] [1 laut]. | [0 Senang berkenalan dengan Anda].
+vi | Xin chào, mình tên là Jun | [0 Xin chào]. | [0 Mình tên là] Jun. | [0 Mình sống ở] [1 Busan]. | [0 Mình thích] [1 biển]. | [0 Rất vui được gặp bạn].
+
+@ n1-02 | 입문 | 일상 | all
+en | My bag | [0 This is] my [1 bag]. | [0 It is] [1 black]. | [0 There is] a [1 book] in it. | [0 There is] an [1 umbrella] too. | I [0 use] it [1 every day].
+ko | 내 가방 | [0 이것은] 제 [1 가방]이에요. | [0 이 가방은] [1 검은색]이에요. | 안에 [1 책]이 한 권 [0 있어요]. | [1 우산]도 [0 있어요]. | 저는 이 가방을 [1 매일] [0 써요].
+ja | 私のかばん | [0 これは]私の[1 かばん]です。 | [1 黒い][0 です]。 | 中に[1 本]が一冊[0 あります]。 | [1 傘]も[0 あります]。 | このかばんを[1 毎日][0 使います]。
+zh | 我的包 | [0 这是]我的[1 包]。 | [0 它是][1 黑色]的。 | 里面[0 有]一本[1 书]。 | 也[0 有]一把[1 雨伞]。 | 我[1 每天]都[0 用]它。
+es | Mi bolso | [0 Este es] mi [1 bolso]. | [0 Es] [1 negro]. | Dentro [0 hay] un [1 libro]. | También [0 hay] un [1 paraguas]. | Lo [0 uso] [1 todos los días].
+id | Tas Saya | [0 Ini] [1 tas] saya. | [0 Warnanya] [1 hitam]. | Di dalamnya [0 ada] sebuah [1 buku]. | [0 Ada] [1 payung] juga. | Saya [0 memakai] tas ini [1 setiap hari].
+vi | Túi của mình | [0 Đây là] [1 túi] của mình. | [0 Nó màu] [1 đen]. | Bên trong [0 có] một quyển [1 sách]. | Cũng [0 có] một chiếc [1 ô]. | Mình [0 dùng] nó [1 mỗi ngày].
+
+@ n1-03 | 입문 | 집 | all
+en | My family | There are [1 four people] [0 in my family]. | My [1 father] [0 is a cook]. | My [1 mother] [0 is a nurse]. | [0 I have] a younger [1 brother]. | We [0 eat dinner] [1 together].
+ko | 우리 가족 | [0 우리 가족은] [1 네 명]이에요. | [1 아버지]는 [0 요리사예요]. | [1 어머니]는 [0 간호사예요]. | 저는 [1 남동생]이 [0 있어요]. | 우리는 [1 같이] [0 저녁을 먹어요].
+ja | 私の家族 | [0 私の家族は][1 四人]です。 | [1 父]は[0 料理人です]。 | [1 母]は[0 看護師です]。 | 私には[1 弟]が[0 います]。 | 私たちは[1 一緒に][0 晩ごはんを食べます]。
+zh | 我的家人 | [0 我家有][1 四口人]。 | [1 爸爸][0 是厨师]。 | [1 妈妈][0 是护士]。 | [0 我有]一个[1 弟弟]。 | 我们[1 一起][0 吃晚饭]。
+es | Mi familia | [0 En mi familia] somos [1 cuatro]. | Mi [1 padre] [0 es cocinero]. | Mi [1 madre] [0 es enfermera]. | [0 Tengo] un [1 hermano] pequeño. | [0 Cenamos] [1 en familia].
+id | Keluarga Saya | [0 Keluarga saya] ada [1 empat orang]. | [1 Ayah] saya [0 seorang juru masak]. | [1 Ibu] saya [0 seorang perawat]. | [0 Saya punya] seorang [1 adik laki-laki]. | Kami [0 makan malam] [1 bersama].
+vi | Gia đình mình | [0 Gia đình mình] có [1 bốn người]. | [1 Bố] mình [0 là đầu bếp]. | [1 Mẹ] mình [0 là y tá]. | [0 Mình có] một [1 em trai]. | Cả nhà [0 ăn tối] [1 cùng nhau].
+
+@ n1-04 | 입문 | 집 | all
+en | My room | My [1 room] [0 is small]. | [0 There is] a [1 bed] and a desk. | The [1 window] [0 is big]. | [0 In the morning], the [1 sun] comes in. | [0 I like] my [1 room].
+ko | 제 방 | 제 [1 방]은 [0 작아요]. | [1 침대]하고 책상이 [0 있어요]. | [1 창문]은 [0 커요]. | [0 아침에] [1 햇빛]이 들어와요. | 저는 제 [1 방]을 [0 좋아해요].
+ja | 私の部屋 | 私の[1 部屋]は[0 小さいです]。 | [1 ベッド]と机が[0 あります]。 | [1 窓]は[0 大きいです]。 | [0 朝]、[1 日の光]が入ります。 | 私は自分の[1 部屋]が[0 好きです]。
+zh | 我的房间 | 我的[1 房间][0 很小]。 | [0 有]一张[1 床]和一张书桌。 | [1 窗户][0 很大]。 | [0 早上]，[1 阳光]会照进来。 | [0 我喜欢]我的[1 房间]。
+es | Mi habitación | Mi [1 habitación] [0 es pequeña]. | [0 Hay] una [1 cama] y un escritorio. | La [1 ventana] [0 es grande]. | [0 Por la mañana] entra el [1 sol]. | [0 Me gusta] mi [1 habitación].
+id | Kamar Saya | [1 Kamar] saya [0 kecil]. | [0 Ada] [1 tempat tidur] dan meja. | [1 Jendelanya] [0 besar]. | [0 Pada pagi hari], [1 sinar matahari] masuk. | [0 Saya suka] [1 kamar] saya.
+vi | Phòng của mình | [1 Phòng] của mình [0 nhỏ]. | [0 Có] một cái [1 giường] và một cái bàn. | [1 Cửa sổ] [0 rất to]. | [0 Buổi sáng], [1 ánh nắng] chiếu vào. | [0 Mình thích] [1 phòng] của mình.
+
+@ n1-05 | 입문 | 집 | all
+en | My cat | [0 I have] a [1 cat]. | [0 Her name is] [1 Bori]. | She [0 is three] [1 years old]. | She [0 sleeps] on my [1 bed]. | She is [0 very cute].
+ko | 우리 고양이 | 저는 [1 고양이]가 [0 있어요]. | [0 이름은] [1 보리]예요. | 보리는 [0 세] [1 살]이에요. | 보리는 제 [1 침대]에서 [0 자요]. | 보리는 [0 아주 귀여워요].
+ja | うちの猫 | 私は[1 猫]を[0 飼っています]。 | [0 名前は][1 ボリ]です。 | ボリは[0 三][1 歳]です。 | ボリは私の[1 ベッド]で[0 寝ます]。 | ボリは[0 とてもかわいいです]。
+zh | 我家的猫 | [0 我有]一只[1 猫]。 | [0 它叫][1 波丽]。 | 它[0 三][1 岁]。 | 它在我的[1 床]上[0 睡觉]。 | 它[0 非常可爱]。
+es | Mi gata | [0 Tengo] una [1 gata]. | [0 Se llama] [1 Bori]. | [0 Tiene tres] [1 años]. | [0 Duerme] en mi [1 cama]. | Es [0 muy bonita].
+id | Kucing Saya | [0 Saya punya] seekor [1 kucing]. | [0 Namanya] [1 Bori]. | Umurnya [0 tiga] [1 tahun]. | Bori [0 tidur] di [1 tempat tidur] saya. | Bori [0 sangat lucu].
+vi | Con mèo của mình | [0 Mình có] một con [1 mèo]. | [0 Nó tên là] [1 Bori]. | Nó [0 ba] [1 tuổi]. | Nó [0 ngủ] trên [1 giường] của mình. | Nó [0 rất dễ thương].
+
+@ n1-06 | 입문 | 집 | all
+en | Breakfast at seven | I eat [1 breakfast] [0 at seven]. | [0 I eat] [1 bread] and eggs. | [0 I drink] [1 milk] too. | [0 On Sunday], I eat [1 late]. | [0 I like] my [1 mornings].
+ko | 일곱 시의 아침밥 | 저는 [0 일곱 시에] [1 아침]을 먹어요. | [1 빵]하고 계란을 [0 먹어요]. | [1 우유]도 [0 마셔요]. | [0 일요일에는] [1 늦게] 먹어요. | 저는 [1 아침 시간]이 [0 좋아요].
+ja | 七時の朝ごはん | 私は[0 七時に][1 朝ごはん]を食べます。 | [1 パン]と卵を[0 食べます]。 | [1 牛乳]も[0 飲みます]。 | [0 日曜日は][1 遅く]食べます。 | 私は[1 朝の時間]が[0 好きです]。
+zh | 七点的早饭 | 我[0 七点]吃[1 早饭]。 | [0 我吃][1 面包]和鸡蛋。 | 我也[0 喝][1 牛奶]。 | [0 星期天]我吃得[1 晚]。 | [0 我喜欢][1 早上]。
+es | El desayuno a las siete | Tomo el [1 desayuno] [0 a las siete]. | [0 Como] [1 pan] y huevos. | También [0 bebo] [1 leche]. | [0 El domingo] desayuno [1 tarde]. | [0 Me gustan] mis [1 mañanas].
+id | Sarapan Pukul Tujuh | Saya makan [1 sarapan] [0 pukul tujuh]. | [0 Saya makan] [1 roti] dan telur. | [0 Saya minum] [1 susu] juga. | [0 Pada hari Minggu], saya makan [1 lebih siang]. | [0 Saya suka] [1 pagi hari] saya.
+vi | Bữa sáng lúc bảy giờ | Mình ăn [1 bữa sáng] [0 lúc bảy giờ]. | [0 Mình ăn] [1 bánh mì] và trứng. | [0 Mình uống] cả [1 sữa] nữa. | [0 Chủ nhật], mình ăn [1 muộn]. | [0 Mình thích] [1 buổi sáng] của mình.
+
+@ n1-07 | 입문 | 학교 | all
+en | My school | My [1 school] [0 is near] my house. | I [0 walk] to [1 school]. | It [0 takes] [1 ten minutes]. | [0 There are] many [1 trees] at my school. | I [0 read] under a [1 tree].
+ko | 우리 학교 | 우리 [1 학교]는 집에서 [0 가까워요]. | 저는 [1 학교]에 [0 걸어서 가요]. | [1 십 분] [0 걸려요]. | 학교에는 [1 나무]가 많이 [0 있어요]. | 저는 [1 나무] 아래에서 [0 책을 읽어요].
+ja | 私の学校 | 私の[1 学校]は家から[0 近いです]。 | [1 学校]まで[0 歩いて行きます]。 | [1 十分][0 かかります]。 | 学校には[1 木]がたくさん[0 あります]。 | 私は[1 木]の下で[0 本を読みます]。
+zh | 我的学校 | 我的[1 学校][0 离家很近]。 | 我[0 走路去][1 学校]。 | [0 要走][1 十分钟]。 | 学校里[0 有]很多[1 树]。 | 我在[1 树]下[0 看书]。
+es | Mi escuela | Mi [1 escuela] [0 está cerca] de casa. | [0 Voy a pie] a la [1 escuela]. | [0 Tardo] [1 diez minutos]. | En mi escuela [0 hay] muchos [1 árboles]. | [0 Leo] debajo de un [1 árbol].
+id | Sekolah Saya | [1 Sekolah] saya [0 dekat] dari rumah. | Saya [0 berjalan kaki] ke [1 sekolah]. | [0 Butuh waktu] [1 sepuluh menit]. | [0 Ada] banyak [1 pohon] di sekolah saya. | Saya [0 membaca] di bawah [1 pohon].
+vi | Trường của mình | [1 Trường] của mình [0 gần nhà]. | Mình [0 đi bộ] đến [1 trường]. | [0 Mất] [1 mười phút]. | Trường mình [0 có] nhiều [1 cây]. | Mình [0 đọc sách] dưới gốc [1 cây].
+
+@ n1-08 | 입문 | 일상 | all
+en | Good weather | [0 Today] the [1 weather] is good. | The [1 sky] [0 is blue]. | [0 It is not] [1 cold]. | I [0 open] the [1 window]. | The [1 wind] [0 feels good].
+ko | 좋은 날씨 | [0 오늘은] [1 날씨]가 좋아요. | [1 하늘]이 [0 파래요]. | [1 춥][0 지 않아요]. | 저는 [1 창문]을 [0 열어요]. | [1 바람]이 [0 시원해요].
+ja | いい天気 | [0 今日は][1 天気]がいいです。 | [1 空]が[0 青いです]。 | [1 寒く][0 ありません]。 | 私は[1 窓]を[0 開けます]。 | [1 風]が[0 気持ちいいです]。
+zh | 好天气 | [0 今天][1 天气]很好。 | [1 天空][0 很蓝]。 | [0 不][1 冷]。 | 我[0 打开][1 窗户]。 | [1 风]吹得[0 很舒服]。
+es | Buen tiempo | [0 Hoy] hace buen [1 tiempo]. | El [1 cielo] [0 está azul]. | [0 No hace] [1 frío]. | [0 Abro] la [1 ventana]. | El [1 viento] [0 es agradable].
+id | Cuaca yang Baik | [0 Hari ini] [1 cuacanya] baik. | [1 Langit] [0 berwarna biru]. | Udaranya [0 tidak] [1 dingin]. | Saya [0 membuka] [1 jendela]. | [1 Anginnya] [0 terasa nyaman].
+vi | Thời tiết đẹp | [0 Hôm nay] [1 thời tiết] đẹp. | [1 Bầu trời] [0 rất xanh]. | Trời [0 không] [1 lạnh]. | Mình [0 mở] [1 cửa sổ]. | [1 Gió] thổi [0 dễ chịu].
+
+@ n1-09 | 입문 | 연락 | all
+en | My phone | [0 This is] my [1 phone]. | [0 It is] [1 old]. | [0 But] it [1 works] well. | I [0 take] [1 pictures] with it. | I [0 call] my [1 friends] too.
+ko | 제 휴대폰 | [0 이것은] 제 [1 휴대폰]이에요. | [0 조금] [1 오래됐어요]. | [0 하지만] 잘 [1 돼요]. | 휴대폰으로 [1 사진]을 [0 찍어요]. | [1 친구]한테 [0 전화도 해요].
+ja | 私の携帯 | [0 これは]私の[1 携帯]です。 | [0 少し][1 古いです]。 | [0 でも]、ちゃんと[1 使えます]。 | 携帯で[1 写真]を[0 撮ります]。 | [1 友だち]に[0 電話もします]。
+zh | 我的手机 | [0 这是]我的[1 手机]。 | [0 它有点][1 旧]。 | [0 但是]很[1 好用]。 | 我用它[0 拍][1 照片]。 | 我也给[1 朋友][0 打电话]。
+es | Mi móvil | [0 Este es] mi [1 móvil]. | [0 Es] [1 viejo]. | [0 Pero] [1 funciona] bien. | Con él [0 hago] [1 fotos]. | También [0 llamo] a mis [1 amigos].
+id | Ponsel Saya | [0 Ini] [1 ponsel] saya. | Ponsel ini [0 sudah] [1 lama]. | [0 Tetapi] masih [1 berfungsi] dengan baik. | Saya [0 mengambil] [1 foto] dengan ponsel ini. | Saya juga [0 menelepon] [1 teman].
+vi | Điện thoại của mình | [0 Đây là] [1 điện thoại] của mình. | Nó [0 hơi] [1 cũ]. | [0 Nhưng] vẫn [1 dùng tốt]. | Mình [0 chụp] [1 ảnh] bằng điện thoại. | Mình cũng [0 gọi điện] cho [1 bạn bè].
+
+@ n1-10 | 입문 | 집 | all
+en | In my fridge | I [0 open] the [1 fridge]. | [0 There are] three [1 eggs]. | [0 There are] two [1 apples]. | [0 There is] one bottle of [1 water]. | [0 There is no] [1 milk].
+ko | 냉장고 안 | [1 냉장고]를 [0 열어요]. | [1 계란]이 세 개 [0 있어요]. | [1 사과]가 두 개 [0 있어요]. | [1 물]이 한 병 [0 있어요]. | [1 우유]는 [0 없어요].
+ja | 冷蔵庫の中 | [1 冷蔵庫]を[0 開けます]。 | [1 卵]が三つ[0 あります]。 | [1 りんご]が二つ[0 あります]。 | [1 水]が一本[0 あります]。 | [1 牛乳]は[0 ありません]。
+zh | 冰箱里 | 我[0 打开][1 冰箱]。 | [0 有]三个[1 鸡蛋]。 | [0 有]两个[1 苹果]。 | [0 有]一瓶[1 水]。 | [0 没有][1 牛奶]。
+es | En mi nevera | [0 Abro] la [1 nevera]. | [0 Hay] tres [1 huevos]. | [0 Hay] dos [1 manzanas]. | [0 Hay] una botella de [1 agua]. | [0 No hay] [1 leche].
+id | Di Dalam Kulkas | Saya [0 membuka] [1 kulkas]. | [0 Ada] tiga butir [1 telur]. | [0 Ada] dua buah [1 apel]. | [0 Ada] sebotol [1 air]. | [0 Tidak ada] [1 susu].
+vi | Trong tủ lạnh | Mình [0 mở] [1 tủ lạnh]. | [0 Có] ba quả [1 trứng]. | [0 Có] hai quả [1 táo]. | [0 Có] một chai [1 nước]. | [0 Không có] [1 sữa].

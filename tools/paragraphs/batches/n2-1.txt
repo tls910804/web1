@@ -1,0 +1,17 @@
+@ n2-01 | 초급 | 쇼핑 | all
+en | The store near my home | There is a small [1 convenience store] [0 near my home]. | I [0 stop by] almost every day [1 after work]. | I [0 usually buy] a [1 rice ball] and some milk. | After eight in the [1 evening], lunch boxes are sometimes [0 on sale]. | So [0 these days], I go a little [1 later].
+ko | 집 앞 편의점 | [0 집 앞에] 작은 [1 편의점]이 있어요. | 저는 [1 퇴근하고] 거의 매일 [0 들러요]. | [0 보통] [1 삼각김밥]하고 우유를 사요. | [1 저녁] 여덟 시가 넘으면 도시락을 [0 할인할 때도 있어요]. | 그래서 [0 요즘은] 조금 [1 늦게] 가요.
+ja | 家の近くのコンビニ | [0 家の近くに]小さな[1 コンビニ]があります。 | [1 仕事の帰りに]ほとんど毎日[0 寄ります]。 | [0 たいてい][1 おにぎり]と牛乳を買います。 | [1 夜]の八時を過ぎると、お弁当が[0 安くなる]こともあります。 | だから[0 最近は]、少し[1 遅く]行きます。
+zh | 家附近的便利店 | [0 我家附近]有一家小[1 便利店]。 | 我[1 下班后]几乎每天都会[0 顺便去一下]。 | 我[0 一般买][1 饭团]和牛奶。 | [1 晚上]八点以后，盒饭有时候会[0 打折]。 | 所以[0 最近]我去得[1 晚]一点。
+es | La tienda cerca de casa | [0 Cerca de mi casa] hay una pequeña [1 tienda abierta 24 horas]. | [0 Paso por allí] casi todos los días [1 después del trabajo]. | [0 Normalmente compro] una [1 bola de arroz] y leche. | A partir de las ocho de la [1 tarde], a veces la comida preparada está [0 de oferta]. | Por eso, [0 últimamente] voy un poco [1 más tarde].
+id | Minimarket Dekat Rumah | Ada sebuah [1 minimarket] kecil [0 di dekat rumah saya]. | Saya [0 mampir] hampir setiap hari [1 sepulang kerja]. | Saya [0 biasanya membeli] [1 nasi kepal] dan susu. | Setelah pukul delapan [1 malam], nasi kotak kadang-kadang [0 didiskon]. | Jadi, [0 akhir-akhir ini] saya pergi sedikit [1 lebih malam].
+vi | Cửa hàng gần nhà | [0 Gần nhà mình] có một [1 cửa hàng tiện lợi] nhỏ. | Hầu như ngày nào [1 tan làm] mình cũng [0 ghé qua]. | Mình [0 thường mua] [1 cơm nắm] và sữa. | Sau tám giờ [1 tối], cơm hộp đôi khi được [0 giảm giá]. | Vì vậy, [0 dạo này] mình đi [1 muộn] hơn một chút.
+
+@ n2-02 | 초급 | 일상 | all
+en | The park behind my house | There is a big [1 park] [0 behind my house]. | I [0 take a walk] there after [1 dinner]. | In [1 summer], [0 many families] sit on the grass. | In [1 winter], it is quiet [0 because it is cold]. | I like the park [0 best] in [1 autumn].
+ko | 집 뒤 공원 | [0 집 뒤에] 큰 [1 공원]이 있어요. | 저는 [1 저녁]을 먹고 거기서 [0 산책해요]. | [1 여름]에는 [0 많은 가족들이] 잔디밭에 앉아 있어요. | [1 겨울]에는 [0 추워서] 조용해요. | 저는 [1 가을]의 공원을 [0 제일 좋아해요].
+ja | 家の裏の公園 | [0 家の裏に]大きな[1 公園]があります。 | 私は[1 晩ごはん]のあと、そこを[0 散歩します]。 | [1 夏]は[0 たくさんの家族が]芝生に座っています。 | [1 冬]は[0 寒いので]静かです。 | 私は[1 秋]の公園が[0 いちばん好きです]。
+zh | 我家后面的公园 | [0 我家后面]有一个很大的[1 公园]。 | 吃完[1 晚饭]，我会去那里[0 散步]。 | [1 夏天]，[0 很多家庭]坐在草地上。 | [1 冬天][0 因为很冷]，所以很安静。 | 我[0 最喜欢][1 秋天]的公园。
+es | El parque detrás de casa | [0 Detrás de mi casa] hay un [1 parque] grande. | [0 Doy un paseo] por allí después de la [1 cena]. | En [1 verano], [0 muchas familias] se sientan en la hierba. | En [1 invierno] está tranquilo [0 porque hace frío]. | [0 Cuando más me gusta] el parque es en [1 otoño].
+id | Taman di Belakang Rumah | Ada sebuah [1 taman] besar [0 di belakang rumah saya]. | Saya [0 berjalan-jalan] di sana setelah [1 makan malam]. | Pada [1 musim panas], [0 banyak keluarga] duduk di rumput. | Pada [1 musim dingin], taman itu sepi [0 karena udaranya dingin]. | Saya [0 paling suka] taman itu pada [1 musim gugur].
+vi | Công viên sau nhà | [0 Sau nhà mình] có một [1 công viên] lớn. | Ăn [1 tối] xong, mình [0 đi dạo] ở đó. | [1 Mùa hè], [0 nhiều gia đình] ngồi trên bãi cỏ. | [1 Mùa đông], công viên yên tĩnh [0 vì trời lạnh]. | Mình [0 thích nhất] công viên vào [1 mùa thu].

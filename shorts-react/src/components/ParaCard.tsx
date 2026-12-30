@@ -24,6 +24,8 @@ interface Props {
   src: string[];
   /** 내 언어 글. 줄과 번호가 src와 짝이 맞아요 */
   tr: string[];
+  /** 발음 (영어는 발음기호, 한국어는 영문 표기). 줄이 src와 짝이 맞아요. 없으면 탭을 숨겨요 */
+  pron?: string[];
   done: boolean;
   onDone: () => void;
   onPrev?: () => void;
@@ -34,7 +36,7 @@ interface Props {
  * 문단 하나 (글 카드 + 듣기 바). 모든 언어의 모든 문단이 이 부품과 styles.css '문단 탭' 하나로 그려져요.
  * 언어·문단마다 다른 모양을 만들지 않아요. 다른 문단으로 바꿀 땐 key를 바꿔서 처음부터 새로 그려요.
  */
-export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext }: Props) {
+export function ParaCard({ para, src, tr, pron, done: wasDone, onDone, onPrev, onNext }: Props) {
   const { speak } = useUi();
   const { state } = useStore();
   const { findSaved, toggleSave } = useActions();
@@ -46,7 +48,8 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
   const cards = useMemo(() => src.slice(1).map((l, i) => lineCard(para, native, i, l, tr[i + 1])), [para, native, src, tr]);
   const [at, setAt] = useState(-1); // 고른 문장 (-1: 아직 안 고름)
   const [playing, setPlaying] = useState(false);
-  const [both, setBoth] = useState(false); // 해석 같이 보기
+  const [view, setView] = useState<'src' | 'tr' | 'pron'>('src'); // 원문만 · 해석 같이 · 발음기호
+  const rows = view !== 'src'; // 문장마다 줄을 나눠서 보기
   const [heard, setHeard] = useState<Set<number>>(() => new Set(wasDone ? lines.keys() : []));
   const run = useRef(0); // 이어 듣기를 멈추면 다음 문장으로 안 넘어가게
   const speed = useRef(state.speed);
@@ -160,22 +163,26 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
         </header>
 
         <div className="para-view" role="radiogroup" aria-label={tt('보기 방식')}>
-          <button role="radio" aria-checked={!both} className={both ? '' : 'on'} onClick={() => setBoth(false)}>{tt('원문만')}</button>
-          <button role="radio" aria-checked={both} className={both ? 'on' : ''} onClick={() => setBoth(true)}>{tt('해석 같이')}</button>
+          {([['src', '원문만'], ['tr', '해석 같이'], ['pron', '발음기호']] as const).map(([v, name]) => (v !== 'pron' || pron) && (
+            <button key={v} role="radio" aria-checked={view === v} className={view === v ? 'on' : ''} onClick={() => setView(v)}>{tt(name)}</button>
+          ))}
         </div>
 
-        <div className={`para-text${at >= 0 ? ' focus' : ''}${playing ? ' live' : ''}${both ? ' both' : ''}`}>
-          {lines.map((l, i) => (
-            <Fragment key={i}>
-              {i > 0 && !both && !NO_SPACE[lang] && ' '}
+        <div className={`para-text${at >= 0 ? ' focus' : ''}${playing ? ' live' : ''}${rows ? ' both' : ''}`}>
+          {lines.map((l, i) => {
+            const ko = (view === 'tr' || i === at) && <span className="ko" lang={trTag}>{isKey(i) ? <Marked line={linesTr[i]} /> : plain(linesTr[i])}</span>;
+            return <Fragment key={i}>
+              {i > 0 && !rows && !NO_SPACE[lang] && ' '}
               <span role="button" tabIndex={0} className={`s${i === at ? ' cur' : ''}`}
                 onClick={() => pick(i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(i); } }}>
-                <span className="en" lang={srcTag}>{isKey(i) && (i === at || both) ? <Marked line={l} /> : plain(l)}</span>
+                <span className="en" lang={srcTag}>{isKey(i) && (i === at || rows) ? <Marked line={l} /> : plain(l)}</span>
                 {findSaved('s', cards[i]) && <svg className="sv" viewBox="0 0 24 24" aria-label={tt('저장함')}><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z" /></svg>}
-                {both && <span className="ko" lang={trTag}>{isKey(i) ? <Marked line={linesTr[i]} /> : plain(linesTr[i])}</span>}
+                {view === 'pron' && pron && <span className="pron" lang={lang === 'en' ? 'en-fonipa' : `${lang}-Latn`}>{pron[i + 1]}</span>}
+                {rows && ko}
               </span>
-            </Fragment>
-          ))}
+              {!rows && ko}
+            </Fragment>;
+          })}
         </div>
 
         {!!m.k?.length && <section className="para-words">
@@ -186,14 +193,9 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
             ))}
           </ul>
         </section>}
-
-        <nav className="para-nav">
-          <Button kind="light" disabled={!onPrev} onClick={onPrev}>{tt('이전 문단')}</Button>
-          <Button kind="dark" disabled={!onNext} onClick={onNext}>{tt('다음 문단')}</Button>
-        </nav>
       </article>
 
-      {/* 듣기 바: 글 카드 아래 늘 같은 자리에 있어요. 문장을 고르면 그 문장 뜻이 나와요 */}
+      {/* 듣기 바: 글 카드 아래 늘 같은 자리에 있어요. 문장 뜻은 글 카드의 그 문장 바로 아래, 여기엔 낱말 뜻만 나와요 */}
       <div className="para-bar">
         <div className="pb-top">
           <span className="pb-n">{at >= 0 ? <><b>{at + 1}</b> / {n}</> : tt('{n}문장', { n })}</span>
@@ -202,14 +204,10 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
         </div>
         <div className="pb-text" aria-live="polite">
           {at < 0 ? <p className="pb-ko pb-dim">{tt('문장을 누르면 뜻이 나와요')}</p>
-            : both && isKey(at) ? <p key={at} className="pb-ko pb-key"><b lang={srcTag}>{mark(lines[at], 0)}</b><span lang={trTag}>{mark(linesTr[at], 0)}</span></p>
-            : <p key={at} className="pb-ko" lang={trTag}>{isKey(at) ? <Marked line={linesTr[at]} /> : plain(linesTr[at])}</p>}
+            : <ul key={at} className="pb-words" aria-label={tt('이 문장의 단어')}>
+                {(isKey(at) ? [0, 1, 2] : [1, 2]).filter((k) => mark(lines[at], k)).map((k) => <li key={k} lang={trTag}><b lang={srcTag}>{mark(lines[at], k)}</b>{mark(linesTr[at], k)}</li>)}
+              </ul>}
         </div>
-        {at >= 0 && (
-          <ul key={at} className="pb-words" aria-label={tt('이 문장의 단어')}>
-            {[1, 2].filter((k) => mark(lines[at], k)).map((k) => <li key={k} lang={trTag}><b lang={srcTag}>{mark(lines[at], k)}</b>{mark(linesTr[at], k)}</li>)}
-          </ul>
-        )}
         <div className="pb-row">
           <div className="pb-nav">
             <button aria-label={tt('이전 문장')} disabled={at <= 0} onClick={() => pick(at - 1)}><Icon name="back" /></button>
@@ -220,6 +218,10 @@ export function ParaCard({ para, src, tr, done: wasDone, onDone, onPrev, onNext 
           </div>
           <SpeedSeg play={(v) => { speed.current = v; }} /> {/* 속도만 바꾸고 바로 읽지는 않아요 */}
         </div>
+        <nav className="para-nav">
+          <Button kind="light" disabled={!onPrev} onClick={onPrev}>{tt('이전 문단')}</Button>
+          <Button kind="dark" disabled={!onNext} onClick={onNext}>{tt('다음 문단')}</Button>
+        </nav>
       </div>
     </div>
   );

@@ -1,11 +1,11 @@
 // 문단을 보여 줄 순서와 챕터. 화면과 상관없는 순수 함수만 둬요 (검사: paraOrder.test.ts)
 
-/** o: 언어별 차례 (LANGS 순서, 0이 맨 처음. 입문→고급, 쉬운 것부터. tools/paragraphs/build.py course) · k: 표현을 파랗게 보여 줄 문장 번호 (tools/paragraphs/keep.txt) · place: 이야기가 벌어지는 나라의 언어 코드 또는 'all' */
+/** o: 언어별 차례 (LANGS 순서, 0이 맨 처음. 입문→심화, 쉬운 것부터. tools/paragraphs/build.py course) · k: 표현을 파랗게 보여 줄 문장 번호 (tools/paragraphs/keep.txt) · place: 이야기가 벌어지는 나라의 언어 코드 또는 'all' */
 export interface ParaMeta { id: string; level: string; cat: string; place: string; k?: number[]; o: number[] }
 export interface ParaRef { lang: string; m: ParaMeta }
 
 const LANGS = ['en', 'ko', 'ja', 'zh', 'es', 'id', 'vi']; // tools/paragraphs/build.py의 LANGS와 같은 순서
-const LEVELS = ['입문', '초급', '중급', '고급'];
+const LEVELS = ['입문', '초급', '중급', '고급', '심화'];
 const SIZE = 10; // 한 챕터의 문단 수
 
 /** 언어까지 붙인 문단 이름. 음성 파일·저장한 카드·들은 기록이 같이 써요. 맨 처음 만든 영어 토요일 문단만 언어 없이 */

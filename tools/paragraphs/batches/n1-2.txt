@@ -1,0 +1,89 @@
+@ n1-11 | 입문 | 일상 | all
+en | My street | [0 This is] my [1 street]. | [0 There is] a [1 bakery] here. | [0 Next to it], there is a [1 bank]. | The [1 park] [0 is over there]. | My [1 street] [0 is quiet].
+ko | 우리 동네 길 | [0 여기는] 우리 동네 [1 길]이에요. | 여기에 [1 빵집]이 [0 있어요]. | [0 그 옆에] [1 은행]이 있어요. | [1 공원]은 [0 저기에 있어요]. | 이 [1 길]은 [0 조용해요].
+ja | うちの前の通り | [0 ここは]うちの前の[1 通り]です。 | ここに[1 パン屋]が[0 あります]。 | [0 その隣に][1 銀行]があります。 | [1 公園]は[0 あそこにあります]。 | この[1 通り]は[0 静かです]。
+zh | 我家门前的街 | [0 这是]我家门前的[1 街]。 | 这里[0 有]一家[1 面包店]。 | [0 旁边]是[1 银行]。 | [1 公园][0 在那边]。 | 这条[1 街][0 很安静]。
+es | Mi calle | [0 Esta es] mi [1 calle]. | Aquí [0 hay] una [1 panadería]. | [0 Al lado] hay un [1 banco]. | El [1 parque] [0 está allí]. | Mi [1 calle] [0 es tranquila].
+id | Jalan di Depan Rumah | [0 Ini] [1 jalan] di depan rumah saya. | Di sini [0 ada] [1 toko roti]. | [0 Di sebelahnya] ada [1 bank]. | [1 Taman] [0 ada di sana]. | [1 Jalan] ini [0 tenang].
+vi | Con phố của mình | [0 Đây là] con [1 phố] nhà mình. | Ở đây [0 có] một [1 tiệm bánh]. | [0 Bên cạnh] là [1 ngân hàng]. | [1 Công viên] [0 ở đằng kia]. | Con [1 phố] này [0 yên tĩnh].
+
+@ n1-12 | 입문 | 회사 | all
+en | On my desk | [0 This is] my [1 desk]. | [0 There is] a [1 computer] on it. | The [1 cup] [0 is white]. | The [1 pens] [0 are here]. | [0 I work] at this [1 desk].
+ko | 책상 위 | [0 이것은] 제 [1 책상]이에요. | 위에 [1 컴퓨터]가 [0 있어요]. | [1 컵]은 [0 하얀색이에요]. | [1 펜]은 [0 여기에 있어요]. | 저는 이 [1 책상]에서 [0 일해요].
+ja | 机の上 | [0 これは]私の[1 机]です。 | 上に[1 パソコン]が[0 あります]。 | [1 カップ]は[0 白いです]。 | [1 ペン]は[0 ここにあります]。 | 私はこの[1 机]で[0 仕事をします]。
+zh | 桌子上 | [0 这是]我的[1 桌子]。 | 上面[0 有]一台[1 电脑]。 | [1 杯子][0 是白色的]。 | [1 笔][0 在这里]。 | 我在这张[1 桌子]旁[0 工作]。
+es | En mi mesa | [0 Esta es] mi [1 mesa]. | Encima [0 hay] un [1 ordenador]. | La [1 taza] [0 es blanca]. | Los [1 bolígrafos] [0 están aquí]. | [0 Trabajo] en esta [1 mesa].
+id | Di Atas Meja | [0 Ini] [1 meja] saya. | Di atasnya [0 ada] [1 komputer]. | [1 Cangkirnya] [0 putih]. | [1 Pulpennya] [0 ada di sini]. | [0 Saya bekerja] di [1 meja] ini.
+vi | Trên bàn của mình | [0 Đây là] [1 bàn] của mình. | Trên bàn [0 có] một cái [1 máy tính]. | Cái [1 cốc] [0 màu trắng]. | [1 Bút] [0 ở đây]. | [0 Mình làm việc] ở cái [1 bàn] này.
+
+@ n1-13 | 입문 | 카페·식당 | all
+en | Coffee and tea | [0 In the morning], I drink [1 coffee]. | My [1 coffee] [0 is hot]. | [0 In the evening], I drink [1 tea]. | I [0 don't put] [1 sugar] in it. | [0 I like] [1 both].
+ko | 커피와 차 | [0 아침에는] [1 커피]를 마셔요. | [1 커피]는 [0 뜨거워요]. | [0 저녁에는] [1 차]를 마셔요. | [1 설탕]은 [0 안 넣어요]. | 저는 [1 둘 다] [0 좋아해요].
+ja | コーヒーとお茶 | [0 朝は][1 コーヒー]を飲みます。 | [1 コーヒー]は[0 熱いです]。 | [0 夜は][1 お茶]を飲みます。 | [1 砂糖]は[0 入れません]。 | 私は[1 両方][0 好きです]。
+zh | 咖啡和茶 | [0 早上]我喝[1 咖啡]。 | [1 咖啡][0 很热]。 | [0 晚上]我喝[1 茶]。 | 我[0 不放][1 糖]。 | [1 两种]我都[0 喜欢]。
+es | Café y té | [0 Por la mañana] bebo [1 café]. | El [1 café] [0 está caliente]. | [0 Por la noche] bebo [1 té]. | [0 No le pongo] [1 azúcar]. | [0 Me gustan] [1 los dos].
+id | Kopi dan Teh | [0 Pada pagi hari], saya minum [1 kopi]. | [1 Kopinya] [0 panas]. | [0 Pada malam hari], saya minum [1 teh]. | Saya [0 tidak memakai] [1 gula]. | [0 Saya suka] [1 keduanya].
+vi | Cà phê và trà | [0 Buổi sáng], mình uống [1 cà phê]. | [1 Cà phê] [0 nóng]. | [0 Buổi tối], mình uống [1 trà]. | Mình [0 không cho] [1 đường]. | [0 Mình thích] [1 cả hai].
+
+@ n1-14 | 입문 | 일상 | all
+en | My friend Hana | Hana [0 is my] [1 friend]. | She [0 is from] [1 Japan]. | She [0 speaks] [1 Korean] well. | We [0 meet] [1 on Saturdays]. | We [0 go to] a [1 café].
+ko | 제 친구 하나 | 하나는 제 [1 친구][0 예요]. | 하나는 [1 일본] [0 사람이에요]. | [1 한국어]를 [0 잘해요]. | 우리는 [1 토요일에] [0 만나요]. | 우리는 [1 카페]에 [0 가요].
+ja | 友だちのハナ | ハナは私の[1 友だち][0 です]。 | ハナは[1 日本][0 人です]。 | [1 韓国語]を[0 上手に話します]。 | 私たちは[1 土曜日に][0 会います]。 | 私たちは[1 カフェ]に[0 行きます]。
+zh | 我的朋友花奈 | 花奈[0 是我的][1 朋友]。 | 她[0 是][1 日本]人。 | 她[1 韩语][0 说得很好]。 | 我们[1 星期六][0 见面]。 | 我们[0 去][1 咖啡馆]。
+es | Mi amiga Hana | Hana [0 es mi] [1 amiga]. | [0 Es de] [1 Japón]. | [0 Habla] bien [1 coreano]. | [0 Quedamos] [1 los sábados]. | [0 Vamos a] una [1 cafetería].
+id | Teman Saya Hana | Hana [0 adalah] [1 teman] saya. | Dia [0 berasal dari] [1 Jepang]. | Dia [0 pandai berbicara] [1 bahasa Korea]. | Kami [0 bertemu] [1 pada hari Sabtu]. | Kami [0 pergi ke] [1 kafe].
+vi | Bạn mình, Hana | Hana [0 là] [1 bạn] của mình. | Bạn ấy [0 là người] [1 Nhật]. | Bạn ấy [0 nói] [1 tiếng Hàn] giỏi. | Chúng mình [0 gặp nhau] [1 vào thứ Bảy]. | Chúng mình [0 đi] [1 cà phê].
+
+@ n1-15 | 입문 | 회사 | all
+en | Monday to Friday | I [0 work from] [1 Monday] to Friday. | [0 I start] at [1 nine]. | [0 I finish] at [1 six]. | [1 Wednesday] [0 is busy]. | [1 Friday] [0 is fun].
+ko | 월요일부터 금요일까지 | 저는 [1 월요일][0 부터] 금요일까지 일해요. | [1 아홉 시]에 [0 시작해요]. | [1 여섯 시]에 [0 끝나요]. | [1 수요일]은 [0 바빠요]. | [1 금요일]은 [0 즐거워요].
+ja | 月曜日から金曜日まで | 私は[1 月曜日][0 から]金曜日まで働きます。 | [1 九時]に[0 始まります]。 | [1 六時]に[0 終わります]。 | [1 水曜日]は[0 忙しいです]。 | [1 金曜日]は[0 楽しいです]。
+zh | 从星期一到星期五 | 我[0 从][1 星期一]工作到星期五。 | [1 九点][0 开始]。 | [1 六点][0 结束]。 | [1 星期三][0 很忙]。 | [1 星期五][0 很开心]。
+es | De lunes a viernes | [0 Trabajo de] [1 lunes] a viernes. | [0 Empiezo] a las [1 nueve]. | [0 Termino] a las [1 seis]. | El [1 miércoles] [0 hay mucho trabajo]. | El [1 viernes] [0 es divertido].
+id | Senin sampai Jumat | Saya [0 bekerja dari] [1 Senin] sampai Jumat. | [0 Saya mulai] pukul [1 sembilan]. | [0 Saya selesai] pukul [1 enam]. | [1 Hari Rabu] [0 sibuk]. | [1 Hari Jumat] [0 menyenangkan].
+vi | Từ thứ Hai đến thứ Sáu | Mình [0 làm việc từ] [1 thứ Hai] đến thứ Sáu. | [0 Mình bắt đầu] lúc [1 chín giờ]. | [0 Mình xong việc] lúc [1 sáu giờ]. | [1 Thứ Tư] [0 rất bận]. | [1 Thứ Sáu] [0 rất vui].
+
+@ n1-16 | 입문 | 쇼핑 | all
+en | At the bakery | I [0 go to] the [1 bakery]. | The [1 bread] [0 is warm]. | [0 This one] is three [1 dollars]. | [0 I buy] two [1 pieces]. | It [0 smells] [1 good].
+ko | 빵집에서 | 저는 [1 빵집]에 [0 가요]. | [1 빵]이 [0 따뜻해요]. | [0 이것은] 삼 [1 달러]예요. | 두 [1 개]를 [0 사요]. | [1 좋은] [0 냄새가 나요].
+ja | パン屋で | 私は[1 パン屋]に[0 行きます]。 | [1 パン]が[0 温かいです]。 | [0 これは]三[1 ドル]です。 | 二[1 つ][0 買います]。 | [1 いい][0 においがします]。
+zh | 在面包店 | 我[0 去][1 面包店]。 | [1 面包]是[0 热的]。 | [0 这个]三[1 美元]。 | [0 我买]两[1 个]。 | [0 闻起来]很[1 香]。
+es | En la panadería | [0 Voy a] la [1 panadería]. | El [1 pan] [0 está caliente]. | [0 Este] cuesta tres [1 dólares]. | [0 Compro] dos [1 piezas]. | [0 Huele] [1 bien].
+id | Di Toko Roti | Saya [0 pergi ke] [1 toko roti]. | [1 Rotinya] [0 hangat]. | [0 Yang ini] tiga [1 dolar]. | [0 Saya membeli] dua [1 buah]. | [0 Baunya] [1 harum].
+vi | Ở tiệm bánh | Mình [0 đi đến] [1 tiệm bánh]. | [1 Bánh mì] [0 còn ấm]. | [0 Cái này] giá ba [1 đô la]. | [0 Mình mua] hai [1 cái]. | [0 Mùi] rất [1 thơm].
+
+@ n1-17 | 입문 | 여행 | all
+en | The number seven bus | I [0 take] the [1 bus] every day. | [0 It is] bus [1 number seven]. | It [0 comes] at [1 eight]. | I [0 sit] by the [1 window]. | I [0 get off] at the [1 station].
+ko | 칠 번 버스 | 저는 매일 [1 버스]를 [0 타요]. | [1 칠 번] 버스[0 예요]. | 버스는 [1 여덟 시]에 [0 와요]. | 저는 [1 창문] 옆에 [0 앉아요]. | [1 역]에서 [0 내려요].
+ja | 七番のバス | 私は毎日[1 バス]に[0 乗ります]。 | [1 七番]のバス[0 です]。 | バスは[1 八時]に[0 来ます]。 | 私は[1 窓]のそばに[0 座ります]。 | [1 駅]で[0 降ります]。
+zh | 七路公交车 | 我每天[0 坐][1 公交车]。 | [0 是][1 七路]车。 | 车[1 八点][0 来]。 | 我[0 坐在][1 窗户]旁边。 | 我在[1 车站][0 下车]。
+es | El autobús número siete | [0 Tomo] el [1 autobús] todos los días. | [0 Es] el [1 número siete]. | [0 Llega] a las [1 ocho]. | [0 Me siento] junto a la [1 ventana]. | [0 Me bajo] en la [1 estación].
+id | Bus Nomor Tujuh | Saya [0 naik] [1 bus] setiap hari. | [0 Itu] bus [1 nomor tujuh]. | Busnya [0 datang] pukul [1 delapan]. | Saya [0 duduk] di dekat [1 jendela]. | Saya [0 turun] di [1 stasiun].
+vi | Xe buýt số bảy | Ngày nào mình cũng [0 đi] [1 xe buýt]. | [0 Đó là] xe [1 số bảy]. | Xe [0 đến] lúc [1 tám giờ]. | Mình [0 ngồi] cạnh [1 cửa sổ]. | Mình [0 xuống xe] ở [1 nhà ga].
+
+@ n1-18 | 입문 | 쇼핑 | all
+en | New shoes | [0 These are] my new [1 shoes]. | [0 They are] [1 red]. | They [0 are not] [1 expensive]. | They [0 are very] [1 comfortable]. | I [0 wear] them [1 today].
+ko | 새 신발 | [0 이것은] 제 새 [1 신발]이에요. | 신발은 [1 빨간색][0 이에요]. | [1 비싸][0 지 않아요]. | [0 아주] [1 편해요]. | [1 오늘] 이 신발을 [0 신어요].
+ja | 新しい靴 | [0 これは]私の新しい[1 靴]です。 | [1 赤い][0 です]。 | [1 高く][0 ありません]。 | [0 とても][1 楽です]。 | [1 今日]、この靴を[0 はきます]。
+zh | 新鞋子 | [0 这是]我的新[1 鞋子]。 | [0 它是][1 红色]的。 | [0 不][1 贵]。 | [0 非常][1 舒服]。 | 我[1 今天][0 穿]这双鞋。
+es | Zapatos nuevos | [0 Estos son] mis [1 zapatos] nuevos. | [0 Son] [1 rojos]. | [0 No son] [1 caros]. | [0 Son muy] [1 cómodos]. | [0 Me los pongo] [1 hoy].
+id | Sepatu Baru | [0 Ini] [1 sepatu] baru saya. | [0 Warnanya] [1 merah]. | Harganya [0 tidak] [1 mahal]. | Sepatu ini [0 sangat] [1 nyaman]. | Saya [0 memakainya] [1 hari ini].
+vi | Đôi giày mới | [0 Đây là] đôi [1 giày] mới của mình. | [0 Nó màu] [1 đỏ]. | Nó [0 không] [1 đắt]. | Nó [0 rất] [1 thoải mái]. | [1 Hôm nay] mình [0 đi] đôi giày này.
+
+@ n1-19 | 입문 | 카페·식당 | all
+en | Lunch time | [0 It is] [1 twelve o'clock]. | I [0 am] [1 hungry]. | I [0 go to] a small [1 restaurant]. | [0 I order] [1 noodles]. | The [1 soup] [0 is delicious].
+ko | 점심시간 | 지금은 [1 열두 시][0 예요]. | 저는 [1 배가] [0 고파요]. | 작은 [1 식당]에 [0 가요]. | [1 국수]를 [0 시켜요]. | [1 국물]이 [0 맛있어요].
+ja | お昼の時間 | 今、[1 十二時][0 です]。 | 私は[1 おなかが][0 すいています]。 | 小さな[1 食堂]に[0 行きます]。 | [1 麺]を[0 注文します]。 | [1 スープ]が[0 おいしいです]。
+zh | 午饭时间 | 现在[0 是][1 十二点]。 | 我[1 饿][0 了]。 | 我[0 去]一家小[1 饭馆]。 | [0 我点][1 面条]。 | [1 汤][0 很好喝]。
+es | La hora de comer | [0 Son] las [1 doce]. | [0 Tengo] [1 hambre]. | [0 Voy a] un [1 restaurante] pequeño. | [0 Pido] [1 fideos]. | La [1 sopa] [0 está deliciosa].
+id | Waktu Makan Siang | [0 Sekarang] pukul [1 dua belas]. | Saya [0 merasa] [1 lapar]. | Saya [0 pergi ke] [1 rumah makan] kecil. | [0 Saya memesan] [1 mi]. | [1 Kuahnya] [0 enak].
+vi | Giờ ăn trưa | [0 Bây giờ là] [1 mười hai giờ]. | Mình [0 thấy] [1 đói]. | Mình [0 đi đến] một [1 quán ăn] nhỏ. | [0 Mình gọi] [1 mì]. | [1 Nước dùng] [0 rất ngon].
+
+@ n1-20 | 입문 | 쇼핑 | all
+en | Fruit at the market | [0 I am at] the [1 market]. | The [1 strawberries] [0 are red]. | The [1 bananas] [0 are cheap]. | [0 I want] some [1 oranges]. | I [0 pay] with [1 cash].
+ko | 시장의 과일 | 저는 지금 [1 시장]에 [0 있어요]. | [1 딸기]가 [0 빨개요]. | [1 바나나]가 [0 싸요]. | 저는 [1 오렌지]를 [0 사고 싶어요]. | [1 현금]으로 [0 계산해요].
+ja | 市場の果物 | 私は今、[1 市場]に[0 います]。 | [1 いちご]が[0 赤いです]。 | [1 バナナ]が[0 安いです]。 | 私は[1 オレンジ]が[0 ほしいです]。 | [1 現金]で[0 払います]。
+zh | 市场上的水果 | [0 我在][1 市场]。 | [1 草莓][0 很红]。 | [1 香蕉][0 很便宜]。 | [0 我想买][1 橙子]。 | 我用[1 现金][0 付钱]。
+es | Fruta en el mercado | [0 Estoy en] el [1 mercado]. | Las [1 fresas] [0 son rojas]. | Los [1 plátanos] [0 son baratos]. | [0 Quiero] unas [1 naranjas]. | [0 Pago] en [1 efectivo].
+id | Buah di Pasar | [0 Saya ada di] [1 pasar]. | [1 Stroberinya] [0 merah]. | [1 Pisangnya] [0 murah]. | [0 Saya mau] beli [1 jeruk]. | Saya [0 membayar] dengan [1 uang tunai].
+vi | Trái cây ở chợ | [0 Mình đang ở] [1 chợ]. | [1 Dâu tây] [0 rất đỏ]. | [1 Chuối] [0 rất rẻ]. | [0 Mình muốn mua] [1 cam]. | Mình [0 trả] bằng [1 tiền mặt].
