@@ -25,6 +25,7 @@ import { AskTip, Dots, FixCard, FixWait, Foot, Hear, MicWarn, Rise, Send, useMic
 
 // 그룹방: 모르는 사람들과 배우는 말로 얘기하는 방 (언어마다 따로). 들어가면 서버가 빈자리 있는 방을 무작위로 골라 줘요
 const ME_KEY = 'room-me';
+const SEATS = 6; // 방 하나에 들어오는 사람 수 (서버의 ROOM.seats와 같아요)
 const SEEN_KEY = 'room-seen'; // 처음 안내를 닫았는지
 const NAMES = ['Sunny', 'Mango', 'Cloud', 'Pebble', 'Coco', 'Maple', 'Pixel', 'Olive', 'Comet', 'Peach', 'Waffle', 'Breeze', 'Kiwi', 'Panda', 'Mocha', 'Star'];
 const anyName = () => NAMES[Math.floor(Math.random() * NAMES.length)];
@@ -377,10 +378,10 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
   const typing = () => document.activeElement === input.current;
   const hold = { onMouseDown: (e: MouseEvent) => { if (typing() && (e.target as Element).closest('button')) e.preventDefault(); }, onClickCapture: () => { if (typing()) input.current?.blur(); } };
   const first = useRef(true); // 처음 들어올 때는 바로 맨 아래로 (부드럽게 내리면 중간에 멈출 때가 있어요)
-  useEffect(() => { if (!box.current || hi || !r.msgs.length && !draft) return; // 첫 안내를 읽는 동안에는 안내가 위로 밀리지 않게 둬요
+  useEffect(() => { if (!box.current || !r.msgs.length && !draft) return;
     const b = box.current, down = () => b.scrollTo({ top: b.scrollHeight, behavior: 'auto' });
     if (first.current) { down(); setTimeout(down, 400); } else b.scrollTo({ top: b.scrollHeight, behavior: 'smooth' }); // 사람 줄이 뒤늦게 생기면 높이가 바뀌어서 한 번 더
-    first.current = false; }, [r.msgs.length, draft, hi]);
+    first.current = false; end.current = true; }, [r.msgs.length, draft]);
 
   // AI에게 줄 방 상황 (첨삭·추천). 남이 한 말은 'ai', 내 말은 'me'
   const scene = { title: `A group chat with strangers. Today's question: ${r.question}`.slice(0, 80), who: 'the others', role: 'group chat friends', level: 'beginner', mission: ['small talk'], learn };
@@ -452,6 +453,16 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
   const showPerson = (p: Person) => (p.id === r.me ? editMe() : openSheet(<Profile p={p} pic={r.pics[p.id]} onAsk={dm || p.gone ? undefined : () => askDm(p)} onReport={() => report(p)} onBlock={() => block(p)} />));
   const other = dm ? r.people.find((p) => p.id !== r.me) : undefined;
 
+  const empty = !dm && r.at === 'on' && !r.msgs.length && !draft; // 아직 아무도 말을 안 했어요: 오늘의 질문을 크게 보여 줘요
+  const sorted = [...here].sort((a, b) => Number(b.id === r.me) - Number(a.id === r.me) || Number(b.on) - Number(a.on));
+  const showAll = () => openSheet(<div className="ct rm-sheet"><SheetHead title={tt('방에 있는 사람')} /><ItemGroup>{sorted.map((p) => (
+    <Row key={p.id} face={<Face name={p.name} pic={r.pics[p.id]} c={p.id} />} title={p.name} sub={p.id === r.me ? tt('프로필 꾸미기') : p.on ? tt('접속 중') : tt('지금은 없어요')} onClick={() => showPerson(p)} />
+  ))}</ItemGroup></div>);
+  const more = () => openSheet(<div className="ct rm-sheet"><SheetHead title={tt('더 보기')} /><ItemGroup>
+    <Row face={<Icon name="chat" />} title={tt('대화 목록')} onClick={() => { closeLayer(); onList(); }} />
+    {r.at === 'on' && <Row face={<Icon name="close" />} title={tt('나가기')} onClick={leave} />}
+  </ItemGroup></div>);
+
   const list = <Button variant="outline" onClick={onList}><Icon name="chat" />{tt('대화 목록')}</Button>;
 
   return (
@@ -462,38 +473,30 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
         <p><b>{dm.name}</b><small role="status">{r.at === 'on' ? `${other?.gone ? tt('대화방을 나갔어요') : other?.on ? tt('접속 중') : tt('지금은 없어요')} · ${left(r.until)}` : r.at === 'wait' ? tt('연결하는 중…') : ''}</small></p>
         <Button variant="ghost" onClick={leaveDm}>{tt('나가기')}</Button>
       </header> : (r.at === 'on' || (r.at === 'wait' && r.question)) && <header className="rm-top">
-        <small role="status"><b>{tt('오늘의 질문')}</b> · {r.at === 'on' ? `${tt('{n}명', { n: here.length })}` : tt('연결하는 중…')}</small>
-        <h1 lang={tag}>{r.question}</h1>
-        <div className="rm-acts">
-          <Button variant="secondary" onClick={onList}><Icon name="chat" />{tt('대화 목록')}{loadDms().length > 0 && <i className="dot" />}</Button>
-          <Button variant="secondary" disabled={moving || r.at !== 'on'} onClick={move}><Icon name="swap" />{tt('다른 방')}</Button>
-          <Button variant="secondary" disabled={r.at !== 'on'} onClick={leave}><Icon name="close" />{tt('나가기')}</Button>
-        </div>
-      </header>}
-      {r.at === 'on' && !dm && <div className="rm-who" role="group" aria-label={tt('방에 있는 사람')}>
-        {[...here].sort((a, b) => Number(b.id === r.me) - Number(a.id === r.me) || Number(b.on) - Number(a.on)).map((p) => (
-          <button key={p.id} className={p.on ? 'on' : ''} aria-label={p.id === r.me ? tt('프로필 꾸미기') : `${p.name} · ${p.on ? tt('접속 중') : tt('지금은 없어요')}`} onClick={() => showPerson(p)}>
-            <span><Face name={p.name} pic={r.pics[p.id]} c={p.id} /></span>
-            <small>{p.id === r.me ? tt('나') : p.name}</small>
+        <div className="rm-bar">
+          <button className="rm-who" disabled={r.at !== 'on'} aria-haspopup="dialog" onClick={showAll}>
+            {r.at === 'on' && <span>{sorted.slice(0, 3).map((p) => <i key={p.id} className={p.on ? 'on' : ''}><Face name={p.name} pic={r.pics[p.id]} c={p.id} /></i>)}</span>}
+            <small role="status">{r.at !== 'on' ? tt('연결하는 중…') : here.length < 2 ? tt('지금은 혼자 있어요') : tt('{n}명', { n: here.length })}</small>
           </button>
-        ))}
-      </div>}
+          <Button variant="outline" className="tw:rounded-full tw:shadow-none" disabled={moving || r.at !== 'on'} onClick={move}><Icon name="swap" />{tt('다른 방')}</Button>
+          <Button variant="outline" size="icon" className="tw:size-11 tw:rounded-full tw:shadow-none" aria-label={tt('더 보기')} aria-haspopup="dialog" onClick={more}><Icon name="more" />{loadDms().length > 0 && <i className="dot" />}</Button>
+        </div>
+        {!empty && <div className="rm-pin"><small>{tt('오늘의 질문')}</small><h1 lang={tag}>{r.question}</h1></div>}
+      </header>}
       <div className="ct-body" ref={box} aria-live="polite" {...hold} onScroll={(e) => { const b = e.currentTarget; end.current = b.scrollHeight - b.scrollTop - b.clientHeight < 40; }}>
-        {hi && (
-          <div className="ct-card rm-hi">
-            <div className="rm-hi-top"><Face name={me.name} pic={me.pic} c={r.me} /><b>{tt('{n}(으)로 들어왔어요', { n: me.name })}</b></div>
-            <ul>
-              <li><i><Icon name="globe" /></i>{tt('{l}로만 보내요. 내 언어로 쓰면 {l}로 바꿔 드려요', { l })}</li>
-              <li><i><Icon name="shield" /></i>{tt('전화번호, 주소, 다른 앱 아이디는 남기지 마세요')}</li>
-              <li><i><Icon name="clock" /></i>{tt('방은 닫히지 않아요. 다른 방으로는 하루 한 번 무료로 옮겨요')}</li>
-            </ul>
-            <div className="rm-two"><Button variant="outline" onClick={editMe}>{tt('프로필 꾸미기')}</Button><Button onClick={read}>{tt('알겠어요')}</Button></div>
+        {r.at === 'on' && dm && !r.msgs.length && !draft && <Note title={tt('{n}님과 둘만의 대화방이에요. 먼저 인사해 보세요', { n: dm.name })} />}
+        {empty && <>
+          <div className="rm-ask">
+            <small>{tt('오늘의 질문')}</small>
+            <h1 lang={tag}>{r.question}</h1>
+            <p>{tt('먼저 답하면 다음 사람이 이어서 말해요')}</p>
+            {aiOn ? <Button disabled={!!sug} onClick={suggest}><Icon name="spark" />{tt('답할 말 추천받기')}</Button> : <Button onClick={() => input.current?.focus()}><Icon name="pencil" />{tt('답 쓰기')}</Button>}
           </div>
-        )}
-        {r.at === 'on' && !hi && !r.msgs.length && !draft && (dm ? <Note title={tt('{n}님과 둘만의 대화방이에요. 먼저 인사해 보세요', { n: dm.name })} />
-          : <Note title={here.length < 2 ? tt('지금은 혼자 있어요') : tt('아직 아무 말도 없어요. 오늘의 질문에 먼저 답해 보세요')} text={here.length < 2 ? tt('오늘의 질문에 답을 남겨 두면 나중에 들어온 사람이 볼 수 있어요') : undefined}>
-            <Button onClick={() => input.current?.focus()}><Icon name="pencil" />{tt('답 쓰기')}</Button>
-          </Note>)}
+          <div className="rm-seats">
+            <div aria-hidden="true">{sorted.map((p) => <Face key={p.id} name={p.name} pic={r.pics[p.id]} c={p.id} />)}{Array.from({ length: Math.max(0, SEATS - here.length) }, (_, i) => <i key={i} className="none" />)}</div>
+            <p>{here.length < SEATS && <span>{tt('{n}자리가 비어 있어요', { n: SEATS - here.length })}</span>}<button onClick={editMe}>{tt('프로필 꾸미기')}</button></p>
+          </div>
+        </>}
         {r.at === 'wait' && !r.msgs.length && (slow
           ? <Note icon="offline" title={tt('연결이 안 되고 있어요')} text={tt('인터넷을 확인해 주세요. 연결되면 저절로 이어져요')}><Button onClick={onMoved}><Icon name="repeat" />{tt('다시 시도')}</Button>{!dm && list}</Note>
           : <div className="tw:m-auto tw:text-center tw:text-muted-foreground" role="status"><Dots /><p>{tt('연결하는 중…')}</p></div>)}
@@ -556,7 +559,8 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
           ))}
         </div>
       </Rise>
-      {aiOn && (r.at === 'on' || r.at === 'wait') && <AskTip on={!!sug} disabled={r.at !== 'on'} onAsk={suggest} />}
+      {hi && !sug && <div className="rm-note"><Icon name="shield" /><p><span>{tt('내 언어로 써도 {l}로 바꿔 드려요', { l })}</span><span>{tt('전화번호, 주소, 다른 앱 아이디는 남기지 마세요')}</span></p><button onClick={read}>{tt('알겠어요')}</button></div>}
+      {aiOn && !empty && (r.at === 'on' || r.at === 'wait') && <AskTip on={!!sug} disabled={r.at !== 'on'} onAsk={suggest} />}
       {(r.at === 'on' || r.at === 'wait') && <Foot value={text} onChange={setText} onSend={() => write(text)} placeholder={tt('{l}로 써 보세요', { l })} lang={tag} mic={mic} max={200} busy={r.at !== 'on'} inputRef={input} />}
     </section>
   );
