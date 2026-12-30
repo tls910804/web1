@@ -38,7 +38,7 @@ for (const l of langs) {
   const c = chapters(index, l);
   assert.equal(new Set(c.flatMap((x) => x.list.map((p) => p.id))).size, index.length, l);
   assert.ok(c.every((x) => x.list.length >= 5), l);
-  assert.equal(c[0].list[0].id, 'start-01', l);
+  assert.equal(c[0].list[0].id, 'n1-01', l);
 }
 const nums = (s: string) => [...s.matchAll(/\[(\d) /g)].map((x) => x[1]).sort().join();
 const en = read('en') as Record<string, string[]>;
@@ -50,7 +50,7 @@ console.log('ok paraOrder');
 
 // 문장 → 저장할 카드: 표현 자리, 문장부호는 옆 낱말에, 뜻은 내 언어로
 {
-  const ref = (lang: string) => ({ lang, m: index.find((x) => x.id === 'saturday')! });
+  const ref = (lang: string) => ({ lang, m: m('saturday', '초급', 0) });
   const en1 = lineCard(ref('en'), 'vi', 0, '[0 Every Saturday], I go to a [1 café].', '[0 Thứ Bảy nào] mình cũng đến [1 quán].');
   assert.equal(en1.id, 'para-saturday-0');
   assert.deepEqual([en1.words, en1.key], [['Every', 'Saturday,', 'I', 'go', 'to', 'a', 'café.'], [0, 1]]);

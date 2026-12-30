@@ -45,7 +45,7 @@ export const startOf = (chs: { level: string }[], rung = -1) => (rung < 0 || !ch
 /** 그 칸에 들어가는 챕터의 문장·문단들 */
 function partAt<T>(chs: { level: string; list: T[] }[], rung: number): T[] {
   const from = chapterAt(chs, rung), end = rung < TOP ? chapterAt(chs, rung + 1) : chs.length;
-  return chs.slice(from, Math.max(from + 1, end)).flatMap((c) => c.list);
+  return chs.slice(from, Math.max(from + 1, end)).filter((c) => c.level === levelAt(rung)).flatMap((c) => c.list); // 문단에만 있는 심화는 안 내요
 }
 
 /** 테스트를 이미 권했거나 권하지 않을 언어. 이 기능이 생기기 전부터 쓰던 사람은 배우던 언어와 기록이 있는 언어 모두 */
