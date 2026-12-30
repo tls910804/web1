@@ -103,6 +103,8 @@ function coinInd(){
   <section class="card"><h2>${t('c.cat')} <small>${t('c.cat.s')}</small></h2><ul class="kl ccl">${cats.map(x=>`<li data-cc="${x.c}" tabindex="0" role="button"><div class="wn"><b>${t('c.c.'+x.c)}</b><span>${t('c.n',x.n)} · ${capTxt(x.cap)}</span></div><div class="kv"><span>${t('c.24h')} ${cp(x.d1)}</span></div>${chg(x.d7)}</li>`).join('')}</ul></section>
   <section class="card"><h2>${t('c.far')} <small>${t('c.far.s')}</small></h2><ul class="kl">${far.map((x,i)=>cli(x,i,cpx(x),(x.price/x.hi-1)*100)).join('')}</ul></section></div>`;
   const go=e=>{const l=e.target.closest('[data-cc]');if(l&&(e.type==='click'||e.key==='Enter')){cCat=l.dataset.cc;cSeg='rank';cN=50;coinSeg(1);scrollTo(0,0)}};
+  const fg=cbody.querySelector('.fgl');
+  if(fg&&v.length>1)hover(fg.parentNode,v.map((_,i)=>i/(v.length-1)),i=>({dots:[[1-v[i]/100,fngCol(v[i])]],html:`<b>${v[i]} ${fngName(v[i])}</b><span>${new Date(Date.now()-(v.length-1-i)*864e5).toLocaleDateString(L)}</span>`}));
   cbody.querySelector('.ccl').onclick=go;cbody.querySelector('.ccl').onkeydown=go;pack();
 }
 function coinNews(){

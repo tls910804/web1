@@ -2,7 +2,7 @@
 import json, re, time
 N = 11000
 raw = json.load(open("raw_all.json"))
-BAD = re.compile(r"(\.(IL|F|BE|DU|HM|HA|MU|SG|NE|XC|SW?X?)$)|(^0[A-Z0-9]{3}\.L$)|(\d{2}\.SA$)|(\.(BA|MX)$)")  # 보조 거래소·BDR·CEDEAR
+BAD = re.compile(r"3\d\.SA$")  # 브라질에 상장한 외국 회사 증서(31~39)는 시가총액이 수백 배 틀려요
 BLOCK = {"PAMPA.SN", "SPCX.WA", "GE.NE", "GCP.DE",  # 눈으로 확인한 가짜·중복 (값이 틀린 상장)
          "SKM", "KT"}  # 미국에 상장한 SK텔레콤·KT. 한국 주식(017670.KS·030200.KS)을 써요
 def words(n): return re.sub(r"[^a-z0-9 ]", " ", re.sub(r"\b(class [a-z]|common stock)\b.*$", "", re.sub(r"\s{3,}\S{1,3}\s*$", "", n.lower()))).split()
@@ -14,7 +14,7 @@ seen, res, near = set(), [], {}
 for r in raw:
     if "CDR" in r["name"] or r.get("vol_usd", 0) <= 0: continue  # 캐나다 CDR·거래 없는 종목 제외
     k = key(r["name"])
-    if k in seen or r["symbol"] in BLOCK: continue
+    if k in seen or r["symbol"] in BLOCK or BAD.search(r["symbol"]): continue
     # 이름 앞 두 단어("the" 빼고)가 같고 시가총액이 3% 안이면 같은 회사의 다른 상장
     w = " ".join([x for x in words(r["name"]) if x != "the"][:2]) or k
     if any(abs(c / r["cap_usd"] - 1) < .03 for c in near.get(w, [])): continue

@@ -4,11 +4,12 @@ def row(s, n, cap, vol): return {"symbol": s, "name": n, "cap_usd": cap, "vol_us
 raw = [row("PG", "The Procter & Gamble Company", 404e9, 9e8), row("KO", "The Coca-Cola Company", 402e9, 8e8),
        row("ANT", "Anthropic, PBC Class A Common Stock", 2073e9, 9e9), row("1ANT.DE", "Anthropic PBC                 R", 1911e9, 1e7),
        row("SKM", "SK Telecom Co., Ltd.", 11e9, 9e8), row("017670.KS", "SK Telecom Co.,Ltd", 11.8e9, 1e7),
-       row("PAMPA.SN", "Pampa Investments S.A.", 2276e9, 4e8)]
+       row("PAMPA.SN", "Pampa Investments S.A.", 2276e9, 4e8),
+       row("L1TM34.SA", "LATAM AIRLN DRN", 5723e9, 9e8), row("LTM", "LATAM Airlines Group S.A.", 14e9, 4e7), row("BPAC11.SA", "Banco BTG Pactual S.A.", 32e9, 9e8)]
 d = tempfile.mkdtemp(); json.dump(raw, open(d + "/raw_all.json", "w"))
 subprocess.run([sys.executable, os.path.abspath("clean.py")], cwd=d, check=True, capture_output=True)
 got = [r["symbol"] for r in json.load(open(d + "/data_all.json"))["rows"]]
-assert got == ["ANT", "PG", "KO", "017670.KS"], got
+assert got == ["ANT", "PG", "KO", "BPAC11.SA", "LTM", "017670.KS"], got
 print("ok")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

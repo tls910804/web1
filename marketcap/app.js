@@ -306,6 +306,17 @@ async function openDetail(s){
     if(i.news?.length)dnews.innerHTML=`<div class="dsub"><h3>${t('news.h')} <small>${t('news.en')}</small></h3><ul class="nw">${i.news.filter(n=>/^https:\/\//.test(n.u)).map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${esc(n.t)}</a><span>${esc(n.p||'')} · ${since(n.at)}</span></li>`).join('')}</ul></div>`}).catch(()=>{});
 }
 const getChart=async(s,rg)=>(await fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`)).json();
+// 그래프에 마우스를 올리면(폰은 손가락을 대면) 가장 가까운 날의 값. xs: 점마다 가로 0~1, at(i): [[세로 0~1, 색]…]과 말풍선 내용
+function hover(box,xs,at){
+  const s=box.querySelector('svg'),w=document.createElement('div');w.className='hv';s.replaceWith(w);w.append(s);
+  w.insertAdjacentHTML('beforeend','<div class="hvo" hidden></div>');const o=w.lastChild;
+  w.onpointermove=w.onpointerdown=e=>{
+    const r=w.getBoundingClientRect(),f=(e.clientX-r.left)/r.width;let i=0;xs.forEach((x,k)=>{if(Math.abs(x-f)<Math.abs(xs[i]-f))i=k});
+    const{dots,html}=at(i),x=xs[i];o.hidden=false;
+    o.innerHTML=`<i style="left:${x*100}%"></i>${dots.map(([y,c])=>`<u style="left:${x*100}%;top:${y*100}%;background:${c}"></u>`).join('')}<p style="${x<.5?'left':'right'}:calc(${(x<.5?x:1-x)*100}% + 10px);${dots[0][0]<.5?'bottom':'top'}:4px">${html}</p>`};
+  w.onpointerleave=e=>{if(e.pointerType==='mouse')o.hidden=true};
+}
+const cprice=(x,cur)=>own({price:+(Math.abs(x)<1?x.toPrecision(4):x.toFixed(2)),currency:cur});
 async function chart(){
   const s=dSym,rg=dRange;dch.innerHTML=`<p class="muted">${t('loading')}</p>`;
   try{const d=await(FXP(s)?fxchart(s,rg):getChart(s,rg));if(dSym!==s||dRange!==rg)return;
@@ -313,10 +324,12 @@ async function chart(){
     const v=d.c,lo=Math.min(...v),hi=Math.max(...v),up=v.at(-1)>=v[0],W=600,H=180;
     const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(H-(y-lo)/(hi-lo||1)*H).toFixed(1)}`).join(' ');
     const ch=(v.at(-1)/v[0]-1)*100,col=up?'var(--rise)':'var(--fall)',per=t('during',t('r.'+rg)),coin=cx.some(x=>x.symbol===s);
-    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>coin?lp(x)||px(x):FXP(s)?fxnum(x*fxunit(FXP(s))):CMX(s)?(d.cur==='EUR'?'€':'$')+num(d.cur==='USX'?x/100:x,2):x.toLocaleString(L);
+    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>coin?lp(x)||px(x):FXP(s)?fxnum(x*fxunit(FXP(s))):CMX(s)?(d.cur==='EUR'?'€':'$')+num(d.cur==='USX'?x/100:x,2):x.toLocaleString(L),m=FXP(s),
+      full=x=>m?`${fxmoney(x*fxunit(m),m.b)} <small>${num(fxunit(m))} ${m.a}</small>`:by[s]||etf.some(z=>z.symbol===s)||etk.some(z=>z.symbol===s)?cprice(x,d.cur):coin||CMX(s)?val(x):num(x,2);// 지수는 돈이 아니라 숫자만
     dch.innerHTML=`<div class="dch-t"><b class="${up?'up':'dn'}">${ch>0?'+':''}${ch.toFixed(1)}%</b> <span class="muted">${per}</span></div>
     <svg viewBox="0 -6 ${W} ${H+12}" preserveAspectRatio="none" role="img" aria-label="${per} ${ch.toFixed(1)}%"><polygon points="0,${H+6} ${pts} ${W},${H+6}" fill="${col}" opacity=".08"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
     <div class="dch-x"><span>${day(d.t[0])}</span><span>${t('hilo',val(hi),val(lo))}</span><span>${day(d.t.at(-1))}</span></div>`;
+    hover(dch,v.map((_,i)=>i/(v.length-1)),i=>({dots:[[(H-(v[i]-lo)/(hi-lo||1)*H+6)/(H+12),col]],html:`<b>${full(v[i])}</b><span>${day(d.t[i])}</span>`}));
     calc();
   }catch(e){if(dSym===s)dch.innerHTML=`<p class="muted">${t('chartfail')}</p>`}
 }
@@ -446,13 +459,17 @@ async function drawCmp(){
   try{const[da,db]=await Promise.all(cmp.map(s=>fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`).then(x=>x.json())));
     if(cmp[0]!==a||cmp[1]!==b||cmpR!==rg)return;if(!da.c?.length||!db.c?.length)throw 0;
     const t0=Math.max(da.t[0],db.t[0]),t1=Math.min(da.t.at(-1),db.t.at(-1));
-    const ser=d=>{const ps=d.t.map((x,i)=>[x,d.c[i]]).filter(([x])=>x>=t0&&x<=t1);return ps.map(([x,c])=>[x,(c/ps[0][1]-1)*100])};
+    const ser=d=>{const ps=d.t.map((x,i)=>[x,d.c[i]]).filter(([x])=>x>=t0&&x<=t1);return ps.map(([x,c])=>[x,(c/ps[0][1]-1)*100,c])};
     const A=ser(da),B=ser(db),all=[...A,...B].map(p=>p[1]),lo=Math.min(0,...all),hi=Math.max(0,...all),W=600,H=200;
     const X=x=>((x-t0)/(t1-t0||1)*W).toFixed(1),Y=v=>(H-(v-lo)/(hi-lo||1)*H).toFixed(1),line=s=>s.map(([x,v])=>`${X(x)},${Y(v)}`).join(' ');
     const ra=A.at(-1)[1],rb=B.at(-1)[1],ca=by[a].cap_usd,cb=by[b].cap_usd;
     box.innerHTML=`<svg viewBox="0 -6 ${W} ${H+12}" preserveAspectRatio="none" role="img" aria-label="${plain(nm(by[a]))} ${ra.toFixed(1)}%, ${plain(nm(by[b]))} ${rb.toFixed(1)}%"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#d9dce1" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/><polyline points="${line(B)}" fill="none" stroke="#f08c3a" stroke-width="2" vector-effect="non-scaling-stroke"/><polyline points="${line(A)}" fill="none" stroke="#0084fe" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>
     <div class="leg"><span><i style="background:#0084fe"></i>${nm(by[a])} <b class="${ra>=0?'up':'dn'}">${ra>0?'+':''}${ra.toFixed(1)}%</b></span><span><i style="background:#f08c3a"></i>${nm(by[b])} <b class="${rb>=0?'up':'dn'}">${rb>0?'+':''}${rb.toFixed(1)}%</b></span></div>
     <p class="cmpx">${t('cmp.x',ca>=cb?nm(by[a]):nm(by[b]),(Math.max(ca,cb)/Math.min(ca,cb)).toFixed(2))} · ${capTxt(ca)} vs ${capTxt(cb)}</p>`;
+    // 두 회사는 거래일이 달라서, 둘째 회사는 그날까지의 마지막 값
+    const li=(r,p,c,d)=>`<span><i style="background:${c}"></i>${nm(r)} <b>${cprice(p[2],d.cur)}</b> ${p[1]>0?'+':''}${p[1].toFixed(1)}%</span>`,yf=p=>(+Y(p[1])+6)/(H+12);
+    hover(box,A.map(p=>X(p[0])/W),i=>{const p=A[i],q=B.findLast(z=>z[0]<=p[0])||B[0];
+      return{dots:[[yf(p),'#0084fe'],[yf(q),'#f08c3a']],html:`<span>${rg==='1d'?new Date(p[0]*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(p[0]*1000).toLocaleDateString(L)}</span>${li(by[a],p,'#0084fe',da)}${li(by[b],q,'#f08c3a',db)}`}});
   }catch(e){box.innerHTML=`<p class="muted">${t('chartfail')}</p>`}
 }
 function drawLab(){
