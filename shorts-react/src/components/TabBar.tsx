@@ -11,7 +11,7 @@ const TABS: { id: Screen; label: string; icon: 'compass' | 'play' | 'phone' | 'c
   { id: 'feed', label: '둘러보기', icon: 'compass' },
   // AI 전화 탭은 잠시 숨겼어요(Call.tsx와 라우트는 그대로). 다시 넣으려면 아래 줄 주석과 App.tsx의 SurpriseCall, Chat·Vocab의 전화 버튼 주석을 풀면 돼요.
   // { id: 'call', label: 'AI 전화', icon: 'phone' },
-  { id: 'chat', label: 'AI 채팅', icon: 'chat' },
+  { id: 'chat', label: '채팅', icon: 'chat' },
   // 이야기 탭도 잠시 뺐어요(Story.tsx와 라우트는 그대로). 다시 넣으려면 아래 줄 주석만 풀면 돼요.
   // { id: 'story', label: '이야기', icon: 'book' },
   // 쉼 탭은 잠시 뺐어요(화면 코드 Rest.tsx와 라우트는 그대로). 다시 넣으려면 아래 줄 주석만 풀면 돼요.

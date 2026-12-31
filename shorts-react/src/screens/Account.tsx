@@ -57,7 +57,7 @@ export function Account() {
   const name = gate === 'ok' && load<Partial<Me> | null>('room-me', null)?.name;
   return (
     <Card>
-      <Line icon="user" title={name || tt('로그인했어요')} sub={name ? tt('로그인했어요') : gate === 'age' ? tt('그룹방에 처음 들어갈 때 별명과 생년월일을 물어요') : tt('그룹방에 들어갈 수 있어요')}>
+      <Line icon="user" title={name || tt('로그인했어요')} sub={name ? tt('로그인했어요') : gate === 'age' ? tt('채팅에 처음 들어갈 때 별명과 생년월일을 물어요') : tt('채팅에 들어갈 수 있어요')}>
         <button className="my-out" onClick={askOut}>{tt('로그아웃')}</button>
       </Line>
     </Card>
@@ -71,7 +71,7 @@ export function Quit() {
   return (
     <button className="my-item" onClick={askQuit}>
       <span className="my-ic" style={{ color: 'var(--sub)', background: 'color-mix(in srgb, var(--sub) 13%, transparent)' }}><Icon name="user" /></span>
-      <span className="my-tx"><b>{tt('탈퇴하기')}</b><small>{tt('그룹방 계정만 지워요. 공부 기록은 그대로 남아요')}</small></span>
+      <span className="my-tx"><b>{tt('탈퇴하기')}</b><small>{tt('채팅 계정만 지워요. 공부 기록은 그대로 남아요')}</small></span>
       <span className="my-chev"><Icon name="chev" /></span>
     </button>
   );
@@ -91,5 +91,5 @@ function SignIn() {
 /** 만 14세가 안 된 사람. 인터넷이 끊겨 못 지운 계정이 있으면 여기서도 지워요 */
 function Young() {
   useEffect(() => { withdraw(); }, []);
-  return <Line icon="shield" title={tt('아직 그룹방에 들어갈 수 없어요')} sub={tt('그룹방은 만 14세부터 쓸 수 있어요. AI 채팅과 번역은 그대로 쓸 수 있어요')} />;
+  return <Line icon="shield" title={tt('아직 채팅에 들어갈 수 없어요')} sub={tt('채팅은 만 14세부터 쓸 수 있어요. AI 채팅과 번역은 그대로 쓸 수 있어요')} />;
 }
