@@ -36,6 +36,9 @@ interface Props {
  * 문단 하나 (글 카드 + 듣기 바). 모든 언어의 모든 문단이 이 부품과 styles.css '문단 탭' 하나로 그려져요.
  * 언어·문단마다 다른 모양을 만들지 않아요. 다른 문단으로 바꿀 땐 key를 바꿔서 처음부터 새로 그려요.
  */
+/** 켜 둔 보기 버튼. 다음 문단으로 넘어가도 그대로예요 (앱을 새로 열면 번역만 켜져요) */
+let lastShow = { tr: true, pron: false };
+
 export function ParaCard({ para, src, tr, pron, done: wasDone, onDone, onPrev, onNext }: Props) {
   const { speak } = useUi();
   const { state } = useStore();
@@ -48,8 +51,10 @@ export function ParaCard({ para, src, tr, pron, done: wasDone, onDone, onPrev, o
   const cards = useMemo(() => src.slice(1).map((l, i) => lineCard(para, native, i, l, tr[i + 1])), [para, native, src, tr]);
   const [at, setAt] = useState(-1); // 고른 문장 (-1: 아직 안 고름)
   const [playing, setPlaying] = useState(false);
-  const [view, setView] = useState<'src' | 'tr' | 'pron'>('src'); // 원문만 · 해석 같이 · 발음기호
-  const rows = view !== 'src'; // 문장마다 줄을 나눠서 보기
+  const [show, setShow] = useState(lastShow);
+  const flip = (k: 'tr' | 'pron') => setShow(lastShow = { ...show, [k]: !show[k] });
+  const showPron = show.pron && !!pron;
+  const rows = show.tr || showPron; // 문장마다 줄을 나눠서 보기
   const [heard, setHeard] = useState<Set<number>>(() => new Set(wasDone ? lines.keys() : []));
   const run = useRef(0); // 이어 듣기를 멈추면 다음 문장으로 안 넘어가게
   const speed = useRef(state.speed);
@@ -162,22 +167,22 @@ export function ParaCard({ para, src, tr, pron, done: wasDone, onDone, onPrev, o
           </div>
         </header>
 
-        <div className="para-view" role="radiogroup" aria-label={tt('보기 방식')}>
-          {([['src', '원문만'], ['tr', '해석 같이'], ['pron', '발음기호']] as const).map(([v, name]) => (v !== 'pron' || pron) && (
-            <button key={v} role="radio" aria-checked={view === v} className={view === v ? 'on' : ''} onClick={() => setView(v)}>{tt(name)}</button>
+        <div className="para-view" role="group" aria-label={tt('보기 방식')}>
+          {([['tr', '번역'], ['pron', '발음기호']] as const).map(([k, name]) => (k !== 'pron' || pron) && (
+            <button key={k} aria-pressed={show[k]} className={show[k] ? 'on' : ''} onClick={() => flip(k)}>{tt(name)}</button>
           ))}
         </div>
 
         <div className={`para-text${at >= 0 ? ' focus' : ''}${playing ? ' live' : ''}${rows ? ' both' : ''}`}>
           {lines.map((l, i) => {
-            const ko = (view === 'tr' || i === at) && <span className="ko" lang={trTag}>{isKey(i) ? <Marked line={linesTr[i]} /> : plain(linesTr[i])}</span>;
+            const ko = (show.tr || i === at) && <span className="ko" lang={trTag}>{isKey(i) ? <Marked line={linesTr[i]} /> : plain(linesTr[i])}</span>;
             return <Fragment key={i}>
               {i > 0 && !rows && !NO_SPACE[lang] && ' '}
               <span role="button" tabIndex={0} className={`s${i === at ? ' cur' : ''}`}
                 onClick={() => pick(i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(i); } }}>
                 <span className="en" lang={srcTag}>{isKey(i) && (i === at || rows) ? <Marked line={l} /> : plain(l)}</span>
                 {findSaved('s', cards[i]) && <svg className="sv" viewBox="0 0 24 24" aria-label={tt('저장함')}><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z" /></svg>}
-                {view === 'pron' && pron && <span className="pron" lang={lang === 'en' ? 'en-fonipa' : `${lang}-Latn`}>{pron[i + 1]}</span>}
+                {showPron && <span className="pron" lang={lang === 'en' ? 'en-fonipa' : `${lang}-Latn`}>{pron![i + 1]}</span>}
                 {rows && ko}
               </span>
               {!rows && ko}
@@ -197,11 +202,11 @@ export function ParaCard({ para, src, tr, pron, done: wasDone, onDone, onPrev, o
 
       {/* 듣기 바: 글 카드 아래 늘 같은 자리에 있어요. 문장 뜻은 글 카드의 그 문장 바로 아래, 여기엔 낱말 뜻만 나와요 */}
       <div className="para-bar">
-        <div className="pb-top">
-          <span className="pb-n">{at >= 0 ? <><b>{at + 1}</b> / {n}</> : tt('{n}문장', { n })}</span>
-          {at >= 0 && <button key={`${at}${saved ? 'on' : ''}`} className={`pb-save${saved ? ' on' : ''}`}
-            aria-label={tt('배울 문장으로 저장')} aria-pressed={saved} onClick={() => toggleSave('s', cards[at])}><Icon name="mark" /></button>}
-        </div>
+        {at >= 0 && <div className="pb-top">
+          <span className="pb-n"><b>{at + 1}</b> / {n}</span>
+          <button key={`${at}${saved ? 'on' : ''}`} className={`pb-save${saved ? ' on' : ''}`}
+            aria-label={tt('배울 문장으로 저장')} aria-pressed={saved} onClick={() => toggleSave('s', cards[at])}><Icon name="mark" /></button>
+        </div>}
         <div className="pb-text" aria-live="polite">
           {at < 0 ? <p className="pb-ko pb-dim">{tt('문장을 누르면 뜻이 나와요')}</p>
             : <ul key={at} className="pb-words" aria-label={tt('이 문장의 단어')}>

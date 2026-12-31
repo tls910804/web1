@@ -38,7 +38,7 @@ for (const l of langs) {
   const c = chapters(index, l);
   assert.equal(new Set(c.flatMap((x) => x.list.map((p) => p.id))).size, index.length, l);
   assert.ok(c.every((x) => x.list.length >= 5), l);
-  assert.equal(c[0].list[0].id, 'n1-01', l);
+  assert.equal(c[0].list[0].id, 'n1-01b', l);
 }
 const nums = (s: string) => [...s.matchAll(/\[(\d) /g)].map((x) => x[1]).sort().join();
 const en = read('en') as Record<string, string[]>;

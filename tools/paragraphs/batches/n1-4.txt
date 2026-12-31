@@ -1,269 +1,134 @@
-@ n1-31 | 입문 | 집 | all
-en | How old we are | I am [1 twenty] [0 years old]. | My brother is [1 fifteen] [0 years old]. | My mother is [1 fifty] [0 years old]. | My grandfather is [1 eighty] [0 years old]. | He [0 is still] [1 healthy].
-ko | 우리 가족 나이 | 저는 [1 스무] [0 살이에요]. | 남동생은 [1 열다섯] [0 살이에요]. | 어머니는 [1 쉰] [0 살이세요]. | 할아버지는 [1 여든] [0 살이세요]. | 할아버지는 [0 아직] [1 건강하세요].
-ja | 家族の年 | 私は[1 二十][0 歳です]。 | 弟は[1 十五][0 歳です]。 | 母は[1 五十][0 歳です]。 | 祖父は[1 八十][0 歳です]。 | 祖父は[0 まだ][1 元気です]。
-zh | 家人的年龄 | 我[1 二十][0 岁]。 | 弟弟[1 十五][0 岁]。 | 妈妈[1 五十][0 岁]。 | 爷爷[1 八十][0 岁]。 | 爷爷身体[0 还很][1 健康]。
-es | Las edades de mi familia | Tengo [1 veinte] [0 años]. | Mi hermano tiene [1 quince] [0 años]. | Mi madre tiene [1 cincuenta] [0 años]. | Mi abuelo tiene [1 ochenta] [0 años]. | Mi abuelo [0 todavía está] [1 sano].
-id | Umur Keluarga Saya | Umur saya [1 dua puluh] [0 tahun]. | Umur adik saya [1 lima belas] [0 tahun]. | Umur ibu saya [1 lima puluh] [0 tahun]. | Umur kakek saya [1 delapan puluh] [0 tahun]. | Kakek [0 masih] [1 sehat].
-vi | Tuổi của cả nhà | Mình [1 hai mươi] [0 tuổi]. | Em trai mình [1 mười lăm] [0 tuổi]. | Mẹ mình [1 năm mươi] [0 tuổi]. | Ông mình [1 tám mươi] [0 tuổi]. | Ông [0 vẫn còn] [1 khỏe].
+@ n1-46b | 입문 | 집 | all
+en | Noise from upstairs | The people [1 upstairs] are [0 kind of loud] at night. | I hear [1 footsteps] until midnight, and I [0 can't fall asleep]. | [0 I don't want to] make them [1 angry], so I wrote a short note. | I wrote that I [0 get up early] and asked them to be quiet after [1 ten]. | The next day it was [0 much quieter], and I felt [1 relieved].
+ko | 윗집 소리 | [1 윗집]이 밤에 [0 좀 시끄러워요]. | 밤 12시까지 [1 발소리]가 들려서 [0 잠을 못 자요]. | [1 화나게] [0 하고 싶지 않아서] 짧은 쪽지를 썼어요. | 제가 [0 일찍 일어나니까] [1 10시] 이후에는 조용히 해 달라고 썼어요. | 다음 날부터 [0 훨씬 조용해져서] [1 마음이 놓였어요].
+ja | 上の階の音 | [1 上の階]の人が、夜[0 ちょっとうるさいです]。 | 夜中の十二時まで[1 足音]が聞こえて、[0 眠れません]。 | [1 怒らせ][0 たくないので]、短いメモを書きました。 | 私は[0 早く起きるので]、[1 十時]以降は静かにしてほしいと書きました。 | 次の日から[0 ずっと静かになって]、[1 ほっとしました]。
+zh | 楼上的声音 | [1 楼上]的人晚上[0 有点吵]。 | 半夜十二点还能听到[1 脚步声]，我[0 睡不着]。 | [0 我不想]让他们[1 生气]，所以写了一张小纸条。 | 我写了我[0 起得早]，请他们[1 十点]以后安静一点。 | 第二天就[0 安静多了]，我也[1 放心了]。
+es | Ruido en el piso de arriba | Los vecinos de [1 arriba] hacen [0 bastante ruido] por la noche. | Oigo [1 pasos] hasta medianoche y [0 no puedo dormirme]. | [0 No quiero] que se [1 enfaden], así que escribí una nota corta. | Puse que [0 me levanto temprano] y les pedí silencio después de las [1 diez]. | Al día siguiente hubo [0 mucho menos ruido] y sentí [1 alivio].
+id | Suara dari Lantai Atas | Orang di [1 lantai atas] [0 agak berisik] pada malam hari. | Saya mendengar [1 langkah kaki] sampai tengah malam dan [0 tidak bisa tidur]. | [0 Saya tidak mau] membuat mereka [1 marah], jadi saya menulis catatan pendek. | Saya menulis bahwa saya [0 bangun pagi] dan meminta mereka tenang setelah jam [1 sepuluh]. | Besoknya [0 jauh lebih tenang], dan saya merasa [1 lega].
+vi | Tiếng ồn từ tầng trên | Người ở [1 tầng trên] [0 hơi ồn] vào ban đêm. | Mình nghe [1 tiếng bước chân] đến nửa đêm nên [0 không ngủ được]. | [0 Mình không muốn] làm họ [1 giận] nên đã viết một mẩu giấy ngắn. | Mình viết là mình [0 dậy sớm] và nhờ họ giữ yên lặng sau [1 mười giờ]. | Hôm sau [0 yên hơn hẳn], mình thấy [1 nhẹ nhõm].
 
-@ n1-32 | 입문 | 일상 | all
-en | I like blue | [0 I like] [1 blue]. | My [1 cup] [0 is blue]. | My [1 toothbrush] [0 is blue] too. | My friend [0 likes] [1 green]. | [1 Green] [0 is pretty] too.
-ko | 파란색이 좋아요 | 저는 [1 파란색]을 [0 좋아해요]. | 제 [1 컵]은 [0 파란색이에요]. | [1 칫솔]도 [0 파란색이에요]. | 친구는 [1 초록색]을 [0 좋아해요]. | [1 초록색]도 [0 예뻐요].
-ja | 青が好きです | 私は[1 青]が[0 好きです]。 | 私の[1 カップ]は[0 青いです]。 | [1 歯ブラシ]も[0 青いです]。 | 友だちは[1 緑]が[0 好きです]。 | [1 緑]も[0 きれいです]。
-zh | 我喜欢蓝色 | [0 我喜欢][1 蓝色]。 | 我的[1 杯子][0 是蓝色的]。 | 我的[1 牙刷]也[0 是蓝色的]。 | 我的朋友[0 喜欢][1 绿色]。 | [1 绿色]也[0 很好看]。
-es | Me gusta el azul | [0 Me gusta] el [1 azul]. | Mi [1 taza] [0 es azul]. | Mi [1 cepillo de dientes] también [0 es azul]. | A mi amiga [0 le gusta] el [1 verde]. | El [1 verde] también [0 es bonito].
-id | Saya Suka Biru | [0 Saya suka] warna [1 biru]. | [1 Cangkir] saya [0 berwarna biru]. | [1 Sikat gigi] saya juga [0 berwarna biru]. | Teman saya [0 suka] warna [1 hijau]. | Warna [1 hijau] juga [0 bagus].
-vi | Mình thích màu xanh dương | [0 Mình thích] [1 màu xanh dương]. | [1 Cốc] của mình [0 màu xanh dương]. | [1 Bàn chải đánh răng] cũng [0 màu xanh dương]. | Bạn mình [0 thích] [1 màu xanh lá]. | [1 Màu xanh lá] cũng [0 đẹp].
+@ n1-47b | 입문 | 약속 | all
+en | Having friends over | It's my birthday on Sunday, so I'm [0 having some friends over] for [1 dinner]. | [0 I'm going to make] [1 curry], and one friend is bringing dessert. | My place is small, so I [0 borrowed two chairs] from a [1 neighbor]. | I told everyone [0 not to bring] [1 presents]. | I just want to [0 eat together] and [1 talk].
+ko | 친구들을 집에 초대해요 | 일요일이 제 생일이라서 [1 저녁]에 [0 친구들을 집으로 불렀어요]. | 저는 [1 카레]를 [0 만들 거고] 친구 한 명이 디저트를 가져와요. | 집이 좁아서 [1 이웃]에게 [0 의자 두 개를 빌렸어요]. | [1 선물]은 [0 가져오지 말라고] 했어요. | 그냥 [0 같이 먹으면서] [1 이야기]하고 싶어요.
+ja | 友だちを家に呼びます | 日曜日が誕生日なので、[1 夕食]に[0 友だちを家に呼びます]。 | 私は[1 カレー]を[0 作るつもりで]、友だちが一人デザートを持ってきます。 | 部屋が狭いので、[1 近所の人]に[0 いすを二つ借りました]。 | みんなに[1 プレゼント]は[0 持ってこないで]と言いました。 | ただ[0 一緒に食べて]、[1 話し]たいだけです。
+zh | 请朋友来家里 | 星期天是我的生日，所以我[0 请几个朋友来家里]吃[1 晚饭]。 | [0 我打算做][1 咖喱]，有一个朋友会带甜点。 | 我家很小，所以我跟[1 邻居][0 借了两把椅子]。 | 我告诉大家[0 不要带][1 礼物]。 | 我只想[0 一起吃饭]、[1 聊聊天]。
+es | Amigos en casa | El domingo es mi cumpleaños y [0 vienen unos amigos a casa] a [1 cenar]. | [0 Voy a hacer] [1 curry] y un amigo trae el postre. | Mi casa es pequeña, así que [0 pedí prestadas dos sillas] a una [1 vecina]. | Les dije a todos que [0 no trajeran] [1 regalos]. | Solo quiero [0 comer juntos] y [1 charlar].
+id | Mengundang Teman ke Rumah | Hari Minggu saya ulang tahun, jadi saya [0 mengundang beberapa teman ke rumah] untuk [1 makan malam]. | [0 Saya akan memasak] [1 kari], dan seorang teman membawa makanan penutup. | Rumah saya kecil, jadi saya [0 meminjam dua kursi] dari [1 tetangga]. | Saya bilang kepada semuanya [0 jangan membawa] [1 kado]. | Saya hanya ingin [0 makan bersama] dan [1 mengobrol].
+vi | Mời bạn đến nhà | Chủ nhật là sinh nhật mình nên mình [0 mời mấy người bạn đến nhà] ăn [1 tối]. | [0 Mình sẽ nấu] [1 cà ri], còn một bạn mang món tráng miệng. | Nhà mình nhỏ nên mình [0 mượn hai cái ghế] của [1 hàng xóm]. | Mình dặn mọi người [0 đừng mang] [1 quà]. | Mình chỉ muốn [0 ăn cùng nhau] và [1 trò chuyện].
 
-@ n1-33 | 입문 | 일상 | all
-en | Today's clothes | I [0 put on] a white [1 shirt]. | I [0 put on] black [1 pants]. | [0 It is] [1 cold] outside. | [0 So] I wear a [1 sweater] too. | [0 Now] I [1 go out].
-ko | 오늘 입는 옷 | 하얀 [1 셔츠]를 [0 입어요]. | 까만 [1 바지]를 [0 입어요]. | [0 밖은] [1 추워요]. | [0 그래서] [1 스웨터]도 입어요. | [0 이제] 밖에 [1 나가요].
-ja | 今日の服 | 白い[1 シャツ]を[0 着ます]。 | 黒い[1 ズボン]を[0 はきます]。 | [0 外は][1 寒いです]。 | [0 だから]、[1 セーター]も着ます。 | [0 これから][1 出かけます]。
-zh | 今天穿的衣服 | 我[0 穿上]白色的[1 衬衫]。 | 我[0 穿上]黑色的[1 裤子]。 | [0 外面]很[1 冷]。 | [0 所以]我还穿了[1 毛衣]。 | [0 现在]我要[1 出门]了。
-es | La ropa de hoy | [0 Me pongo] una [1 camisa] blanca. | [0 Me pongo] unos [1 pantalones] negros. | Fuera [0 hace] [1 frío]. | [0 Por eso] me pongo también un [1 jersey]. | [0 Ahora] [1 salgo] de casa.
-id | Baju Hari Ini | Saya [0 memakai] [1 kemeja] putih. | Saya [0 memakai] [1 celana] hitam. | [0 Di luar] [1 dingin]. | [0 Jadi], saya juga memakai [1 sweter]. | [0 Sekarang] saya [1 pergi keluar].
-vi | Quần áo hôm nay | Mình [0 mặc] [1 áo sơ mi] trắng. | Mình [0 mặc] [1 quần] đen. | [0 Bên ngoài] trời [1 lạnh]. | [0 Vì vậy] mình mặc thêm [1 áo len]. | [0 Bây giờ] mình [1 ra ngoài].
+@ n1-48b | 입문 | 일상 | all
+en | Dressing for the weather | [0 It's cold in the morning] and [1 warm] in the afternoon these days. | So I wear a thin [1 jacket] that I can [0 take off] easily. | I [0 check the weather] before I [1 leave] the house. | Yesterday it [0 said it would rain], but the [1 sky] was clear all day. | I [0 still carry] a small [1 umbrella], because it's light.
+ko | 날씨에 맞춰 입기 | 요즘은 [0 아침에는 춥고] 오후에는 [1 따뜻해요]. | 그래서 쉽게 [0 벗을 수 있는] 얇은 [1 겉옷]을 입어요. | 집에서 [1 나가기] 전에 [0 날씨를 확인해요]. | 어제는 [0 비가 온다고 했는데] 하루 종일 [1 하늘]이 맑았어요. | 그래도 작은 [1 우산]은 가벼워서 [0 늘 가지고 다녀요].
+ja | 天気に合わせて着る | 最近は[0 朝は寒くて]、午後は[1 暖かいです]。 | だから、すぐ[0 脱げる]薄い[1 上着]を着ます。 | 家を[1 出る]前に[0 天気を確認します]。 | 昨日は[0 雨が降ると言っていましたが]、一日中[1 空]は晴れていました。 | それでも小さな[1 傘]は軽いので、[0 いつも持ち歩いています]。
+zh | 看天气穿衣服 | 最近[0 早上很冷]，下午很[1 暖和]。 | 所以我穿一件薄[1 外套]，方便[0 脱下来]。 | [1 出门]之前我会[0 看看天气]。 | 昨天[0 说要下雨]，可是[1 天空]一整天都很晴。 | 不过小[1 雨伞]很轻，我[0 还是带着]。
+es | Vestirse según el tiempo | Estos días [0 hace frío por la mañana] y [1 calor] por la tarde. | Por eso llevo una [1 chaqueta] fina que [0 me quito] fácilmente. | [0 Miro el tiempo] antes de [1 salir] de casa. | Ayer [0 decían que iba a llover], pero el [1 cielo] estuvo despejado todo el día. | Aun así, [0 siempre llevo] un [1 paraguas] pequeño, porque pesa poco.
+id | Berpakaian Sesuai Cuaca | Belakangan ini [0 pagi hari dingin] dan siangnya [1 hangat]. | Jadi saya memakai [1 jaket] tipis yang mudah [0 dilepas]. | Saya [0 mengecek cuaca] sebelum [1 keluar] rumah. | Kemarin [0 katanya akan hujan], tetapi [1 langit] cerah seharian. | Saya [0 tetap membawa] [1 payung] kecil karena ringan.
+vi | Mặc đồ theo thời tiết | Dạo này [0 buổi sáng thì lạnh], buổi chiều thì [1 ấm]. | Nên mình mặc [1 áo khoác] mỏng để dễ [0 cởi ra]. | Mình [0 xem thời tiết] trước khi [1 ra khỏi] nhà. | Hôm qua [0 dự báo có mưa], nhưng [1 trời] quang cả ngày. | Mình [0 vẫn mang theo] một chiếc [1 ô] nhỏ vì nó nhẹ.
 
-@ n1-34 | 입문 | 일상 | all
-en | A long walk | I [0 walk for] [1 two hours]. | My [1 legs] [0 hurt]. | My [1 feet] [0 hurt] too. | I [0 sit on] a [1 chair]. | [0 Now] I feel [1 better].
-ko | 많이 걸은 날 | [1 두 시간] 동안 [0 걸어요]. | [1 다리]가 [0 아파요]. | [1 발]도 [0 아파요]. | [1 의자]에 [0 앉아요]. | [0 이제] 좀 [1 괜찮아요].
-ja | たくさん歩いた日 | [1 二時間][0 歩きます]。 | [1 脚]が[0 痛いです]。 | [1 足の裏]も[0 痛いです]。 | [1 いす]に[0 座ります]。 | [0 もう][1 大丈夫です]。
-zh | 走了很多路 | 我[0 走了][1 两个小时]。 | [1 腿][0 很疼]。 | [1 脚]也[0 很疼]。 | 我[0 坐在][1 椅子]上。 | [0 现在][1 好多了]。
-es | Un paseo largo | [0 Camino] [1 dos horas]. | [0 Me duelen] las [1 piernas]. | También [0 me duelen] los [1 pies]. | [0 Me siento en] una [1 silla]. | [0 Ahora] estoy [1 mejor].
-id | Jalan Kaki yang Jauh | Saya [0 berjalan kaki selama] [1 dua jam]. | [1 Kaki] saya [0 sakit]. | [1 Telapak kaki] saya juga [0 sakit]. | Saya [0 duduk di] [1 kursi]. | [0 Sekarang] sudah [1 lebih enak].
-vi | Đi bộ thật lâu | Mình [0 đi bộ] [1 hai tiếng]. | [1 Chân] mình [0 đau]. | [1 Bàn chân] cũng [0 đau]. | Mình [0 ngồi xuống] [1 ghế]. | [0 Bây giờ] mình thấy [1 đỡ hơn].
+@ n1-49b | 입문 | 집 | all
+en | The internet went out | The [1 internet] at home [0 went out] this morning. | I [0 turned it off and on] again, but nothing [1 changed]. | I [0 work from home], so I took my laptop to a [1 library]. | The company said the [1 whole] street [0 has the same problem]. | It [0 came back on] around three in the [1 afternoon].
+ko | 인터넷이 끊겼어요 | 오늘 아침에 집 [1 인터넷]이 [0 끊겼어요]. | [0 껐다가 다시 켜 봤지만] [1 달라지지] 않았어요. | 저는 [0 집에서 일해서] 노트북을 들고 [1 도서관]에 갔어요. | 통신사에서는 이 길 [1 전체]에 [0 같은 문제가 있대요]. | [1 오후] 3시쯤 [0 다시 연결됐어요].
+ja | インターネットが切れました | 今朝、家の[1 インターネット]が[0 切れました]。 | [0 一度消してつけ直しましたが]、何も[1 変わりません]でした。 | 私は[0 家で働いているので]、ノートパソコンを持って[1 図書館]に行きました。 | 会社によると、この通り[1 全体]で[0 同じ問題が起きているそうです]。 | [1 午後]三時ごろ、[0 また使えるようになりました]。
+zh | 家里断网了 | 今天早上家里的[1 网络][0 断了]。 | 我[0 关了又开]，还是没有[1 变化]。 | 我[0 在家工作]，所以带着电脑去了[1 图书馆]。 | 公司说[1 整条]街都[0 有同样的问题]。 | [1 下午]三点左右，网络[0 恢复了]。
+es | Sin internet en casa | Esta mañana [0 se fue] el [1 internet] en casa. | [0 Lo apagué y lo encendí] otra vez, pero nada [1 cambió]. | [0 Trabajo desde casa], así que me llevé el portátil a una [1 biblioteca]. | La compañía dijo que [1 toda] la calle [0 tiene el mismo problema]. | [0 Volvió] sobre las tres de la [1 tarde].
+id | Internet di Rumah Mati | Tadi pagi [1 internet] di rumah [0 mati]. | Saya [0 mematikan lalu menyalakannya] lagi, tetapi tidak ada yang [1 berubah]. | Saya [0 bekerja dari rumah], jadi saya membawa laptop ke [1 perpustakaan]. | Kata perusahaannya, [1 seluruh] jalan ini [0 punya masalah yang sama]. | Internetnya [0 menyala lagi] sekitar jam tiga [1 sore].
+vi | Mất mạng ở nhà | Sáng nay [1 mạng] ở nhà mình [0 bị mất]. | Mình [0 tắt đi rồi bật lại] nhưng không có gì [1 thay đổi]. | Mình [0 làm việc ở nhà] nên phải mang máy tính ra [1 thư viện]. | Nhà mạng nói [1 cả] con phố [0 bị cùng một lỗi]. | Khoảng ba giờ [1 chiều] thì mạng [0 có lại].
 
-@ n1-35 | 입문 | 일상 | all
-en | Four seasons | [1 Spring] [0 is warm]. | [1 Summer] [0 is hot]. | [1 Fall] [0 is cool]. | [0 It snows] in [1 winter]. | [0 I like] [1 fall] best.
-ko | 사계절 | [1 봄]은 [0 따뜻해요]. | [1 여름]은 [0 더워요]. | [1 가을]은 [0 시원해요]. | [1 겨울]에는 [0 눈이 와요]. | 저는 [1 가을]이 제일 [0 좋아요].
-ja | 四つの季節 | [1 春]は[0 暖かいです]。 | [1 夏]は[0 暑いです]。 | [1 秋]は[0 涼しいです]。 | [1 冬]は[0 雪が降ります]。 | 私は[1 秋]が一番[0 好きです]。
-zh | 四个季节 | [1 春天][0 很暖和]。 | [1 夏天][0 很热]。 | [1 秋天][0 很凉快]。 | [1 冬天][0 会下雪]。 | 我最[0 喜欢][1 秋天]。
-es | Las cuatro estaciones | En [1 primavera] [0 hace buen tiempo]. | En [1 verano] [0 hace calor]. | En [1 otoño] [0 hace fresco]. | En [1 invierno] [0 nieva]. | El [1 otoño] es la estación que más [0 me gusta].
-id | Empat Musim | [1 Musim semi] [0 hangat]. | Pada [1 musim panas], cuacanya [0 panas]. | [1 Musim gugur] [0 sejuk]. | Pada [1 musim dingin], [0 turun salju]. | [0 Saya paling suka] [1 musim gugur].
-vi | Bốn mùa | [1 Mùa xuân] [0 ấm áp]. | [1 Mùa hè] [0 nóng]. | [1 Mùa thu] [0 mát mẻ]. | [1 Mùa đông] [0 có tuyết rơi]. | [0 Mình thích] [1 mùa thu] nhất.
+@ n1-50b | 입문 | 집 | all
+en | Living with a dog | I live with a [1 brown] dog [0 named] Coco. | She needs a [1 walk] [0 twice a day], even in the rain. | When I travel, my sister [0 takes care of] [1 her]. | Coco is [1 afraid] of loud sounds, so she [0 hides under] my bed. | Mornings are busy, but I'm happy when she [0 waits for me] at the [1 door].
+ko | 강아지와 함께 살기 | 저는 코코[0 라는] [1 갈색] 강아지와 같이 살아요. | 비가 와도 [0 하루에 두 번] [1 산책]을 해야 해요. | 제가 여행을 가면 여동생이 [1 코코]를 [0 돌봐 줘요]. | 코코는 큰 소리를 [1 무서워해서] 제 침대 [0 밑에 숨어요]. | 아침은 바쁘지만 코코가 [1 문] 앞에서 [0 저를 기다리면] 기분이 좋아요.
+ja | 犬と暮らす | 私はココ[0 という][1 茶色い]犬と暮らしています。 | 雨の日でも、[0 一日に二回][1 散歩]が必要です。 | 私が旅行に行くときは、妹が[1 ココ]の[0 世話をしてくれます]。 | ココは大きな音を[1 怖がって]、私のベッドの[0 下に隠れます]。 | 朝は忙しいですが、ココが[1 ドア]の前で[0 待っていてくれると]うれしいです。
+zh | 和狗一起生活 | 我和一只[1 棕色]的狗一起住，它[0 名叫]可可。 | 就算下雨，它也要[0 一天两次]出去[1 散步]。 | 我去旅行的时候，妹妹会帮我[0 照顾][1 它]。 | 可可[1 害怕]很大的声音，会[0 躲在]我的床下。 | 早上很忙，但是看到它在[1 门口][0 等我]，我就很开心。
+es | Vivir con una perra | Vivo con una perra [1 marrón] que [0 se llama] Coco. | Necesita un [1 paseo] [0 dos veces al día], aunque llueva. | Cuando viajo, mi hermana [0 cuida de] [1 ella]. | A Coco le dan [1 miedo] los ruidos fuertes y [0 se esconde debajo de] mi cama. | Por la mañana voy con prisa, pero me alegra que [0 me espere] en la [1 puerta].
+id | Tinggal Bersama Anjing | Saya tinggal dengan anjing [1 cokelat] [0 bernama] Coco. | Dia perlu [1 jalan-jalan] [0 dua kali sehari], walaupun hujan. | Kalau saya bepergian, adik saya [0 merawat] [1 dia]. | Coco [1 takut] suara keras, jadi dia [0 bersembunyi di bawah] tempat tidur saya. | Pagi hari sibuk, tetapi saya senang kalau dia [0 menunggu saya] di [1 pintu].
+vi | Sống cùng một chú chó | Mình sống với một chú chó [1 màu nâu] [0 tên là] Coco. | Dù trời mưa, nó vẫn cần đi [1 dạo] [0 hai lần một ngày]. | Khi mình đi du lịch, em gái mình [0 chăm sóc] [1 nó]. | Coco [1 sợ] tiếng động lớn nên hay [0 trốn dưới] giường mình. | Buổi sáng bận rộn, nhưng mình vui khi nó [0 đợi mình] ở [1 cửa].
 
-@ n1-36 | 입문 | 일상 | all
-en | At the zoo | The [1 elephant] [0 is very big]. | The [1 monkey] [0 is fast]. | The [1 lion] [0 is sleeping]. | The [1 giraffe] has a [0 long neck]. | The [1 penguins] [0 are very cute].
-ko | 동물원에서 | [1 코끼리]는 [0 아주 커요]. | [1 원숭이]는 [0 빨라요]. | [1 사자]는 [0 자고 있어요]. | [1 기린]은 [0 목이 길어요]. | [1 펭귄]은 [0 정말 귀여워요].
-ja | 動物園で | [1 ゾウ]は[0 とても大きいです]。 | [1 サル]は[0 速いです]。 | [1 ライオン]は[0 寝ています]。 | [1 キリン]は[0 首が長いです]。 | [1 ペンギン]は[0 とてもかわいいです]。
-zh | 在动物园 | [1 大象][0 非常大]。 | [1 猴子][0 很快]。 | [1 狮子][0 在睡觉]。 | [1 长颈鹿]的[0 脖子很长]。 | [1 企鹅][0 非常可爱]。
-es | En el zoo | El [1 elefante] [0 es muy grande]. | El [1 mono] [0 es rápido]. | El [1 león] [0 está durmiendo]. | La [1 jirafa] tiene el [0 cuello largo]. | Los [1 pingüinos] [0 son muy graciosos].
-id | Di Kebun Binatang | [1 Gajah] itu [0 sangat besar]. | [1 Monyet] itu [0 cepat]. | [1 Singa] itu [0 sedang tidur]. | [1 Jerapah] punya [0 leher panjang]. | [1 Penguin] itu [0 sangat lucu].
-vi | Ở sở thú | Con [1 voi] [0 rất to]. | Con [1 khỉ] [0 rất nhanh]. | Con [1 sư tử] [0 đang ngủ]. | Con [1 hươu cao cổ] có [0 cổ dài]. | [1 Chim cánh cụt] [0 rất dễ thương].
+@ n1-51b | 입문 | 회사 | all
+en | Day one at a new company | Today was my [0 first day] at a new [1 company]. | I was so nervous that I [0 got there] thirty [1 minutes] early. | My manager [0 showed me around] and gave me a [1 desk] by the window. | I [0 met a lot of people], but I only remember three [1 names]. | Everyone was nice, and [0 I'm looking forward to] [1 tomorrow].
+ko | 새 회사에 간 첫날 | 오늘은 새 [1 회사]에 [0 처음 출근한 날]이에요. | 너무 긴장해서 30[1 분]이나 일찍 [0 도착했어요]. | 팀장님이 회사를 [0 안내해 주시고] 창가 [1 자리]를 주셨어요. | [0 많은 사람을 만났는데] [1 이름]은 세 명만 기억나요. | 다들 친절해서 [1 내일]이 [0 기대돼요].
+ja | 新しい会社の一日目 | 今日は新しい[1 会社]の[0 初日]でした。 | とても緊張して、三十[1 分]も早く[0 着きました]。 | 上司が会社を[0 案内してくれて]、窓のそばの[1 席]をもらいました。 | [0 たくさんの人に会いましたが]、[1 名前]は三人しか覚えていません。 | みんな親切で、[1 明日]が[0 楽しみです]。
+zh | 去新公司的第一天 | 今天是我在新[1 公司]的[0 第一天]。 | 我太紧张了，早了三十[1 分钟]就[0 到了]。 | 经理[0 带我转了一圈]，给了我一个靠窗的[1 座位]。 | 我[0 见了很多人]，可是只记得三个[1 名字]。 | 大家都很好，我[0 很期待][1 明天]。
+es | Primer día en una empresa nueva | Hoy ha sido mi [0 primer día] en una [1 empresa] nueva. | Tenía tantos nervios que [0 llegué] treinta [1 minutos] antes. | Mi jefa [0 me enseñó la oficina] y me dio una [1 mesa] junto a la ventana. | [0 Conocí a mucha gente], pero solo recuerdo tres [1 nombres]. | Todos fueron amables y [0 tengo ganas de] que llegue [1 mañana].
+id | Hari Pertama di Perusahaan Baru | Hari ini [0 hari pertama] saya di [1 perusahaan] baru. | Saya sangat gugup sampai [0 tiba di sana] tiga puluh [1 menit] lebih awal. | Manajer [0 mengajak saya berkeliling] dan memberi saya [1 meja] di dekat jendela. | Saya [0 bertemu banyak orang], tetapi hanya ingat tiga [1 nama]. | Semuanya baik, dan [0 saya menantikan] [1 besok].
+vi | Ngày đầu ở công ty mới | Hôm nay là [0 ngày đầu tiên] của mình ở [1 công ty] mới. | Mình hồi hộp đến mức [0 đến nơi] sớm ba mươi [1 phút]. | Quản lý [0 dẫn mình đi một vòng] và cho mình [1 chỗ ngồi] cạnh cửa sổ. | Mình [0 gặp rất nhiều người] nhưng chỉ nhớ ba cái [1 tên]. | Ai cũng tử tế, và [0 mình rất mong] đến [1 ngày mai].
 
-@ n1-37 | 입문 | 집 | all
-en | A breakfast sandwich | [0 I make] a [1 sandwich]. | [0 I need] two slices of [1 bread]. | I [0 put in] [1 cheese] and ham. | I [0 put in] a [1 tomato] too. | It is ready [0 in] [1 five minutes].
-ko | 아침에 먹는 샌드위치 | [1 샌드위치]를 [0 만들어요]. | [1 빵]이 두 장 [0 필요해요]. | [1 치즈]하고 햄을 [0 넣어요]. | [1 토마토]도 [0 넣어요]. | [1 오 분][0 이면] 다 돼요.
-ja | 朝のサンドイッチ | [1 サンドイッチ]を[0 作ります]。 | [1 パン]が二枚[0 必要です]。 | [1 チーズ]とハムを[0 入れます]。 | [1 トマト]も[0 入れます]。 | [1 五分][0 で]できます。
-zh | 早餐三明治 | [0 我做]一个[1 三明治]。 | [0 需要]两片[1 面包]。 | 我[0 放][1 奶酪]和火腿。 | 我也[0 放][1 番茄]。 | [1 五分钟][0 就]做好了。
-es | Un sándwich para desayunar | [0 Preparo] un [1 sándwich]. | [0 Necesito] dos rebanadas de [1 pan]. | [0 Le pongo] [1 queso] y jamón. | También [0 le pongo] [1 tomate]. | Está listo [0 en] [1 cinco minutos].
-id | Roti Lapis untuk Sarapan | [0 Saya membuat] [1 roti lapis]. | [0 Saya perlu] dua lembar [1 roti]. | Saya [0 menambahkan] [1 keju] dan ham. | Saya juga [0 menambahkan] [1 tomat]. | Roti lapisnya siap [0 dalam] [1 lima menit].
-vi | Bánh mì kẹp buổi sáng | [0 Mình làm] [1 bánh mì kẹp]. | [0 Mình cần] hai lát [1 bánh mì]. | Mình [0 cho] [1 phô mai] và giăm bông vào. | Mình [0 cho] cả [1 cà chua] nữa. | [0 Trong] [1 năm phút] là xong.
+@ n1-52b | 입문 | 회사 | all
+en | Getting ready for a meeting | I [0 have a meeting] with a customer [1 tomorrow] at two. | I made ten [1 pages] of slides and [0 printed them out]. | My voice shakes when I'm nervous, so I [0 practiced out loud] at [1 home]. | My coworker listened and told me to [0 speak more] [1 slowly]. | [0 After the meeting], I'm going to eat something [1 sweet].
+ko | 회의 준비 | [1 내일] 2시에 고객과 [0 회의가 있어요]. | 자료를 열 [1 장] 만들어서 [0 인쇄했어요]. | 긴장하면 목소리가 떨려서 [1 집]에서 [0 소리 내서 연습했어요]. | 동료가 들어 보고 [0 더] [1 천천히] 말하라고 했어요. | [0 회의가 끝나면] [1 단것]을 먹을 거예요.
+ja | 会議の準備 | [1 明日]の二時に、お客さんとの[0 会議があります]。 | 資料を十[1 ページ]作って、[0 印刷しました]。 | 緊張すると声が震えるので、[1 家]で[0 声に出して練習しました]。 | 同僚が聞いてくれて、[0 もっと][1 ゆっくり]話すように言われました。 | [0 会議が終わったら]、[1 甘いもの]を食べます。
+zh | 准备开会 | [1 明天]两点我和客户[0 有个会]。 | 我做了十[1 页]资料，都[0 打印出来了]。 | 我一紧张声音就会抖，所以在[1 家里][0 大声练习了]几遍。 | 同事听了以后，让我说得[0 再][1 慢]一点。 | [0 开完会以后]，我要吃点[1 甜的]。
+es | Preparar una reunión | [0 Tengo una reunión] con un cliente [1 mañana] a las dos. | Hice diez [1 páginas] de diapositivas y [0 las imprimí]. | Con los nervios me tiembla la voz, así que [0 practiqué en voz alta] en [1 casa]. | Mi compañero me escuchó y me dijo que [0 hablara más] [1 despacio]. | [0 Después de la reunión] voy a comer algo [1 dulce].
+id | Persiapan Rapat | Saya [0 ada rapat] dengan pelanggan [1 besok] jam dua. | Saya membuat sepuluh [1 halaman] bahan dan [0 mencetaknya]. | Kalau gugup, suara saya gemetar, jadi saya [0 berlatih dengan suara keras] di [1 rumah]. | Rekan saya mendengarkan dan menyuruh saya [0 berbicara lebih] [1 pelan]. | [0 Setelah rapat], saya mau makan sesuatu yang [1 manis].
+vi | Chuẩn bị cho cuộc họp | [1 Ngày mai] lúc hai giờ mình [0 có cuộc họp] với khách hàng. | Mình làm mười [1 trang] tài liệu và [0 in ra]. | Hễ hồi hộp là giọng mình run nên mình [0 tập nói thành tiếng] ở [1 nhà]. | Đồng nghiệp nghe thử và khuyên mình [0 nói] [1 chậm] hơn. | [0 Họp xong], mình sẽ ăn gì đó [1 ngọt].
 
-@ n1-38 | 입문 | 집 | all
-en | The clock on the wall | [0 This is] my [1 wall clock]. | The [1 clock] [0 is round]. | [0 It is from] my [1 father]. | It is [1 five minutes] [0 slow]. | [0 But] I like this [1 clock].
-ko | 벽에 걸린 시계 | [0 이것은] 우리 집 [1 벽시계]예요. | [1 시계]는 [0 동그래요]. | [1 아버지]가 [0 주신] 시계예요. | [1 오 분] [0 느려요]. | [0 그래도] 저는 이 [1 시계]가 좋아요.
-ja | 壁の時計 | [0 これは]うちの[1 掛け時計]です。 | [1 時計]は[0 丸いです]。 | [1 父]が[0 くれた]時計です。 | [1 五分][0 遅れています]。 | [0 でも]、私はこの[1 時計]が好きです。
-zh | 墙上的钟 | [0 这是]我家的[1 挂钟]。 | 这个[1 钟][0 是圆的]。 | 是[1 爸爸][0 送的]。 | 它[0 慢了][1 五分钟]。 | [0 但是]我喜欢这个[1 钟]。
-es | El reloj de la pared | [0 Este es] mi [1 reloj de pared]. | El [1 reloj] [0 es redondo]. | [0 Es un regalo de] mi [1 padre]. | [0 Va atrasado] [1 cinco minutos]. | [0 Pero] me gusta este [1 reloj].
-id | Jam di Dinding | [0 Ini] [1 jam dinding] saya. | [1 Jam] itu [0 bulat]. | Jam itu [0 pemberian] [1 ayah] saya. | Jam itu [0 terlambat] [1 lima menit]. | [0 Tetapi] saya suka [1 jam] ini.
-vi | Đồng hồ trên tường | [0 Đây là] [1 đồng hồ treo tường] nhà mình. | Cái [1 đồng hồ] [0 hình tròn]. | Đó là [0 quà của] [1 bố] mình. | Nó [0 chạy chậm] [1 năm phút]. | [0 Nhưng] mình thích cái [1 đồng hồ] này.
+@ n1-53b | 입문 | 회사 | all
+en | Taking a day off | I'm [0 taking next] [1 Friday] off. | I [0 asked my boss] last week, and she said it's [1 okay]. | [0 I need to finish] my report by [1 Thursday] night. | A coworker will [0 answer the phone] for me [1 that day]. | I'm not [0 going anywhere], because I just want a long bath and a [1 nap].
+ko | 하루 휴가 내기 | 다음 주 [1 금요일]에 [0 휴가를 내요]. | 지난주에 [0 팀장님께 여쭤봤는데] [1 괜찮다고] 하셨어요. | [1 목요일] 밤까지 보고서를 [0 끝내야 해요]. | [1 그날]은 동료가 저 대신 [0 전화를 받아 줘요]. | [0 어디 가지는 않고] 목욕을 오래 하고 [1 낮잠]을 자려고요.
+ja | 一日休みを取る | 来週の[1 金曜日]に[0 休みを取ります]。 | 先週、[0 上司に聞いたら]、[1 大丈夫]だと言われました。 | [1 木曜日]の夜までに報告書を[0 終わらせなければなりません]。 | [1 その日]は、同僚が代わりに[0 電話に出てくれます]。 | [0 どこにも行かず]、長くお風呂に入って[1 昼寝]をします。
+zh | 请一天假 | 下[1 星期五]我[0 要请一天假]。 | 上星期我[0 问了领导]，她说[1 可以]。 | [1 星期四]晚上之前，我[0 得写完]报告。 | [1 那天]同事会替我[0 接电话]。 | 我[0 哪儿也不去]，就好好泡个澡，睡个[1 午觉]。
+es | Un día libre | [0 Me tomo libre] el [1 viernes] que viene. | La semana pasada [0 se lo pedí a mi jefa] y me dijo que [1 vale]. | [0 Tengo que terminar] el informe antes del [1 jueves] por la noche. | Una compañera va a [0 contestar el teléfono] por mí [1 ese día]. | No voy a [0 ir a ningún sitio], solo un baño largo y una [1 siesta].
+id | Mengambil Cuti Sehari | Saya [0 mengambil cuti] hari [1 Jumat] depan. | Minggu lalu saya [0 bertanya kepada atasan], dan katanya [1 boleh]. | [0 Saya harus menyelesaikan] laporan sebelum [1 Kamis] malam. | Seorang rekan akan [0 menjawab telepon] untuk saya [1 hari itu]. | Saya tidak [0 pergi ke mana-mana], hanya mandi air hangat lama dan [1 tidur siang].
+vi | Xin nghỉ một ngày | [1 Thứ Sáu] tuần sau mình [0 xin nghỉ]. | Tuần trước mình đã [0 hỏi sếp], và chị ấy nói [1 được]. | [0 Mình phải làm xong] báo cáo trước tối [1 thứ Năm]. | [1 Hôm đó] đồng nghiệp sẽ [0 nghe điện thoại] giúp mình. | Mình [0 không đi đâu cả], chỉ tắm thật lâu rồi [1 ngủ trưa].
 
-@ n1-39 | 입문 | 쇼핑 | all
-en | At the stationery store | The [1 notebook] [0 is two dollars]. | The [1 pencil] [0 is one dollar]. | The [1 eraser] [0 is one dollar] too. | [0 I buy] [1 all three]. | It is four [1 dollars] [0 in total].
-ko | 문구점에서 | [1 공책]은 [0 이 달러예요]. | [1 연필]은 [0 일 달러예요]. | [1 지우개]도 [0 일 달러예요]. | [1 세 개 다] [0 사요]. | [0 모두 해서] 사 [1 달러]예요.
-ja | 文房具屋で | [1 ノート]は[0 二ドルです]。 | [1 鉛筆]は[0 一ドルです]。 | [1 消しゴム]も[0 一ドルです]。 | [1 三つとも][0 買います]。 | [0 全部で]四[1 ドル]です。
-zh | 在文具店 | [1 本子][0 两美元]。 | [1 铅笔][0 一美元]。 | [1 橡皮]也是[0 一美元]。 | [1 三样]我都[0 买]。 | [0 一共]四[1 美元]。
-es | En la papelería | El [1 cuaderno] [0 cuesta dos dólares]. | El [1 lápiz] [0 cuesta un dólar]. | La [1 goma] también [0 cuesta un dólar]. | [0 Compro] [1 las tres cosas]. | [0 En total] son cuatro [1 dólares].
-id | Di Toko Alat Tulis | [1 Buku tulisnya] [0 dua dolar]. | [1 Pensilnya] [0 satu dolar]. | [1 Penghapusnya] juga [0 satu dolar]. | [0 Saya membeli] [1 ketiganya]. | [0 Totalnya] empat [1 dolar].
-vi | Ở cửa hàng văn phòng phẩm | [1 Quyển vở] [0 giá hai đô la]. | [1 Bút chì] [0 giá một đô la]. | [1 Cục tẩy] cũng [0 giá một đô la]. | [0 Mình mua] [1 cả ba thứ]. | [0 Tổng cộng] là bốn [1 đô la].
+@ n1-54b | 입문 | 학교 | all
+en | I missed a class | I [0 missed class] on [1 Wednesday] because I was sick. | I [0 emailed my teacher], and she sent me the [1 homework]. | A classmate [0 let me borrow] his [1 notes]. | There was one [1 part] I [0 didn't understand], so I'll ask in class. | [0 It took me] two [1 hours], but now I'm caught up.
+ko | 수업에 빠진 날 | [1 수요일]에 아파서 [0 수업에 빠졌어요]. | [0 선생님께 메일을 보냈더니] [1 숙제]를 보내 주셨어요. | 같은 반 친구가 [1 노트]를 [0 빌려줬어요]. | [0 이해가 안 되는] [1 부분]이 하나 있어서 수업 시간에 물어보려고요. | 두 [1 시간]이 [0 걸렸지만] 이제 다 따라갔어요.
+ja | 授業を休んだ日 | [1 水曜日]に具合が悪くて、[0 授業を休みました]。 | [0 先生にメールしたら]、[1 宿題]を送ってくれました。 | クラスの友だちが[1 ノート]を[0 貸してくれました]。 | [0 わからない][1 部分]が一つあるので、授業で聞きます。 | 二[1 時間][0 かかりましたが]、これで追いつきました。
+zh | 我缺了一节课 | [1 星期三]我生病了，[0 没去上课]。 | 我[0 给老师发了邮件]，她把[1 作业]发给了我。 | 同学把[1 笔记][0 借给了我]。 | 有一个[1 地方]我[0 没看懂]，上课的时候再问。 | 虽然[0 花了]两个[1 小时]，但是现在我跟上了。
+es | Falté a una clase | El [1 miércoles] [0 falté a clase] porque estaba mal. | [0 Le escribí a mi profesora] y me mandó los [1 deberes]. | Un compañero [0 me prestó] sus [1 apuntes]. | Había una [1 parte] que [0 no entendía], así que preguntaré en clase. | [0 Tardé] dos [1 horas], pero ya estoy al día.
+id | Saya Tidak Masuk Kelas | Hari [1 Rabu] saya [0 tidak masuk kelas] karena sakit. | Saya [0 mengirim email ke guru], dan beliau mengirimkan [1 PR]. | Seorang teman sekelas [0 meminjamkan] [1 catatannya]. | Ada satu [1 bagian] yang [0 tidak saya mengerti], jadi akan saya tanyakan di kelas. | [0 Butuh] dua [1 jam], tetapi sekarang saya sudah tidak ketinggalan.
+vi | Mình nghỉ một buổi học | [1 Thứ Tư] mình bị ốm nên [0 nghỉ học]. | Mình [0 gửi email cho cô giáo], và cô gửi [1 bài tập] cho mình. | Một bạn cùng lớp [0 cho mình mượn] [1 vở ghi]. | Có một [1 phần] mình [0 không hiểu] nên mình sẽ hỏi trên lớp. | [0 Mất] hai [1 tiếng], nhưng giờ mình đã theo kịp.
 
-@ n1-40 | 입문 | 회사 | all
-en | Jobs in my family | My [1 uncle] [0 drives a taxi]. | My [1 aunt] [0 works at] a bank. | My [1 cousin] [0 is a teacher]. | [0 I work at] a [1 hospital]. | We all [0 work] [1 hard].
-ko | 우리 가족이 하는 일 | [1 삼촌]은 [0 택시를 운전해요]. | [1 이모]는 은행에서 [0 일해요]. | [1 사촌]은 [0 선생님이에요]. | 저는 [1 병원]에서 [0 일해요]. | 모두 [1 열심히] [0 일해요].
-ja | 家族の仕事 | [1 おじ]は[0 タクシーの運転手です]。 | [1 おば]は銀行で[0 働いています]。 | [1 いとこ]は[0 教師です]。 | 私は[1 病院]で[0 働いています]。 | みんな[1 一生懸命][0 働いています]。
-zh | 家人的工作 | [1 叔叔][0 开出租车]。 | [1 姨妈]在银行[0 工作]。 | [1 表妹][0 是老师]。 | 我在[1 医院][0 工作]。 | 我们都[1 努力][0 工作]。
-es | Los trabajos de mi familia | Mi [1 tío] [0 conduce un taxi]. | Mi [1 tía] [0 trabaja en] un banco. | Mi [1 prima] [0 es profesora]. | [0 Trabajo en] un [1 hospital]. | En mi familia [0 trabajamos] [1 mucho].
-id | Pekerjaan Keluarga Saya | [1 Paman] saya [0 mengemudikan taksi]. | [1 Bibi] saya [0 bekerja di] bank. | [1 Sepupu] saya [0 seorang guru]. | [0 Saya bekerja di] [1 rumah sakit]. | Kami semua [0 bekerja] [1 keras].
-vi | Công việc của người nhà | [1 Chú] mình [0 lái taxi]. | [1 Dì] mình [0 làm ở] ngân hàng. | [1 Em họ] mình [0 là giáo viên]. | [0 Mình làm ở] [1 bệnh viện]. | Cả nhà đều [0 làm việc] [1 chăm chỉ].
+@ n1-55b | 입문 | 학교 | all
+en | Studying for a test | I [0 have a big test] in ten [1 days]. | I [0 study better] in the morning, so I get up at [1 six]. | I do the [1 hard] parts first and [0 save the easy ones for later]. | Every hour, I [0 take a break] and drink some [1 water]. | The [1 night] before, [0 I won't study] and will just go to bed early.
+ko | 시험공부 | 10[1 일] 뒤에 [0 중요한 시험이 있어요]. | 저는 아침에 [0 공부가 더 잘돼서] [1 6시]에 일어나요. | [1 어려운] 부분부터 하고 [0 쉬운 건 나중에 해요]. | 한 시간마다 [0 쉬면서] [1 물]을 마셔요. | 시험 전날 [1 밤]에는 [0 공부하지 않고] 일찍 자려고 해요.
+ja | 試験の勉強 | 十[1 日]後に[0 大事な試験があります]。 | 朝のほうが[0 勉強がはかどるので]、[1 六時]に起きます。 | [1 難しい]ところから始めて、[0 簡単なところはあとにします]。 | 一時間ごとに[0 休憩して]、[1 水]を飲みます。 | 試験の前の[1 夜]は[0 勉強しないで]、早く寝るつもりです。
+zh | 准备考试 | 十[1 天]后我[0 有一个重要的考试]。 | 我早上[0 学得更好]，所以[1 六点]起床。 | 我先做[1 难的]部分，[0 把简单的留到后面]。 | 每过一个小时，我就[0 休息一下]，喝点[1 水]。 | 考试前一天[1 晚上]，[0 我不学习]，只想早点睡。
+es | Estudiar para un examen | [0 Tengo un examen importante] dentro de diez [1 días]. | [0 Estudio mejor] por la mañana, así que me levanto a las [1 seis]. | Primero hago lo [1 difícil] y [0 dejo lo fácil para después]. | Cada hora [0 hago una pausa] y bebo un poco de [1 agua]. | La [1 noche] anterior [0 no voy a estudiar], solo me iré a la cama temprano.
+id | Belajar untuk Ujian | Sepuluh [1 hari] lagi saya [0 ada ujian penting]. | Saya [0 belajar lebih baik] di pagi hari, jadi saya bangun jam [1 enam]. | Saya mengerjakan bagian yang [1 sulit] dulu dan [0 menyimpan yang mudah untuk nanti]. | Setiap jam saya [0 istirahat sebentar] dan minum [1 air]. | [1 Malam] sebelum ujian, [0 saya tidak akan belajar] dan hanya tidur lebih awal.
+vi | Ôn thi | Mười [1 ngày] nữa mình [0 có một kỳ thi quan trọng]. | Buổi sáng mình [0 học tốt hơn] nên mình dậy lúc [1 sáu giờ]. | Mình làm phần [1 khó] trước và [0 để phần dễ lại sau]. | Cứ mỗi tiếng, mình [0 nghỉ một chút] và uống [1 nước]. | [1 Đêm] trước hôm thi, [0 mình sẽ không học] mà chỉ đi ngủ sớm.
 
-@ n1-41 | 입문 | 일상 | all
-en | A book at night | [0 I like] [1 books]. | I [1 read] them [0 at night]. | I [0 read for] [1 thirty minutes]. | This [1 book] [0 is very interesting]. | I [0 want to] [1 read] more.
-ko | 밤에 읽는 책 | 저는 [1 책]을 [0 좋아해요]. | [0 밤에] 책을 [1 읽어요]. | [1 삼십 분] 동안 [0 읽어요]. | 이 [1 책]은 [0 아주 재미있어요]. | 더 [1 읽][0 고 싶어요].
-ja | 夜に読む本 | 私は[1 本]が[0 好きです]。 | [0 夜]、本を[1 読みます]。 | [1 三十分間][0 読みます]。 | この[1 本]は[0 とてもおもしろいです]。 | もっと[1 読み][0 たいです]。
-zh | 晚上看的书 | [0 我喜欢][1 书]。 | [0 晚上]我[1 看书]。 | 我[0 看][1 三十分钟]。 | 这本[1 书][0 非常有意思]。 | 我还[0 想][1 看]。
-es | Un libro por la noche | [0 Me gustan] los [1 libros]. | [0 Por la noche] [1 leo]. | [0 Leo durante] [1 treinta minutos]. | Este [1 libro] [0 es muy interesante]. | [0 Quiero] [1 leer] más.
-id | Buku di Malam Hari | [0 Saya suka] [1 buku]. | [0 Pada malam hari], saya [1 membaca]. | Saya [0 membaca selama] [1 tiga puluh menit]. | [1 Buku] ini [0 sangat menarik]. | Saya [0 ingin] [1 membaca] lagi.
-vi | Cuốn sách buổi tối | [0 Mình thích] [1 sách]. | [0 Buổi tối], mình [1 đọc sách]. | Mình [0 đọc trong] [1 ba mươi phút]. | Cuốn [1 sách] này [0 rất thú vị]. | Mình [0 muốn] [1 đọc] thêm.
+@ n1-56b | 입문 | 여행 | all
+en | Checking in at the hotel | We got to the hotel at [1 noon], but [0 check-in starts at] three. | They [0 kept our bags] at the front desk, so we went out for [1 lunch]. | Our [1 room] is on the ninth floor and [0 looks out on] the sea. | [0 Breakfast is from] seven to ten on the [1 second floor]. | The [1 shower] had no hot water, but they [0 fixed it right away].
+ko | 호텔 체크인 | [1 낮 12시]에 호텔에 왔는데 [0 체크인은 3시부터예요]. | 프런트에서 [0 짐을 맡아 줘서] [1 점심]을 먹으러 나갔어요. | 우리 [1 방]은 9층이고 [0 바다가 보여요]. | [0 아침 식사는] [1 2층]에서 7시부터 10시까지예요. | [1 샤워기]에서 따뜻한 물이 안 나왔는데 [0 바로 고쳐 줬어요].
+ja | ホテルのチェックイン | [1 正午]にホテルに着きましたが、[0 チェックインは]三時からです。 | フロントで[0 荷物を預かってくれたので]、[1 昼ごはん]を食べに出ました。 | [1 部屋]は九階で、[0 海が見えます]。 | [0 朝食は]七時から十時まで、[1 二階]です。 | [1 シャワー]のお湯が出ませんでしたが、[0 すぐに直してくれました]。
+zh | 在酒店办入住 | 我们[1 中午]就到了酒店，可是[0 入住要等到]三点。 | 前台[0 帮我们保管行李]，我们就出去吃[1 午饭]了。 | 我们的[1 房间]在九楼，[0 能看到]大海。 | [0 早餐是]七点到十点，在[1 二楼]。 | [1 淋浴]没有热水，不过他们[0 马上修好了]。
+es | Llegar al hotel | Llegamos al hotel a [1 mediodía], pero [0 la entrada es a partir de] las tres. | En la recepción [0 nos guardaron las maletas] y salimos a [1 comer]. | Nuestra [1 habitación] está en la novena planta y [0 da al] mar. | [0 El desayuno es de] siete a diez en la [1 segunda planta]. | En la [1 ducha] no había agua caliente, pero [0 lo arreglaron enseguida].
+id | Check-in di Hotel | Kami tiba di hotel [1 tengah hari], tetapi [0 check-in mulai jam] tiga. | Resepsionis [0 menyimpan koper kami], jadi kami keluar untuk [1 makan siang]. | [1 Kamar] kami di lantai sembilan dan [0 menghadap ke] laut. | [0 Sarapan dari] jam tujuh sampai jam sepuluh di [1 lantai dua]. | Air panas di [1 pancuran] tidak keluar, tetapi mereka [0 langsung memperbaikinya].
+vi | Nhận phòng khách sạn | Bọn mình đến khách sạn lúc [1 giữa trưa], nhưng [0 giờ nhận phòng là từ] ba giờ. | Lễ tân [0 giữ hành lý giúp] nên bọn mình ra ngoài ăn [1 trưa]. | [1 Phòng] bọn mình ở tầng chín và [0 nhìn ra] biển. | [0 Bữa sáng từ] bảy giờ đến mười giờ ở [1 tầng hai]. | [1 Vòi sen] không có nước nóng, nhưng họ [0 sửa ngay].
 
-@ n1-42 | 입문 | 일상 | all
-en | One week to my birthday | [0 It is] [1 May] now. | [0 Today is] the [1 sixth]. | My [1 birthday] [0 is on] the thirteenth. | [1 One week] [0 is left]. | I often [0 look at] the [1 calendar].
-ko | 생일까지 일주일 | 지금은 [1 오월][0 이에요]. | [0 오늘은] [1 육 일]이에요. | 제 [1 생일]은 [0 십삼 일이에요]. | [1 일주일] [0 남았어요]. | [1 달력]을 자주 [0 봐요].
-ja | 誕生日まで一週間 | 今は[1 五月][0 です]。 | [0 今日は][1 六日]です。 | 私の[1 誕生日]は[0 十三日です]。 | [0 あと][1 一週間]です。 | [1 カレンダー]をよく[0 見ます]。
-zh | 离生日还有一周 | 现在[0 是][1 五月]。 | [0 今天是][1 六号]。 | 我的[1 生日][0 是十三号]。 | [0 还有][1 一个星期]。 | 我常常[0 看][1 日历]。
-es | Una semana para mi cumpleaños | [0 Estamos en] [1 mayo]. | [0 Hoy es] día [1 seis]. | Mi [1 cumpleaños] [0 es el] día trece. | [0 Falta] [1 una semana]. | [0 Miro] mucho el [1 calendario].
-id | Seminggu Lagi Ulang Tahun Saya | [0 Sekarang] bulan [1 Mei]. | [0 Hari ini] [1 tanggal enam]. | [1 Ulang tahun] saya [0 tanggal tiga belas]. | [1 Seminggu] [0 lagi]. | Saya sering [0 melihat] [1 kalender].
-vi | Còn một tuần đến sinh nhật | [0 Bây giờ là] [1 tháng Năm]. | [0 Hôm nay là] [1 mùng sáu]. | [1 Sinh nhật] mình [0 là ngày mười ba]. | [0 Còn] [1 một tuần] nữa. | Mình hay [0 xem] [1 lịch].
+@ n1-57b | 입문 | 여행 | ja
+en | Planning a trip to Kyoto | I'm going to Kyoto with a friend for three [1 days] [0 in the fall]. | We already [0 bought the plane tickets] because they were [1 cheap]. | She wants to see old [1 temples], and [0 I want to try] the local food. | We'll [0 stay in] a small guesthouse near the [1 river]. | [0 We only have] two days left to [1 book] it.
+ko | 교토 여행 계획 | [0 가을에] 친구와 3[1 일] 동안 교토에 가요. | 표가 [1 싸서] [0 비행기표는 벌써 샀어요]. | 친구는 오래된 [1 절]을 보고 싶어 하고 저는 그 지역 음식을 [0 먹어 보고 싶어요]. | [1 강] 근처에 있는 작은 게스트하우스에서 [0 묵을 거예요]. | [1 예약할] 수 있는 날이 [0 이틀밖에 안 남았어요].
+ja | 京都旅行の計画 | [0 秋に]友だちと三[1 日]間、京都へ行きます。 | [1 安かった]ので、[0 飛行機のチケットはもう買いました]。 | 友だちは古い[1 お寺]を見たがっていて、私は地元の料理を[0 食べてみたいです]。 | [1 川]の近くの小さなゲストハウスに[0 泊まります]。 | [1 予約]できるのは、[0 あと二日だけです]。
+zh | 计划去京都旅行 | [0 秋天]我要和朋友去京都玩三[1 天]。 | 因为[1 便宜]，我们已经[0 买好了机票]。 | 她想看古老的[1 寺庙]，[0 我想尝尝]当地的菜。 | 我们会[0 住在][1 河]边的一家小旅馆。 | [0 只剩]两天可以[1 预订]了。
+es | Planear un viaje a Kioto | [0 En otoño] voy a Kioto tres [1 días] con una amiga. | Ya [0 compramos los billetes de avión] porque estaban [1 baratos]. | Ella quiere ver [1 templos] antiguos y [0 yo quiero probar] la comida de allí. | Vamos a [0 alojarnos en] una pensión pequeña cerca del [1 río]. | [0 Solo nos quedan] dos días para [1 reservarla].
+id | Merencanakan Liburan ke Kyoto | [0 Pada musim gugur] saya akan ke Kyoto selama tiga [1 hari] bersama teman. | Kami sudah [0 membeli tiket pesawat] karena [1 murah]. | Dia ingin melihat [1 kuil] tua, dan [0 saya ingin mencoba] makanan setempat. | Kami akan [0 menginap di] rumah tamu kecil dekat [1 sungai]. | [0 Kami hanya punya] dua hari lagi untuk [1 memesannya].
+vi | Lên kế hoạch đi Kyoto | [0 Mùa thu này] mình đi Kyoto ba [1 ngày] với một người bạn. | Bọn mình [0 mua vé máy bay] rồi vì vé [1 rẻ]. | Bạn ấy muốn xem những ngôi [1 chùa] cổ, còn [0 mình muốn thử] món ăn ở đó. | Bọn mình sẽ [0 ở] một nhà nghỉ nhỏ gần [1 sông]. | [0 Chỉ còn] hai ngày để [1 đặt phòng] thôi.
 
-@ n1-43 | 입문 | 약속 | all
-en | My birthday party | [0 Today is] my [1 birthday]. | My [1 friends] [0 come to] my house. | We [0 eat] [1 cake] together. | My friends [0 sing] a [1 song]. | I [0 am very] [1 happy].
-ko | 내 생일 파티 | [0 오늘은] 제 [1 생일]이에요. | [1 친구들]이 우리 집에 [0 와요]. | 같이 [1 케이크]를 [0 먹어요]. | 친구들이 [1 노래]를 [0 불러 줘요]. | 저는 [0 정말] [1 행복해요].
-ja | 私の誕生日パーティー | [0 今日は]私の[1 誕生日]です。 | [1 友だち]がうちに[0 来ます]。 | 一緒に[1 ケーキ]を[0 食べます]。 | 友だちが[1 歌]を[0 歌ってくれます]。 | 私は[0 とても][1 幸せです]。
-zh | 我的生日聚会 | [0 今天是]我的[1 生日]。 | [1 朋友们][0 来]我家。 | 我们一起[0 吃][1 蛋糕]。 | 朋友们给我[0 唱][1 歌]。 | 我[0 非常][1 开心]。
-es | Mi fiesta de cumpleaños | [0 Hoy es] mi [1 cumpleaños]. | Mis [1 amigos] [0 vienen a] mi casa. | [0 Comemos] [1 tarta]. | Mis amigos me [0 cantan] una [1 canción]. | [0 Estoy muy] [1 feliz].
-id | Pesta Ulang Tahun Saya | [0 Hari ini] [1 ulang tahun] saya. | [1 Teman-teman] [0 datang ke] rumah saya. | Kami [0 makan] [1 kue] bersama. | Teman-teman [0 menyanyikan] [1 lagu] untuk saya. | Saya [0 sangat] [1 bahagia].
-vi | Tiệc sinh nhật của mình | [0 Hôm nay là] [1 sinh nhật] mình. | [1 Bạn bè] [0 đến] nhà mình. | Chúng mình cùng [0 ăn] [1 bánh kem]. | Các bạn [0 hát] tặng mình một [1 bài hát]. | Mình [0 rất] [1 hạnh phúc].
+@ n1-58b | 입문 | 여행 | all
+en | Showing you my town | [0 If you visit] my town, come in [1 spring]. | [0 You can walk] along the lake and see the [1 flowers]. | There's a [1 night] market [0 every Friday], and the dumplings are the best. | [0 You don't need] a car because the [1 buses] come often. | There isn't much to do on [1 Monday], since [0 most shops are closed].
+ko | 우리 동네를 소개할게요 | 우리 동네에 [0 온다면] [1 봄]에 오세요. | 호수를 따라 걸으면서 [1 꽃]을 [0 볼 수 있어요]. | [0 금요일마다] [1 야시장]이 열리는데 만두가 제일 맛있어요. | [1 버스]가 자주 와서 차는 [0 없어도 돼요]. | [1 월요일]에는 [0 문을 닫는 가게가 많아서] 할 게 별로 없어요.
+ja | 私の町を紹介します | 私の町に[0 来るなら]、[1 春]に来てください。 | 湖に沿って歩きながら、[1 花]を[0 見ることができます]。 | [0 毎週金曜日に][1 夜市]があって、ギョーザが一番おいしいです。 | [1 バス]がよく来るので、車は[0 なくても大丈夫です]。 | [1 月曜日]は[0 閉まっている店が多いので]、あまりすることがありません。
+zh | 介绍一下我住的小城 | [0 如果你来]我们这里，最好[1 春天]来。 | [0 你可以]沿着湖边走，看看[1 花]。 | [0 每个星期五]有[1 夜市]，饺子最好吃。 | [1 公交车]很多，所以[0 不需要]开车。 | [1 星期一][0 很多店不开门]，没什么可玩的。
+es | Te enseño mi ciudad | [0 Si vienes a] mi ciudad, ven en [1 primavera]. | [0 Puedes pasear] junto al lago y ver las [1 flores]. | [0 Todos los viernes] hay un mercado de [1 noche] y las empanadillas son lo mejor. | [0 No necesitas] coche, porque los [1 autobuses] pasan a menudo. | Los [1 lunes] no hay mucho que hacer, porque [0 casi todo está cerrado].
+id | Mengenalkan Kota Saya | [0 Kalau berkunjung ke] kota saya, datanglah saat [1 musim semi]. | [0 Anda bisa berjalan] di tepi danau dan melihat [1 bunga]. | [0 Setiap hari Jumat] ada pasar [1 malam], dan pangsitnya paling enak. | [0 Anda tidak perlu] mobil karena [1 busnya] sering lewat. | Hari [1 Senin] tidak banyak kegiatan karena [0 kebanyakan toko tutup].
+vi | Giới thiệu nơi mình sống | [0 Nếu bạn đến] chỗ mình, hãy đến vào [1 mùa xuân]. | [0 Bạn có thể đi dạo] dọc bờ hồ và ngắm [1 hoa]. | [0 Thứ Sáu nào] cũng có chợ [1 đêm], và bánh bao là ngon nhất. | [0 Bạn không cần] ô tô vì [1 xe buýt] chạy thường xuyên. | [1 Thứ Hai] không có nhiều thứ để chơi vì [0 đa số cửa hàng đóng cửa].
 
-@ n1-44 | 입문 | 일상 | all
-en | Errands in town | [0 First], I go to the [1 bank]. | [0 Next], I visit the [1 post office]. | It is [0 next to] the [1 bank]. | I [0 buy] [1 vegetables] at the market. | [0 Now] I go [1 home].
-ko | 볼일 보는 날 | [0 먼저] [1 은행]에 가요. | [0 그다음에] [1 우체국]에 가요. | 우체국은 [1 은행] [0 옆에 있어요]. | 시장에서 [1 채소]를 [0 사요]. | [0 이제] [1 집]에 가요.
-ja | 用事の日 | [0 まず]、[1 銀行]に行きます。 | [0 それから]、[1 郵便局]に行きます。 | 郵便局は[1 銀行]の[0 隣にあります]。 | 市場で[1 野菜]を[0 買います]。 | [0 これから][1 家]に帰ります。
-zh | 出门办事 | 我[0 先]去[1 银行]。 | [0 然后]去[1 邮局]。 | 邮局在[1 银行][0 旁边]。 | 我在市场[0 买][1 蔬菜]。 | [0 现在]我回[1 家]。
-es | Recados en el centro | [0 Primero] voy al [1 banco]. | [0 Luego] voy a [1 Correos]. | Correos está [0 al lado del] [1 banco]. | [0 Compro] [1 verduras] en el mercado. | [0 Ahora] vuelvo a [1 casa].
-id | Banyak Urusan di Kota | [0 Pertama], saya pergi ke [1 bank]. | [0 Setelah itu], saya pergi ke [1 kantor pos]. | Kantor pos ada [0 di sebelah] [1 bank]. | Saya [0 membeli] [1 sayur] di pasar. | [0 Sekarang] saya pulang ke [1 rumah].
-vi | Đi công việc | [0 Đầu tiên], mình đến [1 ngân hàng]. | [0 Sau đó] mình đến [1 bưu điện]. | Bưu điện ở [0 bên cạnh] [1 ngân hàng]. | Mình [0 mua] [1 rau] ở chợ. | [0 Bây giờ] mình về [1 nhà].
+@ n1-59b | 입문 | 드라마·영화 | all
+en | A movie I liked | Last night I [0 watched a movie] about a small [1 restaurant]. | [0 It's about] a father and son who don't [1 talk] much. | They [0 become closer] while they [1 cook] together. | I [0 watched it with subtitles] and learned some new [1 words]. | It's a quiet [1 story], but [0 I'd like to] see it again.
+ko | 마음에 든 영화 | 어젯밤에 작은 [1 식당]이 나오는 [0 영화를 봤어요]. | [1 말]이 별로 없는 아버지와 아들[0 에 대한 이야기예요]. | 두 사람은 같이 [1 요리하면서] [0 가까워져요]. | [0 자막을 켜고 봐서] 새 [1 단어]도 몇 개 배웠어요. | 조용한 [1 이야기]지만 한 번 더 보[0 고 싶어요].
+ja | 気に入った映画 | 昨日の夜、小さな[1 食堂]の[0 映画を見ました]。 | あまり[1 話さない]父と息子[0 の話です]。 | 二人は一緒に[1 料理をしながら]、[0 仲よくなっていきます]。 | [0 字幕をつけて見たので]、新しい[1 言葉]もいくつか覚えました。 | 静かな[1 話]ですが、もう一度見[0 たいです]。
+zh | 一部我喜欢的电影 | 昨晚我[0 看了一部电影]，讲的是一家小[1 餐馆]。 | [0 故事说的是]一对不太[1 说话]的父子。 | 他们一起[1 做饭]，慢慢[0 变得亲近了]。 | 我[0 开着字幕看]，还学了几个新[1 词]。 | [1 故事]很安静，但是[0 我想]再看一遍。
+es | Una película que me gustó | Anoche [0 vi una película] sobre un [1 restaurante] pequeño. | [0 Trata de] un padre y un hijo que no [1 hablan] mucho. | Mientras [1 cocinan] juntos, [0 se acercan más]. | [0 La vi con subtítulos] y aprendí algunas [1 palabras] nuevas. | Es una [1 historia] tranquila, pero [0 me gustaría] verla otra vez.
+id | Film yang Saya Suka | Tadi malam saya [0 menonton film] tentang sebuah [1 rumah makan] kecil. | [0 Ceritanya tentang] ayah dan anak yang jarang [1 berbicara]. | Mereka [0 menjadi lebih dekat] sambil [1 memasak] bersama. | Saya [0 menontonnya dengan subtitel] dan belajar beberapa [1 kata] baru. | [1 Ceritanya] tenang, tetapi [0 saya ingin] menontonnya lagi.
+vi | Một bộ phim mình thích | Tối qua mình [0 xem một bộ phim] về một [1 quán ăn] nhỏ. | [0 Phim kể về] hai bố con ít [1 nói chuyện] với nhau. | Họ [0 trở nên gần gũi hơn] khi cùng nhau [1 nấu ăn]. | Mình [0 xem có phụ đề] nên học được vài [1 từ] mới. | Đó là một [1 câu chuyện] nhẹ nhàng, nhưng [0 mình muốn] xem lại lần nữa.
 
-@ n1-45 | 입문 | 집 | all
-en | The way to my house | I [0 come out of] the [1 station]. | I [0 go] [1 straight]. | I [0 turn] [1 left] at the bank. | I [0 walk for] [1 five minutes]. | My house is [0 on the] [1 right].
-ko | 우리 집 가는 길 | [1 역]에서 [0 나와요]. | [1 쭉] [0 가요]. | 은행 앞에서 [1 왼쪽]으로 [0 돌아요]. | [1 오 분] 동안 [0 걸어요]. | 우리 집은 [1 오른쪽]에 [0 있어요].
-ja | うちまでの道 | [1 駅]を[0 出ます]。 | [1 まっすぐ][0 行きます]。 | 銀行の角を[1 左]に[0 曲がります]。 | [1 五分][0 歩きます]。 | うちは[1 右側]に[0 あります]。
-zh | 回家的路 | 我[0 走出][1 车站]。 | [1 一直][0 往前走]。 | 在银行那里往[1 左][0 拐]。 | 再[0 走][1 五分钟]。 | 我家[0 在][1 右边]。
-es | El camino a mi casa | [0 Salgo de] la [1 estación]. | [0 Sigo] [1 todo recto]. | En el banco [0 giro] a la [1 izquierda]. | [0 Camino] [1 cinco minutos]. | Mi casa está [0 a la] [1 derecha].
-id | Jalan ke Rumah Saya | Saya [0 keluar dari] [1 stasiun]. | Saya [0 berjalan] [1 lurus]. | Di dekat bank, saya [0 belok] [1 kiri]. | Saya [0 berjalan selama] [1 lima menit]. | Rumah saya [0 ada di sebelah] [1 kanan].
-vi | Đường về nhà mình | Mình [0 ra khỏi] [1 nhà ga]. | Mình [0 đi] [1 thẳng]. | Đến ngân hàng, mình [0 rẽ] [1 trái]. | Mình [0 đi bộ] [1 năm phút]. | Nhà mình [0 ở bên] [1 phải].
-
-@ n1-46 | 입문 | 회사 | all
-en | The subway to work | I [0 take] the [1 subway] to work. | The [1 station] [0 is near] my house. | I [0 change trains] [1 once]. | It [0 takes] [1 thirty minutes]. | The [1 subway] [0 is fast].
-ko | 지하철로 회사 가기 | 저는 [1 지하철]을 [0 타고] 회사에 가요. | [1 역]은 집에서 [0 가까워요]. | [1 한 번] [0 갈아타요]. | [1 삼십 분] [0 걸려요]. | [1 지하철]은 [0 빨라요].
-ja | 地下鉄で会社へ | 私は[1 地下鉄]に[0 乗って]会社に行きます。 | [1 駅]は家から[0 近いです]。 | [1 一回][0 乗り換えます]。 | [1 三十分][0 かかります]。 | [1 地下鉄]は[0 速いです]。
-zh | 坐地铁去公司 | 我[0 坐][1 地铁]去上班。 | [1 地铁站][0 离我家很近]。 | 我要[0 换乘][1 一次]。 | [0 要坐][1 三十分钟]。 | [1 地铁][0 很快]。
-es | En metro al trabajo | [0 Tomo] el [1 metro] para ir al trabajo. | La [1 estación] [0 está cerca] de casa. | [0 Hago transbordo] [1 una vez]. | [0 Tardo] [1 treinta minutos]. | El [1 metro] [0 es rápido].
-id | Naik Kereta Bawah Tanah | Saya [0 naik] [1 kereta bawah tanah] ke kantor. | [1 Stasiunnya] [0 dekat] dari rumah saya. | Saya [0 ganti kereta] [1 satu kali]. | [0 Butuh waktu] [1 tiga puluh menit]. | [1 Kereta bawah tanah] [0 cepat].
-vi | Đi làm bằng tàu điện ngầm | Mình [0 đi] [1 tàu điện ngầm] đến chỗ làm. | [1 Ga tàu] [0 gần] nhà mình. | Mình [0 đổi tàu] [1 một lần]. | [0 Mất] [1 ba mươi phút]. | [1 Tàu điện ngầm] [0 rất nhanh].
-
-@ n1-47 | 입문 | 카페·식당 | all
-en | Orange juice with ice | [0 It is] [1 hot] today. | [0 I want] a cold [1 drink]. | [0 I order] [1 orange juice]. | [0 There is] a lot of [1 ice]. | I [0 drink] it all [1 quickly].
-ko | 얼음 넣은 오렌지 주스 | [0 오늘은] [1 더워요]. | 시원한 [1 음료수]를 [0 마시고 싶어요]. | [1 오렌지 주스]를 [0 시켜요]. | [1 얼음]이 많이 [0 들어 있어요]. | [1 금방] 다 [0 마셔요].
-ja | 氷入りのオレンジジュース | [0 今日は][1 暑いです]。 | 冷たい[1 飲み物]が[0 飲みたいです]。 | [1 オレンジジュース]を[0 注文します]。 | [1 氷]がたくさん[0 入っています]。 | [1 すぐに]全部[0 飲みます]。
-zh | 加冰的橙汁 | [0 今天]很[1 热]。 | [0 我想喝]冰的[1 饮料]。 | [0 我点]一杯[1 橙汁]。 | 里面[0 有]很多[1 冰块]。 | 我[1 很快]就[0 喝]完了。
-es | Zumo de naranja con hielo | Hoy [0 hace] [1 calor]. | [0 Quiero] una [1 bebida] fría. | [0 Pido] un [1 zumo de naranja]. | [0 Tiene] mucho [1 hielo]. | [0 Me lo bebo] todo [1 rápido].
-id | Jus Jeruk dengan Es | [0 Hari ini] [1 panas]. | [0 Saya mau] [1 minuman] dingin. | [0 Saya memesan] [1 jus jeruk]. | [1 Esnya] [0 banyak]. | Saya [0 meminumnya] sampai habis [1 dengan cepat].
-vi | Nước cam đá | [0 Hôm nay] trời [1 nóng]. | [0 Mình muốn uống] [1 nước] mát. | [0 Mình gọi] [1 nước cam]. | Trong cốc [0 có] nhiều [1 đá]. | Mình [0 uống] hết [1 rất nhanh].
-
-@ n1-48 | 입문 | 일상 | all
-en | Soccer on Sundays | I [0 play] [1 soccer] on Sundays. | Our [1 team] [0 has] eleven people. | I [0 run] [1 a lot]. | I [0 can't run] very [1 fast]. | [0 But] soccer is really [1 fun].
-ko | 일요일의 축구 | 저는 일요일마다 [1 축구]를 [0 해요]. | 우리 [1 팀]은 [0 열한 명이에요]. | 저는 [1 많이] [0 뛰어요]. | [1 빨리]는 [0 못 뛰어요]. | [0 그래도] 축구는 정말 [1 재미있어요].
-ja | 日曜日のサッカー | 私は毎週日曜日に[1 サッカー]を[0 します]。 | 私たちの[1 チーム]は[0 十一人です]。 | 私は[1 たくさん][0 走ります]。 | あまり[1 速く]は[0 走れません]。 | [0 でも]、サッカーは本当に[1 楽しいです]。
-zh | 星期天踢足球 | 我每个星期天[0 踢][1 足球]。 | 我们[1 队][0 有]十一个人。 | 我要[0 跑][1 很多路]。 | 我[0 跑不][1 快]。 | [0 但是]踢足球真的很[1 有意思]。
-es | Fútbol los domingos | [0 Juego al] [1 fútbol] los domingos. | En mi [1 equipo] [0 somos] once. | [0 Corro] [1 mucho]. | [0 No puedo correr] muy [1 rápido]. | [0 Pero] el fútbol es muy [1 divertido].
-id | Sepak Bola Hari Minggu | Saya [0 bermain] [1 sepak bola] setiap hari Minggu. | [1 Tim] kami [0 ada] sebelas orang. | Saya [1 banyak] [0 berlari]. | Saya [0 tidak bisa berlari] [1 cepat]. | [0 Tetapi] sepak bola sangat [1 seru].
-vi | Đá bóng ngày Chủ nhật | Chủ nhật nào mình cũng [0 đá] [1 bóng]. | [1 Đội] mình [0 có] mười một người. | Mình [0 chạy] [1 rất nhiều]. | Mình [0 chạy không] [1 nhanh] lắm. | [0 Nhưng] đá bóng [1 vui] lắm.
-
-@ n1-49 | 입문 | 일상 | all
-en | My old guitar | [0 I have] an old [1 guitar]. | [0 I can play] [1 three songs]. | I [0 practice] [1 every evening]. | My [1 fingers] [0 hurt] a little. | [0 I want to learn] more [1 songs].
-ko | 오래된 기타 | 저는 오래된 [1 기타]가 [0 있어요]. | [1 노래 세 곡]을 [0 칠 수 있어요]. | [1 저녁마다] [0 연습해요]. | [1 손가락]이 조금 [0 아파요]. | [1 노래]를 더 [0 배우고 싶어요].
-ja | 古いギター | 私は古い[1 ギター]を[0 持っています]。 | [1 三曲][0 弾けます]。 | [1 毎晩][0 練習します]。 | [1 指]が少し[0 痛いです]。 | もっと[1 曲]を[0 覚えたいです]。
-zh | 我的旧吉他 | [0 我有]一把旧[1 吉他]。 | [0 我会弹][1 三首歌]。 | 我[1 每天晚上]都[0 练习]。 | [1 手指][0 有点疼]。 | [0 我想学]更多的[1 歌]。
-es | Mi vieja guitarra | [0 Tengo] una [1 guitarra] vieja. | [0 Sé tocar] [1 tres canciones]. | [0 Practico] [1 todas las noches]. | [0 Me duelen] un poco los [1 dedos]. | [0 Quiero aprender] más [1 canciones].
-id | Gitar Tua Saya | [0 Saya punya] [1 gitar] tua. | [0 Saya bisa memainkan] [1 tiga lagu]. | Saya [0 berlatih] [1 setiap malam]. | [1 Jari] saya [0 agak sakit]. | [0 Saya ingin belajar] lebih banyak [1 lagu].
-vi | Cây đàn guitar cũ | [0 Mình có] một cây [1 đàn guitar] cũ. | [0 Mình chơi được] [1 ba bài hát]. | [1 Tối nào] mình cũng [0 luyện tập]. | [1 Ngón tay] mình [0 hơi đau]. | [0 Mình muốn học] thêm nhiều [1 bài hát].
-
-@ n1-50 | 입문 | 집 | all
-en | Boiling eggs | I [0 put] [1 water] in a pot. | I [0 put in] two [1 eggs]. | I [0 boil] them for [1 ten minutes]. | I [0 put] them in [1 cold water]. | The boiled [1 eggs] [0 are ready].
-ko | 계란 삶기 | 냄비에 [1 물]을 [0 부어요]. | [1 계란]을 두 개 [0 넣어요]. | [1 십 분] 동안 [0 삶아요]. | 계란을 [1 찬물]에 [0 담가요]. | 삶은 [1 계란]이 [0 다 됐어요].
-ja | ゆで卵を作る | 鍋に[1 水]を[0 入れます]。 | [1 卵]を二つ[0 入れます]。 | [1 十分][0 ゆでます]。 | 卵を[1 冷たい水]に[0 入れます]。 | ゆで[1 卵]の[0 出来上がりです]。
-zh | 煮鸡蛋 | 我在锅里[0 倒][1 水]。 | [0 放进]两个[1 鸡蛋]。 | [0 煮][1 十分钟]。 | 把鸡蛋[0 放进][1 冷水]里。 | 煮[1 鸡蛋][0 做好了]。
-es | Huevos cocidos | [0 Pongo] [1 agua] en una olla. | [0 Meto] dos [1 huevos]. | Los [0 cuezo] [1 diez minutos]. | Los [0 pongo] en [1 agua fría]. | Los [1 huevos] cocidos ya [0 están listos].
-id | Merebus Telur | Saya [0 menuangkan] [1 air] ke panci. | Saya [0 memasukkan] dua butir [1 telur]. | Saya [0 merebusnya] selama [1 sepuluh menit]. | Saya [0 merendamnya] di [1 air dingin]. | [1 Telur] rebusnya [0 sudah siap].
-vi | Luộc trứng | Mình [0 đổ] [1 nước] vào nồi. | Mình [0 cho] hai quả [1 trứng] vào. | Mình [0 luộc] trong [1 mười phút]. | Mình [0 ngâm] trứng vào [1 nước lạnh]. | [1 Trứng] luộc [0 xong rồi].
-
-@ n1-51 | 입문 | 집 | all
-en | Washing my hands | I [0 come] [1 home]. | I [0 wash] my [1 hands] first. | I [0 use] [1 soap]. | I [0 wash for] [1 thirty seconds]. | I [0 dry] them with a [1 towel].
-ko | 손 씻기 | [1 집]에 [0 와요]. | 먼저 [1 손]을 [0 씻어요]. | [1 비누]를 [0 써요]. | [1 삼십 초] 동안 [0 씻어요]. | [1 수건]으로 물기를 [0 닦아요].
-ja | 手を洗う | [1 家]に[0 帰ります]。 | まず[1 手]を[0 洗います]。 | [1 せっけん]を[0 使います]。 | [1 三十秒間][0 洗います]。 | [1 タオル]で手を[0 ふきます]。
-zh | 洗手 | 我[0 回到][1 家]。 | 我先[0 洗][1 手]。 | 我[0 用][1 肥皂]。 | 我[0 洗][1 三十秒]。 | 我用[1 毛巾][0 擦干]手。
-es | Lavarse las manos | [0 Llego a] [1 casa]. | Primero [0 me lavo] las [1 manos]. | [0 Uso] [1 jabón]. | [0 Me las lavo durante] [1 treinta segundos]. | [0 Me las seco] con una [1 toalla].
-id | Mencuci Tangan | Saya [0 pulang ke] [1 rumah]. | Saya [0 mencuci] [1 tangan] dulu. | Saya [0 memakai] [1 sabun]. | Saya [0 mencucinya selama] [1 tiga puluh detik]. | Saya [0 mengeringkannya] dengan [1 handuk].
-vi | Rửa tay | Mình [0 về đến] [1 nhà]. | Mình [0 rửa] [1 tay] trước. | Mình [0 dùng] [1 xà phòng]. | Mình [0 rửa trong] [1 ba mươi giây]. | Mình [0 lau] tay bằng [1 khăn].
-
-@ n1-52 | 입문 | 집 | all
-en | Cleaning day | I [0 open] all the [1 windows]. | I [0 wipe] the [1 floor]. | I [0 wash] the [1 dishes]. | I [0 take out] the [1 trash]. | [0 Now] the house is [1 clean].
-ko | 청소하는 날 | [1 창문]을 다 [0 열어요]. | [1 바닥]을 [0 닦아요]. | [1 설거지]를 [0 해요]. | [1 쓰레기]를 [0 버려요]. | [0 이제] 집이 [1 깨끗해요].
-ja | 掃除の日 | [1 窓]を全部[0 開けます]。 | [1 床]を[0 ふきます]。 | [1 お皿]を[0 洗います]。 | [1 ごみ]を[0 出します]。 | [0 これで]、家が[1 きれい]になりました。
-zh | 大扫除 | 我[0 打开]所有的[1 窗户]。 | 我[0 擦][1 地板]。 | 我[0 洗][1 碗]。 | 我[0 倒][1 垃圾]。 | [0 现在]家里很[1 干净]。
-es | Día de limpieza | [0 Abro] todas las [1 ventanas]. | [0 Friego] el [1 suelo]. | [0 Lavo] los [1 platos]. | [0 Saco] la [1 basura]. | [0 Ahora] la casa está [1 limpia].
-id | Hari Bersih-Bersih | Saya [0 membuka] semua [1 jendela]. | Saya [0 mengepel] [1 lantai]. | Saya [0 mencuci] [1 piring]. | Saya [0 membuang] [1 sampah]. | [0 Sekarang] rumah sudah [1 bersih].
-vi | Ngày dọn nhà | Mình [0 mở] hết [1 cửa sổ]. | Mình [0 lau] [1 sàn nhà]. | Mình [0 rửa] [1 bát]. | Mình [0 đổ] [1 rác]. | [0 Bây giờ] nhà [1 sạch] rồi.
-
-@ n1-53 | 입문 | 일상 | all
-en | A bench in the park | The park [0 has] a [1 lake]. | [1 Children] [0 are playing] there. | I [0 sit on] a [1 bench]. | [0 I eat] an [1 apple]. | I [0 rest] here for [1 an hour].
-ko | 공원 벤치 | 공원에 [1 호수]가 [0 있어요]. | 거기에서 [1 아이들]이 [0 놀고 있어요]. | 저는 [1 벤치]에 [0 앉아요]. | [1 사과]를 [0 먹어요]. | 여기에서 [1 한 시간] 동안 [0 쉬어요].
-ja | 公園のベンチ | 公園に[1 湖]が[0 あります]。 | そこで[1 子どもたち]が[0 遊んでいます]。 | 私は[1 ベンチ]に[0 座ります]。 | [1 りんご]を[0 食べます]。 | ここで[1 一時間][0 休みます]。
-zh | 公园的长椅 | 公园里[0 有]一片[1 湖]。 | [1 孩子们]在那里[0 玩]。 | 我[0 坐在][1 长椅]上。 | [0 我吃]一个[1 苹果]。 | 我在这里[0 休息][1 一个小时]。
-es | Un banco en el parque | En el parque [0 hay] un [1 lago]. | Allí [0 están jugando] unos [1 niños]. | [0 Me siento en] un [1 banco]. | [0 Me como] una [1 manzana]. | [0 Descanso] aquí [1 una hora].
-id | Bangku di Taman | [0 Ada] [1 danau] di taman. | [1 Anak-anak] [0 sedang bermain] di sana. | Saya [0 duduk di] [1 bangku]. | [0 Saya makan] [1 apel]. | Saya [0 beristirahat] di sini selama [1 satu jam].
-vi | Ghế đá trong công viên | Trong công viên [0 có] một cái [1 hồ]. | [1 Trẻ con] [0 đang chơi] ở đó. | Mình [0 ngồi trên] [1 ghế đá]. | [0 Mình ăn] một quả [1 táo]. | Mình [0 nghỉ] ở đây [1 một tiếng].
-
-@ n1-54 | 입문 | 여행 | all
-en | The sea in summer | I [0 go to] the [1 beach]. | The [1 water] [0 is cold]. | The [1 sand] [0 is hot]. | I [0 swim for] [1 an hour]. | [0 I eat] [1 ice cream] too.
-ko | 여름 바다 | 저는 [1 바다]에 [0 가요]. | [1 물]이 [0 차가워요]. | [1 모래]는 [0 뜨거워요]. | [1 한 시간] 동안 [0 수영해요]. | [1 아이스크림]도 [0 먹어요].
-ja | 夏の海 | 私は[1 海]に[0 行きます]。 | [1 水]が[0 冷たいです]。 | [1 砂]は[0 熱いです]。 | [1 一時間][0 泳ぎます]。 | [1 アイスクリーム]も[0 食べます]。
-zh | 夏天的海边 | 我[0 去][1 海边]。 | [1 海水][0 很凉]。 | [1 沙子][0 很烫]。 | 我[0 游][1 一个小时]。 | 我也[0 吃][1 冰淇淋]。
-es | El mar en verano | [0 Voy a] la [1 playa]. | El [1 agua] [0 está fría]. | La [1 arena] [0 está caliente]. | [0 Nado] [1 una hora]. | También [0 como] un [1 helado].
-id | Laut di Musim Panas | Saya [0 pergi ke] [1 pantai]. | [1 Airnya] [0 dingin]. | [1 Pasirnya] [0 panas]. | Saya [0 berenang selama] [1 satu jam]. | Saya juga [0 makan] [1 es krim].
-vi | Biển mùa hè | Mình [0 đi] [1 biển]. | [1 Nước] [0 mát lạnh]. | [1 Cát] thì [0 nóng]. | Mình [0 bơi] [1 một tiếng]. | Mình [0 ăn] cả [1 kem] nữa.
-
-@ n1-55 | 입문 | 일상 | all
-en | Mina next door | Mina [0 lives] [1 next door]. | She [0 says hello] [1 every morning]. | She sometimes [0 gives me] [1 fruit]. | [0 I give] her [1 cookies]. | We [0 get along] [1 well].
-ko | 옆집 미나 씨 | [1 옆집]에 미나 씨가 [0 살아요]. | 미나 씨는 [1 아침마다] [0 인사해요]. | 가끔 [1 과일]을 [0 줘요]. | 저는 [1 쿠키]를 [0 줘요]. | 우리는 [0 사이가] [1 좋아요].
-ja | お隣のミナさん | [1 隣の家]にミナさんが[0 住んでいます]。 | ミナさんは[1 毎朝][0 あいさつをしてくれます]。 | ときどき[1 果物]を[0 くれます]。 | 私は[1 クッキー]を[0 あげます]。 | 私たちは[0 仲が][1 いいです]。
-zh | 邻居美娜 | 美娜[0 住在][1 隔壁]。 | 她[1 每天早上]都[0 跟我打招呼]。 | 她有时候[0 送我][1 水果]。 | [0 我送]她[1 饼干]。 | 我们[0 关系][1 很好]。
-es | Mi vecina Mina | Mina [0 vive] [1 al lado]. | Me [0 saluda] [1 todas las mañanas]. | A veces [0 me da] [1 fruta]. | Yo [0 le doy] [1 galletas]. | [0 Nos llevamos] [1 bien].
-id | Mina, Tetangga Saya | Mina [0 tinggal di] [1 sebelah rumah]. | Dia [0 menyapa saya] [1 setiap pagi]. | Kadang-kadang dia [0 memberi saya] [1 buah]. | [0 Saya memberi] dia [1 kue kering]. | [0 Hubungan kami] [1 baik].
-vi | Mina nhà bên cạnh | Mina [0 sống ở] [1 nhà bên cạnh]. | [1 Sáng nào] chị ấy cũng [0 chào mình]. | Thỉnh thoảng chị ấy [0 cho mình] [1 trái cây]. | [0 Mình tặng] chị ấy [1 bánh quy]. | Chúng mình [0 chơi với nhau] [1 rất thân].
-
-@ n1-56 | 입문 | 학교 | all
-en | My teacher | My [1 teacher] [0 is very kind]. | She [0 speaks] [1 slowly]. | I [0 ask] many [1 questions]. | She [0 always] [1 answers]. | Her [1 class] [0 is fun].
-ko | 우리 선생님 | 우리 [1 선생님]은 [0 아주 친절하세요]. | 선생님은 [1 천천히] [0 말씀하세요]. | 저는 [1 질문]을 많이 [0 해요]. | 선생님은 [0 항상] [1 대답해 주세요]. | 선생님 [1 수업]은 [0 재미있어요].
-ja | 私の先生 | 私の[1 先生]は[0 とても優しいです]。 | 先生は[1 ゆっくり][0 話します]。 | 私はたくさん[1 質問]を[0 します]。 | 先生は[0 いつも][1 答えてくれます]。 | 先生の[1 授業]は[0 楽しいです]。
-zh | 我的老师 | 我的[1 老师][0 非常亲切]。 | 她[0 说话][1 很慢]。 | 我[0 问]很多[1 问题]。 | 她[0 总是][1 回答]我。 | 她的[1 课][0 很有意思]。
-es | Mi profesora | Mi [1 profesora] [0 es muy amable]. | [0 Habla] [1 despacio]. | Yo [0 hago] muchas [1 preguntas]. | Ella [0 siempre] [1 responde]. | Su [1 clase] [0 es divertida].
-id | Guru Saya | [1 Guru] saya [0 sangat baik]. | Beliau [0 berbicara] [1 pelan-pelan]. | Saya [0 mengajukan] banyak [1 pertanyaan]. | Beliau [0 selalu] [1 menjawab]. | [1 Kelasnya] [0 menyenangkan].
-vi | Cô giáo của mình | [1 Cô giáo] mình [0 rất tốt bụng]. | Cô [0 nói] [1 chậm rãi]. | Mình [0 đặt] nhiều [1 câu hỏi]. | Cô [0 luôn] [1 trả lời]. | [1 Giờ học] của cô [0 rất vui].
-
-@ n1-57 | 입문 | 일상 | all
-en | A walk with Coco | My [1 dog's name] [0 is Coco]. | Coco [0 likes] [1 walks]. | We [0 go out] [1 every evening]. | Coco [0 runs] [1 fast]. | I [0 run] [1 with] Coco.
-ko | 코코와 하는 산책 | 우리 [1 강아지 이름]은 [0 코코예요]. | 코코는 [1 산책]을 [0 좋아해요]. | 우리는 [1 저녁마다] [0 밖에 나가요]. | 코코는 [1 빨리] [0 달려요]. | 저도 코코하고 [1 같이] [0 달려요].
-ja | ココと散歩 | うちの[1 犬の名前]は[0 ココです]。 | ココは[1 散歩]が[0 好きです]。 | [1 毎日夕方]、一緒に[0 出かけます]。 | ココは[1 速く][0 走ります]。 | 私もココと[1 一緒に][0 走ります]。
-zh | 和可可散步 | 我家的[1 狗][0 叫可可]。 | 可可[0 喜欢][1 散步]。 | 我们[1 每天傍晚]都[0 出门]。 | 可可[0 跑]得[1 很快]。 | 我也[1 跟]可可一起[0 跑]。
-es | Un paseo con Coco | Mi [1 perro] [0 se llama Coco]. | A Coco [0 le gustan] los [1 paseos]. | [0 Salimos] [1 todas las tardes]. | Coco [0 corre] [1 rápido]. | Yo [0 corro] [1 con] Coco.
-id | Jalan-Jalan dengan Coco | [1 Nama anjing] saya [0 Coco]. | Coco [0 suka] [1 jalan-jalan]. | Kami [0 pergi keluar] [1 setiap sore]. | Coco [0 berlari] [1 cepat]. | Saya [0 berlari] [1 bersama] Coco.
-vi | Đi dạo với Coco | [1 Con chó] nhà mình [0 tên là Coco]. | Coco [0 thích] [1 đi dạo]. | [1 Chiều nào] chúng mình cũng [0 ra ngoài]. | Coco [0 chạy] [1 nhanh]. | Mình [0 chạy] [1 cùng] Coco.
-
-@ n1-58 | 입문 | 집 | all
-en | Time to sleep | [0 It is] [1 ten] at night. | I [0 am] very [1 sleepy]. | I [0 turn off] the [1 light]. | My [1 blanket] [0 is warm]. | I [0 fall asleep] [1 quickly].
-ko | 잠잘 시간 | 밤 [1 열 시][0 예요]. | [0 너무] [1 졸려요]. | [1 불]을 [0 꺼요]. | [1 이불]이 [0 따뜻해요]. | [1 금방] [0 잠이 들어요].
-ja | 寝る時間 | 夜の[1 十時][0 です]。 | [0 とても][1 眠いです]。 | [1 電気]を[0 消します]。 | [1 布団]が[0 暖かいです]。 | [1 すぐに][0 眠ります]。
-zh | 睡觉时间 | [0 现在是]晚上[1 十点]。 | 我[0 很][1 困]。 | 我[0 关][1 灯]。 | [1 被子][0 很暖和]。 | 我[1 很快]就[0 睡着了]。
-es | Hora de dormir | [0 Son] las [1 diez] de la noche. | [0 Tengo] mucho [1 sueño]. | [0 Apago] la [1 luz]. | Mi [1 manta] [0 es calentita]. | [0 Me duermo] [1 enseguida].
-id | Waktunya Tidur | [0 Sekarang] pukul [1 sepuluh] malam. | Saya [0 sangat] [1 mengantuk]. | Saya [0 mematikan] [1 lampu]. | [1 Selimut] saya [0 hangat]. | Saya [1 cepat] [0 tertidur].
-vi | Đến giờ ngủ | [0 Bây giờ là] [1 mười giờ] tối. | Mình [0 rất] [1 buồn ngủ]. | Mình [0 tắt] [1 đèn]. | [1 Chăn] [0 rất ấm]. | Mình [0 ngủ thiếp đi] [1 rất nhanh].
-
-@ n1-59 | 입문 | 연락 | all
-en | A call from a friend | My [1 phone] [0 rings]. | [0 It is] my [1 friend]. | We [0 talk for] [1 twenty minutes]. | We [0 laugh] [1 a lot]. | I say, “[0 See you] [1 tomorrow].”
-ko | 친구한테서 온 전화 | [1 전화]가 [0 와요]. | [1 친구][0 예요]. | 우리는 [1 이십 분] 동안 [0 이야기해요]. | [1 많이] [0 웃어요]. | 저는 “[1 내일] [0 봐]”라고 말해요.
-ja | 友だちからの電話 | [1 電話]が[0 鳴ります]。 | [1 友だち][0 です]。 | 私たちは[1 二十分][0 話します]。 | [1 たくさん][0 笑います]。 | 私は「また[1 明日][0 ね]」と言います。
-zh | 朋友的来电 | [1 电话][0 响了]。 | [0 是]我的[1 朋友]。 | 我们[0 聊了][1 二十分钟]。 | 我们[0 笑]得[1 很开心]。 | 我说：“[1 明天][0 见]。”
-es | Una llamada de una amiga | [0 Suena] el [1 teléfono]. | [0 Es] mi [1 amiga]. | [0 Hablamos] [1 veinte minutos]. | [0 Nos reímos] [1 mucho]. | Le digo: «[0 Hasta] [1 mañana]».
-id | Telepon dari Teman | [1 Telepon] saya [0 berbunyi]. | [0 Itu] [1 teman] saya. | Kami [0 mengobrol selama] [1 dua puluh menit]. | Kami [0 tertawa] [1 terus]. | Saya bilang, “[0 Sampai jumpa] [1 besok].”
-vi | Cuộc gọi từ bạn | [1 Điện thoại] của mình [0 reo]. | [0 Đó là] [1 bạn] mình. | Chúng mình [0 nói chuyện] [1 hai mươi phút]. | Chúng mình [0 cười] [1 rất nhiều]. | Mình nói: “[1 Mai] [0 gặp nhé].”
-
-@ n1-60 | 입문 | 약속 | all
-en | Tomorrow's plan | [0 Tomorrow is] my [1 day off]. | [0 I will] [1 get up] late. | [0 I will] watch a [1 movie]. | [0 I will] meet my [1 parents] too. | [0 I can't wait for] [1 tomorrow].
-ko | 내일 계획 | [0 내일은] [1 쉬는 날]이에요. | 늦게 [1 일어날] [0 거예요]. | [1 영화]를 [0 볼 거예요]. | [1 부모님]도 [0 만날 거예요]. | [1 내일]이 [0 기다려져요].
-ja | 明日の予定 | [0 明日は][1 休みの日]です。 | 遅く[1 起きる][0 つもりです]。 | [1 映画]を[0 見るつもりです]。 | [1 両親]にも[0 会うつもりです]。 | [1 明日]が[0 楽しみです]。
-zh | 明天的计划 | [0 明天是][1 休息日]。 | [0 我要]晚一点[1 起床]。 | [0 我要]看一场[1 电影]。 | [0 我还要]去看[1 父母]。 | 我很[0 期待][1 明天]。
-es | El plan de mañana | [0 Mañana es] mi [1 día libre]. | [0 Voy a] [1 levantarme] tarde. | [0 Voy a] ver una [1 película]. | También [0 voy a] ver a mis [1 padres]. | [0 Tengo ganas de] que llegue [1 mañana].
-id | Rencana Besok | [0 Besok] [1 hari libur] saya. | [0 Saya akan] [1 bangun] siang. | [0 Saya akan] menonton [1 film]. | [0 Saya juga akan] bertemu [1 orang tua] saya. | [0 Saya tidak sabar menunggu] [1 besok].
-vi | Kế hoạch ngày mai | [0 Ngày mai là] [1 ngày nghỉ] của mình. | [0 Mình sẽ] [1 dậy] muộn. | [0 Mình sẽ] xem một bộ [1 phim]. | [0 Mình cũng sẽ] gặp [1 bố mẹ]. | [0 Mình rất mong đến] [1 ngày mai].
+@ n1-60b | 입문 | 일상 | all
+en | My plans for this year | [0 This year], I want to do three small [1 things]. | [0 First], I'll walk to work when the [1 weather] is good. | Second, I'll [0 call my parents] every [1 Sunday]. | Third, I'll read [0 at least] one [1 book] a month. | They're small plans, so I think I can [0 keep them up] until [1 December].
+ko | 올해 계획 | [0 올해는] 작은 [1 일] 세 가지를 하고 싶어요. | [0 첫째], [1 날씨]가 좋으면 회사까지 걸어갈 거예요. | 둘째, [1 일요일]마다 [0 부모님께 전화할 거예요]. | 셋째, 한 달에 [1 책]을 [0 적어도] 한 권은 읽을 거예요. | 작은 계획이라서 [1 12월]까지 [0 계속할 수 있을 것 같아요].
+ja | 今年の計画 | [0 今年は]、小さな[1 こと]を三つしたいです。 | [0 一つ目は]、[1 天気]がいい日に会社まで歩くことです。 | 二つ目は、毎週[1 日曜日]に[0 両親に電話する]ことです。 | 三つ目は、一か月に[0 少なくとも]一冊[1 本]を読むことです。 | 小さな計画なので、[1 十二月]まで[0 続けられると思います]。
+zh | 今年的计划 | [0 今年]我想做三件小[1 事]。 | [0 第一]，[1 天气]好的时候走路去上班。 | 第二，每个[1 星期天][0 给父母打电话]。 | 第三，每个月[0 至少]看一本[1 书]。 | 都是小计划，所以我觉得能[0 坚持到][1 十二月]。
+es | Mis planes para este año | [0 Este año] quiero hacer tres [1 cosas] pequeñas. | [0 Primero], iré andando al trabajo cuando haga buen [1 tiempo]. | Segundo, [0 llamaré a mis padres] todos los [1 domingos]. | Tercero, leeré [0 al menos] un [1 libro] al mes. | Son planes pequeños, así que creo que puedo [0 mantenerlos] hasta [1 diciembre].
+id | Rencana Saya Tahun Ini | [0 Tahun ini] saya ingin melakukan tiga [1 hal] kecil. | [0 Pertama], saya akan berjalan kaki ke kantor kalau [1 cuaca] bagus. | Kedua, saya akan [0 menelepon orang tua] setiap hari [1 Minggu]. | Ketiga, saya akan membaca [0 setidaknya] satu [1 buku] sebulan. | Rencananya kecil, jadi saya rasa saya bisa [0 meneruskannya] sampai [1 Desember].
+vi | Kế hoạch năm nay của mình | [0 Năm nay] mình muốn làm ba [1 việc] nhỏ. | [0 Thứ nhất], mình sẽ đi bộ đi làm khi [1 thời tiết] đẹp. | Thứ hai, mình sẽ [0 gọi cho bố mẹ] mỗi [1 Chủ nhật]. | Thứ ba, mình sẽ đọc [0 ít nhất] một cuốn [1 sách] mỗi tháng. | Kế hoạch nhỏ thôi nên mình nghĩ mình có thể [0 duy trì] đến [1 tháng Mười hai].

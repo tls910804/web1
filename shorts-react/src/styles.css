@@ -2077,9 +2077,9 @@ button.vb-book{padding:12px 16px}button.vb-book:active{scale:.98}
 .para-prog span{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .para-prog span.fin{color:var(--good-ink)}
 .para-prog .i{width:14px;height:14px;stroke:currentColor;stroke-width:2.4}
-.para-view{display:inline-flex;gap:2px;margin-top:20px;padding:3px;border-radius:11px;background:var(--soft)}
-.para-view button{height:30px;padding:0 11px;white-space:nowrap;border:0;border-radius:8px;background:none;font-size:13px;font-weight:600;color:var(--muted);transition:background-color 200ms ease,color 200ms ease}
-.para-view .on{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(26,31,51,.12)}
+.para-view{display:flex;gap:8px;margin-top:20px}
+.para-view button{height:38px;padding:0 16px;white-space:nowrap;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13.5px;font-weight:600;color:var(--ink);transition:background-color 200ms ease,border-color 200ms ease,color 200ms ease,transform 160ms var(--ease-out)}
+.para-view .on{border-color:var(--ink);background:var(--ink);color:var(--card)}
 .para-text{margin-top:16px;font:500 19px/1.8 var(--f-latin);letter-spacing:-.005em;color:var(--ink);max-width:65ch}
 .para-text .s{cursor:pointer;border-radius:6px;padding:2px 3px;margin:0 -3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:color 200ms ease,background-color 200ms ease;-webkit-tap-highlight-color:transparent}
 .para-text.focus .s{color:var(--sub)}
@@ -2088,7 +2088,7 @@ button.vb-book{padding:12px 16px}button.vb-book:active{scale:.98}
 .para-text .cur b{color:var(--blue-2)}
 .para-text .s:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
 @media (hover:hover) and (pointer:fine){.para-text .s:not(.cur):hover{background:var(--soft)}}
-/* 해석 같이: 문장마다 한 덩어리로 끊고 바로 아래 뜻 */
+/* 번역·발음기호 켬: 문장마다 한 덩어리로 끊고 바로 아래 뜻 */
 .para-text.both{display:flex;flex-direction:column;gap:2px;font-size:18px;line-height:1.55}
 .para-text.both .s{display:block;padding:10px 12px;margin:0 -12px;border-radius:12px}
 .para-text :is(.ko,.pron){display:block;margin-top:4px;font:500 14.5px/1.55 var(--f-ui);letter-spacing:0;color:var(--sub)}

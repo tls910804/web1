@@ -1,89 +1,134 @@
-@ n1-11 | 입문 | 일상 | all
-en | My street | [0 This is] my [1 street]. | [0 There is] a [1 bakery] here. | [0 Next to it], there is a [1 bank]. | The [1 park] [0 is over there]. | My [1 street] [0 is quiet].
-ko | 우리 동네 길 | [0 여기는] 우리 동네 [1 길]이에요. | 여기에 [1 빵집]이 [0 있어요]. | [0 그 옆에] [1 은행]이 있어요. | [1 공원]은 [0 저기에 있어요]. | 이 [1 길]은 [0 조용해요].
-ja | うちの前の通り | [0 ここは]うちの前の[1 通り]です。 | ここに[1 パン屋]が[0 あります]。 | [0 その隣に][1 銀行]があります。 | [1 公園]は[0 あそこにあります]。 | この[1 通り]は[0 静かです]。
-zh | 我家门前的街 | [0 这是]我家门前的[1 街]。 | 这里[0 有]一家[1 面包店]。 | [0 旁边]是[1 银行]。 | [1 公园][0 在那边]。 | 这条[1 街][0 很安静]。
-es | Mi calle | [0 Esta es] mi [1 calle]. | Aquí [0 hay] una [1 panadería]. | [0 Al lado] hay un [1 banco]. | El [1 parque] [0 está allí]. | Mi [1 calle] [0 es tranquila].
-id | Jalan di Depan Rumah | [0 Ini] [1 jalan] di depan rumah saya. | Di sini [0 ada] [1 toko roti]. | [0 Di sebelahnya] ada [1 bank]. | [1 Taman] [0 ada di sana]. | [1 Jalan] ini [0 tenang].
-vi | Con phố của mình | [0 Đây là] con [1 phố] nhà mình. | Ở đây [0 có] một [1 tiệm bánh]. | [0 Bên cạnh] là [1 ngân hàng]. | [1 Công viên] [0 ở đằng kia]. | Con [1 phố] này [0 yên tĩnh].
+@ n1-16b | 입문 | 쇼핑 | all
+en | Buying a winter coat | My old coat is worn out, so I [0 went shopping for] a new [1 one]. | I [0 tried on] three coats and liked the [1 gray] one best. | It was [0 thirty percent off], so the [1 price] was good. | The [1 sleeves] were a little long, but the store can [0 fix them for free]. | [0 I'll pick it up] next [1 Tuesday].
+ko | 겨울 코트 사기 | 입던 코트가 낡아서 새 [1 코트]를 [0 사러 갔어요]. | 세 벌을 [0 입어 봤는데] [1 회색]이 제일 마음에 들었어요. | [0 30퍼센트 할인] 중이라서 [1 가격]도 괜찮았어요. | [1 소매]가 조금 길었지만 가게에서 [0 무료로 고쳐 준대요]. | 다음 주 [1 화요일]에 [0 찾으러 갈 거예요].
+ja | 冬のコートを買う | 古いコートがくたびれたので、新しい[1 もの]を[0 買いに行きました]。 | 三着[0 着てみて]、[1 グレー]のが一番気に入りました。 | [0 三割引き]だったので、[1 値段]もよかったです。 | [1 袖]が少し長かったのですが、お店で[0 無料で直してくれます]。 | 来週の[1 火曜日]に[0 取りに行きます]。
+zh | 买冬天的大衣 | 我的旧大衣穿坏了，所以[0 去买]了一件新[1 大衣]。 | 我[0 试穿了]三件，最喜欢[1 灰色]的那件。 | 正好[0 打七折]，[1 价格]也不错。 | [1 袖子]有点长，不过店里可以[0 免费改]。 | 下[1 星期二]我[0 去取]。
+es | Comprar un abrigo de invierno | Mi abrigo está muy gastado, así que [0 fui a comprar] [1 uno] nuevo. | [0 Me probé] tres y el [1 gris] fue el que más me gustó. | Tenía un [0 treinta por ciento de descuento], así que el [1 precio] estaba bien. | Las [1 mangas] eran un poco largas, pero en la tienda [0 lo arreglan gratis]. | [0 Voy a recogerlo] el [1 martes] que viene.
+id | Membeli Mantel Musim Dingin | Mantel lama saya sudah usang, jadi saya [0 pergi membeli] [1 mantel] baru. | Saya [0 mencoba] tiga mantel dan paling suka yang [1 abu-abu]. | Sedang [0 diskon tiga puluh persen], jadi [1 harganya] lumayan. | [1 Lengannya] agak panjang, tetapi toko bisa [0 memperbaikinya gratis]. | [0 Saya akan mengambilnya] hari [1 Selasa] depan.
+vi | Mua áo khoác mùa đông | Áo khoác cũ của mình sờn rồi nên mình [0 đi mua] một [1 chiếc] mới. | Mình [0 thử] ba chiếc và thích chiếc [1 màu xám] nhất. | Áo đang [0 giảm ba mươi phần trăm] nên [1 giá] cũng ổn. | [1 Tay áo] hơi dài, nhưng cửa hàng [0 sửa miễn phí]. | [1 Thứ Ba] tuần sau [0 mình đến lấy].
 
-@ n1-12 | 입문 | 회사 | all
-en | On my desk | [0 This is] my [1 desk]. | [0 There is] a [1 computer] on it. | The [1 cup] [0 is white]. | The [1 pens] [0 are here]. | [0 I work] at this [1 desk].
-ko | 책상 위 | [0 이것은] 제 [1 책상]이에요. | 위에 [1 컴퓨터]가 [0 있어요]. | [1 컵]은 [0 하얀색이에요]. | [1 펜]은 [0 여기에 있어요]. | 저는 이 [1 책상]에서 [0 일해요].
-ja | 机の上 | [0 これは]私の[1 机]です。 | 上に[1 パソコン]が[0 あります]。 | [1 カップ]は[0 白いです]。 | [1 ペン]は[0 ここにあります]。 | 私はこの[1 机]で[0 仕事をします]。
-zh | 桌子上 | [0 这是]我的[1 桌子]。 | 上面[0 有]一台[1 电脑]。 | [1 杯子][0 是白色的]。 | [1 笔][0 在这里]。 | 我在这张[1 桌子]旁[0 工作]。
-es | En mi mesa | [0 Esta es] mi [1 mesa]. | Encima [0 hay] un [1 ordenador]. | La [1 taza] [0 es blanca]. | Los [1 bolígrafos] [0 están aquí]. | [0 Trabajo] en esta [1 mesa].
-id | Di Atas Meja | [0 Ini] [1 meja] saya. | Di atasnya [0 ada] [1 komputer]. | [1 Cangkirnya] [0 putih]. | [1 Pulpennya] [0 ada di sini]. | [0 Saya bekerja] di [1 meja] ini.
-vi | Trên bàn của mình | [0 Đây là] [1 bàn] của mình. | Trên bàn [0 có] một cái [1 máy tính]. | Cái [1 cốc] [0 màu trắng]. | [1 Bút] [0 ở đây]. | [0 Mình làm việc] ở cái [1 bàn] này.
+@ n1-17b | 입문 | 쇼핑 | all
+en | A shirt that's too small | I [0 bought a shirt online] last [1 week]. | I like the [1 color], but when I [0 tried it on], it was a little small. | So [0 I'd like to] exchange it for one [1 size] up. | I haven't worn it yet, and I [0 still have] the [1 receipt]. | [0 If they don't have] a bigger size, I'll ask for a [1 refund].
+ko | 옷 교환하기 | [1 지난주]에 [0 인터넷으로 셔츠를 샀어요]. | [1 색]은 마음에 드는데 [0 입어 보니까] 조금 작아요. | 그래서 한 [1 사이즈] 큰 것으로 바꾸[0 고 싶어요]. | 한 번도 안 입었고 [1 영수증]도 [0 아직 있어요]. | 큰 사이즈가 [0 없으면] [1 환불]을 받으려고 해요.
+ja | 服の交換 | [1 先週]、[0 ネットでシャツを買いました]。 | [1 色]は気に入っていますが、[0 着てみたら]少し小さいです。 | それで、一つ大きい[1 サイズ]に交換[0 したいです]。 | まだ一度も着ていませんし、[1 レシート]も[0 まだあります]。 | 大きいサイズが[0 なければ]、[1 返金]をお願いするつもりです。
+zh | 换一件衣服 | 我[1 上星期][0 在网上买了一件衬衫]。 | [1 颜色]我很喜欢，可是[0 试穿了一下]，有点小。 | 所以我[0 想]换大一[1 号]的。 | 我一次也没穿过，[1 小票][0 还在]。 | [0 如果没有]大一号的，我就申请[1 退款]。
+es | Una camisa demasiado pequeña | La [1 semana] pasada [0 compré una camisa por internet]. | El [1 color] me gusta, pero cuando [0 me la probé] me quedaba un poco pequeña. | Por eso [0 me gustaría] cambiarla por una [1 talla] más. | No me la he puesto y [0 todavía tengo] el [1 tique]. | [0 Si no tienen] una talla más grande, pediré el [1 reembolso].
+id | Kemeja yang Kekecilan | [1 Minggu] lalu saya [0 membeli kemeja lewat internet]. | Saya suka [1 warnanya], tetapi waktu [0 saya coba], ternyata agak kecil. | Jadi [0 saya ingin] menukarnya dengan [1 ukuran] yang lebih besar. | Kemejanya belum pernah saya pakai, dan saya [0 masih punya] [1 struknya]. | [0 Kalau tidak ada] ukuran yang lebih besar, saya akan minta [1 pengembalian uang].
+vi | Chiếc áo hơi chật | [1 Tuần] trước mình [0 mua một chiếc áo sơ mi trên mạng]. | Mình thích [1 màu] này, nhưng [0 mặc thử] thì hơi chật. | Vì vậy [0 mình muốn] đổi sang [1 cỡ] lớn hơn. | Mình chưa mặc lần nào và [0 vẫn còn] [1 hóa đơn]. | [0 Nếu không có] cỡ lớn hơn, mình sẽ xin [1 hoàn tiền].
 
-@ n1-13 | 입문 | 카페·식당 | all
-en | Coffee and tea | [0 In the morning], I drink [1 coffee]. | My [1 coffee] [0 is hot]. | [0 In the evening], I drink [1 tea]. | I [0 don't put] [1 sugar] in it. | [0 I like] [1 both].
-ko | 커피와 차 | [0 아침에는] [1 커피]를 마셔요. | [1 커피]는 [0 뜨거워요]. | [0 저녁에는] [1 차]를 마셔요. | [1 설탕]은 [0 안 넣어요]. | 저는 [1 둘 다] [0 좋아해요].
-ja | コーヒーとお茶 | [0 朝は][1 コーヒー]を飲みます。 | [1 コーヒー]は[0 熱いです]。 | [0 夜は][1 お茶]を飲みます。 | [1 砂糖]は[0 入れません]。 | 私は[1 両方][0 好きです]。
-zh | 咖啡和茶 | [0 早上]我喝[1 咖啡]。 | [1 咖啡][0 很热]。 | [0 晚上]我喝[1 茶]。 | 我[0 不放][1 糖]。 | [1 两种]我都[0 喜欢]。
-es | Café y té | [0 Por la mañana] bebo [1 café]. | El [1 café] [0 está caliente]. | [0 Por la noche] bebo [1 té]. | [0 No le pongo] [1 azúcar]. | [0 Me gustan] [1 los dos].
-id | Kopi dan Teh | [0 Pada pagi hari], saya minum [1 kopi]. | [1 Kopinya] [0 panas]. | [0 Pada malam hari], saya minum [1 teh]. | Saya [0 tidak memakai] [1 gula]. | [0 Saya suka] [1 keduanya].
-vi | Cà phê và trà | [0 Buổi sáng], mình uống [1 cà phê]. | [1 Cà phê] [0 nóng]. | [0 Buổi tối], mình uống [1 trà]. | Mình [0 không cho] [1 đường]. | [0 Mình thích] [1 cả hai].
+@ n1-18b | 입문 | 집 | all
+en | Cooking at home | I [0 try to cook] at home three or four [1 times] a week. | It's [1 cheaper] than eating out, and I [0 know what's in it]. | I usually make something [1 simple], [0 like] fried rice or soup. | I make [0 enough for two days], so I can take some to [1 work]. | The only thing I don't like is [0 doing the dishes] [1 afterward].
+ko | 집에서 요리하기 | 저는 일주일에 서너 [1 번]은 집에서 [0 요리하려고 해요]. | 사 먹는 것보다 [1 싸고] [0 뭐가 들어가는지 알 수 있어요]. | 볶음밥이나 국[0 처럼] [1 간단한] 음식을 자주 만들어요. | [0 이틀 치를] 만들어서 [1 회사]에도 가져가요. | 싫은 건 하나, [1 다 먹고] [0 설거지하는] 거예요.
+ja | 家で料理する | 私は週に三、四[1 回]、家で[0 料理するようにしています]。 | 外で食べるより[1 安い]し、[0 何が入っているかわかります]。 | チャーハンやスープ[0 のような][1 簡単な]ものをよく作ります。 | [0 二日分]作って、[1 会社]にも持っていきます。 | 嫌いなのは、[1 食べたあとに][0 お皿を洗う]ことだけです。
+zh | 在家做饭 | 我一个星期会[0 尽量]在家做三四[1 次]饭。 | 比在外面吃[1 便宜]，也[0 知道里面放了什么]。 | 我常做[1 简单]的，[0 比如]炒饭或者汤。 | 我会做[0 两天的量]，这样还能带到[1 公司]吃。 | 唯一不喜欢的就是[1 吃完以后][0 洗碗]。
+es | Cocinar en casa | [0 Intento cocinar] en casa tres o cuatro [1 veces] por semana. | Es más [1 barato] que comer fuera y [0 sé lo que lleva]. | Suelo hacer algo [1 sencillo], [0 como] arroz frito o sopa. | Hago [0 suficiente para dos días] y así me llevo un poco al [1 trabajo]. | Lo único que no me gusta es [0 fregar los platos] [1 después].
+id | Memasak di Rumah | Saya [0 berusaha memasak] di rumah tiga atau empat [1 kali] seminggu. | Lebih [1 murah] daripada makan di luar, dan saya [0 tahu apa saja isinya]. | Biasanya saya membuat yang [1 sederhana], [0 seperti] nasi goreng atau sup. | Saya memasak [0 cukup untuk dua hari], jadi bisa dibawa ke [1 kantor]. | Satu-satunya yang tidak saya suka adalah [0 mencuci piring] [1 setelahnya].
+vi | Nấu ăn ở nhà | Mình [0 cố gắng nấu ăn] ở nhà ba bốn [1 lần] một tuần. | Vừa [1 rẻ] hơn ăn ngoài, vừa [0 biết trong đó có gì]. | Mình thường làm món [1 đơn giản], [0 như] cơm rang hay canh. | Mình nấu [0 đủ cho hai ngày] để mang đến [1 công ty]. | Điều duy nhất mình không thích là [0 rửa bát] [1 sau khi ăn].
 
-@ n1-14 | 입문 | 일상 | all
-en | My friend Hana | Hana [0 is my] [1 friend]. | She [0 is from] [1 Japan]. | She [0 speaks] [1 Korean] well. | We [0 meet] [1 on Saturdays]. | We [0 go to] a [1 café].
-ko | 제 친구 하나 | 하나는 제 [1 친구][0 예요]. | 하나는 [1 일본] [0 사람이에요]. | [1 한국어]를 [0 잘해요]. | 우리는 [1 토요일에] [0 만나요]. | 우리는 [1 카페]에 [0 가요].
-ja | 友だちのハナ | ハナは私の[1 友だち][0 です]。 | ハナは[1 日本][0 人です]。 | [1 韓国語]を[0 上手に話します]。 | 私たちは[1 土曜日に][0 会います]。 | 私たちは[1 カフェ]に[0 行きます]。
-zh | 我的朋友花奈 | 花奈[0 是我的][1 朋友]。 | 她[0 是][1 日本]人。 | 她[1 韩语][0 说得很好]。 | 我们[1 星期六][0 见面]。 | 我们[0 去][1 咖啡馆]。
-es | Mi amiga Hana | Hana [0 es mi] [1 amiga]. | [0 Es de] [1 Japón]. | [0 Habla] bien [1 coreano]. | [0 Quedamos] [1 los sábados]. | [0 Vamos a] una [1 cafetería].
-id | Teman Saya Hana | Hana [0 adalah] [1 teman] saya. | Dia [0 berasal dari] [1 Jepang]. | Dia [0 pandai berbicara] [1 bahasa Korea]. | Kami [0 bertemu] [1 pada hari Sabtu]. | Kami [0 pergi ke] [1 kafe].
-vi | Bạn mình, Hana | Hana [0 là] [1 bạn] của mình. | Bạn ấy [0 là người] [1 Nhật]. | Bạn ấy [0 nói] [1 tiếng Hàn] giỏi. | Chúng mình [0 gặp nhau] [1 vào thứ Bảy]. | Chúng mình [0 đi] [1 cà phê].
+@ n1-19b | 입문 | 쇼핑 | all
+en | Choosing a gift | My coworker is [0 having a baby] next month, so we're buying a [1 gift]. | [0 I wasn't sure] what to get, so I asked my [1 sister]. | She said [1 clothes] are good, but [0 get a bigger size] because babies grow fast. | Six of us paid [1 ten dollars] [0 each]. | We'll [0 give it to her] at lunch on her last [1 day].
+ko | 선물 고르기 | 동료가 다음 달에 [0 아기를 낳아서] 다 같이 [1 선물]을 사려고 해요. | 뭘 사야 할지 [0 잘 몰라서] [1 여동생]한테 물어봤어요. | [1 옷]이 좋은데 아기는 금방 크니까 [0 큰 사이즈로 사래요]. | 여섯 명이 [1 10달러]씩 [0 각자] 냈어요. | 출근하는 마지막 [1 날] 점심때 [0 전해 줄 거예요].
+ja | 贈り物を選ぶ | 同僚に来月[0 赤ちゃんが生まれるので]、みんなで[1 プレゼント]を買います。 | 何がいいか[0 よくわからなくて]、[1 妹]に聞きました。 | [1 服]がいいけれど、赤ちゃんはすぐ大きくなるので[0 大きめを買って]と言われました。 | 六人で[1 十ドル]ずつ[0 それぞれ]出しました。 | 同僚の最後の出勤[1 日]に、お昼ごはんのとき[0 渡します]。
+zh | 挑一份礼物 | 同事下个月要[0 生宝宝]了，所以我们一起买[1 礼物]。 | 我[0 不确定]买什么好，就问了[1 妹妹]。 | 她说[1 衣服]不错，不过宝宝长得快，[0 要买大一点的]。 | 我们六个人[0 每人]出了[1 十美元]。 | 在她休假前的最后一[1 天]，我们会在午饭时[0 送给她]。
+es | Elegir un regalo | Mi compañera [0 va a tener un bebé] el mes que viene y le compramos un [1 regalo]. | [0 No sabía muy bien] qué comprar, así que le pregunté a mi [1 hermana]. | Me dijo que la [1 ropa] está bien, pero que [0 compre una talla más], porque los bebés crecen rápido. | Somos seis y pusimos [1 diez dólares] [0 cada uno]. | [0 Se lo daremos] en la comida de su último [1 día].
+id | Memilih Hadiah | Rekan kerja saya akan [0 melahirkan] bulan depan, jadi kami membeli [1 hadiah]. | [0 Saya tidak yakin] harus membeli apa, jadi saya bertanya kepada [1 adik]. | Katanya [1 baju] bagus, tetapi [0 beli ukuran yang lebih besar] karena bayi cepat besar. | Kami berenam [0 masing-masing] membayar [1 sepuluh dolar]. | Kami akan [0 memberikannya] saat makan siang di [1 hari] terakhirnya.
+vi | Chọn quà | Tháng sau đồng nghiệp của mình [0 sinh em bé] nên cả nhóm mua [1 quà]. | [0 Mình không chắc] nên mua gì nên đã hỏi [1 em gái]. | Em bảo [1 quần áo] là được, nhưng [0 mua cỡ lớn hơn] vì em bé lớn nhanh. | Sáu người, [0 mỗi người] góp [1 mười đô]. | Bọn mình sẽ [0 tặng chị ấy] vào bữa trưa của [1 ngày] làm cuối.
 
-@ n1-15 | 입문 | 회사 | all
-en | Monday to Friday | I [0 work from] [1 Monday] to Friday. | [0 I start] at [1 nine]. | [0 I finish] at [1 six]. | [1 Wednesday] [0 is busy]. | [1 Friday] [0 is fun].
-ko | 월요일부터 금요일까지 | 저는 [1 월요일][0 부터] 금요일까지 일해요. | [1 아홉 시]에 [0 시작해요]. | [1 여섯 시]에 [0 끝나요]. | [1 수요일]은 [0 바빠요]. | [1 금요일]은 [0 즐거워요].
-ja | 月曜日から金曜日まで | 私は[1 月曜日][0 から]金曜日まで働きます。 | [1 九時]に[0 始まります]。 | [1 六時]に[0 終わります]。 | [1 水曜日]は[0 忙しいです]。 | [1 金曜日]は[0 楽しいです]。
-zh | 从星期一到星期五 | 我[0 从][1 星期一]工作到星期五。 | [1 九点][0 开始]。 | [1 六点][0 结束]。 | [1 星期三][0 很忙]。 | [1 星期五][0 很开心]。
-es | De lunes a viernes | [0 Trabajo de] [1 lunes] a viernes. | [0 Empiezo] a las [1 nueve]. | [0 Termino] a las [1 seis]. | El [1 miércoles] [0 hay mucho trabajo]. | El [1 viernes] [0 es divertido].
-id | Senin sampai Jumat | Saya [0 bekerja dari] [1 Senin] sampai Jumat. | [0 Saya mulai] pukul [1 sembilan]. | [0 Saya selesai] pukul [1 enam]. | [1 Hari Rabu] [0 sibuk]. | [1 Hari Jumat] [0 menyenangkan].
-vi | Từ thứ Hai đến thứ Sáu | Mình [0 làm việc từ] [1 thứ Hai] đến thứ Sáu. | [0 Mình bắt đầu] lúc [1 chín giờ]. | [0 Mình xong việc] lúc [1 sáu giờ]. | [1 Thứ Tư] [0 rất bận]. | [1 Thứ Sáu] [0 rất vui].
+@ n1-20b | 입문 | 쇼핑 | all
+en | Saving a little money | [0 I spend too much on] small [1 things]. | A coffee here and a snack there [0 add up] to a lot every [1 month]. | So [0 I started] bringing coffee from [1 home]. | I also [0 write down] what I buy, even a bottle of [1 water]. | Last month I [0 saved] about sixty [1 dollars].
+ko | 조금씩 돈 모으기 | 저는 작은 [1 것]에 [0 돈을 너무 많이 써요]. | 커피 한 잔, 과자 하나가 [0 모이면] 한 [1 달]에 꽤 큰 돈이에요. | 그래서 [1 집]에서 커피를 가져오[0 기 시작했어요]. | [1 물] 한 병을 사도 산 것은 다 [0 적어 둬요]. | 지난달에는 60[1 달러]쯤 [0 모았어요].
+ja | 少しずつ節約する | 私は小さな[1 もの]に[0 お金を使いすぎます]。 | コーヒー一杯やお菓子一つも、[0 積み重なると][1 一か月]でかなりの額になります。 | それで、[1 家]からコーヒーを持ってくる[0 ようにしました]。 | [1 水]一本でも、買ったものは[0 書いておきます]。 | 先月は六十[1 ドル]くらい[0 貯まりました]。
+zh | 一点一点省钱 | 我在小[1 东西]上[0 花太多钱]。 | 一杯咖啡、一包零食，每个[1 月][0 加起来]也不少。 | 所以我[0 开始]从[1 家里]带咖啡。 | 哪怕只买一瓶[1 水]，我也会[0 记下来]。 | 上个月我[0 省了]大概六十[1 美元]。
+es | Ahorrar un poco | [0 Gasto demasiado en] [1 cosas] pequeñas. | Un café aquí y un dulce allá [0 suman] mucho cada [1 mes]. | Así que [0 empecé a] traer el café de [1 casa]. | También [0 apunto] lo que compro, aunque sea una botella de [1 agua]. | El mes pasado [0 ahorré] unos sesenta [1 dólares].
+id | Menabung Sedikit demi Sedikit | Saya [0 terlalu boros untuk] [1 hal-hal] kecil. | Kopi di sini, camilan di sana, [0 kalau dijumlahkan] setiap [1 bulan] jadi banyak. | Jadi saya [0 mulai] membawa kopi dari [1 rumah]. | Saya juga [0 mencatat] semua yang saya beli, bahkan sebotol [1 air]. | Bulan lalu saya [0 menghemat] sekitar enam puluh [1 dolar].
+vi | Tiết kiệm từng chút | Mình [0 tiêu quá nhiều tiền cho] những [1 thứ] nhỏ. | Một cốc cà phê, một gói bánh, [0 cộng lại] mỗi [1 tháng] cũng nhiều. | Nên mình [0 bắt đầu] mang cà phê từ [1 nhà]. | Mình cũng [0 ghi lại] những gì đã mua, kể cả một chai [1 nước]. | Tháng trước mình [0 tiết kiệm được] khoảng sáu mươi [1 đô].
 
-@ n1-16 | 입문 | 쇼핑 | all
-en | At the bakery | I [0 go to] the [1 bakery]. | The [1 bread] [0 is warm]. | [0 This one] is three [1 dollars]. | [0 I buy] two [1 pieces]. | It [0 smells] [1 good].
-ko | 빵집에서 | 저는 [1 빵집]에 [0 가요]. | [1 빵]이 [0 따뜻해요]. | [0 이것은] 삼 [1 달러]예요. | 두 [1 개]를 [0 사요]. | [1 좋은] [0 냄새가 나요].
-ja | パン屋で | 私は[1 パン屋]に[0 行きます]。 | [1 パン]が[0 温かいです]。 | [0 これは]三[1 ドル]です。 | 二[1 つ][0 買います]。 | [1 いい][0 においがします]。
-zh | 在面包店 | 我[0 去][1 面包店]。 | [1 面包]是[0 热的]。 | [0 这个]三[1 美元]。 | [0 我买]两[1 个]。 | [0 闻起来]很[1 香]。
-es | En la panadería | [0 Voy a] la [1 panadería]. | El [1 pan] [0 está caliente]. | [0 Este] cuesta tres [1 dólares]. | [0 Compro] dos [1 piezas]. | [0 Huele] [1 bien].
-id | Di Toko Roti | Saya [0 pergi ke] [1 toko roti]. | [1 Rotinya] [0 hangat]. | [0 Yang ini] tiga [1 dolar]. | [0 Saya membeli] dua [1 buah]. | [0 Baunya] [1 harum].
-vi | Ở tiệm bánh | Mình [0 đi đến] [1 tiệm bánh]. | [1 Bánh mì] [0 còn ấm]. | [0 Cái này] giá ba [1 đô la]. | [0 Mình mua] hai [1 cái]. | [0 Mùi] rất [1 thơm].
+@ n1-21b | 입문 | 회사 | all
+en | My way to work | I usually leave home at eight and [0 take the] [1 subway]. | [0 It takes about] forty minutes, and I [1 change trains] once. | But today, the [1 train] came [0 fifteen minutes late]. | So I [0 texted my office] to say I'd be a little [1 late]. | Tomorrow, [0 I'm going to] leave ten minutes [1 early].
+ko | 출근길 | 저는 보통 8시에 집에서 나와서 [1 지하철]을 [0 타요]. | 회사까지 [0 40분쯤 걸리고] 중간에 한 번 [1 갈아타요]. | 그런데 오늘은 [1 지하철]이 [0 15분이나 늦게] 왔어요. | 그래서 조금 [1 늦는다]고 [0 회사에 문자를 보냈어요]. | 내일은 10분 [1 일찍] 나가[0 려고 해요].
+ja | 会社へ行く道 | いつも八時に家を出て、[1 地下鉄]に[0 乗ります]。 | 会社まで[0 四十分くらいかかり]、途中で一回[1 乗り換えます]。 | でも今日は、[1 電車]が[0 十五分も遅れて]来ました。 | それで、少し[1 遅れる]と[0 会社に連絡しました]。 | 明日は十分[1 早く]出る[0 つもりです]。
+zh | 上班的路 | 我一般八点出门，[0 坐][1 地铁]。 | 到公司[0 大概要四十分钟]，中间[1 换乘]一次。 | 可是今天[1 地铁][0 晚了十五分钟]才来。 | 所以我[0 给公司发了消息]，说我会[1 晚到]一会儿。 | 明天我[0 打算][1 早]十分钟出门。
+es | De camino al trabajo | Normalmente salgo de casa a las ocho y [0 cojo el] [1 metro]. | [0 Tardo unos] cuarenta minutos y [1 hago transbordo] una vez. | Pero hoy el [1 tren] ha llegado [0 con quince minutos de retraso]. | Así que [0 he escrito a la oficina] para decir que llegaría un poco [1 tarde]. | Mañana [0 voy a] salir diez minutos [1 antes].
+id | Perjalanan ke Kantor | Saya biasanya berangkat jam delapan dan [0 naik] [1 kereta bawah tanah]. | [0 Butuh sekitar] empat puluh menit, dan saya [1 ganti kereta] sekali. | Tetapi hari ini [1 keretanya] [0 terlambat lima belas menit]. | Jadi saya [0 mengirim pesan ke kantor] bahwa saya akan sedikit [1 terlambat]. | Besok saya [0 akan] berangkat sepuluh menit [1 lebih awal].
+vi | Đường đi làm | Mình thường ra khỏi nhà lúc tám giờ và [0 đi] [1 tàu điện ngầm]. | [0 Mất khoảng] bốn mươi phút, và mình [1 đổi tàu] một lần. | Nhưng hôm nay [1 tàu] [0 đến muộn mười lăm phút]. | Nên mình [0 nhắn tin cho công ty] là mình sẽ đến [1 muộn] một chút. | Ngày mai mình [0 sẽ] đi [1 sớm] hơn mười phút.
 
-@ n1-17 | 입문 | 여행 | all
-en | The number seven bus | I [0 take] the [1 bus] every day. | [0 It is] bus [1 number seven]. | It [0 comes] at [1 eight]. | I [0 sit] by the [1 window]. | I [0 get off] at the [1 station].
-ko | 칠 번 버스 | 저는 매일 [1 버스]를 [0 타요]. | [1 칠 번] 버스[0 예요]. | 버스는 [1 여덟 시]에 [0 와요]. | 저는 [1 창문] 옆에 [0 앉아요]. | [1 역]에서 [0 내려요].
-ja | 七番のバス | 私は毎日[1 バス]に[0 乗ります]。 | [1 七番]のバス[0 です]。 | バスは[1 八時]に[0 来ます]。 | 私は[1 窓]のそばに[0 座ります]。 | [1 駅]で[0 降ります]。
-zh | 七路公交车 | 我每天[0 坐][1 公交车]。 | [0 是][1 七路]车。 | 车[1 八点][0 来]。 | 我[0 坐在][1 窗户]旁边。 | 我在[1 车站][0 下车]。
-es | El autobús número siete | [0 Tomo] el [1 autobús] todos los días. | [0 Es] el [1 número siete]. | [0 Llega] a las [1 ocho]. | [0 Me siento] junto a la [1 ventana]. | [0 Me bajo] en la [1 estación].
-id | Bus Nomor Tujuh | Saya [0 naik] [1 bus] setiap hari. | [0 Itu] bus [1 nomor tujuh]. | Busnya [0 datang] pukul [1 delapan]. | Saya [0 duduk] di dekat [1 jendela]. | Saya [0 turun] di [1 stasiun].
-vi | Xe buýt số bảy | Ngày nào mình cũng [0 đi] [1 xe buýt]. | [0 Đó là] xe [1 số bảy]. | Xe [0 đến] lúc [1 tám giờ]. | Mình [0 ngồi] cạnh [1 cửa sổ]. | Mình [0 xuống xe] ở [1 nhà ga].
+@ n1-22b | 입문 | 집 | all
+en | How to get to my place | [0 Come out of] the station at [1 exit] two. | [0 Go straight] for five minutes until you see a [1 bank]. | [0 Turn left] at the bank, and there's a small [1 park]. | My building is the white one [0 next to] the [1 park]. | [0 If you get lost], just [1 call] me.
+ko | 우리 집에 오는 길 | 역에서 2번 [1 출구]로 [0 나오세요]. | [1 은행]이 보일 때까지 5분 정도 [0 쭉 가세요]. | 은행에서 [0 왼쪽으로 돌면] 작은 [1 공원]이 있어요. | 우리 집은 [1 공원] [0 바로 옆] 하얀 건물이에요. | [0 길을 잃으면] 바로 [1 전화해] 주세요.
+ja | 私の家までの道 | 駅の二番[1 出口]から[0 出てください]。 | [1 銀行]が見えるまで、五分ほど[0 まっすぐ行ってください]。 | 銀行を[0 左に曲がると]、小さな[1 公園]があります。 | 私の家は[1 公園]の[0 となりの]白い建物です。 | [0 道に迷ったら]、すぐ[1 電話して]ください。
+zh | 怎么来我家 | 从车站二号[1 出口][0 出来]。 | [0 一直走]五分钟左右，会看到一家[1 银行]。 | 在银行那里[0 左转]，有一个小[1 公园]。 | 我家就是[1 公园][0 旁边]那栋白色的楼。 | [0 如果迷路了]，就给我[1 打电话]。
+es | Cómo llegar a mi casa | [0 Sal de] la estación por la [1 salida] dos. | [0 Sigue todo recto] cinco minutos hasta que veas un [1 banco]. | En el banco, [0 gira a la izquierda] y verás un [1 parque] pequeño. | Mi edificio es el blanco, [0 al lado del] [1 parque]. | [0 Si te pierdes], [1 llámame].
+id | Jalan ke Rumah Saya | [0 Keluar dari] stasiun lewat [1 pintu keluar] dua. | [0 Jalan lurus] lima menit sampai terlihat sebuah [1 bank]. | Di bank itu [0 belok kiri], lalu ada [1 taman] kecil. | Rumah saya di gedung putih [0 di sebelah] [1 taman]. | [0 Kalau tersesat], langsung [1 telepon] saya saja.
+vi | Đường đến nhà mình | [0 Ra khỏi] ga ở [1 cửa ra] số hai. | [0 Đi thẳng] năm phút đến khi thấy một [1 ngân hàng]. | Đến ngân hàng thì [0 rẽ trái], ở đó có một [1 công viên] nhỏ. | Nhà mình là tòa nhà màu trắng [0 ngay cạnh] [1 công viên]. | [0 Nếu bị lạc] thì cứ [1 gọi] cho mình.
 
-@ n1-18 | 입문 | 쇼핑 | all
-en | New shoes | [0 These are] my new [1 shoes]. | [0 They are] [1 red]. | They [0 are not] [1 expensive]. | They [0 are very] [1 comfortable]. | I [0 wear] them [1 today].
-ko | 새 신발 | [0 이것은] 제 새 [1 신발]이에요. | 신발은 [1 빨간색][0 이에요]. | [1 비싸][0 지 않아요]. | [0 아주] [1 편해요]. | [1 오늘] 이 신발을 [0 신어요].
-ja | 新しい靴 | [0 これは]私の新しい[1 靴]です。 | [1 赤い][0 です]。 | [1 高く][0 ありません]。 | [0 とても][1 楽です]。 | [1 今日]、この靴を[0 はきます]。
-zh | 新鞋子 | [0 这是]我的新[1 鞋子]。 | [0 它是][1 红色]的。 | [0 不][1 贵]。 | [0 非常][1 舒服]。 | 我[1 今天][0 穿]这双鞋。
-es | Zapatos nuevos | [0 Estos son] mis [1 zapatos] nuevos. | [0 Son] [1 rojos]. | [0 No son] [1 caros]. | [0 Son muy] [1 cómodos]. | [0 Me los pongo] [1 hoy].
-id | Sepatu Baru | [0 Ini] [1 sepatu] baru saya. | [0 Warnanya] [1 merah]. | Harganya [0 tidak] [1 mahal]. | Sepatu ini [0 sangat] [1 nyaman]. | Saya [0 memakainya] [1 hari ini].
-vi | Đôi giày mới | [0 Đây là] đôi [1 giày] mới của mình. | [0 Nó màu] [1 đỏ]. | Nó [0 không] [1 đắt]. | Nó [0 rất] [1 thoải mái]. | [1 Hôm nay] mình [0 đi] đôi giày này.
+@ n1-23b | 입문 | 일상 | all
+en | On the wrong bus | I was looking at my phone and [0 got on] the wrong [1 bus]. | I [0 didn't notice] until the bus crossed the [1 river]. | I [0 got off] at the next stop and checked the [1 map]. | The right bus was [0 across the street], and I waited ten [1 minutes]. | Now I always check the [1 number] [0 before I get on].
+ko | 버스를 잘못 탄 날 | 휴대폰을 보다가 [1 버스]를 [0 잘못 탔어요]. | 버스가 [1 강]을 건널 때까지 [0 몰랐어요]. | 다음 정류장에서 [0 내려서] [1 지도]를 봤어요. | 맞는 버스는 [0 길 건너편에서] 타야 해서 10[1 분]을 기다렸어요. | 이제는 [0 타기 전에] 꼭 버스 [1 번호]를 확인해요.
+ja | バスを間違えた日 | スマホを見ていて、違う[1 バス]に[0 乗ってしまいました]。 | バスが[1 川]を渡るまで[0 気がつきませんでした]。 | 次のバス停で[0 降りて]、[1 地図]を見ました。 | 正しいバスは[0 道の反対側]だったので、十[1 分]待ちました。 | 今は[0 乗る前に]必ず[1 番号]を確認します。
+zh | 坐错了公交车 | 我一直看手机，结果[0 坐错了][1 公交车]。 | 直到车过了[1 河]，我才[0 发现]。 | 我在下一站[0 下车]，看了看[1 地图]。 | 对的那趟车要[0 在马路对面]坐，我等了十[1 分钟]。 | 现在我[0 上车之前]一定会看清楚[1 号码]。
+es | En el autobús equivocado | Iba mirando el móvil y [0 me subí al] [1 autobús] equivocado. | [0 No me di cuenta] hasta que cruzamos el [1 río]. | [0 Me bajé] en la siguiente parada y miré el [1 mapa]. | El autobús correcto pasaba [0 al otro lado de la calle] y esperé diez [1 minutos]. | Ahora siempre miro el [1 número] [0 antes de subir].
+id | Salah Naik Bus | Saya sedang melihat ponsel dan [0 salah naik] [1 bus]. | Saya [0 tidak sadar] sampai busnya menyeberangi [1 sungai]. | Saya [0 turun] di halte berikutnya dan melihat [1 peta]. | Bus yang benar ada [0 di seberang jalan], dan saya menunggu sepuluh [1 menit]. | Sekarang saya selalu mengecek [1 nomornya] [0 sebelum naik].
+vi | Hôm mình đi nhầm xe buýt | Mình mải nhìn điện thoại nên [0 lên nhầm] [1 xe buýt]. | Mình [0 không nhận ra] cho đến khi xe qua [1 sông]. | Mình [0 xuống] ở trạm tiếp theo và xem [1 bản đồ]. | Xe đúng thì phải đón [0 ở bên kia đường], và mình đợi mười [1 phút]. | Bây giờ [0 trước khi lên xe], mình luôn xem kỹ [1 số].
 
-@ n1-19 | 입문 | 카페·식당 | all
-en | Lunch time | [0 It is] [1 twelve o'clock]. | I [0 am] [1 hungry]. | I [0 go to] a small [1 restaurant]. | [0 I order] [1 noodles]. | The [1 soup] [0 is delicious].
-ko | 점심시간 | 지금은 [1 열두 시][0 예요]. | 저는 [1 배가] [0 고파요]. | 작은 [1 식당]에 [0 가요]. | [1 국수]를 [0 시켜요]. | [1 국물]이 [0 맛있어요].
-ja | お昼の時間 | 今、[1 十二時][0 です]。 | 私は[1 おなかが][0 すいています]。 | 小さな[1 食堂]に[0 行きます]。 | [1 麺]を[0 注文します]。 | [1 スープ]が[0 おいしいです]。
-zh | 午饭时间 | 现在[0 是][1 十二点]。 | 我[1 饿][0 了]。 | 我[0 去]一家小[1 饭馆]。 | [0 我点][1 面条]。 | [1 汤][0 很好喝]。
-es | La hora de comer | [0 Son] las [1 doce]. | [0 Tengo] [1 hambre]. | [0 Voy a] un [1 restaurante] pequeño. | [0 Pido] [1 fideos]. | La [1 sopa] [0 está deliciosa].
-id | Waktu Makan Siang | [0 Sekarang] pukul [1 dua belas]. | Saya [0 merasa] [1 lapar]. | Saya [0 pergi ke] [1 rumah makan] kecil. | [0 Saya memesan] [1 mi]. | [1 Kuahnya] [0 enak].
-vi | Giờ ăn trưa | [0 Bây giờ là] [1 mười hai giờ]. | Mình [0 thấy] [1 đói]. | Mình [0 đi đến] một [1 quán ăn] nhỏ. | [0 Mình gọi] [1 mì]. | [1 Nước dùng] [0 rất ngon].
+@ n1-24b | 입문 | 여행 | all
+en | Taking a taxi with luggage | I had two big [1 suitcases], so I [0 took a taxi]. | I [0 showed the driver] the [1 address] on my phone. | It was [0 rush hour], and the [1 road] was full of cars. | The ride [0 cost more than] I [1 expected]. | But the driver [0 helped me with] my bags, and I was [1 thankful].
+ko | 짐이 많은 날의 택시 | 큰 [1 여행 가방]이 두 개라서 [0 택시를 탔어요]. | 기사님께 휴대폰으로 [1 주소]를 [0 보여 드렸어요]. | [0 출퇴근 시간이라서] [1 길]에 차가 아주 많았어요. | 요금은 [1 생각]보다 [0 많이 나왔어요]. | 그래도 기사님이 짐을 [0 들어 주셔서] [1 고마웠어요].
+ja | 荷物が多い日のタクシー | 大きい[1 スーツケース]が二つあったので、[0 タクシーに乗りました]。 | 運転手さんにスマホで[1 住所]を[0 見せました]。 | [0 ラッシュの時間で]、[1 道]は車でいっぱいでした。 | 料金は[1 思った]より[0 高くなりました]。 | でも、運転手さんが荷物を[0 運んでくれて]、[1 ありがたかったです]。
+zh | 行李多就坐出租车 | 我有两个大[1 行李箱]，所以[0 坐了出租车]。 | 我用手机把[1 地址][0 给司机看]。 | 那时候是[0 高峰期]，[1 路上]全是车。 | 车费比我[1 想的][0 贵多了]。 | 不过司机[0 帮我]拿了行李，我很[1 感谢]。
+es | Un taxi con maletas | Llevaba dos [1 maletas] grandes, así que [0 cogí un taxi]. | [0 Le enseñé al conductor] la [1 dirección] en el móvil. | Era [0 hora punta] y la [1 calle] estaba llena de coches. | El viaje [0 costó más de lo que] [1 pensaba]. | Pero el conductor [0 me ayudó con] las maletas y se lo [1 agradecí].
+id | Naik Taksi dengan Banyak Barang | Saya membawa dua [1 koper] besar, jadi saya [0 naik taksi]. | Saya [0 menunjukkan kepada sopir] [1 alamatnya] di ponsel. | Waktu itu [0 jam sibuk], dan [1 jalan] penuh mobil. | Ongkosnya [0 lebih mahal dari] yang saya [1 kira]. | Tetapi sopirnya [0 membantu saya] membawa koper, dan saya sangat [1 berterima kasih].
+vi | Đi taxi với nhiều hành lý | Mình có hai chiếc [1 vali] to nên mình [0 đi taxi]. | Mình [0 cho bác tài xem] [1 địa chỉ] trên điện thoại. | Lúc đó là [0 giờ cao điểm], [1 đường] đầy xe. | Tiền xe [0 đắt hơn] mình [1 nghĩ]. | Nhưng bác tài [0 giúp mình] xách đồ, mình rất [1 biết ơn].
 
-@ n1-20 | 입문 | 쇼핑 | all
-en | Fruit at the market | [0 I am at] the [1 market]. | The [1 strawberries] [0 are red]. | The [1 bananas] [0 are cheap]. | [0 I want] some [1 oranges]. | I [0 pay] with [1 cash].
-ko | 시장의 과일 | 저는 지금 [1 시장]에 [0 있어요]. | [1 딸기]가 [0 빨개요]. | [1 바나나]가 [0 싸요]. | 저는 [1 오렌지]를 [0 사고 싶어요]. | [1 현금]으로 [0 계산해요].
-ja | 市場の果物 | 私は今、[1 市場]に[0 います]。 | [1 いちご]が[0 赤いです]。 | [1 バナナ]が[0 安いです]。 | 私は[1 オレンジ]が[0 ほしいです]。 | [1 現金]で[0 払います]。
-zh | 市场上的水果 | [0 我在][1 市场]。 | [1 草莓][0 很红]。 | [1 香蕉][0 很便宜]。 | [0 我想买][1 橙子]。 | 我用[1 现金][0 付钱]。
-es | Fruta en el mercado | [0 Estoy en] el [1 mercado]. | Las [1 fresas] [0 son rojas]. | Los [1 plátanos] [0 son baratos]. | [0 Quiero] unas [1 naranjas]. | [0 Pago] en [1 efectivo].
-id | Buah di Pasar | [0 Saya ada di] [1 pasar]. | [1 Stroberinya] [0 merah]. | [1 Pisangnya] [0 murah]. | [0 Saya mau] beli [1 jeruk]. | Saya [0 membayar] dengan [1 uang tunai].
-vi | Trái cây ở chợ | [0 Mình đang ở] [1 chợ]. | [1 Dâu tây] [0 rất đỏ]. | [1 Chuối] [0 rất rẻ]. | [0 Mình muốn mua] [1 cam]. | Mình [0 trả] bằng [1 tiền mặt].
+@ n1-25b | 입문 | 여행 | all
+en | Buying a train ticket | I'm going to see my parents [0 this weekend], so I need a train [1 ticket]. | The [1 morning] trains were [0 sold out], so I chose one at two. | I like to [0 sit by the window] and look at the [1 fields]. | It's [0 a three-hour trip], and I always bring a [1 book]. | My father will [0 pick me up] at the [1 station].
+ko | 기차표 사기 | [0 이번 주말에] 부모님을 뵈러 가서 기차[1 표]가 필요해요. | [1 아침] 기차는 [0 다 팔려서] 2시 기차로 골랐어요. | 저는 [0 창가에 앉아서] [1 들판]을 보는 걸 좋아해요. | [0 세 시간 걸리는 길이라서] 늘 [1 책]을 가져가요. | 아버지가 [1 역]으로 [0 데리러 오실 거예요].
+ja | 電車の切符を買う | [0 今週末]、両親に会いに行くので、電車の[1 切符]が必要です。 | [1 朝]の電車は[0 売り切れだったので]、二時のを選びました。 | [0 窓側に座って]、[1 田んぼ]を見るのが好きです。 | [0 三時間かかるので]、いつも[1 本]を持っていきます。 | 父が[1 駅]まで[0 迎えに来てくれます]。
+zh | 买火车票 | [0 这个周末]我要去看父母，所以需要买火车[1 票]。 | [1 早上]的车票[0 卖完了]，我就选了两点的。 | 我喜欢[0 坐在窗边]看[1 田野]。 | [0 路上要三个小时]，所以我总会带一本[1 书]。 | 爸爸会来[1 车站][0 接我]。
+es | Comprar un billete de tren | [0 Este fin de semana] voy a ver a mis padres, así que necesito un [1 billete] de tren. | Los trenes de la [1 mañana] estaban [0 agotados] y elegí uno a las dos. | Me gusta [0 sentarme en la ventanilla] y mirar los [1 campos]. | Es [0 un viaje de tres horas], así que siempre llevo un [1 libro]. | Mi padre [0 vendrá a recogerme] a la [1 estación].
+id | Membeli Tiket Kereta | [0 Akhir pekan ini] saya mau menengok orang tua, jadi saya perlu [1 tiket] kereta. | Kereta [1 pagi] sudah [0 habis terjual], jadi saya memilih yang jam dua. | Saya suka [0 duduk di dekat jendela] dan melihat [1 sawah]. | [0 Perjalanannya tiga jam], jadi saya selalu membawa [1 buku]. | Ayah akan [0 menjemput saya] di [1 stasiun].
+vi | Mua vé tàu | [0 Cuối tuần này] mình về thăm bố mẹ nên cần mua [1 vé] tàu. | Tàu buổi [1 sáng] đã [0 hết vé] nên mình chọn chuyến hai giờ. | Mình thích [0 ngồi bên cửa sổ] ngắm [1 cánh đồng]. | [0 Đi mất ba tiếng] nên mình luôn mang theo [1 sách]. | Bố sẽ [0 đến đón mình] ở [1 ga].
+
+@ n1-26b | 입문 | 여행 | all
+en | Lost in a new city | I went out for a [1 walk] and [0 got lost] near my hotel. | All the streets [0 looked the same], and my [1 phone] was dead. | I went into a small shop and [0 asked for] [1 help]. | The owner [0 drew me a map] on a piece of [1 paper]. | It was only two blocks away, and I was [0 back in] five [1 minutes].
+ko | 낯선 도시에서 길을 잃은 날 | [1 산책]을 나갔다가 호텔 근처에서 [0 길을 잃었어요]. | 길이 [0 다 똑같아 보였고] [1 휴대폰]은 꺼져 있었어요. | 작은 가게에 들어가서 [1 도움]을 [0 부탁했어요]. | 주인이 [1 종이]에 [0 약도를 그려 주셨어요]. | 호텔은 두 블록 거리였고 5[1 분] 만에 [0 돌아왔어요].
+ja | 知らない町で迷った日 | [1 散歩]に出て、ホテルの近くで[0 道に迷いました]。 | どの道も[0 同じように見えて]、[1 スマホ]の電池も切れていました。 | 小さなお店に入って、[1 助け]を[0 お願いしました]。 | お店の人が[1 紙]に[0 地図をかいてくれました]。 | ホテルは二ブロック先で、五[1 分]で[0 戻れました]。
+zh | 在陌生的城市迷路 | 我出去[1 散步]，结果在酒店附近[0 迷路了]。 | 每条街[0 看起来都一样]，[1 手机]也没电了。 | 我走进一家小店，[0 请人][1 帮忙]。 | 店主在[1 纸]上[0 给我画了一张地图]。 | 酒店就在两条街外，五[1 分钟]就[0 回到了]。
+es | Sin saber dónde estaba | Salí a dar un [1 paseo] y [0 me perdí] cerca del hotel. | Todas las calles [0 parecían iguales] y el [1 móvil] no tenía batería. | Entré en una tienda pequeña y [0 pedí] [1 ayuda]. | El dueño [0 me dibujó un mapa] en un [1 papel]. | Estaba a solo dos calles, y en cinco [1 minutos] [0 ya había vuelto].
+id | Tersesat di Kota Baru | Saya keluar untuk [1 jalan-jalan] dan [0 tersesat] di dekat hotel. | Semua jalan [0 terlihat sama], dan [1 ponsel] saya mati. | Saya masuk ke toko kecil dan [0 meminta] [1 bantuan]. | Pemiliknya [0 menggambarkan peta] di selembar [1 kertas]. | Hotelnya hanya dua blok dari situ, dan lima [1 menit] kemudian saya [0 sudah kembali].
+vi | Lạc đường ở thành phố lạ | Mình ra ngoài [1 đi dạo] rồi [0 bị lạc] gần khách sạn. | Đường nào [0 trông cũng giống nhau], mà [1 điện thoại] thì hết pin. | Mình vào một cửa hàng nhỏ và [0 nhờ] [1 giúp đỡ]. | Chủ tiệm [0 vẽ bản đồ cho mình] trên một tờ [1 giấy]. | Khách sạn chỉ cách hai dãy phố, và năm [1 phút] sau mình [0 đã về đến nơi].
+
+@ n1-27b | 입문 | 일상 | all
+en | My bike and my commute | [0 These days], I ride my [1 bike] to work. | It takes twenty-five minutes, [0 about the same as] the [1 bus]. | There's a path along the [1 river], so [0 I don't have to worry about] cars. | [0 When it rains], I take the bus and carry an [1 umbrella]. | I sleep better, and I [0 save money] on [1 bus fare] too.
+ko | 요즘은 자전거로 다녀요 | [0 요즘] 저는 [1 자전거]로 출근해요. | 25분 걸리는데 [1 버스]를 타도 [0 비슷해요]. | [1 강]을 따라 자전거 길이 있어서 [0 차 걱정을 안 해도 돼요]. | [0 비가 오면] [1 우산]을 챙겨서 버스를 타요. | 잠도 잘 오고 [1 버스비]도 [0 아낄 수 있어요].
+ja | 最近は自転車です | [0 このごろ]、[1 自転車]で会社に行っています。 | 二十五分かかりますが、[1 バス]でも[0 同じくらいです]。 | [1 川]沿いに道があるので、[0 車の心配がいりません]。 | [0 雨の日は][1 傘]を持ってバスに乗ります。 | よく眠れるし、[1 バス代]も[0 節約できます]。
+zh | 最近骑车去公司 | [0 最近]我骑[1 自行车]上班。 | 要二十五分钟，和坐[1 公交车][0 差不多]。 | 沿着[1 河]有一条自行车道，[0 不用担心]汽车。 | [0 下雨的时候]，我就带上[1 雨伞]坐公交车。 | 我睡得更好了，还能[0 省下][1 车费]。
+es | Ahora voy en bici | [0 Estos días] voy al trabajo en [1 bici]. | Tardo veinticinco minutos, [0 más o menos lo mismo que] en [1 autobús]. | Hay un carril junto al [1 río], así que [0 no tengo que preocuparme por] los coches. | [0 Cuando llueve], cojo el autobús y llevo un [1 paraguas]. | Duermo mejor y también [0 ahorro dinero] en [1 billetes].
+id | Sekarang Naik Sepeda | [0 Belakangan ini] saya naik [1 sepeda] ke kantor. | Butuh dua puluh lima menit, [0 hampir sama dengan] naik [1 bus]. | Ada jalur di sepanjang [1 sungai], jadi [0 saya tidak perlu khawatir soal] mobil. | [0 Kalau hujan], saya naik bus dan membawa [1 payung]. | Tidur saya lebih nyenyak, dan saya juga [0 menghemat uang] [1 ongkos bus].
+vi | Dạo này mình đi xe đạp | [0 Dạo này] mình đi làm bằng [1 xe đạp]. | Mất hai mươi lăm phút, [0 cũng gần bằng] đi [1 xe buýt]. | Có đường dọc theo [1 sông] nên [0 không phải lo về] ô tô. | [0 Khi trời mưa], mình mang [1 ô] và đi xe buýt. | Mình ngủ ngon hơn, lại [0 tiết kiệm được tiền] [1 vé xe].
+
+@ n1-28b | 입문 | 여행 | all
+en | Going to the airport | My [1 flight] is at nine, so I have to [0 get up at] four. | [0 I packed last night] and put my [1 passport] in my bag. | The first bus [0 leaves at] five, and the ride takes an [1 hour]. | [0 I'm worried about] sleeping in, so I set three [1 alarms]. | [0 Once I'm on the plane], I'll [1 sleep] all the way.
+ko | 공항 가는 날 | [1 비행기]가 9시라서 4시에 [0 일어나야 해요]. | [0 짐은 어젯밤에 쌌고] [1 여권]도 가방에 넣었어요. | 첫 버스가 5시에 [0 출발하고] 한 [1 시간] 걸려요. | 늦잠 잘까 봐 [0 걱정돼서] [1 알람]을 세 개 맞췄어요. | [0 비행기에 타면] 도착할 때까지 [1 잘] 거예요.
+ja | 空港へ行く日 | [1 飛行機]が九時なので、四時に[0 起きなければなりません]。 | [0 荷物は昨日の夜に準備して]、[1 パスポート]もかばんに入れました。 | 最初のバスは五時に[0 出て]、一[1 時間]かかります。 | 寝坊が[0 心配なので]、[1 アラーム]を三つかけました。 | [0 飛行機に乗ったら]、着くまでずっと[1 寝ます]。
+zh | 去机场的日子 | 我的[1 飞机]是九点的，所以四点就[0 得起床]。 | [0 昨晚我收拾好了行李]，[1 护照]也放进了包里。 | 第一班车五点[0 出发]，路上要一个[1 小时]。 | 我[0 怕]睡过头，所以定了三个[1 闹钟]。 | [0 上了飞机以后]，我要一路[1 睡]到底。
+es | Camino del aeropuerto | Mi [1 vuelo] es a las nueve, así que tengo que [0 levantarme a] las cuatro. | [0 Hice la maleta anoche] y metí el [1 pasaporte] en el bolso. | El primer autobús [0 sale a] las cinco y el viaje dura una [1 hora]. | [0 Me preocupa] quedarme en la cama, así que he puesto tres [1 alarmas]. | [0 Cuando esté en el avión], voy a [1 dormir] todo el viaje.
+id | Pergi ke Bandara | [1 Pesawat] saya jam sembilan, jadi saya harus [0 bangun jam] empat. | [0 Saya sudah berkemas tadi malam] dan memasukkan [1 paspor] ke tas. | Bus pertama [0 berangkat jam] lima, dan perjalanannya satu [1 jam]. | [0 Saya khawatir] kesiangan, jadi saya memasang tiga [1 alarm]. | [0 Begitu naik pesawat], saya mau [1 tidur] sampai tiba.
+vi | Ngày ra sân bay | [1 Chuyến bay] của mình lúc chín giờ nên mình phải [0 dậy lúc] bốn giờ. | [0 Tối qua mình đã xếp đồ] và cất [1 hộ chiếu] vào túi. | Chuyến xe đầu tiên [0 chạy lúc] năm giờ, đi mất một [1 tiếng]. | [0 Mình sợ] ngủ quên nên đã đặt ba cái [1 báo thức]. | [0 Lên máy bay rồi], mình sẽ [1 ngủ] suốt chuyến.
+
+@ n1-29b | 입문 | 일상 | all
+en | I left my bag on the train | Yesterday I [0 left my bag] on the [1 train]. | It's a black bag with a [1 laptop] [0 inside]. | I called the lost and found and [0 told them] the [1 time] and my seat. | They [0 called me back] this [1 morning] and said they have it. | I need to [0 bring my ID] when I go to [1 get] it.
+ko | 기차에 두고 내린 가방 | 어제 [1 기차]에 [0 가방을 두고 내렸어요]. | 검은색 가방이고 [0 안에] [1 노트북]이 들어 있어요. | 분실물 센터에 전화해서 탄 [1 시간]과 자리를 [0 말했어요]. | 오늘 [1 아침]에 찾았다고 [0 다시 전화가 왔어요]. | [1 찾으러] 갈 때 [0 신분증을 가져가야 해요].
+ja | 電車に忘れたかばん | 昨日、[1 電車]に[0 かばんを忘れました]。 | 黒いかばんで、[0 中に][1 ノートパソコン]が入っています。 | 忘れ物センターに電話して、乗った[1 時間]と席を[0 伝えました]。 | 今日の[1 朝]、見つかったと[0 折り返し電話がありました]。 | [1 受け取り]に行くとき、[0 身分証を持っていく必要があります]。
+zh | 把包落在火车上了 | 昨天我把[0 包落在了][1 火车]上。 | 是一个黑色的包，[0 里面有][1 笔记本电脑]。 | 我给失物招领处打电话，[0 告诉他们]坐车的[1 时间]和座位。 | 今天[1 早上]他们[0 给我回了电话]，说找到了。 | 去[1 拿]的时候，我得[0 带上身份证]。
+es | Me dejé la bolsa en el tren | Ayer [0 me dejé la bolsa] en el [1 tren]. | Es una bolsa negra con un [1 portátil] [0 dentro]. | Llamé a objetos perdidos y [0 les dije] la [1 hora] y mi asiento. | [0 Me han llamado] esta [1 mañana] para decirme que la tienen. | Tengo que [0 llevar mi carné] cuando vaya a [1 recogerla].
+id | Tas Saya Tertinggal di Kereta | Kemarin [0 tas saya tertinggal] di [1 kereta]. | Tasnya hitam, dan [0 di dalamnya] ada [1 laptop]. | Saya menelepon bagian barang hilang dan [0 memberi tahu mereka] [1 jam] dan nomor kursi saya. | Tadi [1 pagi] mereka [0 menelepon balik] dan bilang tasnya sudah ketemu. | Saya harus [0 membawa KTP] saat [1 mengambilnya].
+vi | Mình để quên túi trên tàu | Hôm qua mình [0 để quên túi] trên [1 tàu]. | Đó là một chiếc túi đen, [0 bên trong] có [1 máy tính xách tay]. | Mình gọi cho quầy đồ thất lạc và [0 báo cho họ] [1 giờ] đi và số ghế. | [1 Sáng] nay họ [0 gọi lại cho mình] và nói đã tìm thấy. | Khi đến [1 lấy], mình phải [0 mang theo giấy tờ].
+
+@ n1-30b | 입문 | 일상 | all
+en | Learning to drive | [0 I'm learning to] [1 drive] this summer. | Going straight is easy, but [0 I'm still bad at] [1 parking]. | My [1 teacher] is calm, so [0 I don't get] too nervous. | [0 The test is in] three [1 weeks], and I practice twice a week. | When I pass, I want to [0 take my mom to] the [1 beach].
+ko | 운전 배우기 | 저는 이번 여름에 [1 운전]을 [0 배우고 있어요]. | 똑바로 가는 건 쉬운데 [1 주차]는 [0 아직 못해요]. | [1 선생님]이 차분하셔서 많이 [0 긴장하지 않아요]. | [0 시험은] 3[1 주] 뒤이고 일주일에 두 번 연습해요. | 합격하면 엄마를 [1 바다]에 [0 모시고 가고 싶어요].
+ja | 運転を習う | 今年の夏、[1 運転]を[0 習っています]。 | まっすぐ走るのは簡単ですが、[1 駐車]は[0 まだ苦手です]。 | [1 先生]が落ち着いた人なので、あまり[0 緊張しません]。 | [0 試験は]三[1 週間]後で、週に二回練習しています。 | 合格したら、母を[1 海]に[0 連れていきたいです]。
+zh | 学开车 | 这个夏天我[0 在学][1 开车]。 | 直着开很容易，可是[1 停车]我[0 还不太会]。 | [1 老师]很有耐心，所以我[0 不会太]紧张。 | [0 考试在]三个[1 星期]后，我每周练两次。 | 考过了以后，我想[0 带妈妈去][1 海边]。
+es | Aprender a conducir | Este verano [0 estoy aprendiendo a] [1 conducir]. | Ir recto es fácil, pero [0 todavía se me da mal] [1 aparcar]. | Mi [1 profesor] es tranquilo, así que [0 no me pongo] demasiado de los nervios. | [0 El examen es dentro de] tres [1 semanas] y practico dos veces por semana. | Cuando apruebe, quiero [0 llevar a mi madre a] la [1 playa].
+id | Belajar Menyetir | Musim panas ini saya [0 sedang belajar] [1 menyetir]. | Jalan lurus itu mudah, tetapi saya [0 masih belum bisa] [1 parkir] dengan baik. | [1 Guru] saya tenang, jadi saya [0 tidak terlalu] gugup. | [0 Ujiannya] tiga [1 minggu] lagi, dan saya berlatih dua kali seminggu. | Kalau lulus, saya ingin [0 mengajak ibu ke] [1 pantai].
+vi | Học lái xe | Hè này mình [0 đang học] [1 lái xe]. | Đi thẳng thì dễ, nhưng [1 đỗ xe] thì mình [0 vẫn còn kém]. | [1 Thầy] dạy rất điềm tĩnh nên mình [0 không] quá hồi hộp. | [0 Kỳ thi] còn ba [1 tuần] nữa, và mình tập hai buổi một tuần. | Khi thi đỗ, mình muốn [0 chở mẹ ra] [1 biển].
