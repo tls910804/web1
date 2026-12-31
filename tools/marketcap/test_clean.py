@@ -149,6 +149,16 @@ try:
 finally: extra.urllib.request.urlopen = real
 print("prev ok")
 
+# Yahoo가 막히면 지난번 그래프·국가·환율을 그대로, 시세는 새것
+pv = {"krw": 1300, "markets": [1], "rows": [{"symbol": "A", "price": 10, "country": "Japan", "spark": [0, 99], "dp": ["d", 1, []], "div": 10}, {"symbol": "B", "price": 5, "div": None, "spark": [9]}]}
+new = lambda: {"rows": [{"symbol": "A", "price": 20, "div": 88}, {"symbol": "B", "price": 6, "div": 77, "spark": None}, {"symbol": "C", "price": 1, "div": 3}]}
+got = extra.carry(new(), pv, True); A, B, C = got["rows"]
+assert got["krw"] == 1300 and got["markets"] == [1] and A["price"] == 20 and A["country"] == "Japan" and A["spark"] == [0, 99] and A["div"] == 5.0
+assert B["spark"] == [9] and B["div"] is None and C["div"] is None and "spark" not in C
+ok = extra.carry({**new(), "krw": 1400}, pv, False); assert ok["krw"] == 1400 and ok["markets"] == [1] and ok["rows"][1]["spark"] is None and ok["rows"][0]["div"] == 88
+assert extra.carry(new(), {}, True)["rows"][0]["symbol"] == "A"
+print("carry ok")
+
 # ETF: 이름으로 갈래 나누기, 한국 ETF 이름, 한 쪽이라도 못 받으면 지난번 것 쓰기
 from assets import fetch_etf, fetch_etk, kind, kr_name, land
 for n, g in (("Vanguard S&P 500 ETF", "st"), ("ProShares UltraPro QQQ", "lv"), ("PGIM Ultra Short Bond ETF", "bd"), ("SPDR Gold Shares", "gd"), ("Goldman Sachs S&P 500 Premium Income ETF", "dv"),

@@ -64,6 +64,22 @@ def add_base(prev):
     data["week_day"], data["week"] = rebase(prev, now, "week", week=True)
     json.dump(data, open("data_all.json", "w"), ensure_ascii=False, separators=(",", ":"))
 
+def carry(data, prev, lost):
+    """못 받은 자리를 지난번 데이터로 채워요. lost: 이번에 Yahoo가 막혔거나(429) 중간에 실패했는지.
+    잘 받은 날에는 회사별 값을 채우지 않아요. 거래가 멈춘 회사의 옛 그래프가 계속 남지 않게요"""
+    for k in ("krw", "markets", "fx", "cmd", "crypto", "etf", "etk"):
+        if not data.get(k) and prev.get(k): data[k] = prev[k]
+    if not lost: return data
+    old = {r["symbol"]: r for r in prev.get("rows", [])}
+    for r in data["rows"]:
+        o = old.get(r["symbol"], {})
+        for k in ("country", "sector", "spark", "g5", "dp"):
+            if not r.get(k) and o.get(k): r[k] = o[k]
+        # Yahoo 배당률은 특별 배당 때문에 틀릴 수 있어서, 확인해 둔 1년 치로 다시 계산하고 없으면 지난번 값
+        r["div"] = round(r["dp"][1] / r["price"] * 100, 2) or None if r.get("dp") and r.get("price") else o.get("div")
+        r.pop("vol_usd", None)
+    return data
+
 def main(prev):
     op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())); op.addheaders = [("User-Agent", "Mozilla/5.0")]
     try: op.open("https://fc.yahoo.com", timeout=15)
@@ -169,9 +185,13 @@ def main(prev):
     json.dump(data, open("data_all.json", "w"), ensure_ascii=False, separators=(",", ":"))
     print("spark", sum(1 for r in rows if r["spark"]), "country", sum(1 for r in rows if r.get("country")), "of", len(rows),
           "429" if blocked else "", "errors", len(failed))
+    return bool(blocked)
 
 if __name__ == "__main__":
     prev = load_prev()
     add_base(prev)  # Yahoo가 막혀도 어제 순위는 남겨요
-    try: main(prev)
-    except Exception as e: print("extra 실패, 시세만 올려요:", e)  # 그래프·국가가 없어도 순위는 갱신
+    try: lost = main(prev)
+    except Exception as e: lost = True; print("extra 실패, 나머지는 지난번 것을 써요:", e)  # 순위와 시세는 새것
+    if lost: print("::warning::extra blocked, kept previous values")
+    data = carry(json.load(open("data_all.json")), prev, lost)
+    json.dump(data, open("data_all.json", "w"), ensure_ascii=False, separators=(",", ":"))
