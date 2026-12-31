@@ -23,7 +23,7 @@ function WithRoom({ tabs, children }: { tabs: ReactNode; children: (k: RoomKit) 
   return (
     <section className="screen ct ct-tab">
       {tabs}
-      <div className="ct-body">{fail && <div className="ct-card"><p>{tt('지금은 그룹방에 못 들어가요. 인터넷을 확인하고 다시 해 주세요')}</p><div className="ct-acts"><button className="ct-chip pri" onClick={() => location.reload()}>{tt('다시 시도')}</button></div></div>}</div>
+      <div className="ct-body">{fail && <div className="ct-card"><p>{tt('지금은 채팅에 못 들어가요. 인터넷을 확인하고 다시 해 주세요')}</p><div className="ct-acts"><button className="ct-chip pri" onClick={() => location.reload()}>{tt('다시 시도')}</button></div></div>}</div>
     </section>
   );
 }

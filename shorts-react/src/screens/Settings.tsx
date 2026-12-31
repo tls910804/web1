@@ -157,7 +157,7 @@ export function Settings() {
         {!IN_APP && <Item icon="globe" color="var(--sub)" label={tt('Langshorts 소개')} value={tt('소개 페이지로 가기')} onClick={() => { location.href = '/'; }} />}
       </div>
       <div className="my-card list">
-        <Item icon="info" color="var(--sub)" label={tt('이용약관')} value={tt('서비스 규칙 · 그룹방 규칙')} onClick={() => openDoc('terms')} />
+        <Item icon="info" color="var(--sub)" label={tt('이용약관')} value={tt('서비스 규칙 · 채팅 규칙')} onClick={() => openDoc('terms')} />
         <Item icon="info" color="var(--sub)" label={tt('개인정보처리방침')} value={tt('무엇을 어디에 얼마나 보관하는지')} onClick={() => openDoc('privacy')} />
         {API && <Quit />}
       </div>

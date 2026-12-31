@@ -100,9 +100,9 @@ export function TransIntro({ learn }: { learn: string }) {
   );
 }
 
-/** 위쪽 탭: AI 채팅 · 번역 · 그룹방. 세 시작 화면이 같이 써요 */
+/** 위쪽 탭: 채팅(그룹방) · AI 채팅 · 번역. 세 시작 화면이 같이 써요 */
 export function Tabs({ tab, onTab }: { tab: Place; onTab: (p: Place) => void }) {
-  const names: [Place, string][] = [['talk', tt('AI 채팅')], ['tr', tt('번역')], ...(roomOn ? [['room', tt('그룹방')] as [Place, string]] : [])]; // 그룹방은 서버 주소(VITE_ROOM_API)가 있을 때만
+  const names: [Place, string][] = [...(roomOn ? [['room', tt('채팅')] as [Place, string]] : []), ['talk', tt('AI 채팅')], ['tr', tt('번역')]]; // 채팅(그룹방)은 서버 주소(VITE_ROOM_API)가 있을 때만
   return (
     <nav className="ch-tabs" role="tablist">
       {names.map(([id, name]) => <button key={id} role="tab" aria-selected={id === tab} onClick={() => onTab(id)}>{name}</button>)}
@@ -135,7 +135,7 @@ export function ChatHome({ tab, onTab, onOpen, onList }: { tab: Place; onTab: (p
       points: [['lang', tt('내 언어로 써도 *{l}로 바꿔* 줘요', { l })], ['pencil', tt('더 *자연스러운 문장*을 알려 줘요')], ['spark', tt('할 말이 안 떠오르면 *추천*해 줘요')]] },
     { id: 'tr', name: tt('번역'), go: tt('번역하기'),
       points: trPoints() },
-    ...(roomOn ? [{ id: 'room', name: tt('그룹방'), go: tt('그룹방 들어가기'), // 서버 주소(VITE_ROOM_API)가 있을 때만
+    ...(roomOn ? [{ id: 'room', name: tt('채팅'), go: tt('채팅 들어가기'), // 서버 주소(VITE_ROOM_API)가 있을 때만
       scenes: [[
         <p className="cap">{tt('여럿이 함께 {l}로', { l })}<small>{tt('최대 6명까지 들어와요')}</small></p>,
         <div className="ask"><small>{tt('오늘의 질문')}</small><b lang={tag}>{ex.ask}</b></div>,

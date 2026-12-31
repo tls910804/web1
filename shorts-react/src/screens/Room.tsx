@@ -87,7 +87,7 @@ function Login({ tabs }: { tabs: ReactNode }) {
         <Empty className="rm-card tw:gap-5 tw:px-4 tw:py-6">
           <EmptyHeader>
             <EmptyMedia variant="icon"><Icon name="users" /></EmptyMedia>
-            <EmptyTitle className="tw:font-bold">{tt('그룹방은 로그인하고 들어가요')}</EmptyTitle>
+            <EmptyTitle className="tw:font-bold">{tt('채팅은 로그인하고 들어가요')}</EmptyTitle>
             <EmptyDescription>{tt('이름과 이메일은 받지 않아요')}</EmptyDescription>
           </EmptyHeader>
           <EmptyContent className="tw:max-w-none tw:gap-2">
@@ -115,7 +115,7 @@ function Young({ tabs }: { tabs: ReactNode }) {
   return (
     <section className="screen ct ct-tab rm-list">
       {tabs}
-      <div className="ct-body tw:pt-4"><Note top icon="shield" title={tt('아직 그룹방에 들어갈 수 없어요')} text={tt('그룹방은 만 14세부터 쓸 수 있어요. AI 채팅과 번역은 그대로 쓸 수 있어요')} /></div>
+      <div className="ct-body tw:pt-4"><Note top icon="shield" title={tt('아직 채팅에 들어갈 수 없어요')} text={tt('채팅은 만 14세부터 쓸 수 있어요. AI 채팅과 번역은 그대로 쓸 수 있어요')} /></div>
     </section>
   );
 }
@@ -544,7 +544,7 @@ function Talk({ tabs, me, learn, dm, onMe, onList, onDm, onMoved }: { tabs: Reac
         {r.at === 'wait' && slow && r.msgs.length > 0 && <Alert role="status" className="tw:rounded-xl"><Icon name="offline" /><AlertDescription>{tt('연결이 끊겼어요. 다시 잇고 있어요')}</AlertDescription></Alert>}
         {r.at === 'closed' && <Note icon="clock" title={tt('대화방이 닫혔어요')}>{list}</Note>}
         {r.at === 'limit' && <Note icon="clock" title={tt('오늘은 새 방에 더 들어갈 수 없어요')}>{list}</Note>}
-        {r.at === 'banned' && <Note icon="shield" title={tt('지금은 그룹방을 쓸 수 없어요')} text={tt('규칙을 어겨서 이용이 막혔어요. 잘못된 것 같으면 문의 이메일로 알려 주세요')}>{CONTACT && <Button asChild><a href={`mailto:${CONTACT}`} className="tw:no-underline">{tt('문의하기')}</a></Button>}{list}</Note>}
+        {r.at === 'banned' && <Note icon="shield" title={tt('지금은 채팅을 쓸 수 없어요')} text={tt('규칙을 어겨서 이용이 막혔어요. 잘못된 것 같으면 문의 이메일로 알려 주세요')}>{CONTACT && <Button asChild><a href={`mailto:${CONTACT}`} className="tw:no-underline">{tt('문의하기')}</a></Button>}{list}</Note>}
         {(r.at === 'swear' || r.at === 'contact') && <Note icon="user" title={tt(BAD_ME[r.at])}><Button onClick={editMe}>{tt('프로필 꾸미기')}</Button>{list}</Note>}
         <MicWarn err={mic.err} />
       </div>
