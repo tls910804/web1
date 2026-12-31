@@ -318,7 +318,9 @@ async function openDetail(s){
     dinfo.innerHTML=`<dl>${i.sector?`<div><dt>${t('i.sector')}</dt><dd>${SEC(i.sector)} · ${esc(i.industry||'')}</dd></div>`:''}${i.country?`<div><dt>${t('i.hq')}</dt><dd>${nat(i.country)}</dd></div>`:''}${i.employees?`<div><dt>${t('i.emp')}</dt><dd>${t('emp',num(i.employees))}</dd></div>`:''}${nxt?`<div><dt>${t('i.next')}</dt><dd>${kday(nxt)}</dd></div>`:''}</dl>${i.summary?`<details><summary>${t('i.about')}</summary><p>${esc(i.summary)}…</p></details>`:''}`;
     if(i.news?.length)dnews.innerHTML=`<div class="dsub"><h3>${t('news.h')} <small>${t('news.en')}</small></h3><ul class="nw">${i.news.filter(n=>/^https:\/\//.test(n.u)).map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${esc(n.t)}</a><span>${esc(n.p||'')} · ${since(n.at)}</span></li>`).join('')}</ul></div>`}).catch(()=>{});
 }
-const getChart=async(s,rg)=>(await fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`)).json();
+// 런던·요하네스버그·텔아비브는 차트가 펜스·센트로 와요. 목록과 같게 큰 단위로 바꿔요
+const MINOR={GBp:'GBP',ZAc:'ZAR',ILA:'ILS'};
+const getChart=async(s,rg)=>{const d=await(await fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`)).json();if(MINOR[d.cur]&&d.c){d.c=d.c.map(x=>x/100);d.cur=MINOR[d.cur]}return d};
 // 그래프에 마우스를 올리면(폰은 손가락을 대면) 가장 가까운 날의 값. xs: 점마다 가로 0~1, at(i): [[세로 0~1, 색]…]과 말풍선 내용
 function hover(box,xs,at){
   const s=box.querySelector('svg'),w=document.createElement('div');w.className='gph';s.replaceWith(w);w.append(s);
@@ -350,13 +352,20 @@ const xsteps=(ts,at)=>{
 const cprice=(x,cur)=>own({price:+(Math.abs(x)<1?x.toPrecision(4):x.toFixed(2)),currency:cur});
 // 그래프 속 값 하나를 그 종목의 돈으로. 지수는 돈이 아니라 숫자만
 const pstr=(s,x,cur)=>{const m=FXP(s);return m?fxmoney(x*fxunit(m),m.b):by[s]||etf.some(z=>z.symbol===s)||etk.some(z=>z.symbol===s)?cprice(x,cur):cx.some(z=>z.symbol===s)?lp(x)||px(x):CMX(s)?(cur==='EUR'?'€':'$')+num(cur==='USX'?x/100:x,2):num(x,2)};
+// 같은 값을 내 돈(크게)과 달러(작게)로. 지난 가격도 지금 환율로 바꿔요. 둘 다 아닌 돈은 자리가 넉넉할 때(all)만 덧붙여요
+const pair=(x,cur,all)=>{const n=cprice(x,cur),f=fxd[cur];if(!f?.p)return n;
+  const u=x/f.p,a=[FX&&(cur===CUR?n:lp(u)),'$'+(u>=1?u.toLocaleString(L,{minimumFractionDigits:2,maximumFractionDigits:2}):+u.toPrecision(3)),cur!==CUR&&cur!=='USD'&&(all||!FX)&&n].filter(Boolean);
+  return a[0]+a.slice(1).map(v=>` <small class="lc">${v}</small>`).join('')};
+// 이 종목 값이 어느 나라 돈인지. 지수·환율은 바꿀 돈이 없어요
+const pcur=(s,cur)=>FXP(s)?'':cx.some(z=>z.symbol===s)?'USD':by[s]||etf.some(z=>z.symbol===s)||etk.some(z=>z.symbol===s)?cur:CMX(s)?(cur==='EUR'?'EUR':'USD'):'';
+const pstr2=(s,x,cur,all)=>{const c=pcur(s,cur);return c?pair(cur==='USX'?x/100:x,c,all):pstr(s,x,cur)};
 // 목록의 작은 30일 그래프: 마우스를 올리면 그때 가격만. 줄에 잠깐 머물면 미리 받아 둬요
 {const mem={},tip=document.createElement('div');tip.className='sptip';tip.hidden=true;document.body.append(tip);
 const get=s=>mem[s]||=(FXP(s)?fxchart(s,'1mo'):getChart(s,'1mo')).then(d=>d.c?.length>1?d:null,()=>null).then(d=>{setTimeout(()=>delete mem[s],d?6e5:3e4);return d});
 let row=null,wait=0,last=null;const hide=()=>{last=null;tip.hidden=true};
 const show=async()=>{const p=last,d=await get(p.s);if(last!==p||!p.g.isConnected)return;if(!d){hide();return}
   const r=p.g.getBoundingClientRect(),n=d.c.length-1,i=Math.round(Math.max(0,Math.min(1,(p.x-r.left)/r.width))*n),lo=Math.min(...d.c),hi=Math.max(...d.c);
-  tip.innerHTML=pstr(p.s,d.c[i],d.cur);tip.hidden=false;const w=tip.offsetWidth,y=r.top+(1-(d.c[i]-lo)/(hi-lo||1))*r.height;
+  tip.innerHTML=pstr2(p.s,d.c[i],d.cur);tip.hidden=false;const w=tip.offsetWidth,y=r.top+(1-(d.c[i]-lo)/(hi-lo||1))*r.height;
   tip.style.left=Math.max(6,Math.min(innerWidth-w-6,r.left+i/n*r.width-w/2))+'px';tip.style.top=y-tip.offsetHeight-8+'px'};
 addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const l=e.target.closest?.('[data-d]'),g=e.target.closest?.('svg.sp');
   if(l!==row){row=l;clearTimeout(wait);if(l?.querySelector('svg.sp')?.getBoundingClientRect().width)wait=setTimeout(()=>get(l.dataset.d),120)}
@@ -370,10 +379,10 @@ async function chart(){
     const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(H-(y-lo)/(hi-lo||1)*H).toFixed(1)}`).join(' ');
     const ch=(v.at(-1)/v[0]-1)*100,col=up?'var(--rise)':'var(--fall)',per=t('during',t('r.'+rg)),coin=cx.some(x=>x.symbol===s);
     const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>FXP(s)?fxnum(x*fxunit(FXP(s))):coin||CMX(s)?pstr(s,x,d.cur):x.toLocaleString(L),m=FXP(s),
-      full=x=>pstr(s,x,d.cur)+(m?` <small>${num(fxunit(m))} ${m.a}</small>`:'');
+      full=x=>pstr2(s,x,d.cur,1)+(m?` <small>${num(fxunit(m))} ${m.a}</small>`:'');
     dch.innerHTML=`<div class="dch-t"><b class="${up?'up':'dn'}">${ch>0?'+':''}${ch.toFixed(1)}%</b> <span class="muted">${per}</span></div>
     <svg viewBox="0 -6 ${W} ${H+12}" preserveAspectRatio="none" role="img" aria-label="${per} ${ch.toFixed(1)}%"><polygon points="0,${H+6} ${pts} ${W},${H+6}" fill="${col}" opacity=".08"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
-    <div class="dch-x"><span>${t('hilo',val(hi),val(lo))}</span></div>`;
+    <div class="dch-x"><span>${t('hilo',val(hi),val(lo))}</span>${full(hi).includes('class="lc"')?`<span>${t('fxnow')}</span>`:''}</div>`;
     hover(dch,v.map((_,i)=>i/(v.length-1)),i=>({dots:[[(H-(v[i]-lo)/(hi-lo||1)*H+6)/(H+12),col]],html:`<b>${full(v[i])}</b><span>${day(d.t[i])}</span>`}));
     // 화면에 보이는 돈(코인은 내 돈, 환율은 100엔처럼)으로 딱 떨어지게 끊어요
     const kr=coin&&lp(1)?rate():m?fxunit(m):d.cur==='USX'?.01:1,cu=m?m.b:coin?(lp(1)?CUR:'USD'):d.cur==='USX'?'USD':CMX(s)||by[s]||etf.some(z=>z.symbol===s)||etk.some(z=>z.symbol===s)?d.cur:'';
@@ -505,7 +514,7 @@ const pick=v=>{v=v.trim();const m=v.match(/\(([^)]+)\)$/);if(m&&by[m[1]])return 
   const r=rows.find(r=>r.symbol.toLowerCase()===l||plain(nm(r)).toLowerCase()===l||r.name.toLowerCase().startsWith(l));return r?.symbol};
 async function drawCmp(){
   const box=document.getElementById('cmpch');if(!box)return;const[a,b]=cmp,rg=cmpR;box.innerHTML=`<p class="muted">${t('loading')}</p>`;
-  try{const[da,db]=await Promise.all(cmp.map(s=>fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`).then(x=>x.json())));
+  try{const[da,db]=await Promise.all(cmp.map(s=>getChart(s,rg)));
     if(cmp[0]!==a||cmp[1]!==b||cmpR!==rg)return;if(!da.c?.length||!db.c?.length)throw 0;
     const t0=Math.max(da.t[0],db.t[0]),t1=Math.min(da.t.at(-1),db.t.at(-1));
     const ser=d=>{const ps=d.t.map((x,i)=>[x,d.c[i]]).filter(([x])=>x>=t0&&x<=t1);return ps.map(([x,c])=>[x,(c/ps[0][1]-1)*100,c])};
@@ -516,7 +525,7 @@ async function drawCmp(){
     <div class="leg"><span><i style="background:#0084fe"></i>${nm(by[a])} <b class="${ra>=0?'up':'dn'}">${ra>0?'+':''}${ra.toFixed(1)}%</b></span><span><i style="background:#f08c3a"></i>${nm(by[b])} <b class="${rb>=0?'up':'dn'}">${rb>0?'+':''}${rb.toFixed(1)}%</b></span></div>
     <p class="cmpx">${t('cmp.x',ca>=cb?nm(by[a]):nm(by[b]),(Math.max(ca,cb)/Math.min(ca,cb)).toFixed(2))} · ${capTxt(ca)} vs ${capTxt(cb)}</p>`;
     // 두 회사는 거래일이 달라서, 둘째 회사는 그날까지의 마지막 값
-    const li=(r,p,c,d)=>`<span><i style="background:${c}"></i>${nm(r)} <b>${cprice(p[2],d.cur)}</b> ${p[1]>0?'+':''}${p[1].toFixed(1)}%</span>`,yf=p=>(+Y(p[1])+6)/(H+12);
+    const li=(r,p,c,d)=>`<span><i style="background:${c}"></i>${nm(r)} <b>${pair(p[2],d.cur)}</b> ${p[1]>0?'+':''}${p[1].toFixed(1)}%</span>`,yf=p=>(+Y(p[1])+6)/(H+12);
     hover(box,A.map(p=>X(p[0])/W),i=>{const p=A[i],q=B.findLast(z=>z[0]<=p[0])||B[0];
       return{dots:[[yf(p),'#0084fe'],[yf(q),'#f08c3a']],html:`<span>${rg==='1d'?new Date(p[0]*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(p[0]*1000).toLocaleDateString(L)}</span>${li(by[a],p,'#0084fe',da)}${li(by[b],q,'#f08c3a',db)}`}});
     axes(box,steps(lo,hi).map(x=>[yf([0,x]),(x>0?'+':'')+num(x,1)+'%']),xsteps(A.map(p=>p[0]),i=>X(A[i][0])/W));
