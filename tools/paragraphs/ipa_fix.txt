@@ -7,6 +7,7 @@ into | ˈɪntuː
 onto | ˈɑːntuː
 on | ɑːn
 want | wɑːnt
+wants | wɑːnts
 wanted | ˈwɑːntɪd
 wanting | ˈwɑːntɪŋ
 quality | ˈkwɑːləti
@@ -95,3 +96,7 @@ dame | ˈdɑːm
 2024 | ˈtwenti ˈtwenti fɔːr
 2025 | ˈtwenti ˈtwenti faɪv
 suspect | səˈspekt
+didn't | ˈdɪdənt
+onions | ˈʌnjənz
+eggplant | ˈeɡplænt
+they're | ðer
