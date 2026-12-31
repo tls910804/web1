@@ -41,7 +41,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr);max-width:1080px;margin:au
 #note{position:absolute;left:12px;right:12px;top:12px;background:var(--popover);border:1px solid var(--border);border-radius:var(--radius);box-shadow:0 4px 12px rgb(0 0 0/.2);padding:8px 8px 8px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:500}
 .bar{display:flex;flex-wrap:wrap;gap:8px;padding-top:12px}
 .seg{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px;font-size:14px}.seg>div{display:flex;background:var(--secondary);border-radius:var(--radius);padding:3px}.seg>div button{border:0;background:none;box-shadow:none;min-height:38px;padding:0 14px;font-size:14px}.seg>div button[aria-pressed=true]{background:var(--background);box-shadow:var(--xs)}.seg #cpy{margin-left:auto;padding:0 8px;font-size:14px}.ck{display:flex;gap:10px;align-items:center;margin:14px 0 0;cursor:pointer;min-height:44px}.ck input{width:20px;height:20px;min-height:0;margin:0;flex:none;accent-color:var(--primary);box-shadow:none}.ck small{display:block;font-weight:400;font-size:13px;color:var(--muted-foreground)}
-.bar button{flex:1 1 auto}.bar #go1{flex-basis:100%;min-height:52px;font-size:16px}.bar #go1:not(.go){order:9;min-height:44px;font-size:15px}
+.bar button{flex:1 1 auto}.bar #go0,.bar #go1{flex-basis:100%;min-height:52px;font-size:16px}.bar #go0:not(.go){order:9;min-height:44px;font-size:15px}.bar #go1:not(.go){order:9;min-height:44px;font-size:15px}
 #msg{margin:10px 0 0;font-size:14px;color:var(--muted-foreground)}
 #msg:empty{display:none}
 #ed{padding-bottom:70px}
@@ -52,7 +52,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr);max-width:1080px;margin:au
 <div id="left">
  <div id="stage"><canvas id="cv" width="1080" height="1920" role="img" aria-label="이동경로 지도 애니메이션"></canvas>
  <div id="note" hidden><span id="noteT"></span><button id="noteX">취소</button></div></div>
- <div class="bar"><button class="go" id="go1">사진으로 내 이동경로 만들기</button><button class="go" id="play"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z"/></svg>다시 보기</button><button id="vid" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg><span>영상 저장</span></button><button id="png" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg>이미지 저장</button></div>
+ <div class="bar"><button class="go" id="go0" hidden>메일과 캘린더로 만들기</button><button class="go" id="go1">사진으로 내 이동경로 만들기</button><button class="go" id="play"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z"/></svg>다시 보기</button><button id="vid" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg><span>영상 저장</span></button><button id="png" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg>이미지 저장</button></div>
  <div class="seg"><span id="lgl">영상 언어</span><div role="group" aria-labelledby="lgl"><button id="lk">한국어</button><button id="le">English</button></div><button class="txt" id="cpy" hidden>링크 복사</button></div>
  <p id="am" role="status"></p><button id="stopA" hidden>멈추기</button><p id="sam" hidden>지금은 예시 경로예요.</p><div id="shr" hidden><span>링크로 받은 경로예요.</span><button id="kp">내 기록으로 저장</button><button id="bk2">내 경로로 돌아가기</button></div><p id="msg" role="status"></p>
 </div>
@@ -84,6 +84,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr);max-width:1080px;margin:au
  #fix{border:0;margin:0 0 16px}#fix>summary{padding:0 4px;color:var(--muted-foreground)}#fix button{width:auto;margin:0}#fix .sg li button,#bk button{width:100%}#bk button{margin:12px 0 20px}#fix .cnt button{width:42px}#fix #ls .txt{width:44px}#fix #go3{width:100%}#fix details summary svg{transform:none}#fix details[open] summary svg{transform:rotate(180deg)}
  </style>
  <section class="card">
+  <div id="gx" hidden><h2>메일과 캘린더로 만들기</h2><p class="desc" style="margin-bottom:12px" id="gxd"></p><p class="desc">읽은 내용은 이 브라우저 안에서만 분석하고, 저장하거나 어디로도 보내지 않아요. 다 읽으면 받은 권한을 바로 돌려줘요. <a href="privacy.html" style="color:inherit">구글 정보를 다루는 방법</a></p></div>
   <h2 id="mh">사진만 고르면 돼요</h2><p class="desc">여행마다 몇 장씩 고르면 찍은 날짜와 위치로 바로 그려요. 아이폰은 사진 고르는 화면의 “옵션”에서 “위치”가 켜져 있어야 해요.</p>
   <div class="src" style="margin-top:8px">
    <button id="go3"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.500 7 12 7 12zM12 11.500h.01"/></svg><span>구글 지도 타임라인으로 만들기<small>구글 지도 앱에서 내보낸 파일</small></span></button>
@@ -124,6 +125,7 @@ details{border-top:1px solid var(--border);margin:20px 0 -20px}summary{min-heigh
 </div>
 </main>
 <div id="toast" hidden><span></span><button>되돌리기</button></div>
+<script src="google-config.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),W=1080,H=1920,KEY='route-recap-v1';
@@ -335,8 +337,33 @@ $('bg').onclick=()=>{const no=[],ok=[],bad=[];for(const line of $('bt').value.sp
 let ac=null,found=null;const am=s=>$('am').textContent=s;
 const pool=async(a,n,f)=>{let i=0;await Promise.all(Array.from({length:Math.min(n,a.length)},async()=>{while(i<a.length&&!ac?.signal.aborted){const k=i++;await f(a[k],k)}}))};
 const cut=(s,n)=>String(s??'').replace(/[\u034f\u200b-\u200f\u00ad\ufeff]/g,'').replace(/\s+/g,' ').trim().slice(0,n);
-function busyA(b){for(const i of ['go1','go3'])$(i).disabled=b;$('stopA').hidden=!b}
+function busyA(b){for(const i of ['go0','go1','go3'])$(i).disabled=b;$('stopA').hidden=!b}
 $('stopA').onclick=()=>ac?.abort();
+
+/* 메일과 캘린더: 구글 허용 창으로 읽기 권한을 잠깐 받아, 이 브라우저 안에서만 분석하고 바로 돌려준다 */
+const GC=self.GOOGLE_CFG?.clientId?self.GOOGLE_CFG:null,SC='https://www.googleapis.com/auth/calendar.events.readonly',SM='https://www.googleapis.com/auth/gmail.readonly';
+const js=u=>new Promise((r,j)=>document.head.append(el('script',{src:u,async:true,onload:r,onerror:j})));let gsi=null;
+if(GC){$('go0').hidden=$('gx').hidden=false;const n=GC.mail?'메일과 캘린더':'캘린더';$('go0').textContent=n+'로 만들기';$('gx').firstChild.textContent=n+'로 만들기';$('gxd').textContent=GC.mail?'구글 허용 창에서 두 항목을 모두 체크해 주세요. 항공권·숙소·기차 예약 메일과 일정에서 다녀온 곳을 찾아 바로 그려요.':'구글 캘린더 일정에서 다녀온 곳을 찾아 바로 그려요.';gsi=js('https://accounts.google.com/gsi/client').catch(()=>{gsi=null})}
+const api=async(u,tk)=>{for(let i=0;;i++){const r=await fetch('https://www.googleapis.com/'+u,{headers:{Authorization:'Bearer '+tk},signal:ac.signal});if(r.ok)return r.json();if((r.status===429||r.status>=500)&&i<3){await new Promise(q=>setTimeout(q,600*2**i));continue}const e=await r.json().catch(()=>({}));throw{code:r.status,why:e?.error?.message||''}}};
+const plain=h=>{const d=new DOMParser().parseFromString(h,'text/html');d.querySelectorAll('style,script,head').forEach(x=>x.remove());d.querySelectorAll('td,th,p,div,br,li,tr,h1,h2,h3').forEach(x=>x.append(' | '));return d.body?.textContent||''};
+const body=p=>{const o={};(function w(p){const b=p?.body?.data;if(b&&/^text\/(plain|html)/.test(p.mimeType)&&!o[p.mimeType])o[p.mimeType]=new TextDecoder().decode(Uint8Array.from(atob(b.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)));(p?.parts||[]).forEach(w)})(p);const t=o['text/plain'];return(t&&t.length>200?t:o['text/html']?plain(o['text/html']):t||'').replace(/https?:\/\/\S+/g,' ').replace(/[\u034f\u200b-\u200f\u00ad\ufeff]/g,'').replace(/[\s|]+/g,' ').slice(0,9000)};
+async function gCal(tk){const o=[];let pg='';for(let i=0;i<8;i++){const d=await api(`calendar/v3/calendars/primary/events?singleEvents=true&orderBy=startTime&maxResults=2500&timeMin=${S.year}-01-01T00:00:00Z&timeMax=${S.year+1}-01-01T00:00:00Z&fields=nextPageToken,items(status,summary,location,start,end)`+(pg?'&pageToken='+encodeURIComponent(pg):''),tk);
+  for(const e of d.items||[])if(e.status!=='cancelled'){const t=x=>new Date(x?.dateTime||x?.date+'T00:00');o.push({title:e.summary,loc:e.location,start:t(e.start),end:t(e.end)})}am(`캘린더 일정을 읽는 중이에요. ${o.length}개`);pg=d.nextPageToken;if(!pg)break}return o}
+async function gMail(tk){const q=`after:${S.year-1}/11/01 before:${S.year+1}/01/01 -category:promotions -category:social subject:{예약 예매 승차권 항공권 탑승권 탑승 체크인 여정 숙소 itinerary booking reservation "boarding pass" "e-ticket" eticket flight hotel tiket KTX SRT}`,ids=[];let pg='';
+  for(let i=0;i<4;i++){const d=await api('gmail/v1/users/me/messages?maxResults=100&q='+encodeURIComponent(q)+(pg?'&pageToken='+pg:''),tk);ids.push(...(d.messages||[]).map(m=>m.id));pg=d.nextPageToken;if(!pg)break}
+  const o=[];let n=0;await pool(ids,8,async id=>{const m=await api(`gmail/v1/users/me/messages/${id}?format=full&fields=internalDate,payload`,tk);o.push({date:new Date(+m.internalDate),subject:m.payload?.headers?.find(h=>/^subject$/i.test(h.name))?.value||'',body:body(m.payload)});if(++n%5===0||n===ids.length)am(`예약 메일을 읽는 중이에요. ${n}/${ids.length}통`)});return o}
+$('go0').onclick=()=>{const G=self.google?.accounts?.oauth2;if(!G){am('구글 연결을 준비하는 중이에요. 잠시 뒤에 다시 눌러 주세요.');gsi||=js('https://accounts.google.com/gsi/client').catch(()=>{gsi=null});return}
+  am('구글 허용 창에서 계정을 고르고 허용을 눌러 주세요.');
+  G.initTokenClient({client_id:GC.clientId,scope:GC.mail?SC+' '+SM:SC,include_granted_scopes:false,error_callback:e=>am(e?.type==='popup_failed_to_open'?'허용 창이 막혔어요. 브라우저에서 팝업을 허용한 뒤 다시 눌러 주세요.':'허용 창이 닫혔어요. 다시 누르면 이어서 할 수 있어요.'),callback:async r=>{
+    if(!r?.access_token){am('접근을 허용하지 않았어요.');return}const tk=r.access_token,has=s=>(' '+r.scope+' ').includes(' '+s+' ');ac=new AbortController();busyA(true);
+    try{if(!self.TripFinder)await js('trips.js');const T=TripFinder(P,km),note=[];let ev=[],n=0;
+      if(!has(SC)&&!has(SM)){am('허용 창에서 항목이 체크되지 않았어요. 다시 눌러 항목을 체크해 주세요.');return}
+      for(const [ok,name,get,conv] of [[has(SC),'캘린더',gCal,T.fromCalendar],[has(SM),'메일',gMail,T.fromMail]]){if(!ok){if(name==='캘린더'||GC.mail)note.push(`${name}은(는) 허용하지 않아서 빼고 만들었어요.`);continue}try{ev.push(...conv(await get(tk)));n++}catch(e){if(ac.signal.aborted)throw e;console.warn(name,e);note.push(`${name}을(를) 읽지 못했어요.`)}}
+      if(!n){am(note.join(' ')+' 잠시 뒤에 다시 눌러 주세요.');return}
+      const h=S.sample||!S.hm?T.guessHome(ev):null,pk=p=>({n:p[0],c:[p[2],p[3]]}),home=h?pk(h):S.home,ts=T.build(ev,S.year,h||['','',...S.home.c]).map(t=>({m:t.m,s:t.s.map(pk),x:1,...(t.st?{st:1}:{})}));
+      apply(ts,home,note.join(' '),'google');
+    }catch(e){am(ac.signal.aborted?'멈췄어요.':'읽는 중에 문제가 생겼어요. 다시 눌러 주세요.')}finally{busyA(false);try{G.revoke(tk,()=>{})}catch(e){}}
+  }}).requestAccessToken()};
 
 /* 위치 기록을 여행으로 묶기 */
 const METRO=['서울','부산','대구','인천','광주','대전','울산','세종','제주'];
@@ -383,7 +410,7 @@ $('ft').onchange=async()=>{const f=$('ft').files[0];$('ft').value='';if(!f)retur
 function apply(ts,home,note,src){
   if(!ts.length){am([note,'다녀온 여행을 찾지 못했어요.'].filter(Boolean).join(' '));return}
   const before={home:S.home,trips:[...S.trips],sample:S.sample};own();if(home&&!S.hm)S.home=home;
-  const keep=S.trips.filter(t=>t.a!==src),add=ts.filter(t=>!keep.some(o=>o.m===t.m&&o.s.some(p=>t.s.some(q=>q.n===p.n)))).map(t=>({id:uid(),m:t.m,s:t.s,x:t.x,a:src}));
+  const keep=S.trips.filter(t=>t.a!==src),add=ts.filter(t=>!keep.some(o=>o.m===t.m&&o.s.some(p=>t.s.some(q=>q.n===p.n)))).map(t=>({id:uid(),m:t.m,s:t.s,x:t.x,a:src,...(t.st?{st:1}:{})}));if(add.some(t=>t.st))for(const t of keep)delete t.st;
   S.trips=[...keep,...add];am(note||'');commit();$('stage').scrollIntoView({block:'start',behavior:calm?'auto':'smooth'});
   toast(add.length?`여행 ${add.length}개를 그렸어요`:'새로 찾은 여행은 이미 모두 있어요','되돌리기',()=>{Object.assign(S,before);commit(false)});
 }
@@ -399,7 +426,7 @@ const unwrap=()=>{const m=location.hash.match(/^#r=([\w-]+)$/);if(!m)return null
   const trips=ts.slice(0,300).map(([m,x,st,s])=>({id:uid(),m:Math.min(12,Math.max(1,m|0)),x:Math.min(30,Math.max(1,x|0)),...(st?{st:1}:{}),s:s.slice(0,20).map(p)}));
   return{year:+y||2026,title:String(ti).slice(0,24),home:p(h),trips,sample:false,t:Date.now(),lang:lg==='en'?'en':'ko'}}catch(e){return null}};
 function render(anim){
-  $('sam').hidden=!S.sample;$('shr').hidden=!S.shared;$('bk2').hidden=!mine;$('cpy').hidden=S.sample||!S.trips.length;for(const [i,l] of [['lk','ko'],['le','en']])$(i).setAttribute('aria-pressed',S.lang===l);$('play').className=S.sample?'':'go';$('go1').className=S.sample?'go':'';$('go1').textContent=S.sample?'사진으로 내 이동경로 만들기':'사진 다시 고르기';if(document.activeElement!==$('ti'))$('ti').value=S.title,$('ti').placeholder=tx().title;if(document.activeElement!==$('hm'))$('hm').value=S.home.n;
+  $('sam').hidden=!S.sample;$('shr').hidden=!S.shared;$('bk2').hidden=!mine;$('cpy').hidden=S.sample||!S.trips.length;for(const [i,l] of [['lk','ko'],['le','en']])$(i).setAttribute('aria-pressed',S.lang===l);$('play').className=S.sample?'':'go';$('go0').className=S.sample?'go':'';$('go1').className=S.sample&&!GC?'go':'';$('go1').textContent=S.sample?'사진으로 내 이동경로 만들기':'사진 다시 고르기';if(document.activeElement!==$('ti'))$('ti').value=S.title,$('ti').placeholder=tx().title;if(document.activeElement!==$('hm'))$('hm').value=S.home.n;
   const y=new Date().getFullYear(),ys=[...new Set([S.year,y,y-1,y-2,y-3,y-4])].sort((a,b)=>b-a);$('yr').replaceChildren(...ys.map(v=>el('option',{value:v,textContent:v,selected:v===S.year})));
   layout();
   const n=S.trips.reduce((a,t)=>a+t.x,0);$('lh').textContent=n?`다녀온 기록 ${n}번`:'다녀온 기록';
