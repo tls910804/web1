@@ -673,6 +673,7 @@ b.onclick=e=>{const x0=e.target.closest('.st');if(!x0)return;const x=x0.dataset.
 // 테마·관심·검색은 한 번에 하나만. 겹치면 빈 화면이 되기 쉬워요
 ths.setAttribute('aria-label',t('th.t.h'));ths.innerHTML=['all',...Object.keys(THEMES)].map(k=>`<button data-h="${k}" aria-pressed="${k==='all'}">${t('th.t.'+k)}</button>`).join('');
 const setTheme=k=>{theme=k;ths.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.h===(k||'all')))};
+{const h=new URLSearchParams(location.search).get('theme');if(Object.hasOwn(THEMES,h))setTheme(h)}  // 테마 검색 페이지에서 넘어온 사람은 그 테마부터
 const setFav=v=>{onlyFav=v;fav.classList.toggle('on',v);fav.setAttribute('aria-pressed',v)};
 ths.onclick=e=>{const k=e.target.closest('button')?.dataset.h;if(!k)return;setTheme(k==='all'||k===theme?'':k);setFav(false);q.value='';page=0;draw()};
 fav.onclick=()=>{setFav(!onlyFav);setTheme('');page=0;draw()};
