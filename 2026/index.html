@@ -146,7 +146,7 @@ const proj=c=>[(mx(c[0])-A.x)*A.k+A.ox,(A.y-my(c[1]))*A.k+A.oy];
 function layout(){
   const legs=[],seen={},home=S.home,ts=[...S.trips].sort((a,b)=>a.m-b.m);
   for(const t of ts)for(let r=0;r<t.x;r++){
-    const pts=[home,...t.s,home];
+    const pts=[...(t.st?[]:[home]),...t.s,home];
     for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i],d=km(a.c,b.c);if(d<.1)continue;
       const key=[a.n,b.n].sort().join('|')+(a.n<b.n);const n=seen[key]=(seen[key]??-1)+1;
       const p=[mx(a.c[0]),my(a.c[1])],q=[mx(b.c[0]),my(b.c[1])],w=.2+Math.min(n,7)*.055;
@@ -223,7 +223,7 @@ function draw(t){
   const cnt=L.pts.filter(p=>!p.h&&t>=p.at).length;
   txt(Math.round(d).toLocaleString('ko-KR')+' km',88,382,62);g.font='700 62px '+FF;const kw=g.measureText(Math.round(L.dist).toLocaleString('ko-KR')+' km').width;txt(cnt+'곳',88+kw+44,382,62);
   const cur=l&&l.t.m||0,y=1690;
-  if(l){const names=[S.home,...l.t.s].map(p=>p.n).join(' → ');let s=40;g.font=`700 ${s}px ${FF}`;const w=g.measureText(names).width;if(w>740)s=Math.max(24,s*740/w);txt(cur+'월',90,y-52,56,700,MC[cur-1]);txt(names,238,y-56,s,500)}
+  if(l){const names=[...(l.t.st?[]:[S.home]),...l.t.s,...(l.t.st?[S.home]:[])].map(p=>p.n).join(' → ');let s=40;g.font=`700 ${s}px ${FF}`;const w=g.measureText(names).width;if(w>740)s=Math.max(24,s*740/w);txt(cur+'월',90,y-52,56,700,MC[cur-1]);txt(names,238,y-56,s,500)}
   else if(L.top)txt(`가장 많이 간 곳 ${L.top[0]} ${L.top[1]}번, 가장 먼 곳 ${L.fr[0]}`,90,y-56,36,500);
   if(satOK){g.font='500 19px '+FF;g.textAlign='right';g.fillStyle='rgba(235,242,245,.72)';g.fillText('Imagery: NASA Blue Marble, GIBS / ESDIS',W-28,H-26)}
   const ms=new Set(S.trips.map(x=>x.m));for(let m=1;m<=12;m++){const x=90+(m-1)*75.6,on=ms.has(m)&&(!l||m<=cur);g.fillStyle=on?MC[m-1]:'rgba(220,235,228,.2)';g.fillRect(x,y,68,m===cur?16:10);txt(String(m),x+34,y+52,26,500,on?'#f1f5ee':'#8ea5a0','center')}
@@ -293,7 +293,7 @@ suggest($('hm'),p=>{S.home=p;S.hm=true;$('hm').value=p.n;$('hm').blur();commit()
 $('hm').addEventListener('blur',()=>setTimeout(()=>{if(!picking)$('hm').value=S.home.n},200));
 $('cm').onclick=()=>{F.x--;form()};$('cp').onclick=()=>{F.x=Math.min(30,F.x+1);form()};$('can').onclick=reset;
 const own=()=>{if(S.sample){S.sample=false;S.trips=[]}};
-$('add').onclick=()=>{const t={id:F.id||uid(),m:F.m,s:F.s,x:F.x},i=S.trips.findIndex(x=>x.id===F.id);if(i>=0){S.sample=false;S.trips[i]=t}else{own();S.trips.push(t)}reset();commit();toast('지도에 그렸어요','보기',()=>$('play').click())};
+$('add').onclick=()=>{const i=S.trips.findIndex(x=>x.id===F.id),t={id:F.id||uid(),m:F.m,s:F.s,x:F.x,...(S.trips[i]?.st?{st:1}:{})};if(i>=0){S.sample=false;S.trips[i]=t}else{own();S.trips.push(t)}reset();commit();toast('지도에 그렸어요','보기',()=>$('play').click())};
 $('ti').oninput=()=>{S.title=$('ti').value;clearTimeout(tt);tt=setTimeout(()=>commit(false),300)};let tt=0;
 $('yr').onchange=()=>{S.year=+$('yr').value;commit(false)};
 $('bg').onclick=()=>{const no=[],ok=[],bad=[];for(const line of $('bt').value.split('\n')){let s=line.trim();if(!s)continue;const m=s.match(/(\d{1,2})\s*월/),x=s.match(/(\d+)\s*(번|회)/);const mo=m?+m[1]:0;s=s.replace(/\d{1,2}\s*월/,' ').replace(/\d+\s*(번|회)/,' ');const w=s.split(/[\s,./→>~·:-]+/).filter(Boolean),st=[];let miss=!(mo>=1&&mo<=12);
@@ -359,6 +359,10 @@ function apply(ts,home,note,src){
 }
 
 let to=0;function toast(s,b,f){const t=$('toast'),k=t.children[1];t.children[0].textContent=s;k.hidden=!b;k.textContent=b;k.onclick=()=>{t.hidden=true;f()};t.hidden=false;clearTimeout(to);to=setTimeout(()=>t.hidden=true,6000)}
+const unwrap=()=>{const m=location.hash.match(/^#r=([\w-]+)$/);if(!m)return null;history.replaceState(null,'',location.pathname);try{
+  const [y,ti,h,ts]=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(m[1].replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)))),p=([n,x,l])=>{if(![x,l].every(Number.isFinite)||Math.abs(l)>85||Math.abs(x)>180)throw 0;return{n:String(n).slice(0,16),c:[x,l]}};
+  const trips=ts.slice(0,300).map(([m,x,st,s])=>({id:uid(),m:Math.min(12,Math.max(1,m|0)),x:Math.min(30,Math.max(1,x|0)),...(st?{st:1}:{}),s:s.slice(0,20).map(p)}));
+  return{year:+y||2026,title:String(ti).slice(0,16),home:p(h),trips,sample:false,t:Date.now()}}catch(e){return null}};
 function render(anim){
   $('sam').hidden=!S.sample;$('play').className=S.sample?'':'go';$('go1').className=S.sample?'go':'';$('go1').textContent=S.sample?'사진으로 내 이동경로 만들기':'사진 다시 고르기';if(document.activeElement!==$('ti'))$('ti').value=S.title;if(document.activeElement!==$('hm'))$('hm').value=S.home.n;
   const y=new Date().getFullYear(),ys=[...new Set([S.year,y,y-1,y-2,y-3,y-4])].sort((a,b)=>b-a);$('yr').replaceChildren(...ys.map(v=>el('option',{value:v,textContent:v,selected:v===S.year})));
@@ -367,7 +371,7 @@ function render(anim){
   $('ls').replaceChildren(...(S.trips.length?[...S.trips].sort((a,b)=>a.m-b.m).map(t=>{const b=el('b',{textContent:t.m+'월'});const ic=(n,p)=>el('button',{className:'txt',ariaLabel:n,title:n,innerHTML:`<svg class="i" viewBox="0 0 24 24">${p}</svg>`}),ed=ic('수정','<path d="M4 20h4L20 8l-4-4L4 16zM14 6l4 4"/>'),rm=ic('삭제','<path d="M4 6h16M9 6V4h6v2M6 6l1 15h10l1-15M10 10v7M14 10v7"/>');
     ed.onclick=()=>{F={m:t.m,s:[...t.s],x:t.x,id:t.id};form();$('fh').scrollIntoView({block:'start'})};
     rm.onclick=()=>{const i=S.trips.indexOf(t);S.trips.splice(i,1);if(F.id===t.id)reset();commit(false);toast('삭제했어요','되돌리기',()=>{S.trips.splice(i,0,t);commit(false)})};
-    const pts=[S.home,...t.s,S.home];let d=0;for(let i=1;i<pts.length;i++)d+=km(pts[i-1].c,pts[i].c);
+    const pts=[...(t.st?[]:[S.home]),...t.s,S.home];let d=0;for(let i=1;i<pts.length;i++)d+=km(pts[i-1].c,pts[i].c);
     const li=el('li',{},b,el('div',{},el('span',{textContent:t.s.map(p=>p.n).join(' → ')}),el('small',{textContent:Math.round(d*t.x).toLocaleString('ko-KR')+' km'+(t.x>1?`, ${t.x}번`:'')})),el('div',{},ed,rm));li.style.setProperty('--c',MC[t.m-1]);return li}):[el('li',{style:'display:block;color:var(--muted-foreground)',textContent:'아직 없어요. 위에서 첫 여행을 추가해 보세요.'})]));
   if(anim&&!calm)play();else still();
 }
@@ -375,6 +379,7 @@ async function boot(hot){
   try{const [a,b]=await Promise.all(['places.json','geo.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()})));P=a;by=new Map(a.map(p=>[p[0],p]));G=Object.fromEntries(b.map(x=>[x.k,x.v]));for(const r of G.world)for(let i=2;i<r.length;i+=2){while(r[i]-r[i-2]>180)r[i]-=360;while(r[i]-r[i-2]<-180)r[i]+=360}}
   catch(e){msg('지도를 불러오지 못했어요. 새로고침해 주세요.');return}
   S=sample();try{const d=JSON.parse(localStorage.getItem(KEY));if(good(d))S={...d,sample:false}}catch(e){}
+  const got=unwrap();if(got){S=got;try{localStorage.setItem(KEY,JSON.stringify(pack()))}catch(e){}}
   if(hot?.F){F=hot.F;$('bt').value=hot.b||'';if(hot.b)$('bk').open=true}
   form();
   const f=Promise.all([400,500,700].map(w=>document.fonts.load(`${w} 40px "Pretendard Variable"`,'가나이동경로서울부산월곳0123456789'+P.map(p=>p[0]).join('')))).catch(()=>{});
