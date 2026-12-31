@@ -203,6 +203,19 @@ addEventListener('resize',()=>{clearTimeout(pack.t);pack.t=setTimeout(pack,200)}
 // 고른 탭이 화면 밖에 있으면 가운데로
 const tabView=()=>{const a=document.querySelector('.tabs [aria-selected=true]'),n=a.parentNode;n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2};addEventListener('resize',tabView);
 function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','etf','cmd','fx','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','etf','cmd','fx','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
+// 탭이 더 있는 쪽 화살표만 보이고, 누르면 한 화면쯤 넘어가요
+const tnav=document.querySelector('.navrow .tabs'),tgo=[...document.querySelectorAll('.tgo')];
+const tArrow=()=>{const x=tnav.scrollLeft,m=tnav.scrollWidth-tnav.clientWidth;tgo[0].hidden=x<4;tgo[1].hidden=x>m-4};
+tgo.forEach((b,i)=>b.onclick=()=>tnav.scrollBy({left:(i?1:-1)*tnav.clientWidth*.7,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
+tnav.addEventListener('scroll',tArrow,{passive:true});new ResizeObserver(tArrow).observe(tnav);
+// 옆으로 넘기는 줄을 마우스로 끌기. 내 주식 카드 안(그림자 DOM)도 되게 composedPath로 찾아요
+{let d=null,skip=false;
+const row=e=>e.composedPath().find(n=>n.matches?.('.tabs,.chips,.rv,.cseg,.mso,.cst,.pks')&&n.scrollWidth>n.clientWidth+1);
+addEventListener('pointerdown',e=>{skip=false;const n=e.pointerType==='mouse'&&e.button===0&&!e.composedPath()[0].matches?.('input,select,textarea')&&row(e);d=n?{n,x:e.clientX,s:n.scrollLeft}:null});
+addEventListener('pointermove',e=>{if(!d)return;if(!(e.buttons&1)){d.n.classList.remove('drag');d=null;return}const x=e.clientX-d.x;if(!skip&&Math.abs(x)<6)return;skip=true;d.n.classList.add('drag');d.n.scrollLeft=d.s-x});
+addEventListener('pointerup',()=>{if(d){d.n.classList.remove('drag');d=null}if(skip)setTimeout(()=>skip=false)});
+addEventListener('dragstart',e=>{if(d)e.preventDefault()});
+addEventListener('click',e=>{if(skip){skip=false;e.preventDefault();e.stopPropagation()}},true);}
 addEventListener('hashchange',tab);tab();
 
 // 5. 세계 시장 탭: 금·코인·지수·원자재·환율·금리
@@ -308,17 +321,18 @@ async function openDetail(s){
 const getChart=async(s,rg)=>(await fetch(`${API}/chart?s=${encodeURIComponent(s)}&r=${rg}`)).json();
 // 그래프에 마우스를 올리면(폰은 손가락을 대면) 가장 가까운 날의 값. xs: 점마다 가로 0~1, at(i): [[세로 0~1, 색]…]과 말풍선 내용
 function hover(box,xs,at){
-  const s=box.querySelector('svg'),w=document.createElement('div');w.className='hv';s.replaceWith(w);w.append(s);
+  const s=box.querySelector('svg'),w=document.createElement('div');w.className='gph';s.replaceWith(w);w.append(s);
   w.insertAdjacentHTML('beforeend','<div class="hvo" hidden></div>');const o=w.lastChild;
   w.onpointermove=w.onpointerdown=e=>{
     const r=w.getBoundingClientRect(),f=(e.clientX-r.left)/r.width;let i=0;xs.forEach((x,k)=>{if(Math.abs(x-f)<Math.abs(xs[i]-f))i=k});
     const{dots,html}=at(i),x=xs[i];o.hidden=false;
-    o.innerHTML=`<i style="left:${x*100}%"></i>${dots.map(([y,c])=>`<u style="left:${x*100}%;top:${y*100}%;background:${c}"></u>`).join('')}<p style="${x<.5?'left':'right'}:calc(${(x<.5?x:1-x)*100}% + 10px);${dots[0][0]<.5?'bottom':'top'}:4px">${html}</p>`};
+    o.innerHTML=`<i style="left:${x*100}%"></i>${dots.map(([y,c])=>`<u style="left:${x*100}%;top:${y*100}%;background:${c}"></u>`).join('')}<p style="left:0;${dots[0][0]<.5?'bottom':'top'}:4px">${html}</p>`;
+    const p=o.lastChild,m=r.width-p.offsetWidth;p.style.left=Math.max(0,Math.min(m,x<.5?x*r.width+10:x*r.width-10-p.offsetWidth))+'px'};
   w.onpointerleave=e=>{if(e.pointerType==='mouse')o.hidden=true};
 }
 // 그래프 구간 표시: ys는 가로줄과 값, xs는 세로줄과 날짜. 둘 다 [0~1, 글자]
 function axes(box,ys,xs){
-  const w=box.querySelector('.hv'),a=document.createElement('div');a.className='ax';a.setAttribute('aria-hidden','true');w.replaceWith(a);a.append(w);
+  const w=box.querySelector('.gph'),a=document.createElement('div');a.className='ax';a.setAttribute('aria-hidden','true');w.replaceWith(a);a.append(w);
   w.insertAdjacentHTML('afterbegin',ys.map(([y])=>`<s style="top:${y*100}%"></s>`).join('')+xs.map(([x])=>`<s class="v" style="left:${x*100}%"></s>`).join(''));
   a.insertAdjacentHTML('beforeend',`<div class="ay"><em>${ys.reduce((m,y)=>y[1].length>m.length?y[1]:m,'')}</em>${ys.map(([y,l])=>`<span style="top:${y*100}%">${l}</span>`).join('')}</div><div class="axx">${xs.map(([x,l])=>`<span style="left:${x*100}%">${l}</span>`).join('')}</div>`);
 }
@@ -334,6 +348,20 @@ const xsteps=(ts,at)=>{
   if(days>120)return cut(d=>d.getFullYear()*4+Math.floor(d.getMonth()/3)).map(i=>[at(i),f(D[i],D[i].getMonth()<3?{year:'numeric'}:{month:'short'})]).filter(x=>ok(x[0]));
   return[.125,.375,.625,.875].map(p=>Math.round(p*(n-1))).filter((i,j,a)=>i!==a[j-1]).map(i=>[at(i),f(D[i],days<2?{hour:'numeric',minute:'2-digit'}:{month:'numeric',day:'numeric'})])};
 const cprice=(x,cur)=>own({price:+(Math.abs(x)<1?x.toPrecision(4):x.toFixed(2)),currency:cur});
+// 그래프 속 값 하나를 그 종목의 돈으로. 지수는 돈이 아니라 숫자만
+const pstr=(s,x,cur)=>{const m=FXP(s);return m?fxmoney(x*fxunit(m),m.b):by[s]||etf.some(z=>z.symbol===s)||etk.some(z=>z.symbol===s)?cprice(x,cur):cx.some(z=>z.symbol===s)?lp(x)||px(x):CMX(s)?(cur==='EUR'?'€':'$')+num(cur==='USX'?x/100:x,2):num(x,2)};
+// 목록의 작은 30일 그래프: 마우스를 올리면 그때 가격만. 줄에 잠깐 머물면 미리 받아 둬요
+{const mem={},tip=document.createElement('div');tip.className='sptip';tip.hidden=true;document.body.append(tip);
+const get=s=>mem[s]||=(FXP(s)?fxchart(s,'1mo'):getChart(s,'1mo')).then(d=>d.c?.length>1?d:null,()=>null).then(d=>{setTimeout(()=>delete mem[s],d?6e5:3e4);return d});
+let row=null,wait=0,last=null;const hide=()=>{last=null;tip.hidden=true};
+const show=async()=>{const p=last,d=await get(p.s);if(last!==p||!p.g.isConnected)return;if(!d){hide();return}
+  const r=p.g.getBoundingClientRect(),n=d.c.length-1,i=Math.round(Math.max(0,Math.min(1,(p.x-r.left)/r.width))*n),lo=Math.min(...d.c),hi=Math.max(...d.c);
+  tip.innerHTML=pstr(p.s,d.c[i],d.cur);tip.hidden=false;const w=tip.offsetWidth,y=r.top+(1-(d.c[i]-lo)/(hi-lo||1))*r.height;
+  tip.style.left=Math.max(6,Math.min(innerWidth-w-6,r.left+i/n*r.width-w/2))+'px';tip.style.top=y-tip.offsetHeight-8+'px'};
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const l=e.target.closest?.('[data-d]'),g=e.target.closest?.('svg.sp');
+  if(l!==row){row=l;clearTimeout(wait);if(l?.querySelector('svg.sp')?.getBoundingClientRect().width)wait=setTimeout(()=>get(l.dataset.d),120)}
+  if(!g||!l||e.buttons){hide();return}last={s:l.dataset.d,g,x:e.clientX};show()});
+document.documentElement.addEventListener('pointerleave',hide);addEventListener('pointerdown',hide);addEventListener('scroll',hide,{capture:true,passive:true});}
 async function chart(){
   const s=dSym,rg=dRange;dch.innerHTML=`<p class="muted">${t('loading')}</p>`;
   try{const d=await(FXP(s)?fxchart(s,rg):getChart(s,rg));if(dSym!==s||dRange!==rg)return;
@@ -341,8 +369,8 @@ async function chart(){
     const v=d.c,lo=Math.min(...v),hi=Math.max(...v),up=v.at(-1)>=v[0],W=600,H=180;
     const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(H-(y-lo)/(hi-lo||1)*H).toFixed(1)}`).join(' ');
     const ch=(v.at(-1)/v[0]-1)*100,col=up?'var(--rise)':'var(--fall)',per=t('during',t('r.'+rg)),coin=cx.some(x=>x.symbol===s);
-    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>coin?lp(x)||px(x):FXP(s)?fxnum(x*fxunit(FXP(s))):CMX(s)?(d.cur==='EUR'?'€':'$')+num(d.cur==='USX'?x/100:x,2):x.toLocaleString(L),m=FXP(s),
-      full=x=>m?`${fxmoney(x*fxunit(m),m.b)} <small>${num(fxunit(m))} ${m.a}</small>`:by[s]||etf.some(z=>z.symbol===s)||etk.some(z=>z.symbol===s)?cprice(x,d.cur):coin||CMX(s)?val(x):num(x,2);// 지수는 돈이 아니라 숫자만
+    const day=x=>rg==='1d'?new Date(x*1000).toLocaleTimeString(L,{hour:'numeric',minute:'2-digit'}):new Date(x*1000).toLocaleDateString(L),val=x=>FXP(s)?fxnum(x*fxunit(FXP(s))):coin||CMX(s)?pstr(s,x,d.cur):x.toLocaleString(L),m=FXP(s),
+      full=x=>pstr(s,x,d.cur)+(m?` <small>${num(fxunit(m))} ${m.a}</small>`:'');
     dch.innerHTML=`<div class="dch-t"><b class="${up?'up':'dn'}">${ch>0?'+':''}${ch.toFixed(1)}%</b> <span class="muted">${per}</span></div>
     <svg viewBox="0 -6 ${W} ${H+12}" preserveAspectRatio="none" role="img" aria-label="${per} ${ch.toFixed(1)}%"><polygon points="0,${H+6} ${pts} ${W},${H+6}" fill="${col}" opacity=".08"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
     <div class="dch-x"><span>${t('hilo',val(hi),val(lo))}</span></div>`;
