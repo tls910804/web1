@@ -217,7 +217,7 @@ function pack(){
 addEventListener('resize',()=>{clearTimeout(pack.t);pack.t=setTimeout(pack,200)});
 // 고른 탭이 화면 밖에 있으면 가운데로
 const tabView=()=>{const a=document.querySelector('.tabs [aria-selected=true]'),n=a.parentNode;n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2};addEventListener('resize',tabView);
-function tab(){const h=location.hash.slice(1),cur=['today','kr','mk','coin','etf','cmd','fx','lab','my'].includes(h)?h:'world';for(const x of ['world','today','kr','mk','coin','etf','cmd','fx','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
+function tab(){const h=location.hash.slice(1),cur=h==='adm'&&!document.getElementById('vis').hidden?h:['today','kr','mk','coin','etf','cmd','fx','lab','my'].includes(h)?h:'world';for(const x of ['adm','world','today','kr','mk','coin','etf','cmd','fx','lab','my']){document.getElementById(x).hidden=x!==cur;document.getElementById('t-'+x).setAttribute('aria-selected',x===cur)}tabView();if(cur==='today'&&rows.length)drawMap();if(cur==='coin'&&cx.length)coinSeg();pack()}
 // 탭이 더 있는 쪽 화살표만 보이고, 누르면 한 화면쯤 넘어가요
 const tnav=document.querySelector('.navrow .tabs'),tgo=[...document.querySelectorAll('.tgo')];
 const tArrow=()=>{const x=tnav.scrollLeft,m=tnav.scrollWidth-tnav.clientWidth;tgo[0].hidden=x<4;tgo[1].hidden=x>m-4};
