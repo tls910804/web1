@@ -64,6 +64,12 @@ def add_base(prev):
     data["week_day"], data["week"] = rebase(prev, now, "week", week=True)
     json.dump(data, open("data_all.json", "w"), ensure_ascii=False, separators=(",", ":"))
 
+def gain(closes):
+    """최근 거래일 5일·한 달 동안 오른 정도(%) [1주, 1달]. 하루에 2배 넘게 뛰거나 반 토막 난 기록은 주식 나누기·합치기일 수 있어 빼요"""
+    c = [x for x in closes if x]
+    if len(c) < 6 or any(not .5 < b / a < 2 for a, b in zip(c, c[1:])): return None
+    return [round((c[-1] / c[-6] - 1) * 100, 1), round((c[-1] / c[0] - 1) * 100, 1) if len(c) > 14 else None]
+
 def carry(data, prev, lost):
     """못 받은 자리를 지난번 데이터로 채워요. lost: 이번에 Yahoo가 막혔거나(429) 중간에 실패했는지.
     잘 받은 날에는 회사별 값을 채우지 않아요. 거래가 멈춘 회사의 옛 그래프가 계속 남지 않게요"""
@@ -73,7 +79,7 @@ def carry(data, prev, lost):
     old = {r["symbol"]: r for r in prev.get("rows", [])}
     for r in data["rows"]:
         o = old.get(r["symbol"], {})
-        for k in ("country", "sector", "spark", "g5", "dp"):
+        for k in ("country", "sector", "spark", "up", "g5", "dp"):
             if not r.get(k) and o.get(k): r[k] = o[k]
         # Yahoo 배당률은 특별 배당 때문에 틀릴 수 있어서, 확인해 둔 1년 치로 다시 계산하고 없으면 지난번 값
         r["div"] = round(r["dp"][1] / r["price"] * 100, 2) or None if r.get("dp") and r.get("price") else o.get("div")
@@ -114,7 +120,7 @@ def main(prev):
         d = get("https://query1.finance.yahoo.com/v7/finance/spark?range=1mo&interval=1d&symbols=" + urllib.parse.quote(",".join(chunk)))
         out = {}
         for x in (d or {}).get("spark", {}).get("result") or []:
-            try: out[x["symbol"]] = norm(x["response"][0]["indicators"]["quote"][0]["close"])
+            try: c = x["response"][0]["indicators"]["quote"][0]["close"]; out[x["symbol"]] = norm(c), gain(c)
             except (KeyError, IndexError, TypeError): pass
         return out
 
@@ -179,7 +185,8 @@ def main(prev):
     for r in rows:
         if r["symbol"] in cache: r["country"] = cache[r["symbol"]]
         if scache.get(r["symbol"]): r["sector"] = scache[r["symbol"]]
-        r["spark"] = sparks.get(r["symbol"])
+        r["spark"], up = sparks.get(r["symbol"], (None, None))
+        if up: r["up"] = up  # [1주, 1달] 오른 정도: "요즘 뜨는 주식"
         r.update(hists.get(r["symbol"], {}))
         r.pop("vol_usd", None)  # 페이지에서 안 써요
     json.dump(data, open("data_all.json", "w"), ensure_ascii=False, separators=(",", ":"))

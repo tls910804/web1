@@ -141,8 +141,23 @@ function drawHome(){
   kr_.querySelectorAll('[data-ks]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ks===hSeg));
   kr_.querySelectorAll('[data-kc]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kc===hCat));
 }
+// 요즘 뜨는 주식: 큰 회사 500곳 안에서 많이 오른 순 30개. up=[1주, 1달] 오른 정도
+let kView='',hotIn='',hotBy='w';
+const HOTV={w:r=>r.up?.[0],m:r=>r.up?.[1],d:r=>r.change_pct};
+const kTabs=()=>rows.some(r=>r.up)?`<div class="seg cseg" role="group">${[['',t('hot.mk')],['hot',t('hot.t')]].map(([k,n])=>`<button data-kv="${k}" aria-pressed="${k===kView}">${n}</button>`).join('')}</div>`:'';
+function drawHot(){
+  const v=HOTV[hotBy],l=rows.filter(r=>hotIn?mkt(r.symbol)==='US':isHome(r)).slice(0,HTOP).filter(r=>v(r)>0).sort((a,b)=>v(b)-v(a)).slice(0,30);
+  const seg=(at,on,o)=>`<div class="seg" role="group">${o.map(([k,n])=>`<button data-${at}="${k}" aria-pressed="${k===on}">${n}</button>`).join('')}</div>`;
+  kr_.innerHTML=kTabs()+`<section class="card"><h2>${t('hot.t')} <small>${t('mov.s')}</small></h2><div class="hotf">${C.home[0]==='US'?'':seg('hi',hotIn,[['',C.home.map(c=>DN.of(c)).join('·')],['US',DN.of('US')]])}${seg('hb',hotBy,['w','m','d'].map(k=>[k,t('hot.'+k)]))}</div>
+  <ul class="kl kk">${l.map((r,i)=>`<li data-d="${esc(r.symbol)}" tabindex="0"><span class="n">${i+1}</span>${logo(r)}<div class="wn"><b>${nm(r)}</b><span>${r.price!=null?own(r):'-'}</span></div><span class="ks">${spark(r.spark)}</span><div class="hv"><b class="up">+${num(v(r),1)}%</b><span>${capTxt(r.cap_usd)}</span></div></li>`).join('')||`<li class="muted">${t('hm.none')}</li>`}</ul></section>`;
+  kr_.querySelectorAll('[data-hi]').forEach(b=>b.onclick=()=>{hotIn=b.dataset.hi;drawHot()});
+  kr_.querySelectorAll('[data-hb]').forEach(b=>b.onclick=()=>{hotBy=b.dataset.hb;drawHot()});
+  kvOn();
+}
+const kvOn=()=>kr_.querySelectorAll('[data-kv]').forEach(b=>b.onclick=()=>{kView=b.dataset.kv;drawKr()});
 function drawKr(){
   if(!rows.length)return;
+  if(kView&&rows.some(r=>r.up))return drawHot();
   const fav=C.fav.filter(s=>by[s]).map(s=>by[s]).sort((a,b)=>(b.change_pct||0)-(a.change_pct||0));
   const home=rows.filter(isHome);
   const up=home.filter(r=>r.change_pct>0).length,dn=home.filter(r=>r.change_pct<0).length,ix=HIX.map(s=>markets.find(m=>m.symbol===s)).filter(Boolean);
@@ -158,7 +173,7 @@ function drawKr(){
   const rivals=C.rival.filter(([a,b])=>by[a]&&by[b]).map(([a,b])=>vs(by[a],by[b]));
   if(C.home[0]!=='US'&&by.AAPL)rivals.push(vs({symbol:'_H',name:DN.of(C.home[0]),cap_usd:sum},by.AAPL,t('vs.total',DN.of(C.home[0]),num(home.length)),t('vs.apple')));
   const r=rate();
-  kr_.innerHTML=`<div class="kg">
+  kr_.innerHTML=kTabs()+`<div class="kg">
   <section class="card wide thin" aria-label="${t('hm.mk',C.home.map(c=>DN.of(c)).join('·'))}">
     <div class="hx">${ix.map(m=>`<div data-d="${esc(m.symbol)}" tabindex="0" role="button">${esc(MN(m.symbol)[0])} <b>${num(m.price,2)}</b> <em class="${m.change_pct>=0?'up':'dn'}">${pct(m.change_pct)}</em></div>`).join('')}</div>
     <div class="ht"><span class="up">${t('hm.up',num(up))}</span><div class="hb" aria-hidden="true"><i style="flex:${up}"></i><i style="flex:${home.length-up-dn}"></i><i style="flex:${dn}"></i></div><span class="dn">${t('hm.dn',num(dn))}</span></div></section>
@@ -174,7 +189,7 @@ function drawKr(){
     ${FX&&r?`<p class="fxl">${t('fxl',num(r,r<10?3:1),CUR)}</p>`:''}
     <ul class="kl">${fav.map(item).join('')}</ul></section>
   </div>`;
-  drawHome();pack();
+  drawHome();pack();kvOn();
   kr_.querySelector('.rv').scrollLeft=rl;
   if(foc)krq.focus({preventScroll:true});if(kr_.querySelector('.chips'))kr_.querySelector('.chips').scrollLeft=cl;
   krq.oninput=()=>{hQ=krq.value;hN=30;drawHome()};

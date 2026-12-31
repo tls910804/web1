@@ -157,6 +157,8 @@ assert got["krw"] == 1300 and got["markets"] == [1] and A["price"] == 20 and A["
 assert B["spark"] == [9] and B["div"] is None and C["div"] is None and "spark" not in C
 ok = extra.carry({**new(), "krw": 1400}, pv, False); assert ok["krw"] == 1400 and ok["markets"] == [1] and ok["rows"][1]["spark"] is None and ok["rows"][0]["div"] == 88
 assert extra.carry(new(), {}, True)["rows"][0]["symbol"] == "A"
+assert extra.gain([100, None, 100, 100, 100, 100, 110]) == [10.0, None] and extra.gain([100] * 14 + [120]) == [20.0, 20.0]
+assert extra.gain([100] * 5) is None and extra.gain([100] * 14 + [1000]) is None and extra.gain([]) is None
 print("carry ok")
 
 # ETF: 이름으로 갈래 나누기, 한국 ETF 이름, 한 쪽이라도 못 받으면 지난번 것 쓰기
