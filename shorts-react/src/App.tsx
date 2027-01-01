@@ -6,6 +6,7 @@ import { Layer } from './components/Layer';
 import { TAB_SCREENS, TabBar } from './components/TabBar';
 import { Toast } from './components/Toast';
 import { loadCards } from './lib/cards';
+import { PLACES } from './lib/course';
 import { NATIVE_LANGS, ON_LANGS } from './data';
 import { dueNotifications, syncPush } from './lib/notify';
 import { useActions } from './lib/useActions';
@@ -132,7 +133,8 @@ export function App() {
         const native = NATIVE_LANGS.includes(q.get('native') || '') ? q.get('native')! : state.native;
         learn = (q.get('learn') || '').split(',').filter((c) => ON_LANGS.includes(c) && c !== native);
         if (!learn.length) learn = [native === 'en' ? 'ko' : 'en'];
-        set({ onboarded: true, native, learn });
+        const places = (q.get('places') || '').split(',').filter((id) => PLACES.some((p) => p.id === id)); // 소개 페이지에서 고른 쓸 곳
+        set({ onboarded: true, native, learn, places });
         ready = true;
       }
       history.replaceState(null, '', location.pathname + location.hash);
