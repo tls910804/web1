@@ -46,7 +46,7 @@ assert.equal(exKind(item('s', 4)), 'dictation');
 assert.equal(exKind(item('s', 1)), 'type');
 
 // 필터 개수: 전체 = 상황 탭별 합, 이미 아는 문장은 빠져요
-const s = { learn: ['en'], custom: [], known: [], level: '전체', feedAt: '' } as unknown as AppState;
+const s = { learn: ['en'], custom: [], known: [], places: [], level: '전체', feedAt: '' } as unknown as AppState;
 const all = countFeed(s, '전체', []);
 assert.equal(all, CARDS.filter((c) => c.lang === 'en').length);
 assert.equal(TABS.reduce((n, t) => n + countFeed(s, '전체', [], t), 0), all);

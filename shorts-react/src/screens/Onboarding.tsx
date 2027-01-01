@@ -4,6 +4,7 @@ import { Button } from '../components/Button';
 import { Hello } from '../components/Hello';
 import { Mascot } from '../components/Mascot';
 import { Icon } from '../components/Icon';
+import { PLACES } from '../lib/course';
 import { CARDS, NATIVE_SHOWN, SHOWN_LANGS } from '../data';
 import { WordChips } from '../components/WordChips';
 import { lang, langTag, sentence, trOf, langName } from '../lib/text';
@@ -27,10 +28,10 @@ const ASK: Record<string, [string, string, string, string]> = {
   vi: ['Bạn nói ngôn ngữ nào?', 'Nghĩa và giải thích sẽ hiển thị bằng ngôn ngữ này.', 'Thiết bị', 'Tiếp tục bằng tiếng Việt'],
   id: ['Bahasa apa yang kamu gunakan?', 'Arti dan penjelasan akan tampil dalam bahasa ini.', 'Perangkat', 'Lanjut dengan bahasa Indonesia'],
 };
-/** 진행 점: 내 언어 → 배울 언어 → 저장 체험 */
-const Dots = ({ at }: { at: number }) => <div className="ob-dots">{[0, 1, 2].map((i) => <i key={i} className={i <= at ? 'on' : ''} />)}</div>;
+/** 진행 점: 내 언어 → 배울 언어 → 쓸 곳 → 저장 체험 */
+const Dots = ({ at }: { at: number }) => <div className="ob-dots">{[0, 1, 2, 3].map((i) => <i key={i} className={i <= at ? 'on' : ''} />)}</div>;
 
-/** 첫 실행: 내 언어(기기 언어가 미리 골라짐) → 배울 언어 → 저장 체험 → 바로 앱 (저장 체험은 건너뛸 수 있다) */
+/** 첫 실행: 내 언어(기기 언어가 미리 골라짐) → 배울 언어 → 쓸 곳(건너뛸 수 있다) → 저장 체험 → 바로 앱 (저장 체험은 건너뛸 수 있다) */
 export function Onboarding() {
   const { state, set } = useStore();
   const { go, setIndex } = useUi();
@@ -46,7 +47,7 @@ export function Onboarding() {
   }, []);
   const [tapped, setTapped] = useState(false);
   const [saved, setSaved] = useState(false);
-  const n = state.learn.length;
+  const n = state.learn.length, places = state.places;
   const sample = CARDS.find((c) => c.lang === state.learn[0]);
   const finish = () => { set({ onboarded: true }); setIndex(0); go('feed'); };
   const tr = sample ? trOf(sample.tr, state.native) : '';
@@ -111,6 +112,25 @@ export function Onboarding() {
         {step === 3 && (
           <>
             <Dots at={2} />
+            <h2 className="title ob-q">{tt('어디에서 쓸 거예요?')}</h2>
+            <p className="desc">{tt('쉬운 것부터, 고른 곳에 맞는 말을 먼저 보여 드려요. 여러 개 골라도 돼요.')}</p>
+            <div className="ob-place">
+              {PLACES.map((p) => {
+                const on = places.includes(p.id);
+                return (
+                  <button key={p.id} className={on ? 'on' : ''} aria-pressed={on} onClick={() => set((s) => ({ places: on ? s.places.filter((x) => x !== p.id) : [...s.places, p.id] }))}>
+                    <span className="em" aria-hidden="true">{p.emoji}</span>
+                    {on && <span className="ck"><Icon name="check" /></span>}
+                    <b>{tt(p.title)}</b><small>{tt(p.sub)}</small>
+                  </button>
+                );
+              })}
+            </div>
+          </>
+        )}
+        {step === 4 && (
+          <>
+            <Dots at={3} />
             <h2 className="title">{[tt('파란 단어를 눌러 보세요'), tt('카드를 두 번 톡톡 눌러 저장해요'), tt('잘했어요! 문장을 저장했어요')][guide - 1]}</h2>
             <p className="desc">{[tt('모르는 단어는 눌러서 뜻을 바로 확인해요.'), tt('마음에 드는 문장은 배울래요에 모아 두고 복습해요.'), tt('저장한 문장은 배울래요 탭에서 다시 볼 수 있어요.')][guide - 1]}</p>
             <div className="ob-steps">
@@ -140,9 +160,15 @@ export function Onboarding() {
           </>
         )}
         {step === 3 && (
+          <>
+            <button className="ob-go" disabled={!places.length} onClick={() => setStep(4)}>{places.length ? tt('{n}개 고르고 시작하기', { n: places.length }) : tt('쓸 곳을 골라 주세요')}</button>
+            <Button kind="link" onClick={() => { set({ places: [] }); setStep(4); }}>{tt('아직 모르겠어요')}</Button>
+          </>
+        )}
+        {step === 4 && (
           <Button disabled={!(tapped && saved)} onClick={finish}>{tt(['단어를 누르면 다음으로', '저장하면 다음으로', '시작하기'][guide - 1])}</Button>
         )}
-        {step === 3 && !saved && <Button kind="link" style={{ marginTop: -4 }} onClick={finish}>{tt('건너뛰기')}</Button>}
+        {step === 4 && !saved && <Button kind="link" style={{ marginTop: -4 }} onClick={finish}>{tt('건너뛰기')}</Button>}
       </div>
     </section>
   );

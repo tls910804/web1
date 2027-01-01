@@ -1,7 +1,8 @@
 // 문장 차례·챕터·이어 보기 점검. 실행: npm run test
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { byOrder, cardChapters, resumeCard, seenIds } from './course.ts';
+import { byOrder, cardChapters, PLACES, placeCats, rank, resumeCard, seenIds } from './course.ts';
+import { cardStart, startOf } from './level.ts';
 import type { AppState, Card } from '../types.ts';
 
 const LEVELS = ['입문', '초급', '중급', '고급'];
@@ -41,5 +42,20 @@ assert.equal(resumeCard(l3, '', seen(), 1), 'b'); // 실력 테스트로 정한 
 assert.equal(resumeCard(l3, '', seen('b', 'z'), 1), 'a'); // 거기부터 다 봤으면 앞에서
 const st = { seen: ['a'], known: ['b'], quiz: { q: {} }, saved: [{ kind: 's', card: { id: 's1' } }, { kind: 'w', card: { id: 'w1' } }] } as unknown as AppState;
 assert.deepEqual([...seenIds(st)], ['a', 'b', 'q', 's1']); // 저장한 단어만으로는 본 게 아니에요
+
+// 쓸 곳을 고르면: 난이도 순서는 그대로, 같은 난이도 안에서만 그곳 문장이 먼저
+const cafe = placeCats(['cafe', 'nope']);
+assert.deepEqual(cafe, ['카페·식당']);
+for (const l of new Set(cards.map((x) => x.lang))) {
+  const chs = cardChapters(cards, l, cafe), flat = chs.flatMap((x) => x.list);
+  assert.equal(flat[0].cat, '카페·식당', `${l}: 고른 곳 문장이 맨 앞이어야 해요`);
+  assert.deepEqual(chs.map((x) => x.level), cardChapters(cards, l).map((x) => x.level), `${l}: 난이도 순서와 챕터 수는 그대로여야 해요`);
+  assert.equal(new Set(flat.map((x) => x.id)).size, cards.filter((x) => x.lang === l).length, `${l}: 빠지거나 겹치면 안 돼요`);
+  const at = chs[cardStart(chs, 4, ['cafe'])].list[0]; // 실력 테스트가 초급 가운데여도 초급의 고른 곳 문장부터
+  assert.deepEqual([at.level, at.cat], ['초급', '카페·식당']);
+  assert.equal(resumeCard(flat, '', seen(), rank(at, cafe), cafe), at.id);
+}
+assert.deepEqual(cardStart(cardChapters(cards, 'en'), 4), startOf(cardChapters(cards, 'en'), 4)); // 안 골랐으면 전과 같아요
+for (const p of PLACES) assert.ok(cards.some((x) => p.cats.includes(x.cat)), `${p.title}: 문장이 있어야 해요`);
 
 console.log('ok course');

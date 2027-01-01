@@ -98,6 +98,8 @@ export interface AppState {
   /** 마지막에 본 문단과 다 들은 문단들 (lib/paraOrder.ts paraKey) */
   paraAt: string;
   paraDone: string[];
+  /** 어디에서 쓸 말을 먼저 볼지 (lib/course.ts PLACES의 id). 안 고르면 빈 목록 */
+  places: string[];
   /** 둘러보기에서 마지막에 본 문장과 지금까지 본 문장들 (카드 id, lib/course.ts) */
   feedAt: string;
   seen: string[];

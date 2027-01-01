@@ -43,6 +43,7 @@ const defaults: AppState = {
   studyAt: { id: '', n: 0 },
   paraAt: '',
   paraDone: [],
+  places: [],
   feedAt: '',
   seen: [],
   testAt: {},
@@ -75,6 +76,7 @@ export function normalize(raw: Partial<AppState>): AppState {
     return item;
   });
   s.paraDone = s.paraDone.filter((x) => typeof x === 'string');
+  s.places = s.places.filter((x) => typeof x === 'string');
   s.seen = s.seen.filter((x) => typeof x === 'string');
   s.testAt = Object.fromEntries(Object.entries(s.testAt).filter(([, v]) => Number.isInteger(v) && v >= -1 && v <= 11));
   if (!s.best || s.best < s.streak) s.best = s.streak;

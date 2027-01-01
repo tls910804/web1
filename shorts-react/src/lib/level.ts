@@ -42,6 +42,8 @@ export function chapterAt(chs: { level: string }[], rung: number): number {
 }
 /** 실력 테스트로 정한 시작 챕터 번호. 테스트를 안 했으면 -1 */
 export const startOf = (chs: { level: string }[], rung = -1) => (rung < 0 || !chs.length ? -1 : chapterAt(chs, rung));
+/** 문장의 시작 챕터. 쓸 곳을 골랐으면 그 문장들이 난이도 맨 앞에 모여 있어서, 건너뛰지 않게 그 난이도의 처음부터 */
+export const cardStart = (chs: { level: string }[], rung = -1, places: string[] = []) => startOf(chs, places.length && rung > 0 ? rung - (rung % PARTS) : rung);
 /** 그 칸에 들어가는 챕터의 문장·문단들 */
 function partAt<T>(chs: { level: string; list: T[] }[], rung: number): T[] {
   const from = chapterAt(chs, rung), end = rung < TOP ? chapterAt(chs, rung + 1) : chs.length;

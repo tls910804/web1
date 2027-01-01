@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { CARDS } from '../data';
 import { tt } from '../i18n';
-import { cardChapters, resumeCard, seenIds } from '../lib/course';
-import { startOf } from '../lib/level';
+import { cardChapters, placeCats, resumeCard, seenIds } from '../lib/course';
+import { cardStart } from '../lib/level';
 import { langName, langTag, trOf } from '../lib/text';
 import { useStore } from '../store';
 import { useUi } from '../ui';
@@ -16,10 +16,10 @@ export function CardChapterSheet({ lang: at, now, onPick }: { lang: string; /** 
   const { closeLayer } = useUi();
   const [lang, setLang] = useState(at);
   // eslint-disable-next-line react-hooks/exhaustive-deps -- CARDS는 언어를 받을 때마다 길이가 늘어요
-  const chs = useMemo(() => cardChapters(CARDS, lang), [lang, CARDS.length]);
+  const chs = useMemo(() => cardChapters(CARDS, lang, placeCats(state.places)), [lang, state.places, CARDS.length]);
   const seen = seenIds(state);
   // 지금 보는 언어가 아니면 실력 테스트로 정한 챕터가 보이게
-  const start = chs.some((c) => c.list.some((x) => x.id === now)) ? -1 : startOf(chs, state.testAt[lang]);
+  const start = chs.some((c) => c.list.some((x) => x.id === now)) ? -1 : cardStart(chs, state.testAt[lang], state.places);
   const cur = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     // scrollIntoView는 뒤 화면까지 밀어 올려서, 목록만 움직여요

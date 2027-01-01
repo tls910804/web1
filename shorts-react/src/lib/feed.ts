@@ -1,7 +1,7 @@
 import { CARDS } from '../data';
 import videos from '../data/videos.json';
 import type { AppState, Card } from '../types';
-import { byOrder } from './course';
+import { byOrder, placeCats } from './course';
 import { levelOf } from './text';
 
 export const allCards = (s: AppState): Card[] => CARDS.concat(s.custom).filter((c) => s.learn.includes(c.lang));
@@ -48,7 +48,7 @@ const VIDEO_CARD: Card = {
 export const timed = (c: Card) => c.video?.times?.length === c.words.length;
 const VIDEO_CARDS: Card[] = [VIDEO_CARD, ...(videos as Card[])].filter(timed);
 
-export const feedCards = (s: AppState, cats: string[], tab = '') => byOrder(langCards(s).filter((c) => matches(s, c, s.level, cats, tab)));
+export const feedCards = (s: AppState, cats: string[], tab = '') => byOrder(langCards(s).filter((c) => matches(s, c, s.level, cats, tab)), placeCats(s.places));
 /** 쇼츠 탭: 영상 카드만. 둘러보기에는 섞지 않는다 */
 export const videoCards = (s: AppState) => VIDEO_CARDS.filter((v) => s.learn.includes(v.lang) && !s.known.includes(v.id));
 export const countFeed = (s: AppState, level: string, cats: string[], tab = '') => langCards(s).filter((c) => matches(s, c, level, cats, tab)).length;

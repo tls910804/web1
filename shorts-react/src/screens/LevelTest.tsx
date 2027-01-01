@@ -5,9 +5,9 @@ import { Icon } from '../components/Icon';
 import { CARDS } from '../data';
 import { loadParas, PARAS, PARA_TEXT } from '../data/paragraph';
 import { cardsStatus, loadCards } from '../lib/cards';
-import { cardChapters, resumeCard, seenIds } from '../lib/course';
+import { cardChapters, placeCats, resumeCard, seenIds } from '../lib/course';
 import { feedCards } from '../lib/feed';
-import { chapterAt, KINDS, levelAt, question, resultOf, rungs, type Q } from '../lib/level';
+import { cardStart, chapterAt, KINDS, levelAt, question, resultOf, rungs, type Q } from '../lib/level';
 import { chapters, resume } from '../lib/paraOrder';
 import { langName, langTag, sentence, trOf } from '../lib/text';
 import { useStore } from '../store';
@@ -51,8 +51,9 @@ export function LevelTest() {
   const timer = useRef(0);
   useEffect(() => () => clearTimeout(timer.current), []);
   const finish = (all: boolean[]) => {
-    const r = resultOf(all), card = chapterAt(src!.cards, r), para = chapterAt(src!.paras, r);
-    const feedAt = resumeCard(src!.cards[card].list, '', seenIds(state));
+    const mine = cardChapters(CARDS, lang, placeCats(state.places)); // 문제는 난이도 순서로 내고, 시작은 둘러보기에 보이는 순서로
+    const r = resultOf(all), card = cardStart(mine, r, state.places), para = chapterAt(src!.paras, r);
+    const feedAt = resumeCard(mine[card].list, '', seenIds(state));
     // 켜 둔 필터 때문에 그 문장이 안 보이면 필터를 풀어요
     if (!feedCards({ ...state, feedAt }, cats, tab).some((c) => c.id === feedAt)) { set({ level: '전체' }); setTab(''); setCats([]); }
     set((s) => ({ testAt: { ...s.testAt, [lang]: r }, feedAt, paraAt: resume([src!.paras[para]], lang, '', s.paraDone) }));

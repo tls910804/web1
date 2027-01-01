@@ -11,11 +11,11 @@ import { SpeedSeg } from '../components/SpeedSeg';
 import { WordChips } from '../components/WordChips';
 import { romanOf } from '../lib/romanCard';
 import { cardsStatus } from '../lib/cards';
-import { cardChapters, resumeCard, seenIds } from '../lib/course';
+import { cardChapters, placeCats, rank, resumeCard, seenIds } from '../lib/course';
 import { allCats, countFeed, feedCards, feedLang, allCards, tabList, videoCards } from '../lib/feed';
 import { PARAS } from '../data/paragraph';
 import { paraLangs } from '../lib/paraOrder';
-import { startOf } from '../lib/level';
+import { cardStart } from '../lib/level';
 import { useLevelAsk } from '../components/LevelAsk';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
 import { ding, KoLine } from './Exercise';
@@ -112,14 +112,14 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
 
   const lang = feedLang(state);
   // 카드를 넘길 때마다 state가 바뀌어서(본 문장 기록), 목록은 이 값들이 바뀔 때만 다시 만들어요
-  const listDeps = [lang, state.learn, state.custom, state.known, state.level, CARDS.length];
+  const listDeps = [lang, state.learn, state.custom, state.known, state.level, state.places, CARDS.length];
   /* eslint-disable react-hooks/exhaustive-deps */
   const catList = useMemo(() => allCats(state), listDeps);
   const activeCats = useMemo(() => cats.filter((c) => catList.includes(c)), [cats, catList]);
   const tabs = useMemo(() => tabList(state), listDeps);
   const activeTab = tabs.includes(tab) ? tab : '';
   const textCards = useMemo(() => feedCards(state, activeCats, activeTab), [...listDeps, activeCats, activeTab]);
-  const chs = useMemo(() => cardChapters(CARDS, lang), [lang, CARDS.length]);
+  const chs = useMemo(() => cardChapters(CARDS, lang, placeCats(state.places)), [lang, state.places, CARDS.length]);
   /* eslint-enable react-hooks/exhaustive-deps */
   const [missed, setMissed] = useState(missedIds);
   const items = useMemo(() => withQuizzes(textCards, missed), [textCards, missed]); // 5장마다 퀴즈 카드, 틀리면 3장 뒤에 한 번 더
@@ -164,7 +164,8 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
     let at = Math.min(index, Math.max(cards.length - 1, 0));
     if (!onlyVideo && !loading && cards.length && listAt !== filterKey) {
       listAt = filterKey;
-      goId.current = resumeCard(textCards, state.feedAt, seenIds(state), chs[startOf(chs, state.testAt[lang])]?.list[0].o);
+      const first = placeCats(state.places), from = chs[cardStart(chs, state.testAt[lang], state.places)]?.list[0];
+      goId.current = resumeCard(textCards, state.feedAt, seenIds(state), from && rank(from, first), first);
       setIndex(at = Math.max(0, cards.findIndex((c) => c.id === goId.current)));
       setMid(at); // 같이 옮겨야 그 자리 카드가 바로 그려져요
     }
