@@ -72,6 +72,47 @@ const MORE = {
   th4: ['회사가 가장 많은 나라는 {0}({1}곳)이에요.', 'Most common home country: {0} ({1} companies).', '最も多い国は{0}（{1}社）です。', '公司最多的国家或地区是{0}（{1}家）。', 'País con más empresas: {0} ({1}).', 'Negara dengan perusahaan terbanyak: {0} ({1}).'],
   coK: ['같은 종류의 코인 · {0}', 'Same category · {0}', '同じカテゴリー · {0}', '同类币种 · {0}', 'Misma categoría · {0}', 'Kategori sama · {0}'],
 };
+// ETF·원자재 페이지의 글 [ko, en, ja, zh, es, id]
+Object.assign(MORE, {
+  etT: ['{0} ETF 보수·순자산·가격 – 미국 ETF {1}위', '{0} ETF: Fee, Net Assets & Price – #{1} in the US', '{0} ETF 経費率・純資産・価格 – 米国ETF{1}位', '{0} ETF 费率·净资产·价格 – 美国ETF第{1}名', 'ETF {0}: comisión, patrimonio y precio – n.º {1} en EE. UU.', 'ETF {0}: Biaya, Aset Bersih & Harga – #{1} di AS'],
+  etO: ['{0} ETF', '{0} ETF', '{0} ETF', '{0} ETF', 'ETF {0}', 'ETF {0}'],
+  etD: ['{0}({1})의 순자산은 {2}, 가격은 {3}이에요. 순자산이 큰 순서로 미국 ETF {4}위예요. {5} 기준.', '{0} ({1}) has net assets of {2} and trades at {3}. It is the #{4} US-listed ETF by net assets. As of {5}.', '{0}（{1}）の純資産は{2}、価格は{3}。純資産では米国ETF{4}位です。{5}時点。', '{0}（{1}）净资产为{2}，价格为{3}，按净资产在美国ETF中排名第{4}。截至{5}。', '{0} ({1}) tiene un patrimonio de {2} y cotiza a {3}. Es el n.º {4} por patrimonio entre los ETF de EE. UU. Datos del {5}.', '{0} ({1}) memiliki aset bersih {2} dan harganya {3}. Peringkat #{4} di antara ETF AS menurut aset bersih. Per {5}.'],
+  etF: ['1년 보수는 {0}%예요. {1}을 1년 동안 넣어 두면 약 {2}이 보수로 빠져요.', 'The yearly fee is {0}%: about {2} a year on {1} invested.', '経費率は年{0}%。{1}を1年間保有すると約{2}かかります。', '年费率为{0}%，持有{1}一年约需{2}。', 'La comisión anual es del {0}%: unos {2} al año por cada {1} invertidos.', 'Biaya tahunannya {0}%: sekitar {2} per tahun untuk investasi {1}.'],
+  etG: ['{0} 가운데 순자산이 {1}번째로 커요.', 'By net assets it is #{1} in this group: {0}.', '{0}の中で純資産は{1}位です。', '在“{0}”中，净资产排名第{1}。', 'Por patrimonio es el n.º {1} de este grupo: {0}.', 'Menurut aset bersih, peringkat #{1} di kelompok ini: {0}.'],
+  etL: ['같은 종류의 큰 ETF {0}개 가운데 보수가 {1}번째로 낮아요.', 'Its fee is the #{1} lowest of the {0} ETFs in this group.', '同じ種類のETF{0}本の中で、経費率は{1}番目に低い水準です。', '在{0}只同类ETF中，费率第{1}低。', 'Su comisión es la n.º {1} más baja de los {0} ETF de este grupo.', 'Biayanya terendah ke-{1} dari {0} ETF di kelompok ini.'],
+  etS: ['같은 종류의 ETF', 'Similar ETFs', '同じ種類のETF', '同类ETF', 'ETF similares', 'ETF sejenis'],
+  etFee: ['1년 보수', 'Yearly fee', '経費率（年）', '年费率', 'Comisión anual', 'Biaya tahunan'],
+  etK: ['종류', 'Type', '種類', '类型', 'Tipo', 'Jenis'],
+  etB: ['종류별 ETF 순위', 'ETFs by type', '種類別ETFランキング', '按类型查看ETF', 'ETF por tipo', 'ETF menurut jenis'],
+  etCT: ['{0} 순위 TOP {1} – 순자산·보수 비교 ({2})', '{0}: Top {1} by Net Assets, with Fees ({2})', '{0} 純資産ランキング TOP{1}・経費率比較（{2}）', '{0}排行榜 TOP {1} – 净资产与费率（{2}）', '{0}: top {1} por patrimonio y comisión ({2})', '{0}: Top {1} menurut Aset Bersih & Biaya ({2})'],
+  etCD: ['{0}를 순자산이 큰 순서로 모았어요. 1위 {1}, 2위 {2}, 3위 {3}. 1년 보수도 함께 비교해 보세요. {4} 기준.', '{0} listed in the US, ranked by net assets: #1 {1}, #2 {2}, #3 {3}. Compare yearly fees too. As of {4}.', '米国上場の{0}を純資産の大きい順に掲載。1位 {1}、2位 {2}、3位 {3}。経費率も比較できます。{4}時点。', '在美国上市的{0}，按净资产排列：第1名 {1}，第2名 {2}，第3名 {3}，并附年费率。截至{4}。', '{0} cotizados en EE. UU., por patrimonio: n.º 1 {1}, n.º 2 {2}, n.º 3 {3}. Compara también la comisión anual. Datos del {4}.', '{0} yang tercatat di AS, diurutkan menurut aset bersih: #1 {1}, #2 {2}, #3 {3}. Bandingkan juga biaya tahunannya. Per {4}.'],
+  etLow: ['보수가 가장 낮은 ETF', 'Lowest yearly fees', '経費率が低いETF', '费率最低的ETF', 'Las comisiones más bajas', 'Biaya terendah'],
+  kwT: ['{0} 주가·거래대금 – 한국 ETF {1}위'], kwD: ['{0}({1})의 가격은 {2}이에요. 하루 평균 {3}어치가 거래돼서, 거래대금이 큰 순서로 한국 ETF {4}위예요. {5} 기준.'],
+  kwH: ['한국 ETF 순위'], kwHT: ['한국 ETF 순위 TOP {0} – 하루 거래대금 큰 순 ({1} 기준)'], kwHD: ['한국에 상장된 ETF를 하루 거래대금이 큰 순서로 모았어요. 1위 {0}, 2위 {1}, 3위 {2}. {3} 기준.'], kwV: ['거래대금은 최근 석 달의 하루 평균이에요.'],
+  cmH: ['원자재 시세', 'Commodity prices', '商品価格', '大宗商品价格', 'Precios de materias primas', 'Harga komoditas'],
+  cmHT: ['원자재 시세 – 금·은·국제 유가·구리 등 {0}가지 ({1} 기준)', 'Commodity Prices – Gold, Silver, Oil, Copper and More: {0} Goods ({1})', '商品価格一覧 – 金・銀・原油・銅など{0}品目（{1}時点）', '大宗商品价格 – 黄金、白银、原油、铜等{0}种（{1}）', 'Precios de materias primas: oro, plata, petróleo, cobre y más – {0} productos ({1})', 'Harga Komoditas – Emas, Perak, Minyak, Tembaga, dan Lainnya: {0} Jenis ({1})'],
+  cmHD: ['국제 거래소의 원자재 가격이에요. {0}. {1} 기준.', 'Prices on world exchanges. {0}. As of {1}.', '国際取引所の商品価格。{0}。{1}時点。', '国际交易所的大宗商品价格。{0}。截至{1}。', 'Precios en las bolsas internacionales. {0}. Datos del {1}.', 'Harga di bursa dunia. {0}. Per {1}.'],
+  cmO: ['{0} 시세', '{0} price', '{0}の価格', '{0}价格', 'Precio: {0}', 'Harga {0}'],
+  cmT: ['{0} – {1} ({2})', '{0} – {1} ({2})', '{0} – {1}（{2}）', '{0} – {1}（{2}）', '{0} – {1} ({2})', '{0} – {1} ({2})'],
+  cmD: ['{0}는 {1}. 국제 거래소 가격은 {2}이에요. 단위별 가격표와 최근 30일 흐름까지. {3} 기준.', '{0}: {1}. The exchange price is {2}. With a price table by weight or volume and a 30-day chart. As of {3}.', '{0}は{1}。取引所の価格は{2}です。単位別の価格表と30日間のチャートも。{3}時点。', '{0}：{1}。交易所价格为{2}。附单位换算价格表和30天走势图。截至{3}。', '{0}: {1}. En la bolsa cotiza a {2}. Con tabla de precios por unidad y gráfico de 30 días. Datos del {3}.', '{0}: {1}. Harga bursanya {2}. Dengan tabel harga per satuan dan grafik 30 hari. Per {3}.'],
+  cmTb: ['단위별 가격표', 'Price by amount', '単位別の価格', '按单位换算', 'Precio por cantidad', 'Harga per jumlah'],
+  cmQ: ['양', 'Amount', '量', '数量', 'Cantidad', 'Jumlah'],
+  cmG: ['최근 30일 가격 흐름', 'Price, last 30 days', '直近30日の価格', '近30天价格走势', 'Precio, últimos 30 días', 'Harga 30 hari terakhir'],
+  cm30: ['30일 변화', '30-day change', '30日間の変化', '30天变化', 'Cambio en 30 días', 'Perubahan 30 hari'],
+  cmM: ['다른 원자재 시세', 'Other commodities', 'ほかの商品', '其他大宗商品', 'Otras materias primas', 'Komoditas lain'],
+  cmGo: ['1년·5년 차트 보기', 'See 1- and 5-year charts', '1年・5年チャートを見る', '查看1年和5年走势', 'Ver gráficos de 1 y 5 años', 'Lihat grafik 1 dan 5 tahun'],
+});
+const ET_NAME = {
+  st: ['미국 주식 ETF', 'US stock ETFs', '米国株ETF', '美国股票ETF', 'ETF de bolsa de EE. UU.', 'ETF saham AS'],
+  th: ['업종·테마 ETF', 'Sector and theme ETFs', '業種・テーマETF', '行业主题ETF', 'ETF sectoriales y temáticos', 'ETF sektor dan tema'],
+  dv: ['배당 ETF', 'Dividend ETFs', '配当ETF', '股息ETF', 'ETF de dividendos', 'ETF dividen'],
+  bd: ['채권 ETF', 'Bond ETFs', '債券ETF', '债券ETF', 'ETF de bonos', 'ETF obligasi'],
+  gd: ['금·은·비트코인 ETF', 'Gold, silver and Bitcoin ETFs', '金・銀・ビットコインETF', '黄金·白银·比特币ETF', 'ETF de oro, plata y bitcoin', 'ETF emas, perak, dan Bitcoin'],
+  wd: ['세계 주식 ETF', 'International stock ETFs', '世界株ETF', '全球股票ETF', 'ETF de bolsa internacional', 'ETF saham global'],
+  lv: ['레버리지·인버스 ETF', 'Leveraged and inverse ETFs', 'レバレッジ・インバースETF', '杠杆·反向ETF', 'ETF apalancados e inversos', 'ETF leverage dan inverse'],
+};
+const ET_SLUG = { st: 'us-stocks', th: 'sectors', dv: 'dividend', bd: 'bonds', gd: 'gold-bitcoin', wd: 'international', lv: 'leveraged' };
+for (const k in ET_NAME) if (ET_NAME[k].length !== 6) throw new Error('etf name: ' + k);
 // 테마 페이지 이름: 사람들이 검색하는 말로. 문장 맨 앞에만 써요 [ko, en, ja, zh, es, id]
 const TH_NAME = {
   ai: ['AI 관련주', 'AI stocks', 'AI関連株', 'AI概念股', 'Acciones de IA', 'Saham AI'],
@@ -176,7 +217,7 @@ const logo = r => `<span class="logo" aria-hidden="true">${esc(r.name[0])}<img s
 const LN = { ko: '한국어', en: 'English', ja: '日本語', zh: '中文', es: 'Español', id: 'Bahasa Indonesia' };
 
 function page({ L, title, desc, url, alt, body, ld, home, langs = LANGS }) {
-  const alts = langs.map(l => `<link rel="alternate" hreflang="${l}" href="${alt(l)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${alt('en') === SITE + 'en/' ? SITE : alt('en')}">`;  // 첫 화면은 기기 언어로 열리는 /marketcap/ 이 기본
+  const alts = langs.map(l => `<link rel="alternate" hreflang="${l}" href="${alt(l)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${!langs.includes('en') ? alt(langs[0]) : alt('en') === SITE + 'en/' ? SITE : alt('en')}">`;  // 첫 화면은 기기 언어로 열리는 /marketcap/ 이 기본
   return `<!DOCTYPE html>
 <html lang="${L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WYN0FDSYCH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-WYN0FDSYCH")</script>
@@ -292,9 +333,9 @@ function assetPage(x, [kind, list]) {
   const price = p => p == null ? '-' : '$' + (p >= 100 ? num(p) : p >= 1 ? num(p, 2) : +p.toPrecision(3));
   const body = `<nav class="bc"><a href="../">${esc(P.list)}</a> › ${esc(h1)}</nav>
 <article class="card"><h1 style="margin:0 0 6px;font-size:24px">${esc(h1)}</h1><p style="margin:0;color:var(--sub)">${esc(desc)}</p></article>
-<section class="card"><ol>${(coin ? list : list.slice(0, TOPN)).map((a, i) => `<li><span class="n">${num(i + 1)}</span><span class="c"><a href="${coin && coinPage.has(a) ? coinPage.get(a) + '/' : `../../?c=${encodeURIComponent(a.symbol)}&amp;lang=${L}`}">${esc(nm(a))}</a><small>${esc(coin ? tick(a) : a.symbol)} · ${price(a.price)}${a.fee != null ? ' · ' + esc(f(x.T['etf.fee'], num(a.fee, 2))) : ''}</small></span><span class="v">${cap(a.cap_usd)}</span></li>`).join('')}</ol></section>
+${coin ? '' : etChips(x, '')}<section class="card"><ol>${(coin ? list : list.slice(0, TOPN)).map((a, i) => `<li><span class="n">${num(i + 1)}</span><span class="c"><a href="${coin && coinPage.has(a) ? coinPage.get(a) + '/' : etfPage.has(a) ? etfPage.get(a) + '/' : `../../?c=${encodeURIComponent(a.symbol)}&amp;lang=${L}`}">${esc(nm(a))}</a><small>${esc(coin ? tick(a) : a.symbol)} · ${price(a.price)}${a.fee != null ? ' · ' + esc(f(x.T['etf.fee'], num(a.fee, 2))) : ''}</small></span><span class="v">${cap(a.cap_usd)}</span></li>`).join('')}</ol></section>
 <footer>${esc(f(P.asof, asof))}</footer>`;
-  const ld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: list.slice(0, TOPN).map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: nm(a), ...(coin && coinPage.has(a) && { url: `${url}${coinPage.get(a)}/` }) })) },
+  const ld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, itemListElement: list.slice(0, TOPN).map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: nm(a), ...((coinPage.get(a) || etfPage.get(a)) && { url: `${url}${coinPage.get(a) || etfPage.get(a)}/` }) })) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: P.list, item: `${SITE}${L}/` }, { '@type': 'ListItem', position: 2, name: h1, item: url }] }];
   return page({ L, title, desc, url, alt: l => `${SITE}${l}/${kind}/`, body, ld, home: '../../' });
@@ -333,6 +374,101 @@ ${peers.length ? `<section class="card"><h2>${esc(f(P.coK, T['c.c.' + cats[0]]))
 <footer>${esc(f(P.asof, asof))}</footer>`;
   const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[P.list, `${SITE}${L}/`], [P.xH, `${SITE}${L}/crypto/`], [n, url]].map(([name, item], j) => ({ '@type': 'ListItem', position: j + 1, name, item })) };
   return page({ L, title, desc, url, alt: l => `${SITE}${l}/crypto/${coinPage.get(a)}/`, body, ld, home: '../../../' });
+}
+
+// ETF: 미국 상장은 순자산이 큰 100개(6개 언어), 한국 상장은 거래대금이 큰 100개(한국어만). 종류(g)는 assets.py가 나눠요
+// shortcut: 100위 안팎은 순위가 바뀌면 페이지가 생겼다 없어져요. 검색에서 들어오는 사람이 생기면 한 번 만든 페이지는 남기기
+const ETF = d.etf || [], ETK = d.etk || [], ETN = 100, etfPage = new Map();
+for (const a of ETF.slice(0, ETN)) etfPage.set(a, a.symbol.toLowerCase().replace(/[^a-z0-9]+/g, '-'));
+for (const a of ETK.slice(0, ETN)) etfPage.set(a, a.symbol.slice(0, 6).toLowerCase());
+const ETG = Object.keys(ET_SLUG).map(g => [g, ETF.filter(a => a.g === g)]).filter(([, v]) => v.length >= MIN);
+const egName = (x, g) => ET_NAME[g][LANGS_I.indexOf(x.L)];
+const etChips = (x, up, not) => `<section class="card"><h2>${esc(x.P.etB)}</h2><p class="chips">${ETG.filter(([g]) => g !== not).map(([g]) => `<a class="chip" href="${up}${ET_SLUG[g]}/">${esc(egName(x, g))}</a>`).join('')}${x.L === 'ko' && ETK.length && not !== 'kr' ? `<a class="chip" href="${up}kr/">${esc(x.P.kwH)}</a>` : ''}</p></section>\n`;
+// 내 화폐로 어림하기 좋은 금액과 그 보수
+const INV = { KRW: 1e7, JPY: 1e6, CNY: 1e5, EUR: 1e4, IDR: 1e8, USD: 1e4 };
+const cash = (x, v) => { const c = fx[x.C.cur] ? x.C.cur : 'USD'; return x.L === 'ko' && c === 'KRW' ? (v >= 1e4 && v % 1e4 === 0 ? x.num(v / 1e4) + '만 원' : x.num(v) + '원') : new Intl.NumberFormat(x.loc, { style: 'currency', currency: c, maximumFractionDigits: v < 10 ? 2 : 0, minimumFractionDigits: 0 }).format(v); };
+const won = (x, v) => x.num(v) + '원';
+const etRow = (x, up, a, i, me) => { const kr = a.currency, n = `<b>${esc(kr ? a.name : a.symbol)}</b>`, to = etfPage.get(a);
+  return `<li${a === me ? ' class="me" aria-current="page"' : ''}><span class="n">${x.num(i)}</span><span class="c">${a === me ? n : `<a href="${to ? up + to + '/' : `${up}../../../?c=${encodeURIComponent(a.symbol)}&amp;lang=${x.L}`}">${n}</a>`}<small>${esc(kr ? a.symbol.slice(0, 6) + ' · ' + won(x, a.price) : a.name)}${a.fee != null ? `<br>${esc(f(x.T['etf.fee'], x.num(a.fee, 2)))}` : ''}</small></span><span class="v">${kr ? x.cap(a.vol / fx.KRW) : x.cap(a.cap_usd)}</span></li>`; };
+function etfGroup(x, [g, list]) {
+  const { L, P, num, date } = x, n = egName(x, g), rel = `etf/${ET_SLUG[g]}`, url = `${SITE}${L}/${rel}/`, asof = date(upd), top = list.slice(0, ETN);
+  const title = f(P.etCT, n, num(top.length), asof), desc = f(P.etCD, n, ...list.slice(0, 3).map(a => a.symbol), asof), low = list.filter(a => a.fee > 0).sort((a, b) => a.fee - b.fee || b.cap_usd - a.cap_usd).slice(0, 5);
+  const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › <a href="../">${esc(P.eH)}</a> › ${esc(n)}</nav>
+${head(n, desc)}
+${low.length ? `<section class="card"><h2>${esc(P.etLow)}</h2><ol>${low.map((a, i) => etRow(x, '../', a, i + 1).replace(/<br>[^<]*/, '').replace(/<span class="v">.*?<\/span>/, `<span class="v">${num(a.fee, 2)}%</span>`)).join('')}</ol></section>` : ''}
+<section class="card"><h2>${esc(x.T['et.cap'])}</h2><ol>${top.map((a, i) => etRow(x, '../', a, i + 1)).join('')}</ol></section>
+${etChips(x, '../', g)}<footer>${esc(f(P.asof, asof))}</footer>`;
+  return page({ L, title, desc, url, alt: l => `${SITE}${l}/${rel}/`, body, ld: crumb([P.list, `${SITE}${L}/`], [P.eH, `${SITE}${L}/etf/`], [n, url]), home: '../../../' });
+}
+function etfOne(x, a) {
+  const { L, T, P, num, cap, date } = x, k = ETF.indexOf(a) + 1, s = a.symbol, to = etfPage.get(a), url = `${SITE}${L}/etf/${to}/`, asof = date(upd), px = [].concat(x.cpx(a.price));
+  const g = ETG.find(v => v[0] === a.g), peers = g?.[1] || [], at = peers.indexOf(a), fees = peers.filter(o => o.fee != null), inv = INV[fx[x.C.cur] ? x.C.cur : 'USD'];
+  const title = f(P.etT, s, num(k)), desc = f(P.etD, a.name, s, cap(a.cap_usd), px[0], num(k), asof);
+  const from = Math.max(0, Math.min(at - 3, peers.length - 7));
+  const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › <a href="../">${esc(P.eH)}</a> › ${esc(s)}</nav>
+<article class="card"><div class="hd"><span class="logo" aria-hidden="true">${esc(s[0])}</span><div><h1>${esc(f(P.etO, s))}</h1><p>${esc(a.name)}</p></div></div>
+<p class="lead">${esc(desc)}</p></article>
+<section class="card">${facts([[T['et.cap'], cap(a.cap_usd)], [P.etFee, a.fee != null ? num(a.fee, 2) + '%' : null], [T['c.price'], esc(px[0]) + (px[1] ? ` <small>${esc(px[1])}</small>` : '')], [P.fxDay, a.change_pct ? pc(x, a.change_pct, 2) : null], [P.etK, g ? esc(egName(x, a.g)) : null]])}
+<a class="go" href="../../../?c=${encodeURIComponent(s)}&amp;lang=${L}#etf">${esc(P.cmGo)}</a></section>
+${story(P.coS, [a.fee > 0 && f(P.etF, num(a.fee, 2), cash(x, inv), cash(x, inv * a.fee / 100)), at >= 0 && f(P.etG, egName(x, a.g), num(at + 1)), a.fee != null && fees.length > 4 && f(P.etL, num(fees.length), num(fees.filter(o => o.fee < a.fee).length + 1))])}
+${peers.length > 1 ? `<section class="card"><h2>${esc(P.etS)}</h2><ol>${peers.slice(from, from + 7).map((o, i) => etRow(x, '../', o, from + i + 1, a)).join('')}</ol></section>\n` : ''}${etChips(x, '../')}<footer>${esc(f(P.asof, asof))}</footer>`;
+  return page({ L, title, desc, url, alt: l => `${SITE}${l}/etf/${to}/`, body, ld: crumb([P.list, `${SITE}${L}/`], [P.eH, `${SITE}${L}/etf/`], [s, url]), home: '../../../' });
+}
+function etkHub(x) {
+  const { P, num, date } = x, url = `${SITE}ko/etf/kr/`, asof = date(upd), top = ETK.slice(0, ETN), desc = f(P.kwHD, ...top.slice(0, 3).map(a => a.name), asof);
+  const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › <a href="../">${esc(P.eH)}</a> › ${esc(P.kwH)}</nav>
+${head(P.kwH, desc)}
+<section class="card"><ol>${top.map((a, i) => etRow(x, '../', a, i + 1)).join('')}</ol></section>
+${etChips(x, '../', 'kr')}<footer>${esc(P.kwV)} ${esc(f(P.asof, asof))}</footer>`;
+  return page({ L: 'ko', title: f(P.kwHT, num(top.length), asof), desc, url, alt: () => url, body, ld: crumb([P.list, `${SITE}ko/`], [P.eH, `${SITE}ko/etf/`], [P.kwH, url]), home: '../../../', langs: ['ko'] });
+}
+function etkOne(x, a) {
+  const { T, P, num, cap, date } = x, k = ETK.indexOf(a) + 1, c = a.symbol.slice(0, 6), url = `${SITE}ko/etf/${etfPage.get(a)}/`, asof = date(upd);
+  const desc = f(P.kwD, a.name, c, won(x, a.price), cap(a.vol / fx.KRW), num(k), asof), peers = ETK.filter(o => o.g === a.g && o.c === a.c), at = peers.indexOf(a), from = Math.max(0, Math.min(at - 3, peers.length - 7));
+  const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › <a href="../kr/">${esc(P.kwH)}</a> › ${esc(a.name)}</nav>
+<article class="card"><div class="hd"><span class="logo" aria-hidden="true">${esc(a.name[0])}</span><div><h1>${esc(a.name)}</h1><p>${esc(c)} · 한국 ETF</p></div></div>
+<p class="lead">${esc(desc)}</p></article>
+<section class="card">${facts([[T['c.price'], won(x, a.price)], [P.fxDay, a.change_pct ? pc(x, a.change_pct, 2) : null], [T['et.vol'], cap(a.vol / fx.KRW)]])}
+<a class="go" href="../../../?c=${encodeURIComponent(a.symbol)}&amp;lang=ko#etf">${esc(P.cmGo)}</a></section>
+${peers.length > 1 ? `<section class="card"><h2>${esc(P.etS)}</h2><ol>${peers.slice(from, from + 7).map(o => etRow(x, '../', o, ETK.indexOf(o) + 1, a)).join('')}</ol></section>\n` : ''}${etChips(x, '../')}<footer>${esc(P.kwV)} ${esc(f(P.asof, asof))}</footer>`;
+  return page({ L: 'ko', title: f(P.kwT, a.name, num(k)), desc, url, alt: () => url, body, ld: crumb([P.list, `${SITE}ko/`], [P.kwH, `${SITE}ko/etf/kr/`], [a.name, url]), home: '../../../', langs: ['ko'] });
+}
+
+// 원자재: 이름·단위는 앱의 cmd.js에서 그대로 가져와요. 사람들이 검색하는 말이 다른 것만 여기서 바꿔요
+const { CMT, CMN, CMG } = vm.runInNewContext(fs.readFileSync(path.join(here, '../../marketcap/cmd.js'), 'utf8').split('\nlet cmd=')[0] + ';({CMT,CMN,CMG})');
+const CM_FIX = { ko: { 'CL=F': '국제 유가 (WTI)', 'BZ=F': '국제 유가 (브렌트유)', 'GC=F': '국제 금', 'SI=F': '국제 은', 'TTF=F': '유럽 천연가스', 'NG=F': '미국 천연가스' } };
+const CMD = CMG.flatMap(([h, l]) => l.split(' ').map(s => [h, (d.cmd || []).find(m => m.symbol === s)])).filter(([, m]) => m?.price > 0 && (m.cur !== 'EUR' || d.fx?.EUR?.p));
+const cmSlug = m => CMN[m.symbol][1].split('|')[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
+function cmOf(x, m) {
+  const { L, T, P } = x, i = LANGS_I.indexOf(L), [ic, names, u] = CMN[m.symbol], [n, unit, per] = CMT[u], usd = m.cur === 'EUR' ? m.price / d.fx.EUR.p : m.price, gram = unit === 'g';
+  const name = CM_FIX[L]?.[m.symbol] || names.split('|')[i], money = v => [].concat(x.cpx(v))[0], raw = (m.cur === 'EUR' ? '€' : '$') + m.price.toLocaleString('en', m.price >= 100 ? { maximumFractionDigits: 2 } : { maximumSignificantDigits: 5 });
+  const ask = [per.split('|')[i], raw], b = unit === 'm³' && L === 'ko' ? '㎥' : unit;
+  // 금·은은 한국에서 쓰는 '돈'(3.75g)으로
+  const don = gram && L === 'ko', easy = don ? `1돈(3.75g)에 약 ${money(usd / n * 3.75)}` : f(T['cm.per'], b, money(usd / n));
+  const k = v => x.num(v) + b, amt = don ? [[1, '1g'], [3.75, '1돈 (3.75g)'], [18.75, '5돈 (18.75g)'], [37.5, '10돈 (37.5g)'], [100, '100g'], [1000, '1kg']] : gram ? [[1, '1g'], [10, '10g'], [n, '1 oz (31.1g)'], [100, '100g'], [1000, '1kg']] : [1, 10, 100, 1000].map(v => [v, k(v)]);
+  const [t, bg, c] = (ic || (m.symbol === 'GC=F' ? 'Au|#f3d27a|#5c4300' : 'Ag|#e3e7ec|#3b4048')).split('|');
+  return { m, name, h1: f(P.cmO, name)[0].toUpperCase() + f(P.cmO, name).slice(1), usd, n, easy, raw: (/ko|ja|zh/.test(L) ? ask : ask.reverse()).join(' '), table: amt.map(([v, l]) => [l, money(usd / n * v)]), home: money(usd), icon: `<span class="logo" aria-hidden="true" style="background:${bg || '#f3f4f6'};color:${c || 'inherit'}${c ? '' : ';font-size:26px'}">${t}</span>` };
+}
+function cmPage(x, m) {
+  const { L, T, P, date } = x, o = cmOf(x, m), to = cmSlug(m), url = `${SITE}${L}/commodity/${to}/`, asof = date(upd);
+  const title = f(P.cmT, o.h1, o.easy, asof), desc = f(P.cmD, o.h1, o.easy, o.raw, asof);
+  const body = `<nav class="bc"><a href="../../">${esc(P.list)}</a> › <a href="../">${esc(P.cmH)}</a> › ${esc(o.name)}</nav>
+<article class="card"><div class="hd">${o.icon}<div><h1>${esc(o.h1)}</h1><p>${esc(asof)}</p></div></div><p class="lead" style="font-size:22px;font-weight:800">${esc(o.easy)}</p><p style="margin:4px 0 0;color:var(--sub)">${esc(desc)}</p></article>
+<section class="card">${facts([[T['cm.base'], `${esc(o.raw)}${o.home[0] === '$' ? '' : ` <small>${esc(o.home)}</small>`}`], [P.fxDay, m.change_pct ? pc(x, m.change_pct, 2) : null], [P.cm30, m.chg30 != null ? pc(x, m.chg30, 2) : null]])}
+<a class="go" href="../../../?c=${encodeURIComponent(m.symbol)}&amp;lang=${L}#cmd">${esc(P.cmGo)}</a></section>
+<section class="card"><h2>${esc(P.cmTb)}</h2><table class="vs"><thead><tr><th scope="col">${esc(P.cmQ)}</th><th scope="col">${esc(T['c.price'])}</th></tr></thead><tbody>${o.table.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table></section>
+${graph(m.spark, P.cmG)}<section class="card"><h2>${esc(P.cmM)}</h2><p class="chips">${CMD.filter(([, v]) => v !== m).map(([, v]) => `<a class="chip" href="../${cmSlug(v)}/">${esc(cmOf(x, v).name)}</a>`).join('')}</p></section>
+<footer>${esc(T['cm.fn'])} ${esc(f(P.asof, asof).split(' · ')[0])}</footer>`;
+  return page({ L, title, desc, url, alt: l => `${SITE}${l}/commodity/${to}/`, body, ld: crumb([P.list, `${SITE}${L}/`], [P.cmH, `${SITE}${L}/commodity/`], [o.h1, url]), home: '../../../' });
+}
+function cmHub(x) {
+  const { L, T, P, num, date } = x, asof = date(upd), url = `${SITE}${L}/commodity/`, pick = ['GC=F', 'CL=F', 'HG=F'].map(s => CMD.find(([, m]) => m.symbol === s)).filter(Boolean).map(([, m]) => cmOf(x, m));
+  const desc = f(P.cmHD, pick.map(o => `${o.name} ${o.easy}`).join(', '), asof);
+  const body = `<nav class="bc"><a href="../">${esc(P.list)}</a> › ${esc(P.cmH)}</nav>
+${head(P.cmH, desc)}
+${CMG.map(([h]) => [h, CMD.filter(v => v[0] === h)]).filter(([, v]) => v.length).map(([h, v]) => `<section class="card"><h2>${esc(T[h])}</h2><ol>${v.map(([, m]) => { const o = cmOf(x, m); return `<li>${o.icon.replace('style="', 'style="width:36px;height:36px;font-size:15px;')}<span class="c"><a href="${cmSlug(m)}/">${esc(o.name)}</a><small>${esc(o.easy)}</small></span><span class="v">${esc(o.raw)}<small style="display:block;font-weight:500">${m.chg30 == null ? '' : esc(P.cm30) + ' ' + pc(x, m.chg30, 1)}</small></span></li>`; }).join('')}</ol></section>`).join('\n')}
+<footer>${esc(T['cm.fn'])} ${esc(f(P.asof, asof).split(' · ')[0])}</footer>`;
+  return page({ L, title: f(P.cmHT, num(CMD.length), asof), desc, url, alt: l => `${SITE}${l}/commodity/`, body, ld: crumb([P.list, `${SITE}${L}/`], [P.cmH, url]), home: '../../' });
 }
 
 // 회사 둘 비교: 사람들이 자주 견주는 것만 손으로 골랐어요. 큰 회사가 앞에 와요
@@ -421,7 +557,7 @@ function ranking(x) {
   const title = f(P.listT, asof), desc = f(P.listD, nm(top[0]), nm(top[1]), nm(top[2]), asof);
   const body = `<article class="card"><h1 style="margin:0 0 6px;font-size:24px">${esc(P.list)}</h1><p style="margin:0;color:var(--sub)">${esc(desc)}</p>
 <a class="go" href="../?lang=${L}">${esc(P.all)}</a></article>
-<section class="card"><p class="chips">${ASSETS.map(([k]) => `<a class="chip" href="${k}/">${esc(P[(k === 'crypto' ? 'x' : 'e') + 'H'])}</a>`).join('')}${FXC.length ? `<a class="chip" href="fx/">${esc(P.fxH)}</a>` : ''}<a class="chip" href="vs/">${esc(P.vsH)}</a></p></section>
+<section class="card"><p class="chips">${ASSETS.map(([k]) => `<a class="chip" href="${k}/">${esc(P[(k === 'crypto' ? 'x' : 'e') + 'H'])}</a>`).join('')}${FXC.length ? `<a class="chip" href="fx/">${esc(P.fxH)}</a>` : ''}${CMD.length ? `<a class="chip" href="commodity/">${esc(P.cmH)}</a>` : ''}<a class="chip" href="vs/">${esc(P.vsH)}</a></p></section>
 ${THEME.length ? `<section class="card"><h2>${esc(P.thB)}</h2><p class="chips">${thChips(x, 'theme/')}</p></section>` : ''}
 ${COUNTRIES.length ? `<section class="card"><h2>${esc(P.byC)}</h2><p class="chips">${COUNTRIES.map(([c, v]) => `<a class="chip" href="country/${c}/">${esc(x.nat(v[0].country))} <small>${num(v.length)}</small></a>`).join('')}</p></section>` : ''}
 ${SECTORS.length ? `<section class="card"><h2>${esc(P.byS)}</h2><p class="chips">${SECTORS.map(([c, v]) => `<a class="chip" href="sector/${c}/">${esc(x.sec(v[0].sector))} <small>${num(v.length)}</small></a>`).join('')}</p></section>` : ''}
@@ -450,6 +586,10 @@ for (const L of LANGS) {
   for (const g of THEME) write(`theme/${g[0]}`, themePage(x, g));
   for (const g of ASSETS) write(g[0], assetPage(x, g));
   for (const [a, k] of coinPage) write(`crypto/${k}`, coinOne(x, a));
+  for (const g of ETG) write(`etf/${ET_SLUG[g[0]]}`, etfGroup(x, g));
+  for (const [a, k] of etfPage) if (!a.currency) write(`etf/${k}`, etfOne(x, a)); else if (L === 'ko') write(`etf/${k}`, etkOne(x, a));
+  if (L === 'ko' && ETK.length) write('etf/kr', etkHub(x));
+  if (CMD.length) { write('commodity', cmHub(x)); for (const [, m] of CMD) write(`commodity/${cmSlug(m)}`, cmPage(x, m)); }
 }
 const sm = (u, alt, langs = LANGS) => `<url><loc>${u}</loc>${langs.map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${alt(l)}"/>`).join('')}<lastmod>${upd.toISOString().slice(0, 10)}</lastmod></url>`;
 for (const L of LANGS) {
@@ -457,8 +597,9 @@ for (const L of LANGS) {
   for (const r of rows) urls.push(sm(`${SITE}${L}/${slug(r)}/`, l => `${SITE}${l}/${slug(r)}/`));
   if (KOEN.includes(L)) for (const r of extra) urls.push(sm(`${SITE}${L}/${slug(r)}/`, l => `${SITE}${l}/${slug(r)}/`, KOEN));
   for (const v of VS) if (v.langs.includes(L)) urls.push(sm(`${SITE}${L}/vs/${v.k}/`, l => `${SITE}${l}/vs/${v.k}/`, v.langs));
-  for (const rel of ['vs', ...(FXC.length ? ['fx', ...FXC.map(c => `fx/${c.toLowerCase()}`)] : []), ...COUNTRIES.map(g => `country/${g[0]}`), ...SECTORS.map(g => `sector/${g[0]}`), ...THEME.map(g => `theme/${g[0]}`), ...ASSETS.map(g => g[0]), ...[...coinPage.values()].map(k => `crypto/${k}`)]) urls.push(sm(`${SITE}${L}/${rel}/`, l => `${SITE}${l}/${rel}/`));
+  for (const rel of ['vs', ...(FXC.length ? ['fx', ...FXC.map(c => `fx/${c.toLowerCase()}`)] : []), ...COUNTRIES.map(g => `country/${g[0]}`), ...SECTORS.map(g => `sector/${g[0]}`), ...THEME.map(g => `theme/${g[0]}`), ...ASSETS.map(g => g[0]), ...[...coinPage.values()].map(k => `crypto/${k}`), ...ETG.map(g => `etf/${ET_SLUG[g[0]]}`), ...[...etfPage].filter(([a]) => !a.currency).map(([, k]) => `etf/${k}`), ...(CMD.length ? ['commodity', ...CMD.map(([, m]) => `commodity/${cmSlug(m)}`)] : [])]) urls.push(sm(`${SITE}${L}/${rel}/`, l => `${SITE}${l}/${rel}/`));
 }
+if (ETK.length) for (const k of ['kr', ...[...etfPage].filter(([a]) => a.currency).map(([, k]) => k)]) urls.push(sm(`${SITE}ko/etf/${k}/`, () => `${SITE}ko/etf/${k}/`, ['ko']));
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
 if (files !== urls.length - 1) throw new Error('missing pages');
 console.log(`${files} pages, ${urls.length} sitemap urls → ${OUT}`);
