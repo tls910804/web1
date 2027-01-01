@@ -1,5 +1,9 @@
 // 화면 문구 id (en.ts와 같은 키). 없는 문구는 영어로 보여요 (i18n.ts)
 export const id: Record<string, string> = {
+  "오늘 {n}개": "{n} hari ini",
+  "오늘 복습할 문장 {n}개": "{n} kalimat untuk diulang hari ini",
+  "자주 틀리는 문장이 생기면 여기에 모여요": "Kalimat yang sering salah akan terkumpul di sini",
+  "내 단어 보기": "Lihat kataku",
   "오늘 배운 표현으로 대답해 봐요": "Jawab pakai ungkapan yang kamu pelajari hari ini",
   "카드 설정": "Pengaturan kartu",
   "문장을 눌러야 번역이 보여요": "Ketuk kalimat untuk melihat terjemahan",
@@ -150,7 +154,7 @@ export const id: Record<string, string> = {
   "다듬기": "Rapikan",
   "다듬어 볼 문장": "Kalimat untuk dirapikan",
   "다른 앱(줌·디스코드 등)이 마이크를 쓰고 있거나": "Aplikasi lain (Zoom, Discord, dll.) mungkin sedang memakai mikrofon, atau",
-  "다른 언어를 고르거나 배울래요 탭에서 직접 문장을 추가해 보세요.": "Pilih bahasa lain, atau tambahkan kalimatmu sendiri di tab Mau belajar.",
+  "다른 언어를 고르거나 배울래요에서 직접 문장을 추가해 보세요.": "Pilih bahasa lain, atau tambahkan kalimatmu sendiri di Mau belajar.",
   "다시": "Lagi",
   "다시 걸기": "Telepon lagi",
   "다시 듣기": "Dengar lagi",
@@ -520,7 +524,7 @@ export const id: Record<string, string> = {
   "저장한 단어를 잃지 않으려면": "Agar kata yang kamu simpan tidak hilang",
   "저장한 문장, 복습 기록, 설정이 이 기기에서 모두 지워져요. 되돌릴 수 없어요.": "Kalimat tersimpan, riwayat ulangan, dan pengaturanmu akan dihapus dari perangkat ini. Ini tidak bisa dibatalkan.",
   "저장한 문장과 복습은 그대로 쓸 수 있어요": "Kalimat tersimpan dan ulanganmu tetap bisa dipakai",
-  "저장한 문장은 배울래요 탭에서 다시 볼 수 있어요.": "Lihat lagi kalimat tersimpan di tab Mau belajar.",
+  "저장한 문장은 배울래요에서 다시 볼 수 있어요.": "Lihat lagi kalimat tersimpan di Mau belajar.",
   "저장한 문장은 이 기기에 그대로 남아요.": "Kalimat tersimpan tetap ada di perangkat ini.",
   "저장한 문장은 이렇게 돌아와요": "Begini kalimat tersimpan kembali",
   "저장한 표현, 기억나나요?": "Masih ingat frasa yang kamu simpan?",

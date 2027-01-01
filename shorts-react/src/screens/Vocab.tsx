@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { tt, uiLang } from '../i18n';
 import { Button, Chip } from '../components/Button';
+import { Art, type ArtName } from '../components/Art';
 import { Icon } from '../components/Icon';
 import { ON_LANGS } from '../data';
 import { hasVocab, loadVocab, TOPICS, vocabOf, type Word } from '../data/vocab';
@@ -33,30 +34,25 @@ const mixOf = (lang: string) => {
 };
 const bookOf = (code: string) => (isMix(code) ? mixOf(langOf(code)).words : booksOf(langOf(code))[code]);
 /** 언어마다 고를 수 있는 단어장. 단어가 있는 것만 보여요 */
-const SHELF: { id: string; emoji: string; bg: string; title: string; n?: string; desc?: string }[] = [
-  { id: '', emoji: '💬', bg: '#e8f3ff', title: '일상 회화', desc: '친구·가게·여행에서 매일 쓰는 말' },
-  { id: 'toeic', emoji: '💼', bg: '#fff3e0', title: '토익', desc: '회사·이메일·회의에 나오는 말' },
-  { id: 'toefl', emoji: '🎓', bg: '#e8f8ef', title: '토플', desc: '강의·캠퍼스·과학 글에 나오는 말' },
-  { id: 'topik1', emoji: '🌱', bg: '#e8f8ef', title: 'TOPIK I' },
-  { id: 'topik2', emoji: '🎓', bg: '#fff3e0', title: 'TOPIK II' },
-  { id: 'n5', emoji: '🌱', bg: '#e8f8ef', title: 'JLPT N5' },
-  { id: 'n4', emoji: '📘', bg: '#e8f3ff', title: 'JLPT N4' },
-  { id: 'n3', emoji: '🎓', bg: '#fff3e0', title: 'JLPT N3' },
-  { id: 'hsk12', emoji: '🌱', bg: '#e8f8ef', title: 'HSK {n}급', n: '1–2' },
-  { id: 'hsk3', emoji: '📘', bg: '#e8f3ff', title: 'HSK {n}급', n: '3' },
-  { id: 'hsk4', emoji: '🎓', bg: '#fff3e0', title: 'HSK {n}급', n: '4' },
-  { id: 'delea', emoji: '🌱', bg: '#e8f8ef', title: 'DELE A1–A2' },
-  { id: 'deleb', emoji: '🎓', bg: '#fff3e0', title: 'DELE B1–B2' },
-  { id: 'bipa', emoji: '🎓', bg: '#fff3e0', title: 'BIPA', desc: '외국인을 위한 인도네시아어 시험 대비' },
-  { id: 'nltv', emoji: '🎓', bg: '#fff3e0', title: 'NLTV', desc: '외국인을 위한 베트남어 능력시험 대비' },
-  { id: MIX, emoji: '🔀', bg: '#fdeef4', title: '모든 단어' },
+const SHELF: { id: string; art: ArtName; title: string; n?: string }[] = [
+  { id: '', art: 'talk', title: '일상 회화' },
+  { id: 'toeic', art: 'work', title: '토익' },
+  { id: 'toefl', art: 'school', title: '토플' },
+  { id: 'topik1', art: 'seed', title: 'TOPIK I' },
+  { id: 'topik2', art: 'school', title: 'TOPIK II' },
+  { id: 'n5', art: 'seed', title: 'JLPT N5' },
+  { id: 'n4', art: 'vocab', title: 'JLPT N4' },
+  { id: 'n3', art: 'school', title: 'JLPT N3' },
+  { id: 'hsk12', art: 'seed', title: 'HSK {n}급', n: '1–2' },
+  { id: 'hsk3', art: 'vocab', title: 'HSK {n}급', n: '3' },
+  { id: 'hsk4', art: 'school', title: 'HSK {n}급', n: '4' },
+  { id: 'delea', art: 'seed', title: 'DELE A1–A2' },
+  { id: 'deleb', art: 'school', title: 'DELE B1–B2' },
+  { id: 'bipa', art: 'school', title: 'BIPA' },
+  { id: 'nltv', art: 'school', title: 'NLTV' },
+  { id: MIX, art: 'mix', title: '모든 단어' },
 ];
-// '모든 단어' 설명에 넣을 시험 이름 (영어는 토익·토플 두 가지라 따로 써요)
-const EXAM: Record<string, string> = { ko: 'TOPIK', ja: 'JLPT', zh: 'HSK', es: 'DELE', id: 'BIPA', vi: 'NLTV' };
 const titleOf = (b: (typeof SHELF)[number]) => tt(b.title, b.n ? { n: b.n } : undefined);
-const descOf = (b: (typeof SHELF)[number], lang: string) => (b.desc ? tt(b.desc)
-  : b.id !== MIX ? tt('{e} 대비', { e: titleOf(b) })
-  : lang === 'en' ? tt('일상·토익·토플 단어를 섞어서 배워요') : tt('일상·{e} 단어를 섞어서 배워요', { e: EXAM[lang] }));
 const bookId = (code: string, id: string) => (id ? `${code}-${id}` : code);
 const keyOf = (code: string, w: Word) => `${isMix(code) ? mixOf(langOf(code)).from.get(w[0]) ?? code : code}:${w[0]}`;
 // 아는 단어 고르기를 한 번 지나갔다는 표시 (단어 키와 겹치지 않게 '#')
@@ -106,7 +102,7 @@ export function Vocab() {
 
 function Books({ code, codes, onPick, home }: { code: string; codes: string[]; onPick: (c: string) => void; home: boolean }) {
   const { state, set } = useStore();
-  const { speak, toast, openDialog, openSheet } = useUi();
+  const { go, speak, toast, openDialog, openSheet } = useUi();
   const shelf = SHELF.filter((b) => (b.id === MIX ? realBooks(code).length > 1 : booksOf(code)[bookId(code, b.id)]));
   const shelfId = shelf.some((b) => b.id === state.vocabBook[code]) ? state.vocabBook[code] : '';
   const book = bookId(code, shelfId);
@@ -232,58 +228,41 @@ function Books({ code, codes, onPick, home }: { code: string; codes: string[]; o
     </label>
   );
 
-  // 첫 화면 (Figma 1204:431): 단어장 카드 목록. 고른 카드가 펼쳐져 숫자 3개가 보이고, 숫자를 누르면 내 단어가 열려요
+  // 첫 화면: 단어장을 고르고 바로 시작해요
   if (view === 'home') {
-    const c = vocabCounts(keys, state.vocab), noRec = c.seen === 0;
-    const done = dayDone && !noRec;
-    const unitC = tt('{n}장', { n: '' }).trim(), unitW = tt('{n}개', { n: '' }).trim();
-    const num = (n: number, u: string) => <span className="n"><b>{n}</b><small>{u}</small></span>;
+    const c = vocabCounts(keys, state.vocab);
+    const done = dayDone && c.seen > 0;
     const choose = (id: string) => { set({ vocabBook: { ...state.vocabBook, [code]: id } }); setAll(false); };
     const cur = shelf.find((b) => b.id === shelfId) ?? shelf[0];
     return (
-      <section className="screen">
-        <div className="vb-home">
-          <div className="vb-top-row"><h1>{tt('단어장')}</h1>{langPick}</div>
-          <p className="vb-ask">{tt('어떤 단어를 배울까요?')}</p>
-          <div className="vb-books">
-            {shelf.map((b) => {
-              const on = b.id === shelfId;
-              const head = (
-                <span className="vb-bk-top">
-                  <i className="vb-bk-ico" style={{ background: b.bg }} aria-hidden>{b.emoji}</i>
-                  <span><b>{titleOf(b)}</b><small>{descOf(b, code)}</small></span>
-                  <i className={`vb-radio${on ? ' on' : ''}`} aria-hidden>{on && <Icon name="check" />}</i>
-                </span>
-              );
-              if (!on) return <button key={b.id} className="vb-book" onClick={() => choose(b.id)} aria-pressed={false}>{head}</button>;
-              return (
-                <div key={b.id} className="vb-book on" aria-current="true">
-                  {head}
-                  {!noRec && (<>
-                    <span className="vb-stats">
-                      <button className="b" onClick={() => openList('learned')}><small>{tt('배운 단어')}</small>{num(c.learned, unitW)}</button>
-                      <button className="c" onClick={() => openList('missed')}><small>{tt('몰랐던 단어')}</small>{num(c.missed, unitW)}</button>
-                      <button onClick={() => openList('learned')}><small>{tt('본 카드')}</small>{num(c.seen, unitC)}</button>
-                    </span>
-                    <span className="vb-prog"><i style={{ width: `${Math.max(2, (c.seen / words.length) * 100)}%` }} /></span>
-                    <small className="vb-prog-t">{tt('{a}개 중 {b}개 봤어요', { a: words.length, b: c.seen })}</small>
-                  </>)}
-                </div>
-              );
-            })}
-          </div>
-          {done && <p className="vb-done">{tt('오늘 할 단어를 다 했어요')}{dueSoon > 0 && ` · ${tt('내일 복습 {n}개가 기다려요', { n: dueSoon })}`}</p>}
-          {!started ? (
-            <button className="vb-home-cta" onClick={() => setView('pick')}>{tt('{b} 시작하기', { b: titleOf(cur) })}</button>
-          ) : done ? (<>
-            <button className="vb-home-cta" onClick={() => open('quick', shuffle(seenIds).slice(0, SESSION))}>{tt('빠른 복습 하기 · 1분')}</button>
-            {(next.length > 0 || locked) && <button className="vb-home-link" onClick={more}>{tt('새 단어 {n}개 더 배우기', { n: next.length || SESSION })}</button>}
-          </>) : (<>
-            {(live || next.length > 0) && <button className="vb-home-cta" onClick={() => (live ? open('learn', run.ids) : start())}>{tt('{b} 이어서 공부하기', { b: titleOf(cur) })}</button>}
-            {noRec && <button className="vb-home-link" onClick={() => openList('new')}>{tt('내 단어')} ›</button>}
-          </>)}
+      <section className="screen"><div className="page nu vb-first">
+        <div className="nu-head"><button className="rb" aria-label={tt('뒤로')} onClick={() => go('all')}><Icon name="back" /></button>{langPick}</div>
+        <h2 className="nu-big">{tt('어떤 단어를 배울까요?')}</h2>
+        <div className="tiles2" role="radiogroup" aria-label={tt('단어장')}>
+          {shelf.map((b) => (
+            <button key={b.id} className={`tile2${b.id === shelfId ? ' on' : ''}`} role="radio" aria-checked={b.id === shelfId} onClick={() => choose(b.id)}>
+              <span><b>{titleOf(b)}</b>{b.id === shelfId && <i><Icon name="check" /></i>}</span><Art name={b.art} />
+            </button>
+          ))}
         </div>
-      </section>
+        {c.seen > 0 && (
+          <div className="vb-nums">
+            <button onClick={() => openList('learned')}><small>{tt('배운 단어')}</small><b>{c.learned}</b></button>
+            <button onClick={() => openList('missed')}><small>{tt('몰랐던 단어')}</small><b>{c.missed}</b></button>
+            <button onClick={() => openList('learned')}><small>{tt('본 카드')}</small><b>{c.seen}</b></button>
+          </div>
+        )}
+        <div className="vb-go">
+          {done ? <p>{tt('오늘 할 단어를 다 했어요')}{dueSoon > 0 && ` · ${tt('내일 복습 {n}개가 기다려요', { n: dueSoon })}`}</p>
+            : c.seen > 0 && <p>{tt('{a}개 중 {b}개 봤어요', { a: words.length, b: c.seen })}</p>}
+          {!started ? <button className="cta2" onClick={() => setView('pick')}>{tt('{b} 시작하기', { b: titleOf(cur) })}</button>
+            : done ? (<>
+              <button className="cta2" onClick={() => open('quick', shuffle(seenIds).slice(0, SESSION))}>{tt('빠른 복습 하기 · 1분')}</button>
+              {(next.length > 0 || locked) && <button className="lk2" onClick={more}>{tt('새 단어 {n}개 더 배우기', { n: next.length || SESSION })}</button>}
+            </>) : (live || next.length > 0) && <button className="cta2" onClick={() => (live ? open('learn', run.ids) : start())}>{tt('이어서 공부하기')}</button>}
+          {started && <button className="lk2" onClick={() => openList(c.seen ? 'learned' : 'new')}>{tt('내 단어 보기')}</button>}
+        </div>
+      </div></section>
     );
   }
 

@@ -23,7 +23,7 @@ export function Row({ label, value, sub, onClick, red, disabled, noChev }: RowPr
 
 export function ToggleRow({ label, sub, on, onClick, disabled }: { label: string; sub?: string; on: boolean; onClick: () => void; disabled?: boolean }) {
   return (
-    <button className="row" onClick={onClick} disabled={disabled}>
+    <button className="row" role="switch" aria-checked={on} onClick={onClick} disabled={disabled}>
       <span className="lb">{label}{sub && <small>{sub}</small>}</span>
       <span className={`switch${on ? ' on' : ''}`} />
     </button>

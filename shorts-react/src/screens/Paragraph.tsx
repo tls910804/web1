@@ -4,9 +4,9 @@ import { Button } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { ChapterSheet } from '../components/ChapterSheet';
 import { useLevelAsk } from '../components/LevelAsk';
+import { ModeTabs } from '../components/ModeTabs';
 import { ParaCard } from '../components/ParaCard';
 import { loadParas, PARAS, PARA_TEXT } from '../data/paragraph';
-import { feedCards, videoCards } from '../lib/feed';
 import { startOf } from '../lib/level';
 import { chapters, paraKey, paraLangs, resume } from '../lib/paraOrder';
 import { plain } from '../lib/paraText';
@@ -47,24 +47,15 @@ export function Paragraph() {
   }, [lang, native]);
   const src = para && PARA_TEXT[para.lang]?.[para.m.id], tr = para && PARA_TEXT[native]?.[para.m.id];
 
-  const textN = useMemo(() => feedCards(state, [], '').length, [state]);
-  const vidN = useMemo(() => videoCards(state).length, [state]);
-
   return (
     <section className="screen glow para">
-      <div className="feed-top">
-        <div className="ft-row">
-          <div className="mode-tabs">
-            <button onClick={() => ui.go('feed')}><Icon name="copy" />{tt('문장')}<small>{textN}</small></button>
-            <button className="on" aria-current="page"><Icon name="book" />{tt('문단')}<small>{flat.length}</small></button>
-            <button hidden onClick={() => ui.go('shorts')}><Icon name="play" />{tt('쇼츠')}<small>{vidN}</small></button>
-          </div>
+      <div className="nu-head nu-top">
+          <ModeTabs at="para" />
           {para && (
-            <button className="ft-btn" aria-haspopup="dialog" onClick={() => ui.openSheet(<ChapterSheet langs={langs} now={key} onPick={setAt} />)}>
+            <button className="rb wide" aria-haspopup="dialog" onClick={() => ui.openSheet(<ChapterSheet langs={langs} now={key} onPick={setAt} />)}>
               {chapterShort(chapter + 1)}<small>{chs[chapter].list.indexOf(para.m) + 1}/{chs[chapter].list.length}</small><Icon name="chev" />
             </button>
           )}
-        </div>
       </div>
 
       {para && src && tr ? (

@@ -132,7 +132,7 @@ export function Onboarding() {
           <>
             <Dots at={3} />
             <h2 className="title">{[tt('파란 단어를 눌러 보세요'), tt('카드를 두 번 톡톡 눌러 저장해요'), tt('잘했어요! 문장을 저장했어요')][guide - 1]}</h2>
-            <p className="desc">{[tt('모르는 단어는 눌러서 뜻을 바로 확인해요.'), tt('마음에 드는 문장은 배울래요에 모아 두고 복습해요.'), tt('저장한 문장은 배울래요 탭에서 다시 볼 수 있어요.')][guide - 1]}</p>
+            <p className="desc">{[tt('모르는 단어는 눌러서 뜻을 바로 확인해요.'), tt('마음에 드는 문장은 배울래요에 모아 두고 복습해요.'), tt('저장한 문장은 배울래요에서 다시 볼 수 있어요.')][guide - 1]}</p>
             <div className="ob-steps">
               <span className={tapped ? 'fin' : 'now'}><i>{tapped ? '✓' : '1'}</i>{tt('단어 누르기')}</span>
               <b aria-hidden="true">›</b>

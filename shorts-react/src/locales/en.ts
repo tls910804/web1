@@ -1,5 +1,10 @@
 // 영어 화면 문구. 키는 한국어 원문 (i18n.ts 참고)
 export const en: Record<string, string> = {
+  "오늘 {n}개": "{n} today",
+  "오늘 복습할 문장 {n}개": "{n} sentences to review today",
+  "오늘 복습할 문장 {n}개|1": "1 sentence to review today",
+  "자주 틀리는 문장이 생기면 여기에 모여요": "Sentences you often miss will show up here",
+  "내 단어 보기": "See my words",
   "오늘 배운 표현으로 대답해 봐요": "Answer with what you learned today",
   "카드 설정": "Card settings",
   "문장을 눌러야 번역이 보여요": "Tap the sentence to see the translation",
@@ -150,7 +155,7 @@ export const en: Record<string, string> = {
   "다듬기": "Polish",
   "다듬어 볼 문장": "Sentences to polish",
   "다른 앱(줌·디스코드 등)이 마이크를 쓰고 있거나": "Another app (Zoom, Discord, etc.) may be using the mic, or",
-  "다른 언어를 고르거나 배울래요 탭에서 직접 문장을 추가해 보세요.": "Pick another language, or add your own sentence in the To learn tab.",
+  "다른 언어를 고르거나 배울래요에서 직접 문장을 추가해 보세요.": "Pick another language, or add your own sentence in To learn.",
   "다시": "Again",
   "다시 걸기": "Call again",
   "다시 듣기": "Listen again",
@@ -520,7 +525,7 @@ export const en: Record<string, string> = {
   "저장한 단어를 잃지 않으려면": "To keep your saved words",
   "저장한 문장, 복습 기록, 설정이 이 기기에서 모두 지워져요. 되돌릴 수 없어요.": "Your saved sentences, review history and settings will all be erased from this device. This can't be undone.",
   "저장한 문장과 복습은 그대로 쓸 수 있어요": "Your saved sentences and reviews stay usable",
-  "저장한 문장은 배울래요 탭에서 다시 볼 수 있어요.": "See saved sentences again in the To learn tab.",
+  "저장한 문장은 배울래요에서 다시 볼 수 있어요.": "See saved sentences again in To learn.",
   "저장한 문장은 이 기기에 그대로 남아요.": "Saved sentences stay on this device.",
   "저장한 문장은 이렇게 돌아와요": "Here's how saved sentences come back",
   "저장한 표현, 기억나나요?": "Remember your saved phrases?",

@@ -71,7 +71,8 @@ export function Stats() {
 
   const head = (
     <>
-      <div className="hrow st2-hd"><button className="back" aria-label={tt('마이로')} onClick={() => go('settings')}><Icon name="back" /></button><h2 className="title">{tt('내 기록')}</h2></div>
+      <div className="nu-head"><button className="rb" aria-label={tt('뒤로')} onClick={() => go('all')}><Icon name="back" /></button></div>
+      <h2 className="nu-big">{tt('내 기록')}</h2>
       <button className="st2-card streak" onClick={() => openSheet(<MonthSheet streak={streak} best={best} />)}>
         <span className="top">
           <span className={`fl${streak ? '' : ' off'}`}><Icon name="flame" /></span>

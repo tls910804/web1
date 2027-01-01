@@ -110,7 +110,7 @@ export interface AppState {
 }
 
 export type Screen =
-  | 'splash' | 'onboarding' | 'feed' | 'shorts' | 'saved' | 'stats' | 'settings'
+  | 'splash' | 'onboarding' | 'all' | 'feed' | 'shorts' | 'saved' | 'stats' | 'settings'
   | 'sub' | 'review' | 'review-done' | 'add' | 'streak' | 'study' | 'call' | 'rest' | 'shorts2' | 'story' | 'vocab' | 'chat' | 'para' | 'level';
 
 export type SubName = 'langs' | 'learn' | 'review-mode' | 'notify' | 'display' | 'data' | 'privacy';

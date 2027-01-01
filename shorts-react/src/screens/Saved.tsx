@@ -4,7 +4,7 @@ import { VideoBlock } from './Feed';
 import { Button, Chip, IconButton } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { Grab, SheetHead } from '../components/Layer';
-import { Expr, Pill } from '../components/Rows';
+import { Expr, Group, Row } from '../components/Rows';
 import { DAY } from '../constants';
 import { daysLabel, dueItems, GRAD_AT, isWeak, minutesFor, nextDueText, retryItems, todayCount, weakInToday, weakItems, WEAK_AT } from '../lib/srs';
 import { useActions } from '../lib/useActions';
@@ -15,6 +15,42 @@ import { RetryBar, useNow } from './Review';
 import type { SavedItem } from '../types';
 
 const dueIn = (x: SavedItem) => Math.max(0, Math.floor((x.due - startOfDay(Date.now())) / DAY));
+
+const itemText = (x: SavedItem, native: string) => {
+  const info = x.kind === 'w' ? wordInfo(x.card, x.wi, native) : null;
+  return { head: info ? info.text : sentence(x.card), sub: info ? (info.mean || sentence(x.card)) : trOf(x.card.tr, native), say: info ? info.speak : sentence(x.card) };
+};
+
+/** 오답 노트: '다시'를 WEAK_AT번 이상 받은 문장. GRAD_AT번 연속 맞히면 졸업 */
+export function WrongSheet() {
+  const { state } = useStore();
+  const { closeLayer } = useUi();
+  const { startReview } = useActions();
+  const wrong = weakItems(state);
+  if (!wrong.length) return <><SheetHead title={tt('오답 노트')} /><p className="wn-sub">{tt('자주 틀리는 문장이 생기면 여기에 모여요')}</p></>;
+  return (
+    <>
+      <SheetHead title={tt('오답 노트')} />
+      <p className="wn-sub">{tt('{n}문장 · {g}번 연속 맞히면 졸업해요', { n: wrong.length, g: GRAD_AT })}</p>
+      <div className="wn-list">
+        {wrong.map((x) => {
+          const t = itemText(x, state.native);
+          return (
+            <div className="wn-row" key={x.id}>
+              <b lang={langTag(x.card.lang)}>{t.head}</b>
+              <small>{t.sub}</small>
+              <span className="wn-bot">
+                <span className="wn-miss">{tt('{n}번 틀림', { n: x.lapses || 0 })}</span>
+                <span className="wn-dots" aria-label={tt('졸업까지 {n}번', { n: GRAD_AT - (x.okRun || 0) })}><small>{tt('졸업까지')}</small>{Array.from({ length: GRAD_AT }, (_, i) => <i key={i} className={i < (x.okRun || 0) ? 'on' : ''} />)}</span>
+              </span>
+            </div>
+          );
+        })}
+      </div>
+      <Button kind="danger" onClick={() => { closeLayer(); startReview(wrong.map((x) => x.id)); }}>{tt('오답만 복습 ({n})', { n: wrong.length })}</Button>
+    </>
+  );
+}
 
 export function Saved() {
   const { state, set } = useStore();
@@ -29,19 +65,20 @@ export function Saved() {
   const retry = retryItems(state, now);
 
   const head = (
-    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', margin: '0 0 12px' }}>
-      <h2 className="title" style={{ margin: 0 }}>{tt('배울래요')}</h2>
-      <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
-        <IconButton label={tt('검색')} style={{ width: 38, height: 38 }} onClick={() => setQ(q === null ? '' : null)}><Icon name="search" /></IconButton>
-        <button className="add-btn" onClick={() => go('add')}><Icon name="plus" style={{ width: 16, height: 16, strokeWidth: 2.2 }} />{tt('문장 추가')}</button>
-      </div>
+    <div className="nu-head">
+      <button className="rb" aria-label={tt('뒤로')} onClick={() => go('all')}><Icon name="back" /></button>
+      <span>
+        {state.saved.length > 0 && <button className="rb" aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => setQ(q === null ? '' : null)}><Icon name={q === null ? 'search' : 'close'} /></button>}
+        <button className="rb" aria-label={tt('문장 추가')} onClick={() => go('add')}><Icon name="plus" /></button>
+      </span>
     </div>
   );
 
   if (!state.saved.length) {
     return (
-      <section className="screen"><div className="page">
+      <section className="screen"><div className="page nu">
         {head}
+        <h2 className="nu-big">{tt('배울래요')}</h2>
         <div className="empty-state">
           <div className="em-ico"><Icon name="mark" /></div>
           <b>{tt('아직 저장한 문장이 없어요')}</b>
@@ -62,10 +99,7 @@ export function Saved() {
   const countS = state.saved.filter((x) => x.kind === 's').length;
   const countW = state.saved.length - countS;
   const waiting = dueItems(state).length - due;
-  const text = (x: SavedItem) => {
-    const info = x.kind === 'w' ? wordInfo(x.card, x.wi, state.native) : null;
-    return { head: info ? info.text : sentence(x.card), sub: info ? (info.mean || sentence(x.card)) : trOf(x.card.tr, state.native), say: info ? info.speak : sentence(x.card) };
-  };
+  const text = (x: SavedItem) => itemText(x, state.native);
   let list = savedFilter === 'learning' ? learning : learned;
   const needle = (q || '').trim().toLowerCase();
   if (needle) list = list.filter((x) => { const t = text(x); return (t.head + t.sub).toLowerCase().includes(needle); });
@@ -107,31 +141,7 @@ export function Saved() {
     openSheet(<Pick />);
   };
 
-  // 오답 노트: '다시'를 WEAK_AT번 이상 받은 문장. GRAD_AT번 연속 맞히면 졸업
-  const wrong = weakItems(state);
-  const openWrong = () => openSheet(
-    <>
-      <SheetHead title={tt('오답 노트')} />
-      <p className="wn-sub">{tt('{n}문장 · {g}번 연속 맞히면 졸업해요', { n: wrong.length, g: GRAD_AT })}</p>
-      <div className="wn-list">
-        {wrong.map((x) => {
-          const t = text(x);
-          return (
-            <div className="wn-row" key={x.id}>
-              <b lang={langTag(x.card.lang)}>{t.head}</b>
-              <small>{t.sub}</small>
-              <span className="wn-bot">
-                <span className="wn-miss">{tt('{n}번 틀림', { n: x.lapses || 0 })}</span>
-                <span className="wn-dots" aria-label={tt('졸업까지 {n}번', { n: GRAD_AT - (x.okRun || 0) })}><small>{tt('졸업까지')}</small>{Array.from({ length: GRAD_AT }, (_, i) => <i key={i} className={i < (x.okRun || 0) ? 'on' : ''} />)}</span>
-              </span>
-            </div>
-          );
-        })}
-      </div>
-      <Button kind="danger" onClick={() => { closeLayer(); startReview(wrong.map((x) => x.id)); }}>{tt('오답만 복습 ({n})', { n: wrong.length })}</Button>
-    </>,
-  );
-
+  const wrong = weakItems(state).length;
   const openDetail = (x: SavedItem) => {
     const t = text(x);
     const next = x.learned ? tt('외웠어요') : dueIn(x) ? daysLabel(dueIn(x)) : tt('오늘');
@@ -177,7 +187,7 @@ export function Saved() {
   const bulk = (f: () => void) => { f(); setSel(null); };
 
   return (
-    <section className="screen"><div className="page" style={{ paddingTop: 12, ...(sel ? { paddingBottom: 150 } : {}) }}>
+    <section className="screen"><div className="page nu" style={sel ? { paddingBottom: 150 } : undefined}>
       {sel ? (
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', margin: '4px 0 12px' }}>
           <Button kind="link" auto onClick={() => setSel(null)}>{tt('취소')}</Button>
@@ -185,63 +195,46 @@ export function Saved() {
           <Button kind="link" auto onClick={() => setSel(sel.length === list.length ? [] : list.map((x) => x.id))}>{tt('전체 선택')}</Button>
         </div>
       ) : head}
-      {q !== null && !sel && <input className="det-memo" autoFocus placeholder={tt('문장 · 뜻 검색')} value={q} onChange={(e) => setQ(e.target.value)} />}
-      {!sel && (
-        <div className="today-card">
-          <div className="today-top">
-            <div className="tx">
-              <b>{due ? tt('오늘 복습할 문장') : tt('오늘 복습은 끝났어요')}</b>
-              <span>{due ? (weakToday ? tt('약점 {w}개 포함 · 약 {m}분', { w: weakToday, m: minutesFor(due) }) : waiting > 0 ? tt('하루 {d}개씩 · {w}개는 다음에', { d: state.daily, w: waiting }) : tt('약 {m}분', { m: minutesFor(due) })) : (nextDueText(state) || tt('새로 저장하면 복습할 수 있어요'))}</span>
-            </div>
-            <span className="n">{due}<em>{tt('개')}</em></span>
-          </div>
-          <Button disabled={!due} style={{ minHeight: 49, background: 'var(--blue)', color: '#fff' }} onClick={openStart}>{tt('복습 시작')}</Button>
-          {wrong.length > 0 && (
-            <button className="today-wrong" onClick={openWrong}>
-              <b>{tt('오답 노트')} {wrong.length}</b>
-              <small>{tt('{g}번 연속 맞히면 졸업', { g: GRAD_AT })}</small>
-              <Icon name="chev" />
-            </button>
-          )}
-        </div>
-      )}
+      {q !== null && !sel && <input className="det-memo sv-find" type="search" autoFocus placeholder={tt('문장 · 뜻 검색')} value={q} onChange={(e) => setQ(e.target.value)} />}
+      {!sel && (<>
+        <h2 className="nu-big">{due ? tt('오늘 복습할 문장 {n}개', { n: due }) : tt('오늘 복습은 끝났어요')}</h2>
+        {<p className="nu-sub">{due ? (weakToday ? tt('약점 {w}개 포함 · 약 {m}분', { w: weakToday, m: minutesFor(due) }) : waiting > 0 ? tt('하루 {d}개씩 · {w}개는 다음에', { d: state.daily, w: waiting }) : tt('약 {m}분', { m: minutesFor(due) })) : nextDueText(state) || tt('새로 저장하면 복습할 수 있어요')}</p>}
+        {due > 0 && <button className="cta2" onClick={openStart}>{tt('복습 시작')}</button>}
+        {wrong > 0 && <Group><Row label={tt('오답 노트')} value={tt('{n}개', { n: wrong })} onClick={() => openSheet(<WrongSheet />)} /></Group>}
+      </>)}
       {!sel && <RetryBar label={tt('5분 뒤 다시 볼 문장 {n}개', { n: retry.length })} items={retry} now={now} />}
-      <div className="seg">
-        <button className={savedTab === 's' ? 'on' : ''} onClick={() => setSavedTab('s')}>{tt('문장')}<small>{countS}</small></button>
-        <button className={savedTab === 'w' ? 'on' : ''} onClick={() => setSavedTab('w')}>{tt('단어·표현')}<small>{countW}</small></button>
+      <div className="sv-bar">
+        <div className="sw2">
+          <button className={savedTab === 's' ? 'on' : ''} aria-pressed={savedTab === 's'} onClick={() => setSavedTab('s')}>{tt('문장')}<small>{countS}</small></button>
+          <button className={savedTab === 'w' ? 'on' : ''} aria-pressed={savedTab === 'w'} onClick={() => setSavedTab('w')}>{tt('단어·표현')}<small>{countW}</small></button>
+        </div>
       </div>
-      <div className="grid" style={{ marginBottom: 14, alignItems: 'center' }}>
+      <div className="grid sv-pick">
         <Chip on={savedFilter === 'learning'} onClick={() => setSavedFilter('learning')}>{tt('외우는 중')}</Chip>
         <Chip on={savedFilter === 'learned'} onClick={() => setSavedFilter('learned')}>{tt('외웠어요')}</Chip>
         <button className="sort" onClick={() => setByRecent(!byRecent)}>{byRecent ? tt('최근 순') : tt('복습 순')} ▾</button>
       </div>
-      {list.length ? list.map((x) => {
+      {list.length ? <div className="sv-list">{list.map((x) => {
         const t = text(x);
-        const d = dueIn(x);
-        const badge = !x.learned && isWeak(x) ? <span className="bdg2 weak">{tt('약점 ×{n}', { n: x.lapses ?? 0 })}</span> : null;
         const on = sel?.includes(x.id);
         return (
-          <div className={`item${on ? ' sel' : ''}`} key={x.id} {...press(x)}>
-            {sel && <i className={`chk${on ? ' on' : ''}`} />}
-            <div className="tags"><Pill>{langName(x.card.lang)}</Pill>{badge}</div>
-            {x.card.video && <div onClick={(e) => e.stopPropagation()} onPointerDown={(e) => e.stopPropagation()}><VideoBlock video={x.card.video} active={false} onSpoken={() => {}} /></div>}
-            <div className="en" lang={langTag(x.card.lang)}>{t.head}</div>
-            <div className="ko">{t.sub}</div>
-            <div className="row2">
-              <span className="nx">{x.learned ? tt('외웠어요') : tt('다음 복습 · {w}', { w: dueIds.has(x.id) ? tt('오늘') : daysLabel(d) })}</span>
-              {!sel && (
-              <div className="btns" onClick={(e) => e.stopPropagation()} onPointerDown={(e) => e.stopPropagation()}>
+          <div className={`sv-row${on ? ' sel' : ''}`} key={x.id}>
+            <button className="sv-tx" aria-pressed={sel ? !!on : undefined} {...press(x)}>
+              {sel && <i className={`chk${on ? ' on' : ''}`}>{on && <Icon name="check" />}</i>}
+              <span><b lang={langTag(x.card.lang)}>{t.head}</b><small>{t.sub}</small></span>
+            </button>
+            {x.card.video && <VideoBlock video={x.card.video} active={false} onSpoken={() => {}} />}
+            <div className="sv-ft">
+              <small>{state.learn.length > 1 && `${langName(x.card.lang)} · `}{x.learned ? tt('외웠어요') : tt('다음 복습 · {w}', { w: dueIds.has(x.id) ? tt('오늘') : daysLabel(dueIn(x)) })}{!x.learned && isWeak(x) && <em>{tt('약점 ×{n}', { n: x.lapses ?? 0 })}</em>}</small>
+              {!sel && <>
                 <IconButton label={tt('발음 듣기')} onClick={() => speak(t.say, x.card.lang)}><Icon name="speak" /></IconButton>
-                <IconButton label={x.learned ? tt('다시 외우기') : tt('외웠어요')} style={x.learned ? { background: 'var(--blue-soft)' } : undefined} onClick={() => toggleLearned(x)}>
-                  <Icon name="check" style={x.learned ? { stroke: 'var(--blue)' } : undefined} />
-                </IconButton>
+                <IconButton label={x.learned ? tt('다시 외우기') : tt('외웠어요')} onClick={() => toggleLearned(x)}><Icon name="check" style={x.learned ? { stroke: 'var(--blue)' } : undefined} /></IconButton>
                 <IconButton label={tt('삭제')} onClick={() => remove(x.id)}><Icon name="close" /></IconButton>
-              </div>
-              )}
+              </>}
             </div>
           </div>
         );
-      }) : (
+      })}</div> : (
         <p className="desc" style={{ padding: '24px 0', textAlign: 'center' }}>
           {needle ? tt('찾는 문장이 없어요') : savedFilter === 'learning' ? tt(savedTab === 's' ? '둘러보기에서 마음에 드는 문장을 저장해 보세요' : '둘러보기에서 마음에 드는 표현을 저장해 보세요') : tt('아직 외운 항목이 없어요')}
         </p>

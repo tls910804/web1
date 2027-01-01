@@ -1,5 +1,10 @@
 // 화면 문구 es (en.ts와 같은 키). 없는 문구는 영어로 보여요 (i18n.ts)
 export const es: Record<string, string> = {
+  "오늘 {n}개": "{n} hoy",
+  "오늘 복습할 문장 {n}개": "{n} frases para repasar hoy",
+  "오늘 복습할 문장 {n}개|1": "1 frase para repasar hoy",
+  "자주 틀리는 문장이 생기면 여기에 모여요": "Aquí aparecerán las frases que más fallas",
+  "내 단어 보기": "Ver mis palabras",
   "오늘 배운 표현으로 대답해 봐요": "Responde con lo que aprendiste hoy",
   "카드 설정": "Ajustes de tarjeta",
   "문장을 눌러야 번역이 보여요": "Toca la frase para ver la traducción",
@@ -150,7 +155,7 @@ export const es: Record<string, string> = {
   "다듬기": "Pulir",
   "다듬어 볼 문장": "Frases para pulir",
   "다른 앱(줌·디스코드 등)이 마이크를 쓰고 있거나": "Puede que otra app (Zoom, Discord, etc.) esté usando el micrófono, o",
-  "다른 언어를 고르거나 배울래요 탭에서 직접 문장을 추가해 보세요.": "Elige otro idioma o añade tu propia frase en la pestaña Por aprender.",
+  "다른 언어를 고르거나 배울래요에서 직접 문장을 추가해 보세요.": "Elige otro idioma o añade tu propia frase en Por aprender.",
   "다시": "Otra vez",
   "다시 걸기": "Llamar otra vez",
   "다시 듣기": "Escuchar otra vez",
@@ -520,7 +525,7 @@ export const es: Record<string, string> = {
   "저장한 단어를 잃지 않으려면": "Para no perder tus palabras guardadas",
   "저장한 문장, 복습 기록, 설정이 이 기기에서 모두 지워져요. 되돌릴 수 없어요.": "Tus frases guardadas, historial de repasos y ajustes se borrarán de este dispositivo. No se puede deshacer.",
   "저장한 문장과 복습은 그대로 쓸 수 있어요": "Tus frases guardadas y repasos siguen disponibles",
-  "저장한 문장은 배울래요 탭에서 다시 볼 수 있어요.": "Vuelve a ver tus frases guardadas en la pestaña Por aprender.",
+  "저장한 문장은 배울래요에서 다시 볼 수 있어요.": "Vuelve a ver tus frases guardadas en Por aprender.",
   "저장한 문장은 이 기기에 그대로 남아요.": "Las frases guardadas se quedan en este dispositivo.",
   "저장한 문장은 이렇게 돌아와요": "Así vuelven tus frases guardadas",
   "저장한 표현, 기억나나요?": "¿Recuerdas tus expresiones guardadas?",

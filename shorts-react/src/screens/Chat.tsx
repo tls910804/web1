@@ -50,10 +50,12 @@ export function Chat() {
   return <Tab key={learn} learn={learn} />;
 }
 
+let next: Place | undefined; // 전체 화면에서 골라 들어온 자리 (번역)
+export const openAt = (p: Place) => { next = p; };
 let shown = false; // 돌아온 뒤 그룹방을 한 번 보여 줬는지
 function Tab({ learn }: { learn: string }) {
-  const [at, setAt] = useState<Place | 'list'>(() => (cameTo === 'chat' && !shown ? 'room' : 'talk')); // 로그인하고 막 돌아왔으면 그룹방부터
-  useEffect(() => { shown = true; }, []);
+  const [at, setAt] = useState<Place | 'list'>(() => next ?? (cameTo === 'chat' && !shown ? 'room' : 'talk')); // 로그인하고 막 돌아왔으면 그룹방부터
+  useEffect(() => { shown = true; next = undefined; }, []);
   const [dm, setDm] = useState<Dm | undefined>(); // 열어 둔 1대1 방
   // 대화를 열면 하던 대화로 바로. 처음이면 사람 고르기(null)부터
   const last = () => { const p = PEOPLE.find((x) => x.id === loadSaved(learn)[0]?.id); return p ? { p, picked: false } : null; };
@@ -80,7 +82,10 @@ function People({ tabs, learn, onOpen: open }: { tabs: ReactNode; learn: string;
     .sort((a, b) => Number(!!going(b)) - Number(!!going(a)) || SHOWN.indexOf(a.id) - SHOWN.indexOf(b.id)); // 하던 대화가 맨 위, 나머지는 SHOWN 순서
   return (
     <section className="screen cx-home cx-list">
-      {tabs}
+      <div className="cx-top">
+        {tabs}
+        <button className="rb" aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => setQ(q === null ? '' : null)}><Icon name={q === null ? 'search' : 'close'} /></button>
+      </div>
       {saved.length > 0 && (
         // 대화 중인 친구: 누르면 하던 대화로
         <nav className="cx-going" aria-label={tt('대화 중 {n}', { n: saved.length })}>
@@ -89,10 +94,6 @@ function People({ tabs, learn, onOpen: open }: { tabs: ReactNode; learn: string;
           ); })}
         </nav>
       )}
-      <div className="cx-bar">
-        <h1>{tt('누구랑 얘기할까요?')}</h1>
-        <button className="rd" aria-label={tt('검색')} aria-expanded={q !== null} onClick={() => setQ(q === null ? '' : null)}><Icon name="search" /></button>
-      </div>
       {q !== null && <input className="cx-find" type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={tt('이름이나 상황으로 찾기')} aria-label={tt('검색')} />}
       <div className="cx-chips">
         {['', ...GROUPS].map((g) => <button key={g} className={`cx-chip${group === g ? ' on' : ''}`} aria-pressed={group === g} onClick={() => setGroup(g)}>{g ? tt(g) : tt('전체')}</button>)}
@@ -101,10 +102,9 @@ function People({ tabs, learn, onOpen: open }: { tabs: ReactNode; learn: string;
         <div className="cx-grid">
           {found.map((p) => { const v = going(p), pic = personPic(p.id); return (
             <button key={p.id} className="cx-tile" style={tint(p)} onClick={() => (v ? open(p) : openSheet(<Profile p={p} onStart={() => { closeLayer(); open(p); }} />))}>
-              {pic && <img src={pic} alt="" loading="lazy" />}
-              {v && <i>{tt('이어 하기')}</i>}
+              <span className="ph">{pic && <img src={pic} alt="" loading="lazy" />}{v && <i>{tt('이어 하기')}</i>}</span>
               <b>{p.who} <small>{p.age}</small></b>
-              <span>{tt(p.role)} · {tt(p.title)}</span>
+              <small>{tt(p.role)} · {tt(p.title)}</small>
             </button>
           ); })}
         </div>

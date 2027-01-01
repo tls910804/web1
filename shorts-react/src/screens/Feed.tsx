@@ -4,6 +4,7 @@ import { chapterShort, tt } from '../i18n';
 import { Button, Chip } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { Expr } from '../components/Rows';
+import { ModeTabs } from '../components/ModeTabs';
 import { CardChapterSheet } from '../components/CardChapterSheet';
 import { fitCard, TipBox } from '../components/TipBox';
 import { CARDS } from '../data';
@@ -13,8 +14,6 @@ import { romanOf } from '../lib/romanCard';
 import { cardsStatus } from '../lib/cards';
 import { cardChapters, placeCats, rank, resumeCard, seenIds } from '../lib/course';
 import { allCats, countFeed, feedCards, feedLang, allCards, tabList, videoCards } from '../lib/feed';
-import { PARAS } from '../data/paragraph';
-import { paraLangs } from '../lib/paraOrder';
 import { cardStart } from '../lib/level';
 import { useLevelAsk } from '../components/LevelAsk';
 import { answerOf, markQuiz, withQuizzes, type Item } from '../lib/quiz';
@@ -302,14 +301,6 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
   const canStudy = !onlyVideo && (resumeAt >= 0 || cards.slice(index).some((c) => !c.video && !c.quiz));
   const saved = !!(cur && findSaved('s', cur));
 
-  // 위 탭: 문장 / 쇼츠 (개수를 같이 보여 줘서 무엇이 들어 있는지 알게)
-  const modeSw = (
-    <div className="mode-tabs">
-      <button className={onlyVideo ? '' : 'on'} onClick={() => ui.go('feed')}><Icon name="copy" />{tt('문장')}<small>{textCards.length}</small></button>
-      <button onClick={() => ui.go('para')}><Icon name="book" />{tt('문단')}<small>{paraLangs(state.learn).length && PARAS.length}</small></button>
-      <button hidden className={onlyVideo ? 'on sh' : ''} onClick={() => ui.go('shorts')}> {/* 쇼츠 탭은 당분간 숨김 */}<Icon name="play" />{tt('쇼츠')}<small>{vidCards.length}</small></button>
-    </div>
-  );
   // 처음 한 번만: 문장 / 쇼츠가 무엇인지 알려 준다
   const [guide, setGuide] = useState(() => { try { return !onlyVideo && !localStorage.getItem('feed-guide'); } catch { return false; } });
   useLevelAsk(lang, onlyVideo || loading || guide);
@@ -329,7 +320,7 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
         ) : !cards.length ? (
           <div className="empty">
             <b style={{ color: 'var(--ink)', fontSize: 16 }}>{hasCards ? tt('조건에 맞는 문장이 없어요') : tt('아직 이 언어의 문장이 없어요')}</b>
-            {hasCards ? tt("필터를 바꾸거나, '이미 알아요'로 숨긴 문장을 다시 볼 수 있어요.") : tt('다른 언어를 고르거나 배울래요 탭에서 직접 문장을 추가해 보세요.')}
+            {hasCards ? tt("필터를 바꾸거나, '이미 알아요'로 숨긴 문장을 다시 볼 수 있어요.") : tt('다른 언어를 고르거나 배울래요에서 직접 문장을 추가해 보세요.')}
             {hasCards && <Button kind="line" auto style={{ marginTop: 12, minHeight: 44, fontSize: 14 }} onClick={openFilter}>{tt('필터 열기')}</Button>}
           </div>
         ) : <>
@@ -353,14 +344,14 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
           <article className={`card${c.id === curId ? ' cur' : ''}`} key={c.id}>
             <div className={`card-body${c.video ? ' has-vid' : ''}${hid(c) ? ' tr-off' : ''}`} onClick={(e) => { if (hid(c) && (e.target as Element).closest('.tr-cover,.expr,.tip')) reveal(c.id); }}>
               {!onlyVideo && <div className="band">
-                <span className="band-l"><b className="band-lang">{LANG_ABBR[c.lang] || c.lang.toUpperCase()}</b><em>{EMOJI[c.cat] || '💬'} {tt(c.cat)}</em>{(state.level === '전체' || state.level === '초급') && <small className="band-lv">· {tt(levelOf(c))}</small>}</span>
+                {[...(state.learn.length > 1 ? [langName(c.lang)] : []), tt(c.cat), ...(state.level === '전체' || state.level === '초급' ? [tt(levelOf(c))] : [])].join(' · ')}
               </div>}
               {c.video && <VideoBlock video={c.video} active={c.id === curId} onSpoken={onSpoken(c)} />}
               {onlyVideo && <div className="sh-meta"><span>{tt(c.cat)} · {langName(c.lang)}</span><span>{i + 1} / {cards.length}</span></div>}
               <WordChips card={c} selected={selection?.cardId === c.id ? selection.set : undefined} onWord={(wi) => onWord(c, wi)} spoken={spokenOf(c)} paged={!!c.video} roman={state.roman && !c.video} tip={i === 0 && !state.tapped && !guide && !onlyVideo && !c.video ? tt('여기를 눌러 보세요') : undefined} />
               {hid(c) ? <button className="tr-cover">{tt('눌러서 해석 보기')}</button>
                 : <p className={`tr${state.hideTr ? ' open' : ''}`}><KoLine card={c} native={state.native} /></p>}
-              {c.expr && <><div className="divider" /><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
+              {c.expr && <><Expr lang={langTag(c.lang)} text={c.expr} mean={trOf(c.mean, state.native)} /><TipBox id={c.id} native={state.native} /></>}
               {!onlyVideo && <QuizRecord rec={state.quiz[c.id]} />}
             </div>
           </article>
@@ -369,28 +360,24 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
       </div>
 
       {/* 카드와 같이 움직이지 않게 목록 밖에 둬요 */}
-      {canStudy && <button className="study-btn" onClick={() => startStudy(resumeAt >= 0 ? resumeAt : index)}>
-        <i><Icon name="playFill" /></i>
-        <span><b>{pre > 0 ? tt('이어서 공부하기') : tt('문장 묶음 공부하기')}</b>
-          <small><span className="sb-dots" aria-hidden>{Array.from({ length: BUNDLE }, (_, k) => <span key={k} className={k < pre ? 'on' : ''} />)}</span>
-            {pre > 0 ? tt('{a}/{b} 했어요', { a: pre, b: BUNDLE }) : tt('{n}문장 · 약 3분', { n: BUNDLE })}</small></span>
-        <em>{pre > 0 ? tt('계속하기') : tt('시작')}</em>
+      {canStudy && <button className="study2" onClick={() => startStudy(resumeAt >= 0 ? resumeAt : index)}>
+        <b>{pre > 0 ? tt('이어서 공부하기') : tt('{n}문장 공부하기', { n: BUNDLE })}</b>
+        <small>{pre > 0 ? `${pre}/${BUNDLE}` : tt('약 {m}분', { m: 3 })}</small><Icon name="chev" />
       </button>}
 
-      {onlyVideo && <div className="feed-top sh">{modeSw}</div>}
-      {!onlyVideo && <div className="feed-top">
-        <div className="ft-row">
-          {modeSw}
+      {onlyVideo ? <div className="feed-top sh"><ModeTabs at="shorts" /></div> : (
+        <div className="nu-head nu-top">
+          <ModeTabs at="feed" />
           {chs.length > 0 && (
-            <button className="ft-btn ft-ch" aria-haspopup="dialog" onClick={() => { setMenu(false); openSheet(<CardChapterSheet lang={lang} now={nowId} onPick={openCard} />); }}>
+            <button className="rb wide" aria-haspopup="dialog" onClick={() => { setMenu(false); openSheet(<CardChapterSheet lang={lang} now={nowId} onPick={openCard} />); }}>
               {chAt < 0 ? tt('챕터') : <>{chapterShort(chAt + 1)}<small>{chs[chAt].list.findIndex((x) => x.id === nowId) + 1}/{chs[chAt].list.length}</small></>}<Icon name="chev" />
             </button>
           )}
-          <button className={`ft-set ft-fil${filtered ? ' on' : ''}`} aria-expanded={menu} onClick={() => setMenu(!menu)}
+          <button className={`rb${filtered ? ' on' : ''}`} aria-expanded={menu} onClick={() => setMenu(!menu)}
             aria-label={[tt('필터'), tt(activeTab || '전체'), ...(state.level !== '전체' ? [tt(state.level)] : []), ...activeCats.map((c) => tt(c))].join(' · ')}><Icon name="filter" /></button>
-          <button className="ft-set" aria-label={tt('카드 설정')} onClick={() => openSheet(<AutoSheet />)}><Icon name="gear" /></button>
+          <button className="rb" aria-label={tt('카드 설정')} onClick={() => openSheet(<AutoSheet />)}><Icon name="gear" /></button>
         </div>
-      </div>}
+      )}
       {menu && <FilterMenu tabs={tabs} tab={activeTab} cats={activeCats} onClose={() => setMenu(false)}
         onApply={(level, t, picked) => { set({ level, levelPicked: true }); setTab(t); setCats(picked); setMenu(false); }} />}
 
@@ -406,12 +393,12 @@ export function Feed({ onlyVideo, overlay }: { onlyVideo?: boolean; overlay?: bo
         </Dim>
       )}
 
-      {/* 듣기와 속도: 카드를 넘겨도 오른쪽 위 같은 자리에 */}
+      {/* 카드를 넘겨도 같은 자리에: 속도는 오른쪽 위, 듣기는 오른쪽 아래. 속도만 바꾸고 바로 읽지는 않아요 */}
       {!onlyVideo && cur && !cur.quiz && (
-        <div className="listen">
-          <SpeedSeg play={() => {}} /> {/* 속도만 바꾸고 바로 읽지는 않아요 */}
-          <button className="say" aria-label={tt('발음 듣기')} onClick={() => speak(sentence(cur), cur.lang)}><Icon name="speak" /></button>
-        </div>
+        <>
+          <div className="spd2"><SpeedSeg play={() => {}} /></div>
+          <button className="say2" aria-label={tt('발음 듣기')} onClick={() => speak(sentence(cur), cur.lang)}><Icon name="speak" /></button>
+        </>
       )}
 
       {cards.length > 0 && !cur?.quiz && (
@@ -463,7 +450,7 @@ function QuizCard({ item, picked, native, onPick }: { item: Item; picked?: strin
   return (
     <div className="card-body qz">
       <div className="band qz">
-        <span className="band-l"><b className="band-lang">{LANG_ABBR[q.lang] || q.lang.toUpperCase()}</b><em>{EMOJI[q.cat] || '💬'} {tt(q.cat)}</em></span>
+        {tt(q.cat)}
       </div>
       {picked
         ? <p className={`qz-res ${ok ? 'ok' : 'no'}`}><i aria-hidden>{ok ? '✓' : '✕'}</i>{ok ? tt('정답이에요') : tt('아깝게 틀렸어요')}</p>

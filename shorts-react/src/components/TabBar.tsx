@@ -7,7 +7,7 @@ import { useUi } from '../ui';
 import type { Screen } from '../types';
 import { Icon } from './Icon';
 
-const TABS: { id: Screen; label: string; icon: 'compass' | 'play' | 'phone' | 'chat' | 'moon' | 'book' | 'mark' | 'chart' | 'user' }[] = [
+const TABS: { id: Screen; label: string; icon: 'compass' | 'phone' | 'chat' | 'moon' | 'book' | 'grid' }[] = [
   { id: 'feed', label: '둘러보기', icon: 'compass' },
   // AI 전화 탭은 잠시 숨겼어요(Call.tsx와 라우트는 그대로). 다시 넣으려면 아래 줄 주석과 App.tsx의 SurpriseCall, Chat·Vocab의 전화 버튼 주석을 풀면 돼요.
   // { id: 'call', label: 'AI 전화', icon: 'phone' },
@@ -16,18 +16,18 @@ const TABS: { id: Screen; label: string; icon: 'compass' | 'play' | 'phone' | 'c
   // { id: 'story', label: '이야기', icon: 'book' },
   // 쉼 탭은 잠시 뺐어요(화면 코드 Rest.tsx와 라우트는 그대로). 다시 넣으려면 아래 줄 주석만 풀면 돼요.
   // { id: 'rest', label: '쉼', icon: 'moon' },
-  { id: 'vocab', label: '단어장', icon: 'book' },
-  { id: 'saved', label: '배울래요', icon: 'mark' },
-  { id: 'settings', label: '마이', icon: 'user' },
+  { id: 'all', label: '전체', icon: 'grid' },
 ];
 
-export const TAB_SCREENS: Screen[] = ['feed', 'shorts', 'shorts2', 'call', 'rest', 'story', 'saved', 'stats', 'settings', 'vocab', 'chat', 'para'];
+/** 전체에서 들어가는 화면들. 여기 있는 동안 전체 탭이 켜져 있어요 */
+const IN_ALL: Screen[] = ['vocab', 'saved', 'settings', 'stats'];
+export const TAB_SCREENS: Screen[] = ['all', 'feed', 'shorts', 'shorts2', 'call', 'rest', 'story', 'saved', 'stats', 'settings', 'vocab', 'chat', 'para'];
 
 export function TabBar() {
   const { screen, go } = useUi();
   const { state } = useStore();
   const n = todayCount(state);
-  const at = TABS.findIndex((t) => screen === t.id || (t.id === 'feed' && (screen === 'shorts' || screen === 'shorts2' || screen === 'para')) || (t.id === 'settings' && screen === 'stats'));
+  const at = TABS.findIndex((t) => screen === t.id || (t.id === 'feed' && (screen === 'shorts' || screen === 'shorts2' || screen === 'para')) || (t.id === 'all' && IN_ALL.includes(screen)));
   const bar = useRef<HTMLElement>(null);
   const from = useRef<number | null>(null); // 손가락이 처음 닿은 x
   const dragged = useRef(false);
@@ -63,7 +63,7 @@ export function TabBar() {
         <button key={t.id} className={`tab${(over ?? at) === i ? ' on' : ''}`} aria-current={at === i ? 'page' : undefined} onClick={() => { if (at !== i) sfx('tap'); go(t.id); }}>
           <span className="ico">
             <Icon name={t.icon} />
-            {t.id === 'saved' && n > 0 && <span className="badge" key={n}>{n}</span>}
+            {t.id === 'all' && n > 0 && <span className="badge" key={n}>{n}</span>}
           </span>
           <span className="tx">{tt(t.label)}</span>
         </button>

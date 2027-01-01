@@ -15,6 +15,7 @@ import { streakOf } from './lib/srs';
 import { useStore } from './store';
 import { useUi } from './ui';
 import { Add } from './screens/Add';
+import { All } from './screens/All';
 import { Feed } from './screens/Feed';
 import { LevelTest } from './screens/LevelTest';
 import { Paragraph } from './screens/Paragraph';
@@ -164,6 +165,7 @@ export function App() {
     <div className="app" id="app">
       {screen === 'splash' && <Splash />}
       {screen === 'onboarding' && <Onboarding />}
+      {screen === 'all' && <All />}
       {screen === 'feed' && <Feed />}
       {screen === 'shorts' && <Feed onlyVideo overlay />}
       {screen === 'shorts2' && <Feed onlyVideo overlay />}
