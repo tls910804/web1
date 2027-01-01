@@ -8,4 +8,12 @@ function split(r,q,fx,me){const a=fx[me],b=fx[r.currency];return part(r.price,a.
 function since(r,x,fx,me){return x.p>0&&x.w>0&&x.c===me?part(r.price,fx[me].p/fx[r.currency].p,x.p,x.w,x.q):null}
 // 그날(없으면 그 전 마지막 날) 값. 기록이 시작되기 전이면 null
 function onDay(ch,day){const end=Date.parse(day+'T23:59:59Z')/1000;let i=-1;while(i+1<ch.t.length&&ch.t[i+1]<=end)i++;return i<0?null:{c:ch.c[i],t:ch.t[i]}}
-return{split,since,onDay}})();
+// 이 기기 목록(l)과 계정 목록(c)을 맞춰요. by = 이 기기 목록을 마지막으로 맞춘 계정, at = 마지막으로 고친 때
+// 처음 로그인하면 둘을 합치고(같은 주식은 개수를 적은 쪽, 둘 다 적었으면 이 기기), 그 뒤로는 나중에 고친 쪽을 써요. 다른 사람 계정이면 섞지 않아요
+function merge(l,at,by,c,uid){
+  if(!c)return by&&by!==uid?[]:l;
+  if(by===uid)return at>c.at?l:c.list;
+  if(by)return c.list;
+  const m=new Map(c.list.map(x=>[x.s,x]));for(const x of l)if(x.q||!m.get(x.s)?.q)m.set(x.s,x);return[...m.values()];
+}
+return{split,since,onDay,merge}})();

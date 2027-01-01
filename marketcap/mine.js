@@ -1,7 +1,7 @@
 // 내 주식 성적표 (세계 순위 탭 맨 위). 자료는 app.js가 받은 것을 mineSet으로 넘겨받아요. 글자는 i18n.js의 MS_TEXT
 // 사이트 코드와 이름이 겹쳐도 덮어쓰지 않게 통째로 감싸요
 (()=>{
-const{split,since,onDay}=MINE_CALC;
+const{split,since,onDay,merge}=MINE_CALC;
 const H=document.getElementById('ms');if(!H.shadowRoot){const e=H.querySelector('template');H.attachShadow({mode:'open'}).append(e.content);e.remove()}// 오래된 브라우저
 const tr=(k,...a)=>t('ms.'+k,...a),KO=LANG==='ko',ME=CUR,SP=/^(ja|zh)$/.test(LANG)?'':' ';
 const Q=H.shadowRoot,$=s=>Q.querySelector(s),KEY='mc-mine',MAXQ=1e7;
@@ -17,7 +17,8 @@ const won=v=>{v=Math.abs(v);if(!KO){const o={style:'currency',currency:ME};retur
 const sg=v=>z(v)?won(0):(v>0?'+':'−')+won(v),cls=v=>z(v)?'':v>0?'up':'dn',pc=v=>(Math.abs(v)<.005?'':v>0?'+':'−')+Math.abs(v).toLocaleString(L,{minimumFractionDigits:2,maximumFractionDigits:2})+'%';
 const LOC={ko:['005930.KS','000660.KS'],ja:['7203.T','6758.T'],zh:['0700.HK','600519.SS'],es:['ITX.MC','SAN.MC'],id:['BBCA.JK','BBRI.JK']}[LANG]||['MSFT','GOOGL'],POP=[...LOC,'NVDA','TSLA','AAPL','BTC-USD'];
 let D,err,by={},mine=[],lost=[],more=false,every=false,pane='earn',mode='day',sel=null,when='';
-try{mine=(JSON.parse(localStorage.getItem(KEY))||[]).filter(x=>typeof x?.s==='string'&&x.q>=0&&x.q<=MAXQ)}catch{}// lost = 저장돼 있지만 지금 자료에 값이 없는 주식. 지우지 않아요
+const sane=l=>l.filter(x=>typeof x?.s==='string'&&x.q>=0&&x.q<=MAXQ);
+try{mine=sane(JSON.parse(localStorage.getItem(KEY))||[])}catch{}// lost = 저장돼 있지만 지금 자료에 값이 없는 주식. 지우지 않아요
 const name=r=>r.coin?cname(r):NAMES[r.symbol]||r.name.replace(/,?\s+(Inc\.?|Corporation|Corp\.?|Company|Co\.,? ?Ltd\.?|Ltd\.?|Limited|plc|PLC|N\.V\.|S\.A\.|AG|SE)$/,'');
 const code=r=>r.coin?tick(r):r.symbol.replace(/\.K[SQ]$/,''),qty=(r,q)=>r.coin?(KO?num(q,8)+'개':num(q,8)+' '+tick(r)):tr(q===1?'sh1':'sh',num(q,8));
 const jo=(w,a,b)=>KO?josa(w,a,b):w;// 은/는, 이/가는 한국어만
@@ -48,7 +49,7 @@ const tot=()=>{const n=mine.filter(x=>x.q).length,many=mine.length>1;if(!n)retur
   const a=calc('day'),c=mode==='day'?a:calc(),sum=many?`<div class="ta"><span>${tr('tot')}</span><b>${won(a.value)}</b></div>`:'',part=many&&n<mine.length?`<p class="fn">${tr('totn',n)}</p>`:'';
   if(mode==='day')return sum+(many?`<div class="res"><span>${tr('day')}</span><b class="${cls(a.day)}">${gn(a)}</b></div>`:'')+part;
   return sum+(!c.l.length?`<p class="fn">${tr('nodate')}</p>`:n>1?`<div class="res"><span>${tr('allp')}</span><b class="${cls(c.day)}">${gn(c)}</b></div>${n>c.l.length?`<p class="fn">${tr('only',c.l.length)}</p>`:''}`:'')+part};
-const list=()=>{const l=[...mine].reverse(),v=every||l.length<=4?l:l.filter((x,i)=>i<3||x===cur);return`<div class="my"><div class="mh"><h2>${tr('own')}</h2><div class="tabs mode" role="group" aria-label="${tr('period')}" ${has()?'':'hidden'}><button data-w="day" aria-pressed="${mode==='day'}">${tr('day')}</button><button data-w="all" aria-pressed="${mode==='all'}">${tr('all')}</button></div><button class="btn out icon" data-a="share" aria-label="${tr('shr')}" ${calc().before?'':'hidden'}>${ic('share')}</button></div><div id="tot">${tot()}</div>${undo()}<ul>${v.map(item).join('')}</ul>${v.length<l.length?`<button class="btn out wide" data-a="every">${tr('see',l.length)}</button>`:''}<button class="btn out wide" data-a="add">${ic('plus')}${tr('addb')}</button><p class="fn">${tr('tap')}</p></div>`};
+const list=()=>{const l=[...mine].reverse(),v=every||l.length<=4?l:l.filter((x,i)=>i<3||x===cur);return`<div class="my"><div class="mh"><h2>${tr('own')}</h2><div class="tabs mode" role="group" aria-label="${tr('period')}" ${has()?'':'hidden'}><button data-w="day" aria-pressed="${mode==='day'}">${tr('day')}</button><button data-w="all" aria-pressed="${mode==='all'}">${tr('all')}</button></div><button class="btn out icon" data-a="share" aria-label="${tr('shr')}" ${calc().before?'':'hidden'}>${ic('share')}</button></div><div id="tot">${tot()}</div>${undo()}<ul>${v.map(item).join('')}</ul>${v.length<l.length?`<button class="btn out wide" data-a="every">${tr('see',l.length)}</button>`:''}<button class="btn out wide" data-a="add">${ic('plus')}${tr('addb')}</button><p class="fn">${tr('tap')}</p><div id="acc">${ACC()}</div></div>`};
 const det=()=>{const c=calc(),f=c.l.some(o=>o.r.currency!==ME),t=say(c),dk=cls(c.day);
   return`${c.l.length?`<div class="sum ${f?'two':''}"><div><p class="total">${won(c.value)}</p><p class="chg"><span class="${dk}">${sg(c.day)}</span><span class="badge ${dk}">${pc(rate(c))}</span></p>${t?`<p class="m" style="margin-top:6px">${t}</p>`:''}</div>
    ${f?`<div class="split"><div><span>${ic('up')}${tr('stock')}</span><b class="${cls(c.stock)}">${sg(c.stock)}</b></div><div><span>${ic('fx')}${tr('fx')}</span><b class="${cls(c.rate)}">${sg(c.rate)}</b></div></div>`:''}</div>`:''}<div class="body"><div class="tabs" role="tablist" aria-label="${tr('det')}">${PANES.map(([k,n])=>`<button role="tab" id="tb-${k}" data-p="${k}" aria-selected="${k===pane}" aria-controls="pane" tabindex="${k===pane?0:-1}">${n}</button>`).join('')}</div><div class="pane" id="pane" role="tabpanel" aria-labelledby="tb-${pane}">${pane==='earn'?earn():divs()}</div><p class="fn">${tr('at',when)}${SP}${tr(mode==='day'?'n1':'n2')}</p></div>`};
@@ -65,7 +66,7 @@ const PANES=['earn','div'].map(k=>[k,tr(k)]);
 const lostn=()=>lost.length&&D?`<span style="display:block">${tr('lost',lost.length)}</span>`:'';
 const chip=r=>`<button class="pk" data-q="${esc(r.symbol)}">${logo(r)}${esc(name(r))}</button>`;
 function draw(){const v=$('#view');
-  if(!mine.length){v.innerHTML=`<div class="first">${D?undo():''}<h2>${tr('fh')}</h2><p class="m">${err?tr('err'):tr('fs')}${lostn()}</p><div class="pks">${D?POP.filter(s=>by[s]).map(s=>chip(by[s])).join(''):POP.map(()=>'<span class="pk sk"></span>').join('')}</div><button class="btn out wide" data-a="add" ${D?'':'disabled'}>${ic('search')}${tr('fb')}</button></div>`;return}
+  if(!mine.length){v.innerHTML=`<div class="first">${D?undo():''}<h2>${tr('fh')}</h2><p class="m">${err?tr('err'):tr('fs')}${lostn()}</p><div class="pks">${D?POP.filter(s=>by[s]).map(s=>chip(by[s])).join(''):POP.map(()=>'<span class="pk sk"></span>').join('')}</div><button class="btn out wide" data-a="add" ${D?'':'disabled'}>${ic('search')}${tr('fb')}</button>${acc==='out'?`<p class="fn">${tr('kq')} <button class="lk" data-a="login">${tr('kg')}</button></p>`:''}</div>`;return}
   if(!D){v.innerHTML=`<div class="head"><div><h2>${tr('own')}</h2>${err?`<p class="m">${tr('err')}</p>`:''}</div></div><div class="sum" ${err?'hidden':''} aria-hidden="true"><div class="sk" style="width:44%;height:34px"></div><div class="sk" style="width:60%"></div><div class="sk" style="height:62px"></div></div>`;return}
   const left=POP.filter(s=>by[s]&&!mine.some(x=>x.s===s));
   v.innerHTML=`${lost.length?`<p class="m s lo">${lostn()}</p>`:''}${list()}${mine.length<3&&left.length?`<div class="mo"><span class="m">${tr('lmo')}</span><div class="pks">${left.map(s=>chip(by[s])).join('')}</div></div>`:''}
@@ -74,8 +75,24 @@ function draw(){const v=$('#view');
 // 개수를 적으면 산 날이, 산 날을 고르면 산 값이 나와요. 한번 나온 칸은 지우고 다시 쓰는 동안 숨기지 않아요
 const next=()=>{const n=$('#nx');if(cur.q&&n.hidden){n.hidden=false;n.scrollIntoView({block:'nearest'})}};
 // 쓰는 중에는 입력칸을 그대로 두고 숫자만 바꿔요 (다시 그리면 자판이 닫혀요)
-function live(){next();$('li.on .row').innerHTML=rowIn(cur);$('#gain').innerHTML=res(cur);$('#tot').innerHTML=tot();$('.my .mode').hidden=!has();$('[data-a=share]').hidden=!calc().before;Q.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===cur.q));Q.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',$('#d').value===iso(-b.dataset.g)));Q.querySelectorAll('.my [data-w]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===mode));if($('.det'))$('.det').innerHTML=det()}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...mine,...lost]))}catch{}};
+function live(){next();$('li.on .row').innerHTML=rowIn(cur);$('#gain').innerHTML=res(cur);$('#tot').innerHTML=tot();$('.my .mode').hidden=!has();face();$('[data-a=share]').hidden=!calc().before;Q.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===cur.q));Q.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',$('#d').value===iso(-b.dataset.g)));Q.querySelectorAll('.my [data-w]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===mode));if($('.det'))$('.det').innerHTML=det()}
+const put0=(k,v)=>{try{localStorage.setItem(k,v)}catch{}},got=k=>{try{return localStorage.getItem(k)}catch{return null}};
+// auto: 사람이 고친 게 아니라 환율만 다시 받은 것. 고친 때를 바꾸지 않아요
+const save=auto=>{put0(KEY,JSON.stringify([...mine,...lost]));if(!auto){put0(KEY+'-at',Date.now());push()}};
+// ---- 계정에 저장 ---- acc: ''(아직 모름) out(로그인 안 함) ok fail. uid: 목록을 맞춘 계정
+let acc='',uid=null,pt;
+const ACC=()=>!window.MCAuth?'':acc==='out'?has()?`<div class="keep"><b>${tr('kh')}</b><p>${tr('ks')}</p><button class="btn pri" data-a="login">${t('login')}</button></div>`:'':acc?`<p class="fn" role="status">${tr(acc==='ok'?'kok':'kno')}</p>`:'';
+const face=()=>{const e=$('#acc');if(e)e.innerHTML=ACC()};
+const send=async()=>{clearTimeout(pt);pt=0;const u=uid,ok=await MCAuth.saveMine(u,[...mine,...lost].slice(0,300),+got(KEY+'-at')||0);if(uid===u){acc=ok?'ok':'fail';face()}};
+const push=()=>{if(!uid){face();return}clearTimeout(pt);pt=setTimeout(send,800)};
+addEventListener('pagehide',()=>{if(pt)send()});
+addEventListener('mc-auth',e=>{if(e.detail.user)return;uid=null;acc='out';draw()});
+addEventListener('mc-mine',e=>{const{uid:u,cloud,fail}=e.detail;if(fail){acc='fail';face();return}
+  const l=[...mine,...lost],by0=got(KEY+'-by'),c=cloud&&{list:sane(cloud.list),at:cloud.at},n=merge(l,+got(KEY+'-at')||0,by0,c,u),same=c&&JSON.stringify(n)===JSON.stringify(c.list);
+  if(by0&&by0!==u&&l.length)put0(KEY+'-old',JSON.stringify(l));// 다른 계정의 목록은 지우지 않고 옆에 남겨 둬요
+  const s=cur?.s;mine=D?n.filter(x=>by[x.s]):n;lost=D?n.filter(x=>!by[x.s]):[];cur=mine.find(x=>x.s===s)||null;gone=null;if(!mine.some(x=>x.d))mode='day';
+  uid=u;acc='ok';put0(KEY,JSON.stringify(n));put0(KEY+'-by',u);if(same)put0(KEY+'-at',c.at);else{put0(KEY+'-at',Date.now());if(n.length||c)send()}
+  if(D)reRate();draw()});
 
 const open=x=>{cur=x;note='';ask++;draw();const e=$('li.on');if(e)e.scrollIntoView({block:'nearest'})};
 const put=s=>{gone=null;let x=mine.find(x=>x.s===s);if(!x){x={s,q:0};mine.push(x);save()}if($('#add').open)$('#add').close();open(x)};
@@ -94,7 +111,7 @@ const near=d=>d>iso(-355),rng=d=>near(d)?'1y':'5y';
 // 그날 돈 c 1단위가 내 돈으로 얼마였나. 기록이 없으면 0
 async function rateOn(c,d){if(c===ME)return 1;const one=async k=>k==='USD'?1:onDay(await ch(k+'=X',rng(d)),d)?.c||0,[a,b]=await Promise.all([one(ME),one(c)]);return a&&b?a/b:0}
 // 언어를 바꿔 돈이 달라졌으면 산 날 환율을 새로 받아요
-async function reRate(){const l=mine.filter(x=>x.d&&x.c!==ME);if(!l.length)return;await Promise.all(l.map(async x=>{try{const w=await rateOn(by[x.s].currency,x.d);if(w)Object.assign(x,{w,c:ME})}catch{}}));save();draw()}
+async function reRate(){const l=mine.filter(x=>x.d&&x.c!==ME);if(!l.length)return;await Promise.all(l.map(async x=>{try{const w=await rateOn(by[x.s].currency,x.d);if(w)Object.assign(x,{w,c:ME})}catch{}}));save(1);draw()}
 async function pickDay(d){const x=cur,r=by[x.s],k=++ask,say=s=>{note=s;if($('#bn'))$('#bn').textContent=s},off=()=>{for(const k of['d','p','w','c'])delete x[k];save()},show=()=>{if(cur!==x)return;$('#p').value=x.p||'';const b=$('#buy'),n=b.hidden&&x.d;b.hidden=$('[data-a=clear]').hidden=!x.d;live();if(n)b.scrollIntoView({block:'nearest'})};
   off();if(!d||d<$('#d').min||d>$('#d').max){say(d?tr('b5'):tr('b0'));return show()}
   say(tr('bw'));show();
@@ -102,7 +119,7 @@ async function pickDay(d){const x=cur,r=by[x.s],k=++ask,say=s=>{note=s;if($('#bn
     Object.assign(x,{d,p:+(v.c*(/^(GBp|ZAc|ILA)$/.test(a.cur)?.01:1)).toPrecision(6),w,c:ME});mode='all';save();const vd=new Date(v.t*1000).toISOString().slice(0,10);
     say((near(d)?vd===d?tr('f1'):tr('f2',dd(vd)):tr('f3'))+SP+tr('fx2'));show()
   }catch{if(k===ask&&cur===x)say(tr('bf'))}}
-const ACT={add:openFind,more(){more=!more;draw();$('.more').focus({preventScroll:true})},every(){every=true;draw()},done(){const s=cur.s;open(null);$(`[data-e="${s}"]`)?.focus({preventScroll:true})},
+const ACT={add:openFind,login:()=>window.MCAuth?.login(),more(){more=!more;draw();$('.more').focus({preventScroll:true})},every(){every=true;draw()},done(){const s=cur.s;open(null);$(`[data-e="${s}"]`)?.focus({preventScroll:true})},
   undo(){clearTimeout(gt);const{x,i}=gone;gone=null;if(!mine.some(y=>y.s===x.s))mine.splice(i,0,x);save();draw();$(`[data-e="${x.s}"]`)?.focus({preventScroll:true})},
   clear(){$('#d').value='';pickDay('')},async share(){await pic();$('#shr').showModal()}};
 Q.addEventListener('input',e=>{const v=+e.target.value;if(e.target.id==='n')setQ(v);if(e.target.id==='p'){cur.p=v>0?v:0;save();live()}});

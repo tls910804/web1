@@ -350,7 +350,7 @@ const MS_TEXT={
  less:['접기','Show less','閉じる','收起','Ver menos','Tutup'],
  setd:['산 날 넣기','Add date','購入日を入れる','填买入日期','Añadir fecha','Isi tanggal'],
  sh:['{0}주','{0} shares','{0}株','{0}股','{0} acciones','{0} lembar'],sh1:['{0}주','{0} share','{0}株','{0}股','{0} acción','{0} lembar'],
- tap:['누르면 개수와 산 날을 바꿀 수 있어요. 넣은 주식은 이 기기에만 저장돼요.','Tap to change the amount or date. Your stocks are saved only on this device.','タップすると数量と購入日を変えられます。入れた株はこの端末にだけ保存されます。','点一下可修改数量和买入日期。股票只保存在这台设备上。','Toca para cambiar la cantidad o la fecha. Tus acciones solo se guardan en este dispositivo.','Ketuk untuk mengubah jumlah atau tanggal. Saham Anda hanya disimpan di perangkat ini.'],
+ tap:['누르면 개수와 산 날을 바꿀 수 있어요.','Tap to change the amount or date.','タップすると数量と購入日を変えられます。','点一下可修改数量和买入日期。','Toca para cambiar la cantidad o la fecha.','Ketuk untuk mengubah jumlah atau tanggal.'],
  a1:['1달 전','1 month ago','1か月前','1个月前','Hace 1 mes','1 bulan lalu'],a2:['1년 전','1 year ago','1年前','1年前','Hace 1 año','1 tahun lalu'],a3:['3년 전','3 years ago','3年前','3年前','Hace 3 años','3 tahun lalu'],
  rm:['{0} 빼기','Remove {0}','{0}を削除','删除{0}','Quitar {0}','Hapus {0}'],gone:['{0} 뺐어요','{0} removed','{0}を削除しました','已删除{0}','Quitaste {0}','{0} dihapus'],undo:['되돌리기','Undo','元に戻す','撤销','Deshacer','Urungkan'],done:['다 됐어요','Done','完了','完成','Listo','Selesai'],see:['모두 보기 ({0})','Show all ({0})','すべて見る（{0}）','查看全部（{0}）','Ver todas ({0})','Lihat semua ({0})'],
  at:['{0} 값이에요.','Prices as of {0}.','{0}時点の価格です。','价格截至{0}。','Precios del {0}.','Harga per {0}.'],
@@ -386,6 +386,12 @@ const MS_TEXT={
  // 처음 온 사람이 보는 화면(f)과 더 보기 단추
  fh:['궁금한 주식을 하나 눌러 보세요','Tap a stock you’re curious about','気になる株を1つタップしてください','点一只你感兴趣的股票','Toca una acción que te interese','Ketuk satu saham yang menarik bagi Anda'],fs:['가진 개수를 적으면 얼마를 벌었는지 바로 보여드려요.','Enter how many you own and see how much you made.','持っている数を入れると、いくら増えたかすぐに分かります。','填上持有数量，马上看到赚了多少。','Escribe cuántas tienes y verás cuánto has ganado.','Isi jumlah yang dimiliki dan langsung lihat hasilnya.'],fb:['다른 주식 찾기','Find another stock','ほかの株を探す','查找其他股票','Buscar otra acción','Cari saham lain'],
  lmo:['더 넣기','Add more','もっと追加','继续添加','Añadir más','Tambah lagi'],lopen:['내 주식 성적표 보기','See my stocks','マイ株の成績表を見る','查看我的股票成绩单','Ver mis acciones','Lihat saham saya'],
+ // 로그인하면 내 주식이 계정에 저장돼요
+ kh:['내 주식이 지금 이 기기에만 있어요','Your stocks are only on this device','マイ株はこの端末にしかありません','你的股票目前只存在这台设备上','Tus acciones solo están en este dispositivo','Saham Anda hanya ada di perangkat ini'],
+ ks:['로그인하면 휴대폰을 바꾸거나 인터넷 기록을 지워도 그대로 남아요. 컴퓨터에서도 똑같이 보여요.','Sign in and they stay safe, even if you change phones or clear your browser. You’ll see them on your computer too.','ログインすると、機種変更をしたり閲覧履歴を消したりしても残ります。パソコンでも同じように見られます。','登录后，换手机或清除浏览记录也不会丢失，在电脑上也能看到同样的内容。','Si inicias sesión, no se perderán aunque cambies de móvil o borres los datos del navegador. También las verás en tu ordenador.','Masuk agar tetap tersimpan meski Anda ganti ponsel atau menghapus data browser. Di komputer pun tampil sama.'],
+ kok:['내 계정에 저장했어요. 다른 기기에서 로그인해도 보여요.','Saved to your account. Sign in on any device to see them.','アカウントに保存しました。ほかの端末でもログインすると見られます。','已保存到你的账户，在其他设备登录也能看到。','Guardado en tu cuenta. Inicia sesión en otro dispositivo para verlas.','Tersimpan di akun Anda. Masuk di perangkat lain untuk melihatnya.'],
+ kno:['계정에 아직 저장하지 못했어요. 이 기기에는 남아 있어요.','Not saved to your account yet. They are still on this device.','まだアカウントに保存できていません。この端末には残っています。','还没能保存到账户，但仍保留在这台设备上。','Aún no se ha guardado en tu cuenta. Siguen en este dispositivo.','Belum tersimpan di akun. Datanya masih ada di perangkat ini.'],
+ kq:['전에 저장해 두셨나요?','Saved some before?','以前に保存しましたか？','以前保存过吗？','¿Ya tenías acciones guardadas?','Pernah menyimpan sebelumnya?'],kg:['로그인하고 불러오기','Sign in to load them','ログインして読み込む','登录并加载','Inicia sesión para cargarlas','Masuk untuk memuatnya'],
  dq0:['개수를 넣으면 배당이 얼마인지 보여드려요.','Add how many you have to see your dividends.','持っている数を入れると配当が分かります。','填上持有数量即可看到股息。','Añade cuántas tienes para ver tus dividendos.','Isi jumlahnya untuk melihat dividen Anda.'],
 };
 ['ko','en','ja','zh','es','id'].forEach((l,i)=>{for(const k in MS_TEXT){if(MS_TEXT[k].length!==6)throw Error('ms.'+k);I18N[l]['ms.'+k]=MS_TEXT[k][i]}});
